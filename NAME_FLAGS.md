@@ -21,6 +21,8 @@ Quote the evidence (file:line, or the command that showed it). Never delete a ro
 
 | 9 | `names/name_table/names_lookup.csv` (xi-on-anything vendor) | `CalcMove_10XiAtelBuffFv` @ `0x1008cd90` | The leading token is **not** the class - it is the method's short name. The class is in the mangled middle: `10XiAtelBuff` = the `this` type (10 = identifier length), so these fields belong to `XiAtelBuff`. Anything that parses these names by prefix invents classes that do not exist (`CalcMove`). Fixed here by extracting the mangled this-type first; the prefix rule is only a fallback. | verified | `names_lookup.csv` row `0x1008cd90,CalcMove_10XiAtelBuffFv,confirmed,xi-on-anything,cow/names.csv`; before the fix the miner filed 5+ float fields under a class called `CalcMove`, after it they are on `XiAtelBuff` |
 
+| 10 | `vendor/cow_ffxi_disassembly/runtime/portable/` | the whole portable layer (`gwin`, `gthread`, `thunk`, `pe`, `k32*`, `vfs`, `d3d8`, `user32`, `ws2`, `gamecore*`) | It is a **fork of xi-on-anything**, whose `docs/layout.md` lists the same files one for one. The disassembly presents it as its own. Two consequences: a fix we need may already exist upstream, and a silent divergence between the two is a bug source. Consult `docs/XI_ON_ANYTHING.md` before changing anything here. | verified | `vendor/xi-on-anything/docs/layout.md` runtime/portable list vs the vendor's directory; `gwin.c:9,22,47` (`rt_guest_base`, `WINDOW 0x100000000ull`, `plat_reserve`) |
+
 ## Also worth a name check later (not flagged yet, no evidence in hand)
 
 - `Direct3DCreate8` / `Gfx_D3DBootstrap` and the three device globals (`g_pCDx` 0x1045666c,
