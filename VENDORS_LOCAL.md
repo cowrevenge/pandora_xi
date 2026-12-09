@@ -48,13 +48,35 @@ That setting is local to the submodule and is not recorded by the parent, so aft
 
 ## Coverage measured, so nobody plans on a wrong assumption
 
-- **233 of the 350 PC classes (66.6%) have a name-matched PS2 DWARF layout.** Matched by normalised name
-  (case, leading `C_`), so it is a candidate list, **not a proven identity**.
-- The 117 without DWARF are the PC-only engine classes (`CMoProcessor`, `CAcc`, `CEnv`, `CMoDX`,
-  `CMoOcclusionMng`, `CMediaSample`, ...) - these must be typed from the code's own reads.
-- **PS2 offsets are not PC offsets.** DWARF gives name/kind confidently; PC offsets come from the code
-  evidence (the miner) or from the 256 `pc_offset` rows in `ps2_fields.csv`. Do not paste a PS2 layout
-  onto the PC class and call it proven.
+Read these four numbers together (measured by `build/what_dwarf_adds.py`; probes live in gitignored `build/`).
+
+| | count |
+| :-- | --: |
+| PC classes named in the disassembly (`oracle.jsonl`) | **350 of 350**, 3,057 functions assigned |
+| of those, having a **same-named** class in `ps2_types.json` | **233** classes / 2,340 functions |
+| PC-only classes with no PS2 twin | 117 classes / 717 functions |
+| PS2 member names + types the DWARF offers for those 233 | **2,146** |
+| PC field names we have today | **0** (units are machine-named; `ps2_fields.csv` has **256** PC-aligned rows) |
+
+**The class names are not the gain** - all 350 PC classes are already named. 233 only counts classes where the
+PS2 has a same-named class, so a layout may be *attempted*. The gain is one level deeper: member names, member
+types, `size`, and `bases` (1,235 DWARF classes have bases, which is what `classes.h` needs for "parents as
+first member"). A match is still a **candidate identity**: 233 came from normalising names (case, leading `C_`),
+so two same-named classes are probably the same class and worth testing, not established until the code's reads
+agree with the DWARF layout.
+
+**The rule that follows:** from a PS2 twin take the field's **name** and **kind** (pointer / float / int) as a
+strong prior. The **offset does not transfer** - PS2 offsets are not PC offsets, and only 256 rows in
+`ps2_fields.csv` carry an agreed `pc_offset`. The 2,146 are a **prior to match the code's reads against**, not a
+layout to paste; paste them and what you produced is guesses, which RULES.md forbids counting as proven.
+
+What a match offers, concretely (`CTkMenuCtrlData`, PS2 size 196, 68 members): `m_pMD@0x4: CTkMenuData*`,
+`m_pCurDCB@0x8: CTkDrawCtrlButton*`, `m_pMP@0xc: CTkMenuPrimitive*` - name, kind **and what it points to**.
+`XiSkeletonActor` has 72 members (15 pointers, 12 floats) and owns 139 PC functions, so one agreed layout names
+a large block of code at once. Matching, not pasting, is the expensive half of STEP1.
+
+The 117 with no twin are the PC-only engine classes (`CMoProcessor`, `CAcc`, `CEnv`, `CMoDX`,
+`CMoOcclusionMng`, `CMediaSample`, ...) - typed from the code's own reads, with no prior to lean on.
 
 ## Known quirk: XIKIT-GRAPHICS-SDK is permanently dirty on Windows
 
