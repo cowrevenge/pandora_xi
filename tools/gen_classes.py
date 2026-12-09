@@ -1,0 +1,255 @@
+#!/usr/bin/env python
+"""STEP1 outputs 2 and 3: types/classes.h and types/check32.c (+ types/UNKNOWN.csv).
+
+Input is types/fields.csv, which is the code's own evidence. A class becomes a struct only if
+every mined field on it has a decided kind and the offsets do not collide; everything left out
+is LISTED in types/UNKNOWN.csv with the reason - unknowns are listed, never guessed.
+
+Real pointer types, padding for gaps, parents as first member when the parent is itself typed.
+sizeof is asserted only where we have an external size (a same-named PS2 DWARF class whose size
+covers the layout); otherwise the layout is partial and only offsetof is asserted, because
+asserting a size we invented would be a guess wearing a static_assert.
+"""
+import argparse
+import collections
+import csv
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+FIELDS = os.path.join(ROOT, 'types', 'fields.csv')
+CLASSES_H = os.path.join(ROOT, 'types', 'classes.h')
+CHECK32 = os.path.join(ROOT, 'types', 'check32.c')
+UNKNOWN = os.path.join(ROOT, 'types', 'UNKNOWN.csv')
+PS2_TYPES = os.path.join(ROOT, 'vendor', 'DancingMad', 'tools', 'ps2_dwarf', 'ps2_types.json')
+
+IDENT = re.compile(r'^[A-Za-z_][A-Za-z_0-9]*$')
+KNOWN_KINDS = ('pointer', 'float', 'int')
+
+
+def norm(n):
+    return (n or '').lower().lstrip('c_')
+
+
+def load_fields():
+    by_class = collections.defaultdict(dict)
+    with open(FIELDS, encoding='utf-8', newline='') as fh:
+        for row in csv.DictReader(fh):
+            off = int(row['offset'], 16)
+            rec = by_class[row['class']]
+            if off in rec:
+                rec[off]['kinds'] |= {row['kind']}
+                rec[off]['widths'] |= {int(row['width'])} if row['width'] else set()
+                rec[off]['names'].add(row['name']) if row['name'] else None
+                if row['points_to']:
+                    rec[off]['pts'] = row['points_to']
+                rec[off]['ev'] += int(row['evidence'] or 0)
+            else:
+                rec[off] = {'kinds': {row['kind']},
+                            'widths': {int(row['width'])} if row['width'] else set(),
+                            'names': {row['name']} if row['name'] else set(),
+                            'pts': row['points_to'], 'ev': int(row['evidence'] or 0),
+                            'src': row['name_source'], 'csrc': row['class_source']}
+    return by_class
+
+
+def load_ps2():
+    if not os.path.exists(PS2_TYPES):
+        return {}
+    d = json.load(open(PS2_TYPES, encoding='utf-8'))
+    return {norm(k): (k, v) for k, v in d.items()}
+
+
+def c_size(ctype):
+    """Size the emitted C type occupies in the 32-bit layout. The layout advances by THIS, never
+    by a separately tracked width - when the two disagree the struct silently corrupts itself."""
+    if ctype.endswith('*'):
+        return 4
+    if ctype == 'float':
+        return 4
+    return {'uint8_t': 1, 'uint16_t': 2, 'uint32_t': 4, 'uint64_t': 8}[ctype]
+
+
+def c_type(rec, typed_names):
+    kind = sorted(rec['kinds'])[0] if len(rec['kinds']) == 1 else None
+    if kind is None:
+        return None, 'kind conflict: %s' % '|'.join(sorted(rec['kinds']))
+    widths = rec['widths'] or {4}
+    maxw = max(widths)
+    if kind == 'float':
+        return 'float', ''
+    if kind == 'pointer':
+        if 4 not in widths:
+            # Only ever touched at width != 4. That is not evidence of a pointer, whatever the
+            # miner's address-use heuristic said, so keep the width the code really used and
+            # record the dropped claim instead of shipping a 4-byte field that collides.
+            base = {1: 'uint8_t', 2: 'uint16_t', 8: 'uint64_t'}.get(maxw)
+            if base is None:
+                return None, 'pointer with unusable widths %s' % sorted(widths)
+            return base, 'pointer claim dropped (widths %s)' % sorted(widths)
+        tgt = rec.get('pts') or ''
+        if tgt and tgt in typed_names:
+            return 'struct %s *' % tgt, ''
+        if tgt and IDENT.match(tgt):
+            return 'void *', 'points_to %s not typed yet' % tgt
+        return 'void *', 'pointer with unknown target'
+    if len(widths) != 1:
+        return None, 'width conflict: %s' % sorted(widths)
+    return {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[maxw], ''
+
+
+def field_name(rec, off):
+    names = {n for n in rec['names'] if n and IDENT.match(n)}
+    if len(names) == 1:
+        return names.pop(), rec.get('src') or 'code'
+    return 'field_0x%x' % off, 'code'
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--classes', help='restrict to these class names (comma list)')
+    args = ap.parse_args()
+
+    by_class = load_fields()
+    ps2 = load_ps2()
+    only = set(args.classes.split(',')) if args.classes else None
+
+    # first pass: which classes are fully decided? (needed before parents can be used)
+    decided, rejected = {}, {}
+    for cls, offs in by_class.items():
+        if only and cls not in only:
+            continue
+        bad = []
+        for off in sorted(offs):
+            rec = offs[off]
+            if not (rec['kinds'] & set(KNOWN_KINDS)) or rec['kinds'] - set(KNOWN_KINDS):
+                bad.append('0x%x unknown kind' % off)
+        # width conflicts and overlaps are decided per field in the layout loop below, where the
+        # emitted C type fixes the size - checking them here against raw widths caused false
+        # rejections (a pointer touched at width 1 is not a width conflict, it is not a pointer)
+        if bad:
+            rejected[cls] = sorted(set(bad))[:6]
+        else:
+            decided[cls] = offs
+
+    typed_names = set(decided) | {c for c in decided}
+
+    decls, asserts, unknown_rows = [], [], []
+    for cls in sorted(decided):
+        offs = decided[cls]
+        ps2hit = ps2.get(norm(cls))
+        bases = []
+        size_src = ''
+        declared_size = None
+        if ps2hit:
+            pname, pv = ps2hit
+            sz = pv.get('size')
+            fsizes = {}
+            for off in offs:
+                ct, _nt = c_type(offs[off], typed_names)
+                if ct:
+                    fsizes[off] = c_size(ct)
+            maxoff = max((o + s for o, s in fsizes.items()), default=0)
+            if isinstance(sz, int) and sz >= maxoff:
+                declared_size, size_src = sz, 'ps2 %s' % pname
+            for b in pv.get('bases', []):
+                bn = b.get('name') if isinstance(b, dict) else b
+                if not isinstance(bn, str):
+                    continue
+                if norm(bn) in typed_names and norm(bn) != norm(cls):
+                    bases.append(bn)
+        members = []
+        emitted = {}                     # offset -> member name actually in the struct
+        used = set()
+        # parent as first member, when the parent is typed and we have no field at offset 0
+        parent = bases[0] if bases and 0 not in offs else None
+        cur = 0
+        if parent:
+            members.append(('struct %s' % parent, 'base'))
+            cur = 0                      # a base at offset 0 is the same address; no padding
+        for off in sorted(offs):
+            rec = offs[off]
+            ctype, note = c_type(rec, typed_names)
+            if ctype is None:
+                unknown_rows.append([cls, '0x%x' % off, '', 'rejected', note, rec['ev']])
+                continue
+            w = c_size(ctype)
+            if off < cur:
+                unknown_rows.append([cls, '0x%x' % off, ctype, 'dropped',
+                                     'offset behind a previous member', rec['ev']])
+                continue
+            if off > cur:
+                members.append(('char pad_%x[%d]' % (cur, off - cur), 'padding'))
+            name, nsrc = field_name(rec, off)
+            if name in used:
+                name = 'field_0x%x' % off
+            used.add(name)
+            members.append(('%s %s' % (ctype.rstrip('* ').strip() + (' *' if ctype.endswith('*')
+                                                                     else ''), name),
+                            nsrc))
+            emitted[off] = name
+            if note:
+                unknown_rows.append([cls, '0x%x' % off, ctype, 'named/typed with a gap',
+                                     note, rec['ev']])
+            cur = off + w
+        total = declared_size if declared_size else cur
+        if cur > total:
+            total = cur
+        if total > cur:
+            members.append(('char tail[%d]' % (total - cur), 'tail'))
+        body = '\n'.join('    %s;' % m for m, _s in members) or '    char empty[1];'
+        srcs = sorted({s for _m, s in members if s not in ('padding', 'tail')})
+        decls.append('/* class %s | fields=%d | size=%d | size_source=%s | parent=%s | '
+                     'name_sources=%s | class_source=%s */\nstruct %s {\n%s\n} PANDORA_PACKED;\n'
+                     % (cls, len(offs), total, size_src or 'derived(partial)', parent or '-',
+                        ','.join(srcs) or 'code',
+                        sorted({r['csrc'] for r in offs.values()})[0] if offs else '-',
+                        cls, body))
+        asserts.append('/* %s (%d fields, size %s) */' % (cls, len(offs), total))
+        for off in sorted(emitted):
+            name = emitted[off]
+            asserts.append('_Static_assert(offsetof(struct %s, %s) == 0x%x, "%s.%s");'
+                           % (cls, name, off, cls, name))
+        if declared_size:
+            asserts.append('_Static_assert(sizeof(struct %s) == %d, "size %s");'
+                           % (cls, declared_size, cls))
+    for cls, why in sorted(rejected.items()):
+        for off in sorted(by_class[cls]):
+            unknown_rows.append([cls, '0x%x' % off, '', 'class rejected',
+                                 '; '.join(why)[:110], by_class[cls][off]['ev']])
+
+    hdr = ('/* types/classes.h - generated by tools/gen_classes.py from types/fields.csv.\n'
+           '   Do not hand edit: fix the miner or the evidence and regenerate.\n'
+           '   Structs carry real pointer types. Fields that are not proven are not here - they\n'
+           '   are in types/UNKNOWN.csv. size is asserted only where a PS2 DWARF twin covers it.\n'
+           '   PACKED: these are the ORIGINAL 32-bit layouts. Without it the compiler would slide\n'
+           '   members to its own alignment and the offsetof claims below would describe the host,\n'
+           '   not the game. -m64 must still COMPILE (that is the pointer-width gate); only -m32\n'
+           '   asserts the layout, because 32-bit offsets are the ones the binary has.\n*/\n'
+           '#ifndef PANDORA_TYPES_CLASSES_H\n#define PANDORA_TYPES_CLASSES_H\n\n'
+           '#include <stdint.h>\n#include <stddef.h>\n\n'
+           '#ifndef PANDORA_PACKED\n#define PANDORA_PACKED __attribute__((packed))\n#endif\n\n')
+    open(CLASSES_H, 'w', encoding='utf-8').write(hdr + '\n'.join(decls) +
+                                                 '\n#endif /* PANDORA_TYPES_CLASSES_H */\n')
+    open(CHECK32, 'w', encoding='utf-8').write(
+        '/* types/check32.c - generated. Compile with clang -m32 (and -m64 for the width gate).\n'
+        '   Every offsetof here is a claim about the original binary. */\n'
+        '#include <stdint.h>\n#include <stddef.h>\n#include "classes.h"\n\n'
+        + '\n'.join(asserts) + '\nint main(void){return 0;}\n')
+    with open(UNKNOWN, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['class', 'offset', 'c_type', 'state', 'reason', 'evidence'])
+        w.writerows(unknown_rows)
+
+    print('classes typed   : %d' % len(decls))
+    print('classes rejected: %d' % len(rejected))
+    print('unknown rows    : %d  -> %s' % (len(unknown_rows), os.path.relpath(UNKNOWN, ROOT)))
+    print('wrote %s and %s' % (os.path.relpath(CLASSES_H, ROOT), os.path.relpath(CHECK32, ROOT)))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
