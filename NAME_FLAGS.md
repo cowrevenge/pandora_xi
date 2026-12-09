@@ -19,6 +19,8 @@ Quote the evidence (file:line, or the command that showed it). Never delete a ro
 | 7 | `VENDORS.md` #2 | `tools/ps2_dwarf/ps2_types.json` | Suspected wrong path. **It is correct** - it lives in `WGINC/DancingMad`, not in the disassembly. Logged so nobody re-flags it. | not-a-bug | `gh api repos/WGINC/DancingMad/git/trees/main?recursive=1` shows the path; now at `vendor/DancingMad/tools/ps2_dwarf/ps2_types.json` |
 | 8 | `VENDORS.md` #0 / `PLAN.md` | unit and function counts | Three different totals are quoted for the same tree: VENDORS.md says 21,122 functions as C, PLAN.md says 21,509 units, and `src/lifted` on disk at the pin holds **21,505** `cow_*.c`. Reconcile before any progress number is published. | open | `(Get-ChildItem src/lifted -Filter 'cow_*.c').Count` = 21505 |
 
+| 9 | `names/name_table/names_lookup.csv` (xi-on-anything vendor) | `CalcMove_10XiAtelBuffFv` @ `0x1008cd90` | The leading token is **not** the class - it is the method's short name. The class is in the mangled middle: `10XiAtelBuff` = the `this` type (10 = identifier length), so these fields belong to `XiAtelBuff`. Anything that parses these names by prefix invents classes that do not exist (`CalcMove`). Fixed here by extracting the mangled this-type first; the prefix rule is only a fallback. | verified | `names_lookup.csv` row `0x1008cd90,CalcMove_10XiAtelBuffFv,confirmed,xi-on-anything,cow/names.csv`; before the fix the miner filed 5+ float fields under a class called `CalcMove`, after it they are on `XiAtelBuff` |
+
 ## Also worth a name check later (not flagged yet, no evidence in hand)
 
 - `Direct3DCreate8` / `Gfx_D3DBootstrap` and the three device globals (`g_pCDx` 0x1045666c,

@@ -1,0 +1,486 @@
+#!/usr/bin/env python
+"""Mine field facts for every class in FFXiMain, from the disassembly's own units.
+
+STEP1 output 1 (briefs/STEP1_TYPES.md): types/fields.csv.
+
+Read only. The vendors are never written (RULES.md).
+
+What is PROVEN here and what is a PRIOR:
+  - offset, width, kind            : read off the code (the rd*/wr* call and how the value is used)
+  - evidence, example function     : the functions that decided it
+  - name, name_source, points_to   : taken from an external source ONLY under a stated rule,
+                                     never pasted. See name_from_dwarf / ashita alignment below.
+
+kind rules (brief): pointer = its value is used as an address (read/written through, called,
+used as this); float = rdf32/rdf64; int = everything else, width from the read size;
+unknown = read but never used in a way that decides it.
+"""
+import argparse
+import collections
+import csv
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+VENDOR = os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly')
+LIFTED = os.path.join(VENDOR, 'src', 'lifted')
+ORACLE = os.path.join(VENDOR, 'names', 'original_names', 'oracle.jsonl')
+PS2_FIELDS = os.path.join(VENDOR, 'names', 'original_names', 'ps2_fields.csv')
+NAMES = os.path.join(VENDOR, 'names', 'name_table', 'names_lookup.csv')
+ASHITA = os.path.join(ROOT, 'vendor', 'Ashita-v4beta', 'plugins', 'sdk', 'ffxi')
+OUT = os.path.join(ROOT, 'types', 'fields.csv')
+
+# ops and the width they read/write
+OPS = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'wr8': 1, 'wr16': 2, 'wr32': 4,
+       'rdf32': 4, 'rdf64': 8, 'wr64': 8}
+FLOAT_OPS = {'rdf32', 'rdf64'}
+OP_ALTS = '|'.join(sorted(OPS, key=len, reverse=True))
+
+SELF_ACC = re.compile(r'\b(%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*[,)]' % OP_ALTS)
+ASSIGN_FROM_SELF = re.compile(
+    r'\b(\w+)\s*=\s*(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)\s*;' % OP_ALTS)
+SELF_BIND = re.compile(r'\bself\s*=\s*([^;]+);')
+ENTRY_IN_NAME = re.compile(r'cow_(?:fn_|lift_)?([0-9a-f]{8})\b')
+HEXOFF = re.compile(r'0x([0-9a-fA-F]+)u?')
+
+# A value is "used as an address" when it is the base of another guest access, the callee
+# of a guest call, or the this of a thiscall. Each of these is what the brief's pointer rule
+# names. The tests are inlined in mine_unit (one regex per holder name, three shapes).
+
+
+def offset_of(disp):
+    """` + 0x38u` -> 0x38 ; `` (bare self) -> 0 (the vtable word)."""
+    disp = (disp or '').strip()
+    if not disp:
+        return 0
+    m = HEXOFF.search(disp)
+    if not m:
+        return None
+    val = int(m.group(1), 16)
+    return -val if disp.startswith('-') else val
+
+
+def norm_class(name):
+    return (name or '').lower().lstrip('c_')
+
+
+def load_oracle():
+    """address -> class, from the disassembly's own class table (11,158 records)."""
+    out = {}
+    with open(ORACLE, encoding='utf-8') as fh:
+        for line in fh:
+            line = line.strip()
+            if not line:
+                continue
+            o = json.loads(line)
+            if o.get('class') and o.get('address'):
+                out[int(o['address'], 16)] = o['class']
+    return out
+
+
+def load_fn_names():
+    out = {}
+    with open(NAMES, encoding='utf-8', newline='') as fh:
+        for row in csv.DictReader(fh):
+            try:
+                out[int(row['address'], 16)] = (row['name'], row['confidence'])
+            except (KeyError, ValueError):
+                continue
+    return out
+
+
+def load_dwarf_names():
+    """The ONLY externally-named fields we accept directly: ps2_fields rows that already
+    carry an agreed pc_offset. PS2-only rows are deliberately ignored - see VENDORS_LOCAL.md."""
+    out = {}
+    with open(PS2_FIELDS, encoding='utf-8', newline='') as fh:
+        for row in csv.DictReader(fh):
+            pc = (row.get('pc_offset') or '').strip()
+            if not pc:
+                continue
+            cls = row['class'].strip()
+            try:
+                off = int(pc, 16) if pc.lower().startswith('0x') else int(pc)
+            except ValueError:
+                continue
+            out.setdefault((norm_class(cls), off), []).append(
+                (row['field'].strip(), row.get('name_source', '').strip()))
+    return out
+
+
+# ---------------------------------------------------------------- Ashita (scored, not pasted)
+PS2_TYPES = os.path.join(ROOT, 'vendor', 'DancingMad', 'tools', 'ps2_dwarf', 'ps2_types.json')
+
+
+def ps2_type_index():
+    """{(class_norm, field_name): ctype} from ps2_types.json. Used ONLY to say what an already
+    named pointer points at - the code established pointer-ness, the DWARF supplies the target."""
+    out = {}
+    if not os.path.exists(PS2_TYPES):
+        return out
+    for cls, v in json.load(open(PS2_TYPES, encoding='utf-8')).items():
+        for m in v.get('members', []):
+            if m.get('name') and m.get('type'):
+                out[(norm_class(cls), m['name'])] = m['type']
+    return out
+
+
+TYPESZ = {'bool': 1, 'char': 1, 'int8_t': 1, 'uint8_t': 1, 'byte': 1,
+          'int16_t': 2, 'uint16_t': 2, 'short': 2, 'word': 2, 'WPARAM': 4, 'LPARAM': 4,
+          'int': 4, 'uint32_t': 4, 'int32_t': 4, 'uint': 4, 'dword': 4, 'long': 4,
+          'float': 4, 'DWORD': 4, 'UINT': 4, 'INT': 4, 'BOOL': 4, 'HWND': 4, 'HANDLE': 4,
+          'HMODULE': 4, 'COLORREF': 4, 'LPCSTR': 4, 'LPSTR': 4, 'LPVOID': 4, 'time32_t': 4,
+          'uint64_t': 8, 'int64_t': 8, '__int64': 8, 'ULONGLONG': 8, 'double': 8,
+          'uintptr_t': 4, 'intptr_t': 4, 'size_t': 4, 'UINT_PTR': 4, 'DWORD32': 4}
+
+
+def type_size(ty):
+    """Size of a member type in the 32-bit client. Pointers are 4 here. An unknown type
+    returns None, which aborts that struct - a half-known layout is worse than none."""
+    if ty.endswith('*'):
+        return 4
+    return TYPESZ.get(ty)
+
+
+
+def ashita_structs():
+    """Parse Ashita's _t structs into {name: [(offset, field, ctype)]}.
+    Two passes: basic types first, then members whose type is an already-resolved struct, so
+    entity_t (which embeds position_t / move_t / render_t ...) can lay out too. Any member
+    whose size is still unknown at the end aborts that struct - a half-known layout is worse
+    than none, and a wrong offset would name a field with someone else's name."""
+    structs = {}
+    if not os.path.isdir(ASHITA):
+        return structs, ['no Ashita checkout']
+    notes = []
+    raw = []
+    for fn in sorted(os.listdir(ASHITA)):
+        if not fn.endswith('.h'):
+            continue
+        txt = open(os.path.join(ASHITA, fn), encoding='utf-8', errors='replace').read()
+        txt = re.sub(r'//[^\n]*', '', txt)
+        txt = re.sub(r'/\*.*?\*/', '', txt, flags=re.S)
+        for m in re.finditer(r'\bstruct\s+(\w+)\s*\{', txt):
+            name = m.group(1)
+            i, depth = m.end(), 1
+            while i < len(txt) and depth:
+                if txt[i] == '{':
+                    depth += 1
+                elif txt[i] == '}':
+                    depth -= 1
+                i += 1
+            body = txt[m.end():i - 1]
+            decls = []
+            for dm in re.finditer(r'\b([A-Za-z_]\w*)(\s*\*)?\s+([A-Za-z_]\w*)\s*(?:\[\s*(\d+)\s*\])?\s*;',
+                                  body):
+                ty, star, nm, cnt = dm.group(1), dm.group(2), dm.group(3), dm.group(4)
+                if ty in ('return', 'else', 'if', 'struct', 'typedef', 'enum'):
+                    continue
+                decls.append((ty + ('*' if star else ''), nm, int(cnt) if cnt else None))
+            if decls:
+                raw.append((fn, name, decls))
+    sizes = {}
+    for _pass in range(8):
+        progressed = False
+        for fn, name, decls in raw:
+            if name in sizes:
+                continue
+            members, off, ok = [], 0, True
+            for ty, nm, cnt in decls:
+                sz = type_size(ty)
+                if sz is None:
+                    sz = sizes.get(ty)            # nested struct resolved in an earlier pass
+                if sz is None:
+                    ok = False
+                    break
+                members.append((off, nm, ty if cnt is None else '%s[%d]' % (ty, cnt)))
+                off += sz * (cnt or 1)
+            if ok and members:
+                sizes[name] = off
+                structs[name] = members
+                progressed = True
+        if not progressed:
+            break
+    for fn, name, decls in raw:
+        if name not in sizes:
+            unknown = sorted({t for t, _n, _c in decls if type_size(t) is None and t not in sizes})
+            notes.append('%s.%s: unresolved %s' % (fn, name, ','.join(unknown)[:56]))
+    return structs, notes
+
+
+def ashita_align(structs, mined, min_hits=20, min_jaccard=0.5, min_members=25):
+    """Map an Ashita struct to a PC class ONLY when the offset sets genuinely agree.
+    Score is Jaccard(hits) / union(|struct offsets|, |class offsets|) - one-sided precision
+    let a 14-field struct claim a class with 300 fields, because a small set overlaps a big
+    set by luck. Jaccard rejects that: the class must be about as well-known as the struct.
+    min_members exists for the same reason: position_t / move_t / render_t are 8-9 fields of
+    {float,float,float,pad}, so almost every class in the game matches them at offset 0x0-0x20.
+    Only a distinctive, large layout may auto-name a PC class."""
+    accept, audit = {}, []
+    by_class = {}
+    for (cls, off), rec in mined.items():
+        by_class.setdefault(cls, {})[off] = rec
+    for sname, members in structs.items():
+        if not sname.endswith('_t'):
+            continue
+        soffs = {o for (o, _f, _t) in members}
+        if len(soffs) < min_members:
+            audit.append((sname, '-', len(soffs), 0, 'too small to be distinctive'))
+            continue
+        best = None
+        for cls, offs in by_class.items():
+            hits = sum(1 for o in soffs if o in offs)
+            if hits < min_hits:
+                continue
+            union = len(soffs | set(offs))
+            jac = hits / float(union)
+            if jac < min_jaccard:
+                continue
+            if best is None or jac > best[2]:
+                best = (cls, hits, jac)
+        if not best:
+            audit.append((sname, '-', len(soffs), 0, 'no class above threshold'))
+            continue
+        cls, hits, jac = best
+        audit.append((sname, cls, len(soffs), hits, round(jac, 3)))
+        for (o, f, t) in members:
+            if o in by_class[cls]:
+                accept[(cls, o)] = (f, 'ashita', t)
+    return accept, audit
+
+
+# ---------------------------------------------------------------- mining
+def mine_unit(txt):
+    """Return {offset: {'widths':set,'kinds':set,'ops':set}} for accesses on this unit's `self`."""
+    body = txt.split('/* COW_ADAPTER BEGIN')[0]
+    binds = SELF_BIND.findall(body)
+    if not binds:
+        return None, 0
+    acc = {}
+    for m in SELF_ACC.finditer(body):
+        off = offset_of(m.group(2))
+        if off is None or off < 0 or off > 0x20000:
+            continue
+        op = m.group(1)
+        rec = acc.setdefault(off, {'widths': set(), 'kinds': set(), 'ops': set()})
+        rec['widths'].add(OPS[op])
+        rec['ops'].add(op)
+        rec['kinds'].add('float' if op in FLOAT_OPS else 'int')
+        if off == 0:
+            rec['kinds'].add('pointer')          # the vtable word
+    if not acc:
+        return None, len(set(binds))
+    # which locals hold a value read from self, and are any of them used as an address?
+    holders = {}
+    for m in ASSIGN_FROM_SELF.finditer(body):
+        off = offset_of(m.group(2))
+        holders.setdefault(m.group(1), []).append(off)
+    ptr_offsets = set()
+    if holders:
+        named = [n for n in holders if n not in ('g', 'self')]
+        # for each holder, look for any address-position use of its name
+        for n in named:
+            esc = re.escape(n)
+            used = (re.search(r'\b(?:%s)\(\s*%s\b' % (OP_ALTS, esc), body)
+                    or re.search(r'\bcow_\w*call\w*\(\s*g\s*,\s*%s\b' % esc, body)
+                    or re.search(r'\bcow_bridge_\w+\(\s*g\s*,\s*%s\b' % esc, body))
+            if used:
+                for off in holders[n]:
+                    if off is not None:
+                        ptr_offsets.add(off)
+        # nested: rdXX(... rdYY(self + 0xN) ...) proves the inner offset is a pointer
+        for m in re.finditer(r'\b(?:%s)\(\s*[^;]*?\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+                             % (OP_ALTS, OP_ALTS), body):
+            off = offset_of(m.group(1))
+            if off is not None:
+                ptr_offsets.add(off)
+    for off in ptr_offsets:
+        if off in acc:
+            acc[off]['kinds'].add('pointer')
+    return acc, len(set(binds))
+
+
+def kind_of(kinds):
+    for k in ('pointer', 'float', 'int'):
+        if k in kinds:
+            return k
+    return 'unknown'
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--limit', type=int, default=0, help='scan only N units (smoke test)')
+    ap.add_argument('--out', default=OUT)
+    ap.add_argument('--selftest', action='store_true')
+    args = ap.parse_args()
+
+    oracle = load_oracle()
+    fnames = load_fn_names()
+    dwarf = load_dwarf_names()
+
+    # Class vocabulary for the second class source the brief names: names_lookup.csv itself.
+    # A function called XiSkeletonActor_GetMoveSpeed belongs to XiSkeletonActor, but only when
+    # that prefix is a class we already know about from some real table - never invented here.
+    vocab = {}
+    for c in oracle.values():
+        vocab[norm_class(c)] = c
+    for (c, _o) in dwarf:
+        vocab.setdefault(norm_class(c), c)
+    try:
+        for c in json.load(open(os.path.join(ROOT, 'vendor', 'DancingMad', 'tools',
+                                             'ps2_dwarf', 'ps2_types.json'), encoding='utf-8')):
+            vocab.setdefault(norm_class(c), c)
+    except OSError:
+        pass
+
+    # Itanium-style this-type embedded in the name: `CalcMove_10XiAtelBuffFv` means
+    # CalcMove() with this = XiAtelBuff (10 = identifier length). xi-on-anything names carry
+    # this, and it is stronger evidence than the leading token, which is only the method's
+    # short name. Verified: 0x1008cd90 is CalcMove_10XiAtelBuffFv, so its fields belong to
+    # XiAtelBuff, not to a class called CalcMove.
+    MANGLED_THIS = re.compile(r'_(\d+)([A-Za-z_]\w*)Fv(?:_.*)?$')
+
+    def class_of(addr):
+        """(class, source). oracle.jsonl is the primary; then the this-type mangled into the
+        function's own name; then a leading-token match against known classes only."""
+        c = oracle.get(addr)
+        if c:
+            return c, 'oracle'
+        nm = fnames.get(addr, ('', ''))[0]
+        if nm:
+            m = MANGLED_THIS.search(nm)
+            if m and int(m.group(1)) == len(m.group(2)):
+                cand = m.group(2)
+                hit = vocab.get(norm_class(cand)) or (cand if norm_class(cand) in vocab else None)
+                if hit:
+                    return hit, 'name:mangled_this'
+            toks = nm.split('_')
+            for i in range(min(len(toks), 3), 0, -1):
+                cand = '_'.join(toks[:i])
+                hit = vocab.get(norm_class(cand))
+                if hit and len(cand) > 3:
+                    return hit, 'name:prefix'
+        return None, ''
+
+
+    if args.selftest:
+        p = os.path.join(LIFTED, 'cow_10001c80.c')
+        acc, nb = mine_unit(open(p, encoding='utf-8', errors='replace').read())
+        print('cow_10001c80 self-binds=%d offsets=%s' % (nb, sorted(acc or {})))
+        for o in sorted(acc or {})[:8]:
+            print('   0x%x %s widths=%s' % (o, kind_of(acc[o]['kinds']), sorted(acc[o]['widths'])))
+        return 0
+
+    mined = {}          # (class_norm, offset) -> record
+    stats = collections.Counter()
+    files = [f for f in os.listdir(LIFTED) if f.startswith('cow_') and f.endswith('.c')]
+    if args.limit:
+        files = files[:args.limit]
+    for fn in files:
+        stats['units'] += 1
+        m = re.match(r'cow_([0-9a-f]{8})\.c$', fn)
+        if not m:
+            continue
+        addr = int(m.group(1), 16)
+        cls, csrc = class_of(addr)
+        if not cls:
+            stats['no_class'] += 1
+            continue
+        stats['class_from_' + csrc] += 1
+        txt = open(os.path.join(LIFTED, fn), encoding='utf-8', errors='replace').read()
+        acc, nbinds = mine_unit(txt)
+        if not acc:
+            stats['class_but_no_self_fields'] += 1
+            continue
+        stats['units_mined'] += 1
+        if nbinds > 1:
+            stats['multi_self_units'] += 1
+        name, conf = fnames.get(addr, ('', ''))
+        for off, rec in acc.items():
+            key = (norm_class(cls), off)
+            tgt = mined.setdefault(key, {
+                'class': cls, 'offset': off, 'widths': set(), 'kinds': set(),
+                'fns': set(), 'multi_self': 0, 'csrc': set()})
+            tgt['widths'] |= rec['widths']
+            tgt['kinds'] |= rec['kinds']
+            tgt['fns'].add(m.group(1))
+            tgt['csrc'].add(csrc)
+            if nbinds > 1:
+                tgt['multi_self'] += 1
+
+    ps2ty = ps2_type_index()
+    structs, anotes = ashita_structs()
+    aaccept, aaudit = ashita_align(structs, mined)
+
+    os.makedirs(os.path.dirname(args.out), exist_ok=True)
+    rows = 0
+    with open(args.out, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['class', 'offset', 'width', 'kind', 'points_to', 'name',
+                    'name_source', 'ashita_candidate', 'evidence', 'example_fn',
+                    'class_source', 'kinds_seen', 'multi_self'])
+        for key in sorted(mined, key=lambda k: (k[0], k[1])):
+            r = mined[key]
+            kind = kind_of(r['kinds'])
+            name, src, pts = '', '', ''
+            # Only the DWARF rows that already carry an AGREED pc_offset may name a field here.
+            # Ashita is not identity-proven, so it is reported as a candidate for review, and a
+            # coincidental large-struct match (see the audit) cannot rename anything.
+            if key in dwarf:
+                cands = dwarf[key]
+                names = {c[0] for c in cands if c[0] and not c[0].startswith('field_')}
+                if len(names) == 1:
+                    name = names.pop()
+                    src = 'dwarf'
+            acand = ''
+            if key in aaccept:
+                acand = aaccept[key][0]
+                if not name and aaccept[key][2].endswith('*'):
+                    pts = aaccept[key][2][:-1].strip()
+            # points_to from the DWARF type of the field we just named (never from the code:
+            # the code only told us it IS a pointer, not what it points at)
+            if name and not pts and src == 'dwarf':
+                ty = ps2ty.get((key[0], name))
+                if ty and ty.endswith('*'):
+                    pts = ty[:-1].replace('const', '').strip()
+            width = max(r['widths']) if r['widths'] else ''
+            w.writerow([r['class'], '0x%x' % r['offset'], width, kind, pts, name, src, acand,
+                        len(r['fns']), sorted(r['fns'])[0], '|'.join(sorted(r['csrc'])),
+                        '|'.join(sorted(r['kinds'])), r['multi_self']])
+            rows += 1
+
+    classes = len({k[0] for k in mined})
+    kinds = collections.Counter(kind_of(r['kinds']) for r in mined.values())
+    named = sum(1 for k in mined if k in dwarf)
+    with_pts = sum(1 for k, r in mined.items()
+                   if kind_of(r['kinds']) == 'pointer' and (
+                       (k in dwarf and (ps2ty.get((k[0], dwarf[k][0][0]) or '') or '').endswith('*'))
+                       or (k in aaccept and aaccept[k][2].endswith('*'))))
+    print('units scanned      : %d   (mined %d, no class %d, no self-fields %d, multi-self %d)' % (
+        stats['units'], stats['units_mined'], stats['no_class'],
+        stats['class_but_no_self_fields'], stats['multi_self_units']))
+    print('class source       : oracle=%d  name(mangled this)=%d  name(prefix)=%d' % (
+        stats['class_from_oracle'], stats['class_from_name:mangled_this'],
+        stats['class_from_name:prefix']))
+    print('classes            : %d' % classes)
+    print('field rows         : %d' % rows)
+    print('kinds              : %s' % dict(kinds))
+    print('named from DWARF   : %d (%.1f%%)' % (named, 100.0 * named / max(1, rows)))
+    print('ashita candidates  : %d (NOT used as names)' % len(aaccept))
+    print('pointers with a target : %d of %d pointer rows' % (
+        with_pts, kinds.get('pointer', 0)))
+    print('ashita alignment audit (struct, class, |struct|, hits, jaccard):')
+    for a in aaudit:
+        print('   %s' % (a,))
+    print('ashita skipped: %d structs, e.g.' % len(anotes))
+    for n in anotes[:8]:
+        print('   %s' % n)
+    print('wrote %s' % args.out)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
