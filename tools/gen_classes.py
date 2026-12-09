@@ -245,9 +245,14 @@ def main():
            '   asserts the layout, because 32-bit offsets are the ones the binary has.\n*/\n'
            '#ifndef PANDORA_TYPES_CLASSES_H\n#define PANDORA_TYPES_CLASSES_H\n\n'
            '#include <stdint.h>\n#include <stddef.h>\n\n'
-           '#ifndef PANDORA_PACKED\n#define PANDORA_PACKED __attribute__((packed))\n#endif\n\n')
+           '/* Byte-exact layout on BOTH compilers. __attribute__((packed)) is clang-only and the\n'
+           '   vendor prover builds with MSVC (cl.exe), which rejects it - #pragma pack is accepted by\n'
+           '   both, and these are the original 32-bit layouts, so exact offsets are the whole point. */\n'
+           '#if defined(_MSC_VER)\n#define PANDORA_PACKED\n#pragma pack(push, 1)\n#else\n'
+           '#define PANDORA_PACKED __attribute__((packed))\n#pragma pack(push, 1)\n#endif\n\n')
     open(CLASSES_H, 'w', encoding='utf-8').write(hdr + '\n'.join(decls) +
-                                                 '\n#endif /* PANDORA_TYPES_CLASSES_H */\n')
+                                                 '\n#pragma pack(pop)\n'
+                                                 '#endif /* PANDORA_TYPES_CLASSES_H */\n')
     open(CHECK32, 'w', encoding='utf-8').write(
         '/* types/check32.c - generated. Compile with clang -m32 (and -m64 for the width gate).\n'
         '   Every offsetof here is a claim about the original binary. */\n'

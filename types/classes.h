@@ -13,8 +13,15 @@
 #include <stdint.h>
 #include <stddef.h>
 
-#ifndef PANDORA_PACKED
+/* Byte-exact layout on BOTH compilers. __attribute__((packed)) is clang-only and the
+   vendor prover builds with MSVC (cl.exe), which rejects it - #pragma pack is accepted by
+   both, and these are the original 32-bit layouts, so exact offsets are the whole point. */
+#if defined(_MSC_VER)
+#define PANDORA_PACKED
+#pragma pack(push, 1)
+#else
 #define PANDORA_PACKED __attribute__((packed))
+#pragma pack(push, 1)
 #endif
 
 /* class ActorColorDriveTask | fields=15 | size=135 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
@@ -6921,4 +6928,5 @@ struct ykwndsearchmenulv {
     uint32_t field_0x50;
 } PANDORA_PACKED;
 
+#pragma pack(pop)
 #endif /* PANDORA_TYPES_CLASSES_H */

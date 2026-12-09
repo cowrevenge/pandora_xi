@@ -128,17 +128,21 @@ def transpile(entry, txt, layout, names, cls):
     # `self`; when it does not, only an unambiguous ecx binding may be taken as this - taking the
     # first g-> line instead silently mis-typed a unit (in_eax became struct CXiTimer * and the
     # field reads were left as raw rd32(self + 8u)).
+    # A this pointer arrives in ecx (thiscall) or is named `self` by rise. Reading eax is NOT
+    # evidence of a this - promoting one produced `f(struct FsPhraseConstructor *in_eax, ...)`
+    # for a function that has no object at all. No qualifying binding means it is a plain
+    # function of the class (a static/free helper), which is still legal native C.
     named_self = [c for c in cand if c[0] == 'self']
     if named_self:
         self_var, self_reg = named_self[0]
     else:
         ecx_only = [c for c in cand if c[1] == 'ecx']
-        if len(ecx_only) == 1 and len(cand) <= 3:
+        if len(ecx_only) == 1 and not re.search(r'\bself\b', body):
             self_var, self_reg = ecx_only[0]
-        elif len(cand) == 1:
-            self_var, self_reg = cand[0]
-        else:
+        elif re.search(r'\bself\b', body):
             return None, None, None, 'ambiguous this pointer (%s)' % ','.join(n for n, _r in cand)
+        else:
+            self_var, self_reg = None, None      # no object: a free function of this class
     for name, reg in cand:
         if name == self_var:
             continue
@@ -181,7 +185,7 @@ def transpile(entry, txt, layout, names, cls):
         return None, None, None, 'class %s not typed' % cls
     cls_name = hit[0]
 
-    types = {self_var: 'struct %s *' % cls_name}
+    types = {self_var: 'struct %s *' % cls_name} if self_var else {}
     for v, _off in stack_args_vars:
         types[v] = 'uint32_t'
     for v, _r in in_regs.items():
@@ -278,6 +282,18 @@ def transpile(entry, txt, layout, names, cls):
 
     out = READS.sub(rd_sub, out)
 
+    # A field we typed as a pointer, used here as a VALUE (arithmetic, comparison, argument).
+    # The type claim comes from other units that dereference it; this unit needs an explicit
+    # crossing, so cast through uintptr_t and record it - that is what types/HAZARDS.csv is for.
+    for text, ct in sorted(member_types.items()):
+        if not ct.endswith('*'):
+            continue
+        pat = re.compile(r'(?<![\w>.])' + re.escape(text) + r'(?!\s*(?:=|\[-|\+\s*0x|-\s*0x))')
+        new, n = pat.subn('(uint32_t)(uintptr_t)%s' % text, out)
+        if n:
+            out = new
+            hazards.append('pointer field %s used as a value (%d site(s))' % (text, n))
+
     # a local that holds a pointer must not stay uint32_t on a 64-bit build: make it uintptr_t
     # (still a truncation we logged as a hazard, but one the compiler can check)
     def fix_decl(m):
@@ -300,9 +316,10 @@ def transpile(entry, txt, layout, names, cls):
     # --- signatures
     args = []
     marsh = []
-    args.append('struct %s *%s' % (cls_name, self_var))
-    marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
-                 % (cls_name, self_var, cls_name, self_reg))
+    if self_var:
+        args.append('struct %s *%s' % (cls_name, self_var))
+        marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
+                     % (cls_name, self_var, cls_name, self_reg))
     for v, off in stack_args_vars:
         args.append('uint32_t %s' % v)
         marsh.append('    const uint32_t %s = rd32(g->esp + 0x%xu);' % (v, off))
@@ -338,15 +355,17 @@ def transpile(entry, txt, layout, names, cls):
     tail = ''
     for r in outs:
         tail += '    g->%s = out_%s_v;\n' % (r, r)
-    _argv = ', '.join([self_var] + [v for v, _o in stack_args_vars]
+    _argv = ', '.join(([self_var] if self_var else []) + [v for v, _o in stack_args_vars]
                       + [v for v, _r in sorted(in_regs.items())]
                       + ['&out_%s_v' % r for r in outs])
     if rtype == 'void':
         call = '    %s(%s);\n    uint32_t r = 0u;\n' % (fname, _argv)
     else:
         call = '    uint32_t r = %s(%s);\n' % (fname, _argv)
+    # include the .c, not just the .h: the prover's build compiles ONE TU per entry
+    # (cow_<e>.c), so a sibling .c would never be linked (LNK2019 on our own function).
     shim = ('/* generated shim: Guest marshalling + the vendor adapter, around our native body */\n'
-            '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "%s.h"\n\n'
+            '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "%s.c"\n\n'
             'uint32_t cow_fn_%s(Guest* g)\n{\n%s%s%s    return r;\n}\n\n%s\n'
             % (stem, entry, '\n'.join(marsh), call, tail, adapter))
     return native, header, shim, ''

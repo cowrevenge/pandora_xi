@@ -1,0 +1,55 @@
+# The native judge, and the one thing standing between us and `judged`
+
+## What works now (measured 2026-12-09)
+
+`tools/judge_native.py` assembles a scratch tree - our shim `cow_<e>.c` (Guest marshalling + the
+vendor's **own** adapter block) plus our native unit, `classes.h`, `xi_native.h`, their `layout/` and
+the generated `lifted_bridges.*` - and points the vendor's prover at it:
+
+```
+COW_LIFT_SRC=<scratch> COW_LIFT_TAG=pnx COW_LIFT_BUILD=build/lift_pnx \
+python tools/cow/ghidra/lift_proof.py --entries <e> --out build/judge/proof.json --rerun
+```
+
+Side A is the instrumented original, so a PASS here is the same claim the disassembly makes about its
+lifts - not a weaker one. Their ledger is never written from here (`--out` is our file). Verdicts land
+in `build/judge/verdicts.json`, which is what the board reads for its third number.
+
+Running: **2 native units, both `fail / why=fault / clean=0`** (`100a4b50`, `10160710`).
+
+## Why they fault - it is not our C
+
+The prover builds the harness for the **64-bit target**: `msvc_env("x64")`, `/DRT_GUEST_WINDOW`,
+`/MACHINE:X64` (`lift_proof.py:446, 463, 495, 511, 625, 692`). Their own `runtime/guest.h` says what
+that means:
+
+> Guest memory is a 4 GB window at GUEST_BASE. **On the R2 target (32-bit Windows) GUEST_BASE is 0:
+> guest addresses are host addresses**, and the game's own pointers work unchanged. … 64-bit hosts
+> (R3): guest memory is a reserved 4 GB window somewhere in the host address space;
+> `runtime/portable/gwin.c` sets its base.
+
+So on the x64 target a guest address needs `+ rt_guest_base` before it may be dereferenced - which is
+what `COW_IMG`/`RD` do. A **native** unit by definition has no `COW_IMG`: `self->field_0xb2` is a raw
+dereference of `0x1047…`, and it faults on the first instruction. `clean=0`, `blocks=0/N` is exactly
+that: side B never got anywhere.
+
+This is PLAN.md's own open item, now with evidence instead of a hunch:
+
+> Open item: the judge links side B into the guest. Native units need a harness where a guest address
+> is a real pointer, which means a **32-bit build of the harness**. Design that before mass output.
+
+## The fix, in the right order
+
+The vendor is read only, so the arch choice has to come from our side:
+
+1. Build the harness ourselves as **x86** (`cl /MACHINE:X86`, `msvc_env("x86")`, **no**
+   `/DRT_GUEST_WINDOW`) from our tool, compiling their `cowdiff.c` + `runtime/` + `layout/` the way
+   `lift_proof` does, and linking our shim. Then `GUEST_BASE == 0`, `RD == 0`, and a guest address *is*
+   a host pointer - which is the only world in which native typed C can mean anything.
+2. Keep the x64 build for what it is good at: `tools/build.py`'s compile gate, where pointer-width
+   warnings are errors. Those are two different questions and get two different builds.
+3. Before trusting any PASS, run the **control**: side B = side B. If the harness disagrees with
+   itself, the harness is wrong (their `--self` is the same idea). A trace-run PASS is not a PASS.
+
+Until (1) lands, `judged` stays 0 and the board says so. `compiled` is real: 2 of 2 native units
+compile clean at x64 **and** x86 with the pointer-width family as errors.
