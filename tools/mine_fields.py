@@ -265,14 +265,29 @@ def mine_unit(txt):
         if off is None or off < 0 or off > 0x20000:
             continue
         op = m.group(1)
-        rec = acc.setdefault(off, {'widths': set(), 'kinds': set(), 'ops': set()})
+        rec = acc.setdefault(off, {'widths': set(), 'addr': False, 'float': False,
+                                   'arith': False, 'ops': set()})
         rec['widths'].add(OPS[op])
         rec['ops'].add(op)
-        rec['kinds'].add('float' if op in FLOAT_OPS else 'int')
-        if off == 0:
-            rec['kinds'].add('pointer')          # the vtable word
+        # rd32 is a LOAD WIDTH, not a kind. The kind comes from how the value is USED.
+        if op in FLOAT_OPS:
+            rec['float'] = True
     if not acc:
         return None, len(set(binds))
+
+    def note(off, key):
+        if off in acc:
+            acc[off][key] = True
+
+    # arithmetic / comparison use of the VALUE at that offset: `rd32(self + K) ^ x`, `x & rd32(...)`,
+    # `if (rd32(self + K) == 0)`. A field used this way is not a pointer, whatever else it is used for.
+    for m in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+                         r'\s*(?:[\^\&\|\+\-\*/]|==|!=|<=|>=|<|>)' % OP_ALTS, body):
+        note(offset_of(m.group(1)), 'arith')
+    for m in re.finditer(r'(?:[\^\&\|\+\-\*/]|==|!=|<=|>=|<|>)\s*(?:\(+\s*(?:uint8_t|uint16_t|uint32_t|int)\s*\)+\s*)?'
+                         r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)' % OP_ALTS, body):
+        note(offset_of(m.group(1)), 'arith')
+    # address use
     # which locals hold a value read from self, and are any of them used as an address?
     holders = {}
     for m in ASSIGN_FROM_SELF.finditer(body):
@@ -298,16 +313,44 @@ def mine_unit(txt):
             if off is not None:
                 ptr_offsets.add(off)
     for off in ptr_offsets:
-        if off in acc:
-            acc[off]['kinds'].add('pointer')
+        note(off, 'addr')
+    # the vtable word: offset 0 of an object with a virtual method table. Stated as a rule, and
+    # recorded as one, rather than smuggled in as if it were observed.
+    if 0 in acc and any(a['addr'] for a in acc.values()):
+        acc[0]['vtable'] = True
     return acc, len(set(binds))
 
 
-def kind_of(kinds):
-    for k in ('pointer', 'float', 'int'):
-        if k in kinds:
-            return k
+def kind_of(rec):
+    """The decision, from USE not from opcode. A field used both as an address and in arithmetic
+    is a CONFLICT: it is listed, not resolved by precedence (that is how field_0x840 shipped as
+    void* and then got XORed)."""
+    if rec.get('float'):
+        return 'float'
+    addr = rec.get('addr') or rec.get('vtable')
+    arith = rec.get('arith')
+    if addr and arith:
+        return 'conflict'
+    if addr:
+        return 'pointer'
+    if rec.get('ops'):
+        return 'int'
     return 'unknown'
+
+
+def kinds_seen(rec):
+    seen = []
+    if rec.get('float'):
+        seen.append('float')
+    if rec.get('addr'):
+        seen.append('addr')
+    if rec.get('vtable'):
+        seen.append('vtable0')
+    if rec.get('arith'):
+        seen.append('arith')
+    if rec.get('ops'):
+        seen.append('load:' + '|'.join(sorted(rec['ops'])))
+    return '|'.join(seen)
 
 
 def main():
@@ -371,7 +414,8 @@ def main():
         acc, nb = mine_unit(open(p, encoding='utf-8', errors='replace').read())
         print('cow_10001c80 self-binds=%d offsets=%s' % (nb, sorted(acc or {})))
         for o in sorted(acc or {})[:8]:
-            print('   0x%x %s widths=%s' % (o, kind_of(acc[o]['kinds']), sorted(acc[o]['widths'])))
+            print('   0x%x %s widths=%s seen=%s' % (o, kind_of(acc[o]), sorted(acc[o]['widths']),
+                                                    kinds_seen(acc[o])))
         return 0
 
     mined = {}          # (class_norm, offset) -> record
@@ -402,10 +446,14 @@ def main():
         for off, rec in acc.items():
             key = (norm_class(cls), off)
             tgt = mined.setdefault(key, {
-                'class': cls, 'offset': off, 'widths': set(), 'kinds': set(),
+                'class': cls, 'offset': off, 'widths': set(), 'ops': set(),
+                'addr': False, 'float': False, 'arith': False, 'vtable': False,
                 'fns': set(), 'multi_self': 0, 'csrc': set()})
             tgt['widths'] |= rec['widths']
-            tgt['kinds'] |= rec['kinds']
+            tgt['ops'] |= rec['ops']
+            for k in ('addr', 'float', 'arith', 'vtable'):
+                if rec.get(k):
+                    tgt[k] = True
             tgt['fns'].add(m.group(1))
             tgt['csrc'].add(csrc)
             if nbinds > 1:
@@ -424,7 +472,7 @@ def main():
                     'class_source', 'kinds_seen', 'multi_self'])
         for key in sorted(mined, key=lambda k: (k[0], k[1])):
             r = mined[key]
-            kind = kind_of(r['kinds'])
+            kind = kind_of(r)
             name, src, pts = '', '', ''
             # Only the DWARF rows that already carry an AGREED pc_offset may name a field here.
             # Ashita is not identity-proven, so it is reported as a candidate for review, and a
@@ -449,14 +497,14 @@ def main():
             width = max(r['widths']) if r['widths'] else ''
             w.writerow([r['class'], '0x%x' % r['offset'], width, kind, pts, name, src, acand,
                         len(r['fns']), sorted(r['fns'])[0], '|'.join(sorted(r['csrc'])),
-                        '|'.join(sorted(r['kinds'])), r['multi_self']])
+                        kinds_seen(r), r['multi_self']])
             rows += 1
 
     classes = len({k[0] for k in mined})
-    kinds = collections.Counter(kind_of(r['kinds']) for r in mined.values())
+    kinds = collections.Counter(kind_of(r) for r in mined.values())
     named = sum(1 for k in mined if k in dwarf)
     with_pts = sum(1 for k, r in mined.items()
-                   if kind_of(r['kinds']) == 'pointer' and (
+                   if kind_of(r) == 'pointer' and (
                        (k in dwarf and (ps2ty.get((k[0], dwarf[k][0][0]) or '') or '').endswith('*'))
                        or (k in aaccept and aaccept[k][2].endswith('*'))))
     print('units scanned      : %d   (mined %d, no class %d, no self-fields %d, multi-self %d)' % (

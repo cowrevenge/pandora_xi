@@ -77,6 +77,9 @@ def c_type(rec, typed_names):
     kind = sorted(rec['kinds'])[0] if len(rec['kinds']) == 1 else None
     if kind is None:
         return None, 'kind conflict: %s' % '|'.join(sorted(rec['kinds']))
+    if kind not in KNOWN_KINDS:
+        # unknown, or a field the code uses BOTH as an address and in arithmetic. Listed, not guessed.
+        return None, 'kind %s (used as address and as a value)' % kind
     widths = rec['widths'] or {4}
     maxw = max(widths)
     if kind == 'float':
@@ -122,18 +125,13 @@ def main():
     for cls, offs in by_class.items():
         if only and cls not in only:
             continue
-        bad = []
-        for off in sorted(offs):
-            rec = offs[off]
-            if not (rec['kinds'] & set(KNOWN_KINDS)) or rec['kinds'] - set(KNOWN_KINDS):
-                bad.append('0x%x unknown kind' % off)
-        # width conflicts and overlaps are decided per field in the layout loop below, where the
-        # emitted C type fixes the size - checking them here against raw widths caused false
-        # rejections (a pointer touched at width 1 is not a width conflict, it is not a pointer)
-        if bad:
-            rejected[cls] = sorted(set(bad))[:6]
-        else:
-            decided[cls] = offs
+        if not offs:
+            rejected[cls] = ['no fields']
+            continue
+        # A field whose kind is unknown or conflicting is OMITTED (and lands in UNKNOWN.csv via
+        # c_type), it does not condemn the class. Rejecting the whole class for one undecided
+        # offset threw away 301 usable layouts.
+        decided[cls] = offs
 
     typed_names = set(decided) | {c for c in decided}
 
