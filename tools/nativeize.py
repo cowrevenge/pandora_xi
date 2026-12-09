@@ -1,0 +1,437 @@
+#!/usr/bin/env python
+"""Rewrite guest-shaped units into native typed C. STEP2's mechanical half.
+
+Input : a vendor unit (read only) + types/layout_index.json (what is typed).
+Output: src/native/<class>/<entry>.{h,c}   the native unit. No Guest*, no rd32/wr32, no sp0.
+        build/judge_src/cow_<entry>.c       the shim the judge links: it does the Guest marshalling
+                                            and keeps the vendor's OWN adapter block, so the thing
+                                            being compared is our body, and the calling convention
+                                            stays the one the vendor was already proved on.
+
+Fail-closed: if a field is not typed, or a second object's class is not typed, or the unit touches
+anything outside the shapes below, the unit is REFUSED and listed with the reason in
+build/native_refusals.csv. A half-transpiled unit that still compiles is worse than no unit - it is
+a guess that looks like code.
+"""
+import argparse
+import collections
+import csv
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+VENDOR = os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly')
+LIFTED = os.path.join(VENDOR, 'src', 'lifted')
+NATIVE = os.path.join(ROOT, 'src', 'native')
+JUDGE_SRC = os.path.join(ROOT, 'build', 'judge_src')
+LAYOUT = os.path.join(ROOT, 'types', 'layout_index.json')
+REFUSALS = os.path.join(ROOT, 'build', 'native_refusals.csv')
+HAZARDS = os.path.join(ROOT, 'types', 'HAZARDS.csv')
+UNIT_HAZARDS = []                        # (entry, class, hazard) collected during transpile
+
+DECL = re.compile(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*(?:=\s*([^;]+))?;\s*$', re.M)
+BIND_SELF = re.compile(r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*;\s*$')
+BIND_IN = re.compile(r'^\s*const\s+uint32_t\s+(in_(\w+))\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*;\s*$')
+STACK_ARG = re.compile(r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*rd32\(\s*(?:g->esp|sp0)\s*\+\s*0x([0-9a-f]+)u?\s*\)\s*;\s*$')
+RET_WRITE = re.compile(r'^\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);\s*$')
+READS = re.compile(r'\b(rdf32|rdf64|rd8|rd16|rd32)\(\s*([^,()]*)\)')
+WRITES = re.compile(r'\b(wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
+OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
+       'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8}
+# x87 / float-stack helpers: a native unit may not use these until docs/FLOAT_RULE.md's model lands
+X87_USE = re.compile(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\(')
+# rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
+OFF = r'(?:0x([0-9a-fA-F]+)|(\d+))u?'
+
+
+def norm(n):
+    return (n or '').lower().lstrip('c_')
+
+
+def load_layout():
+    idx = json.load(open(LAYOUT, encoding='utf-8'))
+    return {norm(k): (k, v) for k, v in idx.items()}
+
+
+def split_body(txt):
+    # rise emits `uint32_t cow_fn_<e>(Guest* g)`; the Ghidra lifts emit
+    # `void cow_lift_<e>(Guest* g, CowU32 param_1, ...)`. Both are in scope.
+    m = re.search(r'(?:uint32_t|void|int|CowU32)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g[^)]*\)\s*\{',
+                  txt)
+    if not m:
+        return None, None
+    i = m.end() - 1
+    depth, j = 0, i
+    while j < len(txt):
+        if txt[j] == '{':
+            depth += 1
+        elif txt[j] == '}':
+            depth -= 1
+            if depth == 0:
+                break
+        j += 1
+    body = txt[i + 1:j]
+    adapter = ''
+    # the marker is `/* COW_ADAPTER BEGIN */` on rise units and
+    # `/* COW_ADAPTER BEGIN - machine-lifted; ... */` on the Ghidra lifts; match both.
+    am = re.search(r'/\* COW_ADAPTER BEGIN.*?COW_ADAPTER END \*/', txt, re.S)
+    if am:
+        adapter = am.group(0)
+    return body, adapter
+
+
+def member(layout, cls_key, off):
+    hit = layout.get(cls_key)
+    if not hit:
+        return None, 'class %s not typed' % cls_key
+    cname, fields = hit
+    f = fields.get('0x%x' % off)
+    if not f:
+        return None, 'offset 0x%x not typed on %s' % (off, cname)
+    return (cname, f), ''
+
+
+def transpile(entry, txt, layout, names, cls):
+    """-> (native_src, header_src, shim_src, why) ; why non-empty means refused."""
+    body, adapter = split_body(txt)
+    if body is None:
+        return None, None, None, 'no cow_fn_<e>(Guest*) body'
+    if not adapter:
+        return None, None, None, 'no adapter block'
+    contract = re.search(r'COW_CONTRACT\s+ret=(\w+)\s+stack_args=(\d+)', txt)
+    if not contract:
+        return None, None, None, 'no COW_CONTRACT'
+    ret_kind, stack_args = contract.group(1), int(contract.group(2))
+    if re.search(r'COW_BLOCK_ENTRY', txt.split('/* COW_ADAPTER BEGIN')[0]):
+        return None, None, None, 'mid-function block entries'
+
+    # --- what the unit binds from the machine
+    self_var, in_regs, stack_args_vars, reg_writes, out_regs = None, {}, [], {}, set()
+    self_reg = 'ecx'
+    rest_lines = []
+    cand = []                                  # every `const uint32_t X = g->reg;`
+    for line in body.splitlines():
+        ma = STACK_ARG.match(line)
+        if ma:
+            stack_args_vars.append((ma.group(1), int(ma.group(2), 16)))
+            continue
+        mg = re.match(r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*;\s*$',
+                      line)
+        if mg:
+            cand.append((mg.group(1), mg.group(2)))
+            continue
+        rest_lines.append(line)
+    # Which binding is the this pointer is a DECISION, not a positional accident. rise names it
+    # `self`; when it does not, only an unambiguous ecx binding may be taken as this - taking the
+    # first g-> line instead silently mis-typed a unit (in_eax became struct CXiTimer * and the
+    # field reads were left as raw rd32(self + 8u)).
+    named_self = [c for c in cand if c[0] == 'self']
+    if named_self:
+        self_var, self_reg = named_self[0]
+    else:
+        ecx_only = [c for c in cand if c[1] == 'ecx']
+        if len(ecx_only) == 1 and len(cand) <= 3:
+            self_var, self_reg = ecx_only[0]
+        elif len(cand) == 1:
+            self_var, self_reg = cand[0]
+        else:
+            return None, None, None, 'ambiguous this pointer (%s)' % ','.join(n for n, _r in cand)
+    for name, reg in cand:
+        if name == self_var:
+            continue
+        in_regs[name] = reg
+    if self_var is None:
+        return None, None, None, 'no this pointer bound'
+    rest = '\n'.join(rest_lines)
+    # writes to the machine: g->reg = X becomes a through-parameter the shim copies back
+    def _w(m):
+        r, expr = m.group(1), m.group(2)
+        out_regs.add(r)
+        return '*out_%s = %s;' % (r, expr)
+    rest = re.sub(r'g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);', _w, rest)
+    if re.search(r'g->\w+\s*=[^=]', rest):
+        left = sorted(set(re.findall(r'g->(\w+)\s*=', rest)))
+        if left == ['esp']:
+            return None, None, None, 'rebases g->esp (needs the stack-to-locals pass)'
+        if 'esp' in left:
+            return None, None, None, 'touches the guest stack (esp) plus %s' % ','.join(left)
+        return None, None, None, 'writes machine %s' % ','.join(left)
+    # inline reads of the machine: `if (g->eax == 0)` never got a binding line. Turn each one
+    # into a parameter and let the shim fill it from the Guest, so the native unit still has no g->.
+    regs_read = set(re.findall(r'g->(eax|ecx|edx|ebx|esi|edi|ebp)', rest))
+    for r in sorted(regs_read):
+        pname = 'in_' + r
+        if pname in set(in_regs) | {self_var} | {v for v, _o in stack_args_vars}:
+            pname = 'machine_' + r
+        in_regs[pname] = r
+        rest = re.sub(r'g->%s\b' % r, pname, rest)
+    if re.search(r'\bg->', rest):
+        return None, None, None, 'reads g-> outside the bindings'
+    if re.search(r'\bsp0\b|\bsp1\b', rest):
+        return None, None, None, 'uses the guest frame after the bindings'
+
+    # The class comes from oracle.jsonl (passed in), NOT from the leading token of a name:
+    # names are guesses (NAME_FLAGS row 9 - CalcMove_10XiAtelBuffFv belongs to XiAtelBuff).
+    cls_key = norm(cls)
+    hit = layout.get(cls_key)
+    if not hit:
+        return None, None, None, 'class %s not typed' % cls
+    cls_name = hit[0]
+
+    types = {self_var: 'struct %s *' % cls_name}
+    for v, _off in stack_args_vars:
+        types[v] = 'uint32_t'
+    for v, _r in in_regs.items():
+        types[v] = 'uint32_t'
+
+    def deref(expr, want_write=False):
+        """Rewrite one guest access expression. Returns (text, why)."""
+        expr = expr.strip()
+
+        def disp_off(sign, h, d):
+            if h is None and d is None:
+                return 0
+            v = int(h, 16) if h is not None else int(d)
+            if sign == '-':
+                return -v
+            return v
+
+        m = re.fullmatch(r'(?:&)?self\s*(?:([-+])\s*%s)?' % OFF, expr)
+        if m:
+            off = disp_off(m.group(1), m.group(2), m.group(3))
+            if off < 0:
+                return None, 'negative offset on self'
+            key = norm(cls_name)
+            mm = layout.get(key)[1].get('0x%x' % off)
+            if not mm:
+                return None, 'offset 0x%x not typed on %s' % (off, cls_name)
+            member_types['%s->%s' % (self_var, mm['name'])] = mm['c_type']
+            return '%s->%s' % (self_var, mm['name']), ''
+        m = re.fullmatch(r'(\w+)\s*([-+])\s*%s' % OFF, expr)
+        if m and m.group(1) in types and types[m.group(1)].startswith('struct '):
+            tgt = types[m.group(1)].split()[1][:-1]
+            off = disp_off(m.group(2), m.group(3), m.group(4))
+            fld = layout.get(norm(tgt), (None, {}))[1].get('0x%x' % off)
+            if not fld:
+                return None, 'offset 0x%x not typed on %s (via %s)' % (off, tgt, m.group(1))
+            member_types['%s->%s' % (m.group(1), fld['name'])] = fld['c_type']
+            return '%s->%s' % (m.group(1), fld['name']), ''
+        m = re.fullmatch(r'COW_IMG\(\s*0x([0-9a-f]+)u?\s*\)', expr)
+        if m:
+            t = 'uint32_t' if not want_write else 'uint32_t'
+            return 'XI_GLOBAL(%s, 0x%su)' % (t, m.group(1)), 'image global 0x%s' % m.group(1)
+        if re.fullmatch(r'\w+', expr) and expr in types and types[expr].startswith('struct '):
+            return '%s->field_0x0' % expr, ''
+        return None, 'address expression we cannot type: %s' % expr[:48]
+
+    if X87_USE.search(rest):
+        return None, None, None, 'x87 helper (needs docs/FLOAT_RULE.md model)'
+    hazards = []
+    problems = []
+    member_types = {}                    # 'self->field' -> c_type, so writes cast correctly
+    out = rest
+
+    # writes first: wr*(dst, val) -> dst = val
+    def wr_sub(m):
+        op = m.group(1)
+        dst, val = m.group(2), m.group(3)
+        nd, why = deref(dst, want_write=True)
+        if nd is None:
+            problems.append(why)
+            return m.group(0)
+        if why:
+            hazards.append(why)
+        width = OPW[op]
+        cast = {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[width]
+        dest_t = member_types.get(nd)
+        if dest_t and dest_t.endswith('*'):
+            # storing into a pointer field: go through uintptr_t so the compiler is happy and
+            # record it - an integer becoming an address is the pointer-width hazard itself
+            hazards.append('int-to-pointer store at %s' % nd)
+            return '%s = (%s)(uintptr_t)(%s);\n' % (nd, dest_t, val)
+        if re.match(r'^\w+->\w+$', nd) or nd.startswith(self_var + '->'):
+            src_t = member_types.get(val.strip()) if re.match(r'^\w+->\w+$', val.strip()) else None
+            if src_t and src_t.endswith('*'):
+                hazards.append('pointer-to-int store into %s' % nd)
+                return '%s = (%s)(uintptr_t)(%s);\n' % (nd, cast, val)
+        return '%s = (%s)(%s);\n' % (nd, cast, val)
+
+    out = WRITES.sub(wr_sub, out)
+
+    def rd_sub(m):
+        op = m.group(1)
+        arg = m.group(2)
+        nd, why = deref(arg)
+        if nd is None:
+            problems.append(why)
+            return m.group(0)
+        if why:
+            hazards.append(why)
+        if op == 'rdf32':
+            return '(%s)' % nd
+        if op == 'rdf64':
+            return '(%s)' % nd
+        return nd
+
+    out = READS.sub(rd_sub, out)
+
+    # a local that holds a pointer must not stay uint32_t on a 64-bit build: make it uintptr_t
+    # (still a truncation we logged as a hazard, but one the compiler can check)
+    def fix_decl(m):
+        name, init = m.group(1), m.group(2).strip()
+        mt = member_types.get(init)
+        if mt and mt.endswith('*'):
+            return 'uintptr_t %s = (uintptr_t)%s;' % (name, init)
+        return m.group(0)
+
+    out = re.sub(r'\buint32_t\s+(\w+)\s*=\s*([^;]+);', fix_decl, out)
+
+    if problems:
+        uniq = sorted(set(problems))
+        return None, None, None, '; '.join(uniq)[:150]
+    if re.search(r'\brd\d+\(|\bwr\d+\(|COW_IMG|cow_thiscall|cow_call|cow_bridge', out):
+        return None, None, None, 'guest plumbing left after rewrite'
+    for h in sorted(set(hazards)):
+        UNIT_HAZARDS.append((entry, cls, h))
+
+    # --- signatures
+    args = []
+    marsh = []
+    args.append('struct %s *%s' % (cls_name, self_var))
+    marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
+                 % (cls_name, self_var, cls_name, self_reg))
+    for v, off in stack_args_vars:
+        args.append('uint32_t %s' % v)
+        marsh.append('    const uint32_t %s = rd32(g->esp + 0x%xu);' % (v, off))
+    for v, reg in sorted(in_regs.items()):
+        args.append('uint32_t %s' % v)
+        marsh.append('    const uint32_t %s = g->%s;' % (v, reg))
+    outs = sorted(out_regs)
+    for r in outs:
+        args.append('uint32_t *out_%s' % r)
+        marsh.append('    uint32_t out_%s_v = g->%s;' % (r, r))
+
+    nm = names.get(entry, ('', ''))[0]
+    tail_name = re.sub(r'[^0-9a-zA-Z_]', '', nm)
+    if not tail_name or norm(tail_name.split('_')[0]) != cls_key:
+        tail_name = 'fn_%s' % entry          # the name does not agree with the oracle class
+    fname = '%s_%s' % (cls_name, tail_name)
+    if not fname or fname[0].isdigit():
+        fname = 'fn_' + fname
+    native_body = out.strip()
+    rtype = 'void' if ret_kind == 'void' else 'uint32_t'
+    if rtype == 'void':
+        native_body = re.sub(r'\breturn\s+[^;]+;', 'return;', native_body)
+    decl = '%s %s(%s);' % (rtype, fname, ', '.join(args))
+    stem = '%s_%s' % (fname, entry)      # ONE name, used by the header file, the include lines,
+                                         # and the shim - three sites that must agree
+    header = ('/* generated by tools/nativeize.py from vendor unit cow_%s.c - do not hand edit */\n'
+              '#pragma once\n#include "xi_native.h"\n#include "classes.h"\n%s\n' % (entry, decl))
+    native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
+              '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
+              '#include "%s.h"\n\n%s %s(%s)\n{\n%s\n%s}\n'
+              % (entry, stem, rtype, fname, ', '.join(args), native_body,
+                 '    return 0u;\n' if rtype != 'void' else ''))
+    tail = ''
+    for r in outs:
+        tail += '    g->%s = out_%s_v;\n' % (r, r)
+    _argv = ', '.join([self_var] + [v for v, _o in stack_args_vars]
+                      + [v for v, _r in sorted(in_regs.items())]
+                      + ['&out_%s_v' % r for r in outs])
+    if rtype == 'void':
+        call = '    %s(%s);\n    uint32_t r = 0u;\n' % (fname, _argv)
+    else:
+        call = '    uint32_t r = %s(%s);\n' % (fname, _argv)
+    shim = ('/* generated shim: Guest marshalling + the vendor adapter, around our native body */\n'
+            '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "%s.h"\n\n'
+            'uint32_t cow_fn_%s(Guest* g)\n{\n%s%s%s    return r;\n}\n\n%s\n'
+            % (stem, entry, '\n'.join(marsh), call, tail, adapter))
+    return native, header, shim, ''
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--class', dest='cls', help='only this class')
+    ap.add_argument('--entries', help='comma list of hex entries')
+    ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--all', action='store_true',
+                    help='ignore build/eligible_v1.json and try every unit (transpile refuses what it cannot do)')
+    args = ap.parse_args()
+
+    layout = load_layout()
+    names = {}
+    with open(os.path.join(VENDOR, 'names', 'name_table', 'names_lookup.csv'),
+              encoding='utf-8', newline='') as fh:
+        for row in csv.DictReader(fh):
+            try:
+                names[row['address'].replace('0x', '')] = (row['name'], row['confidence'])
+            except KeyError:
+                pass
+    oracle = {}
+    for line in open(os.path.join(VENDOR, 'names', 'original_names', 'oracle.jsonl'),
+                     encoding='utf-8'):
+        line = line.strip()
+        if line:
+            o = json.loads(line)
+            if o.get('class') and o.get('address'):
+                oracle[o['address'].replace('0x', '')] = o['class']
+
+    wanted = None
+    if args.entries:
+        wanted = set(e.strip().lower() for e in args.entries.split(','))
+    elig = os.path.join(ROOT, 'build', 'eligible_v1.json')
+    if os.path.exists(elig) and wanted is None and not args.all:
+        wanted = set(json.load(open(elig, encoding='utf-8'))['entries'])
+
+    os.makedirs(JUDGE_SRC, exist_ok=True)
+    done, refusals = 0, []
+    for fn in sorted(os.listdir(LIFTED)):
+        m = re.fullmatch(r'cow_([0-9a-f]{8})\.c', fn)
+        if not m:
+            continue
+        e = m.group(1)
+        if wanted is not None and e not in wanted:
+            continue
+        cls = oracle.get(e)
+        if not cls:
+            continue
+        if args.cls and cls != args.cls:
+            continue
+        txt = open(os.path.join(LIFTED, fn), encoding='utf-8', errors='replace').read()
+        native, header, shim, why = transpile(e, txt, layout, names, cls)
+        if why:
+            refusals.append([e, cls, why])
+            continue
+        outdir = os.path.join(NATIVE, cls)
+        os.makedirs(outdir, exist_ok=True)
+        fname = re.search(r'(?:uint32_t|void)\s+(\w+)\(', native).group(1)
+        stem = '%s_%s' % (fname, e)           # must match the #include emitted above
+        open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header)
+        open(os.path.join(outdir, '%s.c' % stem), 'w', encoding='utf-8').write(native)
+        open(os.path.join(JUDGE_SRC, 'cow_%s.c' % e), 'w', encoding='utf-8').write(shim)
+        done += 1
+        if args.limit and done >= args.limit:
+            break
+
+    with open(HAZARDS, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['entry', 'class', 'hazard', 'why_it_matters'])
+        for e, c, h in UNIT_HAZARDS:
+            w.writerow([e, c, h, 'pointer width: 32-bit guest code moved addresses in ints'])
+    with open(REFUSALS, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['entry', 'class', 'why'])
+        w.writerows(refusals)
+    by = collections.Counter(r[2].split(' ')[0] + ' ' + r[2].split(' ')[1] for r in refusals)
+    print('native units written : %d  -> src/native/' % done)
+    print('refused              : %d  -> build/native_refusals.csv' % len(refusals))
+    for k, c in by.most_common(8):
+        print('   %6d  %s' % (c, k))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

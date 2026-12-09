@@ -1,0 +1,3 @@
+entry,class,hazard,why_it_matters
+100d5430,XiSkeletonActor,int-to-pointer store at self->field_0x840,pointer width: 32-bit guest code moved addresses in ints
+101624b0,CTkDrawMessageWindow,int-to-pointer store at self->field_0x34,pointer width: 32-bit guest code moved addresses in ints
