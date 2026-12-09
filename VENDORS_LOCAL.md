@@ -1,5 +1,8 @@
 # Vendors on this machine
 
+When a vendor's **name** does not match how its code is used, log it in `NAME_FLAGS.md` and carry on - do not
+edit the vendor (RULES.md). Standing rule from the user.
+
 Where every input named in VENDORS.md lives, with its pin. Written 2026-12-09 by reading disk and the
 GitHub API; the four that were missing are now submodules of this repo, pinned. Nothing in `vendor/` is
 edited here (RULES.md).
