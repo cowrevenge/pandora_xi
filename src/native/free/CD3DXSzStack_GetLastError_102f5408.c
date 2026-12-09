@@ -7,7 +7,7 @@ uint32_t CD3DXSzStack_GetLastError(unsigned char *self)
 uint32_t t1;
 
     t1 = xi_ld32(self + (12));
-    xi_st32(self + (12), 0u);
+    xi_st32(self + (12), (uint32_t)(0u));
     return t1;
     return 0u;
 }

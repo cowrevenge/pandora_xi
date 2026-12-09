@@ -11,7 +11,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t4;
 
-    xi_st8(self + (72), (uint8_t)arg1);
+    xi_st8(self + (72), (uint8_t)((uint8_t)arg1));
     if ((int16_t)arg2 >= 0)
     {
         esi = arg2;
@@ -32,7 +32,7 @@ uint32_t eax;
         t4 = (uint32_t)((int32_t)cow_qhi(q3) >> 5u);
         eax = 0xffffffe0u - (t4 + (t4 >> 0x1fu));
     }
-    xi_st16(self + (74), (uint16_t)esi);
-    xi_st16(self + (76), (uint16_t)eax);
+    xi_st16(self + (74), (uint16_t)((uint16_t)esi));
+    xi_st16(self + (76), (uint16_t)((uint16_t)eax));
     return;
 }

@@ -5,7 +5,7 @@
 uint32_t free_crtLCMapStringA_seh_filter_1031eefa()
 {
 ;
-    COW_AT(1031eefa)
+
     return 1u;
     return 0u;
 }

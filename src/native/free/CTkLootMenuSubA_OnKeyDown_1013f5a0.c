@@ -12,7 +12,7 @@ uint32_t eax;
         eax = (uint32_t)(int16_t)arg1 - 6u;
         goto L_1013f5ca;
     }
-    xi_st8(self + (24), 3u);
+    xi_st8(self + (24), (uint8_t)(3u));
     return;
 L_1013f5b4: ;
     if ((uint32_t)(int16_t)arg2 == 1u) goto L_1013f5c6;
@@ -21,10 +21,10 @@ L_1013f5b4: ;
         eax = (uint32_t)(int16_t)arg2 - 2u;
         goto L_1013f5ca;
     }
-    xi_st8(self + (24), 2u);
+    xi_st8(self + (24), (uint8_t)(2u));
     return;
 L_1013f5c6: ;
-    xi_st8(self + (24), 1u);
+    xi_st8(self + (24), (uint8_t)(1u));
     eax = (uint32_t)(int16_t)arg2 - 1u;
 L_1013f5ca: ;
     return;

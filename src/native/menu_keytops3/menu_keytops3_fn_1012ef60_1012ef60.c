@@ -26,7 +26,7 @@ void menu_keytops3_fn_1012ef60(uint32_t *param_1)
       case 0x15:
       case 0x16:
       case 0x17:
-        uVar1 = (*(uint16_t *)((char *)(param_1) + 438u));
+    uVar1 = (uint32_t)(uintptr_t)((*(uint16_t *)((char *)(param_1) + 438u)));
         *(uint16_t *)((char *)(param_1) + 438u) = (uint16_t)(0x18);
 ;
         *(uint16_t *)((char *)(param_1) + 436u) = (uint16_t)(uVar1);

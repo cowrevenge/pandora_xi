@@ -5,7 +5,7 @@
 uint32_t free_crtCompareStringA_seh_filter_10326a8d()
 {
 ;
-    COW_AT(10326a8d)
+
     return 1u;
     return 0u;
 }

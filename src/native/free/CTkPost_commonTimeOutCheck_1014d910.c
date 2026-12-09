@@ -6,8 +6,8 @@ void CTkPost_commonTimeOutCheck(unsigned char *self)
 {
 if (xi_ld32(self + (28)) == 0u)
     {
-        xi_st32(self + (28), 0xffffffffu);
-        xi_st32(self + (20), 0x13u);
+        xi_st32(self + (28), (uint32_t)(0xffffffffu));
+        xi_st32(self + (20), (uint32_t)(0x13u));
     }
     return;
 }

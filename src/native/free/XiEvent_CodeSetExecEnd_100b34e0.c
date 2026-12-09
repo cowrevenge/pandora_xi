@@ -14,6 +14,6 @@ uint32_t t1;
         XI_GLOBAL(uint32_t, 0x104808f0u) = (uint8_t)(1u);
 ;
     }
-    xi_st8(self + (602), 1u);
+    xi_st8(self + (602), (uint8_t)(1u));
     return;
 }

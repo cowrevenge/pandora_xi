@@ -9,7 +9,7 @@ if ((int32_t)arg1 < 0) goto L_101b4baa;
     if (xi_ld8(self + (8672)) == 0u) goto L_101b4ba3;
     return arg1 * 0x10u + xi_ld32(self + (8656));
 L_101b4ba3: ;
-    return arg1 * 0x10u + self + 8u;
+    return (uint32_t)(uintptr_t)(arg1 * 0x10u + self + 8u);
 L_101b4baa: ;
     return 0u;
     return 0u;

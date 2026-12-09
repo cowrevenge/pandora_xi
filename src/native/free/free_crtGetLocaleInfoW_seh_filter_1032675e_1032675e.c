@@ -5,7 +5,7 @@
 uint32_t free_crtGetLocaleInfoW_seh_filter_1032675e()
 {
 ;
-    COW_AT(1032675e)
+
     return 1u;
     return 0u;
 }

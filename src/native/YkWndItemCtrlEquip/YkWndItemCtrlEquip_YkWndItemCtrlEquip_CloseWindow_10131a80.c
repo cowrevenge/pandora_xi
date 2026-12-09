@@ -10,7 +10,7 @@ void YkWndItemCtrlEquip_YkWndItemCtrlEquip_CloseWindow(uint32_t *param_1)
 
     *(uint8_t *)((char *)(param_1) + 4u) = (uint8_t)(0);
 ;
-      *(uint8_t *)((char *)(param_1) + 7u) = (uint8_t)((*(uint8_t *)((char *)(param_1) + 7u)) & 0xfc);
+      *(uint8_t *)((char *)(param_1) + 7u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 7u)) & 0xfc);
 ;
       *(uint8_t *)((char *)(param_1) + 5u) = (uint8_t)(0);
 ;

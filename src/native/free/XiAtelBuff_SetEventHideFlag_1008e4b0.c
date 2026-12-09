@@ -7,6 +7,6 @@ void XiAtelBuff_SetEventHideFlag(unsigned char *self, uint32_t arg1)
 uint32_t t1;
 
     t1 = (arg1 & 1u) << 0x11u ^ (xi_ld32(self + (288)) & 0xfffdffffu);
-    xi_st32(self + (288), t1);
+    xi_st32(self + (288), (uint32_t)(t1));
     return;
 }

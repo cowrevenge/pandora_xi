@@ -13,7 +13,7 @@ uint32_t eax;
         goto L_101a32c6;
     }
     eax = (in_eax & 0xffffff00u) | xi_ld8(self + (12));
-    xi_st8(self + (14), (uint8_t)arg1);
+    xi_st8(self + (14), (uint8_t)((uint8_t)arg1));
     return 1u;
 L_101a32c6: ;
     if ((uint8_t)eax != 2u)
@@ -22,7 +22,7 @@ L_101a32c6: ;
     }
     else
     {
-        xi_st8(self + (15), (uint8_t)arg1);
+        xi_st8(self + (15), (uint8_t)((uint8_t)arg1));
         edx = (in_edx & 0xffffff00u) | (uint8_t)arg1;
     }
     *out_edx = edx;

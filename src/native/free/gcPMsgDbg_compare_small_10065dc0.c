@@ -12,7 +12,7 @@ uint32_t eax;
     if (arg2 != 2u) goto L_10065dea;
     eax = xi_ld32(self + (4)) - arg1;
 L_10065de8: ;
-    xi_st32(self + (0), eax);
+    xi_st32(self + (0), (uint32_t)(eax));
 L_10065dea: ;
     if ((int32_t)xi_ld32(self + (0)) <= (int32_t)xi_ld32(self + (4)))
     {
@@ -23,7 +23,7 @@ L_10065dea: ;
     {
         eax = xi_ld32(self + (0));
         edx = xi_ld32(self + (4));
-        xi_st32(self + (4), eax);
+        xi_st32(self + (4), (uint32_t)(eax));
     }
     *out_edx = edx;
     return;

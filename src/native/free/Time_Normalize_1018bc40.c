@@ -22,7 +22,7 @@ uint32_t eax;
         edx = cow_qhi(q1) >> 0x1eu;
         esi = arg1 + ((-((cow_qhi(q1) >> 0x1eu) * 0x6f3c9u) - 0x6f3c9u) << 0xcu);
     }
-    xi_st32(self + (0), esi);
+    xi_st32(self + (0), (uint32_t)(esi));
     *out_edx = edx;
     return;
 }

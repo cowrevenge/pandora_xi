@@ -9,7 +9,7 @@ void XiAtelBuff_fn_10098180(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ea
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
     uint8_t bVar2;
-    uVar1 = (*(uint16_t *)((char *)(param_1) + 252u));
+    uVar1 = (uint32_t)(uintptr_t)((*(uint16_t *)((char *)(param_1) + 252u)));
       bVar2 = (uint8_t)(uVar1 >> 8);
       if ((0x31 < uVar1) && (uVar1 < 0x3c)) {
         *out_eax = (uint32_t)((in_eax & 0xffff0000u) | ((uint32_t)((((uint32_t)(bVar2) & 0xffu) << 8 | ((uint32_t)(1) & 0xffu))) & 0xffffu)); return;

@@ -8,7 +8,7 @@ void XiActor_XiActor_set_attachment_flag_bit7(uint32_t *param_1, uint32_t param_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)((param_2 << 7 ^ (*(uint32_t *)((char *)(param_1) + 136u))) & 0x80 ^ (*(uint32_t *)((char *)(param_1) + 136u)));
+    *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)(uintptr_t)((param_2 << 7 ^ (*(uint32_t *)((char *)(param_1) + 136u))) & 0x80 ^ (*(uint32_t *)((char *)(param_1) + 136u)));
 ;
       return;
 /* COW_LIFTED END */

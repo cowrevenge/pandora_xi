@@ -5,7 +5,7 @@
 uint32_t free_crtGetStringTypeW_seh_filter_b_10323f5e()
 {
 ;
-    COW_AT(10323f5e)
+
     return 1u;
     return 0u;
 }

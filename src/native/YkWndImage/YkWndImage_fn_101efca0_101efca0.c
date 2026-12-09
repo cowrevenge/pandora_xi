@@ -8,7 +8,7 @@ void YkWndImage_fn_101efca0(uint32_t *param_1)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *(uint8_t *)((char *)(param_1) + 21u) = (uint8_t)((*(uint8_t *)((char *)(param_1) + 21u)) & 0xfb);
+    *(uint8_t *)((char *)(param_1) + 21u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 21u)) & 0xfb);
 ;
       *(uint32_t *)((char *)(param_1) + 188u) = (uint32_t)(0);
 ;

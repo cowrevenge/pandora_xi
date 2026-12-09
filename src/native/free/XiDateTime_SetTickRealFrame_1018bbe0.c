@@ -62,7 +62,7 @@ L_1018bc2b: ;
         ebx = ebx - 1u;
         goto L_1018bc10;
     }
-    xi_st32(self + (0), esi);
+    xi_st32(self + (0), (uint32_t)(esi));
     *out_edx = edx;
     return;
 }

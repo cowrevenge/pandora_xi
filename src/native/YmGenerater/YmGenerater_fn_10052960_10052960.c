@@ -8,7 +8,7 @@ void YmGenerater_fn_10052960(uint32_t *param_1, uint32_t param_2)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *(uint32_t *)((char *)(param_1) + 379u) = (uint32_t)(param_2 & 1 | (*(uint32_t *)((char *)(param_1) + 379u)) & 0xfffffffe);
+    *(uint32_t *)((char *)(param_1) + 379u) = (uint32_t)(uintptr_t)(param_2 & 1 | (*(uint32_t *)((char *)(param_1) + 379u)) & 0xfffffffe);
 ;
       return;
 /* COW_LIFTED END */

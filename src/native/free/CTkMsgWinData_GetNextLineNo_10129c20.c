@@ -20,7 +20,7 @@ L_10129c30: ;
     }
     if ((uint16_t)eax == xi_ld16(self + (20)))
     {
-        ecx = (self & 0xffff0000u) | xi_ld16(self + (20));
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(self + (20)));
         eax = ecx;
     }
     return eax;

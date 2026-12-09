@@ -13,13 +13,13 @@ uint32_t eax;
     }
     XI_GLOBAL(uint32_t, 0x104886b8u) = (uint8_t)(1u);
 ;
-    xi_st16(self + (598), (uint16_t)(xi_ld16(self + (598)) + 1u));
+    xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 1u)));
     return;
 L_100b55e8: ;
     XI_GLOBAL(uint32_t, 0x104886b8u) = (uint8_t)(1u);
 ;
     XI_GLOBAL(uint32_t, 0x10485a70u) = (uint8_t)(1u);
 ;
-    xi_st16(self + (598), (uint16_t)(xi_ld16(self + (598)) + 1u));
+    xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 1u)));
     return;
 }

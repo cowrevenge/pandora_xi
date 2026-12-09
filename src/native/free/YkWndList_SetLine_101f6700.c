@@ -7,11 +7,11 @@ void YkWndList_SetLine(unsigned char *self, uint32_t arg1)
 uint32_t t1;
 
     t1 = xi_ld16(self + (32));
-    xi_st16(self + (24), (uint16_t)arg1);
-    xi_st16(self + (34), (uint16_t)(t1 - (uint16_t)arg1));
+    xi_st16(self + (24), (uint16_t)((uint16_t)arg1));
+    xi_st16(self + (34), (uint16_t)((uint16_t)(t1 - (uint16_t)arg1)));
     if ((int16_t)(t1 - (uint16_t)arg1) < 0)
     {
-        xi_st16(self + (34), 0u);
+        xi_st16(self + (34), (uint16_t)(0u));
     }
     return;
 }

@@ -52,9 +52,9 @@ uint32_t eax;
     {
         edx = 0xffu;
     }
-    xi_st8(self + (806), (uint8_t)eax);
-    xi_st8(self + (805), (uint8_t)ebx);
-    xi_st8(self + (804), (uint8_t)edx);
-    xi_st8(self + (807), (uint8_t)loc_4);
+    xi_st8(self + (806), (uint8_t)((uint8_t)eax));
+    xi_st8(self + (805), (uint8_t)((uint8_t)ebx));
+    xi_st8(self + (804), (uint8_t)((uint8_t)edx));
+    xi_st8(self + (807), (uint8_t)((uint8_t)loc_4));
     return;
 }

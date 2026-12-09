@@ -7,6 +7,6 @@ void XiActor_set_event_npc_mode(unsigned char *self, uint32_t arg1)
 uint32_t t1;
 
     t1 = ((arg1 & 3u) << 0x14u ^ (xi_ld32(self + (300)) & 0xffcfffffu)) | 0x80000u;
-    xi_st32(self + (300), t1);
+    xi_st32(self + (300), (uint32_t)(t1));
     return;
 }

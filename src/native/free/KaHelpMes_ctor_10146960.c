@@ -4,9 +4,9 @@
 
 void KaHelpMes_ctor(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax)
 {
-xi_st16(self + (0), (uint16_t)arg1);
-    xi_st16(self + (2), (uint16_t)arg2);
-    xi_st16(self + (4), (uint16_t)arg3);
-    xi_st16(self + (6), (uint16_t)arg4);
+xi_st16(self + (0), (uint16_t)((uint16_t)arg1));
+    xi_st16(self + (2), (uint16_t)((uint16_t)arg2));
+    xi_st16(self + (4), (uint16_t)((uint16_t)arg3));
+    xi_st16(self + (6), (uint16_t)((uint16_t)arg4));
     return;
 }

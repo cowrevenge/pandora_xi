@@ -5,7 +5,7 @@
 uint32_t SynthFavoriteToggleMenuSubD_get_control_kind(uint32_t in_eax)
 {
 ;
-    COW_AT(10143440)
+
     return (in_eax & 0xffff0000u) | 3u;
     return 0u;
 }

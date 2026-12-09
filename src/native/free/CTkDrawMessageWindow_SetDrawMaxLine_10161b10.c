@@ -22,11 +22,11 @@ uint32_t eax;
         edx = eax - 0xa0u;
     }
     if ((int16_t)edx >= 352) goto L_10161b77;
-    xi_st16(self + (82), 0x160u);
+    xi_st16(self + (82), (uint16_t)(0x160u));
     *out_edx = edx;
     return;
 L_10161b77: ;
-    xi_st16(self + (82), (uint16_t)edx);
+    xi_st16(self + (82), (uint16_t)((uint16_t)edx));
     *out_edx = edx;
     return;
 }

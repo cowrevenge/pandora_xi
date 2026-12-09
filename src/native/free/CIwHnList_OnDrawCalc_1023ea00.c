@@ -1,0 +1,23 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023ea00.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CIwHnList_OnDrawCalc_1023ea00.h"
+
+void CIwHnList_OnDrawCalc(unsigned char *self, uint32_t *out_edx)
+{
+uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+
+    if (xi_ld32(self + (76)) == 0u) goto L_1023ea13;
+    edx = xi_ld32(self + (76));
+    t1 = xi_ld32(self + (8));
+    xi_st8(XI_PTR(unsigned char *, t1) + (105), (uint8_t)(1u));
+    *out_edx = edx;
+    return;
+L_1023ea13: ;
+    t2 = xi_ld32(self + (8));
+    xi_st8(XI_PTR(unsigned char *, t2) + (105), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (104), (uint8_t)(0u));
+    *out_edx = t2;
+    return;
+}

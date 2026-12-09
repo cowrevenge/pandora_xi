@@ -12,7 +12,7 @@ uint32_t eax;
     {
         eax = xi_ld32(self + (24)) - 1u;
         t2 = xi_ld8(self + (20));
-        xi_st8(self + (20), (uint8_t)((uint8_t)arg1 + t2));
+        xi_st8(self + (20), (uint8_t)((uint8_t)((uint8_t)arg1 + t2)));
         if ((int8_t)((uint8_t)arg1 + t2) < (int8_t)xi_ld8(self + (21)))
         {
             eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)arg1 + t2);
@@ -20,7 +20,7 @@ uint32_t eax;
         else
         {
             eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)arg1 + t2);
-            xi_st8(self + (21), (uint8_t)eax);
+            xi_st8(self + (21), (uint8_t)((uint8_t)eax));
         }
     }
     else
@@ -34,7 +34,7 @@ uint32_t eax;
         {
             eax = eax - 1u;
             t1 = xi_ld8(self + (21));
-            xi_st8(self + (21), (uint8_t)((uint8_t)arg1 + t1));
+            xi_st8(self + (21), (uint8_t)((uint8_t)((uint8_t)arg1 + t1)));
             if ((int8_t)((uint8_t)arg1 + t1) < 50)
             {
                 eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)arg1 + t1);
@@ -42,7 +42,7 @@ uint32_t eax;
             else
             {
                 eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)arg1 + t1);
-                xi_st8(self + (21), 0x32u);
+                xi_st8(self + (21), (uint8_t)(0x32u));
             }
         }
     }
@@ -53,12 +53,12 @@ uint32_t eax;
     else
     {
         eax = (eax & 0xffffff00u) | xi_ld8(self + (21));
-        xi_st8(self + (21), 0x32u);
+        xi_st8(self + (21), (uint8_t)(0x32u));
     }
     if ((int8_t)xi_ld8(self + (20)) > (int8_t)xi_ld8(self + (21)))
     {
         eax = (eax & 0xffffff00u) | xi_ld8(self + (21));
-        xi_st8(self + (20), (uint8_t)eax);
+        xi_st8(self + (20), (uint8_t)((uint8_t)eax));
     }
     return;
 }

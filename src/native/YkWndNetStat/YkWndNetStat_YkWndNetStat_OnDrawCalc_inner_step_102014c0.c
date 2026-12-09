@@ -9,7 +9,7 @@ void YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step(uint32_t *param_1, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if (param_2 == -1) {
-        iVar1 = (*(uint32_t *)((char *)(param_1) + 20u)) + 1;
+    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 20u)) + 1);
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(iVar1);
 ;
         if (1 < iVar1) {

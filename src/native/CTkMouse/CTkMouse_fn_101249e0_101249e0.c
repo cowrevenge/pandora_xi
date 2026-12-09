@@ -9,9 +9,9 @@ void CTkMouse_fn_101249e0(uint32_t *param_1)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((*(uint32_t *)((char *)(param_1) + 100u)) & 1) == 0) {
-        *(uint32_t *)((char *)(param_1) + 88u) = (uint32_t)((*(uint32_t *)((char *)(param_1) + 88u)) ^ 1);
+        *(uint32_t *)((char *)(param_1) + 88u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 88u)) ^ 1);
 ;
-        *(uint32_t *)((char *)(param_1) + 100u) = (uint32_t)((*(uint32_t *)((char *)(param_1) + 100u)) | 1);
+        *(uint32_t *)((char *)(param_1) + 100u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 100u)) | 1);
 ;
       }
       return;

@@ -9,7 +9,7 @@ uint32_t eax;
 
     if ((uint8_t)arg1 != 1u) goto L_100aa8c8;
     t1 = xi_ld32(self + (252)) + 1u;
-    xi_st32(self + (252), t1);
+    xi_st32(self + (252), (uint32_t)(t1));
     return;
 L_100aa8c8: ;
     if ((uint8_t)arg1 != 0u)
@@ -25,7 +25,7 @@ L_100aa8c8: ;
         else
         {
             eax = xi_ld32(self + (252));
-            xi_st32(self + (252), eax - 1u);
+            xi_st32(self + (252), (uint32_t)(eax - 1u));
             eax = eax - 1u;
         }
     }

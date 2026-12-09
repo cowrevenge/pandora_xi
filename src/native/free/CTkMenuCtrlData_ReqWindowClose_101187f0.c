@@ -18,8 +18,8 @@ uint32_t eax;
         eax = (eax & 0xffffff00u) | (uint8_t)arg1;
     }
     t1 = xi_ld8(self + (104));
-    xi_st32(self + (16), 0xeu);
-    xi_st16(self + (102), 0u);
+    xi_st32(self + (16), (uint32_t)(0xeu));
+    xi_st16(self + (102), (uint16_t)(0u));
     if ((uint8_t)t1 == 0u)
     {
         eax = (eax & 0xffffff00u) | t1;
@@ -27,11 +27,11 @@ uint32_t eax;
     }
     eax = (eax & 0xffffff00u) | t1;
     t2 = (XI_GLOBAL(uint32_t, 0x1036c190u));
-    xi_st16(self + (100), (uint16_t)t2);
+    xi_st16(self + (100), (uint16_t)((uint16_t)t2));
     *out_edx = 0u;
     return;
 L_1011881f: ;
-    xi_st16(self + (100), 0u);
+    xi_st16(self + (100), (uint16_t)(0u));
     *out_edx = 0u;
     return;
 }

@@ -38,7 +38,15 @@ BASE = ['-std=c11', '-O0', '-g0', '-fno-caret-diagnostics', '-Wno-unknown-pragma
 PTRW = ['-Wpointer-to-int-cast', '-Wint-to-pointer-cast', '-Wcast-function-type',
         '-Wsizeof-pointer-memaccess', '-Wpointer-arith', '-Waddress-of-packed-member',
         '-Wstring-compare', '-Wsizeof-array-argument']
-PTRW_AS_ERROR = ['-Werror=' + w[3:] for w in PTRW]
+# '-Wfoo' -> '-Werror=foo'. The first version sliced three characters and asked clang for
+# '-Werror=oofoo', which clang reports as an UNKNOWN WARNING OPTION - a warning, not an error - so
+# the pointer-width family was never actually promoted and 'zero pointer-width warnings' was a
+# count of a gate that was not closed. Derive the name, and assert it round-trips.
+PTRW_AS_ERROR = []
+for _w in PTRW:
+    _name = _w[2:] if _w.startswith('-W') else _w
+    assert _name and not _name.startswith('W'), _w
+    PTRW_AS_ERROR.append('-Werror=' + _name)
 ARCH = {'x64': ['-target', 'x86_64-pc-windows-msvc', '-m64'],
         'x86': ['-target', 'i386-pc-windows-msvc', '-m32']}
 

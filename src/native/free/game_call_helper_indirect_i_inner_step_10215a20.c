@@ -16,7 +16,7 @@ uint32_t edx;
         edx = xi_ld32(self + (284));
         edx = edx | 2u;
     }
-    xi_st32(self + (284), edx);
-    xi_st32(self + (284), edx | 1u);
+    xi_st32(self + (284), (uint32_t)(edx));
+    xi_st32(self + (284), (uint32_t)(edx | 1u));
     return;
 }

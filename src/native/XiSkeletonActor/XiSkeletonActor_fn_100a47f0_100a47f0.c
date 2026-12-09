@@ -8,7 +8,7 @@ void XiSkeletonActor_fn_100a47f0(uint32_t *param_1, uint32_t *param_2)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)((*(uint32_t *)((char *)(param_1) + 2148u)));
+    *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 2148u)));
 ;
       return;
 /* COW_LIFTED END */

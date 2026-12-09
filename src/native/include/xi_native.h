@@ -42,6 +42,12 @@ extern unsigned char *rt_guest_base;
    log it to types/HAZARDS.csv: it turns a 32-bit value into a pointer, which is the pointer-width
    hazard the x64 gate exists to keep out of everything else. */
 #define XI_PTR(type, guest_addr) ((type)(XI_BASE + (uintptr_t)(uint32_t)(guest_addr)))
+
+/* The same boundary for a value that is ALREADY a host pointer: no 32-bit truncation and no second
+   base, because its address was based once already. Feeding XI_PTR a pointer cast a live 64-bit
+   address down to uint32_t, which -Wpointer-to-int-cast (once -Werror was spelled correctly)
+   rightly refuses. */
+#define XI_PTRP(type, ptr) ((type)(uintptr_t)(ptr))
 #define XI_CAST(type, guest_addr) XI_PTR(type, guest_addr)
 #define XI_GLOBAL(type, guest_addr) \
     (*(volatile type *)(XI_BASE + (uintptr_t)(uint32_t)(guest_addr)))
@@ -61,6 +67,35 @@ static inline float xi_as_f32(uint32_t v)
     t.u = v;
     return t.f;
 }
+
+/* PF: set when the low byte has an even number of 1 bits. This is the vendor's own macro, copied
+   verbatim from runtime/guest.h:167 (0x6996 is the parity of each nibble). A native unit may not
+   include guest.h - that is the guest model leaking in - but parity is a bit function with no
+   model at all, so it lives here. If the vendor changes theirs, this one changes with it. */
+#ifndef PARITY
+#define PARITY(v) ((unsigned)(!((0x6996u >> ((((uint32_t)(v) & 0xFFu) ^ (((uint32_t)(v) & 0xFFu) >> 4)) & 0xFu)) & 1u)))
+#endif
+
+/* --- the wide-multiply and divide helpers a native body still names ------------------------
+   These are the vendor's own, copied from layout/cow_rise.h:164-167 (cow_mulu/cow_muls) and the
+   quotient splitters (cow_qlo/cow_qhi). They are pure integer arithmetic on uint32_t/int64_t with
+   no Guest anywhere in them, so a native unit may use them without importing the guest model - but
+   they are ours to keep correct now, and if the vendor changes theirs the proofs change, so the
+   source line is named.
+
+   Guarded by the vendor's own include guard: a native unit compiled ALONE needs its copy,
+   but in the judge shim the shim includes cow_rise.h first, and two bodies for one function
+   in one translation unit is MSVC's C2084 'already has a body' - which the prover booked as
+   'nocompile / a sibling in this chunk failed' on row after row that was perfectly fine. */
+#ifndef COW_LAYOUT_RISE_H
+static inline uint64_t cow_mulu(uint32_t a, uint32_t b) { return (uint64_t)a * b; }
+static inline int64_t cow_muls(uint32_t a, uint32_t b)
+{
+    return (int64_t)(int32_t)a * (int64_t)(int32_t)b;
+}
+static inline uint32_t cow_qlo(int64_t q) { return (uint32_t)(uint64_t)q; }
+static inline uint32_t cow_qhi(int64_t q) { return (uint32_t)((uint64_t)q >> 32); }
+#endif /* COW_LAYOUT_RISE_H */
 
 /* --- the guest frame, as a host stack buffer ---------------------------------------------
    A unit that keeps its locals below esp is rewritten to a real array here: `sp0` becomes a

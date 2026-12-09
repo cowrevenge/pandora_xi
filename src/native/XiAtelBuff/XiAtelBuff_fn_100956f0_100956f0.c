@@ -9,7 +9,7 @@ void XiAtelBuff_fn_100956f0(uint32_t *param_1, uint32_t param_2, uint32_t in_eax
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_2 == 0xff) {
-        param_2 = (int32_t)(*(uint32_t *)((char *)(param_1) + 368u));
+    param_2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 368u)));
       }
       if ((((((param_2 == 6) || (param_2 == 0x26)) || (param_2 == 0x27)) ||
            ((param_2 == 0x28 || (param_2 == 0x29)))) ||

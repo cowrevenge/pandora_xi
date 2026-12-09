@@ -8,7 +8,7 @@ void FDtSubSlot_FDtSubSlot_read_members(uint32_t *param_1, uint32_t *param_2)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)((*(uint32_t *)((char *)(param_2) + 4u)));
+    *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 4u)));
 ;
       return;
 /* COW_LIFTED END */

@@ -10,7 +10,7 @@ void NT_NT_SYS_modeGet(uint32_t *param_1, uint32_t *out_eax)
     int iVar1;
     iVar1 = 100;
       if ((*(uint32_t *)((char *)(param_1) + 144u)) != 100) {
-        iVar1 = (*(uint32_t *)((char *)(param_1) + 140u));
+    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 140u)));
         if (-1 < iVar1) {
           *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(iVar1);
 ;

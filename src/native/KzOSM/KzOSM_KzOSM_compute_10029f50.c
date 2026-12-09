@@ -8,8 +8,8 @@ void KzOSM_KzOSM_compute(uint32_t *param_1, uint32_t *param_2)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (*(uint32_t *)((char *)(param_2) + 0u));
-      *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(param_1);
+    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 0u)));
+      *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(uintptr_t)(param_1);
 ;
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(iVar1);
 ;

@@ -8,7 +8,7 @@ void FsPhraseConstructor_fn_101acf60(uint32_t *param_1, uint32_t in_eax, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint8_t bVar1;
-    bVar1 = (*(uint8_t *)((char *)(param_1) + 0u));
+    bVar1 = (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 0u)));
       if (6 < bVar1) {
         bVar1 = (-(bVar1 < 0x13) & 0xf4U) + 0x13;
       }

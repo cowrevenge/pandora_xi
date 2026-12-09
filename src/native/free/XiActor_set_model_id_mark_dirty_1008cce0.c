@@ -8,9 +8,9 @@ uint32_t t1;
 
     if (xi_ld16(self + (358)) != (uint16_t)arg1)
     {
-        xi_st16(self + (358), (uint16_t)arg1);
+        xi_st16(self + (358), (uint16_t)((uint16_t)arg1));
         t1 = (xi_ld32(self + (288)) & 0xffffff00u) | (uint8_t)(xi_ld32(self + (288)) | 0x10u);
-        xi_st32(self + (288), t1);
+        xi_st32(self + (288), (uint32_t)(t1));
     }
     return;
 }
