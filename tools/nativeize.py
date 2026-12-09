@@ -1426,8 +1426,10 @@ def main():
         # waiting on callees nobody had ever tried, which was this filter, not the code.
         has_this = bool(re.search(r'^\s*const\s+uint32_t\s+self\s*=\s*g->(?:ecx|eax|edx|ebx)\s*;\s*$',
                                   probe, flags=re.M))
-        if not cls and not (pure or has_this):
-            continue
+        # (The filter that used to sit here skipped class-less units that touch memory, which left
+        # 594 units waiting on callees nobody had ever shown to the generator. transpile is
+        # fail-closed, so that filter was only ever hiding work - and the board keeps typed and
+        # untyped separate, so widening the net cannot inflate the typed number.)
         if not cls:
             cls = ''
         if args.cls and cls != args.cls:

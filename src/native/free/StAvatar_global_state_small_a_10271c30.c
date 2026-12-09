@@ -1,0 +1,15 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10271c30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "StAvatar_global_state_small_a_10271c30.h"
+
+void StAvatar_global_state_small_a(uint32_t param_1)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    XI_GLOBAL(uint32_t, 0x1099b0d8u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x1099b0d8u)) | param_1 & 0xf0);
+;
+      return;
+/* COW_LIFTED END */
+}
