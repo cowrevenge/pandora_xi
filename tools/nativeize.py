@@ -1421,6 +1421,26 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             break
     out = CALL0.sub(call0_sub, out)
 
+    # COW_IMG is a BOUNDARY in the harness (layout/cow.h:31: (CowAddr)((uint32_t)(va) + RD)). A load
+    # or store through it was already turned into XI_GLOBAL by deref(); what is left is COW_IMG used
+    # as a VALUE, and in a native unit a guest address is an integer until it crosses a boundary
+    # macro - so the value form is just the address. Each one is a pointer-width decision: logged.
+    def _cowimg(m):
+        a = m.group(1).strip()
+        if re.fullmatch(r'0[xX][0-9a-fA-F]+[uU]?', a):
+            hazards.append('COW_IMG used as a value became the guest address %s' % a)
+            return a.rstrip('uU') + 'u'
+        ml = re.fullmatch(r'COW_ADDR_LIFT_([0-9a-fA-F]+)', a)
+        if ml:
+            lit = lift_addr(a)
+            if lit:
+                hazards.append('COW_IMG(COW_ADDR_LIFT_%s) used as a value became %s'
+                               % (ml.group(1), lit))
+                return lit
+        return m.group(0)                    # unknown argument: we do not know the address, so stop
+
+    out = re.sub(r'COW_IMG\(\s*([^()]*?)\s*\)', _cowimg, out)
+
     if problems:
         uniq = sorted(set(problems))
         return None, None, None, '; '.join(uniq)[:150]

@@ -27,12 +27,12 @@ python tools/gen_classes.py       # types/classes.h, types/check32.c, types/UNKN
 
 | number | value |
 |---|---|
-| units on disk | 3,980 |
-| native typed C | 3,911 (69 still carry a guest shape) |
-| compiled x64 (0 errors, 0 pointer-width warnings) | 3,965 (15 listed in `build/x64_fails.txt`) |
-| compiled x86 | 3,968 (12) |
-| judged (gold **and** survived sabotage) | 3,356 of 3,382 gold |
-| x64 DLL | LINKED, 3,965 objects, 0 linker errors |
+| units on disk | 4,623 |
+| native typed C | 4,542 (81 still carry a guest shape) |
+| compiled x64 (0 errors, 0 pointer-width warnings) | 4,607 (16 listed in `build/x64_fails.txt`) |
+| compiled x86 | 4,610 (13) |
+| judged (gold **and** survived sabotage) | 3,601 of 3,632 gold |
+| x64 DLL | LINKED, 4,607 objects, 0 linker errors |
 
 This pass took three classes that blocked the most units: the mid-function **block entries**
 (3,487 rows - rise's `COW_BLOCK_ENTRY` switch is now translated, including the cases that restore
@@ -73,6 +73,22 @@ and the two x64 defects that class then exposed:
 
 x64 failures went 87 -> 15 across those two, and the opaque 3,470-row `guest plumbing` bucket is now
 attributed to named causes.
+
+## Pass: `COW_IMG` used as a VALUE (the biggest root cause: 1,526 units)
+
+The vendor defines `COW_IMG(va)` as `((CowAddr)((uint32_t)(va) + RD))` (layout/cow.h:31) — a
+guest-address-to-host-address **boundary**. `deref()` already handled it as the base of a load or
+store; what refused these units was `COW_IMG` appearing as a VALUE (compared, stored, forwarded). In
+a native unit a guest address is an integer until it crosses a boundary macro, so the value form is
+simply the address, and `COW_ADDR_LIFT_<hex>` becomes that literal (the suffix-equals-address
+convention is proven over all 48,900 defines). Only a plain hex literal or a `COW_ADDR_LIFT_` name is
+converted; anything else stays and keeps the unit refused, because then we do not know what address it
+names. Each conversion is logged to `types/HAZARDS.csv`.
+
+**+643 native units in one step** (3,980 -> 4,623), and it cost almost nothing at the x64 gate: 16
+failures before, 16 after — the long tail of individually broken units, not a new class of error.
+This is what the goal's ordering buys: `build/block_radius.py` ranks by the units blocked BEHIND a
+cause, and this cause was sitting at the root of most of the tree.
 
 `judged` is never folded into `compiled`. A unit can compile and not be proved; it cannot be
 counted as proved unless the poisoned build fails.
