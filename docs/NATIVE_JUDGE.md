@@ -54,6 +54,31 @@ The vendor is read only, so the arch choice has to come from our side:
 Until (1) lands, `judged` stays 0 and the board says so. `compiled` is real: 2 of 2 native units
 compile clean at x64 **and** x86 with the pointer-width family as errors.
 
+## Verified: side B really is executed and compared (2026-12-09)
+
+The first poison control reported "14 of 14 still gold after sabotage", which reads as a vacuous
+judge. It was not the judge - it was the control. Two bugs in my own control:
+
+1. it replaced `return r;`, which a **void** shim does not contain, so nothing was poisoned; and
+2. it wrote into `build/judge_src` while the prover reads the **scratch tree**, which had been
+   assembled before the sabotage.
+
+Fixed both (poison = `wr32(0x10485699u, 0xDEADBEEFu)` inserted before the native call, and the tree
+is re-assembled after poisoning), and proved the mechanism by hand first: one entry, one scribble,
+verdict `gold -> fail`. Now the run reports:
+
+```
+TIERS  gold 14            LIFT PROOF  14/14 pass
+poison control: 0 of 14 still gold after sabotage
+judged gold: 14   TRUSTED (survived the poison control): 14
+```
+
+A PASS from here is published only if the sabotage run makes it fail; `tools/build.py` counts
+`judged` from records carrying `verified: true`. **Rule recorded: never print a PASS that has not
+been made to fail by something the judge can see** - and the control itself needs a control
+(a sabotage that silently matches nothing is worse than no control, because it looks like a result).
+
+
 ## Status of the x86 attempt (implemented as `--x86`, not yet green)
 
 `tools/judge_native.py --x86` imports their prover in our process and monkeypatches

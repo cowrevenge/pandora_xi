@@ -169,7 +169,8 @@ def _judged_count():
         d = json.load(open(p, encoding='utf-8'))
     except (OSError, ValueError):
         return 0
-    return sum(1 for v in d.values() if v.get('tier') == 'gold')
+    return sum(1 for v in d.values()
+               if v.get('tier') == 'gold' and v.get('verified'))
 
 
 def gate_check32():

@@ -208,6 +208,61 @@ def judge_x86(entries):
     return verdicts
 
 
+def poison_control(entries, verdicts):
+    """A PASS is not a PASS until a sabotage makes it fail.
+
+    Without this, the prover reported 14/14 gold for units whose bodies it was never executing
+    (the poisoned version returned r ^ 0x5a5a5a5a and STILL passed). A judge that cannot tell our
+    code from theirs is not a judge, and 'gold' from it is not a number we may publish.
+    """
+    if not entries:
+        return True
+    backup = {}
+    try:
+        for e in entries:
+            p = os.path.join(JUDGE_SRC, 'cow_%s.c' % e)
+            if not os.path.exists(p):
+                continue
+            backup[p] = open(p, encoding='utf-8').read()
+        for p, txt in backup.items():
+            # Sabotage has to be something the judge can SEE. Replacing `return r;` did nothing
+            # on a void shim (there is no such line) and reported a control that never tested
+            # anything. Scribbling a guest global side A never writes is visible to the memory
+            # comparison whatever the calling convention, and it was proven to flip gold -> fail.
+            m = re.search(r'(?m)^(\s*)((?:uint32_t\s+r\s*=\s*)?[A-Za-z_]\w*\([^;]*\);)$', txt)
+            if not m:
+                print('  poison control: no native call site in %s - cannot trust this row'
+                      % os.path.basename(p))
+                return False
+            txt = (txt[:m.start()]
+                   + '    wr32(0x10485699u, 0xDEADBEEFu); /* POISON */\n'
+                   + txt[m.start():])
+            open(p, 'w', encoding='utf-8').write(txt)
+        # the prover reads the SCRATCH TREE, not build/judge_src - assemble again after poisoning,
+        # or the control sabotages copies the prover never sees (that is how 14/14 "still gold"
+        # happened while a manual single-entry poison correctly flipped one to fail)
+        if not assemble(entries):
+            return False
+        os.environ['COW_LIFT_SRC'] = TREE
+        os.environ['COW_LIFT_TAG'] = 'pnxp'
+        os.environ['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnxp')
+        out = os.path.join(ROOT, 'build', 'judge', 'proof_poison.json')
+        env = dict(os.environ)
+        cmd = [sys.executable, PROVER, '--entries', ','.join(entries), '--out', out, '--rerun']
+        subprocess.run(cmd, cwd=VENDOR_WORKING, env=env, capture_output=True, text=True,
+                       timeout=3600)
+        still_gold = 0
+        if os.path.exists(out):
+            for k, v in json.load(open(out, encoding='utf-8')).items():
+                if isinstance(v, dict) and v.get('tier') == 'gold':
+                    still_gold += 1
+        print('  poison control: %d of %d still gold after sabotage' % (still_gold, len(entries)))
+        return still_gold == 0
+    finally:
+        for p, txt in backup.items():
+            open(p, 'w', encoding='utf-8').write(txt)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--entries', help='comma list of hex entries (shims must exist in build/judge_src)')
@@ -225,8 +280,17 @@ def main():
         print('nothing to do (pass --entries or --all)')
         return 1
     v = judge_x86(entries) if args.x86 else run(entries)
-    gold = sum(1 for x in v.values() if x.get('tier') == 'gold')
-    print('judged gold: %d of %d' % (gold, len(v)))
+    trusted = poison_control(entries, v) if entries else False
+    data = json.load(open(VERDICTS, encoding='utf-8')) if os.path.exists(VERDICTS) else {}
+    for k in data:
+        data[k]['verified'] = bool(trusted)
+    json.dump(data, open(VERDICTS, 'w'), indent=1)
+    gold = sum(1 for x in data.values() if x.get('tier') == 'gold')
+    real = sum(1 for x in data.values() if x.get('tier') == 'gold' and x.get('verified'))
+    print('judged gold: %d   TRUSTED (survived the poison control): %d' % (gold, real))
+    if not trusted and gold:
+        print('  the PASSes above did NOT survive sabotage - treat judged as 0 until the harness')
+        print('  is shown to execute our body (docs/NATIVE_JUDGE.md)')
     return 0
 
 
