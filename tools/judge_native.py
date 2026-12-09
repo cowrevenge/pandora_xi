@@ -33,6 +33,30 @@ VENDOR_WORKING = os.environ.get(
     'COW_VENDOR_WORKING', r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything')
 
 
+_NATIVE_INDEX = None
+_NATIVE_COUNT = -1
+
+
+def native_files_for(entry):
+    """Every generated file belonging to one entry: <name>_<entry>.{c,h}.
+
+    Indexed once per process. assemble() used to walk src/native per entry, which with 3,596 units
+    made the copy dominate the judging time while the prover did 25 rows in seven seconds. The
+    index is rebuilt if the number of files changes, so a regeneration in the same process cannot
+    serve a stale list.
+    """
+    global _NATIVE_INDEX, _NATIVE_COUNT
+    total = sum(len(f) for _d, _dd, f in os.walk(NATIVE))
+    if _NATIVE_INDEX is None or total != _NATIVE_COUNT:
+        _NATIVE_INDEX, _NATIVE_COUNT = {}, total
+        for dirpath, _d, files in os.walk(NATIVE):
+            for fn in files:
+                m = re.search(r'_([0-9a-f]{8})\.(c|h)$', fn)
+                if m:
+                    _NATIVE_INDEX.setdefault(m.group(1), []).append(os.path.join(dirpath, fn))
+    return _NATIVE_INDEX.get(entry, [])
+
+
 def assemble(entries):
     """Build the scratch tree: shim + native sources + classes.h + xi_native.h + their layout/bridges."""
     shutil.rmtree(TREE, ignore_errors=True)
@@ -53,10 +77,8 @@ def assemble(entries):
         if not os.path.exists(shim):
             continue
         shutil.copy(shim, os.path.join(TREE, 'cow_%s.c' % e))
-        for dirpath, _d, files in os.walk(NATIVE):
-            for fn in files:
-                if fn.endswith('_%s.c' % e) or fn.endswith('_%s.h' % e):
-                    shutil.copy(os.path.join(dirpath, fn), TREE)
+        for path in native_files_for(e):
+            shutil.copy(path, TREE)
         n += 1
     # The vendor's generated lifted_addresses.h only names addresses its own lift run emitted. A
     # unit we rewrote can mention one it never lifted (it came from a different tree), and then the
@@ -102,6 +124,12 @@ def run(entries):
     env['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnx')
     cmd = [sys.executable, PROVER, '--entries', ','.join(entries),
            '--out', out, '--rerun']
+    # how many units the prover links into one exe. A chunk is all-or-nothing for the link, so a
+    # big chunk lets one broken row book 'compile_blocked' on its neighbours; a small one spends a
+    # little more time and keeps a verdict attached to the row that earned it.
+    _chunk = os.environ.get('JNCHUNK')
+    if _chunk:
+        cmd += ['--chunk', str(int(_chunk))]
     p = subprocess.run(cmd, cwd=VENDOR_WORKING, env=env, capture_output=True, text=True,
                        timeout=3600)
     txt = (p.stdout or '') + (p.stderr or '')
@@ -273,15 +301,26 @@ def poison_control(entries, verdicts):
         os.environ['COW_LIFT_TAG'] = 'pnxp'
         os.environ['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnxp')
         out = os.path.join(ROOT, 'build', 'judge', 'proof_poison.json')
+        # a control that reads yesterday's verdict file reports a sabotage that never happened.
+        # Remove it, and treat 'nothing was written' as the control FAILING: the whole point is to
+        # see our own code break the row, and silence is not that.
+        if os.path.exists(out):
+            os.remove(out)
         env = dict(os.environ)
         cmd = [sys.executable, PROVER, '--entries', ','.join(entries), '--out', out, '--rerun']
+        _chunk = os.environ.get('JNCHUNK')
+        if _chunk:
+            cmd += ['--chunk', str(int(_chunk))]
         subprocess.run(cmd, cwd=VENDOR_WORKING, env=env, capture_output=True, text=True,
                        timeout=3600)
         still_gold = 0
-        if os.path.exists(out):
-            for k, v in json.load(open(out, encoding='utf-8')).items():
-                if isinstance(v, dict) and v.get('tier') == 'gold':
-                    still_gold += 1
+        if not os.path.exists(out):
+            print('  poison control: the prover wrote no verdict file - the control did not run, '
+                  'so these rows are NOT trusted')
+            return False
+        for k, v in json.load(open(out, encoding='utf-8')).items():
+            if isinstance(v, dict) and v.get('tier') == 'gold':
+                still_gold += 1
         print('  poison control: %d of %d still gold after sabotage' % (still_gold, len(entries)))
         return still_gold == 0
     finally:
