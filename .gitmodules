@@ -2,3 +2,15 @@
 	path = vendor/cow_ffxi_disassembly
 	url = https://github.com/cowrevenge/cow_ffxi_disassembly.git
 	branch = main
+[submodule "vendor/DancingMad"]
+	path = vendor/DancingMad
+	url = https://github.com/WGINC/DancingMad.git
+[submodule "vendor/FFXI-PS2"]
+	path = vendor/FFXI-PS2
+	url = https://github.com/sruon/FFXI-PS2.git
+[submodule "vendor/XIKIT-GRAPHICS-SDK"]
+	path = vendor/XIKIT-GRAPHICS-SDK
+	url = https://github.com/WGINC/XIKIT-GRAPHICS-SDK.git
+[submodule "vendor/Ashita-v4beta"]
+	path = vendor/Ashita-v4beta
+	url = https://github.com/WGINC/Ashita-v4beta.git
