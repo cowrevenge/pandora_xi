@@ -13,5 +13,5 @@ uint32_t eax = arg1 + 0xBu;
 
     *out_edx = in_edx;   /* original never writes edx */
     return eax;
-    return 0u;
+    return eax;
 }
