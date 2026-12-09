@@ -101,10 +101,26 @@ def transpile(entry, txt, layout, names, cls):
         return None, None, None, 'no cow_fn_<e>(Guest*) body'
     if not adapter:
         return None, None, None, 'no adapter block'
+    param_names = []
+    param_decls = []
     contract = re.search(r'COW_CONTRACT\s+ret=(\w+)\s+stack_args=(\d+)', txt)
-    if not contract:
-        return None, None, None, 'no COW_CONTRACT'
-    ret_kind, stack_args = contract.group(1), int(contract.group(2))
+    if contract:
+        ret_kind, stack_args = contract.group(1), int(contract.group(2))
+    else:
+        # The Ghidra lifts carry no COW_CONTRACT: their parameters are ALREADY C parameters
+        # (`void cow_lift_<e>(Guest* g, CowU32 param_1, CowU32 param_2)`), which is why they were
+        # all refused as "no COW_CONTRACT". Read the real signature instead of demanding the
+        # comment that only rise emits.
+        sig = re.search(r'(\w[\w\s\*]*?)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g([^)]*)\)\s*\{', txt)
+        if not sig:
+            return None, None, None, 'no COW_CONTRACT and no readable signature'
+        ret_kind = 'void' if sig.group(1).strip() in ('void',) else 'u32'
+        gparams = [p.strip() for p in sig.group(2).split(',') if p.strip()]
+        stack_args = 0
+        param_names = [p.split()[-1] for p in gparams]
+        param_decls = list(gparams)
+    orig_fn = re.search(r'\b(cow_(?:fn|lift)_[0-9a-f]+)\s*\(', txt)
+    orig_fn = orig_fn.group(1) if orig_fn else 'cow_fn_%s' % entry
     if re.search(r'COW_BLOCK_ENTRY', txt.split('/* COW_ADAPTER BEGIN')[0]):
         return None, None, None, 'mid-function block entries'
 
@@ -147,8 +163,6 @@ def transpile(entry, txt, layout, names, cls):
         if name == self_var:
             continue
         in_regs[name] = reg
-    if self_var is None:
-        return None, None, None, 'no this pointer bound'
     rest = '\n'.join(rest_lines)
     # writes to the machine: g->reg = X becomes a through-parameter the shim copies back
     def _w(m):
@@ -186,6 +200,8 @@ def transpile(entry, txt, layout, names, cls):
     cls_name = hit[0]
 
     types = {self_var: 'struct %s *' % cls_name} if self_var else {}
+    for pn in param_names:
+        types[pn] = 'uint32_t'
     for v, _off in stack_args_vars:
         types[v] = 'uint32_t'
     for v, _r in in_regs.items():
@@ -316,6 +332,8 @@ def transpile(entry, txt, layout, names, cls):
     # --- signatures
     args = []
     marsh = []
+    for pn in param_names:               # Ghidra lifts: their params are already C parameters
+        args.append('uint32_t %s' % pn)
     if self_var:
         args.append('struct %s *%s' % (cls_name, self_var))
         marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
@@ -355,19 +373,35 @@ def transpile(entry, txt, layout, names, cls):
     tail = ''
     for r in outs:
         tail += '    g->%s = out_%s_v;\n' % (r, r)
-    _argv = ', '.join(([self_var] if self_var else []) + [v for v, _o in stack_args_vars]
+    _argv = ', '.join(param_names + ([self_var] if self_var else [])
+                      + [v for v, _o in stack_args_vars]
                       + [v for v, _r in sorted(in_regs.items())]
                       + ['&out_%s_v' % r for r in outs])
+    shim_sig = ', '.join(['Guest* g'] + param_decls)
+    if param_names:
+        # Ghidra lift: the parameters arrive as real arguments; forward them unchanged
+        marsh = ['    /* params arrive from the adapter: %s */' % ', '.join(param_names)] + marsh
+    # The shim's return type is decided by what THEIR ADAPTER does with the call, not by the
+    # contract comment: an adapter that writes `const uint32_t r = <fn>(g);` needs a value even
+    # where the contract says ret=void, and one that calls it as a statement must not be handed one.
+    adapter_wants_value = bool(re.search(r'=\s*%s\s*\(' % re.escape(orig_fn), adapter))
     if rtype == 'void':
-        call = '    %s(%s);\n    uint32_t r = 0u;\n' % (fname, _argv)
+        if adapter_wants_value:
+            call = '    uint32_t r = (%s(%s), 0u);\n' % (fname, _argv)
+            shim_ret, shim_tail = 'uint32_t', '    return r;\n'
+        else:
+            call = '    %s(%s);\n' % (fname, _argv)
+            shim_ret, shim_tail = 'void', ''
     else:
         call = '    uint32_t r = %s(%s);\n' % (fname, _argv)
+        shim_ret, shim_tail = 'uint32_t', '    return r;\n'
     # include the .c, not just the .h: the prover's build compiles ONE TU per entry
     # (cow_<e>.c), so a sibling .c would never be linked (LNK2019 on our own function).
     shim = ('/* generated shim: Guest marshalling + the vendor adapter, around our native body */\n'
             '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "%s.c"\n\n'
-            'uint32_t cow_fn_%s(Guest* g)\n{\n%s%s%s    return r;\n}\n\n%s\n'
-            % (stem, entry, '\n'.join(marsh), call, tail, adapter))
+            '%s %s(%s)\n{\n%s\n%s%s}\n\n%s\n'
+            % (stem, shim_ret, orig_fn, shim_sig, '\n'.join(marsh), call, tail + shim_tail,
+               adapter))
     return native, header, shim, ''
 
 
