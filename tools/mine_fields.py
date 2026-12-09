@@ -279,13 +279,19 @@ def mine_unit(txt):
         if off in acc:
             acc[off][key] = True
 
-    # arithmetic / comparison use of the VALUE at that offset: `rd32(self + K) ^ x`, `x & rd32(...)`,
-    # `if (rd32(self + K) == 0)`. A field used this way is not a pointer, whatever else it is used for.
+    # Arithmetic / non-null comparison use of the VALUE at that offset. A comparison against ZERO
+    # is deliberately NOT counted: `if (rd32(self + K) == 0u)` is a null test, which is exactly how
+    # a pointer is used - calling it value-use turned 558 genuine pointers into 'conflict'. Real
+    # value-use is +,-,*,/,^,&,| or an ordering/inequality test against something that is not 0.
+    ARITH_OPS = r'[\^\&\|\+\-\*/]'
+    CMP_OPS = r'<=|>=|<|>|==|!='
+    NEG_ZERO = r'(?!\s*0[uU]?\s*[);,]\s*)'
     for m in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
-                         r'\s*(?:[\^\&\|\+\-\*/]|==|!=|<=|>=|<|>)' % OP_ALTS, body):
+                         r'\s*(?:%s|%s%s)' % (OP_ALTS, ARITH_OPS, CMP_OPS, NEG_ZERO), body):
         note(offset_of(m.group(1)), 'arith')
-    for m in re.finditer(r'(?:[\^\&\|\+\-\*/]|==|!=|<=|>=|<|>)\s*(?:\(+\s*(?:uint8_t|uint16_t|uint32_t|int)\s*\)+\s*)?'
-                         r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)' % OP_ALTS, body):
+    for m in re.finditer(r'(?:%s|%s%s)\s*(?:\(+\s*(?:uint8_t|uint16_t|uint32_t|int)\s*\)+\s*)?'
+                         r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+                         % (ARITH_OPS, CMP_OPS, NEG_ZERO, OP_ALTS), body):
         note(offset_of(m.group(1)), 'arith')
     # address use
     # which locals hold a value read from self, and are any of them used as an address?
