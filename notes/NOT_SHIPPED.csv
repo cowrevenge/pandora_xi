@@ -1,8 +1,8 @@
 entry,state,why,blocks,clean,decided_by
-10002db0,nocompile,compile_blocked,,,judge
-10002dd0,nocompile,compile_blocked,,,judge
-10002df0,nocompile,compile_blocked,,,judge
-10002e10,nocompile,compile_blocked,,,judge
+10002db0,fail,st0,3/3,6,judge
+10002dd0,fail,st0,3/3,10,judge
+10002df0,fail,st0,3/3,6,judge
+10002e10,fail,st0,3/3,10,judge
 10004ee0,gold,,18/18,100,judge
 10005100,fail,eax,10/10,182,judge
 10005600,fail,memory,23/24,880,judge
@@ -16,29 +16,20 @@ entry,state,why,blocks,clean,decided_by
 1000d690,gold,,4/4,100,judge
 1000d6a0,gold,,4/4,100,judge
 10010360,error,link_error,,,judge
-10014d20,nocompile,compile_blocked,,,judge
-10014d70,nocompile,compile_blocked,,,judge
-10014d80,nocompile,compile_blocked,,,judge
+10014d20,fail,st0,0/11,,judge
 10014e60,fail,eax,0/5,,judge
-10014e70,nocompile,compile_blocked,,,judge
 10014e80,fail,eax,0/5,,judge
-10014e90,nocompile,compile_blocked,,,judge
-10014ea0,nocompile,compile_blocked,,,judge
 10014eb0,fail,eax,0/5,,judge
-10014ec0,nocompile,compile_blocked,,,judge
 10014ed0,fail,eax,0/5,,judge
 10015080,fail,out-of-region write,5/5,1104,judge
-100150a0,nocompile,compile_blocked,,,judge
 100150b0,fail,eax,0/5,,judge
 100150c0,fail,out-of-region write,5/5,1122,judge
 10015270,gold,,4/4,100,judge
 10015280,gold,,4/4,100,judge
 100152b0,gold,,4/4,100,judge
-100152c0,nocompile,compile_blocked,,,judge
-100152d0,nocompile,compile_blocked,,,judge
 10015340,gold,,4/4,100,judge
 10015350,gold,,3/3,100,judge
-100154f0,nocompile,compile_blocked,,,judge
+100154f0,fail,st0,7/7,8,judge
 100155c0,gold,,5/5,100,judge
 100155d0,gold,,4/4,100,judge
 100155e0,gold,,5/5,100,judge
@@ -48,19 +39,16 @@ entry,state,why,blocks,clean,decided_by
 10015620,gold,,5/5,100,judge
 10015630,gold,,5/5,100,judge
 10015760,fail,eax,0/16,,judge
-10017100,nocompile,compile_blocked,,,judge
-100195c0,nocompile,compile_blocked,,,judge
-100196b0,nocompile,compile_blocked,,,judge
-1001a830,nocompile,compile_blocked,,,judge
+10017100,fail,eax,25/25,21,judge
 1001a850,fail,out-of-region write,5/5,924,judge
-1001b590,nocompile,compile_blocked,,,judge
+1001b590,fail,memory,26/26,1334,judge
 1001e050,fail,out-of-region write,5/5,686,judge
 1001e070,fail,memory,11/11,8,judge
 1001e2f0,fail,eax,0/15,,judge
 1001e6c0,error,link_error,,,judge
 1001e8f0,fail,memory,8/8,6,judge
-10022380,nocompile,compile_blocked,,,judge
-100223b0,nocompile,compile_blocked,,,judge
+10022380,fail,st0,11/14,6,judge
+100223b0,fail,st0,14/14,31,judge
 100223e0,nocompile,compile_blocked,,,judge
 10022470,fail,memory,2/26,,judge
 100231f0,error,link_error,,,judge
@@ -80,8 +68,8 @@ entry,state,why,blocks,clean,decided_by
 100272e0,fail,memory,13/13,41,judge
 10027370,fail,memory,9/9,24,judge
 10027390,fail,memory,10/10,73,judge
-100273f0,nocompile,compile_blocked,,,judge
-10027420,nocompile,compile_blocked,,,judge
+100273f0,fail,eax,0/16,,judge
+10027420,fail,eax,0/17,,judge
 10027450,nocompile,compile_blocked,,,judge
 10027480,nocompile,compile_blocked,,,judge
 100279f0,fail,eax,0/35,,judge
@@ -108,17 +96,7 @@ entry,state,why,blocks,clean,decided_by
 10034170,fail,out-of-region write,5/5,716,judge
 100361f0,timeout,loop_timeout,,,judge
 10036820,error,link_error,,,judge
-10036830,gold,,27/27,100,judge
 10036980,fail,memory,0/5,,judge
-10036b70,gold,,3/3,100,judge
-10036b80,timeout,loop_timeout,,,judge
-10037280,timeout,loop_timeout,,,judge
-10037290,timeout,loop_timeout,,,judge
-10038a20,timeout,loop_timeout,,,judge
-10038a60,timeout,loop_timeout,,,judge
-10039440,timeout,loop_timeout,,,judge
-100395d0,timeout,loop_timeout,,,judge
-10039760,timeout,loop_timeout,,,judge
 1003aa20,nocompile,compile_blocked,,,judge
 1003ab50,nocompile,compile_blocked,,,judge
 1003b3c0,nocompile,compile_blocked,,,judge
@@ -191,15 +169,12 @@ entry,state,why,blocks,clean,decided_by
 1006c080,nocompile,compile_blocked,,,judge
 1006c090,nocompile,compile_blocked,,,judge
 1006c0a0,nocompile,compile_blocked,,,judge
-1006ccc0,gold,,3/3,100,judge
-1006ccd0,gold,,3/3,100,judge
 1006ce40,nocompile,compile_blocked,,,judge
 1006d190,nocompile,compile_blocked,,,judge
 1006d380,fail,memory,12/12,45,judge
 1006d3e0,nocompile,compile_blocked,,,judge
 1006d460,fail,eax,36/36,12,judge
 10071240,fail,edx,13/13,289,judge
-10071d60,gold,,3/3,100,judge
 10071e90,silver,,17/18,348,judge
 10071fd0,nocompile,compile_blocked,,,judge
 10072000,nocompile,compile_blocked,,,judge
@@ -538,6 +513,7 @@ entry,state,why,blocks,clean,decided_by
 1017a630,fail,fault,0/39,,judge
 1017ad90,fail,fault,0/30,,judge
 1017b4b0,fail,fault,0/13,,judge
+10183d70,nocompile,compile_blocked,,,judge
 10189810,fail,memory,8/8,7,judge
 10189bd0,silver,,51/52,542,judge
 10189c60,fail,out-of-region write,16/16,809,judge
@@ -724,9 +700,6 @@ entry,state,why,blocks,clean,decided_by
 102dbb79,nocompile,compile_blocked,,,judge
 102de762,weak,,48/102,574,judge
 102de9f4,weak,,40/59,467,judge
-102dea8f,timeout,loop_timeout,,,judge
-102debdb,timeout,loop_timeout,,,judge
-102ded08,timeout,loop_timeout,,,judge
 102ef121,fail,out-of-region write,7/7,717,judge
 102efd3a,fail,fault,0/11,,judge
 102efd96,fail,memory,13/18,112,judge

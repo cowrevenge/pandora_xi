@@ -31,7 +31,7 @@ python tools/gen_classes.py       # types/classes.h, types/check32.c, types/UNKN
 | native typed C | 4,652 (125 still carry a guest shape) |
 | compiled x64 (0 errors, 0 pointer-width warnings) | 4,756 (21 listed in `build/x64_fails.txt`) |
 | compiled x86 | 4,759 (18) |
-| judged (gold **and** survived sabotage) | 3,726 of 3,757 gold |
+| judged (gold **and** survived sabotage) | 3,773 of 3,799 gold |
 | x64 DLL | LINKED, 4,756 objects, 0 linker errors |
 
 This pass took three classes that blocked the most units: the mid-function **block entries**
@@ -117,11 +117,30 @@ function definition defines no macro. `rdf80`/`wrf80` is refused by name per rul
 80-bit long double on this target), and a lift's tail-jump `return;` in a non-void function now claims
 `eax` **and logs that it is a claim**, so the judge decides instead of us hiding it.
 
-**Honest state:** `compiled` moved 4,612 -> 4,756, but `judged` did not move. The 149 units using the
-x87 model are listed: the prover files them `nocompile / compile_blocked`, yet its own compile log for
-them shows no error and the link returns 0 - so it is the prover's generic attribution bucket, and the
-next step there is `build/lift_pnx/syntax_unparsed.log`, not more state authoring. They are in
-`notes/NOT_SHIPPED.csv`, and the two numbers stay separate rather than one flattering one.
+**Honest state:** `compiled` moved 4,612 -> 4,756 and `judged` 3,726 -> **3,773** (gold 3,799).
+
+The x87 rows were initially filed `nocompile / compile_blocked` by the prover, and the fresh evidence
+(`build/prover_stdout.py`, which prints the log the prover named but could not attribute) showed it was
+**our bug, not the prover's**:
+
+```
+judge_tree\xi_native.h(192): error C2084: function 'uint32_t cow_f2bits(double)' already has a body
+```
+
+Every judge shim includes the vendor's `layout/cow_rise.h` before our unit, and that header already
+defines those five helpers. My `#ifndef XI_NATIVE_BIT_HELPERS` sentinel could not see them - **a
+function definition defines no macro** - so MSVC saw two bodies and the prover gave up on the row. It
+was standing down behind the vendor's own include guard (`COW_LAYOUT_RISE_H`) that fixed it, the same
+device this file already uses for `cow_mulu`. Verified with a known-answer control: a row that was gold
+comes back gold, and the x87 rows now return real verdicts instead of `nocompile`.
+
+That collision was live for every unit the moment I added the helpers, which is why the re-queue was
+`NO_ANSWER` only (`nocompile`/`error`/`timeout` - the vendor's own phrase is "the machinery did not
+answer"), never a gold: a proved unit cannot be downgraded by a re-ask.
+
+Still open on this class: the x87 rows that judge now report `fail / st0` - a genuine float-fidelity
+disagreement on the compared register, which is the next thing to work, not a tooling problem. The
+remaining `nocompile`/`error` rows are in `notes/NOT_SHIPPED.csv` with their reasons.
 
 ## Pass: identifying the unit's own function, and STEP1 output 4
 

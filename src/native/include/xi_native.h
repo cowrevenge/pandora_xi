@@ -187,7 +187,12 @@ static inline double xi_fpop(double *st, unsigned *top)
  * are copied rather than re-derived (re-deriving risks disagreeing with the side we are judged
  * against). Guarded by a sentinel of our own: a function definition defines no macro, so
  * `#ifndef cow_f2bits` never guards anything and a TU that reaches this header twice gets it twice. */
-#ifndef XI_NATIVE_BIT_HELPERS
+#if !defined(XI_NATIVE_BIT_HELPERS) && !defined(COW_LAYOUT_RISE_H)
+/* COW_LAYOUT_RISE_H is the VENDOR's include guard: the judge shim includes layout/cow_rise.h before
+ * our unit, and that header already defines these five. A function definition defines no macro, so
+ * our own sentinel could not see them - MSVC then said C2084 'already has a body' for all five and the
+ * prover filed the row nocompile. Stand down when the vendor's copy is already in this TU; supply them
+ * when it is not (the x64 DLL build, where a native unit sees only its own header and this one). */
 #define XI_NATIVE_BIT_HELPERS
 static inline uint32_t cow_f2bits(double x)
 {
