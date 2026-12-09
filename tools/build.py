@@ -50,7 +50,8 @@ GUEST_TELLS = [
     (r'\bsp0\b', 'sp0 slot'),
     (r'\bCOW_IMG\s*\(', 'COW_IMG'),
     (r'\bg->', 'g->'),
-    (r'\bcow_(?:this)?call|\bcow_bridge_', 'guest call'),
+    (r'\bcow_(?:this)?call|\bcow_bridge_|\bcow_(?:this)?(?:this)?(?:cdecl|stdcall|fastcall)'
+    r'|\bcow_call_regs|\bcow_call_va', 'guest call'),
     (r'\bCOW_AT\s*\(|\bCOW_BLOCK_ENTRY\b', 'block entry'),
 ]
 

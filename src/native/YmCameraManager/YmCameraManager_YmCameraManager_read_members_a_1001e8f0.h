@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmCameraManager_YmCameraManager_read_members_a(uint32_t param_1, uint32_t param_2);
+void YmCameraManager_YmCameraManager_read_members_a(uint32_t *param_1, uint32_t param_2);

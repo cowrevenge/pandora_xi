@@ -129,6 +129,26 @@
   "ret": "void",
   "self": false
  },
+ "10009640": {
+  "header": "KO_MapLocation_fn_10009640_10009640.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 5,
+  "n_stack": 0,
+  "name": "KO_MapLocation_fn_10009640",
+  "ret": "void",
+  "self": false
+ },
+ "10009670": {
+  "header": "KO_MapLocation_fn_10009670_10009670.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "KO_MapLocation_fn_10009670",
+  "ret": "void",
+  "self": false
+ },
  "1000a7e0": {
   "header": "CDx_return_true_indirect_1000a7e0.h",
   "n_in": 1,
@@ -539,6 +559,16 @@
   "ret": "void",
   "self": false
  },
+ "10019240": {
+  "header": "CXiTimer_fn_10019240_10019240.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CXiTimer_fn_10019240",
+  "ret": "void",
+  "self": false
+ },
  "10019640": {
   "header": "KzQue_ControlBlendWeight_10019640.h",
   "n_in": 0,
@@ -599,6 +629,16 @@
   "ret": "void",
   "self": false
  },
+ "1001bbb0": {
+  "header": "KzAfterImage_KzAfterImage_shift_trail_history_1001bbb0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KzAfterImage_KzAfterImage_shift_trail_history",
+  "ret": "void",
+  "self": false
+ },
  "1001cf80": {
   "header": "ModelTranslucent_ReturnSelf_1001cf80.h",
   "n_in": 0,
@@ -629,13 +669,23 @@
   "ret": "void",
   "self": false
  },
- "1001e7d0": {
-  "header": "YmCameraManager_YmCameraManager_translate_1001e7d0.h",
+ "1001e2d0": {
+  "header": "YmCameraManager_fn_1001e2d0_1001e2d0.h",
   "n_in": 0,
   "n_outs": 0,
-  "n_plain": 2,
+  "n_plain": 1,
   "n_stack": 0,
-  "name": "YmCameraManager_YmCameraManager_translate",
+  "name": "YmCameraManager_fn_1001e2d0",
+  "ret": "u32",
+  "self": false
+ },
+ "1001e2f0": {
+  "header": "YmCameraManager_fn_1001e2f0_1001e2f0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "YmCameraManager_fn_1001e2f0",
   "ret": "void",
   "self": false
  },
@@ -749,16 +799,6 @@
   "ret": "void",
   "self": false
  },
- "10027340": {
-  "header": "KzObject_fn_10027340_10027340.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 3,
-  "n_stack": 0,
-  "name": "KzObject_fn_10027340",
-  "ret": "void",
-  "self": false
- },
  "10027990": {
   "header": "MathVector_ReturnThis_10027990.h",
   "n_in": 0,
@@ -846,6 +886,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "KzObject_GetOsmResFile",
+  "ret": "void",
+  "self": false
+ },
+ "10029f50": {
+  "header": "KzOSM_KzOSM_compute_10029f50.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "KzOSM_KzOSM_compute",
+  "ret": "void",
+  "self": false
+ },
+ "1002a9e0": {
+  "header": "KzObject_fn_1002a9e0_1002a9e0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "KzObject_fn_1002a9e0",
   "ret": "void",
   "self": false
  },
@@ -1469,6 +1529,16 @@
   "ret": "void",
   "self": false
  },
+ "10052960": {
+  "header": "YmGenerater_fn_10052960_10052960.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmGenerater_fn_10052960",
+  "ret": "void",
+  "self": false
+ },
  "100529a0": {
   "header": "ElemGenerate_11YmGeneraterFP6YmElem_get_member_ptr_helper_100529a0.h",
   "n_in": 0,
@@ -1519,6 +1589,26 @@
   "ret": "void",
   "self": false
  },
+ "10052c50": {
+  "header": "YmLightMapMmdElem_YmLightMapMmdElem_GetMultiTexAlpha_10052c50.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmLightMapMmdElem_YmLightMapMmdElem_GetMultiTexAlpha",
+  "ret": "void",
+  "self": false
+ },
+ "10052c60": {
+  "header": "YmLightMapMmdElem_YmLightMapMmdElem_SetSahdowAlpha_10052c60.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmLightMapMmdElem_YmLightMapMmdElem_SetSahdowAlpha",
+  "ret": "void",
+  "self": false
+ },
  "10052d30": {
   "header": "DistInit_ReturnSelf_10052d30.h",
   "n_in": 0,
@@ -1549,6 +1639,16 @@
   "ret": "void",
   "self": false
  },
+ "10052e50": {
+  "header": "YmDistVumElem_YmDistVumElem_SetMultiTexAlpha_10052e50.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmDistVumElem_YmDistVumElem_SetMultiTexAlpha",
+  "ret": "void",
+  "self": false
+ },
  "10052f40": {
   "header": "YmDistMmdElem_YmDistMmdElem_IsElemKind_10052f40.h",
   "n_in": 0,
@@ -1556,6 +1656,16 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "YmDistMmdElem_YmDistMmdElem_IsElemKind",
+  "ret": "void",
+  "self": false
+ },
+ "10052f50": {
+  "header": "YmDistMmdElem_YmDistMmdElem_SetMultiTexAlpha_10052f50.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmDistMmdElem_YmDistMmdElem_SetMultiTexAlpha",
   "ret": "void",
   "self": false
  },
@@ -1689,6 +1799,16 @@
   "ret": "void",
   "self": false
  },
+ "100573b0": {
+  "header": "YmSchedulerTask_fn_100573b0_100573b0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmSchedulerTask_fn_100573b0",
+  "ret": "void",
+  "self": false
+ },
  "1005e100": {
   "header": "CMoSchedularTask_Interpret_return_constant_helper_1005e100.h",
   "n_in": 0,
@@ -1696,6 +1816,16 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "CMoSchedularTask_Interpret_return_constant_helper",
+  "ret": "void",
+  "self": false
+ },
+ "1005e150": {
+  "header": "YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret_1005e150.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret",
   "ret": "void",
   "self": false
  },
@@ -1716,26 +1846,6 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "PathDriveActorTask_GetYmObject",
-  "ret": "void",
-  "self": false
- },
- "1005ed30": {
-  "header": "PathDriveActorTask_fn_1005ed30_1005ed30.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 3,
-  "n_stack": 0,
-  "name": "PathDriveActorTask_fn_1005ed30",
-  "ret": "void",
-  "self": false
- },
- "1005ed90": {
-  "header": "PathDriveActorTask_fn_1005ed90_1005ed90.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 2,
-  "n_stack": 0,
-  "name": "PathDriveActorTask_fn_1005ed90",
   "ret": "void",
   "self": false
  },
@@ -1936,16 +2046,6 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "CMoProcessor_empty_c",
-  "ret": "void",
-  "self": false
- },
- "1006d680": {
-  "header": "CMoProcessor_fn_1006d680_1006d680.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 3,
-  "n_stack": 0,
-  "name": "CMoProcessor_fn_1006d680",
   "ret": "void",
   "self": false
  },
@@ -2186,6 +2286,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YmResource_Open",
+  "ret": "void",
+  "self": false
+ },
+ "10072a50": {
+  "header": "YmResource_fn_10072a50_10072a50.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmResource_fn_10072a50",
   "ret": "void",
   "self": false
  },
@@ -2849,6 +2959,26 @@
   "ret": "void",
   "self": false
  },
+ "10082370": {
+  "header": "XiActor_XiActor_set_debug_chara_no_10082370.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_set_debug_chara_no",
+  "ret": "void",
+  "self": false
+ },
+ "10082380": {
+  "header": "XiActor_XiActor_get_debug_chara_no_10082380.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_get_debug_chara_no",
+  "ret": "void",
+  "self": false
+ },
  "10082390": {
   "header": "XiActor_XiActor_return_zero_vslot141_10082390.h",
   "n_in": 0,
@@ -3469,6 +3599,56 @@
   "ret": "void",
   "self": false
  },
+ "100827c0": {
+  "header": "XiActor_XiActor_is_chocobo_riding_kind_100827c0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_is_chocobo_riding_kind",
+  "ret": "void",
+  "self": false
+ },
+ "100827f0": {
+  "header": "XiActor_XiActor_IsMount_100827f0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_IsMount",
+  "ret": "void",
+  "self": false
+ },
+ "10082840": {
+  "header": "XiActor_XiActor_is_sub_actor_kind_seventeen_10082840.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_is_sub_actor_kind_seventeen",
+  "ret": "void",
+  "self": false
+ },
+ "10082850": {
+  "header": "XiActor_XiActor_SetChair_10082850.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_SetChair",
+  "ret": "void",
+  "self": false
+ },
+ "10082860": {
+  "header": "XiActor_XiActor_IsChair_10082860.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_IsChair",
+  "ret": "void",
+  "self": false
+ },
  "10082880": {
   "header": "XiActor_XiActor_IsChairStatus_10082880.h",
   "n_in": 0,
@@ -3476,6 +3656,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "XiActor_XiActor_IsChairStatus",
+  "ret": "void",
+  "self": false
+ },
+ "100828a0": {
+  "header": "XiActor_fn_100828a0_100828a0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiActor_fn_100828a0",
+  "ret": "void",
+  "self": false
+ },
+ "100828b0": {
+  "header": "XiActor_CXiActor_IsA4InRange25To34_100828b0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_CXiActor_IsA4InRange25To34",
   "ret": "void",
   "self": false
  },
@@ -3489,6 +3689,26 @@
   "ret": "void",
   "self": false
  },
+ "100828f0": {
+  "header": "XiActor_fn_100828f0_100828f0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiActor_fn_100828f0",
+  "ret": "void",
+  "self": false
+ },
+ "10082900": {
+  "header": "XiActor_CXiActor_IsA4InRange35To3C_10082900.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_CXiActor_IsA4InRange35To3C",
+  "ret": "void",
+  "self": false
+ },
  "10082930": {
   "header": "CXiAtelActor_IsAtelTypeInRange53to60_10082930.h",
   "n_in": 0,
@@ -3499,6 +3719,16 @@
   "ret": "void",
   "self": false
  },
+ "10082960": {
+  "header": "XiActor_fn_10082960_10082960.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_fn_10082960",
+  "ret": "void",
+  "self": false
+ },
  "10082990": {
   "header": "CXiAtelActor_IsParamAtelType82_10082990.h",
   "n_in": 0,
@@ -3506,6 +3736,16 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "CXiAtelActor_IsParamAtelType82",
+  "ret": "void",
+  "self": false
+ },
+ "100829c0": {
+  "header": "XiActor_fn_100829c0_100829c0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_fn_100829c0",
   "ret": "void",
   "self": false
  },
@@ -3649,6 +3889,16 @@
   "ret": "void",
   "self": false
  },
+ "100849c0": {
+  "header": "XiActor_XiActor_set_attachment_flag_bit7_100849c0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_set_attachment_flag_bit7",
+  "ret": "void",
+  "self": false
+ },
  "10084ef0": {
   "header": "YmResource_fn_10084ef0_10084ef0.h",
   "n_in": 0,
@@ -3656,6 +3906,56 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "YmResource_fn_10084ef0",
+  "ret": "void",
+  "self": false
+ },
+ "10085000": {
+  "header": "XiActor_fn_10085000_10085000.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiActor_fn_10085000",
+  "ret": "void",
+  "self": false
+ },
+ "10085500": {
+  "header": "XiActor_fn_10085500_10085500.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_fn_10085500",
+  "ret": "void",
+  "self": false
+ },
+ "10085ab0": {
+  "header": "XiActor_XiActor_clear_flag_10085ab0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_clear_flag",
+  "ret": "void",
+  "self": false
+ },
+ "10085ac0": {
+  "header": "XiActor_XiActor_set_flag_10085ac0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_set_flag",
+  "ret": "void",
+  "self": false
+ },
+ "10085bf0": {
+  "header": "XiActor_XiActor_set_draw_distance_10085bf0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_set_draw_distance",
   "ret": "void",
   "self": false
  },
@@ -3679,6 +3979,26 @@
   "ret": "void",
   "self": false
  },
+ "10087670": {
+  "header": "XiSkeletonActor_fn_10087670_10087670.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_fn_10087670",
+  "ret": "u32",
+  "self": false
+ },
+ "10087dc0": {
+  "header": "XiAtelBuff_fn_10087dc0_10087dc0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelBuff_fn_10087dc0",
+  "ret": "void",
+  "self": false
+ },
  "10089f80": {
   "header": "XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step_10089f80.h",
   "n_in": 0,
@@ -3686,6 +4006,16 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step",
+  "ret": "void",
+  "self": false
+ },
+ "1008a160": {
+  "header": "XiAtelBuff_XiAtelBuff_set_default_motion_names_1008a160.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelBuff_XiAtelBuff_set_default_motion_names",
   "ret": "void",
   "self": false
  },
@@ -3719,6 +4049,36 @@
   "ret": "void",
   "self": false
  },
+ "1008e130": {
+  "header": "XiAtelBuff_fn_1008e130_1008e130.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelBuff_fn_1008e130",
+  "ret": "void",
+  "self": false
+ },
+ "1008e140": {
+  "header": "XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState_1008e140.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState",
+  "ret": "void",
+  "self": false
+ },
+ "1008e150": {
+  "header": "XiActor_CXiActor_IsFlag1d0Clear_1008e150.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_CXiActor_IsFlag1d0Clear",
+  "ret": "void",
+  "self": false
+ },
  "10093da0": {
   "header": "Acter_Nop_10093da0.h",
   "n_in": 0,
@@ -3739,6 +4099,16 @@
   "ret": "void",
   "self": false
  },
+ "100956f0": {
+  "header": "XiAtelBuff_fn_100956f0_100956f0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiAtelBuff_fn_100956f0",
+  "ret": "void",
+  "self": false
+ },
  "10096610": {
   "header": "XiControlActor_XiControlActor_return_true_10096610.h",
   "n_in": 1,
@@ -3746,6 +4116,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "XiControlActor_XiControlActor_return_true",
+  "ret": "void",
+  "self": false
+ },
+ "10098180": {
+  "header": "XiAtelBuff_fn_10098180_10098180.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelBuff_fn_10098180",
   "ret": "void",
   "self": false
  },
@@ -3767,6 +4147,16 @@
   "n_stack": 0,
   "name": "actor_index_is_pc_range",
   "ret": "u32",
+  "self": false
+ },
+ "1009aca0": {
+  "header": "XiAtelBuff_XiAtelBuff_read_members_for_ObjectNew_1009aca0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelBuff_XiAtelBuff_read_members_for_ObjectNew",
+  "ret": "void",
   "self": false
  },
  "1009ceb0": {
@@ -3919,6 +4309,36 @@
   "ret": "void",
   "self": false
  },
+ "100a45a0": {
+  "header": "XiControlActor_XiControlActor_SetStatus_100a45a0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiControlActor_XiControlActor_SetStatus",
+  "ret": "void",
+  "self": false
+ },
+ "100a45c0": {
+  "header": "XiControlActor_XiControlActor_SetStatusEvent_100a45c0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiControlActor_XiControlActor_SetStatusEvent",
+  "ret": "void",
+  "self": false
+ },
+ "100a45d0": {
+  "header": "XiControlActor_XiControlActor_GetStatusEvent_100a45d0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiControlActor_XiControlActor_GetStatusEvent",
+  "ret": "void",
+  "self": false
+ },
  "100a4600": {
   "header": "XiControlActor_XiControlActor_return_zero_vslot141_100a4600.h",
   "n_in": 0,
@@ -3926,6 +4346,26 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "XiControlActor_XiControlActor_return_zero_vslot141",
+  "ret": "void",
+  "self": false
+ },
+ "100a4710": {
+  "header": "XiCollisionActor_XiCollisionActor_get_current_area_id_100a4710.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiCollisionActor_XiCollisionActor_get_current_area_id",
+  "ret": "void",
+  "self": false
+ },
+ "100a4720": {
+  "header": "XiCollisionActor_XiCollisionActor_empty_vslot253_100a4720.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiCollisionActor_XiCollisionActor_empty_vslot253",
   "ret": "void",
   "self": false
  },
@@ -3949,6 +4389,86 @@
   "ret": "void",
   "self": false
  },
+ "100a4790": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot150_100a4790.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot150",
+  "ret": "void",
+  "self": false
+ },
+ "100a47a0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot151_100a47a0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot151",
+  "ret": "void",
+  "self": false
+ },
+ "100a47b0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_return_false_vslot152_100a47b0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_return_false_vslot152",
+  "ret": "void",
+  "self": false
+ },
+ "100a47c0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_return_false_vslot128_100a47c0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_return_false_vslot128",
+  "ret": "void",
+  "self": false
+ },
+ "100a47d0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot127_100a47d0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot127",
+  "ret": "void",
+  "self": false
+ },
+ "100a47f0": {
+  "header": "XiSkeletonActor_fn_100a47f0_100a47f0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_fn_100a47f0",
+  "ret": "void",
+  "self": false
+ },
+ "100a4800": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot247_100a4800.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot247",
+  "ret": "void",
+  "self": false
+ },
+ "100a4810": {
+  "header": "XiSkeletonActor_fn_100a4810_100a4810.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_fn_100a4810",
+  "ret": "void",
+  "self": false
+ },
  "100a4820": {
   "header": "XiSkeletonActor_XiSkeletonActor_return_false_100a4820.h",
   "n_in": 1,
@@ -3956,6 +4476,156 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "XiSkeletonActor_XiSkeletonActor_return_false",
+  "ret": "void",
+  "self": false
+ },
+ "100a4850": {
+  "header": "XiSkeletonActor_XiSkeletonActor_GetCameraDistance_100a4850.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_GetCameraDistance",
+  "ret": "void",
+  "self": false
+ },
+ "100a4a00": {
+  "header": "XiSkeletonActor_CXiSkeletonActor_IsEffectFlag8_100a4a00.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_CXiSkeletonActor_IsEffectFlag8",
+  "ret": "void",
+  "self": false
+ },
+ "100a4a50": {
+  "header": "XiSkeletonActor_CXiSkeletonActor_IsConstrain2_100a4a50.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_CXiSkeletonActor_IsConstrain2",
+  "ret": "void",
+  "self": false
+ },
+ "100a4a90": {
+  "header": "XiSkeletonActor_XiSkeletonActor_return_false_vslot41_100a4a90.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_return_false_vslot41",
+  "ret": "void",
+  "self": false
+ },
+ "100a4aa0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot42_100a4aa0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot42",
+  "ret": "void",
+  "self": false
+ },
+ "100a4ab0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_return_false_vslot43_100a4ab0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_return_false_vslot43",
+  "ret": "void",
+  "self": false
+ },
+ "100a4ac0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot44_100a4ac0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot44",
+  "ret": "void",
+  "self": false
+ },
+ "100a4ad0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_return_false_vslot45_100a4ad0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_return_false_vslot45",
+  "ret": "void",
+  "self": false
+ },
+ "100a4ae0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot46_100a4ae0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot46",
+  "ret": "void",
+  "self": false
+ },
+ "100a4af0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_ConstructFromData_100a4af0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_ConstructFromData",
+  "ret": "void",
+  "self": false
+ },
+ "100a4b00": {
+  "header": "XiSkeletonActor_XiSkeletonActor_set_is_setup_done_100a4b00.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_set_is_setup_done",
+  "ret": "void",
+  "self": false
+ },
+ "100a4b10": {
+  "header": "XiSkeletonActor_XiSkeletonActor_return_false_vslot49_100a4b10.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_return_false_vslot49",
+  "ret": "void",
+  "self": false
+ },
+ "100a4b20": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot50_100a4b20.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot50",
+  "ret": "void",
+  "self": false
+ },
+ "100a4b30": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot99_100a4b30.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot99",
+  "ret": "void",
+  "self": false
+ },
+ "100a4b40": {
+  "header": "XiSkeletonActor_XiSkeletonActor_empty_vslot100_100a4b40.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_empty_vslot100",
   "ret": "void",
   "self": false
  },
@@ -3968,6 +4638,16 @@
   "name": "XiSkeletonActor2_XiSkeletonActor2_empty_vslot238",
   "ret": "void",
   "self": true
+ },
+ "100a4b80": {
+  "header": "XiSkeletonActor2_XiSkeletonActor2_return_false_vslot239_100a4b80.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor2_XiSkeletonActor2_return_false_vslot239",
+  "ret": "void",
+  "self": false
  },
  "100a4cc0": {
   "header": "CXiControlActor_GetControlDir_100a4cc0.h",
@@ -4129,6 +4809,16 @@
   "ret": "void",
   "self": false
  },
+ "100b3820": {
+  "header": "XiEvent_XiEvent_store_members_for_event_find_actor_by_unique_id_100b3820.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiEvent_XiEvent_store_members_for_event_find_actor_by_unique_id",
+  "ret": "void",
+  "self": false
+ },
  "100b4350": {
   "header": "XiEvent_fn_100b4350_100b4350.h",
   "n_in": 0,
@@ -4137,6 +4827,16 @@
   "n_stack": 0,
   "name": "XiEvent_fn_100b4350",
   "ret": "void",
+  "self": false
+ },
+ "100b8450": {
+  "header": "XiEvent_fn_100b8450_100b8450.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiEvent_fn_100b8450",
+  "ret": "u8",
   "self": false
  },
  "100bd180": {
@@ -4199,6 +4899,26 @@
   "ret": "void",
   "self": false
  },
+ "100c2fb0": {
+  "header": "XiAtelMess_XiAtelMess_get_member_for_idle_100c2fb0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member_for_idle",
+  "ret": "void",
+  "self": false
+ },
+ "100c2fc0": {
+  "header": "XiAtelMess_XiAtelMess_set_owner_100c2fc0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_set_owner",
+  "ret": "void",
+  "self": false
+ },
  "100c2fd0": {
   "header": "XiAtelMess_XiAtelMess_get_member_ptr_for_idle_100c2fd0.h",
   "n_in": 0,
@@ -4239,6 +4959,36 @@
   "ret": "void",
   "self": false
  },
+ "100c3010": {
+  "header": "XiAtelMess_XiAtelMess_get_member_100c3010.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member",
+  "ret": "void",
+  "self": false
+ },
+ "100c3020": {
+  "header": "XiAtelMess_fn_100c3020_100c3020.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_fn_100c3020",
+  "ret": "void",
+  "self": false
+ },
+ "100c3030": {
+  "header": "XiAtelMess_fn_100c3030_100c3030.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_fn_100c3030",
+  "ret": "void",
+  "self": false
+ },
  "100c3040": {
   "header": "XiAtelMess_XiAtelMess_get_member_ptr_a_100c3040.h",
   "n_in": 0,
@@ -4246,6 +4996,16 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "XiAtelMess_XiAtelMess_get_member_ptr_a",
+  "ret": "void",
+  "self": false
+ },
+ "100c30e0": {
+  "header": "XiAtelMess_XiAtelMess_get_member_for_idle_a_100c30e0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member_for_idle_a",
   "ret": "void",
   "self": false
  },
@@ -4269,6 +5029,56 @@
   "ret": "void",
   "self": false
  },
+ "100c3120": {
+  "header": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_100c3120.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage",
+  "ret": "void",
+  "self": false
+ },
+ "100c3130": {
+  "header": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a_100c3130.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a",
+  "ret": "void",
+  "self": false
+ },
+ "100c3140": {
+  "header": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_b_100c3140.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_b",
+  "ret": "void",
+  "self": false
+ },
+ "100c3150": {
+  "header": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_c_100c3150.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_c",
+  "ret": "void",
+  "self": false
+ },
+ "100c3160": {
+  "header": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d_100c3160.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d",
+  "ret": "void",
+  "self": false
+ },
  "100c31d0": {
   "header": "XiAtelMess_XiAtelMess_forward_100c31d0.h",
   "n_in": 0,
@@ -4276,6 +5086,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "XiAtelMess_XiAtelMess_forward",
+  "ret": "void",
+  "self": false
+ },
+ "100c3200": {
+  "header": "XiAtelMess_fn_100c3200_100c3200.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_fn_100c3200",
   "ret": "void",
   "self": false
  },
@@ -4306,6 +5126,16 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "XiModelActor_GetDir",
+  "ret": "void",
+  "self": false
+ },
+ "100c4400": {
+  "header": "XiModelActor_XiModelActor_is_model_loaded_100c4400.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiModelActor_XiModelActor_is_model_loaded",
   "ret": "void",
   "self": false
  },
@@ -4379,6 +5209,26 @@
   "ret": "void",
   "self": false
  },
+ "100ce0b0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_read_members_100ce0b0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_read_members",
+  "ret": "void",
+  "self": false
+ },
+ "100ce0c0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_store_members_100ce0c0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_store_members",
+  "ret": "void",
+  "self": false
+ },
  "100cedf0": {
   "header": "CXiSkeletonActor_ReplaceAttack_100cedf0.h",
   "n_in": 0,
@@ -4386,6 +5236,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "CXiSkeletonActor_ReplaceAttack",
+  "ret": "void",
+  "self": false
+ },
+ "100cf1d0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_store_members_a_100cf1d0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 4,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_store_members_a",
   "ret": "void",
   "self": false
  },
@@ -4416,6 +5276,46 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "XiSkeletonActor_XiSkeletonActor_get_member_ptr_a",
+  "ret": "void",
+  "self": false
+ },
+ "100d53f0": {
+  "header": "XiSkeletonActor_XiSkeletonActor_read_members_a_100d53f0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_read_members_a",
+  "ret": "void",
+  "self": false
+ },
+ "100d5400": {
+  "header": "XiSkeletonActor_XiSkeletonActor_store_members_b_100d5400.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_store_members_b",
+  "ret": "void",
+  "self": false
+ },
+ "100d5420": {
+  "header": "XiSkeletonActor_XiSkeletonActor_read_members_b_100d5420.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_read_members_b",
+  "ret": "void",
+  "self": false
+ },
+ "100d6f70": {
+  "header": "XiSkeletonActor_XiSkeletonActor_return_zero_vslot85_100d6f70.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_XiSkeletonActor_return_zero_vslot85",
   "ret": "void",
   "self": false
  },
@@ -4476,6 +5376,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "XiSkeletonActor_DisintegrateAll",
+  "ret": "void",
+  "self": false
+ },
+ "100d7090": {
+  "header": "XiSkeletonActor_fn_100d7090_100d7090.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_fn_100d7090",
   "ret": "void",
   "self": false
  },
@@ -4596,6 +5506,36 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "log_return_true_indirect_b",
+  "ret": "void",
+  "self": false
+ },
+ "100db110": {
+  "header": "NT_NT_get_member_indirect_a_100db110.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "NT_NT_get_member_indirect_a",
+  "ret": "void",
+  "self": false
+ },
+ "100db120": {
+  "header": "NT_NT_get_member_indirect_b_100db120.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "NT_NT_get_member_indirect_b",
+  "ret": "void",
+  "self": false
+ },
+ "100db140": {
+  "header": "NT_NT_SYS_modeGet_100db140.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "NT_NT_SYS_modeGet",
   "ret": "void",
   "self": false
  },
@@ -5239,6 +6179,16 @@
   "ret": "void",
   "self": false
  },
+ "100fcb40": {
+  "header": "YkNetData_YkNetData_compute_for_Draw_100fcb40.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkNetData_YkNetData_compute_for_Draw",
+  "ret": "void",
+  "self": false
+ },
  "100fd3a0": {
   "header": "NetCellFont_IsId50To99Or88Or89_100fd3a0.h",
   "n_in": 0,
@@ -5669,6 +6619,16 @@
   "ret": "void",
   "self": false
  },
+ "10110b10": {
+  "header": "FDtSubSlot_fn_10110b10_10110b10.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FDtSubSlot_fn_10110b10",
+  "ret": "void",
+  "self": false
+ },
  "10110c90": {
   "header": "FDtSelectionNode_fn_10110c90_10110c90.h",
   "n_in": 0,
@@ -5749,6 +6709,16 @@
   "ret": "void",
   "self": false
  },
+ "10112590": {
+  "header": "FDtSubSlot_FDtSubSlot_read_members_10112590.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FDtSubSlot_FDtSubSlot_read_members",
+  "ret": "void",
+  "self": false
+ },
  "101125a0": {
   "header": "FDtSelectionNode_fn_101125a0_101125a0.h",
   "n_in": 0,
@@ -5756,6 +6726,56 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "FDtSelectionNode_fn_101125a0",
+  "ret": "void",
+  "self": false
+ },
+ "10112c90": {
+  "header": "FDtSelectionNode_fn_10112c90_10112c90.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FDtSelectionNode_fn_10112c90",
+  "ret": "void",
+  "self": false
+ },
+ "10112fa0": {
+  "header": "FDtSelectionNode_fn_10112fa0_10112fa0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "FDtSelectionNode_fn_10112fa0",
+  "ret": "void",
+  "self": false
+ },
+ "10112fd0": {
+  "header": "FDtSelectionNode_fn_10112fd0_10112fd0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FDtSelectionNode_fn_10112fd0",
+  "ret": "void",
+  "self": false
+ },
+ "10113090": {
+  "header": "FDtSelectionNode_fn_10113090_10113090.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FDtSelectionNode_fn_10113090",
+  "ret": "void",
+  "self": false
+ },
+ "101130c0": {
+  "header": "FDtSelectionNode_fn_101130c0_101130c0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FDtSelectionNode_fn_101130c0",
   "ret": "void",
   "self": false
  },
@@ -5899,6 +6919,26 @@
   "ret": "u8",
   "self": false
  },
+ "101245c0": {
+  "header": "CTkMouse_fn_101245c0_101245c0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMouse_fn_101245c0",
+  "ret": "void",
+  "self": false
+ },
+ "101249e0": {
+  "header": "CTkMouse_fn_101249e0_101249e0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMouse_fn_101249e0",
+  "ret": "void",
+  "self": false
+ },
  "101252e0": {
   "header": "CTkMouse_empty_101252e0.h",
   "n_in": 0,
@@ -5929,6 +6969,16 @@
   "ret": "void",
   "self": false
  },
+ "10126510": {
+  "header": "CTkMenuMng_fn_10126510_10126510.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMenuMng_fn_10126510",
+  "ret": "void",
+  "self": false
+ },
  "101271b0": {
   "header": "CTkMsgWinData_CTkMsgWinData_empty_a_101271b0.h",
   "n_in": 0,
@@ -5946,6 +6996,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "CTkMsgWinData_CTkMsgWinData_empty",
+  "ret": "void",
+  "self": false
+ },
+ "10129c50": {
+  "header": "CTkMsgWinData_CTkMsgWinData_get_member_10129c50.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMsgWinData_CTkMsgWinData_get_member",
+  "ret": "void",
+  "self": false
+ },
+ "10129c60": {
+  "header": "CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo_10129c60.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo",
   "ret": "void",
   "self": false
  },
@@ -6126,6 +7196,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "CTkMenuPrimitive_OnDrawCalc",
+  "ret": "void",
+  "self": false
+ },
+ "1012cac0": {
+  "header": "CTkMenuPrimitive_fn_1012cac0_1012cac0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMenuPrimitive_fn_1012cac0",
   "ret": "void",
   "self": false
  },
@@ -6359,6 +7439,26 @@
   "ret": "void",
   "self": false
  },
+ "1012ef60": {
+  "header": "menu_keytops3_fn_1012ef60_1012ef60.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_keytops3_fn_1012ef60",
+  "ret": "void",
+  "self": false
+ },
+ "1012f1a0": {
+  "header": "CTkDelivery_CTkDelivery_IsOpenDelivery_1012f1a0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkDelivery_CTkDelivery_IsOpenDelivery",
+  "ret": "void",
+  "self": false
+ },
  "10131570": {
   "header": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_empty_a_10131570.h",
   "n_in": 0,
@@ -6409,6 +7509,16 @@
   "ret": "void",
   "self": false
  },
+ "10131a80": {
+  "header": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_CloseWindow_10131a80.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_CloseWindow",
+  "ret": "void",
+  "self": false
+ },
  "10131aa0": {
   "header": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_const_1_b_10131aa0.h",
   "n_in": 0,
@@ -6416,6 +7526,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_const_1_b",
+  "ret": "void",
+  "self": false
+ },
+ "10131ac0": {
+  "header": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_get_member_10131ac0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_get_member",
+  "ret": "void",
+  "self": false
+ },
+ "10131ad0": {
+  "header": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_member_10131ad0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_member",
   "ret": "void",
   "self": false
  },
@@ -6446,6 +7576,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "CTkEquip_fn_10133390",
+  "ret": "void",
+  "self": false
+ },
+ "101333a0": {
+  "header": "CTkEquip_CTkEquip_CloseWindow_101333a0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkEquip_CTkEquip_CloseWindow",
   "ret": "void",
   "self": false
  },
@@ -6509,6 +7649,36 @@
   "ret": "void",
   "self": false
  },
+ "10134e50": {
+  "header": "CTkInspect_CTkInspect_get_member_10134e50.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInspect_CTkInspect_get_member",
+  "ret": "void",
+  "self": false
+ },
+ "10134e60": {
+  "header": "CTkInspect_CTkInspect_set_member_10134e60.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkInspect_CTkInspect_set_member",
+  "ret": "void",
+  "self": false
+ },
+ "10134ef0": {
+  "header": "CTkInspect_CTkInspect_OnInitialUpdatePrimitive_10134ef0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInspect_CTkInspect_OnInitialUpdatePrimitive",
+  "ret": "void",
+  "self": false
+ },
  "101358b0": {
   "header": "FFwFontSubA_OnCreate_101358b0.h",
   "n_in": 0,
@@ -6526,6 +7696,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "AbilitySortMenuSubB_OnDrawPrimitive",
+  "ret": "void",
+  "self": false
+ },
+ "10136500": {
+  "header": "CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a_10136500.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a",
   "ret": "void",
   "self": false
  },
@@ -7019,6 +8199,26 @@
   "ret": "void",
   "self": false
  },
+ "10144d40": {
+  "header": "menu_level_fn_10144d40_10144d40.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_level_fn_10144d40",
+  "ret": "void",
+  "self": false
+ },
+ "10144f70": {
+  "header": "CTkMyRoom_CTkMyRoom_clear_busy_flag_10144f70.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMyRoom_CTkMyRoom_clear_busy_flag",
+  "ret": "void",
+  "self": false
+ },
  "10145840": {
   "header": "TkMyroomJobMain_OnDestroyPrimitive_10145840.h",
   "n_in": 0,
@@ -7359,6 +8559,26 @@
   "ret": "void",
   "self": false
  },
+ "10157860": {
+  "header": "CTkInputCtrl_fn_10157860_10157860.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_fn_10157860",
+  "ret": "void",
+  "self": false
+ },
+ "101579b0": {
+  "header": "CTkInputCtrl_fn_101579b0_101579b0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_fn_101579b0",
+  "ret": "void",
+  "self": false
+ },
  "10159370": {
   "header": "CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove_10159370.h",
   "n_in": 0,
@@ -7366,6 +8586,16 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove",
+  "ret": "void",
+  "self": false
+ },
+ "101598b0": {
+  "header": "CTkInputCtrl_fn_101598b0_101598b0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_fn_101598b0",
   "ret": "void",
   "self": false
  },
@@ -7436,6 +8666,36 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "CTkMenuMng_CTkMenuMng_empty_e",
+  "ret": "void",
+  "self": false
+ },
+ "101606d0": {
+  "header": "CTkMenuMng_CTkMenuMng_set_FrameRes_101606d0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkMenuMng_CTkMenuMng_set_FrameRes",
+  "ret": "void",
+  "self": false
+ },
+ "101606e0": {
+  "header": "CTkMenuMng_CTkMenuMng_set_member_for_KeyLayoutMenu_draw_buttons_101606e0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkMenuMng_CTkMenuMng_set_member_for_KeyLayoutMenu_draw_buttons",
+  "ret": "void",
+  "self": false
+ },
+ "10160700": {
+  "header": "CTkMenuMng_CTkMenuMng_IsHideMode_10160700.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMenuMng_CTkMenuMng_IsHideMode",
   "ret": "void",
   "self": false
  },
@@ -7599,6 +8859,26 @@
   "ret": "void",
   "self": false
  },
+ "10161870": {
+  "header": "CTkDrawMessageWindow_fn_10161870_10161870.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkDrawMessageWindow_fn_10161870",
+  "ret": "void",
+  "self": false
+ },
+ "10161880": {
+  "header": "CTkDrawMessageWindow_CTkDrawMessageWindow_DrawCursor_10161880.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkDrawMessageWindow_CTkDrawMessageWindow_DrawCursor",
+  "ret": "void",
+  "self": false
+ },
  "10161890": {
   "header": "CTkDrawMessageWindow_fn_10161890_10161890.h",
   "n_in": 1,
@@ -7659,6 +8939,16 @@
   "ret": "void",
   "self": false
  },
+ "10163070": {
+  "header": "CTkDrawMessageWindow_CTkDrawMessageWindow_set_cfgIsVariable_10163070.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkDrawMessageWindow_CTkDrawMessageWindow_set_cfgIsVariable",
+  "ret": "void",
+  "self": false
+ },
  "10163380": {
   "header": "TargetMenu_NoOpE_10163380.h",
   "n_in": 0,
@@ -7716,6 +9006,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "KO_KO_empty_a",
+  "ret": "void",
+  "self": false
+ },
+ "1016fc90": {
+  "header": "CYyObject_fn_1016fc90_1016fc90.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CYyObject_fn_1016fc90",
   "ret": "void",
   "self": false
  },
@@ -7816,6 +9116,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "XiZone_open_by_dvd_pos_load_compute_helper",
+  "ret": "void",
+  "self": false
+ },
+ "10179410": {
+  "header": "VCalibrate2_VCalibrate2_store_members_for_MainFlow_enter_zone_as_client_10179410.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "VCalibrate2_VCalibrate2_store_members_for_MainFlow_enter_zone_as_client",
+  "ret": "void",
+  "self": false
+ },
+ "10179420": {
+  "header": "VCalibrate2_VCalibrate2_get_member_for_MainFlow_enter_zone_as_client_10179420.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "VCalibrate2_VCalibrate2_get_member_for_MainFlow_enter_zone_as_client",
   "ret": "void",
   "self": false
  },
@@ -8069,6 +9389,46 @@
   "ret": "void",
   "self": false
  },
+ "1018a2e0": {
+  "header": "YmCombineWeather_YmCombineWeather_set_next_weather_1018a2e0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmCombineWeather_YmCombineWeather_set_next_weather",
+  "ret": "void",
+  "self": false
+ },
+ "1018a2f0": {
+  "header": "YmCombineWeather_YmCombineWeather_set_prev_sound_1018a2f0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmCombineWeather_YmCombineWeather_set_prev_sound",
+  "ret": "void",
+  "self": false
+ },
+ "1018a300": {
+  "header": "YmCombineWeather_YmCombineWeather_set_current_weather_1018a300.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmCombineWeather_YmCombineWeather_set_current_weather",
+  "ret": "void",
+  "self": false
+ },
+ "1018a310": {
+  "header": "YmCombineWeather_YmCombineWeather_set_prev_weather_1018a310.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmCombineWeather_YmCombineWeather_set_prev_weather",
+  "ret": "void",
+  "self": false
+ },
  "1018b120": {
   "header": "XiZone_XiZone_empty_1018b120.h",
   "n_in": 0,
@@ -8119,6 +9479,16 @@
   "ret": "void",
   "self": false
  },
+ "1018da10": {
+  "header": "FsAcquaintanceContainer_fn_1018da10_1018da10.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsAcquaintanceContainer_fn_1018da10",
+  "ret": "void",
+  "self": false
+ },
  "1018f000": {
   "header": "menu_fep_OnDestroyPrimitive_1018f000.h",
   "n_in": 0,
@@ -8146,6 +9516,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "TextInputFiles_Nop",
+  "ret": "void",
+  "self": false
+ },
+ "101911e0": {
+  "header": "FsCSKLogic_FsCSKLogic_get_activeMenuNum_101911e0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsCSKLogic_FsCSKLogic_get_activeMenuNum",
   "ret": "void",
   "self": false
  },
@@ -8199,6 +9579,16 @@
   "ret": "void",
   "self": false
  },
+ "10196f60": {
+  "header": "menu_keylayou_fn_10196f60_10196f60.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "menu_keylayou_fn_10196f60",
+  "ret": "void",
+  "self": false
+ },
  "10197330": {
   "header": "FsGameConfigMenu_FsGameConfigMenu_OnInitialUpdatePrimitive_10197330.h",
   "n_in": 0,
@@ -8236,6 +9626,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "FsChatFilterConfigMenu_fn_10197b40",
+  "ret": "void",
+  "self": false
+ },
+ "10198fa0": {
+  "header": "FsChatFilterConfigMenu_fn_10198fa0_10198fa0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FsChatFilterConfigMenu_fn_10198fa0",
   "ret": "void",
   "self": false
  },
@@ -8449,6 +9849,26 @@
   "ret": "void",
   "self": false
  },
+ "101a1e10": {
+  "header": "FsMacroContainer_FsMacroContainer_store_members_101a1e10.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsMacroContainer_FsMacroContainer_store_members",
+  "ret": "void",
+  "self": false
+ },
+ "101a2e60": {
+  "header": "FsMacroController_fn_101a2e60_101a2e60.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "FsMacroController_fn_101a2e60",
+  "ret": "void",
+  "self": false
+ },
  "101a76c0": {
   "header": "macro_do_system_message_show_formatted_inner_step_101a76c0.h",
   "n_in": 1,
@@ -8506,6 +9926,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "FsTextInput_noop_indirect",
+  "ret": "void",
+  "self": false
+ },
+ "101acf60": {
+  "header": "FsPhraseConstructor_fn_101acf60_101acf60.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsPhraseConstructor_fn_101acf60",
   "ret": "void",
   "self": false
  },
@@ -8659,6 +10089,16 @@
   "ret": "void",
   "self": false
  },
+ "101b56c0": {
+  "header": "FsTextInput_FsTextInput_getWorkingCursorPos_101b56c0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsTextInput_FsTextInput_getWorkingCursorPos",
+  "ret": "void",
+  "self": false
+ },
  "101b5a70": {
   "header": "FsTextInput_FsTextInput_openTextInput_101b5a70.h",
   "n_in": 0,
@@ -8676,6 +10116,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "FsTextInput_textInputUsable",
+  "ret": "void",
+  "self": false
+ },
+ "101b5c80": {
+  "header": "FsPs2TextInput_fn_101b5c80_101b5c80.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsPs2TextInput_fn_101b5c80",
+  "ret": "void",
+  "self": false
+ },
+ "101b5cb0": {
+  "header": "FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply_101b5cb0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply",
   "ret": "void",
   "self": false
  },
@@ -8739,6 +10199,16 @@
   "ret": "void",
   "self": false
  },
+ "101b91b0": {
+  "header": "FsCSKButtons_FsCSKButtons_OnCreate_101b91b0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsCSKButtons_FsCSKButtons_OnCreate",
+  "ret": "void",
+  "self": false
+ },
  "101b9630": {
   "header": "FsSleeper_reset_101b9630.h",
   "n_in": 0,
@@ -8756,6 +10226,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "FsWordCompletion_FsWordCompletion_get_ptr_key",
+  "ret": "void",
+  "self": false
+ },
+ "101bc9a0": {
+  "header": "FsWordCategory_fn_101bc9a0_101bc9a0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsWordCategory_fn_101bc9a0",
+  "ret": "void",
+  "self": false
+ },
+ "101bc9c0": {
+  "header": "FsWordCategory_fn_101bc9c0_101bc9c0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsWordCategory_fn_101bc9c0",
   "ret": "void",
   "self": false
  },
@@ -8869,6 +10359,26 @@
   "ret": "void",
   "self": false
  },
+ "101c4c60": {
+  "header": "XiFileManager_XiFileManager_read_members_101c4c60.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiFileManager_XiFileManager_read_members",
+  "ret": "void",
+  "self": false
+ },
+ "101c60a0": {
+  "header": "XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn_101c60a0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn",
+  "ret": "void",
+  "self": false
+ },
  "101c75e0": {
   "header": "YmIcon_DisableDraw_101c75e0.h",
   "n_in": 0,
@@ -8979,6 +10489,26 @@
   "ret": "void",
   "self": false
  },
+ "101d1ba0": {
+  "header": "YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_get_member_101d1ba0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_get_member",
+  "ret": "void",
+  "self": false
+ },
+ "101d1bb0": {
+  "header": "YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_set_member_101d1bb0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_set_member",
+  "ret": "void",
+  "self": false
+ },
  "101d1bc0": {
   "header": "YkWndItemCtrlSeed_return_true_101d1bc0.h",
   "n_in": 1,
@@ -9056,6 +10586,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "menu_roomlist_fn_101d6bd0",
+  "ret": "void",
+  "self": false
+ },
+ "101d6c80": {
+  "header": "menu_roomlist_fn_101d6c80_101d6c80.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_roomlist_fn_101d6c80",
   "ret": "void",
   "self": false
  },
@@ -9159,6 +10699,16 @@
   "ret": "void",
   "self": false
  },
+ "101db090": {
+  "header": "YkWndBank_YkWndBank_clear_sort_flags_101db090.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndBank_YkWndBank_clear_sort_flags",
+  "ret": "void",
+  "self": false
+ },
  "101dc510": {
   "header": "YkWndMyroomBankCtrlMove_return_true_101dc510.h",
   "n_in": 1,
@@ -9186,6 +10736,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YkWndBank_YkWndBank_return_false",
+  "ret": "void",
+  "self": false
+ },
+ "101dc5a0": {
+  "header": "YkWndBank_YkWndBank_get_member_a_101dc5a0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndBank_YkWndBank_get_member_a",
+  "ret": "void",
+  "self": false
+ },
+ "101dc5b0": {
+  "header": "YkWndBank_YkWndBank_set_member_a_101dc5b0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkWndBank_YkWndBank_set_member_a",
   "ret": "void",
   "self": false
  },
@@ -9229,6 +10799,16 @@
   "ret": "void",
   "self": false
  },
+ "101dc610": {
+  "header": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_is_move_mode_101dc610.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_is_move_mode",
+  "ret": "void",
+  "self": false
+ },
  "101dc620": {
   "header": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_return_false_b_101dc620.h",
   "n_in": 1,
@@ -9236,6 +10816,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_return_false_b",
+  "ret": "void",
+  "self": false
+ },
+ "101dc630": {
+  "header": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member_101dc630.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member",
+  "ret": "void",
+  "self": false
+ },
+ "101dc640": {
+  "header": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_set_member_101dc640.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_set_member",
   "ret": "void",
   "self": false
  },
@@ -9329,6 +10929,16 @@
   "ret": "void",
   "self": false
  },
+ "101e0700": {
+  "header": "menu_tskill2_fn_101e0700_101e0700.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_tskill2_fn_101e0700",
+  "ret": "void",
+  "self": false
+ },
  "101e0730": {
   "header": "menu_tskill2_fn_101e0730_101e0730.h",
   "n_in": 0,
@@ -9336,6 +10946,16 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "menu_tskill2_fn_101e0730",
+  "ret": "void",
+  "self": false
+ },
+ "101e15f0": {
+  "header": "menu_tskill2_fn_101e15f0_101e15f0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_tskill2_fn_101e15f0",
   "ret": "void",
   "self": false
  },
@@ -9399,6 +11019,16 @@
   "ret": "void",
   "self": false
  },
+ "101e2e60": {
+  "header": "menu_cmbhwin_fn_101e2e60_101e2e60.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_cmbhwin_fn_101e2e60",
+  "ret": "void",
+  "self": false
+ },
  "101e30b0": {
   "header": "menu_cmbhwin_fn_101e30b0_101e30b0.h",
   "n_in": 1,
@@ -9446,6 +11076,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YkWndClinkItem_YkWndClinkItem_empty",
+  "ret": "void",
+  "self": false
+ },
+ "101e5b40": {
+  "header": "YkWndClinkData_YkWndClinkData_OnDestroyPrimitive_101e5b40.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndClinkData_YkWndClinkData_OnDestroyPrimitive",
   "ret": "void",
   "self": false
  },
@@ -9506,6 +11146,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "OnDrawCalc_OnDrawCalc_return_const_c",
+  "ret": "void",
+  "self": false
+ },
+ "101efca0": {
+  "header": "YkWndImage_fn_101efca0_101efca0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndImage_fn_101efca0",
   "ret": "void",
   "self": false
  },
@@ -9859,6 +11509,16 @@
   "ret": "void",
   "self": false
  },
+ "102014c0": {
+  "header": "YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step_102014c0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step",
+  "ret": "void",
+  "self": false
+ },
  "10201660": {
   "header": "YkWndNetStat_YkWndNetStat_OnDestroyPrimitive_10201660.h",
   "n_in": 0,
@@ -10009,6 +11669,76 @@
   "ret": "void",
   "self": false
  },
+ "1020c440": {
+  "header": "YkWndSearchMain_YkWndSearchMain_is_anonymous_search_1020c440.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndSearchMain_YkWndSearchMain_is_anonymous_search",
+  "ret": "void",
+  "self": false
+ },
+ "1020f250": {
+  "header": "menu_arealist_fn_1020f250_1020f250.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_arealist_fn_1020f250",
+  "ret": "void",
+  "self": false
+ },
+ "1020f260": {
+  "header": "menu_arealist_fn_1020f260_1020f260.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_arealist_fn_1020f260",
+  "ret": "void",
+  "self": false
+ },
+ "1020f4e0": {
+  "header": "menu_arealist_fn_1020f4e0_1020f4e0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_arealist_fn_1020f4e0",
+  "ret": "void",
+  "self": false
+ },
+ "1020f4f0": {
+  "header": "menu_arealist_fn_1020f4f0_1020f4f0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_arealist_fn_1020f4f0",
+  "ret": "void",
+  "self": false
+ },
+ "102104d0": {
+  "header": "YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags_on_close_102104d0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags_on_close",
+  "ret": "void",
+  "self": false
+ },
+ "10210500": {
+  "header": "YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags_10210500.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags",
+  "ret": "void",
+  "self": false
+ },
  "10211eb0": {
   "header": "YkBuffer_noop_indirect_10211eb0.h",
   "n_in": 0,
@@ -10119,6 +11849,16 @@
   "ret": "void",
   "self": false
  },
+ "1021bc80": {
+  "header": "FaqWndMainW_FaqWndMainW_OnDestroy_1021bc80.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FaqWndMainW_FaqWndMainW_OnDestroy",
+  "ret": "void",
+  "self": false
+ },
  "1021bcb0": {
   "header": "FaqHelp_ReturnTrue_1021bcb0.h",
   "n_in": 1,
@@ -10176,6 +11916,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "CMediaSample_CMediaSample_empty_vslot20",
+  "ret": "void",
+  "self": false
+ },
+ "1021e820": {
+  "header": "KaComDataBuf_KaComDataBuf_set_enable_const_1021e820.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KaComDataBuf_KaComDataBuf_set_enable_const",
+  "ret": "void",
+  "self": false
+ },
+ "1021ef50": {
+  "header": "KaCompass_KaCompass_SetTime_1021ef50.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "KaCompass_KaCompass_SetTime",
   "ret": "void",
   "self": false
  },
@@ -10259,6 +12019,16 @@
   "ret": "void",
   "self": false
  },
+ "10221b80": {
+  "header": "menu_abisortw_fn_10221b80_10221b80.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_abisortw_fn_10221b80",
+  "ret": "void",
+  "self": false
+ },
  "10222e00": {
   "header": "RecvBattleCalc2_noop_helper_10222e00.h",
   "n_in": 0,
@@ -10269,6 +12039,26 @@
   "ret": "void",
   "self": false
  },
+ "10223e00": {
+  "header": "KaMenuAbilitySel_fn_10223e00_10223e00.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KaMenuAbilitySel_fn_10223e00",
+  "ret": "void",
+  "self": false
+ },
+ "10223e50": {
+  "header": "KaMenuAbilitySel_fn_10223e50_10223e50.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KaMenuAbilitySel_fn_10223e50",
+  "ret": "void",
+  "self": false
+ },
  "10226e00": {
   "header": "moix_return_false_indirect_10226e00.h",
   "n_in": 0,
@@ -10276,6 +12066,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "moix_return_false_indirect",
+  "ret": "void",
+  "self": false
+ },
+ "10227910": {
+  "header": "KaMenuBuff_KaMenuBuff_clear_member_for_LBoxOnDestroyPrimitive_10227910.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KaMenuBuff_KaMenuBuff_clear_member_for_LBoxOnDestroyPrimitive",
+  "ret": "void",
+  "self": false
+ },
+ "10227920": {
+  "header": "KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons_10227920.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons",
   "ret": "void",
   "self": false
  },
@@ -10479,6 +12289,16 @@
   "ret": "void",
   "self": false
  },
+ "10239480": {
+  "header": "menu_keytops3_fn_10239480_10239480.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "menu_keytops3_fn_10239480",
+  "ret": "void",
+  "self": false
+ },
  "1023b210": {
   "header": "ZoneMapLoadSubB_OnDrawPrimitive_1023b210.h",
   "n_in": 0,
@@ -10669,6 +12489,16 @@
   "ret": "void",
   "self": false
  },
+ "10245060": {
+  "header": "menu_chswin_fn_10245060_10245060.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_chswin_fn_10245060",
+  "ret": "void",
+  "self": false
+ },
  "102450d0": {
   "header": "CIwPatchSubC_OnDrawPrimitive_102450d0.h",
   "n_in": 0,
@@ -10696,6 +12526,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "LobbyThreadSubA_noop",
+  "ret": "void",
+  "self": false
+ },
+ "1024c940": {
+  "header": "JkJobChangeRoot_fn_1024c940_1024c940.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "JkJobChangeRoot_fn_1024c940",
   "ret": "void",
   "self": false
  },
@@ -10746,6 +12586,16 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "game_noop_indirect_p",
+  "ret": "void",
+  "self": false
+ },
+ "102539e0": {
+  "header": "XiPng_XiPng_clear_102539e0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiPng_XiPng_clear",
   "ret": "void",
   "self": false
  },
@@ -12130,42 +13980,42 @@
   "self": false
  },
  "10311c20": {
-  "header": "_fpclear_10311c20.h",
+  "header": "free_fpclear_10311c20_10311c20.h",
   "n_in": 0,
   "n_outs": 0,
   "n_plain": 0,
   "n_stack": 0,
-  "name": "_fpclear",
+  "name": "free_fpclear_10311c20",
   "ret": "void",
   "self": false
  },
  "10311d30": {
-  "header": "_abstract_cw_10311d30.h",
+  "header": "free_abstract_cw_10311d30_10311d30.h",
   "n_in": 0,
   "n_outs": 1,
   "n_plain": 1,
   "n_stack": 0,
-  "name": "_abstract_cw",
+  "name": "free_abstract_cw_10311d30",
   "ret": "void",
   "self": false
  },
  "10311dc2": {
-  "header": "_hw_cw_10311dc2.h",
+  "header": "free_hw_cw_10311dc2_10311dc2.h",
   "n_in": 0,
   "n_outs": 1,
   "n_plain": 1,
   "n_stack": 0,
-  "name": "_hw_cw",
+  "name": "free_hw_cw_10311dc2",
   "ret": "void",
   "self": false
  },
  "10314508": {
-  "header": "_finite_10314508.h",
+  "header": "free_finite_10314508_10314508.h",
   "n_in": 0,
   "n_outs": 0,
   "n_plain": 1,
   "n_stack": 0,
-  "name": "_finite",
+  "name": "free_finite_10314508",
   "ret": "u8",
   "self": false
  },
@@ -12200,52 +14050,52 @@
   "self": false
  },
  "10317e22": {
-  "header": "__init_dummy_10317e22.h",
+  "header": "free_init_dummy_10317e22_10317e22.h",
   "n_in": 0,
   "n_outs": 1,
   "n_plain": 0,
   "n_stack": 0,
-  "name": "__init_dummy",
+  "name": "free_init_dummy_10317e22",
   "ret": "void",
   "self": false
  },
  "1031b208": {
-  "header": "_checkTOS_withFB_1031b208.h",
+  "header": "free_checkTOS_withFB_1031b208_1031b208.h",
   "n_in": 0,
   "n_outs": 1,
   "n_plain": 2,
   "n_stack": 0,
-  "name": "_checkTOS_withFB",
+  "name": "free_checkTOS_withFB_1031b208",
   "ret": "void",
   "self": false
  },
  "1031efae": {
-  "header": "__crtLCMapStringA_seh_filter_b_1031efae.h",
+  "header": "free_crtLCMapStringA_seh_filter_b_1031efae_1031efae.h",
   "n_in": 0,
   "n_outs": 0,
   "n_plain": 0,
   "n_stack": 0,
-  "name": "__crtLCMapStringA_seh_filter_b",
+  "name": "free_crtLCMapStringA_seh_filter_b_1031efae",
   "ret": "strict",
   "self": false
  },
  "1031fef6": {
-  "header": "_errcode_1031fef6.h",
+  "header": "free_errcode_1031fef6_1031fef6.h",
   "n_in": 0,
   "n_outs": 1,
   "n_plain": 1,
   "n_stack": 0,
-  "name": "_errcode",
+  "name": "free_errcode_1031fef6",
   "ret": "void",
   "self": false
  },
  "1032090c": {
-  "header": "__crtGetStringTypeA_seh_filter_1032090c.h",
+  "header": "free_crtGetStringTypeA_seh_filter_1032090c_1032090c.h",
   "n_in": 0,
   "n_outs": 0,
   "n_plain": 0,
   "n_stack": 0,
-  "name": "__crtGetStringTypeA_seh_filter",
+  "name": "free_crtGetStringTypeA_seh_filter_1032090c",
   "ret": "strict",
   "self": false
  },
@@ -12260,32 +14110,32 @@
   "self": false
  },
  "103218d2": {
-  "header": "_inconsistency_seh_filter_103218d2.h",
+  "header": "free_inconsistency_seh_filter_103218d2_103218d2.h",
   "n_in": 0,
   "n_outs": 0,
   "n_plain": 0,
   "n_stack": 0,
-  "name": "_inconsistency_seh_filter",
+  "name": "free_inconsistency_seh_filter_103218d2",
   "ret": "strict",
   "self": false
  },
  "10322ba6": {
-  "header": "__init_ctype_fragment_10322ba6.h",
+  "header": "free_init_ctype_fragment_10322ba6_10322ba6.h",
   "n_in": 0,
   "n_outs": 1,
   "n_plain": 0,
   "n_stack": 0,
-  "name": "__init_ctype_fragment",
+  "name": "free_init_ctype_fragment_10322ba6",
   "ret": "void",
   "self": false
  },
  "10324be5": {
-  "header": "_matherr_10324be5.h",
+  "header": "free_matherr_10324be5_10324be5.h",
   "n_in": 0,
   "n_outs": 1,
   "n_plain": 0,
   "n_stack": 0,
-  "name": "_matherr",
+  "name": "free_matherr_10324be5",
   "ret": "void",
   "self": false
  }

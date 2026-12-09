@@ -1,1 +1,9 @@
 entry,class,hazard,why_it_matters
+1001e2d0,YmCameraManager,image global 0x10456d88,pointer width: 32-bit guest code moved addresses in ints
+1001e2f0,YmCameraManager,image global 0x10456db0,pointer width: 32-bit guest code moved addresses in ints
+1001e2f0,YmCameraManager,image global 0x10456db1,pointer width: 32-bit guest code moved addresses in ints
+1001e2f0,YmCameraManager,image global 0x10456db4,pointer width: 32-bit guest code moved addresses in ints
+1001e8f0,YmCameraManager,float store to *(float *)((char *)(param_1) + 72u) (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1001e8f0,YmCameraManager,float store to *(float *)((char *)(param_1) + 84u) (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10087670,XiSkeletonActor,image global 0x10480818,pointer width: 32-bit guest code moved addresses in ints
+100b8450,XiEvent,image global 0x10489940,pointer width: 32-bit guest code moved addresses in ints

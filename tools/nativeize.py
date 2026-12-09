@@ -41,6 +41,113 @@ READS = re.compile(r'\b(rdf32|rdf64|rd8|rd16|rd32)\(\s*([^,()]*)\)')
 WRITES = re.compile(r'\b(wrf32|wrf64|wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
 OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
        'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8}
+WRITE_OPS = {'wr8', 'wr16', 'wr32', 'wr64', 'wrf32', 'wrf64'}
+READ_OPS = {'rd8', 'rd16', 'rd32', 'rdf32', 'rdf64'}
+ACCESS_OPS = tuple(sorted(WRITE_OPS | READ_OPS))
+CAST = re.compile(r'^\(\s*(?:(?:const|unsigned|signed|volatile)\s+)*'
+                  r'(?:uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t|'
+                  r'CowU8|CowU16|CowU32|CowU64|CowS32|CowAddr|size_t|uintptr_t|'
+                  r'unsigned\s+int|unsigned\s+char|unsigned\s+short|unsigned\s+long|'
+                  r'void\s*\*|int|long|short|char)\s*\)\s*')
+
+
+def _fully_enclosed(e):
+    """True when the OUTER parens wrap the whole expression (not two siblings joined outside)."""
+    if not (e.startswith('(') and e.endswith(')')):
+        return False
+    d = 0
+    for i, ch in enumerate(e):
+        if ch == '(':
+            d += 1
+        elif ch == ')':
+            d -= 1
+            if d == 0 and i != len(e) - 1:
+                return False
+    return d == 0
+
+
+def strip_casts(expr):
+    """Peel C casts and redundant parens so `(uint32_t)(self + 0x38u)` reads as `self + 0x38u`.
+
+    rise wraps almost every address in `(uint32_t)(...)`, and a matcher that cannot see through
+    those parens refuses 647 units for a shape that carries no information. Only a LEADING cast
+    and a fully-enclosing paren pair are removed, repeatedly; anything else survives so the
+    matchers below stay honest about what they actually saw.
+    """
+    e = expr.strip()
+    while True:
+        m = CAST.match(e)
+        if m:
+            e = e[m.end():].strip()
+            continue
+        if _fully_enclosed(e):
+            e = e[1:-1].strip()
+            continue
+        return e
+
+
+def split_args(argstr):
+    """Split on TOP-LEVEL commas only, so a nested call or array literal stays intact."""
+    out, depth, cur = [], 0, ''
+    for ch in argstr:
+        if ch == '(':
+            depth += 1
+            cur += ch
+        elif ch == ')':
+            depth -= 1
+            cur += ch
+        elif ch == ',' and depth == 0:
+            out.append(cur.strip())
+            cur = ''
+        else:
+            cur += ch
+    if cur.strip():
+        out.append(cur.strip())
+    return out
+
+
+CONST_OK = re.compile(r'^[0-9a-fA-Fx+\-*/()\s]+$')
+
+
+def const_int(txt):
+    """Fold a displacement the compiler can fold: digits, hex, u suffixes and + - * / ( ) only.
+
+    None means the expression names something the walk has to compute, and an offset like that is
+    not ours to guess - the caller refuses the unit rather than emitting a plausible-looking slot.
+    """
+    if txt is None:
+        return 0
+    t = txt.strip()
+    if not t:
+        return 0
+    t = t.replace('u', '').replace('U', '')
+    if not CONST_OK.match(t):
+        return None
+    try:
+        return int(eval(t, {'__builtins__': {}}, {}))   # noqa: S307 - charset above admits no names
+    except Exception:                                    # noqa: BLE001
+        return None
+
+
+def find_accesses(text):
+    """Every guest access with a BALANCED-PAREN scan -> (op, args, start, end).
+
+    The old regexes used [^,()]* for the base, which silently cannot see `(uint32_t)(x)`; this is
+    the matcher that does, and it is what the 647 'nested or non-literal base' refusals need.
+    """
+    for op in ACCESS_OPS:
+        for m in re.finditer(r'\b%s\s*\(' % op, text):
+            i = m.end() - 1
+            depth = 0
+            for j in range(i, len(text)):
+                if text[j] == '(':
+                    depth += 1
+                elif text[j] == ')':
+                    depth -= 1
+                    if depth == 0:
+                        yield op, split_args(text[i + 1:j]), m.start(), j + 1
+                        break
+
 FLOAT_WRITE_OPS = {'wrf32', 'wrf64'}
 # the Ghidra lifts name their integer type CowU32; a native unit has no reason to know that word
 GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
@@ -235,7 +342,46 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     for v, _r in in_regs.items():
         types[v] = 'uint32_t'
 
-    def deref(expr, want_write=False):
+    # A parameter the body uses as the BASE of an access at a constant displacement is a pointer,
+    # not a number - the Ghidra lifts say so in 445 + 138 refused units (`rd32(param_1 + 0x10u)`).
+    # Typing it as one is what makes the access real native C. The guest->host address conversion
+    # happens ONCE, in the shim, so this body never mentions a base at all.
+    # Fail-closed: a param that also appears outside an access base is used as a VALUE as well,
+    # and we refuse to guess which role a given use means.
+    ptr_params = {}
+    if param_names:
+        pset = set(param_names)
+        bases = collections.Counter()
+        bad = set()
+        for _op, args, _s, _e in find_accesses(rest):
+            if not args:
+                bad.update(pset)
+                continue
+            b = strip_casts(args[0])
+            m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', b)
+            if m and m.group(1) in pset:
+                if const_int(m.group(3) or '0') is None or m.group(1) in (m.group(3) or ''):
+                    bad.add(m.group(1))
+                else:
+                    bases[m.group(1)] += 1
+            else:
+                bad.update(pset & set(re.findall(r'\w+', b)))
+        stripped = rest
+        for _op, _a, s, e in sorted(find_accesses(rest), key=lambda a: a[2], reverse=True):
+            stripped = stripped[:s] + ' SLOT ' + stripped[e:]
+        for p in pset:
+            if p in bad or not bases[p] or re.search(r'\b%s\b' % re.escape(p), stripped):
+                continue
+            ptr_params[p] = 'uint32_t *'
+            types[p] = 'uint32_t *'
+
+    # the C type an access of a given width means, so a pointer parameter can be read through
+    # the right type instead of always as a uint32_t
+    OPC = {'rd8': 'uint8_t', 'rd16': 'uint16_t', 'rd32': 'uint32_t', 'rdf32': 'float',
+           'rdf64': 'double', 'wr8': 'uint8_t', 'wr16': 'uint16_t', 'wr32': 'uint32_t',
+           'wr64': 'uint64_t', 'wrf32': 'float', 'wrf64': 'double'}
+
+    def deref(expr, want_write=False, op='rd32'):
         """Rewrite one guest access expression. Returns (text, why)."""
         expr = expr.strip()
 
@@ -258,6 +404,18 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 return None, 'offset 0x%x not typed on %s' % (off, cls_name)
             member_types['%s->%s' % (self_var, mm['name'])] = mm['c_type']
             return '%s->%s' % (self_var, mm['name']), ''
+        # a parameter the body treats as an address: read and write through it with the C type the
+        # access width means. `(char *)` first so the displacement is in bytes, exactly as the
+        # guest addressed it.
+        m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', expr)
+        if m and m.group(1) in ptr_params:
+            off = const_int(m.group(3) or '0')
+            if off is None:
+                return None, 'pointer parameter offset is not a constant: %s' % expr[:44]
+            if off < 0:
+                return None, 'negative offset on a pointer parameter'
+            t = OPC.get(op, 'uint32_t')
+            return '*(%s *)((char *)(%s) + %du)' % (t, m.group(1), off), ''
         m = re.fullmatch(r'(\w+)\s*([-+])\s*%s' % OFF, expr)
         if m and m.group(1) in types and types[m.group(1)].startswith('struct '):
             tgt = types[m.group(1)].split()[1][:-1]
@@ -283,13 +441,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     out = rest
 
     # writes first: wr*(dst, val) -> dst = val
-    def wr_sub(m):
-        op = m.group(1)
-        dst, val = m.group(2), m.group(3)
-        nd, why = deref(dst, want_write=True)
+    def wr_sub(op, dst, val):
+        nd, why = deref(dst, want_write=True, op=op)
         if nd is None:
             problems.append(why)
-            return m.group(0)
+            return None
         if why:
             hazards.append(why)
         width = OPW[op]
@@ -306,31 +462,47 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # record it - an integer becoming an address is the pointer-width hazard itself
             hazards.append('int-to-pointer store at %s' % nd)
             return '%s = (%s)(uintptr_t)(%s);\n' % (nd, dest_t, val)
-        if re.match(r'^\w+->\w+$', nd) or nd.startswith(self_var + '->'):
+        if re.match(r'^\w+->\w+$', nd) or (self_var and nd.startswith(self_var + '->')):
             src_t = member_types.get(val.strip()) if re.match(r'^\w+->\w+$', val.strip()) else None
             if src_t and src_t.endswith('*'):
                 hazards.append('pointer-to-int store into %s' % nd)
                 return '%s = (%s)(uintptr_t)(%s);\n' % (nd, cast, val)
         return '%s = (%s)(%s);\n' % (nd, cast, val)
 
-    out = WRITES.sub(wr_sub, out)
-
-    def rd_sub(m):
-        op = m.group(1)
-        arg = m.group(2)
-        nd, why = deref(arg)
+    def rd_sub(op, arg):
+        nd, why = deref(arg, op=op)
         if nd is None:
             problems.append(why)
-            return m.group(0)
+            return None
         if why:
             hazards.append(why)
-        if op == 'rdf32':
-            return '(%s)' % nd
-        if op == 'rdf64':
-            return '(%s)' % nd
-        return nd
+        return '(%s)' % nd
 
-    out = READS.sub(rd_sub, out)
+    # Rewrite innermost-first, repeatedly. rise nests accesses (`rd32((uint32_t)(rd32((uint32_t)
+    # (self + 0x10u)) + 4u))`), and an outer access only becomes a slot/field once its inner one
+    # has been replaced, so a single pass over a flat regex - which is what this used to be - sees
+    # the outer shape, cannot match it, and refuses the unit.
+    for _round in range(8):
+        acc = sorted(find_accesses(out), key=lambda a: a[2], reverse=True)
+        if not acc:
+            break
+        changed = False
+        for op, args, s, e in acc:
+            inner = ' '.join(args)
+            if any(re.search(r'\b%s\s*\(' % o, inner) for o in ACCESS_OPS):
+                continue                      # not innermost yet; a later round takes it
+            if op in WRITE_OPS and len(args) == 2:
+                repl = wr_sub(op, strip_casts(args[0]), args[1])
+            elif op in READ_OPS and len(args) == 1:
+                repl = rd_sub(op, strip_casts(args[0]))
+            else:
+                continue
+            if repl is None:
+                continue
+            out = out[:s] + repl + out[e:]
+            changed = True
+        if not changed:
+            break
 
     # the Ghidra lifts talk in their own integer typedefs; a native unit speaks stdint
     for _guest, _std in GUEST_typedefS:
@@ -393,8 +565,22 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if problems:
         uniq = sorted(set(problems))
         return None, None, None, '; '.join(uniq)[:150]
-    if re.search(r'\brd\d+\(|\bwr\d+\(|COW_IMG|cow_thiscall|cow_call|cow_bridge', out):
-        return None, None, None, 'guest plumbing left after rewrite'
+    if re.search(r'\brd\d+\(|\bwr\d+\(|COW_IMG|cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
+                 r'|cow_call|cow_bridge|\bg\b', out):
+        # name the surviving shapes: 'guest plumbing' as a single bucket of 1,289 units cannot be
+        # planned against, and the goal says take the class blocking the most of the build
+        left = [t for t, pat in (
+            ('rd/wr field access', r'\brd\d+\(|\bwr\d+\('),
+            ('image global COW_IMG', r'COW_IMG'),
+            ('guest call helper', r'cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
+                                  r'|cow_call_regs|cow_call_va'),
+            ('generated bridge call', r'cow_bridge'),
+            ('bare Guest pointer g', r'\bg\b'),
+            ('machine register g->', r'\bg->'),
+            ('guest frame sp0/sp1', r'\bsp0\b|\bsp1\b'),
+            ('Guest*', r'Guest\s*\*'))
+            if re.search(pat, out)]
+        return None, None, None, 'guest plumbing left after rewrite: %s' % ','.join(left)
     for h in sorted(set(hazards)):
         UNIT_HAZARDS.append((entry, cls, h))
 
@@ -402,7 +588,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     args = []
     marsh = []
     for pn in param_names:               # Ghidra lifts: their params are already C parameters
-        args.append('uint32_t %s' % pn)
+        if pn in ptr_params:
+            # the body proved it is an address; declare the pointer and let the shim do the
+            # guest->host conversion once, at the boundary, instead of in the body
+            args.append('uint32_t *%s' % pn)
+        else:
+            args.append('uint32_t %s' % pn)
     if self_var:
         args.append('struct %s *%s' % (cls_name, self_var))
         marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
@@ -465,7 +656,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     tail = ''
     for r in outs:
         tail += '    g->%s = out_%s_v;\n' % (r, r)
-    _argv = ', '.join(param_names + ([self_var] if self_var else [])
+    _argv = ', '.join([('XI_PTR(uint32_t *, %s)' % p) if p in ptr_params else p
+                       for p in param_names]
+                      + ([self_var] if self_var else [])
                       + [v for v, _o in stack_args_vars]
                       + [v for v, _r in sorted(in_regs.items())]
                       + ['&out_%s_v' % r for r in outs])
