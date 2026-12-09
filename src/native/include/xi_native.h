@@ -46,4 +46,75 @@ extern unsigned char *rt_guest_base;
 #define XI_GLOBAL(type, guest_addr) \
     (*(volatile type *)(XI_BASE + (uintptr_t)(uint32_t)(guest_addr)))
 
+/* Reinterpret the 32 bits a frame word holds as a float, without a type-punning cast that would
+   break strict aliasing. The stack-to-locals pass needs it: a caller word the body reads with
+   rdf32 is bits on the frame and a float in the code, and the shim is the one place allowed to
+   say so. */
+union xi_u32_f32 {
+    uint32_t u;
+    float f;
+};
+
+static inline float xi_as_f32(uint32_t v)
+{
+    union xi_u32_f32 t;
+    t.u = v;
+    return t.f;
+}
+
+/* --- the guest frame, as a host stack buffer ---------------------------------------------
+   A unit that keeps its locals below esp is rewritten to a real array here: `sp0` becomes a
+   pointer into it and every access goes through one of these typed loaders/storers. memcpy is
+   deliberate - the guest never promised our alignment, and an unaligned `*(double *)` would be
+   undefined behaviour on the host even where x86 tolerates it. */
+
+static inline uint8_t xi_ld8(const unsigned char *p)
+{
+    uint8_t v;
+    memcpy(&v, p, sizeof v);
+    return v;
+}
+
+static inline uint16_t xi_ld16(const unsigned char *p)
+{
+    uint16_t v;
+    memcpy(&v, p, sizeof v);
+    return v;
+}
+
+static inline uint32_t xi_ld32(const unsigned char *p)
+{
+    uint32_t v;
+    memcpy(&v, p, sizeof v);
+    return v;
+}
+
+static inline uint64_t xi_ld64(const unsigned char *p)
+{
+    uint64_t v;
+    memcpy(&v, p, sizeof v);
+    return v;
+}
+
+static inline float xi_ldf32(const unsigned char *p)
+{
+    float v;
+    memcpy(&v, p, sizeof v);
+    return v;
+}
+
+static inline double xi_ldf64(const unsigned char *p)
+{
+    double v;
+    memcpy(&v, p, sizeof v);
+    return v;
+}
+
+static inline void xi_st8(unsigned char *p, uint8_t v) { memcpy(p, &v, sizeof v); }
+static inline void xi_st16(unsigned char *p, uint16_t v) { memcpy(p, &v, sizeof v); }
+static inline void xi_st32(unsigned char *p, uint32_t v) { memcpy(p, &v, sizeof v); }
+static inline void xi_st64(unsigned char *p, uint64_t v) { memcpy(p, &v, sizeof v); }
+static inline void xi_stf32(unsigned char *p, float v) { memcpy(p, &v, sizeof v); }
+static inline void xi_stf64(unsigned char *p, double v) { memcpy(p, &v, sizeof v); }
+
 #endif /* PANDORA_XI_NATIVE_H */

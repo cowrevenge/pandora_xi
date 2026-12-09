@@ -290,6 +290,235 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # rise silences an unused Guest* with `(void)g;`. There is no Guest in a native unit, so that
     # line would be the one thing keeping `g` alive and failing the compile.
     rest = re.sub(r'^\s*\(void\)\s*g\s*;\s*$', '', rest, flags=re.M)
+
+    # --- the guest frame becomes a host stack buffer (goal step 2: 'stack slots as locals').
+    # The survey over the 792 units refused for rebasing g->esp says the only writes to g->esp are
+    # `sp0` or `sp0 - <literal>`, so every frame reference is a constant displacement from the
+    # ENTRY esp. That makes it a plain array: pnx_sp0 is a pointer into our own stack buffer and
+    # each access goes through a typed memcpy loader (src/native/include/xi_native.h), so the guest
+    # never has to promise our alignment and a slot may be viewed as bits or as a float the way the
+    # machine viewed it.
+    #   * bytes BELOW the entry esp are this function's own scratch;
+    #   * a word AT OR ABOVE sp0+4 is the caller's argument area, which is not ours to keep: it
+    #     becomes an INPUT parameter the shim loads from the real frame. A write there is legal for
+    #     the machine (cdecl hands the callee its argument slots) but we would only update a copy,
+    #     so it is recorded as a hazard and the judge - not this regex - decides;
+    #   * [sp0] itself is the return address: refuse.
+    frame_args = {}                          # offset -> [param name, ctype, written?]
+    # decided here, not at the class lookup below, because the frame pass needs it and runs first:
+    # an object with no named class is still a pointer, only its layout is unknown
+    _early_hit = layout.get(norm(cls))
+    untyped_self = self_var if (self_var and not _early_hit and not cls) else None
+    frame_ptr = {}                           # local name -> offset it points at, from entry esp
+    frame_span = [0, 0]                      # bytes of buffer we actually need
+    frame_used = [False]
+    hazards_frame = []
+    _LD = {'rd8': 'xi_ld8', 'rd16': 'xi_ld16', 'rd32': 'xi_ld32',
+           'rdf32': 'xi_ldf32', 'rdf64': 'xi_ldf64'}
+    _ST = {'wr8': 'xi_st8', 'wr16': 'xi_st16', 'wr32': 'xi_st32', 'wr64': 'xi_st64',
+           'wrf32': 'xi_stf32', 'wrf64': 'xi_stf64'}
+    _W = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
+          'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8}
+
+    _lines = rest.splitlines()
+    _esp_at, _cur, _ok = [], 0, True
+    for _ln in _lines:
+        _esp_at.append(_cur)
+        _mf = re.match(r'^\s*(?:(?:const\s+)?uint32_t\s+\w+\s*=\s*)?cow_frame\s*\(\s*g'
+                       r'\s*,\s*sp0\s*,\s*([^;]+?)\s*\)\s*;\s*$', _ln)
+        if _mf:
+            _v = const_int(_mf.group(1))
+            if _v is None:
+                _ok = False
+                break
+            _cur = -_v
+            continue
+        _m = re.match(r'^\s*g->esp\s*=\s*([^;]+);\s*$', _ln)
+        if _m:
+            _v = const_int(re.sub(r'\bsp0\b|\bg->esp\b', '0', _m.group(1)))
+            if _v is None:
+                _ok = False
+                break
+            _cur = -_v
+        elif re.search(r'\bg->esp\b', _ln) and not re.search(
+                r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(', _ln) \
+                and not re.match(
+                    r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\)'
+                    r'|\(\s*g->esp\s*[-+]\s*[^;]+\)\s*&\s*~[^;]+);\s*$', _ln):
+            _ok = False
+            break
+    if not _ok:
+        return None, None, None, 'g->esp used beyond a push or a slot (needs a real walk)'
+    _cf = [i for i, _l in enumerate(_lines)
+           if re.search(r'\bif\s*\(|\bfor\s*\(|\bwhile\s*\(|\bgoto\b|\bswitch\b'
+                        r'|^\s*case\b|^\s*default\b', _l)]
+    _written = {}
+
+    def _frame_addr(base, li):
+        """A constant displacement from a known base -> (c pointer text, offset, root).
+
+        root is 'sp' for a displacement from the entry esp (so a non-negative offset is one of the
+        caller's words) or 'obj' for a field of the untyped object (where any offset is a field).
+        """
+        b = strip_casts(base)
+        m = re.fullmatch(r'(sp0|g->esp)(?:\s*([-+])\s*(.+))?', b)
+        if m:
+            disp = 0 if not m.group(3) else const_int(
+                re.sub(r'\bsp0\b|\bg->esp\b', '0', m.group(3)))
+            if disp is None:
+                return None, None, 'non-constant displacement %s' % m.group(3)[:24]
+            off = (0 if m.group(1) == 'sp0' else _esp_at[min(li, len(_esp_at) - 1)])
+            off = off + disp if m.group(2) != '-' else off - disp
+            return 'pnx_sp0 + (%d)' % off, off, 'sp'
+        m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', b)
+        if m and m.group(1) in frame_ptr:
+            disp = 0 if not m.group(3) else const_int(m.group(3))
+            if disp is None:
+                return None, None, 'non-constant displacement %s' % m.group(3)[:24]
+            base_off = frame_ptr[m.group(1)]
+            off = base_off + disp if m.group(2) != '-' else base_off - disp
+            return 'pnx_sp0 + (%d)' % off, off, 'sp'
+        if untyped_self:
+            m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', b)
+            if m and m.group(1) == untyped_self:
+                disp = 0 if not m.group(3) else const_int(m.group(3))
+                if disp is None:
+                    return None, None, 'non-constant field offset %s' % m.group(3)[:24]
+                off = disp if m.group(2) != '-' else -disp
+                return '%s + (%d)' % (untyped_self, off), off, 'obj'
+        return None, None, 'not a frame or object base'
+
+    def _frame_rewrites(text):
+        # 1. a local that HOLDS a frame address stays an address. This is the shape the old
+        #    slot-local pass could not express: `const uint32_t a = sp0 - 0x10u;` then
+        #    `wr32(a, x)` - store the ADDRESS of our own buffer, and the later access through it
+        #    lands in the same buffer, exactly as the machine's did.
+        for m in reversed(list(re.finditer(
+                r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*((?:sp0|g->esp)(?:\s*[-+]\s*[^;]+)?);'
+                r'\s*$', text, flags=re.M))):
+            li = text.count('\n', 0, m.start())
+            _expr, off, _root = _frame_addr(m.group(2), li)
+            if off is None:
+                continue
+            frame_ptr[m.group(1)] = off
+            frame_used[0] = True
+            text = (text[:m.start()]
+                    + '    const unsigned char *%s = pnx_sp0 + (%d);' % (m.group(1), off)
+                    + text[m.end():])
+        # 2. rise's aligned frame pointer: keep the arithmetic on the OFFSET and say so - our
+        #    buffer is not the guest stack and does not share its alignment, which is a hazard the
+        #    judge is entitled to reject.
+        for m in reversed(list(re.finditer(
+                r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*\(\s*(?:sp0|g->esp)\s*-\s*'
+                r'(0x[0-9a-f]+|\d+)u?\s*\)\s*&\s*~\s*(0x[0-9a-f]+|\d+)u?\s*;\s*$',
+                text, flags=re.M))):
+            a, mask = const_int(m.group(2)), const_int(m.group(3))
+            if a is None or mask is None:
+                continue
+            base = _esp_at[min(text.count('\n', 0, m.start()), len(_esp_at) - 1)]
+            off = (base - a) & ~mask
+            frame_ptr[m.group(1)] = off
+            frame_used[0] = True
+            hazards_frame.append('aligned frame pointer %s = (sp0-0x%x) & ~0x%x: the native buffer '
+                                 'is not the guest stack, so the alignment is ours, not the games'
+                                 % (m.group(1), a, mask))
+            text = (text[:m.start()]
+                    + '    const unsigned char *%s = pnx_sp0 + (%d);' % (m.group(1), off)
+                    + text[m.end():])
+        # 2b. the guest stack probe. cow_frame(g, sp0, below) only moves g->esp and hands back the
+        #     new address (vendor layout/cow_call.h:157); our frame is a local array the compiler
+        #     already reserved, so there is nothing to probe and the line is dropped. The esp move
+        #     is folded into the offsets above, and a local that kept the returned address becomes
+        #     a frame pointer.
+        for m in reversed(list(re.finditer(
+                r'^\s*(?:(?:const\s+)?uint32_t\s+(\w+)\s*=\s*)?cow_frame\s*\(\s*g\s*,'
+                r'\s*sp0\s*,\s*([^;]+?)\s*\)\s*;\s*$', text, flags=re.M))):
+            n = const_int(m.group(2))
+            if n is None:
+                continue
+            if m.group(1):
+                frame_ptr[m.group(1)] = -n
+            frame_used[0] = True
+            hazards_frame.append('dropped the guest stack probe cow_frame(g, sp0, %d): the native '
+                                 'frame is a local array, so the probe protected nothing (it wrote '
+                                 'no memory on either side)' % n)
+            text = text[:m.start()] + ';' + text[m.end():]
+        # 3. the accesses themselves, innermost first so a nested base is a number by the time the
+        #    outer access needs it
+        for _round in range(8):
+            acc = [(op, args, s, e) for op, args, s, e in find_accesses(text) if args]
+            if not acc:
+                break
+            changed = False
+            for op, args, s, e in sorted(acc, key=lambda a: a[2], reverse=True):
+                if any(re.search(r'\b%s\s*\(' % o, ' '.join(args)) for o in ACCESS_OPS):
+                    continue
+                li = text.count('\n', 0, s)
+                expr, off, root = _frame_addr(args[0], li)
+                if off is None:
+                    continue
+                if op in _ST and len(args) != 2:
+                    return None, 'frame write with the wrong number of arguments'
+                if off == 0 and root == 'sp':
+                    return None, 'touches [sp0], the return address'
+                if root == 'sp':
+                    frame_used[0] = True
+                if root == 'sp' and off > 0:
+                    ctype = ('float' if op in ('rdf32', 'wrf32')
+                             else 'double' if op in ('rdf64', 'wrf64') else 'uint32_t')
+                    ent = frame_args.get(off)
+                    if ent is None:
+                        frame_args[off] = ent = ['arg_0x%x' % off, ctype, False]
+                    elif ent[1] != ctype:
+                        return None, ('caller word sp0+0x%x used as both %s and %s'
+                                      % (off, ent[1], ctype))
+                    if op in _ST:
+                        ent[2] = True
+                        hazards_frame.append(
+                            'writes its own argument word sp0+0x%x; the native unit updates a copy, '
+                            'the original updated the frame' % off)
+                        repl = '%s = (%s)(%s)' % (ent[0], ctype, args[1])
+                    else:
+                        repl = ent[0]
+                else:
+                    if root == 'sp':
+                        if off < frame_span[0]:
+                            frame_span[0] = off
+                        if off + _W[op] > frame_span[1]:
+                            frame_span[1] = off + _W[op]
+                    if op in _ST:
+                        _written[off] = li
+                        repl = '%s(%s, %s)' % (_ST[op], expr, args[1])
+                    else:
+                        if root == 'sp' and _written.get(off, -1) <= max(
+                                [k for k in _cf if k < li], default=-1):
+                            hazards_frame.append(
+                                'reads frame bytes at sp0%+d before any dominating write; the buffer '
+                                'holds 0, the machine held whatever the caller left' % off)
+                        repl = '%s(%s)' % (_LD[op], expr)
+                text = text[:s] + repl + text[e:]
+                changed = True
+            if not changed:
+                break
+        # 4. the push bookkeeping is now just buffer writes, and the entry binding is the buffer
+        #    base, so both lines go. Replaced by `;` so line numbers stay valid for the rules above.
+        text = re.sub(r'^\s*g->esp\s*=\s*[^;]+;\s*$', ';', text, flags=re.M)
+        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\))'
+                      r'\s*;\s*$', ';', text, flags=re.M)
+        return text, ''
+
+    rest, _why = _frame_rewrites(rest)
+    if _why:
+        return None, None, None, _why
+    # nothing named sp0/sp1 may survive except a pointer local we defined; anything else is a use
+    # of the guest frame we have not modelled
+    _left = re.sub(r'^\s*const\s+unsigned\s+char\s*\*\s*\w+\s*=.*$', '', rest, flags=re.M)
+    if re.search(r'\bsp0\b|\bsp1\b', _left):
+        return None, None, None, 'uses the guest frame after the bindings'
+
+    rest, _why = _frame_rewrites(rest)
+    if _why:
+        return None, None, None, _why
     # writes to the machine: g->reg = X becomes a through-parameter the shim copies back
     def _w(m):
         r, expr = m.group(1), m.group(2)
@@ -314,7 +543,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         rest = re.sub(r'g->%s\b' % r, pname, rest)
     if re.search(r'\bg->', rest):
         return None, None, None, 'reads g-> outside the bindings'
-    if re.search(r'\bsp0\b|\bsp1\b', rest):
+    # pnx_sp0 is our own buffer base and a `const unsigned char *sp1 = ...` is a frame pointer we
+    # defined; anything ELSE still naming sp0/sp1 is a guest-frame use this pass did not model
+    if re.search(r'\bsp0\b|\bsp1\b',
+                 re.sub(r'^\s*const\s+unsigned\s+char\s*\*\s*\w+\s*=.*$', '', rest, flags=re.M)):
         return None, None, None, 'uses the guest frame after the bindings'
 
     # The class comes from oracle.jsonl (passed in), NOT from the leading token of a name:
@@ -324,17 +556,22 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if not hit:
         if cls:
             return None, None, None, 'class %s not typed' % cls
-        # Class-less and PURE (the caller checked: no rd*/wr* anywhere, no COW_IMG), so there is
-        # no struct to type and no image global to name. Such a function is a plain computation,
-        # and it is exactly what a caller's `cow_stdcall(g, COW_IMG(0x...), 0)` wants to reach:
-        # without these, no callee is ever native and no call is ever rewritten.
-        if self_var:
-            return None, None, None, 'pure unit binds this (%s) but names no class' % self_var
+        # Class-less and PURE (the caller checked: no field accesses it cannot express), so there
+        # is no struct to name. Such a function is a plain computation, and it is exactly what a
+        # caller's `cow_stdcall(g, COW_IMG(0x...), 0)` wants to reach: without these, no callee is
+        # ever native and no call is ever rewritten. If it does bind a this, the object comes in as
+        # an untyped pointer instead (below) - the layout is unknown, the pointer is not.
         cls_name = ''
     else:
         cls_name = hit[0]
+    # An object whose class the disassembly never named is still a POINTER. What is unknown is the
+    # field layout, not the type, so it comes in as `unsigned char *` and its fields become typed
+    # byte accesses at the offsets the code used. That is a real 8-byte host pointer with no guest
+    # model in it, and it is what unblocks the callees nobody ever tried.
+    untyped_self = self_var if (cls_name == '' and self_var) else None
 
-    types = {self_var: 'struct %s *' % cls_name} if self_var else {}
+    types = ({self_var: ('unsigned char *' if untyped_self else 'struct %s *' % cls_name)}
+             if self_var else {})
     for pn in param_names:
         types[pn] = 'uint32_t'
     for v, _off in stack_args_vars:
@@ -393,7 +630,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 return -v
             return v
 
+        # an untyped object used AS a value (passed on, compared): it is already a pointer, so the
+        # only honest translation is the variable itself
+        if untyped_self and re.fullmatch(r'(?:&)?%s' % re.escape(untyped_self), expr):
+            return untyped_self, ''
         m = re.fullmatch(r'(?:&)?self\s*(?:([-+])\s*%s)?' % OFF, expr)
+        if m and not cls_name:
+            m = None                      # there is no layout to look up; the branches below decide
         if m:
             off = disp_off(m.group(1), m.group(2), m.group(3))
             if off < 0:
@@ -581,7 +824,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('Guest*', r'Guest\s*\*'))
             if re.search(pat, out)]
         return None, None, None, 'guest plumbing left after rewrite: %s' % ','.join(left)
-    for h in sorted(set(hazards)):
+    for h in sorted(set(hazards)) + sorted(set(hazards_frame)):
         UNIT_HAZARDS.append((entry, cls, h))
 
     # --- signatures
@@ -594,7 +837,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             args.append('uint32_t *%s' % pn)
         else:
             args.append('uint32_t %s' % pn)
-    if self_var:
+    if self_var and untyped_self:
+        args.append('unsigned char *%s' % self_var)
+        marsh.append('    unsigned char *%s = XI_PTR(unsigned char *, g->%s);'
+                     % (self_var, self_reg))
+    elif self_var:
         args.append('struct %s *%s' % (cls_name, self_var))
         marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
                      % (cls_name, self_var, cls_name, self_reg))
@@ -604,6 +851,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     for v, reg in sorted(in_regs.items()):
         args.append('uint32_t %s' % v)
         marsh.append('    const uint32_t %s = g->%s;' % (v, reg))
+    # caller words the body read straight off the frame (goal step 2 keeps them as INPUTS): the
+    # shim loads them from the real frame at entry, so the native body never mentions a stack
+    for off in sorted(frame_args):
+        name, ctype, _wrote_it = frame_args[off]
+        args.append('%s %s' % (ctype, name))
+        load = 'rd32(g->esp + 0x%xu)' % off
+        marsh.append('    const %s %s = %s;'
+                     % (ctype, name,
+                        ('xi_as_f32(%s)' % load) if ctype == 'float' else
+                        ('(%s)(%s)' % (ctype, load))))
     outs = sorted(out_regs)
     for r in outs:
         args.append('uint32_t *out_%s' % r)
@@ -631,6 +888,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if not fname or fname[0].isdigit():
         fname = 'fn_' + fname
     native_body = out.strip()
+    # the frame the unit kept below its entry esp is now a host stack buffer; pnx_sp0 is the entry
+    # esp inside it, and every emitted access is pointer arithmetic from there. Slack at both ends
+    # because a pointer local may be moved about by the body before it is used as a base.
+    if frame_used[0]:
+        _lo = min([frame_span[0]] + list(frame_ptr.values()) + [0]) - 32
+        _hi = max([frame_span[1], 8] + [frame_ptr[v] + 8 for v in frame_ptr]) + 32
+        native_body = ('    unsigned char pnx_frame[%d];\n'
+                       '    memset(pnx_frame, 0, sizeof pnx_frame);\n'
+                       '    unsigned char *const pnx_sp0 = pnx_frame + %d;\n'
+                       % (_hi - _lo, -_lo)) + native_body
     rtype = 'void' if ret_kind == 'void' else 'uint32_t'
     if rtype == 'void':
         native_body = re.sub(r'\breturn\s+[^;]+;', 'return;', native_body)
@@ -660,6 +927,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        for p in param_names]
                       + ([self_var] if self_var else [])
                       + [v for v, _o in stack_args_vars]
+                      + [n for _off, (n, _c, _w) in sorted(frame_args.items())]
                       + [v for v, _r in sorted(in_regs.items())]
                       + ['&out_%s_v' % r for r in outs])
     shim_sig = ', '.join(['Guest* g'] + param_decls)
@@ -688,7 +956,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             % (stem, shim_ret, orig_fn, shim_sig, '\n'.join(marsh), call, tail + shim_tail,
                adapter))
     sig = {'name': fname, 'header': '%s.h' % stem, 'self': bool(self_var),
-           'n_plain': len(param_names), 'n_stack': len(stack_args_vars),
+           'untyped_self': bool(untyped_self), 'typed_class': bool(cls_name),
+           'n_plain': len(param_names), 'n_stack': len(stack_args_vars) + len(frame_args),
            'n_in': len(in_regs), 'n_outs': len(outs), 'ret': ret_kind}
     return native, header, shim, '', sig
 
@@ -764,7 +1033,13 @@ def main():
         # never become native and every caller of them stays refused forever.
         pure = not re.search(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(',
                              probe) and 'COW_IMG' not in probe
-        if not cls and not pure:
+        # A class-less unit is worth trying when it is a pure computation OR it binds a `this`.
+        # In the second case the object is still a pointer - only the field names are unknown - and
+        # transpile turns it into `unsigned char *self` with typed byte accesses. 520 units were
+        # waiting on callees nobody had ever tried, which was this filter, not the code.
+        has_this = bool(re.search(r'^\s*const\s+uint32_t\s+self\s*=\s*g->(?:ecx|eax|edx|ebx)\s*;\s*$',
+                                  probe, flags=re.M))
+        if not cls and not (pure or has_this):
             continue
         if not cls:
             cls = ''

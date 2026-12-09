@@ -58,6 +58,32 @@ def assemble(entries):
                 if fn.endswith('_%s.c' % e) or fn.endswith('_%s.h' % e):
                     shutil.copy(os.path.join(dirpath, fn), TREE)
         n += 1
+    # The vendor's generated lifted_addresses.h only names addresses its own lift run emitted. A
+    # unit we rewrote can mention one it never lifted (it came from a different tree), and then the
+    # prover files the row 'nocompile / C2065 undeclared identifier'. Our scratch copy is ours to
+    # extend, and the value is the one the generator would have written; the vendor file is untouched.
+    # This runs AFTER the unit files are copied - scanning before them is how the first version of
+    # this fix found nothing to add and looked like a no-op.
+    addr_h = os.path.join(TREE, 'lifted_addresses.h')
+    if os.path.exists(addr_h):
+        have = set(re.findall(r'#define\s+(COW_ADDR_LIFT_\w+)',
+                              open(addr_h, encoding='utf-8').read()))
+        want = set()
+        for f in os.listdir(TREE):
+            if f.endswith(('.c', '.h')):
+                txt = open(os.path.join(TREE, f), encoding='utf-8', errors='replace').read()
+                want.update(m for m in re.findall(r'\bCOW_ADDR_LIFT_(\w+)', txt)
+                            if re.fullmatch(r'[0-9a-fA-F]{6,8}', m))
+        add = sorted('COW_ADDR_LIFT_' + w for w in want if 'COW_ADDR_LIFT_' + w not in have)
+        if add:
+            with open(addr_h, 'a', encoding='utf-8') as fh:
+                fh.write('\n/* appended by tools/judge_native.py: addresses our rewrote units '
+                         'mention that this tree\'s lift run never emitted. Same spelling and '
+                         'value the generator uses; the vendor file was not touched. */\n')
+                for name in add:
+                    fh.write('#define %-50s 0x%su\n'
+                             % (name, name[len('COW_ADDR_LIFT_'):].lower()))
+            print('  addresses: +%d COW_ADDR_LIFT_* names the vendor header lacked' % len(add))
     print('  tree: %d entries, %d files' % (n, len(os.listdir(TREE))))
     return n > 0
 

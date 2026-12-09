@@ -1,9 +1,35 @@
 entry,class,hazard,why_it_matters
+10005600,,image global 0x10455c37,pointer width: 32-bit guest code moved addresses in ints
+10005600,,image global 0x10455c40,pointer width: 32-bit guest code moved addresses in ints
+10005600,,image global 0x10455c41,pointer width: 32-bit guest code moved addresses in ints
+10005600,,image global 0x10455c42,pointer width: 32-bit guest code moved addresses in ints
 1001e2d0,YmCameraManager,image global 0x10456d88,pointer width: 32-bit guest code moved addresses in ints
 1001e2f0,YmCameraManager,image global 0x10456db0,pointer width: 32-bit guest code moved addresses in ints
 1001e2f0,YmCameraManager,image global 0x10456db1,pointer width: 32-bit guest code moved addresses in ints
 1001e2f0,YmCameraManager,image global 0x10456db4,pointer width: 32-bit guest code moved addresses in ints
 1001e8f0,YmCameraManager,float store to *(float *)((char *)(param_1) + 72u) (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
 1001e8f0,YmCameraManager,float store to *(float *)((char *)(param_1) + 84u) (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10034140,,real call to 0x10017d20,pointer width: 32-bit guest code moved addresses in ints
+10034140,,real call to 0x10017d50,pointer width: 32-bit guest code moved addresses in ints
 10087670,XiSkeletonActor,image global 0x10480818,pointer width: 32-bit guest code moved addresses in ints
+100b34e0,,image global 0x104804c2,pointer width: 32-bit guest code moved addresses in ints
+100b34e0,,image global 0x104808f0,pointer width: 32-bit guest code moved addresses in ints
+100b55d0,,image global 0x10485a70,pointer width: 32-bit guest code moved addresses in ints
+100b55d0,,image global 0x104886b8,pointer width: 32-bit guest code moved addresses in ints
+100b55d0,,image global 0x10488b00,pointer width: 32-bit guest code moved addresses in ints
 100b8450,XiEvent,image global 0x10489940,pointer width: 32-bit guest code moved addresses in ints
+100c3ca0,XiLiftActor,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+100c3ca0,XiLiftActor,"writes its own argument word sp0+0x5; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+100c3ca0,XiLiftActor,"writes its own argument word sp0+0x6; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+100c3ca0,XiLiftActor,"writes its own argument word sp0+0x7; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+101187f0,,image global 0x1036c190,pointer width: 32-bit guest code moved addresses in ints
+101262a0,,image global 0x106218b4,pointer width: 32-bit guest code moved addresses in ints
+101262a0,,image global 0x106218b6,pointer width: 32-bit guest code moved addresses in ints
+101262a0,,image global 0x106218b8,pointer width: 32-bit guest code moved addresses in ints
+101262a0,,image global 0x106218ba,pointer width: 32-bit guest code moved addresses in ints
+10136870,,image global 0x106218b4,pointer width: 32-bit guest code moved addresses in ints
+10136870,,image global 0x106218b6,pointer width: 32-bit guest code moved addresses in ints
+10136870,,image global 0x106218b8,pointer width: 32-bit guest code moved addresses in ints
+10136870,,image global 0x106218ba,pointer width: 32-bit guest code moved addresses in ints
+10161b10,,image global 0x106218b4,pointer width: 32-bit guest code moved addresses in ints
+10161b10,,image global 0x106218b8,pointer width: 32-bit guest code moved addresses in ints
