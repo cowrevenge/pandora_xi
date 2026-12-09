@@ -575,6 +575,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1000d2e0": {
+  "header": "forward_to_swap_bytes_u16_stub_1000d2e0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_swap_bytes_u16_stub",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1000d670": {
   "header": "CEnv_touch_globals_indirect_1000d670.h",
   "n_in": 0,
@@ -6275,6 +6287,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10065d90": {
+  "header": "gcPMsgDbg_SearchLoopCB_wrapper_10065d90.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "gcPMsgDbg_SearchLoopCB_wrapper",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10065dc0": {
   "header": "gcPMsgDbg_compare_small_10065dc0.h",
   "n_in": 0,
@@ -7137,6 +7161,18 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10073f20": {
+  "header": "YmResourceFile_DeleteAllChild_10073f20.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 5,
+  "name": "YmResourceFile_DeleteAllChild",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10074110": {
@@ -19331,6 +19367,30 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10101c60": {
+  "header": "NetCellFont_CeilDiv10Max10_wrapper_a_10101c60.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "NetCellFont_CeilDiv10Max10_wrapper_a",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10101f00": {
+  "header": "CheckUse_i_shared_step_inner_step_10101f00.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 12,
+  "name": "CheckUse_i_shared_step_inner_step",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10102030": {
   "header": "CheckUse_i_shared_step_inner_step_inner_step_10102030.h",
   "n_in": 0,
@@ -26711,6 +26771,18 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10162540": {
+  "header": "CTkDrawMessageWindow_OnRecvRequest_10162540.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CTkDrawMessageWindow_OnRecvRequest",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10162cc0": {
   "header": "abs_10162cc0.h",
   "n_in": 0,
@@ -27261,6 +27333,18 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "101779b0": {
+  "header": "GetIndoorPos_thunk_101779b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "GetIndoorPos_thunk",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10177fa0": {
@@ -29171,6 +29255,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101a2a90": {
+  "header": "FsMacroContainer_clearMacro_101a2a90.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "FsMacroContainer_clearMacro",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "101a2e60": {
   "header": "FsMacroController_fn_101a2e60_101a2e60.h",
   "n_in": 0,
@@ -30803,6 +30899,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101cc5d0": {
+  "header": "player_get_sub_job_level_101cc5d0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "player_get_sub_job_level",
+  "ret": "u8",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101cc5f0": {
   "header": "player_get_master_level_display_101cc5f0.h",
   "n_in": 0,
@@ -31775,6 +31883,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101dd490": {
+  "header": "menu_itemctrl_fn_101dd490_101dd490.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "menu_itemctrl_fn_101dd490",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101dd4e0": {
   "header": "menu_itemctrl_fn_101dd4e0_101dd4e0.h",
   "n_in": 0,
@@ -32167,6 +32287,30 @@
   "n_stack": 0,
   "name": "ConfirmYesNoMenu_OnDestroyPrimitive",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101e3460": {
+  "header": "RecvItemChange_101e3460.h",
+  "n_in": 2,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "RecvItemChange",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101e3490": {
+  "header": "RecvItemAttrChange_101e3490.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "RecvItemAttrChange",
+  "ret": "u32",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -33082,6 +33226,18 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101fb790": {
+  "header": "YkWndTrack_RecvListEnd_101fb790.h",
+  "n_in": 2,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YkWndTrack_RecvListEnd",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "101fcca0": {
   "header": "menu_maplist_fn_101fcca0_101fcca0.h",
@@ -35855,6 +36011,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10246870": {
+  "header": "YmSoundElem_init_globals_inner_step_10246870.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "YmSoundElem_init_globals_inner_step",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102468c0": {
   "header": "LobbyThread_get_global_indirect_102468c0.h",
   "n_in": 0,
@@ -35995,6 +36163,18 @@
   "n_stack": 0,
   "name": "LobbyThreadSubA_noop",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1024b840": {
+  "header": "sound_command_stop_effect_1024b840.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 1,
+  "name": "sound_command_stop_effect",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -36202,6 +36382,18 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102531d0": {
+  "header": "sqopSystemActivate_102531d0.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "sqopSystemActivate",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10253290": {
   "header": "StAvatar_compare_small_10253290.h",
@@ -37114,6 +37306,18 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1025d270": {
+  "header": "FontGlyphCache_flush_and_count_1025d270.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FontGlyphCache_flush_and_count",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "1025d650": {
   "header": "FontGlyphCache_find_oldest_tile_1025d650.h",

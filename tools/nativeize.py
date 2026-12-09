@@ -762,7 +762,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         def _frame_values(text):
             out_lines = []
             for i, ln in enumerate(text.splitlines()):
-                if re.match(r'^\s*(?:const\s+)?unsigned char\s*\*', ln) or 'pnx_sp0' in ln:
+                # NOT skipped when the line already mentions pnx_sp0: that is precisely the mixed
+                # line (`wr32(sp0 - 4u, sp0 - 0x20u)` has its base replaced and its value left), and
+                # the lookbehind in the pattern below already protects pnx_sp0 from a second pass.
+                if re.match(r'^\s*(?:const\s+)?unsigned char\s*\*\s*\w+\s*=\s*pnx_sp0', ln):
                     out_lines.append(ln)
                     continue
                 base_esp = _esp_at[min(i, len(_esp_at) - 1)]
@@ -793,18 +796,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                       r'\s*;\s*$', ';', text, flags=re.M)
         return text, ''
 
+    # ONE pass, then the guard - the guard used to sit BETWEEN two calls to the same pass, so it
+    # judged half-processed text and the second call could never be reached.
     rest, _why = _frame_rewrites(rest)
     if _why:
         return None, None, None, _why
-    # nothing named sp0/sp1 may survive except a pointer local we defined; anything else is a use
-    # of the guest frame we have not modelled
+    # nothing named sp0/sp1 may survive except the pointer locals we defined; anything else is a use
+    # of the guest frame this pass has not modelled
     _left = re.sub(r'^\s*const\s+unsigned\s+char\s*\*\s*\w+\s*=.*$', '', rest, flags=re.M)
     if re.search(r'\bsp0\b|\bsp1\b', _left):
         return None, None, None, 'uses the guest frame after the bindings'
-
-    rest, _why = _frame_rewrites(rest)
-    if _why:
-        return None, None, None, _why
     # writes to the machine: g->reg = X becomes a through-parameter the shim copies back
     def _w(m):
         r, expr = m.group(1), m.group(2)
@@ -1118,6 +1119,106 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         hazards.append('real call to 0x%x' % tgt)
         return '%s()' % ent['name']
 
+    # --- real calls for the positional helpers (module docstring of find_call_sites explains the
+    # safety rules). The callee's declared inputs must match the values the call site actually has.
+    def callN_sub(helper, tgt, tail):
+        ent = registry.get('%08x' % tgt)
+        if not ent:
+            problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
+            return None
+        if int(ent.get('n_in', 0)) or int(ent.get('n_outs', 0)):
+            problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+            return None
+        vals = [v.strip() for v in tail]
+        if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
+            if not vals:
+                problems.append('thiscall to 0x%x with no object value' % tgt)
+                return None
+            self_expr, count_txt, explicit = vals[0], vals[1] if len(vals) > 1 else '0u', vals[2:]
+            supplied = [self_expr] + explicit
+        else:
+            if not vals:
+                problems.append('%s to 0x%x with no argument count' % (helper, tgt))
+                return None
+            count_txt, explicit = vals[0], vals[1:]
+            supplied = explicit
+        n_cnt = const_int(re.sub(r'u$', '', count_txt.strip()))
+        if n_cnt is not None and n_cnt != len(explicit):
+            problems.append('callee 0x%x call site declares %d stack argument(s) but %d are '
+                            'written' % (tgt, n_cnt, len(explicit)))
+            return None
+        declared = (1 if ent.get('self') else 0) + int(ent.get('n_plain', 0)) \
+            + int(ent.get('n_stack', 0))
+        if declared != len(supplied):
+            problems.append('callee 0x%x declares %d input(s), the call site supplies %d (%s)'
+                            % (tgt, declared, len(supplied), helper))
+            return None
+        callee_headers.add(ent['header'])
+        hazards.append('real %s to 0x%x (%s) with %d argument(s)'
+                       % (helper, tgt, ent['name'], len(supplied)))
+        return '%s(%s)' % (ent['name'], ', '.join(supplied))
+
+    for _round in range(4):
+        sites = sorted(list(find_call_sites(out)), key=lambda a: a[3], reverse=True)
+        if not sites:
+            break
+        changed = False
+        for helper, tgt, tail, s, e in sites:
+            repl = callN_sub(helper, tgt, tail)
+            if repl is None or repl == out[s:e]:
+                continue
+            out = out[:s] + repl + out[e:]
+            changed = True
+        if not changed:
+            break
+    # --- real calls for generated bridges (see find_bridge_sites for the rules)
+    def bridge_sub(tgt, values, is_tail, s, e):
+        ent = registry.get('%08x' % tgt)
+        if not ent:
+            problems.append('bridge target 0x%x not native yet' % tgt)
+            return None
+        if int(ent.get('n_in', 0)) or int(ent.get('n_outs', 0)):
+            problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+            return None
+        declared = (1 if ent.get('self') else 0) + int(ent.get('n_plain', 0)) \
+            + int(ent.get('n_stack', 0))
+        if declared != len(values):
+            problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
+                            % (tgt, declared, len(values)))
+            return None
+        callee_headers.add(ent['header'])
+        hazards.append('real call to the bridge target 0x%x (%s), %d argument(s)%s'
+                       % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
+        return '%s(%s)' % (ent['name'], ', '.join(values))
+
+    def bridge_stmt(repl, is_tail):
+        # A tail bridge is the unit's last word: the callee's own ret returned for this entry.
+        if not is_tail:
+            return repl + ';'
+        if ret_kind == 'void':
+            return '%s;\n    return;' % repl
+        return 'return %s;' % repl
+
+    for _round in range(4):
+        sites = sorted(list(find_bridge_sites(out)), key=lambda a: a[3], reverse=True)
+        if not sites:
+            break
+        changed = False
+        for tgt, values, is_tail, s, e in sites:
+            repl = bridge_sub(tgt, values, is_tail, s, e)
+            if repl is None:
+                continue
+            tail = out[e:].lstrip()[:1]
+            semi = (tail == ';')
+            new_text = bridge_stmt(repl, is_tail)
+            if semi and not is_tail:
+                new_text = repl            # the original ';' is still outside the span
+            out = out[:s] + new_text + (out[e + 1:] if (semi and not is_tail) else out[e:])
+            changed = True
+        if not changed:
+            break
     out = CALL0.sub(call0_sub, out)
 
     if problems:
@@ -1391,6 +1492,84 @@ def transpile(entry, txt, layout, names, cls, registry=None):
            'n_plain': len(param_names), 'n_stack': len(stack_args_vars) + len(frame_args),
            'n_in': len(in_regs), 'n_outs': len(outs), 'ret': ret_kind}
     return native, header, shim, '', sig
+
+
+def find_bridge_sites(text):
+    """Every generated bridge call -> (target, [values], is_tail, span).
+
+    The name carries the address (`cow_bridge_10311bf0`, `cow_bridge_tail_100279a0`); the arguments
+    are the register values the machine held, and for the long form also the return address, the
+    push count, the push array and the cleanup. Scanned with balanced parentheses so a nested call
+    or an array literal inside an argument does not end the scan early.
+    """
+    for m in re.finditer(r'\bcow_bridge_(tail_)?([0-9a-f]{8})\s*\(', text):
+        is_tail, tgt = bool(m.group(1)), int(m.group(2), 16)
+        i = m.end() - 1
+        depth = 0
+        j = i
+        while j < len(text):
+            if text[j] == '(':
+                depth += 1
+            elif text[j] == ')':
+                depth -= 1
+                if depth == 0:
+                    break
+            j += 1
+        if j >= len(text):
+            continue
+        args = split_args(text[i + 1:j])
+        if not args or args[0].strip() != 'g':
+            continue
+        if is_tail:
+            if len(args) != 4:
+                continue
+            yield tgt, [a.strip() for a in args[1:]], True, m.start(), j + 1
+        else:
+            # (g, retaddr, npush, args[], ecx, edx, eax, cleanup)
+            if len(args) != 8:
+                continue
+            npush, arr, cleanup = args[2].strip(), args[3].strip(), args[7].strip()
+            if npush not in ('0u', '0') or cleanup not in ('0u', '0'):
+                continue                       # a pushed frame we have not built: refuse
+            if not re.fullmatch(r'\(const CowU32\[\]\)\{\s*0u\s*\}|\{\s*\}', arr):
+                continue
+            yield tgt, [a.strip() for a in args[4:7]], False, m.start(), j + 1
+
+
+def find_call_sites(text):
+    """Every positional guest-call helper with a CONSTANT target -> (helper, target, args, span).
+
+    cow_thiscall(g, COW_IMG(0xT), self, N, a1, a2) and cow_cdecl/cow_stdcall(g, COW_IMG(0xT), N, a1..)
+    per vendor layout/cow_call.h. The argument list is scanned with BALANCED parentheses: a flat
+    [^,()]* regex silently drops every call whose argument contains a cast or a nested call, and
+    docs/CALL_REWRITING.md already records one probe that reported 0 constant targets because its
+    regex missed a trailing 'u'.
+    """
+    for helper in ('cow_thiscall_cdecl', 'cow_thiscall', 'cow_cdecl', 'cow_stdcall'):
+        for m in re.finditer(r'\b%s\s*\(' % helper, text):
+            i = m.end() - 1
+            depth = 0
+            j = i
+            while j < len(text):
+                if text[j] == '(':
+                    depth += 1
+                elif text[j] == ')':
+                    depth -= 1
+                    if depth == 0:
+                        break
+                j += 1
+            if j >= len(text):
+                continue
+            args = split_args(text[i + 1:j])
+            if not args or args[0].strip() != 'g':
+                continue
+            mt = re.fullmatch(r'COW_IMG\(\s*0x([0-9a-fA-F]+)u?\s*\)', args[1].strip())
+            if not mt:
+                continue                       # an indirect target is the next pass
+            # args[2:] is (self,) + count + explicit values; drop the argument COUNT, which is the
+            # helper's own bookkeeping and not a value
+            rest = args[2:]
+            yield helper, int(mt.group(1), 16), rest, m.start(), j + 1
 
 
 CALL0 = re.compile(r'\b(cow_stdcall|cow_cdecl|cow_thiscall|cow_thiscall_cdecl)\(\s*g\s*,\s*'
