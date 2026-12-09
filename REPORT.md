@@ -27,12 +27,12 @@ python tools/gen_classes.py       # types/classes.h, types/check32.c, types/UNKN
 
 | number | value |
 |---|---|
-| units on disk | 3,902 |
-| native typed C | 3,843 (59 still carry a guest shape) |
-| compiled x64 (0 errors, 0 pointer-width warnings) | 3,881 (21 listed in `build/x64_fails.txt`) |
-| compiled x86 | 3,884 (18) |
+| units on disk | 3,980 |
+| native typed C | 3,911 (69 still carry a guest shape) |
+| compiled x64 (0 errors, 0 pointer-width warnings) | 3,965 (15 listed in `build/x64_fails.txt`) |
+| compiled x86 | 3,968 (12) |
 | judged (gold **and** survived sabotage) | 3,356 of 3,382 gold |
-| x64 DLL | LINKED, 3,881 objects, 0 linker errors |
+| x64 DLL | LINKED, 3,965 objects, 0 linker errors |
 
 This pass took three classes that blocked the most units: the mid-function **block entries**
 (3,487 rows - rise's `COW_BLOCK_ENTRY` switch is now translated, including the cases that restore
@@ -50,6 +50,29 @@ had rendered as `... = ...` instead of a store, and they sit inside rise's one-s
 block-entry cases, so the fix had to match at statement level - `xi_st32(slot, xi_ld32(slot))`, the
 house style the tree already uses. That gate now refuses nothing it cannot name, and the rows moved
 to the gates that actually describe them (bridge targets not native yet, `COW_IMG` globals, x87).
+
+## Pass: generated bridge calls (the class blocking the most, by blast radius)
+
+`build/block_radius.py` ranks classes by the units blocked BEHIND them, not the bucket size, because
+a root cause that ten units wait on blocks eleven. That put generated bridge calls first. Taking it
+needed four fixes, each found by measuring rather than guessing:
+
+| defect | how it was found |
+|---|---|
+| the matcher counted the bridge's forwarded `ecx/edx/eax` slots as arguments, so a native callee with **no** parameters failed the count | `build/why_bridge_survives.py` printed the callee's registry signature next to the call site |
+| a bridge that **pushes** arguments was dropped in silence | `build/bridge_shapes.py` grouped the real shapes: `npush=1u` with `(const CowU32[]){ g->esi }` and `cleanup=4u` |
+| `split_args` tracked parentheses but not braces, so a two-word array literal became two arguments | the patch's own known-answer control failed (2 of 3 shapes matched) |
+| the matcher required the vendor's `CowU32`, but **our own earlier pass** had already rewritten it to `uint32_t` | `build/probe_bridge_text.py` printed the text the matcher is actually offered |
+
+and the two x64 defects that class then exposed:
+
+| defect | symptom |
+|---|---|
+| `arg_types` was built with `rsplit(' ', 1)[0]`, which **loses the star** of `uint32_t *param_2` | 45 units: 'incompatible integer to pointer conversion passing uint32_t to uint32_t *' - every caller skipped the address conversion for a pointer parameter |
+| a rewritten bridge call dropped its `;` (the span ends past `)` and the code then skipped `out[e]`) | 13 units: 'expected ; after expression' |
+
+x64 failures went 87 -> 15 across those two, and the opaque 3,470-row `guest plumbing` bucket is now
+attributed to named causes.
 
 `judged` is never folded into `compiled`. A unit can compile and not be proved; it cannot be
 counted as proved unless the poisoned build fails.

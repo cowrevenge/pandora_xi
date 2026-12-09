@@ -14,5 +14,5 @@ const uint32_t arg1 = arg_0x4;
 
     arg_0x4 = (uint32_t)(arg1_mod);
 
-    (sq_vec3_copy(arg1_mod, arg2), 0u);
+    (sq_vec3_copy(XI_CAST(uint32_t *, arg1_mod), XI_CAST(uint32_t *, arg2)), 0u);
 }

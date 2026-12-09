@@ -92,6 +92,19 @@ CRT_PREFIX = ('str', 'mem', 'wcs', 'sprintf', 'printf', 'vprintf', 'vsprintf', '
               'fmod', 'exp', 'log', 'sin', 'cos', 'tan', 'atan', 'time', 'clock')
 
 
+def _arg_type(decl):
+    """The TYPE part of a parameter declaration, star included.
+
+    'uint32_t *param_2' -> 'uint32_t *'. The star is written against the NAME in the declarations we
+    build, so slicing at the last space loses it, a pointer parameter is recorded as an integer, and
+    every caller stops converting the guest address it passes there.
+    """
+    m = re.match(r'^(.*?)(\**)([A-Za-z_]\w*)$', (decl or '').strip())
+    if not m:
+        return (decl or '').strip()
+    return (m.group(1) + m.group(2)).strip()
+
+
 def _is_crt_name(nm):
     """Would a free function called this collide with a declaration the headers already give us?"""
     if not nm:
@@ -121,10 +134,10 @@ def split_args(argstr):
     """Split on TOP-LEVEL commas only, so a nested call or array literal stays intact."""
     out, depth, cur = [], 0, ''
     for ch in argstr:
-        if ch == '(':
+        if ch in '([{':
             depth += 1
             cur += ch
-        elif ch == ')':
+        elif ch in ')]}':
             depth -= 1
             cur += ch
         elif ch == ',' and depth == 0:
@@ -1333,7 +1346,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if not changed:
             break
     # --- real calls for generated bridges (see find_bridge_sites for the rules)
-    def bridge_sub(tgt, values, is_tail, s, e):
+    def bridge_sub(tgt, values, regs, is_tail, s, e):
+        # The bridge is a CALL. Its signature also forwards the machine's ecx/edx/eax, and a callee
+        # consumes one only if it declares it - so the count that must agree is the callee's own
+        # declaration, not the number of slots the bridge happens to carry.
         ent = registry.get('%08x' % tgt)
         if not ent:
             problems.append('bridge target 0x%x not native yet' % tgt)
@@ -1342,16 +1358,36 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
                             % (tgt, ent.get('n_in'), ent.get('n_outs')))
             return None
-        declared = (1 if ent.get('self') else 0) + int(ent.get('n_plain', 0)) \
-            + int(ent.get('n_stack', 0))
-        if declared != len(values):
-            problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
-                            % (tgt, declared, len(values)))
+        if ent.get('block_entries'):
+            problems.append('bridge target 0x%x is a block-entry unit (needs the entry parameter)'
+                            % tgt)
+            return None
+        n_stack = int(ent.get('n_plain', 0)) + int(ent.get('n_stack', 0))
+        if len(values) != n_stack:
+            problems.append('bridge target 0x%x declares %d stack argument(s), the bridge hands %d'
+                            % (tgt, n_stack, len(values)))
+            return None
+        supplied = list(values)
+        if ent.get('self'):
+            if not regs or regs[0] in ('0u', '0'):
+                problems.append('bridge target 0x%x is a method but the bridge hands no object'
+                                % tgt)
+                return None
+            supplied.append(regs[0])
+        declared = (1 if ent.get('self') else 0) + n_stack
+        if declared != len(supplied):
+            problems.append('bridge target 0x%x declares %d input(s), we can supply %d'
+                            % (tgt, declared, len(supplied)))
+            return None
+        _at = ent.get('arg_types') or []
+        if len(_at) and len(_at) != len(supplied):
+            problems.append('bridge target 0x%x declares %d parameter type(s) for %d argument(s)'
+                            % (tgt, len(_at), len(supplied)))
             return None
         callee_headers.add(ent['header'])
         hazards.append('real call to the bridge target 0x%x (%s), %d argument(s)%s'
                        % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
-        _conv = conv_args(ent, values, tgt, 'bridge')
+        _conv = conv_args(ent, supplied, tgt, 'bridge')
         _call = '%s(%s)' % (ent['name'], ', '.join(_conv))
         if ent.get('ret') == 'void':
             return '(%s, 0u)' % _call
@@ -1370,16 +1406,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if not sites:
             break
         changed = False
-        for tgt, values, is_tail, s, e in sites:
-            repl = bridge_sub(tgt, values, is_tail, s, e)
+        for tgt, values, regs, is_tail, s, e in sites:
+            repl = bridge_sub(tgt, values, regs, is_tail, s, e)
             if repl is None:
                 continue
             tail = out[e:].lstrip()[:1]
             semi = (tail == ';')
+            # bridge_stmt supplies its own ';', and the span ends just past the ')' - so out[e] IS
+            # the original semicolon. Taking out[e + 1:] was deleting it and merging two statements.
             new_text = bridge_stmt(repl, is_tail)
-            if semi and not is_tail:
-                new_text = repl            # the original ';' is still outside the span
-            out = out[:s] + new_text + (out[e + 1:] if (semi and not is_tail) else out[e:])
+            out = out[:s] + new_text + (out[e + 1:] if semi else out[e:])
             changed = True
         if not changed:
             break
@@ -1403,7 +1439,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('guest frame sp0/sp1', r'\bsp0\b|\bsp1\b'),
             ('Guest*', r'Guest\s*\*'))
             if re.search(pat, out)]
-        return None, None, None, 'guest plumbing left after rewrite: %s' % ','.join(left)
+        # name the CAUSE, not just the surviving shape: the call passes recorded in `problems` why
+        # each call was left behind, and without it this class is an unusable bucket
+        _why = 'guest plumbing left after rewrite: %s' % ','.join(left)
+        if problems:
+            _seen, _uniq = set(), []
+            for _p in problems:
+                if _p not in _seen:
+                    _seen.add(_p)
+                    _uniq.append(_p)
+            _why += ' | waits: ' + '; '.join(_uniq[:4])
+        return None, None, None, _why[:300]
     for h in sorted(set(hazards)) + sorted(set(hazards_frame)):
         UNIT_HAZARDS.append((entry, cls, h))
 
@@ -1728,7 +1774,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     sig = {'name': fname, 'header': '%s.h' % stem, 'self': bool(self_var),
            'untyped_self': bool(untyped_self), 'typed_class': bool(cls_name),
            'block_entries': bool(block_entries),
-           'arg_types': [a.rsplit(' ', 1)[0] for a in args],
+           'arg_types': [_arg_type(a) for a in args],
            'n_plain': len(param_names), 'n_stack': len(stack_args_vars) + len(frame_args),
            'n_in': len(in_regs), 'n_outs': len(outs), 'ret': ret_kind}
     return native, header, shim, '', sig
@@ -1761,19 +1807,29 @@ def find_bridge_sites(text):
         if not args or args[0].strip() != 'g':
             continue
         if is_tail:
+            # (g, ecx, edx, eax) - the tail bridge carries only forwarded registers
             if len(args) != 4:
                 continue
-            yield tgt, [a.strip() for a in args[1:]], True, m.start(), j + 1
+            yield tgt, [], [a.strip() for a in args[1:4]], True, m.start(), j + 1
         else:
             # (g, retaddr, npush, args[], ecx, edx, eax, cleanup)
             if len(args) != 8:
                 continue
             npush, arr, cleanup = args[2].strip(), args[3].strip(), args[7].strip()
-            if npush not in ('0u', '0') or cleanup not in ('0u', '0'):
-                continue                       # a pushed frame we have not built: refuse
-            if not re.fullmatch(r'\(const CowU32\[\]\)\{\s*0u\s*\}|\{\s*\}', arr):
+            # the pushed words ARE the callee's stack arguments; the vendor prints `{ 0u }` for an
+            # empty array, so that single element means zero values, not a value of zero
+            # our OWN earlier pass rewrote CowU32 to uint32_t, so both spellings must be accepted -
+            # requiring the vendor's is why 3,470 units reached the final gate with no cause named
+            ma = re.fullmatch(r'\(\s*(?:const\s+)?(?:CowU32|uint32_t)\s*\[\s*\]\s*\)'
+                              r'\s*\{\s*(.*?)\s*\}', arr, re.S)
+            if not ma:
                 continue
-            yield tgt, [a.strip() for a in args[4:7]], False, m.start(), j + 1
+            inner = ma.group(1).strip()
+            vals = [] if inner in ('0u', '0', '') else split_args(inner)
+            n_cnt = const_int(re.sub(r'\bu\b', '', npush))
+            if n_cnt is not None and n_cnt != len(vals):
+                continue        # the count and the array disagree: we mis-read it, do not call it
+            yield tgt, vals, [a.strip() for a in args[4:7]], False, m.start(), j + 1
 
 
 def find_call_sites(text):

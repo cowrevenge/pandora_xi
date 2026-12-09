@@ -16,5 +16,5 @@ uint32_t arg1 = arg_0x4;
 
     *out_ecx = arg1;
 
-    (vec4_copy(arg1, arg2), 0u);
+    (vec4_copy(XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
 }

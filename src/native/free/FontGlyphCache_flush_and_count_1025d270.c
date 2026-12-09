@@ -13,7 +13,7 @@ uint32_t t1;
     const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (FontGlyphCache_reset_dirty_count((uint32_t)(uintptr_t)(self)), 0u);
+    (FontGlyphCache_reset_dirty_count((uint32_t *)self), 0u);
     t1 = machine_edx;
     t2 = xi_ld32(self + (76));
     xi_st8(self + (64), (uint8_t)(0u));

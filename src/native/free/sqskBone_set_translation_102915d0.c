@@ -18,5 +18,5 @@ const uint32_t arg0 = arg_0x4;
      * The target is documented as ending in a bare ret, so the caller pops
      * its stack arguments.  Pass the two stack arguments through explicitly.
      */
-    (sq_vec3_copy(adj, arg_0x8), 0u);
+    (sq_vec3_copy(XI_CAST(uint32_t *, adj), XI_CAST(uint32_t *, arg_0x8)), 0u);
 }

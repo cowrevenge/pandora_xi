@@ -15,11 +15,11 @@ uint32_t ecx;
     ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (StMemWindowProcess_shared_step(arg1, 0u), 0u);
+    (StMemWindowProcess_shared_step(XI_CAST(uint32_t *, arg1), 0u), 0u);
     return;
 L_1025249a: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (StMemWindowProcess_shared_step(arg1, t1), 0u);
+    (StMemWindowProcess_shared_step(XI_CAST(uint32_t *, arg1), t1), 0u);
     return;
 }

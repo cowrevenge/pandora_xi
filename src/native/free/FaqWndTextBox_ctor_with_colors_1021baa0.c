@@ -10,7 +10,7 @@ uint32_t t1;
     uint32_t t3;
 
     *out_edx = (uint32_t)(uintptr_t)(self);
-    t1 = (uint32_t)(uintptr_t)((FaqWndTextBox_ctor((uint32_t)(uintptr_t)(self)), 0u));
+    t1 = (uint32_t)(uintptr_t)((FaqWndTextBox_ctor((uint32_t *)self), 0u));
     t2 = in_ecx;
     t3 = in_edx;
     xi_st8(XI_PTR(unsigned char *, t3) + (14), (uint8_t)((uint8_t)arg1));
