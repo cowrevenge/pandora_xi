@@ -53,3 +53,19 @@ The vendor is read only, so the arch choice has to come from our side:
 
 Until (1) lands, `judged` stays 0 and the board says so. `compiled` is real: 2 of 2 native units
 compile clean at x64 **and** x86 with the pointer-width family as errors.
+
+## Status of the x86 attempt (implemented as `--x86`, not yet green)
+
+`tools/judge_native.py --x86` imports their prover in our process and monkeypatches
+`build.msvc_env` -> x86, `lift_proof.upstream_CFLAGS` -> `build.CFLAGS` (the 32-bit set, no
+`RT_GUEST_WINDOW`), `_cl` (adds `/I runtime\win32`) and `_link` (`/MACHINE:X86`,
+`/BASE:0x00400000`, `/DYNAMICBASE:NO`), and adds `runtime\win32\{loader,bridge}.c` to
+`EXTRA_SRCS`. Measured: the **units and harness pass syntax (3/3, 0 bad)** and the failure moved to
+the extra-source compile of `loader.c`.
+
+The reason is precise and is the next thing to fix: `EXTRA_SRCS` is compiled by a **different**
+helper than `_cl` (its objects land under `build/lift_pnx32/extra_obj/...`), so it still gets the
+64-bit flags and env that `_cl` no longer uses. Patch that helper too (same flag swap) before
+reading any x86 verdict. Do not conclude the 32-bit harness does not work from a failure in a path
+that was never switched over.
+

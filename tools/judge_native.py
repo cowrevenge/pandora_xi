@@ -110,10 +110,110 @@ def run(entries):
     return verdicts
 
 
+def judge_x86(entries):
+    """THE 32-BIT HARNESS. PLAN open item 1, done from our side so the vendor stays read only.
+
+    lift_proof compiles and links for the 64-bit target (msvc_env x64, /DRT_GUEST_WINDOW,
+    /MACHINE:X64). On that target a guest address is an offset into a reserved window and must be
+    translated (+ rt_guest_base, which is what COW_IMG/RD do) - and a NATIVE unit has no COW_IMG,
+    so self->field faults on the first instruction. Their own guest.h says the fix: on the 32-bit
+    target GUEST_BASE is 0 and "guest addresses are host addresses, and the game's own pointers
+    work unchanged".
+
+    So: same prover, same side A, but their 32-bit flag set (build.CFLAGS, no RT_GUEST_WINDOW),
+    msvc_env('x86'), the win32 loader/bridge on the link, and /MACHINE:X86. Nothing in the vendor
+    is edited - this patches the imported module in OUR process.
+    """
+    if not os.path.isdir(VENDOR_WORKING):
+        print('no vendor working clone at %s' % VENDOR_WORKING)
+        return {}
+    os.environ['COW_LIFT_SRC'] = TREE
+    os.environ['COW_LIFT_TAG'] = 'pnx32'
+    os.environ['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnx32')
+    for p in (os.path.join(VENDOR_WORKING, 'tools'),
+              os.path.join(VENDOR_WORKING, 'tools', 'cow'),
+              os.path.join(VENDOR_WORKING, 'tools', 'cow', 'ghidra')):
+        if p not in sys.path:
+            sys.path.insert(0, p)
+    os.chdir(VENDOR_WORKING)
+    try:
+        import build as upstream
+        import lift_proof as LP
+    except Exception as e:                                  # noqa: BLE001 - report and bail
+        print('  could not import their prover: %s' % e)
+        return {}
+
+    x86_env = upstream.msvc_env('x86')
+    upstream.msvc_env = lambda arch='x86': x86_env          # the x64 call sites now get x86
+    LP.upstream_CFLAGS = lambda: list(upstream.CFLAGS)      # no /DRT_GUEST_WINDOW
+
+    def _cl(env, srcs, objdir, includes):
+        os.makedirs(objdir, exist_ok=True)
+        cmd = (['cl', '/c', '/nologo', '/MT', '/W3', '/std:c11', '/bigobj',
+                '/DCOW_TICK_MEMORY', '/DCOW_BLOCK_ENTRY']
+               + list(upstream.CFLAGS)
+               + ['/I', 'runtime\\win32']
+               + sum([['/I', d] for d in includes], []) + srcs + ['/Fo%s\\' % objdir])
+        p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
+                           encoding='utf-8', errors='replace', env=env)
+        return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
+
+    def _link(env, objs, exe):
+        os.makedirs(os.path.dirname(exe), exist_ok=True)
+        args = ['/nologo', '/OUT:%s' % exe, '/MACHINE:X86', '/BASE:0x00400000',
+                '/DYNAMICBASE:NO', 'synchronization.lib'] + list(objs)
+        rsp = exe.replace('.exe', '.rsp')
+        with open(rsp, 'w', encoding='utf-8') as fh:
+            for x in args:
+                fh.write(('"%s"' % x if ' ' in x else x) + '\n')
+        p = subprocess.run(['link', '@%s' % rsp], cwd=VENDOR_WORKING, capture_output=True,
+                           text=True, encoding='utf-8', errors='replace', env=env)
+        return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
+
+    LP._cl, LP._link = _cl, _link
+    # the 32-bit harness needs the loader that maps the image at its preferred base
+    for extra in ('runtime\\win32\\loader.c', 'runtime\\win32\\bridge.c'):
+        if extra not in LP.EXTRA_SRCS:
+            LP.EXTRA_SRCS.append(extra)
+
+    out = os.path.join(ROOT, 'build', 'judge', 'proof_x86.json')
+    sys.argv = ['lift_proof.py', '--entries', ','.join(entries), '--out', out, '--rerun']
+    try:
+        LP.main()
+    except SystemExit:
+        pass
+    verdicts = {}
+    if os.path.exists(out):
+        try:
+            for k, v in json.load(open(out, encoding='utf-8')).items():
+                m = re.search(r'([0-9a-f]{8})', str(k))
+                if m and isinstance(v, dict):
+                    verdicts[m.group(1)] = {'tier': v.get('tier'), 'why': v.get('why'),
+                                            'blocks': v.get('blocks'), 'clean': v.get('clean'),
+                                            'src': 'native-x86'}
+        except (OSError, ValueError):
+            pass
+    old = {}
+    if os.path.exists(VERDICTS):
+        try:
+            old = json.load(open(VERDICTS, encoding='utf-8'))
+        except (OSError, ValueError):
+            old = {}
+    old.update(verdicts)
+    json.dump(old, open(VERDICTS, 'w'), indent=1)
+    tiers = {}
+    for v in old.values():
+        tiers[v.get('tier')] = tiers.get(v.get('tier'), 0) + 1
+    print('  x86 verdicts: %s' % tiers)
+    return verdicts
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--entries', help='comma list of hex entries (shims must exist in build/judge_src)')
     ap.add_argument('--all', action='store_true', help='every shim we have')
+    ap.add_argument('--x86', action='store_true',
+                    help='use the 32-bit harness (GUEST_BASE 0, RD 0) - what native units need')
     args = ap.parse_args()
     if args.all:
         entries = sorted(re.fullmatch(r'cow_([0-9a-f]{8})\.c', f).group(1)
@@ -124,7 +224,7 @@ def main():
     else:
         print('nothing to do (pass --entries or --all)')
         return 1
-    v = run(entries)
+    v = judge_x86(entries) if args.x86 else run(entries)
     gold = sum(1 for x in v.values() if x.get('tier') == 'gold')
     print('judged gold: %d of %d' % (gold, len(v)))
     return 0
