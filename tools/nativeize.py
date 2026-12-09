@@ -49,6 +49,12 @@ GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'ui
 X87_USE = re.compile(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\(')
 # rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
 OFF = r'(?:0x([0-9a-fA-F]+)|(\d+))u?'
+# A file-scope symbol we invent must not be one the implementation already owns. `_errcode` is
+# defined by libucrt (fpexcept.obj) and silently made the whole 1,223-object x64 DLL fail to link.
+C_KEYWORDS = {'if', 'else', 'switch', 'case', 'default', 'for', 'while', 'do', 'return', 'break',
+              'continue', 'goto', 'sizeof', 'typedef', 'struct', 'union', 'enum', 'static',
+              'extern', 'const', 'volatile', 'register', 'inline', 'void', 'char', 'short', 'int',
+              'long', 'float', 'double', 'signed', 'unsigned', 'auto'}
 
 
 def norm(n):
@@ -98,31 +104,30 @@ def member(layout, cls_key, off):
     return (cname, f), ''
 
 
-def transpile(entry, txt, layout, names, cls):
+def transpile(entry, txt, layout, names, cls, registry=None):
     """-> (native_src, header_src, shim_src, why) ; why non-empty means refused."""
     body, adapter = split_body(txt)
     if body is None:
         return None, None, None, 'no cow_fn_<e>(Guest*) body'
     if not adapter:
         return None, None, None, 'no adapter block'
-    param_names = []
-    param_decls = []
+    # The unit's REAL C signature is read in both cases. rise hoists some arguments into genuine
+    # C parameters (`uint32_t cow_fn_x(Guest* g, uint32_t param)` with the adapter feeding them),
+    # and the Ghidra lifts carry no COW_CONTRACT at all - their parameters are already C
+    # parameters. Dropping the signature on the contract path produced native functions whose body
+    # referenced parameters that were never declared.
+    sig = re.search(r'([\w\s\*]+?)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g\s*((?:,[^)]*)?)\)\s*\{',
+                    txt)
+    if not sig:
+        return None, None, None, 'no readable cow_fn_<e>(Guest*, ...) signature'
+    param_decls = [p.strip() for p in sig.group(2).split(',') if p.strip()]
+    param_names = [p.split()[-1] for p in param_decls]
     contract = re.search(r'COW_CONTRACT\s+ret=(\w+)\s+stack_args=(\d+)', txt)
     if contract:
         ret_kind, stack_args = contract.group(1), int(contract.group(2))
     else:
-        # The Ghidra lifts carry no COW_CONTRACT: their parameters are ALREADY C parameters
-        # (`void cow_lift_<e>(Guest* g, CowU32 param_1, CowU32 param_2)`), which is why they were
-        # all refused as "no COW_CONTRACT". Read the real signature instead of demanding the
-        # comment that only rise emits.
-        sig = re.search(r'(\w[\w\s\*]*?)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g([^)]*)\)\s*\{', txt)
-        if not sig:
-            return None, None, None, 'no COW_CONTRACT and no readable signature'
         ret_kind = 'void' if sig.group(1).strip() in ('void',) else 'u32'
-        gparams = [p.strip() for p in sig.group(2).split(',') if p.strip()]
         stack_args = 0
-        param_names = [p.split()[-1] for p in gparams]
-        param_decls = list(gparams)
     orig_fn = re.search(r'\b(cow_(?:fn|lift)_[0-9a-f]+)\s*\(', txt)
     orig_fn = orig_fn.group(1) if orig_fn else 'cow_fn_%s' % entry
     if re.search(r'COW_BLOCK_ENTRY', txt.split('/* COW_ADAPTER BEGIN')[0]):
@@ -167,7 +172,17 @@ def transpile(entry, txt, layout, names, cls):
         if name == self_var:
             continue
         in_regs[name] = reg
+    # a name that arrives as a real C parameter is not also a machine register or a stack slot;
+    # keeping it in both would declare it twice in the native signature
+    param_set = set(param_names)
+    stack_args_vars = [(v, o) for (v, o) in stack_args_vars if v not in param_set]
+    for pn in list(in_regs):
+        if pn in param_set:
+            del in_regs[pn]
     rest = '\n'.join(rest_lines)
+    # rise silences an unused Guest* with `(void)g;`. There is no Guest in a native unit, so that
+    # line would be the one thing keeping `g` alive and failing the compile.
+    rest = re.sub(r'^\s*\(void\)\s*g\s*;\s*$', '', rest, flags=re.M)
     # writes to the machine: g->reg = X becomes a through-parameter the shim copies back
     def _w(m):
         r, expr = m.group(1), m.group(2)
@@ -200,8 +215,17 @@ def transpile(entry, txt, layout, names, cls):
     cls_key = norm(cls)
     hit = layout.get(cls_key)
     if not hit:
-        return None, None, None, 'class %s not typed' % cls
-    cls_name = hit[0]
+        if cls:
+            return None, None, None, 'class %s not typed' % cls
+        # Class-less and PURE (the caller checked: no rd*/wr* anywhere, no COW_IMG), so there is
+        # no struct to type and no image global to name. Such a function is a plain computation,
+        # and it is exactly what a caller's `cow_stdcall(g, COW_IMG(0x...), 0)` wants to reach:
+        # without these, no callee is ever native and no call is ever rewritten.
+        if self_var:
+            return None, None, None, 'pure unit binds this (%s) but names no class' % self_var
+        cls_name = ''
+    else:
+        cls_name = hit[0]
 
     types = {self_var: 'struct %s *' % cls_name} if self_var else {}
     for pn in param_names:
@@ -337,6 +361,35 @@ def transpile(entry, txt, layout, names, cls):
 
     out = re.sub(r'\buint32_t\s+(\w+)\s*=\s*([^;]+);', fix_decl, out)
 
+    # Zero-argument calls to a callee we have ALREADY made native become real calls. Narrow on
+    # purpose (docs/CALL_REWRITING.md): only helpers whose whole argument list is empty and whose
+    # callee signature needs nothing we cannot supply. Anything else is refused with the callee
+    # named, so the queue shrinks as the tree gets native.
+    def call0_sub(m):
+        helper, tgt = m.group(1), int(m.group(2), 16)
+        ent = registry.get('%08x' % tgt)
+        if not ent:
+            problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
+            return m.group(0)
+        pure = (ent.get('n_plain', 1) == 0 and ent.get('n_stack', 1) == 0
+                and ent.get('n_in', 1) == 0 and ent.get('n_outs', 1) == 0)
+        if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
+            if not pure or not ent.get('self'):
+                problems.append('callee 0x%x signature not callable as thiscall' % tgt)
+                return m.group(0)
+            if 'in_ecx' not in in_regs:
+                problems.append('thiscall to 0x%x with no ecx at the call site' % tgt)
+                return m.group(0)
+            hazards.append('real thiscall to 0x%x' % tgt)
+            return '%s(in_ecx)' % ent['name']
+        if not pure or ent.get('self'):
+            problems.append('callee 0x%x signature not callable as %s' % (tgt, helper))
+            return m.group(0)
+        hazards.append('real call to 0x%x' % tgt)
+        return '%s()' % ent['name']
+
+    out = CALL0.sub(call0_sub, out)
+
     if problems:
         uniq = sorted(set(problems))
         return None, None, None, '; '.join(uniq)[:150]
@@ -367,9 +420,23 @@ def transpile(entry, txt, layout, names, cls):
 
     nm = names.get(entry, ('', ''))[0]
     tail_name = re.sub(r'[^0-9a-zA-Z_]', '', nm)
-    if not tail_name or norm(tail_name.split('_')[0]) != cls_key:
-        tail_name = 'fn_%s' % entry          # the name does not agree with the oracle class
-    fname = '%s_%s' % (cls_name, tail_name)
+    if not cls_name:
+        # no class to prefix with: keep the vendor name when it is a usable identifier so the
+        # generated file still says what the function was called; otherwise coin one from the entry
+        if not tail_name or tail_name[0].isdigit():
+            tail_name = 'fn_%s' % entry
+        # A vendor name may start with '_' (the vendor is allowed to, the C implementation is not)
+        # and then our file-scope symbol can collide with the CRT's own: `_errcode` is a real
+        # libucrt symbol and made the whole x64 DLL fail to link. Namespace anything the
+        # implementation reserves, and add the entry so two free functions that share a name
+        # cannot collide with each other either.
+        if tail_name.startswith('_') or tail_name in C_KEYWORDS:
+            tail_name = 'free_%s_%s' % (tail_name.lstrip('_'), entry)
+        fname = tail_name
+    else:
+        if not tail_name or norm(tail_name.split('_')[0]) != cls_key:
+            tail_name = 'fn_%s' % entry          # the name does not agree with the oracle class
+        fname = '%s_%s' % (cls_name, tail_name)
     if not fname or fname[0].isdigit():
         fname = 'fn_' + fname
     native_body = out.strip()
@@ -427,7 +494,29 @@ def transpile(entry, txt, layout, names, cls):
             '%s %s(%s)\n{\n%s\n%s%s}\n\n%s\n'
             % (stem, shim_ret, orig_fn, shim_sig, '\n'.join(marsh), call, tail + shim_tail,
                adapter))
-    return native, header, shim, ''
+    sig = {'name': fname, 'header': '%s.h' % stem, 'self': bool(self_var),
+           'n_plain': len(param_names), 'n_stack': len(stack_args_vars),
+           'n_in': len(in_regs), 'n_outs': len(outs), 'ret': ret_kind}
+    return native, header, shim, '', sig
+
+
+CALL0 = re.compile(r'\b(cow_stdcall|cow_cdecl|cow_thiscall|cow_thiscall_cdecl)\(\s*g\s*,\s*'
+                   r'COW_IMG\(\s*0x([0-9a-fA-F]+)u?\s*\)\s*,\s*0u?\s*\)')
+REGISTRY = os.path.join(ROOT, 'notes', 'native_registry.json')
+
+
+def load_registry():
+    if os.path.exists(REGISTRY):
+        try:
+            return json.load(open(REGISTRY, encoding='utf-8'))
+        except (OSError, ValueError):
+            return {}
+    return {}
+
+
+def save_registry(reg):
+    os.makedirs(os.path.dirname(REGISTRY), exist_ok=True)
+    json.dump(reg, open(REGISTRY, 'w'), indent=1, sort_keys=True)
 
 
 def main():
@@ -465,6 +554,7 @@ def main():
         wanted = set(json.load(open(elig, encoding='utf-8'))['entries'])
 
     os.makedirs(JUDGE_SRC, exist_ok=True)
+    registry = load_registry()          # so a call can target a unit we made native on an earlier pass
     done, refusals = 0, []
     for fn in sorted(os.listdir(LIFTED)):
         m = re.fullmatch(r'cow_([0-9a-f]{8})\.c', fn)
@@ -474,26 +564,39 @@ def main():
         if wanted is not None and e not in wanted:
             continue
         cls = oracle.get(e)
-        if not cls:
+        txt = open(os.path.join(LIFTED, fn), encoding='utf-8', errors='replace').read()
+        probe = txt.split('/* COW_ADAPTER BEGIN')[0]
+        # A unit with no class may still be nativeizable: a PURE function touches no object, so
+        # there is nothing to type and nothing to get wrong. Without this, plain arithmetic callees
+        # never become native and every caller of them stays refused forever.
+        pure = not re.search(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(',
+                             probe) and 'COW_IMG' not in probe
+        if not cls and not pure:
             continue
+        if not cls:
+            cls = ''
         if args.cls and cls != args.cls:
             continue
-        txt = open(os.path.join(LIFTED, fn), encoding='utf-8', errors='replace').read()
-        native, header, shim, why = transpile(e, txt, layout, names, cls)
+        r = transpile(e, txt, layout, names, cls, registry)
+        native, header, shim, why = r[0], r[1], r[2], r[3]
+        sig = r[4] if len(r) > 4 else None
         if why:
             refusals.append([e, cls, why])
             continue
-        outdir = os.path.join(NATIVE, cls)
+        outdir = os.path.join(NATIVE, cls if cls else 'free')
         os.makedirs(outdir, exist_ok=True)
         fname = re.search(r'(?:uint32_t|void)\s+(\w+)\(', native).group(1)
         stem = '%s_%s' % (fname, e)           # must match the #include emitted above
         open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header)
         open(os.path.join(outdir, '%s.c' % stem), 'w', encoding='utf-8').write(native)
         open(os.path.join(JUDGE_SRC, 'cow_%s.c' % e), 'w', encoding='utf-8').write(shim)
+        if sig:
+            registry[e] = sig
         done += 1
         if args.limit and done >= args.limit:
             break
 
+    save_registry(registry)
     with open(HAZARDS, 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh)
         w.writerow(['entry', 'class', 'hazard', 'why_it_matters'])

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndPartySolo1_fn_10204820(uint32_t in_edx, uint32_t *out_edx);
+uint32_t YkWndPartySolo1_fn_10204820(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx);

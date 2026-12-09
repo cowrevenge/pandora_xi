@@ -125,7 +125,15 @@ def board(do_link=False):
         objs = [os.path.join(BUILD, 'x64', n.replace('/', '_') + '.obj') for n in native_list]
         objs = [o for o in objs if os.path.exists(o)]
         dll = os.path.join(BUILD, 'pandora_xi_x64.dll')
-        cmd = [CLANG] + ARCH['x64'] + ['-shared'] + objs + ['-o', dll]
+        # At 1,200 objects the command line exceeds the Windows limit (WinError 206, filename or
+        # extension is too long) and the link never even starts. Pass them through a response file.
+        rsp = os.path.join(BUILD, 'link_x64.rsp')
+        with open(rsp, 'w', encoding='utf-8') as fh:
+            # backslashes are escape characters inside a response file, so the paths go in with
+            # forward slashes (clang/lld accept them on Windows)
+            fh.write('\n'.join('"%s"' % o.replace('\\', '/') for o in objs))
+            fh.write('\n')
+        cmd = [CLANG] + ARCH['x64'] + ['-shared', '@' + rsp, '-o', dll]
         try:
             p = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
             out = (p.stdout or '') + (p.stderr or '')
