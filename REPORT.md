@@ -27,12 +27,12 @@ python tools/gen_classes.py       # types/classes.h, types/check32.c, types/UNKN
 
 | number | value |
 |---|---|
-| units on disk | 3,894 |
-| native typed C | 3,846 (48 still carry a guest shape) |
-| compiled x64 (0 errors, 0 pointer-width warnings) | 3,873 (21 listed in `build/x64_fails.txt`) |
-| compiled x86 | 3,876 (18) |
+| units on disk | 3,902 |
+| native typed C | 3,843 (59 still carry a guest shape) |
+| compiled x64 (0 errors, 0 pointer-width warnings) | 3,881 (21 listed in `build/x64_fails.txt`) |
+| compiled x86 | 3,884 (18) |
 | judged (gold **and** survived sabotage) | 3,356 of 3,382 gold |
-| x64 DLL | LINKED, 3,873 objects, 0 linker errors |
+| x64 DLL | LINKED, 3,881 objects, 0 linker errors |
 
 This pass took three classes that blocked the most units: the mid-function **block entries**
 (3,487 rows - rise's `COW_BLOCK_ENTRY` switch is now translated, including the cases that restore
@@ -43,6 +43,13 @@ to `types/HAZARDS.csv`), the **non-const machine bindings** (4,075 rows - rise w
 `const_int` folds the integer cast). It also fixed the four x64 defects those releases exposed:
 a register write whose value is a pointer, a void callee used as a value, callee argument types not
 honoured on the bridge path, and locals the lift used without declaring.
+
+A fifth class was found by measuring my own gate: an `assignment to a cast` refusal added for 14
+units was filing 8,061. The lines it named were guest **frame-to-frame copies** that the frame pass
+had rendered as `... = ...` instead of a store, and they sit inside rise's one-statement-per-line
+block-entry cases, so the fix had to match at statement level - `xi_st32(slot, xi_ld32(slot))`, the
+house style the tree already uses. That gate now refuses nothing it cannot name, and the rows moved
+to the gates that actually describe them (bridge targets not native yet, `COW_IMG` globals, x87).
 
 `judged` is never folded into `compiled`. A unit can compile and not be proved; it cannot be
 counted as proved unless the poisoned build fails.

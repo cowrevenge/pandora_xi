@@ -895,10 +895,41 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             continue                      # the body declares it itself; a parameter would duplicate it
         in_regs[_r] = _r
         hazards_frame.append('declares the bare register %s as a machine input' % _r)
-    # an assignment whose left side is a cast is not C: a frame substitution went too far, and the
-    # honest outcome is a listed unit, not a DLL that will not build
-    if re.search(r'^\s*\(\s*[\w_ ]+\s*\*?\s*\)\s*[^=;\n]*=[^=]', rest, re.M):
-        return None, None, None, 'assignment to a cast (a frame rewrite went too far)'
+    # a frame-to-frame copy came out as an assignment TO A CAST: the left side is a slot, so this is
+    # a store, and the tree already has a house style for one (xi_st32 over the frame buffer)
+    _slot = r'(pnx_sp\d+\s*\+\s*\(-?\d+\))'
+    _ff = re.compile(r'\(uint32_t\)\(uintptr_t\)\(%s\)\s*=(?!=)\s*([^;]+);' % _slot)
+    _ff_val = re.compile(r'^\(uint32_t\)\(uintptr_t\)\(%s\)$' % _slot)
+
+    def _ff_sub(m):
+        dst, val = m.group(1), m.group(2).strip()
+        mv = _ff_val.match(val)
+        src = 'xi_ld32(%s)' % mv.group(1) if mv else '(uint32_t)(%s)' % val
+        return 'xi_st32(%s, %s);' % (dst, src)
+
+    rest, _n_ff = _ff.subn(_ff_sub, rest)
+    if _n_ff:
+        hazards_frame.append('%d frame-to-frame word copy(ies) turned into a store' % _n_ff)
+    # a frame substitution can leave a self-assignment whose sides are both casts: the statement
+    # stores a value nobody reads, so it is deleted rather than used to condemn the whole unit
+    _self_cast = re.compile(r'(?m)^[ \t]*([^;=]+?)[ \t]*=[ \t]*\1[ \t]*;[ \t]*$')
+    _mine = re.compile(r'\(\s*[A-Za-z_]\w*\s*\*?\s*\)|\*out_|pnx_sp|xi_ld|XI_PTR')
+
+    def _drop_self(m):
+        side = m.group(1).strip()
+        # only a shape our own substitution creates; anything else keeps its statement (and its
+        # side effects) so a legitimate self-assignment is never quietly deleted
+        return '' if _mine.search(side) else m.group(0)
+
+    _before = rest
+    rest = _self_cast.sub(_drop_self, rest)
+    if rest != _before:
+        hazards_frame.append('dropped self-assignment(s) left by a frame substitution')
+    # anything LEFT that assigns to a cast is genuinely broken: list the unit, do not ship it
+    _bad = re.search(r'(?m)^\s*\(\s*[\w_ ]+\s*\*?\s*\)\s*[^=;\n]*=[^=][^;\n]*;', rest)
+    if _bad:
+        return None, None, None, ('assignment to a cast (a frame rewrite went too far): %s'
+                                  % _bad.group(0).strip()[:160])
     # pnx_sp0 is our own buffer base and a `const unsigned char *sp1 = ...` is a frame pointer we
     # defined; anything ELSE still naming sp0/sp1 is a guest-frame use this pass did not model
     if re.search(r'\bsp0\b|\bsp1\b',
