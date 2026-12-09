@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void recv_global_state_small_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax);
+void recv_global_state_small_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t eax, uint32_t *out_eax);

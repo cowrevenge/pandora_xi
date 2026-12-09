@@ -9,8 +9,8 @@ void TargetMenuSubG_get_second_text_by_language(uint32_t *param_1, uint32_t *out
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 4u)) == 3) {
-        *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 12u))); return;
+        *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 12u)))); return;
       }
-      *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 28u))); return;
+      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 28u)))); return;
 /* COW_LIFTED END */
 }

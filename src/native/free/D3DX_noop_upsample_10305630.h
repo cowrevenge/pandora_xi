@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t D3DX_noop_upsample(uint32_t sp0, uint32_t ptr);
+uint32_t D3DX_noop_upsample(uint32_t sp0, uint32_t ptr, uint32_t eax);

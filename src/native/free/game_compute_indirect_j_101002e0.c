@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_compute_indirect_j_101002e0.h"
 
-uint32_t game_compute_indirect_j(uint32_t ptr, uint32_t third, uint32_t in_ecx, uint32_t *out_ecx)
+uint32_t game_compute_indirect_j(uint32_t ptr, uint32_t third, uint32_t eax, uint32_t ecx, uint32_t in_ecx, uint32_t *out_ecx)
 {
 const uint8_t cl = (uint8_t)(third + 0x20u);
 

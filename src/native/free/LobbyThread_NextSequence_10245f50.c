@@ -15,6 +15,6 @@ void LobbyThread_NextSequence(uint32_t *param_1, uint32_t *out_eax)
         *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(1);
 ;
       }
-      *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 8u))); return;
+      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 8u)))); return;
 /* COW_LIFTED END */
 }

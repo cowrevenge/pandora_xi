@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t NetCellFont_GetPrevBlock(uint32_t param, unsigned char *ecx0, uint32_t *out_ecx);
+uint32_t NetCellFont_GetPrevBlock(uint32_t param, unsigned char *ecx0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx);

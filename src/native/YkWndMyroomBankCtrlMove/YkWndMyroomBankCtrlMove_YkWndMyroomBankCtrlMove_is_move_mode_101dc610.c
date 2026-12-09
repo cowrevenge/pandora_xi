@@ -8,6 +8,6 @@ void YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_is_move_mode(uint32_t *para
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 16u)) == 1); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 16u)) == 1)); return;
 /* COW_LIFTED END */
 }

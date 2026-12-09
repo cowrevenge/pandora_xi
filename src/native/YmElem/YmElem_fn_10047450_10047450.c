@@ -9,7 +9,7 @@ void YmElem_fn_10047450(uint32_t *param_1, uint32_t *out_eax)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
     if ((*(uint32_t *)((char *)(param_1) + 264u)) != 0) {
-        *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 264u)) + 0x40); return;
+        *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 264u)) + 0x40)); return;
       }
     piVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 256u)));
       if (piVar1 == (uint32_t)0x0) {

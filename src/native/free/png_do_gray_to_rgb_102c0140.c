@@ -4,6 +4,9 @@
 
 void png_do_gray_to_rgb(uint32_t *edi, uint32_t param2, uint32_t *sp0, uint32_t arg_0x8)
 {
+    uint32_t cl = 0u;
+    uint32_t esi = 0u;
+    uint32_t al = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;

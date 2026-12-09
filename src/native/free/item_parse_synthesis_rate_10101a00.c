@@ -11,7 +11,7 @@ void item_parse_synthesis_rate(uint32_t *param_1, uint32_t *out_eax)
     uint32_t uVar2;
     switch((*(uint32_t *)((char *)(param_1) + 8u)) & 0xf) {
       case 1:
-        *out_eax = (uint32_t)(0x1e - (*(uint16_t *)((char *)(param_1) + 6u)) / 100); return;
+        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(0x1e - (*(uint16_t *)((char *)(param_1) + 6u)) / 100)); return;
       case 2:
     uVar2 = (uint32_t)(uintptr_t)((*(uint16_t *)((char *)(param_1) + 6u)) / 300);
         if (0xf < uVar2) {

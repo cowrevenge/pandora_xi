@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiAtelMess_MesDecode_step_ctor_shared_step_b(uint32_t dst, uint32_t value, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx);
+uint32_t XiAtelMess_MesDecode_step_ctor_shared_step_b(uint32_t dst, uint32_t value, uint32_t eax, uint32_t ecx, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx);

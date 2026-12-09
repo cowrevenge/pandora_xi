@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t game_set_global_indirect_c(uint32_t param, uint32_t in_eax);
+uint32_t game_set_global_indirect_c(uint32_t param, uint32_t old_eax);

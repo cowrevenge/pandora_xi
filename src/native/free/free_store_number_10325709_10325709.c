@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_store_number_10325709_10325709.h"
 
-void free_store_number_10325709(uint32_t *arg0_addr, uint32_t *pptr, uint32_t *pcount)
+void free_store_number_10325709(uint32_t *arg0_addr, uint32_t *pptr, uint32_t *pcount, uint32_t ebp, uint32_t ebx, uint32_t edi, uint32_t esi)
 {
+    uint32_t ecx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(pptr) + 0u))));
     for (;;)
     {

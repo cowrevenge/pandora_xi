@@ -4,6 +4,8 @@
 
 uint32_t TargetMenu_IsMinus6Word(uint32_t *ptr, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t b1 = 0u;
+    uint32_t b0 = 0u;
 b1 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint8_t *)((char *)(ptr) + 1u))));
     uint32_t ecx = (uint32_t)(int32_t)(int8_t)b1;
     b0 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint8_t *)((char *)(ptr) + 0u))));

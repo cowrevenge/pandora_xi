@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t quest_window_set_page_touch_globals_helper_b(uint32_t param);
+uint32_t quest_window_set_page_touch_globals_helper_b(uint32_t param, uint32_t eax);

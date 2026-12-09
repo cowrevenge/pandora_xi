@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t D3DX_d3dx_jpeg_fill_input_buffer(uint32_t *param, uint32_t in_edx, uint32_t *out_ecx);
+uint32_t D3DX_d3dx_jpeg_fill_input_buffer(uint32_t *param, uint32_t edx, uint32_t in_edx, uint32_t *out_ecx);

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_logic_small_i_101002b0.h"
 
-uint32_t item_logic_small_i(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t entry_edx, uint32_t in_ecx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t item_logic_small_i(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t eax, uint32_t entry_edx, uint32_t in_ecx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 (void)param2;
 

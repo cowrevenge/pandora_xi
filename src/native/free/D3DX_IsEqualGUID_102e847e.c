@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_IsEqualGUID_102e847e.h"
 
-uint32_t D3DX_IsEqualGUID(uint32_t src, uint32_t dst, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t D3DX_IsEqualGUID(uint32_t src, uint32_t dst, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t esi = src;
     uint32_t edi = dst;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void script_char_is_identifier(uint32_t param_1, uint32_t *out_eax);
+void script_char_is_identifier(uint32_t param_1, uint32_t eax, uint32_t *out_eax);

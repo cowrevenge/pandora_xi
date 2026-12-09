@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResource_AddRef_10071e90.h"
 
-void YmResource_AddRef(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void YmResource_AddRef(uint32_t param_1, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

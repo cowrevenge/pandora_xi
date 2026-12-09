@@ -4,6 +4,7 @@
 
 uint32_t YkWndSearchMenuMain_OnKeyDown_shared_step(uint32_t *param)
 {
+    uint32_t v = 0u;
 v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 0u))));
     if ((v & 0x1000u) == 0u)
     {

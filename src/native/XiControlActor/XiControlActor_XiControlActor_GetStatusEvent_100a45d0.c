@@ -8,6 +8,6 @@ void XiControlActor_XiControlActor_GetStatusEvent(uint32_t *param_1, uint32_t *o
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 372u))); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 372u)))); return;
 /* COW_LIFTED END */
 }

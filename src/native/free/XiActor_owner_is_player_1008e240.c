@@ -8,6 +8,6 @@ void XiActor_owner_is_player(uint32_t *param_1, uint32_t *out_eax)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((((uint32_t)((char)((*(uint16_t *)((char *)(param_1) + 676u)) >> 8)) & 0xffu) << 8 | ((uint32_t)((uint32_t)(*(uint16_t *)((char *)(param_1) + 676u)) == (int)(XI_GLOBAL(uint32_t, 0x10485f7au))) & 0xffu))); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((((uint32_t)((char)((*(uint16_t *)((char *)(param_1) + 676u)) >> 8)) & 0xffu) << 8 | ((uint32_t)((uint32_t)(*(uint16_t *)((char *)(param_1) + 676u)) == (int)(XI_GLOBAL(uint32_t, 0x10485f7au))) & 0xffu)))); return;
 /* COW_LIFTED END */
 }

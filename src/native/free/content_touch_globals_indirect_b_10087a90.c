@@ -10,7 +10,7 @@ const uint8_t mask = (XI_GLOBAL(uint32_t, 0x10480980u));
     uint32_t result = (eax & 0xFFFFFF00u) | (uint32_t)((mask & arg) != 0 ? 1u : 0u);
 
     *out_edx = edx;
-    *out_ecx = ((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)arg;
+    *out_ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)arg);
 
     return result;
     return 0u;

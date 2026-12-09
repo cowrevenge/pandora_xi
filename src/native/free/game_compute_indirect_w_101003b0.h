@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t game_compute_indirect_w(uint32_t target, uint32_t unused, uint32_t cx32, uint32_t in_ecx, uint32_t *out_ecx);
+uint32_t game_compute_indirect_w(uint32_t target, uint32_t unused, uint32_t cx32, uint32_t eax, uint32_t ecx, uint32_t in_ecx, uint32_t *out_ecx);

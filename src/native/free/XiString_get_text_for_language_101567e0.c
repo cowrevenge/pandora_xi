@@ -11,6 +11,6 @@ void XiString_get_text_for_language(uint32_t *param_1, uint32_t *out_eax)
     if (((*(uint32_t *)((char *)(param_1) + 4u)) == 2) || ((*(uint32_t *)((char *)(param_1) + 4u)) == 3)) {
         *out_eax = (uint32_t)(0); return;
       }
-      *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 24u))); return;
+      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 24u)))); return;
 /* COW_LIFTED END */
 }

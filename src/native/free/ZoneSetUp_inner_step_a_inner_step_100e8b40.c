@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneSetUp_inner_step_a_inner_step_100e8b40.h"
 
-void ZoneSetUp_inner_step_a_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void ZoneSetUp_inner_step_a_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t eax, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

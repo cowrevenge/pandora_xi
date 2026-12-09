@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sjis_string_scan_small_1018fef0.h"
 
-uint32_t Sjis_string_scan_small(uint32_t str, uint32_t *out_ecx)
+uint32_t Sjis_string_scan_small(uint32_t str, uint32_t eax, uint32_t edx, uint32_t *out_ecx)
 {
 if (str == 0u)
     {

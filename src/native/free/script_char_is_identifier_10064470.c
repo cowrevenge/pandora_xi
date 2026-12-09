@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_char_is_identifier_10064470.h"
 
-void script_char_is_identifier(uint32_t param_1, uint32_t *out_eax)
+void script_char_is_identifier(uint32_t param_1, uint32_t eax, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

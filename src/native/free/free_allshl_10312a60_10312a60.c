@@ -27,7 +27,7 @@ unsigned cf;
     *out_edx = edx;
     return eax << (ecx & 0x1fu);
 L_10312a70: ;
-    *out_edx = in_eax << ((uint32_t)(uintptr_t)(self) & 0x1fu);
+    *out_edx = (uint32_t)(uintptr_t)(in_eax << ((uint32_t)(uintptr_t)(self) & 0x1fu));
     return 0u;
 L_10312a7a: ;
     *out_edx = 0u;

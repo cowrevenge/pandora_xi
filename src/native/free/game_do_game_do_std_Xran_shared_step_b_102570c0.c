@@ -11,6 +11,6 @@ void game_do_game_do_std_Xran_shared_step_b(uint32_t *param_1, uint32_t *out_eax
     if ((int32_t)(*(uint32_t *)((char *)(param_1) + 4u)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      *out_eax = (uint32_t)(((int32_t)(*(uint32_t *)((char *)(param_1) + 12u)) - (int32_t)(*(uint32_t *)((char *)(param_1) + 4u))) / 0x1c); return;
+      *out_eax = (uint32_t)(uintptr_t)((uint32_t)(((int32_t)(*(uint32_t *)((char *)(param_1) + 12u)) - (int32_t)(*(uint32_t *)((char *)(param_1) + 4u))) / 0x1c)); return;
 /* COW_LIFTED END */
 }

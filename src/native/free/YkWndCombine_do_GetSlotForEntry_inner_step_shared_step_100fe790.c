@@ -10,11 +10,11 @@ void YkWndCombine_do_GetSlotForEntry_inner_step_shared_step(uint32_t param_1, ui
 
     if ((3 < (int)param_3) && ((int)param_3 < 6)) {
         if (param_1 == 0) {
-          *out_eax = (uint32_t)((uint32_t)((*(uint8_t *)((char *)(param_4) + 0u)) == '\x02')); return;
+          *out_eax = (uint32_t)(uintptr_t)((uint32_t)((uint32_t)((*(uint8_t *)((char *)(param_4) + 0u)) == '\x02'))); return;
         }
         param_3 = param_1 - 1;
         if (param_3 == 0) {
-          *out_eax = (uint32_t)((uint32_t)((*(uint8_t *)((char *)(param_4) + 0u)) == '\x03')); return;
+          *out_eax = (uint32_t)(uintptr_t)((uint32_t)((uint32_t)((*(uint8_t *)((char *)(param_4) + 0u)) == '\x03'))); return;
         }
       }
       *out_eax = (uint32_t)(param_3 & 0xffffff00); return;

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "equipset_number_is_valid_101a7ad0.h"
 
-uint32_t equipset_number_is_valid(uint32_t param, uint32_t in_edx, uint32_t *out_edx)
+uint32_t equipset_number_is_valid(uint32_t param, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t eax = param;
     int32_t v = (int32_t)eax;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t game_compute_indirect_h(uint32_t param);
+uint32_t game_compute_indirect_h(uint32_t param, uint32_t eax);

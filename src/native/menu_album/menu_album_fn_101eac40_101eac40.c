@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_album_fn_101eac40_101eac40.h"
 
-uint32_t menu_album_fn_101eac40(uint32_t arg, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_album_fn_101eac40(uint32_t arg, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* mov al, byte ptr [esp + 4] */
     *out_eax = (in_eax & 0xFFFFFF00u) | (uint8_t)arg;

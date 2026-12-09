@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiLiftActor_XiLiftActor_compute_100c3cd0.h"
 
-uint32_t XiLiftActor_XiLiftActor_compute(uint32_t *sp0, uint32_t arg_0x6)
+uint32_t XiLiftActor_XiLiftActor_compute(uint32_t *sp0, uint32_t eax, uint32_t arg_0x6)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

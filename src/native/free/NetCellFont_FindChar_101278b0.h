@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t NetCellFont_FindChar(uint32_t sp0, uint32_t p, uint32_t first_byte, uint32_t target_byte, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t NetCellFont_FindChar(uint32_t sp0, uint32_t p, uint32_t first_byte, uint32_t target_byte, unsigned char *ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx);

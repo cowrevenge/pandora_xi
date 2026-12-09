@@ -23,6 +23,27 @@ python tools/gen_classes.py       # types/classes.h, types/check32.c, types/UNKN
 | judged | proven equal to the ORIGINAL by the vendor's own prover, **and survived sabotage** | `tools/judge_native.py` + `build/judge/verified.json` |
 | dll_linked | the x64 DLL links from those objects with 0 linker errors | `build/link_only.py` |
 
+### Measured on the current tree
+
+| number | value |
+|---|---|
+| units on disk | 3,894 |
+| native typed C | 3,846 (48 still carry a guest shape) |
+| compiled x64 (0 errors, 0 pointer-width warnings) | 3,873 (21 listed in `build/x64_fails.txt`) |
+| compiled x86 | 3,876 (18) |
+| judged (gold **and** survived sabotage) | 3,356 of 3,382 gold |
+| x64 DLL | LINKED, 3,873 objects, 0 linker errors |
+
+This pass took three classes that blocked the most units: the mid-function **block entries**
+(3,487 rows - rise's `COW_BLOCK_ENTRY` switch is now translated, including the cases that restore
+callee-saved registers and the cases that re-point `self`, which go through `XI_CAST` and are logged
+to `types/HAZARDS.csv`), the **non-const machine bindings** (4,075 rows - rise writes
+`uint32_t self = g->ecx;` without `const`, and the binding regexes required it), and
+**literal scaled indices** (~900 rows - Ghidra's `base + 4u * (uint32_t)(1)` is a constant offset once
+`const_int` folds the integer cast). It also fixed the four x64 defects those releases exposed:
+a register write whose value is a pointer, a void callee used as a value, callee argument types not
+honoured on the bridge path, and locals the lift used without declaring.
+
 `judged` is never folded into `compiled`. A unit can compile and not be proved; it cannot be
 counted as proved unless the poisoned build fails.
 

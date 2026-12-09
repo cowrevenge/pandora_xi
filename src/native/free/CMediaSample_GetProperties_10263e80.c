@@ -4,6 +4,8 @@
 
 uint32_t CMediaSample_GetProperties(uint32_t sp0, uint32_t *src, uint32_t size, uint32_t dst, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t edx = 0u;
+    uint32_t v40 = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 80;

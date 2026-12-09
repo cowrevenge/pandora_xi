@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CheckUse_i_shared_step_inner_step_inner_step(uint32_t a, uint32_t b);
+uint32_t CheckUse_i_shared_step_inner_step_inner_step(uint32_t a, uint32_t b, uint32_t eax, uint32_t ecx, uint32_t edx);

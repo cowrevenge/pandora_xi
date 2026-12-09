@@ -8,6 +8,6 @@ void pol_do_STATUS_ActiveCharIndexGet_inner_step_a(uint32_t *param_1, uint32_t *
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 16u)) >> 0xf & 0xffffff01 | (*(uint32_t *)((char *)(param_1) + 20u)) << 0x11); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 16u)) >> 0xf & 0xffffff01 | (*(uint32_t *)((char *)(param_1) + 20u)) << 0x11)); return;
 /* COW_LIFTED END */
 }

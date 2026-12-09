@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_MesDecode_step_ctor_shared_step_b_100be680.h"
 
-uint32_t XiAtelMess_MesDecode_step_ctor_shared_step_b(uint32_t dst, uint32_t value, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t XiAtelMess_MesDecode_step_ctor_shared_step_b(uint32_t dst, uint32_t value, uint32_t eax, uint32_t ecx, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
 {
 const uint8_t c = (uint8_t)value;
 

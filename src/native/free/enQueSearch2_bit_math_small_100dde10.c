@@ -17,7 +17,7 @@ void enQueSearch2_bit_math_small(uint32_t *param_1, uint32_t *out_eax)
       }
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 12u)) + iVar1);
       if (((int32_t)((*(uint32_t *)((char *)(param_1) + 20u))) < (int32_t)(iVar1))) {
-        *out_eax = (uint32_t)(iVar1 - (*(uint32_t *)((char *)(param_1) + 20u))); return;
+        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(iVar1 - (*(uint32_t *)((char *)(param_1) + 20u)))); return;
       }
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */

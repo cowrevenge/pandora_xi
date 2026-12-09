@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t Acter_logic_small(uint32_t param1, uint32_t param2, uint32_t in_ecx, uint32_t *out_ecx);
+uint32_t Acter_logic_small(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t in_ecx, uint32_t *out_ecx);

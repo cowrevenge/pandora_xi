@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t DmsgText_IsTypeRange(uint32_t *ptr, uint32_t edx, uint32_t *out_edx);
+uint32_t DmsgText_IsTypeRange(uint32_t *ptr, uint32_t eax, uint32_t edx, uint32_t *out_edx);

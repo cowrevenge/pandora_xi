@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiDoorActor_XiDoorActor_get_door_position(uint32_t param_1, uint32_t *param_2, uint32_t *param_3, uint32_t param_4, uint32_t in_eax, uint32_t *out_eax);
+void XiDoorActor_XiDoorActor_get_door_position(uint32_t param_1, uint32_t *param_2, uint32_t *param_3, uint32_t param_4, uint32_t eax, uint32_t in_eax, uint32_t *out_eax);

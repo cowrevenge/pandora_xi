@@ -30,8 +30,14 @@ BOARD = os.path.join(BUILD, 'board.json')
 
 CLANG = os.environ.get('COW_CLANG') or r'C:\Program Files\LLVM\bin\clang.exe'
 
+# a native unit may #include a callee's header, and callees are filed under their own class
+# directory; -I src/native alone does not reach those subdirectories
+NATIVE_DIRS = [NATIVE, os.path.join(NATIVE, 'include')]
+if os.path.isdir(NATIVE):
+    NATIVE_DIRS += [os.path.join(NATIVE, d) for d in sorted(os.listdir(NATIVE))
+                    if os.path.isdir(os.path.join(NATIVE, d))]
 BASE = ['-std=c11', '-O0', '-g0', '-fno-caret-diagnostics', '-Wno-unknown-pragmas',
-        '-I', TYPES, '-I', NATIVE, '-I', os.path.join(NATIVE, 'include')]
+        '-I', TYPES] + sum([['-I', d] for d in NATIVE_DIRS], [])
 # The pointer-width family. These are ERRORS, not warnings: "zero pointer-width warnings" is a
 # gate, and a gate that only prints is not a gate. Everything else stays a warning so the two
 # counts can be reported separately.

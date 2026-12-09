@@ -8,6 +8,6 @@ void AtelIdle_send_chat_name_and_notify_get_member_helper(uint32_t *param_1, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((in_eax & 0xffff0000u) | ((uint32_t)((*(uint16_t *)((char *)(param_1) + 1352u))) & 0xffffu)); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((in_eax & 0xffff0000u) | ((uint32_t)((*(uint16_t *)((char *)(param_1) + 1352u))) & 0xffffu))); return;
 /* COW_LIFTED END */
 }

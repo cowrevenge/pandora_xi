@@ -4,6 +4,8 @@
 
 uint32_t D3DX_start_pass_upsample(uint32_t *param, uint32_t *out_edx)
 {
+    uint32_t ecx = 0u;
+    uint32_t edx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 412u))));
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 272u))));
     *out_edx = edx;

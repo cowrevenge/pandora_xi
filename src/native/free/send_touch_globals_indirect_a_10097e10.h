@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t send_touch_globals_indirect_a(uint32_t param);
+uint32_t send_touch_globals_indirect_a(uint32_t param, uint32_t eax);

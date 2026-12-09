@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "IsEqualGUID_102e77f5.h"
 
-uint32_t IsEqualGUID(uint32_t lhs, uint32_t rhs, uint32_t *out_ecx)
+uint32_t IsEqualGUID(uint32_t lhs, uint32_t rhs, uint32_t eax, uint32_t *out_ecx)
 {
 uint32_t ecx = 4u;
     uint32_t zf = 1u; /* from xor eax, eax */

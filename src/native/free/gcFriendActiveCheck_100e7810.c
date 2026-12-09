@@ -8,6 +8,6 @@ void gcFriendActiveCheck(uint32_t *param_1, uint32_t *out_eax)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 8u)) >> 0x10 & 0xffffff01 | (*(uint32_t *)((char *)(param_1) + 12u)) << 0x10); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 8u)) >> 0x10 & 0xffffff01 | (*(uint32_t *)((char *)(param_1) + 12u)) << 0x10)); return;
 /* COW_LIFTED END */
 }

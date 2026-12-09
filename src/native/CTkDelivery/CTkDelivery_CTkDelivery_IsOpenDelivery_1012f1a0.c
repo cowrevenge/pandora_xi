@@ -8,6 +8,6 @@ void CTkDelivery_CTkDelivery_IsOpenDelivery(uint32_t *param_1, uint32_t in_eax, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)((*(uint16_t *)((char *)(param_1) + 436u)) != 0) & 0xffu)); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)((*(uint16_t *)((char *)(param_1) + 436u)) != 0) & 0xffu))); return;
 /* COW_LIFTED END */
 }

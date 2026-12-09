@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "quest_window_set_page_touch_globals_helper_b_10097e00.h"
 
-uint32_t quest_window_set_page_touch_globals_helper_b(uint32_t param)
+uint32_t quest_window_set_page_touch_globals_helper_b(uint32_t param, uint32_t eax)
 {
 XI_GLOBAL(uint32_t, 0x104807E8u) = (uint32_t)(param);
 ;

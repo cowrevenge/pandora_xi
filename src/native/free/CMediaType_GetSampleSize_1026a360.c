@@ -11,6 +11,6 @@ void CMediaType_GetSampleSize(uint32_t *param_1, uint32_t *out_eax)
     if ((*(uint32_t *)((char *)(param_1) + 32u)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 40u))); return;
+      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 40u)))); return;
 /* COW_LIFTED END */
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t Sjis_string_scan_small(uint32_t str, uint32_t *out_ecx);
+uint32_t Sjis_string_scan_small(uint32_t str, uint32_t eax, uint32_t edx, uint32_t *out_ecx);

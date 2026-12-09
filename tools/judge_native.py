@@ -77,8 +77,30 @@ def assemble(entries):
         if not os.path.exists(shim):
             continue
         shutil.copy(shim, os.path.join(TREE, 'cow_%s.c' % e))
+        # the unit may #include a native CALLEE's header (real calls are real now). The prover
+        # compiles a flat tree, so a header that resolves on disk would still be 'file not found'
+        # here, and the prover files that as nocompile for the whole chunk.
+        want = []
         for path in native_files_for(e):
             shutil.copy(path, TREE)
+            if path.endswith('.c'):
+                for h in re.findall(r'#include\s+"([\w.]+\.h)"',
+                                    open(path, encoding='utf-8', errors='replace').read()):
+                    want.append(h)
+        for _round in range(4):
+            pend = [h for h in dict.fromkeys(want) if not os.path.exists(os.path.join(TREE, h))]
+            if not pend:
+                break
+            for h in pend:
+                mh = re.search(r'_([0-9a-f]{8})\.h$', h)
+                hit = native_files_for(mh.group(1)) if mh else []
+                for p in hit:
+                    shutil.copy(p, TREE)
+                    if p.endswith('.c'):
+                        for h2 in re.findall(r'#include\s+"([\w.]+\.h)"',
+                                             open(p, encoding='utf-8', errors='replace').read()):
+                            if h2 not in want:
+                                want.append(h2)
         n += 1
     # The vendor's generated lifted_addresses.h only names addresses its own lift run emitted. A
     # unit we rewrote can mention one it never lifted (it came from a different tree), and then the

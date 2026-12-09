@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "friend_global_state_small_c_100e7340.h"
 
-uint32_t friend_global_state_small_c(uint32_t param, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t friend_global_state_small_c(uint32_t param, uint32_t edx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax = (XI_GLOBAL(uint32_t, 0x104DF770u));
 

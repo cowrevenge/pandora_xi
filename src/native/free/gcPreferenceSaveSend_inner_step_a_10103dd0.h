@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t gcPreferenceSaveSend_inner_step_a(uint32_t unused_arg0, uint32_t value);
+uint32_t gcPreferenceSaveSend_inner_step_a(uint32_t unused_arg0, uint32_t value, uint32_t eax);

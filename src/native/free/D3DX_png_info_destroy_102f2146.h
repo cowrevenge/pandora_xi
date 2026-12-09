@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t D3DX_png_info_destroy(uint32_t param_1, uint32_t param_2, uint32_t *out_ecx);
+uint32_t D3DX_png_info_destroy(uint32_t param_1, uint32_t param_2, uint32_t edx, uint32_t *out_ecx);

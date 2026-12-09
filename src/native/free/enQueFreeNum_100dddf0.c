@@ -14,6 +14,6 @@ void enQueFreeNum(uint32_t *param_1, uint32_t *out_eax)
       if (iVar1 < iVar2) {
         *out_eax = (uint32_t)(iVar2 - iVar1); return;
       }
-      *out_eax = (uint32_t)(((*(uint32_t *)((char *)(param_1) + 4u)) - iVar1) + iVar2); return;
+      *out_eax = (uint32_t)(uintptr_t)((uint32_t)(((*(uint32_t *)((char *)(param_1) + 4u)) - iVar1) + iVar2)); return;
 /* COW_LIFTED END */
 }

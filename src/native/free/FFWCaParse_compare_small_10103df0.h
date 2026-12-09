@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t FFWCaParse_compare_small(uint32_t unused, uint32_t value, uint32_t in_edx, uint32_t *out_edx);
+uint32_t FFWCaParse_compare_small(uint32_t unused, uint32_t value, uint32_t edx, uint32_t in_edx, uint32_t *out_edx);

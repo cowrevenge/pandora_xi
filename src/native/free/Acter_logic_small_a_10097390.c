@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_logic_small_a_10097390.h"
 
-uint32_t Acter_logic_small_a(uint32_t ptr, uint32_t byte_arg, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t Acter_logic_small_a(uint32_t ptr, uint32_t byte_arg, uint32_t eax, uint32_t edx, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ecx)
 {
 *out_eax = ptr;
 

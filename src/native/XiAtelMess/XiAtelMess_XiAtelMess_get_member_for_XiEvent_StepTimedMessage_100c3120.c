@@ -8,6 +8,6 @@ void XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage(uint32_t *par
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)((*(uint8_t *)((char *)(param_1) + 71u))) & 0xffu)); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)((*(uint8_t *)((char *)(param_1) + 71u))) & 0xffu))); return;
 /* COW_LIFTED END */
 }

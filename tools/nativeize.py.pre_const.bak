@@ -1,0 +1,1738 @@
+#!/usr/bin/env python
+"""Rewrite guest-shaped units into native typed C. STEP2's mechanical half.
+
+Input : a vendor unit (read only) + types/layout_index.json (what is typed).
+Output: src/native/<class>/<entry>.{h,c}   the native unit. No Guest*, no rd32/wr32, no sp0.
+        build/judge_src/cow_<entry>.c       the shim the judge links: it does the Guest marshalling
+                                            and keeps the vendor's OWN adapter block, so the thing
+                                            being compared is our body, and the calling convention
+                                            stays the one the vendor was already proved on.
+
+Fail-closed: if a field is not typed, or a second object's class is not typed, or the unit touches
+anything outside the shapes below, the unit is REFUSED and listed with the reason in
+build/native_refusals.csv. A half-transpiled unit that still compiles is worse than no unit - it is
+a guess that looks like code.
+"""
+import argparse
+import collections
+import csv
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+VENDOR = os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly')
+LIFTED = os.path.join(VENDOR, 'src', 'lifted')
+NATIVE = os.path.join(ROOT, 'src', 'native')
+JUDGE_SRC = os.path.join(ROOT, 'build', 'judge_src')
+LAYOUT = os.path.join(ROOT, 'types', 'layout_index.json')
+REFUSALS = os.path.join(ROOT, 'build', 'native_refusals.csv')
+HAZARDS = os.path.join(ROOT, 'types', 'HAZARDS.csv')
+UNIT_HAZARDS = []                        # (entry, class, hazard) collected during transpile
+
+DECL = re.compile(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*(?:=\s*([^;]+))?;\s*$', re.M)
+BIND_SELF = re.compile(r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*;\s*$')
+BIND_IN = re.compile(r'^\s*const\s+uint32_t\s+(in_(\w+))\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*;\s*$')
+STACK_ARG = re.compile(r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*rd32\(\s*(?:g->esp|sp0)\s*\+\s*0x([0-9a-f]+)u?\s*\)\s*;\s*$')
+RET_WRITE = re.compile(r'^\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);\s*$')
+READS = re.compile(r'\b(rdf32|rdf64|rd8|rd16|rd32)\(\s*([^,()]*)\)')
+WRITES = re.compile(r'\b(wrf32|wrf64|wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
+OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
+       'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8}
+WRITE_OPS = {'wr8', 'wr16', 'wr32', 'wr64', 'wrf32', 'wrf64'}
+READ_OPS = {'rd8', 'rd16', 'rd32', 'rdf32', 'rdf64'}
+ACCESS_OPS = tuple(sorted(WRITE_OPS | READ_OPS))
+CAST = re.compile(r'^\(\s*(?:(?:const|unsigned|signed|volatile)\s+)*'
+                  r'(?:uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t|'
+                  r'CowU8|CowU16|CowU32|CowU64|CowS32|CowAddr|size_t|uintptr_t|'
+                  r'unsigned\s+int|unsigned\s+char|unsigned\s+short|unsigned\s+long|'
+                  r'void\s*\*|int|long|short|char)\s*\)\s*')
+
+
+def _fully_enclosed(e):
+    """True when the OUTER parens wrap the whole expression (not two siblings joined outside)."""
+    if not (e.startswith('(') and e.endswith(')')):
+        return False
+    d = 0
+    for i, ch in enumerate(e):
+        if ch == '(':
+            d += 1
+        elif ch == ')':
+            d -= 1
+            if d == 0 and i != len(e) - 1:
+                return False
+    return d == 0
+
+
+def strip_casts(expr):
+    """Peel C casts and redundant parens so `(uint32_t)(self + 0x38u)` reads as `self + 0x38u`.
+
+    rise wraps almost every address in `(uint32_t)(...)`, and a matcher that cannot see through
+    those parens refuses 647 units for a shape that carries no information. Only a LEADING cast
+    and a fully-enclosing paren pair are removed, repeatedly; anything else survives so the
+    matchers below stay honest about what they actually saw.
+    """
+    e = expr.strip()
+    while True:
+        m = CAST.match(e)
+        if m:
+            e = e[m.end():].strip()
+            continue
+        if _fully_enclosed(e):
+            e = e[1:-1].strip()
+            continue
+        return e
+
+
+def split_base_off(expr):
+    """`a + 0x10u` -> (a, '+', 0x10u) splitting only at an operator outside every parenthesis.
+
+    A split on the first +/- anywhere would cut `(x + 1) - 4` in the wrong place and quietly change
+    what the guest computed, which is the kind of wrong-that-compiles we are trying to eliminate.
+    """
+    depth = 0
+    for i, ch in enumerate(expr):
+        if ch == '(':
+            depth += 1
+        elif ch == ')':
+            depth -= 1
+        elif ch in '+-' and depth == 0 and i > 0:
+            if expr[:i].strip():
+                return expr[:i].strip(), ch, expr[i + 1:].strip()
+    return expr.strip(), None, None
+
+
+def split_args(argstr):
+    """Split on TOP-LEVEL commas only, so a nested call or array literal stays intact."""
+    out, depth, cur = [], 0, ''
+    for ch in argstr:
+        if ch == '(':
+            depth += 1
+            cur += ch
+        elif ch == ')':
+            depth -= 1
+            cur += ch
+        elif ch == ',' and depth == 0:
+            out.append(cur.strip())
+            cur = ''
+        else:
+            cur += ch
+    if cur.strip():
+        out.append(cur.strip())
+    return out
+
+
+CONST_OK = re.compile(r'^[0-9a-fA-Fx+\-*/()\s]+$')
+
+
+def const_int(txt):
+    """Fold a displacement the compiler can fold: digits, hex, u suffixes and + - * / ( ) only.
+
+    None means the expression names something the walk has to compute, and an offset like that is
+    not ours to guess - the caller refuses the unit rather than emitting a plausible-looking slot.
+    """
+    if txt is None:
+        return 0
+    t = txt.strip()
+    if not t:
+        return 0
+    t = t.replace('u', '').replace('U', '')
+    if not CONST_OK.match(t):
+        return None
+    try:
+        return int(eval(t, {'__builtins__': {}}, {}))   # noqa: S307 - charset above admits no names
+    except Exception:                                    # noqa: BLE001
+        return None
+
+
+def find_accesses(text):
+    """Every guest access with a BALANCED-PAREN scan -> (op, args, start, end).
+
+    The old regexes used [^,()]* for the base, which silently cannot see `(uint32_t)(x)`; this is
+    the matcher that does, and it is what the 647 'nested or non-literal base' refusals need.
+    """
+    for op in ACCESS_OPS:
+        for m in re.finditer(r'\b%s\s*\(' % op, text):
+            i = m.end() - 1
+            depth = 0
+            for j in range(i, len(text)):
+                if text[j] == '(':
+                    depth += 1
+                elif text[j] == ')':
+                    depth -= 1
+                    if depth == 0:
+                        yield op, split_args(text[i + 1:j]), m.start(), j + 1
+                        break
+
+FLOAT_WRITE_OPS = {'wrf32', 'wrf64'}
+# the Ghidra lifts name their integer type CowU32; a native unit has no reason to know that word
+GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
+                  ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
+# x87 / float-stack helpers: a native unit may not use these until docs/FLOAT_RULE.md's model lands
+X87_USE = re.compile(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\(')
+# rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
+OFF = r'(?:0x([0-9a-fA-F]+)|(\d+))u?'
+# A file-scope symbol we invent must not be one the implementation already owns. `_errcode` is
+# defined by libucrt (fpexcept.obj) and silently made the whole 1,223-object x64 DLL fail to link.
+C_KEYWORDS = {'if', 'else', 'switch', 'case', 'default', 'for', 'while', 'do', 'return', 'break',
+              'continue', 'goto', 'sizeof', 'typedef', 'struct', 'union', 'enum', 'static',
+              'extern', 'const', 'volatile', 'register', 'inline', 'void', 'char', 'short', 'int',
+              'long', 'float', 'double', 'signed', 'unsigned', 'auto'}
+
+
+_LIFT_ADDR = None
+
+
+def lift_addr(name):
+    """COW_ADDR_LIFT_10578158 -> '0x10578158u' from the vendor's generated table, or None.
+
+    A native unit has to compile on its own, so it cannot lean on a header only the judge tree
+    carries - and a native unit naming a vendor generated file at all is the guest model leaking in
+    by the back door. The generator's own file is read once (read only) and the NAME becomes the
+    LITERAL it stands for.
+    """
+    global _LIFT_ADDR
+    if _LIFT_ADDR is None:
+        _LIFT_ADDR = {}
+        for rel in (os.path.join('build', 'cycle', 'rise_tree', 'lifted_addresses.h'),
+                    os.path.join('layout', 'lifted_addresses.h')):
+            p = os.path.join(VENDOR, rel)
+            if not os.path.exists(p):
+                continue
+            for m in re.finditer(r'#define\s+(COW_ADDR_LIFT_\w+)\s+(0x[0-9a-fA-F]+)u?',
+                                 open(p, encoding='utf-8', errors='replace').read()):
+                _LIFT_ADDR.setdefault(m.group(1), m.group(2) + 'u')
+    if name in _LIFT_ADDR:
+        return _LIFT_ADDR[name]
+    # The table's own convention, PROVEN over all 48,900 of its defines with zero exceptions
+    # (build/check_addr_convention.py): the suffix IS the address. So a name the table never emitted
+    # still resolves, and a native unit depends on no generated header at all - which matters
+    # because the prover's include order can put the vendor's own copy ahead of our extended one.
+    tail = name[len('COW_ADDR_LIFT_'):]
+    if re.fullmatch(r'[0-9a-fA-F]{1,8}', tail):
+        return '0x%su' % tail.lower()
+    return None
+
+
+def norm(n):
+    return (n or '').lower().lstrip('c_')
+
+
+def load_layout():
+    idx = json.load(open(LAYOUT, encoding='utf-8'))
+    return {norm(k): (k, v) for k, v in idx.items()}
+
+
+def split_body(txt):
+    # rise emits `uint32_t cow_fn_<e>(Guest* g)`; the Ghidra lifts emit
+    # `void cow_lift_<e>(Guest* g, CowU32 param_1, ...)`. Both are in scope.
+    m = re.search(r'(?:uint32_t|void|int|CowU32)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g[^)]*\)\s*\{',
+                  txt)
+    if not m:
+        return None, None
+    i = m.end() - 1
+    depth, j = 0, i
+    while j < len(txt):
+        if txt[j] == '{':
+            depth += 1
+        elif txt[j] == '}':
+            depth -= 1
+            if depth == 0:
+                break
+        j += 1
+    body = txt[i + 1:j]
+    adapter = ''
+    # the marker is `/* COW_ADAPTER BEGIN */` on rise units and
+    # `/* COW_ADAPTER BEGIN - machine-lifted; ... */` on the Ghidra lifts; match both.
+    am = re.search(r'/\* COW_ADAPTER BEGIN.*?COW_ADAPTER END \*/', txt, re.S)
+    if am:
+        adapter = am.group(0)
+    return body, adapter
+
+
+def member(layout, cls_key, off):
+    hit = layout.get(cls_key)
+    if not hit:
+        return None, 'class %s not typed' % cls_key
+    cname, fields = hit
+    f = fields.get('0x%x' % off)
+    if not f:
+        return None, 'offset 0x%x not typed on %s' % (off, cname)
+    return (cname, f), ''
+
+
+def transpile(entry, txt, layout, names, cls, registry=None):
+    """-> (native_src, header_src, shim_src, why) ; why non-empty means refused."""
+    body, adapter = split_body(txt)
+    if body is None:
+        return None, None, None, 'no cow_fn_<e>(Guest*) body'
+    if not adapter:
+        return None, None, None, 'no adapter block'
+    # The unit's REAL C signature is read in both cases. rise hoists some arguments into genuine
+    # C parameters (`uint32_t cow_fn_x(Guest* g, uint32_t param)` with the adapter feeding them),
+    # and the Ghidra lifts carry no COW_CONTRACT at all - their parameters are already C
+    # parameters. Dropping the signature on the contract path produced native functions whose body
+    # referenced parameters that were never declared.
+    sig = re.search(r'([\w\s\*]+?)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g\s*((?:,[^)]*)?)\)\s*\{',
+                    txt)
+    if not sig:
+        return None, None, None, 'no readable cow_fn_<e>(Guest*, ...) signature'
+    param_decls = [p.strip() for p in sig.group(2).split(',') if p.strip()]
+    param_names = [p.split()[-1] for p in param_decls]
+    contract = re.search(r'COW_CONTRACT\s+ret=(\w+)\s+stack_args=(\d+)', txt)
+    if contract:
+        ret_kind, stack_args = contract.group(1), int(contract.group(2))
+    else:
+        ret_kind = 'void' if sig.group(1).strip() in ('void',) else 'u32'
+        stack_args = 0
+    orig_fn = re.search(r'\b(cow_(?:fn|lift)_[0-9a-f]+)\s*\(', txt)
+    orig_fn = orig_fn.group(1) if orig_fn else 'cow_fn_%s' % entry
+    # --- mid-function block entries. Rise emits a switch on the harness's cow_entry_at whose cases
+    # load the registers that block expects and goto E_<addr>; the labels come from COW_AT(<addr>).
+    # That is a switch, assignments and labels: plain C. Translate it, and refuse only what is not
+    # that shape.
+    _probe = txt.split('/* COW_ADAPTER BEGIN')[0]
+    block_entries = 'COW_BLOCK_ENTRY' in _probe
+    if block_entries:
+        _sw = re.search(r'#ifdef COW_BLOCK_ENTRY\s*\n\s*switch \(cow_entry_at\)\s*\n\s*\{'
+                        r'.*?\n\s*\}\s*\n#endif', _probe, flags=re.S)
+        if not _sw:
+            return None, None, None, 'COW_BLOCK_ENTRY is not the switch shape we can translate'
+        _cases = re.findall(r'case\s+0x([0-9a-fA-F]+)u?\s*:\s*([^\n]*)', _sw.group(0))
+        if not _cases:
+            return None, None, None, 'COW_BLOCK_ENTRY switch has no cases'
+        for _addr, _body_txt in _cases:
+            for _st in [s.strip() for s in _body_txt.rstrip(';').split(';') if s.strip()]:
+                if not re.fullmatch(r'(?:goto E_[0-9a-f]+|default: break|[\w>*\[\]]+\s*=\s*.+)',
+                                    _st):
+                    return None, None, None, ('block-entry case %s does something we do not '
+                                              'translate: %s' % (_addr, _st[:48]))
+
+    # --- what the unit binds from the machine
+    self_var, in_regs, stack_args_vars, reg_writes, out_regs = None, {}, [], {}, set()
+    self_reg = 'ecx'
+    rest_lines = []
+    cand = []                                  # every `const uint32_t X = g->reg;`
+    for line in body.splitlines():
+        ma = STACK_ARG.match(line)
+        if ma:
+            stack_args_vars.append((ma.group(1), int(ma.group(2), 16)))
+            continue
+        mg = re.match(r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*;\s*$',
+                      line)
+        if mg:
+            cand.append((mg.group(1), mg.group(2)))
+            continue
+        rest_lines.append(line)
+    # Which binding is the this pointer is a DECISION, not a positional accident. rise names it
+    # `self`; when it does not, only an unambiguous ecx binding may be taken as this - taking the
+    # first g-> line instead silently mis-typed a unit (in_eax became struct CXiTimer * and the
+    # field reads were left as raw rd32(self + 8u)).
+    # A this pointer arrives in ecx (thiscall) or is named `self` by rise. Reading eax is NOT
+    # evidence of a this - promoting one produced `f(struct FsPhraseConstructor *in_eax, ...)`
+    # for a function that has no object at all. No qualifying binding means it is a plain
+    # function of the class (a static/free helper), which is still legal native C.
+    named_self = [c for c in cand if c[0] == 'self']
+    if named_self:
+        self_var, self_reg = named_self[0]
+    else:
+        ecx_only = [c for c in cand if c[1] == 'ecx']
+        if len(ecx_only) == 1 and not re.search(r'\bself\b', body):
+            self_var, self_reg = ecx_only[0]
+        elif re.search(r'\bself\b', body):
+            return None, None, None, 'ambiguous this pointer (%s)' % ','.join(n for n, _r in cand)
+        else:
+            self_var, self_reg = None, None      # no object: a free function of this class
+    for name, reg in cand:
+        if name == self_var:
+            continue
+        in_regs[name] = reg
+    # a name that arrives as a real C parameter is not also a machine register or a stack slot;
+    # keeping it in both would declare it twice in the native signature
+    param_set = set(param_names)
+    stack_args_vars = [(v, o) for (v, o) in stack_args_vars if v not in param_set]
+    for pn in list(in_regs):
+        if pn in param_set:
+            del in_regs[pn]
+    rest = '\n'.join(rest_lines)
+    if block_entries:
+        # the #ifdef goes: a native unit is not conditionally compiled against the harness. The
+        # switch stays, driven by a parameter the shim fills from cow_entry_at (0 when the harness
+        # is not entering at a block, and 0 matches no case, so a normal call falls through).
+        rest = re.sub(r'#ifdef COW_BLOCK_ENTRY\s*\n', '', rest)
+        rest = re.sub(r'\n\s*#endif(?=\s*\n)', '', rest)
+        rest = rest.replace('switch (cow_entry_at)', 'switch (pnx_entry)')
+    # rise silences an unused Guest* with `(void)g;`. There is no Guest in a native unit, so that
+    # line would be the one thing keeping `g` alive and failing the compile.
+    rest = re.sub(r'^\s*\(void\)\s*g\s*;\s*$', '', rest, flags=re.M)
+
+    # --- the guest frame becomes a host stack buffer (goal step 2: 'stack slots as locals').
+    # The survey over the 792 units refused for rebasing g->esp says the only writes to g->esp are
+    # `sp0` or `sp0 - <literal>`, so every frame reference is a constant displacement from the
+    # ENTRY esp. That makes it a plain array: pnx_sp0 is a pointer into our own stack buffer and
+    # each access goes through a typed memcpy loader (src/native/include/xi_native.h), so the guest
+    # never has to promise our alignment and a slot may be viewed as bits or as a float the way the
+    # machine viewed it.
+    #   * bytes BELOW the entry esp are this function's own scratch;
+    #   * a word AT OR ABOVE sp0+4 is the caller's argument area, which is not ours to keep: it
+    #     becomes an INPUT parameter the shim loads from the real frame. A write there is legal for
+    #     the machine (cdecl hands the callee its argument slots) but we would only update a copy,
+    #     so it is recorded as a hazard and the judge - not this regex - decides;
+    #   * [sp0] itself is the return address: refuse.
+    callee_headers = set()                   # native units we call for real: their headers must be in
+    frame_args = {}                          # offset -> [param name, ctype, written?]
+    # decided here, not at the class lookup below, because the frame pass needs it and runs first:
+    # an object with no named class is still a pointer, only its layout is unknown
+    _early_hit = layout.get(norm(cls))
+    untyped_self = self_var if (self_var and not _early_hit and not cls) else None
+    frame_ptr = {}                           # local name -> offset it points at, from entry esp
+    frame_span = [0, 0]                      # bytes of buffer we actually need
+    frame_used = [False]
+    hazards_frame = []
+    _LD = {'rd8': 'xi_ld8', 'rd16': 'xi_ld16', 'rd32': 'xi_ld32',
+           'rdf32': 'xi_ldf32', 'rdf64': 'xi_ldf64'}
+    _ST = {'wr8': 'xi_st8', 'wr16': 'xi_st16', 'wr32': 'xi_st32', 'wr64': 'xi_st64',
+           'wrf32': 'xi_stf32', 'wrf64': 'xi_stf64'}
+    _CT = {'wr8': 'uint8_t', 'wr16': 'uint16_t', 'wr32': 'uint32_t', 'wr64': 'uint64_t',
+           'wrf32': 'float', 'wrf64': 'double'}
+    _W = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
+          'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8}
+
+    _lines = rest.splitlines()
+    _esp_at, _cur, _ok = [], 0, True
+    for _ln in _lines:
+        _esp_at.append(_cur)
+        _mf = re.match(r'^\s*(?:(?:const\s+)?uint32_t\s+\w+\s*=\s*)?cow_frame\s*\(\s*g'
+                       r'\s*,\s*sp0\s*,\s*([^;]+?)\s*\)\s*;\s*$', _ln)
+        if _mf:
+            _v = const_int(_mf.group(1))
+            if _v is None:
+                _ok = False
+                break
+            _cur = -_v
+            continue
+        _m = re.match(r'^\s*g->esp\s*=\s*([^;]+);\s*$', _ln)
+        if _m:
+            _v = const_int(re.sub(r'\bsp0\b|\bg->esp\b', '0', _m.group(1)))
+            if _v is None:
+                _ok = False
+                break
+            _cur = -_v
+        elif re.search(r'\bg->esp\b', _ln) and not re.search(
+                r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(', _ln) \
+                and not re.match(
+                    r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\)'
+                    r'|\(\s*g->esp\s*[-+]\s*[^;]+\)\s*&\s*~[^;]+);\s*$', _ln):
+            _ok = False
+            break
+    if not _ok:
+        return None, None, None, 'g->esp used beyond a push or a slot (needs a real walk)'
+    _cf = [i for i, _l in enumerate(_lines)
+           if re.search(r'\bif\s*\(|\bfor\s*\(|\bwhile\s*\(|\bgoto\b|\bswitch\b'
+                        r'|^\s*case\b|^\s*default\b', _l)]
+    _written = {}
+
+    # --- which locals are pointers (see the rule above): decided here, written later.
+    # types starts empty and the class/parameter code below updates it, because this decision has
+    # to be made before the frame pass that reads it.
+    types = {}
+    spoken_for = ({self_var} if self_var else set()) | set(param_names) | set(in_regs) \
+        | {v for v, _o in stack_args_vars}
+    ptr_locals = {}                          # name -> the text of the value it is given
+    if True:
+        defs = {}
+        for m in re.finditer(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=\s*([^;]+);\s*$',
+                             rest, flags=re.M):
+            defs.setdefault(m.group(1), []).append(m.group(2))
+        roots = set()
+        for _op, args, _s, _e in find_accesses(rest):
+            if not args:
+                continue
+            b = strip_casts(args[0])
+            m = re.fullmatch(r'(\w+)(?:\s*[-+]\s*.+)?', b)
+            if m:
+                roots.add(m.group(1))
+        masked = rest
+        for _op, _args, s, e in sorted(find_accesses(masked), key=lambda a: a[2], reverse=True):
+            masked = masked[:s] + ' SLOT ' + masked[e:]
+        for name, exprs in defs.items():
+            if name not in roots or len(exprs) != 1 or name in spoken_for:
+                continue
+            if re.search(r'\b%s\b' % re.escape(name), masked):
+                continue                     # used as a value somewhere too: which role? unknown
+            v = exprs[0]
+            if re.fullmatch(r'[^A-Za-z_]*', v.strip()):
+                continue                     # a constant cannot be an address we mean
+            ptr_locals[name] = v.strip()
+            types[name] = 'unsigned char *'
+
+    # A parameter the body uses as the BASE of an access at a constant displacement is a pointer,
+    # not a number - the Ghidra lifts say so in 445 + 138 refused units (`rd32(param_1 + 0x10u)`).
+    # Typing it as one is what makes the access real native C. The guest->host address conversion
+    # happens ONCE, in the shim, so this body never mentions a base at all.
+    # Fail-closed: a param that also appears outside an access base is used as a VALUE as well,
+    # and we refuse to guess which role a given use means.
+    ptr_params = {}
+    if param_names:
+        pset = set(param_names)
+        bases = collections.Counter()
+        bad = set()
+        for _op, args, _s, _e in find_accesses(rest):
+            if not args:
+                bad.update(pset)
+                continue
+            b = strip_casts(args[0])
+            m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', b)
+            if m and m.group(1) in pset:
+                if const_int(m.group(3) or '0') is None or m.group(1) in (m.group(3) or ''):
+                    bad.add(m.group(1))
+                else:
+                    bases[m.group(1)] += 1
+            else:
+                bad.update(pset & set(re.findall(r'\w+', b)))
+        stripped = rest
+        for _op, _a, s, e in sorted(find_accesses(rest), key=lambda a: a[2], reverse=True):
+            stripped = stripped[:s] + ' SLOT ' + stripped[e:]
+        for p in pset:
+            if p in bad or not bases[p] or re.search(r'\b%s\b' % re.escape(p), stripped):
+                continue
+            ptr_params[p] = 'uint32_t *'
+            types[p] = 'uint32_t *'
+    # one notion of "is this a pointer", shared by the frame pass, deref and the cast sites.
+    # The address arguments of our own loaders/storers are masked first: `xi_ld32(self + (4))`
+    # yields an integer even though it names a pointer.
+    def _ptr_names():
+        s = set(ptr_params) | set(ptr_locals)
+        if untyped_self:
+            s.add(untyped_self)
+        return s
+
+    def _mask_loaders_of(e):
+        names = _ptr_names()
+        if not names:
+            return e
+        alt = '|'.join(re.escape(n) for n in sorted(names, key=len, reverse=True))
+        outp, i = [], 0
+        while True:
+            j = e.find('xi_', i)
+            if j < 0:
+                outp.append(e[i:])
+                break
+            k = e.find('(', j)
+            if k < 0:
+                outp.append(e[i:])
+                break
+            d, q = 0, k
+            while q < len(e):
+                if e[q] == '(':
+                    d += 1
+                elif e[q] == ')':
+                    d -= 1
+                    if d == 0:
+                        break
+                q += 1
+            if e[j:k].strip().startswith(('xi_ld', 'xi_st')) and re.search(
+                    r'\b(%s)\b' % alt, e[j:q + 1]):
+                outp.append(e[i:j])
+                outp.append(' ' * (q + 1 - j))
+                i = q + 1
+            else:
+                outp.append(e[i:k + 1])
+                i = k + 1
+        return ''.join(outp)
+
+    def _is_ptr_expr(e):
+        names = _ptr_names()
+        if not names:
+            return False
+        alt = '|'.join(re.escape(n) for n in sorted(names, key=len, reverse=True))
+        return bool(re.search(r'\b(%s)\b' % alt, _mask_loaders_of(e)))
+
+    def _xiptr(ctype, expr):
+        """The boundary, chosen from what the expression actually is.
+
+        XI_PTR truncates to 32 bits because a guest address IS a 32-bit value; XI_PTRP takes a value
+        that is already a host pointer and neither truncates it nor bases it twice.
+        """
+        if _is_ptr_expr(expr):
+            return 'XI_PTRP(%s, %s)' % (ctype, expr.strip())
+        return 'XI_PTR(%s, %s)' % (ctype, expr.strip())
+
+    INT_CASTS = r'(?:u?int(?:8|16|32|64)_t|long|unsigned|size_t|uintptr_t|intptr_t)'
+
+    def _fix_int_casts(text):
+        """`(int32_t)(<expr mentioning a pointer>)` becomes `(int32_t)(uintptr_t)(<expr>)`.
+
+        Rise put signed casts on register values, and one of those registers is a pointer in our
+        typing. The machine took the low 32 bits; saying that in C needs uintptr_t in the middle,
+        or -Wpointer-to-int-cast (now an error) is right to refuse it. Each one is a hazard we
+        introduced by typing, so it is recorded.
+        """
+        if not _ptr_names():
+            return text
+        alt = '|'.join(re.escape(n) for n in sorted(_ptr_names(), key=len, reverse=True))
+        out = text
+
+        def sub(m):
+            ctype, inner = m.group(1), m.group(2)
+            if not re.search(r'\b(%s)\b' % alt, _mask_loaders_of(inner)):
+                return m.group(0)
+            if 'uintptr_t' in inner[:20]:
+                return m.group(0)
+            return '(%s)(uintptr_t)(%s)' % (ctype, inner)
+
+        out = re.sub(r'\((%s)\)\s*\(([^()]*(?:\([^()]*\)[^()]*)*)\)' % INT_CASTS, sub, out)
+        out = re.sub(r'\((%s)\)\s*\b(%s)\b' % (INT_CASTS, alt),
+                     lambda m: '(%s)(uintptr_t)(%s)' % (m.group(1), m.group(2)), out)
+        if out != text:
+            hazards.append('routes an integer cast of a pointer through uintptr_t (a cast rise '
+                           'wrote on a register that our typing made a pointer)')
+        return out
+
+    def _cast_value(val, ctype):
+        """Cast a value to ctype, going through uintptr_t when it is a pointer.
+
+        A direct (uint32_t) of a 64-bit pointer is the truncation the x64 gate exists to catch, and
+        with -Werror spelled correctly it is an error, not a shrug.
+        """
+        v = val.strip()
+        if _is_ptr_expr(v):
+            return '(%s)(uintptr_t)(%s)' % (ctype, v)
+        return '(%s)(%s)' % (ctype, v)
+
+    def _frame_addr(base, li):
+        """A constant displacement from a known base -> (c pointer text, offset, root).
+
+        root is 'sp' for a displacement from the entry esp (so a non-negative offset is one of the
+        caller's words) or 'obj' for a field of the untyped object (where any offset is a field).
+        """
+        b = strip_casts(base)
+        m = re.fullmatch(r'(sp0|g->esp)(?:\s*([-+])\s*(.+))?', b)
+        if m:
+            disp = 0 if not m.group(3) else const_int(
+                re.sub(r'\bsp0\b|\bg->esp\b', '0', m.group(3)))
+            if disp is None:
+                return None, None, 'non-constant displacement %s' % m.group(3)[:24]
+            off = (0 if m.group(1) == 'sp0' else _esp_at[min(li, len(_esp_at) - 1)])
+            off = off + disp if m.group(2) != '-' else off - disp
+            return 'pnx_sp0 + (%d)' % off, off, 'sp'
+        m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', b)
+        if m and m.group(1) in frame_ptr:
+            disp = 0 if not m.group(3) else const_int(m.group(3))
+            if disp is None:
+                return None, None, 'non-constant displacement %s' % m.group(3)[:24]
+            base_off = frame_ptr[m.group(1)]
+            off = base_off + disp if m.group(2) != '-' else base_off - disp
+            return 'pnx_sp0 + (%d)' % off, off, 'sp'
+        m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', b)
+        if m and m.group(1) in ptr_locals:
+            disp = 0 if not m.group(3) else const_int(m.group(3))
+            if disp is None:
+                return None, None, 'non-constant field offset %s' % m.group(3)[:24]
+            off = disp if m.group(2) != '-' else -disp
+            return '%s + (%d)' % (m.group(1), off), off, 'obj'
+        if untyped_self:
+            m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', b)
+            if m and m.group(1) == untyped_self:
+                disp = 0 if not m.group(3) else const_int(m.group(3))
+                if disp is None:
+                    return None, None, 'non-constant field offset %s' % m.group(3)[:24]
+                off = disp if m.group(2) != '-' else -disp
+                return '%s + (%d)' % (untyped_self, off), off, 'obj'
+        return None, None, 'not a frame or object base'
+
+    def _frame_rewrites(text):
+        # 1. a local that HOLDS a frame address stays an address. This is the shape the old
+        #    slot-local pass could not express: `const uint32_t a = sp0 - 0x10u;` then
+        #    `wr32(a, x)` - store the ADDRESS of our own buffer, and the later access through it
+        #    lands in the same buffer, exactly as the machine's did.
+        for m in reversed(list(re.finditer(
+                r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*((?:sp0|g->esp)(?:\s*[-+]\s*[^;]+)?);'
+                r'\s*$', text, flags=re.M))):
+            li = text.count('\n', 0, m.start())
+            _expr, off, _root = _frame_addr(m.group(2), li)
+            if off is None:
+                continue
+            frame_ptr[m.group(1)] = off
+            frame_used[0] = True
+            text = (text[:m.start()]
+                    + '    const unsigned char *%s = pnx_sp0 + (%d);' % (m.group(1), off)
+                    + text[m.end():])
+        # 2. rise's aligned frame pointer: keep the arithmetic on the OFFSET and say so - our
+        #    buffer is not the guest stack and does not share its alignment, which is a hazard the
+        #    judge is entitled to reject.
+        for m in reversed(list(re.finditer(
+                r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*\(\s*(?:sp0|g->esp)\s*-\s*'
+                r'(0x[0-9a-f]+|\d+)u?\s*\)\s*&\s*~\s*(0x[0-9a-f]+|\d+)u?\s*;\s*$',
+                text, flags=re.M))):
+            a, mask = const_int(m.group(2)), const_int(m.group(3))
+            if a is None or mask is None:
+                continue
+            base = _esp_at[min(text.count('\n', 0, m.start()), len(_esp_at) - 1)]
+            off = (base - a) & ~mask
+            frame_ptr[m.group(1)] = off
+            frame_used[0] = True
+            hazards_frame.append('aligned frame pointer %s = (sp0-0x%x) & ~0x%x: the native buffer '
+                                 'is not the guest stack, so the alignment is ours, not the games'
+                                 % (m.group(1), a, mask))
+            text = (text[:m.start()]
+                    + '    const unsigned char *%s = pnx_sp0 + (%d);' % (m.group(1), off)
+                    + text[m.end():])
+        # 2b. the guest stack probe. cow_frame(g, sp0, below) only moves g->esp and hands back the
+        #     new address (vendor layout/cow_call.h:157); our frame is a local array the compiler
+        #     already reserved, so there is nothing to probe and the line is dropped. The esp move
+        #     is folded into the offsets above, and a local that kept the returned address becomes
+        #     a frame pointer.
+        for m in reversed(list(re.finditer(
+                r'^\s*(?:(?:const\s+)?uint32_t\s+(\w+)\s*=\s*)?cow_frame\s*\(\s*g\s*,'
+                r'\s*sp0\s*,\s*([^;]+?)\s*\)\s*;\s*$', text, flags=re.M))):
+            n = const_int(m.group(2))
+            if n is None:
+                continue
+            if m.group(1):
+                frame_ptr[m.group(1)] = -n
+            frame_used[0] = True
+            hazards_frame.append('dropped the guest stack probe cow_frame(g, sp0, %d): the native '
+                                 'frame is a local array, so the probe protected nothing (it wrote '
+                                 'no memory on either side)' % n)
+            text = text[:m.start()] + ';' + text[m.end():]
+        # 3. the accesses themselves, innermost first so a nested base is a number by the time the
+        #    outer access needs it
+        for _round in range(8):
+            acc = [(op, args, s, e) for op, args, s, e in find_accesses(text) if args]
+            if not acc:
+                break
+            changed = False
+            for op, args, s, e in sorted(acc, key=lambda a: a[2], reverse=True):
+                if any(re.search(r'\b%s\s*\(' % o, ' '.join(args)) for o in ACCESS_OPS):
+                    continue
+                li = text.count('\n', 0, s)
+                expr, off, root = _frame_addr(args[0], li)
+                if off is None:
+                    continue
+                if op in _ST and len(args) != 2:
+                    return None, 'frame write with the wrong number of arguments'
+                if off == 0 and root == 'sp':
+                    return None, 'touches [sp0], the return address'
+                if root == 'sp':
+                    frame_used[0] = True
+                if root == 'sp' and off > 0:
+                    ctype = ('float' if op in ('rdf32', 'wrf32')
+                             else 'double' if op in ('rdf64', 'wrf64') else 'uint32_t')
+                    ent = frame_args.get(off)
+                    if ent is None:
+                        frame_args[off] = ent = ['arg_0x%x' % off, ctype, False]
+                    elif ent[1] != ctype:
+                        return None, ('caller word sp0+0x%x used as both %s and %s'
+                                      % (off, ent[1], ctype))
+                    if op in _ST:
+                        ent[2] = True
+                        hazards_frame.append(
+                            'writes its own argument word sp0+0x%x; the native unit updates a copy, '
+                            'the original updated the frame' % off)
+                        repl = '%s = (%s)(%s)' % (ent[0], ctype, args[1])
+                    else:
+                        repl = ent[0]
+                else:
+                    if root == 'sp':
+                        if off < frame_span[0]:
+                            frame_span[0] = off
+                        if off + _W[op] > frame_span[1]:
+                            frame_span[1] = off + _W[op]
+                    if op in _ST:
+                        _written[off] = li
+                        repl = '%s(%s, %s)' % (_ST[op], expr,
+                                               _cast_value(args[1], _CT[op]))
+                    else:
+                        if root == 'sp' and _written.get(off, -1) <= max(
+                                [k for k in _cf if k < li], default=-1):
+                            hazards_frame.append(
+                                'reads frame bytes at sp0%+d before any dominating write; the buffer '
+                                'holds 0, the machine held whatever the caller left' % off)
+                        repl = '%s(%s)' % (_LD[op], expr)
+                text = text[:s] + repl + text[e:]
+                changed = True
+            if not changed:
+                break
+        # 3b. declare the pointer locals. The address is based ONCE here, at the boundary where a
+        #     guest address enters the native world - not at every deref, which would be COW_IMG
+        #     wearing a different hat (see src/native/include/xi_native.h).
+        for name, val in sorted(ptr_locals.items()):
+            m = re.search(r'^(\s*)(?:const\s+)?uint32_t\s+%s\s*=\s*([^;]+);\s*$'
+                          % re.escape(name), text, flags=re.M)
+            if not m:
+                continue
+            v = m.group(2).strip()
+            root = re.fullmatch(r'(\w+)(?:\s*[-+]\s*(.+))?', v)
+            if root and root.group(1) in ptr_locals:
+                # already a pointer in our hands: keep the arithmetic, add no base twice
+                rhs = v if not root.group(2) else '%s %s %s' % (root.group(1), root.group(2),
+                                                                root.group(3))
+            elif root and root.group(1) == (self_var or '_none_'):
+                rhs = v                                   # the object pointer, already based
+            else:
+                rhs = 'XI_PTR(unsigned char *, %s)' % v
+                hazards_frame.append('treats %s as a pointer and bases it at its definition '
+                                     '(XI_PTR): the guest kept an address in an int' % name)
+            text = text[:m.start()] + '%sunsigned char *%s = %s;' % (m.group(1), name, rhs) \
+                + text[m.end():]
+        # 3c. a frame address used as a VALUE. find_accesses only walks the arguments of an access,
+        #     so `wr32(sp0 - 0x1cu, sp0 - 4u)` had its base replaced and its value left behind, and
+        #     the guard below then refused the unit for the guest frame. The machine kept the stack
+        #     pointer in a 32-bit register, so the guest value is an integer: emit the buffer address
+        #     as one, and record it, because an address the guest held in an int is now an address we
+        #     hold in a pointer and that conversion must be on purpose.
+        def _frame_values(text):
+            out_lines = []
+            for i, ln in enumerate(text.splitlines()):
+                # NOT skipped when the line already mentions pnx_sp0: that is precisely the mixed
+                # line (`wr32(sp0 - 4u, sp0 - 0x20u)` has its base replaced and its value left), and
+                # the lookbehind in the pattern below already protects pnx_sp0 from a second pass.
+                if re.match(r'^\s*(?:const\s+)?unsigned char\s*\*\s*\w+\s*=\s*pnx_sp0', ln):
+                    out_lines.append(ln)
+                    continue
+                base_esp = _esp_at[min(i, len(_esp_at) - 1)]
+
+                def sub(m):
+                    which, sign, dtxt = m.group(1), m.group(2), m.group(3)
+                    disp = 0 if not dtxt else const_int(dtxt)
+                    if disp is None:
+                        return m.group(0)
+                    off = (0 if which == 'sp0' else base_esp)
+                    off += disp if sign != '-' else -disp
+                    return '(uint32_t)(uintptr_t)(pnx_sp0 + (%d))' % off
+
+                ln2 = re.sub(r'(?<![\w.>])(sp0|g->esp)(?:\s*([-+])\s*(0x[0-9a-fA-F]+|\d+)u?)?',
+                             sub, ln)
+                if ln2 != ln:
+                    frame_used[0] = True
+                    hazards_frame.append('uses the frame address at sp0 as a VALUE (the guest held '
+                                         'the stack pointer in a 32-bit register)')
+                out_lines.append(ln2)
+            return '\n'.join(out_lines)
+
+        text = _frame_values(text)
+        # 4. the push bookkeeping is now just buffer writes, and the entry binding is the buffer
+        #    base, so both lines go. Replaced by `;` so line numbers stay valid for the rules above.
+        text = re.sub(r'^\s*g->esp\s*=\s*[^;]+;\s*$', ';', text, flags=re.M)
+        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\))'
+                      r'\s*;\s*$', ';', text, flags=re.M)
+        return text, ''
+
+    # ONE pass, then the guard - the guard used to sit BETWEEN two calls to the same pass, so it
+    # judged half-processed text and the second call could never be reached.
+    rest, _why = _frame_rewrites(rest)
+    if _why:
+        return None, None, None, _why
+    # nothing named sp0/sp1 may survive except the pointer locals we defined; anything else is a use
+    # of the guest frame this pass has not modelled
+    _left = re.sub(r'^\s*const\s+unsigned\s+char\s*\*\s*\w+\s*=.*$', '', rest, flags=re.M)
+    if re.search(r'\bsp0\b|\bsp1\b', _left):
+        return None, None, None, 'uses the guest frame after the bindings'
+    # writes to the machine: g->reg = X becomes a through-parameter the shim copies back
+    def _w(m):
+        r, expr = m.group(1), m.group(2)
+        out_regs.add(r)
+        return '*out_%s = %s;' % (r, expr)
+    rest = re.sub(r'g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);', _w, rest)
+    if re.search(r'g->\w+\s*=[^=]', rest):
+        left = sorted(set(re.findall(r'g->(\w+)\s*=', rest)))
+        if left == ['esp']:
+            return None, None, None, 'rebases g->esp (needs the stack-to-locals pass)'
+        if 'esp' in left:
+            return None, None, None, 'touches the guest stack (esp) plus %s' % ','.join(left)
+        return None, None, None, 'writes machine %s' % ','.join(left)
+    # inline reads of the machine: `if (g->eax == 0)` never got a binding line. Turn each one
+    # into a parameter and let the shim fill it from the Guest, so the native unit still has no g->.
+    regs_read = set(re.findall(r'g->(eax|ecx|edx|ebx|esi|edi|ebp)', rest))
+    for r in sorted(regs_read):
+        pname = 'in_' + r
+        if pname in set(in_regs) | {self_var} | {v for v, _o in stack_args_vars}:
+            pname = 'machine_' + r
+        in_regs[pname] = r
+        rest = re.sub(r'g->%s\b' % r, pname, rest)
+    if re.search(r'\bg->', rest):
+        return None, None, None, 'reads g-> outside the bindings'
+    # pnx_sp0 is our own buffer base and a `const unsigned char *sp1 = ...` is a frame pointer we
+    # defined; anything ELSE still naming sp0/sp1 is a guest-frame use this pass did not model
+    if re.search(r'\bsp0\b|\bsp1\b',
+                 re.sub(r'^\s*const\s+unsigned\s+char\s*\*\s*\w+\s*=.*$', '', rest, flags=re.M)):
+        return None, None, None, 'uses the guest frame after the bindings'
+
+    # The class comes from oracle.jsonl (passed in), NOT from the leading token of a name:
+    # names are guesses (NAME_FLAGS row 9 - CalcMove_10XiAtelBuffFv belongs to XiAtelBuff).
+    cls_key = norm(cls)
+    hit = layout.get(cls_key)
+    if not hit:
+        if cls:
+            return None, None, None, 'class %s not typed' % cls
+        # Class-less and PURE (the caller checked: no field accesses it cannot express), so there
+        # is no struct to name. Such a function is a plain computation, and it is exactly what a
+        # caller's `cow_stdcall(g, COW_IMG(0x...), 0)` wants to reach: without these, no callee is
+        # ever native and no call is ever rewritten. If it does bind a this, the object comes in as
+        # an untyped pointer instead (below) - the layout is unknown, the pointer is not.
+        cls_name = ''
+    else:
+        cls_name = hit[0]
+    # An object whose class the disassembly never named is still a POINTER. What is unknown is the
+    # field layout, not the type, so it comes in as `unsigned char *` and its fields become typed
+    # byte accesses at the offsets the code used. That is a real 8-byte host pointer with no guest
+    # model in it, and it is what unblocks the callees nobody ever tried.
+    untyped_self = self_var if (cls_name == '' and self_var) else None
+
+    types.update({self_var: ('unsigned char *' if untyped_self else 'struct %s *' % cls_name)}
+                 if self_var else {})
+    for pn in param_names:
+        types[pn] = 'uint32_t'
+    for v, _off in stack_args_vars:
+        types[v] = 'uint32_t'
+    for v, _r in in_regs.items():
+        types[v] = 'uint32_t'
+
+
+    LDST = {'rd8': 'ld8', 'rd16': 'ld16', 'rd32': 'ld32', 'rdf32': 'ldf32', 'rdf64': 'ldf64',
+            'wr8': 'st8', 'wr16': 'st16', 'wr32': 'st32', 'wr64': 'st64',
+            'wrf32': 'stf32', 'wrf64': 'stf64'}
+    # the C type an access of a given width means, so a pointer parameter can be read through
+    # the right type instead of always as a uint32_t
+    OPC = {'rd8': 'uint8_t', 'rd16': 'uint16_t', 'rd32': 'uint32_t', 'rdf32': 'float',
+           'rdf64': 'double', 'wr8': 'uint8_t', 'wr16': 'uint16_t', 'wr32': 'uint32_t',
+           'wr64': 'uint64_t', 'wrf32': 'float', 'wrf64': 'double'}
+
+    def deref(expr, want_write=False, op='rd32'):
+        """Rewrite one guest access expression. Returns (text, why)."""
+        expr = expr.strip()
+
+        def disp_off(sign, h, d):
+            if h is None and d is None:
+                return 0
+            v = int(h, 16) if h is not None else int(d)
+            if sign == '-':
+                return -v
+            return v
+
+        # an untyped object used AS a value (passed on, compared): it is already a pointer, so the
+        # only honest translation is the variable itself
+        if untyped_self and re.fullmatch(r'(?:&)?%s' % re.escape(untyped_self), expr):
+            return untyped_self, ''
+        m = re.fullmatch(r'(?:&)?self\s*(?:([-+])\s*%s)?' % OFF, expr)
+        if m and not cls_name:
+            m = None                      # there is no layout to look up; the branches below decide
+        if m:
+            off = disp_off(m.group(1), m.group(2), m.group(3))
+            if off < 0:
+                return None, 'negative offset on self'
+            key = norm(cls_name)
+            mm = layout.get(key)[1].get('0x%x' % off)
+            if not mm:
+                return None, 'offset 0x%x not typed on %s' % (off, cls_name)
+            member_types['%s->%s' % (self_var, mm['name'])] = mm['c_type']
+            return '%s->%s' % (self_var, mm['name']), ''
+        # a parameter the body treats as an address: read and write through it with the C type the
+        # access width means. `(char *)` first so the displacement is in bytes, exactly as the
+        # guest addressed it.
+        m = re.fullmatch(r'(\w+)(?:\s*([-+])\s*(.+))?', expr)
+        if m and m.group(1) in ptr_params:
+            off = const_int(m.group(3) or '0')
+            if off is None:
+                return None, 'pointer parameter offset is not a constant: %s' % expr[:44]
+            if off < 0:
+                return None, 'negative offset on a pointer parameter'
+            t = OPC.get(op, 'uint32_t')
+            return '*(%s *)((char *)(%s) + %du)' % (t, m.group(1), off), ''
+        m = re.fullmatch(r'(\w+)\s*([-+])\s*%s' % OFF, expr)
+        if m and m.group(1) in types and types[m.group(1)].startswith('struct '):
+            tgt = types[m.group(1)].split()[1][:-1]
+            off = disp_off(m.group(2), m.group(3), m.group(4))
+            fld = layout.get(norm(tgt), (None, {}))[1].get('0x%x' % off)
+            if not fld:
+                return None, 'offset 0x%x not typed on %s (via %s)' % (off, tgt, m.group(1))
+            member_types['%s->%s' % (m.group(1), fld['name'])] = fld['c_type']
+            return '%s->%s' % (m.group(1), fld['name']), ''
+        m = re.fullmatch(r'COW_IMG\(\s*(0x[0-9a-fA-F]+u?|COW_ADDR_LIFT_\w+|[A-Za-z_]\w*)\s*\)',
+                         expr)
+        if m:
+            t = 'uint32_t'
+            arg = m.group(1)
+            if arg.startswith('COW_ADDR_LIFT_'):
+                lit = lift_addr(arg)
+                if lit:
+                    return 'XI_GLOBAL(%s, %s)' % (t, lit), 'image global %s' % arg
+            return 'XI_GLOBAL(%s, %s)' % (t, arg), 'image global %s' % arg
+        if re.fullmatch(r'\w+', expr) and expr in types and types[expr].startswith('struct '):
+            return '%s->field_0x0' % expr, ''
+        # LAST RESORT, and it is a real one: the body put this expression in the address position
+        # of a load or a store, so in the guest it WAS an address. Converting it here is the single
+        # sanctioned boundary (xi_native.h), and it is a pointer-width hazard by construction, so it
+        # is logged rather than trusted. A wrong guess still has to survive the judge.
+        base, sign, disp_txt = split_base_off(expr)
+        if base:
+            disp = const_int(disp_txt) if disp_txt else 0
+            if disp is not None and base not in ('0',):
+                off = disp if sign != '-' else -disp
+                tag = LDST.get(op, 'ld32')
+                hazards.append('treats %s as an address (the guest kept a pointer in an int); '
+                               'the boundary macro at that point, %s at offset %+d'
+                               % (base[:40], tag, off))
+                return 'PTR:%s + (%d)' % (_xiptr('unsigned char *', base), off), ''
+        return None, 'address expression we cannot type: %s' % expr[:48]
+
+    if X87_USE.search(rest):
+        return None, None, None, 'x87 helper (needs docs/FLOAT_RULE.md model)'
+    hazards = []
+    problems = []
+    member_types = {}                    # 'self->field' -> c_type, so writes cast correctly
+    out = rest
+
+    # writes first: wr*(dst, val) -> dst = val
+    def wr_sub(op, dst, val):
+        nd, why = deref(dst, want_write=True, op=op)
+        if nd is None:
+            problems.append(why)
+            return None
+        if why:
+            hazards.append(why)
+        width = OPW[op]
+        cast = {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[width]
+        dest_t = member_types.get(nd)
+        if nd.startswith('PTR:'):
+            return 'xi_%s(%s, (%s)(%s))' % (LDST.get(op, 'st32'), nd[4:], cast, val)
+        if op in FLOAT_WRITE_OPS:
+            # a float store is an assignment to a float field, not a 4-byte integer store.
+            # docs/FLOAT_RULE.md governs whether the value may differ; here we only make the
+            # shape right and record that a float crossed a store.
+            hazards.append('float store to %s (docs/FLOAT_RULE.md)' % nd)
+            return '%s = %s;\n' % (nd, val) if not dest_t else '%s = (%s)(%s);\n' % (nd, dest_t, val)
+        if nd.startswith('PTR:'):
+            # the address came from the last-resort rule; a store through it is a storer call, not
+            # an assignment (assigning to a cast is 'expression is not assignable')
+            return 'xi_%s(%s, %s)\n' % (LDST.get(op, 'st32'), nd[4:], _cast_value(val, cast))
+        if dest_t and dest_t.endswith('*'):
+            # storing into a pointer field: go through uintptr_t so the compiler is happy and
+            # record it - an integer becoming an address is the pointer-width hazard itself
+            hazards.append('int-to-pointer store at %s' % nd)
+            return '%s = (%s)(uintptr_t)(%s);\n' % (nd, dest_t, val)
+        if re.match(r'^\w+->\w+$', nd) or (self_var and nd.startswith(self_var + '->')):
+            src_t = member_types.get(val.strip()) if re.match(r'^\w+->\w+$', val.strip()) else None
+            if src_t and src_t.endswith('*'):
+                hazards.append('pointer-to-int store into %s' % nd)
+                return '%s = (%s)(uintptr_t)(%s);\n' % (nd, cast, val)
+        return '%s = %s;\n' % (nd, _cast_value(val, cast))
+
+    def rd_sub(op, arg):
+        nd, why = deref(arg, op=op)
+        if nd is None:
+            problems.append(why)
+            return None
+        if why:
+            hazards.append(why)
+        if nd.startswith('PTR:'):
+            return 'xi_%s(%s)' % (LDST.get(op, 'ld32'), nd[4:])
+        return '(%s)' % nd
+
+    # Rewrite innermost-first, repeatedly. rise nests accesses (`rd32((uint32_t)(rd32((uint32_t)
+    # (self + 0x10u)) + 4u))`), and an outer access only becomes a slot/field once its inner one
+    # has been replaced, so a single pass over a flat regex - which is what this used to be - sees
+    # the outer shape, cannot match it, and refuses the unit.
+    for _round in range(8):
+        acc = sorted(find_accesses(out), key=lambda a: a[2], reverse=True)
+        if not acc:
+            break
+        changed = False
+        for op, args, s, e in acc:
+            inner = ' '.join(args)
+            if any(re.search(r'\b%s\s*\(' % o, inner) for o in ACCESS_OPS):
+                continue                      # not innermost yet; a later round takes it
+            if op in WRITE_OPS and len(args) == 2:
+                repl = wr_sub(op, strip_casts(args[0]), args[1])
+            elif op in READ_OPS and len(args) == 1:
+                repl = rd_sub(op, strip_casts(args[0]))
+            else:
+                continue
+            if repl is None:
+                continue
+            out = out[:s] + repl + out[e:]
+            changed = True
+        if not changed:
+            break
+
+    # COW_AT(...) is a tick the INSTRUMENTED ORIGINAL makes so the judge can see which sites it
+    # reached (it expands to a LABEL: `#define COW_AT(a) E_##a:`). Our unit is side B: compared, not
+    # measured. Leaving it in produced a syntax error and a guest tell the board would rightly flag.
+    # Note: it has to be removed from `out`, not `rest` - `rest` is the pre-rewrite text and editing
+    # it there is a no-op that looks like a fix.
+    if block_entries:
+        # `#define COW_AT(a) E_##a:` - the macro is a LABEL plus the original's coverage tick. Our
+        # unit is compared, not measured, so keep the label and drop the tick.
+        out = re.sub(r'^\s*COW_AT\s*\(\s*([0-9a-fA-F]+)\s*\)\s*;?\s*$',
+                     lambda m: 'E_%s:' % m.group(1), out, flags=re.M)
+    else:
+        out = re.sub(r'^\s*COW_AT\s*\([^;\n]*\)\s*;?\s*$', '', out, flags=re.M)
+    # Any COW_ADDR_LIFT_<hex> that survived anywhere in the body becomes its literal (the suffix is
+    # the address - proven over all 48,900 defines of the vendor's table). A native unit that names
+    # that header is a native unit that cannot compile on its own.
+    _addr_left = collections.Counter(re.findall(r'\bCOW_ADDR_LIFT_([0-9a-fA-F]{1,8})\b', out))
+    if _addr_left:
+        out = re.sub(r'\bCOW_ADDR_LIFT_([0-9a-fA-F]{1,8})\b',
+                     lambda m: '0x%su' % m.group(1).lower(), out)
+        hazards.append('inlined %d generated address name(s) as literals (%s); a native unit may '
+                       'not depend on lifted_addresses.h'
+                       % (sum(_addr_left.values()), list(_addr_left)[:4]))
+    # the adapter is the vendor's block and we keep it - but a generated NAME in it is not sacred:
+    # COW_ADDR_LIFT_<hex> means exactly 0x<hex> (proven over all 48,900 defines of the table), and
+    # MSVC compiles the shim without our extended header in front of its include path, so a name
+    # left there is a C2065 that condemns the whole chunk. Same value, spelled so any compiler sees
+    # it; the COW_AT ticks are the original's instrumentation and are not needed in our shim either.
+    _n_left = collections.Counter(re.findall(r'\bCOW_ADDR_LIFT_([0-9a-fA-F]{1,8})\b', adapter))
+    if _n_left:
+        adapter = re.sub(r'\bCOW_ADDR_LIFT_([0-9a-fA-F]{1,8})\b',
+                         lambda m: '0x%su' % m.group(1).lower(), adapter)
+        hazards.append('inlined %d generated address name(s) in the shim adapter (the value is the '
+                       'suffix, by the table convention)' % sum(_n_left.values()))
+    adapter = re.sub(r'^\s*COW_AT\s*\([^;\n]*\)\s*;?\s*$', '', adapter, flags=re.M)
+    # the Ghidra lifts talk in their own integer typedefs; a native unit speaks stdint
+    for _guest, _std in GUEST_typedefS:
+        out = re.sub(r'\b%s\b' % _guest, _std, out)
+    if re.search(r'\bCow[A-Z]\w*\b', out):
+        problems.append('guest typedef left: %s' % sorted(set(re.findall(r'\bCow[A-Z]\w*\b', out)))[:3])
+
+    # A field we typed as a pointer, used here as a VALUE (arithmetic, comparison, argument).
+    # The type claim comes from other units that dereference it; this unit needs an explicit
+    # crossing, so cast through uintptr_t and record it - that is what types/HAZARDS.csv is for.
+    for text, ct in sorted(member_types.items()):
+        if not ct.endswith('*'):
+            continue
+        pat = re.compile(r'(?<![\w>.])' + re.escape(text) + r'(?!\s*(?:=|\[-|\+\s*0x|-\s*0x))')
+        new, n = pat.subn('(uint32_t)(uintptr_t)%s' % text, out)
+        if n:
+            out = new
+            hazards.append('pointer field %s used as a value (%d site(s))' % (text, n))
+
+    # a local that holds a pointer must not stay uint32_t on a 64-bit build: make it uintptr_t
+    # (still a truncation we logged as a hazard, but one the compiler can check)
+    def fix_decl(m):
+        name, init = m.group(1), m.group(2).strip()
+        mt = member_types.get(init)
+        if mt and mt.endswith('*'):
+            return 'uintptr_t %s = (uintptr_t)%s;' % (name, init)
+        return m.group(0)
+
+    out = re.sub(r'\buint32_t\s+(\w+)\s*=\s*([^;]+);', fix_decl, out)
+
+    # Zero-argument calls to a callee we have ALREADY made native become real calls. Narrow on
+    # purpose (docs/CALL_REWRITING.md): only helpers whose whole argument list is empty and whose
+    # callee signature needs nothing we cannot supply. Anything else is refused with the callee
+    # named, so the queue shrinks as the tree gets native.
+    def call0_sub(m):
+        helper, tgt = m.group(1), int(m.group(2), 16)
+        ent = registry.get('%08x' % tgt)
+        if not ent:
+            problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
+            return m.group(0)
+        pure = (ent.get('n_plain', 1) == 0 and ent.get('n_stack', 1) == 0
+                and ent.get('n_in', 1) == 0 and ent.get('n_outs', 1) == 0)
+        if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
+            if not pure or not ent.get('self'):
+                problems.append('callee 0x%x signature not callable as thiscall' % tgt)
+                return m.group(0)
+            if 'in_ecx' not in in_regs:
+                problems.append('thiscall to 0x%x with no ecx at the call site' % tgt)
+                return m.group(0)
+            callee_headers.add(ent['header'])
+            hazards.append('real thiscall to 0x%x' % tgt)
+            return '%s(in_ecx)' % ent['name']
+        if not pure or ent.get('self'):
+            problems.append('callee 0x%x signature not callable as %s' % (tgt, helper))
+            return m.group(0)
+        callee_headers.add(ent['header'])
+        hazards.append('real call to 0x%x' % tgt)
+        return '%s()' % ent['name']
+
+    # --- real calls for the positional helpers (module docstring of find_call_sites explains the
+    # safety rules). The callee's declared inputs must match the values the call site actually has.
+    def callN_sub(helper, tgt, tail):
+        ent = registry.get('%08x' % tgt)
+        if not ent:
+            problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
+            return None
+        if int(ent.get('n_in', 0)) or int(ent.get('n_outs', 0)):
+            problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+            return None
+        vals = [v.strip() for v in tail]
+        if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
+            if not vals:
+                problems.append('thiscall to 0x%x with no object value' % tgt)
+                return None
+            self_expr, count_txt, explicit = vals[0], vals[1] if len(vals) > 1 else '0u', vals[2:]
+            supplied = [self_expr] + explicit
+        else:
+            if not vals:
+                problems.append('%s to 0x%x with no argument count' % (helper, tgt))
+                return None
+            count_txt, explicit = vals[0], vals[1:]
+            supplied = explicit
+        n_cnt = const_int(re.sub(r'u$', '', count_txt.strip()))
+        if n_cnt is not None and n_cnt != len(explicit):
+            problems.append('callee 0x%x call site declares %d stack argument(s) but %d are '
+                            'written' % (tgt, n_cnt, len(explicit)))
+            return None
+        declared = (1 if ent.get('self') else 0) + int(ent.get('n_plain', 0)) \
+            + int(ent.get('n_stack', 0))
+        if declared != len(supplied):
+            problems.append('callee 0x%x declares %d input(s), the call site supplies %d (%s)'
+                            % (tgt, declared, len(supplied), helper))
+            return None
+        callee_headers.add(ent['header'])
+        hazards.append('real %s to 0x%x (%s) with %d argument(s)'
+                       % (helper, tgt, ent['name'], len(supplied)))
+        return '%s(%s)' % (ent['name'], ', '.join(supplied))
+
+    for _round in range(4):
+        sites = sorted(list(find_call_sites(out)), key=lambda a: a[3], reverse=True)
+        if not sites:
+            break
+        changed = False
+        for helper, tgt, tail, s, e in sites:
+            repl = callN_sub(helper, tgt, tail)
+            if repl is None or repl == out[s:e]:
+                continue
+            out = out[:s] + repl + out[e:]
+            changed = True
+        if not changed:
+            break
+    # --- real calls for generated bridges (see find_bridge_sites for the rules)
+    def bridge_sub(tgt, values, is_tail, s, e):
+        ent = registry.get('%08x' % tgt)
+        if not ent:
+            problems.append('bridge target 0x%x not native yet' % tgt)
+            return None
+        if int(ent.get('n_in', 0)) or int(ent.get('n_outs', 0)):
+            problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+            return None
+        declared = (1 if ent.get('self') else 0) + int(ent.get('n_plain', 0)) \
+            + int(ent.get('n_stack', 0))
+        if declared != len(values):
+            problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
+                            % (tgt, declared, len(values)))
+            return None
+        callee_headers.add(ent['header'])
+        hazards.append('real call to the bridge target 0x%x (%s), %d argument(s)%s'
+                       % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
+        return '%s(%s)' % (ent['name'], ', '.join(values))
+
+    def bridge_stmt(repl, is_tail):
+        # A tail bridge is the unit's last word: the callee's own ret returned for this entry.
+        if not is_tail:
+            return repl + ';'
+        if ret_kind == 'void':
+            return '%s;\n    return;' % repl
+        return 'return %s;' % repl
+
+    for _round in range(4):
+        sites = sorted(list(find_bridge_sites(out)), key=lambda a: a[3], reverse=True)
+        if not sites:
+            break
+        changed = False
+        for tgt, values, is_tail, s, e in sites:
+            repl = bridge_sub(tgt, values, is_tail, s, e)
+            if repl is None:
+                continue
+            tail = out[e:].lstrip()[:1]
+            semi = (tail == ';')
+            new_text = bridge_stmt(repl, is_tail)
+            if semi and not is_tail:
+                new_text = repl            # the original ';' is still outside the span
+            out = out[:s] + new_text + (out[e + 1:] if (semi and not is_tail) else out[e:])
+            changed = True
+        if not changed:
+            break
+    out = CALL0.sub(call0_sub, out)
+
+    if problems:
+        uniq = sorted(set(problems))
+        return None, None, None, '; '.join(uniq)[:150]
+    if re.search(r'\brd\d+\(|\bwr\d+\(|COW_IMG|cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
+                 r'|cow_call|cow_bridge|\bg\b', out):
+        # name the surviving shapes: 'guest plumbing' as a single bucket of 1,289 units cannot be
+        # planned against, and the goal says take the class blocking the most of the build
+        left = [t for t, pat in (
+            ('rd/wr field access', r'\brd\d+\(|\bwr\d+\('),
+            ('image global COW_IMG', r'COW_IMG'),
+            ('guest call helper', r'cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
+                                  r'|cow_call_regs|cow_call_va'),
+            ('generated bridge call', r'cow_bridge'),
+            ('bare Guest pointer g', r'\bg\b'),
+            ('machine register g->', r'\bg->'),
+            ('guest frame sp0/sp1', r'\bsp0\b|\bsp1\b'),
+            ('Guest*', r'Guest\s*\*'))
+            if re.search(pat, out)]
+        return None, None, None, 'guest plumbing left after rewrite: %s' % ','.join(left)
+    for h in sorted(set(hazards)) + sorted(set(hazards_frame)):
+        UNIT_HAZARDS.append((entry, cls, h))
+
+    # --- signatures
+    args = []
+    marsh = []
+    if block_entries:
+        # the harness's entry-block address, as a value the caller hands us. The shim is the only
+        # place allowed to name the machine, so it reads cow_entry_at when the harness defines it
+        # and passes 0 otherwise - no case matches 0, and the unit runs its normal entry.
+        args.append('uint32_t pnx_entry')
+        marsh.append('#ifdef COW_BLOCK_ENTRY\n    const uint32_t pnx_entry = cow_entry_at;\n'
+                     '#else\n    const uint32_t pnx_entry = 0u;\n#endif')
+    for pn in param_names:               # Ghidra lifts: their params are already C parameters
+        if pn in ptr_params:
+            # the body proved it is an address; declare the pointer and let the shim do the
+            # guest->host conversion once, at the boundary, instead of in the body
+            args.append('uint32_t *%s' % pn)
+        else:
+            args.append('uint32_t %s' % pn)
+    if self_var and untyped_self:
+        args.append('unsigned char *%s' % self_var)
+        marsh.append('    unsigned char *%s = XI_PTR(unsigned char *, g->%s);'
+                     % (self_var, self_reg))
+    elif self_var:
+        args.append('struct %s *%s' % (cls_name, self_var))
+        marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
+                     % (cls_name, self_var, cls_name, self_reg))
+    for v, off in stack_args_vars:
+        args.append('uint32_t %s' % v)
+        marsh.append('    const uint32_t %s = rd32(g->esp + 0x%xu);' % (v, off))
+    for v, reg in sorted(in_regs.items()):
+        args.append('uint32_t %s' % v)
+        marsh.append('    const uint32_t %s = g->%s;' % (v, reg))
+    # caller words the body read straight off the frame (goal step 2 keeps them as INPUTS): the
+    # shim loads them from the real frame at entry, so the native body never mentions a stack
+    for off in sorted(frame_args):
+        name, ctype, _wrote_it = frame_args[off]
+        args.append('%s %s' % (ctype, name))
+        load = 'rd32(g->esp + 0x%xu)' % off
+        marsh.append('    const %s %s = %s;'
+                     % (ctype, name,
+                        ('xi_as_f32(%s)' % load) if ctype == 'float' else
+                        ('(%s)(%s)' % (ctype, load))))
+    outs = sorted(out_regs)
+    for r in outs:
+        args.append('uint32_t *out_%s' % r)
+        marsh.append('    uint32_t out_%s_v = g->%s;' % (r, r))
+
+    nm = names.get(entry, ('', ''))[0]
+    tail_name = re.sub(r'[^0-9a-zA-Z_]', '', nm)
+    if not cls_name:
+        # no class to prefix with: keep the vendor name when it is a usable identifier so the
+        # generated file still says what the function was called; otherwise coin one from the entry
+        if not tail_name or tail_name[0].isdigit():
+            tail_name = 'fn_%s' % entry
+        # A vendor name may start with '_' (the vendor is allowed to, the C implementation is not)
+        # and then our file-scope symbol can collide with the CRT's own: `_errcode` is a real
+        # libucrt symbol and made the whole x64 DLL fail to link. Namespace anything the
+        # implementation reserves, and add the entry so two free functions that share a name
+        # cannot collide with each other either.
+        if tail_name.startswith('_') or tail_name in C_KEYWORDS:
+            tail_name = 'free_%s_%s' % (tail_name.lstrip('_'), entry)
+        fname = tail_name
+    else:
+        if not tail_name or norm(tail_name.split('_')[0]) != cls_key:
+            tail_name = 'fn_%s' % entry          # the name does not agree with the oracle class
+        fname = '%s_%s' % (cls_name, tail_name)
+    if not fname or fname[0].isdigit():
+        fname = 'fn_' + fname
+    # --- a pointer that lands in an integer context is the pointer-width hazard itself: cast at
+    # the point of the mix and record it, rather than letting the compiler be the one to notice.
+    ptr_names = set(ptr_locals) | set(ptr_params)
+    if untyped_self:
+        ptr_names.add(untyped_self)
+
+    def _fix_assign(lhs, rhs):
+        if lhs in ptr_names:
+            if _is_ptr_expr(rhs) or rhs.strip() == '0u' or rhs.strip() == 'NULL':
+                return None
+            # the reverse direction: a guest address (an int) becoming a pointer. Based ONCE, here.
+            hazards.append('%s is assigned an address; the boundary macro at that point' % lhs)
+            return '    %s = %s;' % (lhs, _xiptr('unsigned char *', rhs))
+        if not _is_ptr_expr(rhs):
+            return None
+        hazards.append('%s holds an address in an integer context; cast through uintptr_t'
+                       % rhs.strip()[:44])
+        return '    %s = (uint32_t)(uintptr_t)(%s);' % (lhs, rhs.strip())
+
+    def _int_casts(text):
+        def sub_decl(m):
+            r = _fix_assign(m.group(1), m.group(2))
+            return r if r else m.group(0)
+        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=\s*([^;]+);\s*$', sub_decl,
+                      text, flags=re.M)
+        text = re.sub(r'^\s*(\w+)\s*=\s*([^;]+);\s*$', sub_decl, text, flags=re.M)
+        if ret_kind != 'void':
+            def sub_ret(m):
+                if _is_ptr_expr(m.group(1)):
+                    hazards.append('returns an address from a function that hands back uint32_t')
+                    return '    return (uint32_t)(uintptr_t)(%s);' % m.group(1).strip()
+                return m.group(0)
+            text = re.sub(r'^\s*return\s+([^;]+);\s*$', sub_ret, text, flags=re.M)
+        return text
+
+    out = _fix_int_casts(out)
+    out = _int_casts(out)   # (uintptr_t) inserted around integer casts
+
+    # --- a pointer used in an arithmetic or comparison position is the machine's int view of the
+    # same thing. Cast it explicitly and record it; the address arguments of our own loaders are
+    # masked first so a byte access does not become an integer one.
+    if ptr_names:
+        _OPS = r'(?:==|!=|<=|>=|<|>|\*|/|%|&|\^|\|)'
+
+        def _mask_loaders(text):
+            masks = []
+            i = 0
+            while True:
+                j = text.find('xi_', i)
+                if j < 0:
+                    break
+                k = text.find('(', j)
+                if k < 0:
+                    break
+                d, e = 0, k
+                while e < len(text):
+                    if text[e] == '(':
+                        d += 1
+                    elif text[e] == ')':
+                        d -= 1
+                        if d == 0:
+                            break
+                    e += 1
+                if text[j:k].strip() in ('xi_ld8', 'xi_ld16', 'xi_ld32', 'xi_ld64', 'xi_ldf32',
+                                         'xi_ldf64', 'xi_st8', 'xi_st16', 'xi_st32', 'xi_st64',
+                                         'xi_stf32', 'xi_stf64'):
+                    masks.append(text[j:e + 1])
+                    text = text[:j] + '\x01%d\x01' % (len(masks) - 1) + text[e + 1:]
+                    i = j + 1
+                else:
+                    i = k + 1
+            return text, masks
+
+        def _ptr_as_number(text):
+            text, masks = _mask_loaders(text)
+            names = '|'.join(re.escape(n) for n in sorted(ptr_names, key=len, reverse=True))
+            text = re.sub(r'\b(%s)\b(\s*%s)' % (names, _OPS),
+                          lambda m: '(uint32_t)(uintptr_t)(%s)%s' % (m.group(1), m.group(2)), text)
+            text = re.sub(r'(%s\s*)\b(%s)\b' % (_OPS, names),
+                          lambda m: '%s(uint32_t)(uintptr_t)(%s)' % (m.group(1), m.group(2)), text)
+
+            # int on the left, pointer on the right, with + or -. `pointer + int` and
+            # `pointer - pointer` stay legal, so the direction is decided by the token to the LEFT
+            # of the operator: if it is one of our pointers, leave the expression alone.
+            def _sub_left(m):
+                left, op, name = m.group(1), m.group(2), m.group(3)
+                if name not in ptr_names:
+                    return m.group(0)
+                l = (left or '').strip()
+                # Only rewrite when the thing on the left is a plain identifier we can name. The
+                # first version substituted '0u' for an empty capture and ATE the text that was
+                # really there (`xi_ld32(self + (54)) - self - 0x30u` lost its left operand), and
+                # the loader masks make the preceding character a placeholder digit, not a ')'.
+                if not re.fullmatch(r'[A-Za-z_]\w*', l or ''):
+                    return m.group(0)
+                if l in ptr_names:
+                    return m.group(0)
+                return '%s %s (uint32_t)(uintptr_t)(%s)' % (l, op, name)
+
+            text = re.sub(r'(?:(\b[\w.]+)\s*)?([+\-])\s*\b(%s)\b' % names, _sub_left, text)
+            hazards.append('cast a pointer subtracted FROM an integer through uintptr_t '
+                           '(MSVC C2113; the machine subtracted a register holding an address)')
+            for idx, body in enumerate(masks):
+                text = text.replace('\x01%d\x01' % idx, body)
+            return text
+
+        before = out
+        out = _ptr_as_number(out)
+        if out != before:
+            hazards.append('casts %s, which the body both dereferences and uses as a number, to '
+                           'uint32_t at the number uses' % sorted(ptr_names)[:4])
+
+    native_body = out.strip()
+    # the frame the unit kept below its entry esp is now a host stack buffer; pnx_sp0 is the entry
+    # esp inside it, and every emitted access is pointer arithmetic from there. Slack at both ends
+    # because a pointer local may be moved about by the body before it is used as a base.
+    if frame_used[0]:
+        _lo = min([frame_span[0]] + list(frame_ptr.values()) + [0]) - 32
+        _hi = max([frame_span[1], 8] + [frame_ptr[v] + 8 for v in frame_ptr]) + 32
+        native_body = ('    unsigned char pnx_frame[%d];\n'
+                       '    memset(pnx_frame, 0, sizeof pnx_frame);\n'
+                       '    unsigned char *const pnx_sp0 = pnx_frame + %d;\n'
+                       % (_hi - _lo, -_lo)) + native_body
+    rtype = 'void' if ret_kind == 'void' else 'uint32_t'
+    if rtype == 'void':
+        native_body = re.sub(r'\breturn\s+[^;]+;', 'return;', native_body)
+    decl = '%s %s(%s);' % (rtype, fname, ', '.join(args))
+    stem = '%s_%s' % (fname, entry)      # ONE name, used by the header file, the include lines,
+                                         # and the shim - three sites that must agree
+    header = ('/* generated by tools/nativeize.py from vendor unit cow_%s.c - do not hand edit */\n'
+              '#pragma once\n#include "xi_native.h"\n#include "classes.h"\n%s\n' % (entry, decl))
+    # A rise body may fall off the end without a return because the machine left the answer in
+    # eax and rise keeps registers in locals. Appending `return 0u;` there INVENTS a value - that
+    # is the 'why=eax with full block coverage' failure class. Return the eax local instead when
+    # the body has one, and only fall back to 0 when it genuinely does not.
+    if rtype != 'void':
+        has_eax = re.search(r'\b(?:uint32_t|int)\s+eax\b', native_body) or re.search(
+            r'\beax\s*=', native_body)
+        fallback = '    return eax;\n' if has_eax else '    return 0u;\n'
+    else:
+        fallback = ''
+    _inc = ''.join('#include "%s"\n' % h for h in sorted(callee_headers))
+    if callee_headers:
+        hazards.append('calls %d native unit(s) for real and includes their headers'
+                       % len(callee_headers))
+    native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
+              '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
+              '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'
+              % (entry, stem, _inc, rtype, fname, ', '.join(args), native_body, fallback))
+    tail = ''
+    for r in outs:
+        tail += '    g->%s = out_%s_v;\n' % (r, r)
+    _argv = ', '.join((['pnx_entry'] if block_entries else [])
+                      + [('XI_PTR(uint32_t *, %s)' % p) if p in ptr_params else p
+                       for p in param_names if p != 'pnx_entry']
+                      + ([self_var] if self_var else [])
+                      + [v for v, _o in stack_args_vars]
+                      + [n for _off, (n, _c, _w) in sorted(frame_args.items())]
+                      + [v for v, _r in sorted(in_regs.items())]
+                      + ['&out_%s_v' % r for r in outs])
+    shim_sig = ', '.join(['Guest* g'] + param_decls)
+    if param_names:
+        # Ghidra lift: the parameters arrive as real arguments; forward them unchanged
+        marsh = ['    /* params arrive from the adapter: %s */' % ', '.join(param_names)] + marsh
+    # The shim's return type is decided by what THEIR ADAPTER does with the call, not by the
+    # contract comment: an adapter that writes `const uint32_t r = <fn>(g);` needs a value even
+    # where the contract says ret=void, and one that calls it as a statement must not be handed one.
+    adapter_wants_value = bool(re.search(r'=\s*%s\s*\(' % re.escape(orig_fn), adapter))
+    if rtype == 'void':
+        if adapter_wants_value:
+            call = '    uint32_t r = (%s(%s), 0u);\n' % (fname, _argv)
+            shim_ret, shim_tail = 'uint32_t', '    return r;\n'
+        else:
+            call = '    %s(%s);\n' % (fname, _argv)
+            shim_ret, shim_tail = 'void', ''
+    else:
+        call = '    uint32_t r = %s(%s);\n' % (fname, _argv)
+        shim_ret, shim_tail = 'uint32_t', '    return r;\n'
+    # include the .c, not just the .h: the prover's build compiles ONE TU per entry
+    # (cow_<e>.c), so a sibling .c would never be linked (LNK2019 on our own function).
+    shim = ('/* generated shim: Guest marshalling + the vendor adapter, around our native body */\n'
+            '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "%s.c"\n\n'
+            '%s %s(%s)\n{\n%s\n%s%s}\n\n%s\n'
+            % (stem, shim_ret, orig_fn, shim_sig, '\n'.join(marsh), call, tail + shim_tail,
+               adapter))
+    sig = {'name': fname, 'header': '%s.h' % stem, 'self': bool(self_var),
+           'untyped_self': bool(untyped_self), 'typed_class': bool(cls_name),
+           'block_entries': bool(block_entries),
+           'n_plain': len(param_names), 'n_stack': len(stack_args_vars) + len(frame_args),
+           'n_in': len(in_regs), 'n_outs': len(outs), 'ret': ret_kind}
+    return native, header, shim, '', sig
+
+
+def find_bridge_sites(text):
+    """Every generated bridge call -> (target, [values], is_tail, span).
+
+    The name carries the address (`cow_bridge_10311bf0`, `cow_bridge_tail_100279a0`); the arguments
+    are the register values the machine held, and for the long form also the return address, the
+    push count, the push array and the cleanup. Scanned with balanced parentheses so a nested call
+    or an array literal inside an argument does not end the scan early.
+    """
+    for m in re.finditer(r'\bcow_bridge_(tail_)?([0-9a-f]{8})\s*\(', text):
+        is_tail, tgt = bool(m.group(1)), int(m.group(2), 16)
+        i = m.end() - 1
+        depth = 0
+        j = i
+        while j < len(text):
+            if text[j] == '(':
+                depth += 1
+            elif text[j] == ')':
+                depth -= 1
+                if depth == 0:
+                    break
+            j += 1
+        if j >= len(text):
+            continue
+        args = split_args(text[i + 1:j])
+        if not args or args[0].strip() != 'g':
+            continue
+        if is_tail:
+            if len(args) != 4:
+                continue
+            yield tgt, [a.strip() for a in args[1:]], True, m.start(), j + 1
+        else:
+            # (g, retaddr, npush, args[], ecx, edx, eax, cleanup)
+            if len(args) != 8:
+                continue
+            npush, arr, cleanup = args[2].strip(), args[3].strip(), args[7].strip()
+            if npush not in ('0u', '0') or cleanup not in ('0u', '0'):
+                continue                       # a pushed frame we have not built: refuse
+            if not re.fullmatch(r'\(const CowU32\[\]\)\{\s*0u\s*\}|\{\s*\}', arr):
+                continue
+            yield tgt, [a.strip() for a in args[4:7]], False, m.start(), j + 1
+
+
+def find_call_sites(text):
+    """Every positional guest-call helper with a CONSTANT target -> (helper, target, args, span).
+
+    cow_thiscall(g, COW_IMG(0xT), self, N, a1, a2) and cow_cdecl/cow_stdcall(g, COW_IMG(0xT), N, a1..)
+    per vendor layout/cow_call.h. The argument list is scanned with BALANCED parentheses: a flat
+    [^,()]* regex silently drops every call whose argument contains a cast or a nested call, and
+    docs/CALL_REWRITING.md already records one probe that reported 0 constant targets because its
+    regex missed a trailing 'u'.
+    """
+    for helper in ('cow_thiscall_cdecl', 'cow_thiscall', 'cow_cdecl', 'cow_stdcall'):
+        for m in re.finditer(r'\b%s\s*\(' % helper, text):
+            i = m.end() - 1
+            depth = 0
+            j = i
+            while j < len(text):
+                if text[j] == '(':
+                    depth += 1
+                elif text[j] == ')':
+                    depth -= 1
+                    if depth == 0:
+                        break
+                j += 1
+            if j >= len(text):
+                continue
+            args = split_args(text[i + 1:j])
+            if not args or args[0].strip() != 'g':
+                continue
+            mt = re.fullmatch(r'COW_IMG\(\s*0x([0-9a-fA-F]+)u?\s*\)', args[1].strip())
+            if not mt:
+                continue                       # an indirect target is the next pass
+            # args[2:] is (self,) + count + explicit values; drop the argument COUNT, which is the
+            # helper's own bookkeeping and not a value
+            rest = args[2:]
+            yield helper, int(mt.group(1), 16), rest, m.start(), j + 1
+
+
+CALL0 = re.compile(r'\b(cow_stdcall|cow_cdecl|cow_thiscall|cow_thiscall_cdecl)\(\s*g\s*,\s*'
+                   r'COW_IMG\(\s*0x([0-9a-fA-F]+)u?\s*\)\s*,\s*0u?\s*\)')
+REGISTRY = os.path.join(ROOT, 'notes', 'native_registry.json')
+
+
+def load_registry():
+    if os.path.exists(REGISTRY):
+        try:
+            return json.load(open(REGISTRY, encoding='utf-8'))
+        except (OSError, ValueError):
+            return {}
+    return {}
+
+
+def save_registry(reg):
+    os.makedirs(os.path.dirname(REGISTRY), exist_ok=True)
+    json.dump(reg, open(REGISTRY, 'w'), indent=1, sort_keys=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--class', dest='cls', help='only this class')
+    ap.add_argument('--entries', help='comma list of hex entries')
+    ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--all', action='store_true',
+                    help='ignore build/eligible_v1.json and try every unit (transpile refuses what it cannot do)')
+    args = ap.parse_args()
+
+    layout = load_layout()
+    names = {}
+    with open(os.path.join(VENDOR, 'names', 'name_table', 'names_lookup.csv'),
+              encoding='utf-8', newline='') as fh:
+        for row in csv.DictReader(fh):
+            try:
+                names[row['address'].replace('0x', '')] = (row['name'], row['confidence'])
+            except KeyError:
+                pass
+    oracle = {}
+    for line in open(os.path.join(VENDOR, 'names', 'original_names', 'oracle.jsonl'),
+                     encoding='utf-8'):
+        line = line.strip()
+        if line:
+            o = json.loads(line)
+            if o.get('class') and o.get('address'):
+                oracle[o['address'].replace('0x', '')] = o['class']
+
+    wanted = None
+    if args.entries:
+        wanted = set(e.strip().lower() for e in args.entries.split(','))
+    elig = os.path.join(ROOT, 'build', 'eligible_v1.json')
+    if os.path.exists(elig) and wanted is None and not args.all:
+        wanted = set(json.load(open(elig, encoding='utf-8'))['entries'])
+
+    os.makedirs(JUDGE_SRC, exist_ok=True)
+    registry = load_registry()          # so a call can target a unit we made native on an earlier pass
+    done, refusals = 0, []
+    for fn in sorted(os.listdir(LIFTED)):
+        m = re.fullmatch(r'cow_([0-9a-f]{8})\.c', fn)
+        if not m:
+            continue
+        e = m.group(1)
+        if wanted is not None and e not in wanted:
+            continue
+        cls = oracle.get(e)
+        txt = open(os.path.join(LIFTED, fn), encoding='utf-8', errors='replace').read()
+        probe = txt.split('/* COW_ADAPTER BEGIN')[0]
+        # A unit with no class may still be nativeizable: a PURE function touches no object, so
+        # there is nothing to type and nothing to get wrong. Without this, plain arithmetic callees
+        # never become native and every caller of them stays refused forever.
+        pure = not re.search(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(',
+                             probe) and 'COW_IMG' not in probe
+        # A class-less unit is worth trying when it is a pure computation OR it binds a `this`.
+        # In the second case the object is still a pointer - only the field names are unknown - and
+        # transpile turns it into `unsigned char *self` with typed byte accesses. 520 units were
+        # waiting on callees nobody had ever tried, which was this filter, not the code.
+        has_this = bool(re.search(r'^\s*const\s+uint32_t\s+self\s*=\s*g->(?:ecx|eax|edx|ebx)\s*;\s*$',
+                                  probe, flags=re.M))
+        # (The filter that used to sit here skipped class-less units that touch memory, which left
+        # 594 units waiting on callees nobody had ever shown to the generator. transpile is
+        # fail-closed, so that filter was only ever hiding work - and the board keeps typed and
+        # untyped separate, so widening the net cannot inflate the typed number.)
+        if not cls:
+            cls = ''
+        if args.cls and cls != args.cls:
+            continue
+        r = transpile(e, txt, layout, names, cls, registry)
+        native, header, shim, why = r[0], r[1], r[2], r[3]
+        sig = r[4] if len(r) > 4 else None
+        if why:
+            refusals.append([e, cls, why])
+            continue
+        outdir = os.path.join(NATIVE, cls if cls else 'free')
+        os.makedirs(outdir, exist_ok=True)
+        fname = re.search(r'(?:uint32_t|void)\s+(\w+)\(', native).group(1)
+        stem = '%s_%s' % (fname, e)           # must match the #include emitted above
+        open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header)
+        open(os.path.join(outdir, '%s.c' % stem), 'w', encoding='utf-8').write(native)
+        open(os.path.join(JUDGE_SRC, 'cow_%s.c' % e), 'w', encoding='utf-8').write(shim)
+        if sig:
+            registry[e] = sig
+        done += 1
+        if args.limit and done >= args.limit:
+            break
+
+    save_registry(registry)
+    with open(HAZARDS, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['entry', 'class', 'hazard', 'why_it_matters'])
+        for e, c, h in UNIT_HAZARDS:
+            w.writerow([e, c, h, 'pointer width: 32-bit guest code moved addresses in ints'])
+    with open(REFUSALS, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['entry', 'class', 'why'])
+        w.writerows(refusals)
+    by = collections.Counter(r[2].split(' ')[0] + ' ' + r[2].split(' ')[1] for r in refusals)
+    print('native units written : %d  -> src/native/' % done)
+    print('refused              : %d  -> build/native_refusals.csv' % len(refusals))
+    for k, c in by.most_common(8):
+        print('   %6d  %s' % (c, k))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CheckUse_i_shared_step_inner_step_inner_step_10102030.h"
 
-uint32_t CheckUse_i_shared_step_inner_step_inner_step(uint32_t a, uint32_t b)
+uint32_t CheckUse_i_shared_step_inner_step_inner_step(uint32_t a, uint32_t b, uint32_t eax, uint32_t ecx, uint32_t edx)
 {
 /* imul eax, dword ptr [esp + 8] keeps only the low 32 bits. */
     const uint32_t product = (uint32_t)((uint64_t)a * (uint64_t)b);

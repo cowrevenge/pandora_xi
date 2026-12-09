@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t IsEqualGUID(uint32_t lhs, uint32_t rhs, uint32_t *out_ecx);
+uint32_t IsEqualGUID(uint32_t lhs, uint32_t rhs, uint32_t eax, uint32_t *out_ecx);

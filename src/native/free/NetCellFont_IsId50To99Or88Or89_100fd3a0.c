@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_IsId50To99Or88Or89_100fd3a0.h"
 
-void NetCellFont_IsId50To99Or88Or89(uint32_t param_1, uint32_t *out_eax)
+void NetCellFont_IsId50To99Or88Or89(uint32_t param_1, uint32_t eax, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPreferenceSaveSend_inner_step_a_10103dd0.h"
 
-uint32_t gcPreferenceSaveSend_inner_step_a(uint32_t unused_arg0, uint32_t value)
+uint32_t gcPreferenceSaveSend_inner_step_a(uint32_t unused_arg0, uint32_t value, uint32_t eax)
 {
 (void)unused_arg0;
 

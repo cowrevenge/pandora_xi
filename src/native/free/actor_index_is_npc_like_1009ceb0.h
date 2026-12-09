@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void actor_index_is_npc_like(uint32_t param_1, uint32_t *out_eax);
+void actor_index_is_npc_like(uint32_t param_1, uint32_t eax, uint32_t *out_eax);

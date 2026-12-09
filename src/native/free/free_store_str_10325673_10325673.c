@@ -4,6 +4,7 @@
 
 void free_store_str_10325673(uint32_t src, uint32_t dstpp, uint32_t *countp)
 {
+    uint32_t cnt = 0u;
 if ((*(uint32_t *)((char *)(countp) + 0u)) == 0u)
     {
         return;

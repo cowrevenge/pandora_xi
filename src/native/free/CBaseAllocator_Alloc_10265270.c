@@ -12,6 +12,6 @@ void CBaseAllocator_Alloc(uint32_t *param_1, uint32_t *out_eax)
          (((int32_t)((*(uint32_t *)((char *)(param_1) + 68u))) < (int32_t)(1)))) {
         *out_eax = (uint32_t)(0x80040212); return;
       }
-      *out_eax = (uint32_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 76u)) == 0)); return;
+      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 76u)) == 0))); return;
 /* COW_LIFTED END */
 }

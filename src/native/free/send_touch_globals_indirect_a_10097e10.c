@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_touch_globals_indirect_a_10097e10.h"
 
-uint32_t send_touch_globals_indirect_a(uint32_t param)
+uint32_t send_touch_globals_indirect_a(uint32_t param, uint32_t eax)
 {
 XI_GLOBAL(uint32_t, 0x104804BCu) = (uint32_t)(param);
 ;

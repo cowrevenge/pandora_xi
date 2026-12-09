@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t NetCellFont_GetBlock2CFD8(uint32_t param, uint32_t global, uint32_t *out_eax, uint32_t *out_ecx);
+uint32_t NetCellFont_GetBlock2CFD8(uint32_t param, uint32_t global, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx);

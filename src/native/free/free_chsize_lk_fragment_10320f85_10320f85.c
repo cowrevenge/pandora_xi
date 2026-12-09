@@ -4,6 +4,7 @@
 
 uint32_t free_chsize_lk_fragment_10320f85(uint32_t *ebp, uint32_t *out_ecx)
 {
+    uint32_t p = 0u;
 p = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 4294967276u))));
     uint32_t q = xi_ld32(XI_PTR(unsigned char *, p) + (0));
     uint32_t v = xi_ld32(XI_PTR(unsigned char *, q) + (0));

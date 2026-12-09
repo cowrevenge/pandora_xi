@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_GetBlock2CFD8_100e47a0.h"
 
-uint32_t NetCellFont_GetBlock2CFD8(uint32_t param, uint32_t global, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t NetCellFont_GetBlock2CFD8(uint32_t param, uint32_t global, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx)
 {
 if (global == 0u)
     {

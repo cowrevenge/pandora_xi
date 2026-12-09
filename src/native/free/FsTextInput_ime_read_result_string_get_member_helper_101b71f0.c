@@ -8,6 +8,6 @@ void FsTextInput_ime_read_result_string_get_member_helper(uint32_t *param_1, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((*(uint32_t *)((char *)(param_1) + 35952u))); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 35952u)))); return;
 /* COW_LIFTED END */
 }

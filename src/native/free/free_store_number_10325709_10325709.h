@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_store_number_10325709(uint32_t *arg0_addr, uint32_t *pptr, uint32_t *pcount);
+void free_store_number_10325709(uint32_t *arg0_addr, uint32_t *pptr, uint32_t *pcount, uint32_t ebp, uint32_t ebx, uint32_t edi, uint32_t esi);

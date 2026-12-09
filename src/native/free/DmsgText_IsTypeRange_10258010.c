@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_IsTypeRange_10258010.h"
 
-uint32_t DmsgText_IsTypeRange(uint32_t *ptr, uint32_t edx, uint32_t *out_edx)
+uint32_t DmsgText_IsTypeRange(uint32_t *ptr, uint32_t eax, uint32_t edx, uint32_t *out_edx)
 {
+    uint32_t b = 0u;
 b = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint8_t *)((char *)(ptr) + 0u)) & 0xFFu));
     /* The original never writes edx. */
     *out_edx = edx;

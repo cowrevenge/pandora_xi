@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "party_clear_block_small_10203c60.h"
 
-uint32_t party_clear_block_small(uint32_t param1, uint32_t param2, uint32_t *out_ecx)
+uint32_t party_clear_block_small(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx)
 {
 if (param1 != 0u)
     {

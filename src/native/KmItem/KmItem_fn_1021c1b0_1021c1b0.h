@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KmItem_fn_1021c1b0(uint32_t param_1, uint32_t *out_eax);
+void KmItem_fn_1021c1b0(uint32_t param_1, uint32_t eax, uint32_t *out_eax);

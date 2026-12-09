@@ -8,6 +8,6 @@ void friend_bit_math_small_a(uint32_t *param_1, uint32_t *param_2, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (uint32_t)((uint32_t)(*(uint8_t *)((char *)(param_1) + 210u)) - (uint32_t)(*(uint8_t *)((char *)(param_2) + 210u))); return;
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((uint32_t)(*(uint8_t *)((char *)(param_1) + 210u)) - (uint32_t)(*(uint8_t *)((char *)(param_2) + 210u)))); return;
 /* COW_LIFTED END */
 }

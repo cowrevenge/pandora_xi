@@ -4,6 +4,7 @@
 
 uint32_t SqMatrixConnect_logic_small(uint32_t *src, uint32_t dst, uint32_t *out_edx)
 {
+    uint32_t edx = 0u;
 if (dst != 0u)
     {
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u))));

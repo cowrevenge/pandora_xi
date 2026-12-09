@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t *out_ecx);
+uint32_t item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t in_ecx, uint32_t *out_ecx);

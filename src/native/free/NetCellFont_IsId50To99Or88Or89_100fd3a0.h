@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void NetCellFont_IsId50To99Or88Or89(uint32_t param_1, uint32_t *out_eax);
+void NetCellFont_IsId50To99Or88Or89(uint32_t param_1, uint32_t eax, uint32_t *out_eax);

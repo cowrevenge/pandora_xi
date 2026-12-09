@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXSprite_AddRef_102e7998.h"
 
-uint32_t CD3DXSprite_AddRef(uint32_t param)
+uint32_t CD3DXSprite_AddRef(uint32_t param, uint32_t eax)
 {
 const uint32_t addr = param + 4u;
 

@@ -4,6 +4,7 @@
 
 uint32_t CIwPatchSub4_do_Draw_inner_step(uint32_t *param)
 {
+    uint32_t b = 0u;
 if ((*(uint8_t *)((char *)(param) + 0u)) != 0x85u)
     {
         return 0u;
