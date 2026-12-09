@@ -18335,6 +18335,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100fe150": {
+  "header": "item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step_100fe150.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100fe300": {
   "header": "module_bit_math_small_b_100fe300.h",
   "n_in": 0,
@@ -21239,6 +21251,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1011d290": {
+  "header": "NetCellFont_IsNotControlChar_1011d290.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "NetCellFont_IsNotControlChar",
+  "ret": "u8",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1011d8b0": {
   "header": "IsAsciiChar_1011d8b0.h",
   "n_in": 0,
@@ -23839,18 +23863,6 @@
   "n_stack": 0,
   "name": "SynthFavoriteToggleMenuSubD_return_true",
   "ret": "void",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "10143440": {
-  "header": "SynthFavoriteToggleMenuSubD_get_control_kind_10143440.h",
-  "n_in": 1,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 0,
-  "name": "SynthFavoriteToggleMenuSubD_get_control_kind",
-  "ret": "u16",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -33995,6 +34007,18 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "102173a0": {
+  "header": "FaqWndClipTextBox_ctor_102173a0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "FaqWndClipTextBox_ctor",
+  "ret": "u16",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10217540": {
   "header": "FaqWndMainW_enableActiveMouseCursor_10217540.h",
   "n_in": 0,
@@ -34102,6 +34126,18 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1021ba40": {
+  "header": "FaqWndTextBox_sjis_pair_equal_1021ba40.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "FaqWndTextBox_sjis_pair_equal",
+  "ret": "u16",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1021bc80": {
   "header": "FaqWndMainW_FaqWndMainW_OnDestroy_1021bc80.h",
@@ -37039,6 +37075,18 @@
   "n_stack": 0,
   "name": "DmsgText_HasNoHead",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025be40": {
+  "header": "YkWndMogOut_OnInitialUpdatePrimitive_1025be40.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YkWndMogOut_OnInitialUpdatePrimitive",
+  "ret": "u32",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -40835,18 +40883,6 @@
   "typed_class": false,
   "untyped_self": false
  },
- "102ac520": {
-  "header": "game_compute_indirect_ah_102ac520.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 1,
-  "name": "game_compute_indirect_ah",
-  "ret": "u32",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
  "102ac530": {
   "header": "SqshTriStrip_bit_math_small_102ac530.h",
   "n_in": 0,
@@ -41443,18 +41479,6 @@
   "n_stack": 0,
   "name": "png_set_mem_fn",
   "ret": "void",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "102c455f": {
-  "header": "png_get_int_32_102c455f.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 1,
-  "name": "png_get_int_32",
-  "ret": "u32",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -42803,18 +42827,6 @@
   "typed_class": false,
   "untyped_self": false
  },
- "1031eefa": {
-  "header": "free_crtLCMapStringA_seh_filter_1031eefa_1031eefa.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 0,
-  "name": "free_crtLCMapStringA_seh_filter_1031eefa",
-  "ret": "u32",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
  "1031efae": {
   "header": "free_crtLCMapStringA_seh_filter_b_1031efae_1031efae.h",
   "n_in": 0,
@@ -42835,18 +42847,6 @@
   "n_stack": 0,
   "name": "strncnt",
   "ret": "void",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "1031f5e7": {
-  "header": "free_get_exp_1031f5e7_1031f5e7.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 1,
-  "name": "free_get_exp_1031f5e7",
-  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -42895,6 +42895,18 @@
   "n_stack": 0,
   "name": "free_crtGetStringTypeA_seh_filter_1032090c",
   "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10320f4e": {
+  "header": "longjmp_unwind_guarded_10320f4e.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 1,
+  "name": "longjmp_unwind_guarded",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -42959,6 +42971,18 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10322bb0": {
+  "header": "strcspn_10322bb0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "strcspn",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10322bf0": {
   "header": "strpbrk_10322bf0.h",
   "n_in": 0,
@@ -43019,18 +43043,6 @@
   "typed_class": false,
   "untyped_self": false
  },
- "10323f5e": {
-  "header": "free_crtGetStringTypeW_seh_filter_b_10323f5e_10323f5e.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 0,
-  "name": "free_crtGetStringTypeW_seh_filter_b_10323f5e",
-  "ret": "u32",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
  "103241e6": {
   "header": "wcsncnt_103241e6.h",
   "n_in": 0,
@@ -43087,54 +43099,6 @@
   "n_stack": 0,
   "name": "free_addl_10325e41",
   "ret": "void",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "1032675e": {
-  "header": "free_crtGetLocaleInfoW_seh_filter_1032675e_1032675e.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 0,
-  "name": "free_crtGetLocaleInfoW_seh_filter_1032675e",
-  "ret": "u32",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "10326877": {
-  "header": "free_crtGetLocaleInfoA_seh_filter_10326877_10326877.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 0,
-  "name": "free_crtGetLocaleInfoA_seh_filter_10326877",
-  "ret": "u32",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "10326a8d": {
-  "header": "free_crtCompareStringA_seh_filter_10326a8d_10326a8d.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 0,
-  "name": "free_crtCompareStringA_seh_filter_10326a8d",
-  "ret": "u32",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "10326afc": {
-  "header": "free_crtCompareStringA_seh_filter_b_10326afc_10326afc.h",
-  "n_in": 0,
-  "n_outs": 0,
-  "n_plain": 0,
-  "n_stack": 0,
-  "name": "free_crtCompareStringA_seh_filter_b_10326afc",
-  "ret": "u32",
   "self": false,
   "typed_class": false,
   "untyped_self": false

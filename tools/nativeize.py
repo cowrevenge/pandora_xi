@@ -356,6 +356,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     #     the machine (cdecl hands the callee its argument slots) but we would only update a copy,
     #     so it is recorded as a hazard and the judge - not this regex - decides;
     #   * [sp0] itself is the return address: refuse.
+    callee_headers = set()                   # native units we call for real: their headers must be in
     frame_args = {}                          # offset -> [param name, ctype, written?]
     # decided here, not at the class lookup below, because the frame pass needs it and runs first:
     # an object with no named class is still a pointer, only its layout is unknown
@@ -752,6 +753,39 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                      '(XI_PTR): the guest kept an address in an int' % name)
             text = text[:m.start()] + '%sunsigned char *%s = %s;' % (m.group(1), name, rhs) \
                 + text[m.end():]
+        # 3c. a frame address used as a VALUE. find_accesses only walks the arguments of an access,
+        #     so `wr32(sp0 - 0x1cu, sp0 - 4u)` had its base replaced and its value left behind, and
+        #     the guard below then refused the unit for the guest frame. The machine kept the stack
+        #     pointer in a 32-bit register, so the guest value is an integer: emit the buffer address
+        #     as one, and record it, because an address the guest held in an int is now an address we
+        #     hold in a pointer and that conversion must be on purpose.
+        def _frame_values(text):
+            out_lines = []
+            for i, ln in enumerate(text.splitlines()):
+                if re.match(r'^\s*(?:const\s+)?unsigned char\s*\*', ln) or 'pnx_sp0' in ln:
+                    out_lines.append(ln)
+                    continue
+                base_esp = _esp_at[min(i, len(_esp_at) - 1)]
+
+                def sub(m):
+                    which, sign, dtxt = m.group(1), m.group(2), m.group(3)
+                    disp = 0 if not dtxt else const_int(dtxt)
+                    if disp is None:
+                        return m.group(0)
+                    off = (0 if which == 'sp0' else base_esp)
+                    off += disp if sign != '-' else -disp
+                    return '(uint32_t)(uintptr_t)(pnx_sp0 + (%d))' % off
+
+                ln2 = re.sub(r'(?<![\w.>])(sp0|g->esp)(?:\s*([-+])\s*(0x[0-9a-fA-F]+|\d+)u?)?',
+                             sub, ln)
+                if ln2 != ln:
+                    frame_used[0] = True
+                    hazards_frame.append('uses the frame address at sp0 as a VALUE (the guest held '
+                                         'the stack pointer in a 32-bit register)')
+                out_lines.append(ln2)
+            return '\n'.join(out_lines)
+
+        text = _frame_values(text)
         # 4. the push bookkeeping is now just buffer writes, and the entry binding is the buffer
         #    base, so both lines go. Replaced by `;` so line numbers stay valid for the rules above.
         text = re.sub(r'^\s*g->esp\s*=\s*[^;]+;\s*$', ';', text, flags=re.M)
@@ -945,6 +979,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # shape right and record that a float crossed a store.
             hazards.append('float store to %s (docs/FLOAT_RULE.md)' % nd)
             return '%s = %s;\n' % (nd, val) if not dest_t else '%s = (%s)(%s);\n' % (nd, dest_t, val)
+        if nd.startswith('PTR:'):
+            # the address came from the last-resort rule; a store through it is a storer call, not
+            # an assignment (assigning to a cast is 'expression is not assignable')
+            return 'xi_%s(%s, %s)\n' % (LDST.get(op, 'st32'), nd[4:], _cast_value(val, cast))
         if dest_t and dest_t.endswith('*'):
             # storing into a pointer field: go through uintptr_t so the compiler is happy and
             # record it - an integer becoming an address is the pointer-width hazard itself
@@ -1070,11 +1108,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             if 'in_ecx' not in in_regs:
                 problems.append('thiscall to 0x%x with no ecx at the call site' % tgt)
                 return m.group(0)
+            callee_headers.add(ent['header'])
             hazards.append('real thiscall to 0x%x' % tgt)
             return '%s(in_ecx)' % ent['name']
         if not pure or ent.get('self'):
             problems.append('callee 0x%x signature not callable as %s' % (tgt, helper))
             return m.group(0)
+        callee_headers.add(ent['header'])
         hazards.append('real call to 0x%x' % tgt)
         return '%s()' % ent['name']
 
@@ -1303,10 +1343,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         fallback = '    return eax;\n' if has_eax else '    return 0u;\n'
     else:
         fallback = ''
+    _inc = ''.join('#include "%s"\n' % h for h in sorted(callee_headers))
+    if callee_headers:
+        hazards.append('calls %d native unit(s) for real and includes their headers'
+                       % len(callee_headers))
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
-              '#include "%s.h"\n\n%s %s(%s)\n{\n%s\n%s}\n'
-              % (entry, stem, rtype, fname, ', '.join(args), native_body, fallback))
+              '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'
+              % (entry, stem, _inc, rtype, fname, ', '.join(args), native_body, fallback))
     tail = ''
     for r in outs:
         tail += '    g->%s = out_%s_v;\n' % (r, r)

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10146310.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.h"
+#include "player_can_use_item_gate_10097d50.h"
 
 uint32_t CTkPersonaBattle_wraps_player_can_use_item_gate()
 {

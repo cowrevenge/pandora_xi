@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cc070.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "player_in_mog_house_or_nomad_101cc070.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 
 uint32_t player_in_mog_house_or_nomad(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
