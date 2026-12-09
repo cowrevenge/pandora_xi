@@ -9,8 +9,8 @@ void XiActor_XiActor_IsChairStatus(uint32_t param_1, uint32_t *out_eax)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((param_1 < 0x3d) || (0x51 < param_1)) {
-        *out_eax = (CowU32)(0); return;
+        *out_eax = (uint32_t)(0); return;
       }
-      *out_eax = (CowU32)(1); return;
+      *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

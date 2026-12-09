@@ -8,6 +8,6 @@ void YmPointLightProgElem_YmPointLightProgElem_IsElemKind(uint32_t param_1, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CowU32)(param_1 == 0xb); return;
+    *out_eax = (uint32_t)(param_1 == 0xb); return;
 /* COW_LIFTED END */
 }

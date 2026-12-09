@@ -8,6 +8,6 @@ void XiActor_XiActor_get_owner_index_default_zero(uint32_t in_eax, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CowU32)((in_eax & 0xffff0000u) | ((CowU32)(0) & 0xffffu)); return;
+    *out_eax = (uint32_t)((in_eax & 0xffff0000u) | ((uint32_t)(0) & 0xffffu)); return;
 /* COW_LIFTED END */
 }

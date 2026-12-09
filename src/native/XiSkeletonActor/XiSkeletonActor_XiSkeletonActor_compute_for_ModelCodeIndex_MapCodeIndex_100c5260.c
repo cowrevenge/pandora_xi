@@ -8,6 +8,6 @@ void XiSkeletonActor_XiSkeletonActor_compute_for_ModelCodeIndex_MapCodeIndex(uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CowU32)(param_1 + 0x996b); return;
+    *out_eax = (uint32_t)(param_1 + 0x996b); return;
 /* COW_LIFTED END */
 }

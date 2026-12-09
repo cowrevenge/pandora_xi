@@ -9,8 +9,8 @@ void XiActor_XiActor_is_kind_in_emote_prop_range(uint32_t param_1, uint32_t *out
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((param_1 < 0x25) || (0x34 < param_1)) {
-        *out_eax = (CowU32)(0); return;
+        *out_eax = (uint32_t)(0); return;
       }
-      *out_eax = (CowU32)(1); return;
+      *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

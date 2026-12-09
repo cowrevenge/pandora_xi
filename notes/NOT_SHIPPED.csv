@@ -1,0 +1,7 @@
+entry,tier,why,blocks,clean,reference_is_vendor_lift
+1001e8f0,fail,memory,8/8,6,yes
+100a4b50,fail,eax,0/12,0,yes
+100b4350,fail,eax,14/14,119,yes
+100c31d0,nocompile,compile:C2065,,,yes
+101cce00,fail,eax,21/21,129,yes
+10204820,nocompile,compile:C2197,,,yes

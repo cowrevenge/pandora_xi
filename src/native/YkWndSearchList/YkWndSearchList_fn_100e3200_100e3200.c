@@ -9,8 +9,8 @@ void YkWndSearchList_fn_100e3200(uint32_t param_1, uint32_t *out_eax)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 == 0) {
-        *out_eax = (CowU32)(0xf800000); return;
+        *out_eax = (uint32_t)(0xf800000); return;
       }
-      *out_eax = (CowU32)((param_1 & 0x3f) << 0x16); return;
+      *out_eax = (uint32_t)((param_1 & 0x3f) << 0x16); return;
 /* COW_LIFTED END */
 }

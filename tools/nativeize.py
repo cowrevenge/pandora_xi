@@ -38,9 +38,13 @@ BIND_IN = re.compile(r'^\s*const\s+uint32_t\s+(in_(\w+))\s*=\s*g->(eax|ecx|edx|e
 STACK_ARG = re.compile(r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*rd32\(\s*(?:g->esp|sp0)\s*\+\s*0x([0-9a-f]+)u?\s*\)\s*;\s*$')
 RET_WRITE = re.compile(r'^\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);\s*$')
 READS = re.compile(r'\b(rdf32|rdf64|rd8|rd16|rd32)\(\s*([^,()]*)\)')
-WRITES = re.compile(r'\b(wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
+WRITES = re.compile(r'\b(wrf32|wrf64|wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
 OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
-       'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8}
+       'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8}
+FLOAT_WRITE_OPS = {'wrf32', 'wrf64'}
+# the Ghidra lifts name their integer type CowU32; a native unit has no reason to know that word
+GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
+                  ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
 # x87 / float-stack helpers: a native unit may not use these until docs/FLOAT_RULE.md's model lands
 X87_USE = re.compile(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\(')
 # rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
@@ -267,6 +271,12 @@ def transpile(entry, txt, layout, names, cls):
         width = OPW[op]
         cast = {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[width]
         dest_t = member_types.get(nd)
+        if op in FLOAT_WRITE_OPS:
+            # a float store is an assignment to a float field, not a 4-byte integer store.
+            # docs/FLOAT_RULE.md governs whether the value may differ; here we only make the
+            # shape right and record that a float crossed a store.
+            hazards.append('float store to %s (docs/FLOAT_RULE.md)' % nd)
+            return '%s = %s;\n' % (nd, val) if not dest_t else '%s = (%s)(%s);\n' % (nd, dest_t, val)
         if dest_t and dest_t.endswith('*'):
             # storing into a pointer field: go through uintptr_t so the compiler is happy and
             # record it - an integer becoming an address is the pointer-width hazard itself
@@ -297,6 +307,12 @@ def transpile(entry, txt, layout, names, cls):
         return nd
 
     out = READS.sub(rd_sub, out)
+
+    # the Ghidra lifts talk in their own integer typedefs; a native unit speaks stdint
+    for _guest, _std in GUEST_typedefS:
+        out = re.sub(r'\b%s\b' % _guest, _std, out)
+    if re.search(r'\bCow[A-Z]\w*\b', out):
+        problems.append('guest typedef left: %s' % sorted(set(re.findall(r'\bCow[A-Z]\w*\b', out)))[:3])
 
     # A field we typed as a pointer, used here as a VALUE (arithmetic, comparison, argument).
     # The type claim comes from other units that dereference it; this unit needs an explicit

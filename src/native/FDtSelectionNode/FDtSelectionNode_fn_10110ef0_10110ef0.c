@@ -8,6 +8,6 @@ void FDtSelectionNode_fn_10110ef0(uint32_t *out_eax)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CowU32)(0); return;
+    *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

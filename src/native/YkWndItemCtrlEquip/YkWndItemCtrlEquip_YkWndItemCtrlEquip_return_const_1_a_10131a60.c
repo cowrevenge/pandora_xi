@@ -8,6 +8,6 @@ void YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_const_1_a(uint32_t *out_eax)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CowU32)(1); return;
+    *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

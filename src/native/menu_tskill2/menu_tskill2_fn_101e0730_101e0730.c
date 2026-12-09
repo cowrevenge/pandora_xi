@@ -14,6 +14,6 @@ void menu_tskill2_fn_101e0730(uint32_t param_1, uint32_t *out_eax)
          ((iVar1 = param_1 - 0x196a, iVar1 < 0 || (7 < iVar1)))) {
         iVar1 = -1;
       }
-      *out_eax = (CowU32)(iVar1); return;
+      *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */
 }

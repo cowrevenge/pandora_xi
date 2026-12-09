@@ -9,14 +9,14 @@ void XiEvent_fn_100b4350(uint32_t param_1, uint32_t *out_eax)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (899 < param_1) {
-        *out_eax = (CowU32)(param_1 + 0x12fe5); return;
+        *out_eax = (uint32_t)(param_1 + 0x12fe5); return;
       }
       if (599 < param_1) {
-        *out_eax = (CowU32)(param_1 + 0x9adb); return;
+        *out_eax = (uint32_t)(param_1 + 0x9adb); return;
       }
       if (299 < param_1) {
         param_1 = param_1 + 0x6551;
       }
-      *out_eax = (CowU32)(param_1); return;
+      *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

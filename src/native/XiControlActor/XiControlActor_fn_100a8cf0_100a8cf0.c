@@ -12,23 +12,23 @@ void XiControlActor_fn_100a8cf0(uint32_t param_1, uint32_t *out_eax)
       case 3:
       case 0xe:
       case 0xf:
-        *out_eax = (CowU32)(0xd48); return;
+        *out_eax = (uint32_t)(0xd48); return;
       case 4:
       case 8:
-        *out_eax = (CowU32)(0xaf0); return;
+        *out_eax = (uint32_t)(0xaf0); return;
       case 5:
       case 9:
-        *out_eax = (CowU32)(0x1330); return;
+        *out_eax = (uint32_t)(0x1330); return;
       case 6:
       case 10:
-        *out_eax = (CowU32)(0x113c); return;
+        *out_eax = (uint32_t)(0x113c); return;
       case 7:
       case 0xb:
-        *out_eax = (CowU32)(0xf3c); return;
+        *out_eax = (uint32_t)(0xf3c); return;
       default:
-        *out_eax = (CowU32)(0); return;
+        *out_eax = (uint32_t)(0); return;
       case 0xd:
-        *out_eax = (CowU32)(0xc0ef); return;
+        *out_eax = (uint32_t)(0xc0ef); return;
       }
 /* COW_LIFTED END */
 }

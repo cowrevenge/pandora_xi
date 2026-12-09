@@ -8,6 +8,6 @@ void XiAtelMess_XiAtelMess_return_const_61c(uint32_t *out_eax)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CowU32)(0x61c); return;
+    *out_eax = (uint32_t)(0x61c); return;
 /* COW_LIFTED END */
 }

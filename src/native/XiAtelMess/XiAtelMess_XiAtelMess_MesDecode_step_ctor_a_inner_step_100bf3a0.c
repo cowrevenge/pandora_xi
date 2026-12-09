@@ -10,15 +10,15 @@ void XiAtelMess_XiAtelMess_MesDecode_step_ctor_a_inner_step(uint32_t param_1, ui
 
     switch(param_1) {
       case 0:
-        *out_eax = (CowU32)(0); return;
+        *out_eax = (uint32_t)(0); return;
       case 1:
-        *out_eax = (CowU32)(1); return;
+        *out_eax = (uint32_t)(1); return;
       case 2:
-        *out_eax = (CowU32)(2); return;
+        *out_eax = (uint32_t)(2); return;
       case 3:
-        *out_eax = (CowU32)(3); return;
+        *out_eax = (uint32_t)(3); return;
       default:
-        *out_eax = (CowU32)(0xffffffff); return;
+        *out_eax = (uint32_t)(0xffffffff); return;
       }
 /* COW_LIFTED END */
 }
