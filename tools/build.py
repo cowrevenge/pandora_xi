@@ -146,11 +146,15 @@ def board(do_link=False):
     os.makedirs(BUILD, exist_ok=True)
     json.dump({'board': res, 'failures': [f[:2] for f in failed][:60],
                'link_errs': link_errs[:20]}, open(BOARD, 'w'), indent=1)
+    gold_n, trusted_n = _judged_labels()
     print('units on disk  : %d' % res['units_total'])
     print('native typed C : %d   (guest-shaped still: %d)' % (res['native'], res['guest_shaped']))
     print('compiled x64   : %d   (zero errors + zero pointer-width warnings)' % res['compiled_x64'])
     print('compiled x86   : %d' % res['compiled_x86'])
-    print('judged         : %d' % res['judged'])
+    print('judged (32-bit GUEST harness, sabotage-controlled) : %d   [uncontrolled gold: %d]'
+          % (trusted_n, gold_n - trusted_n))
+    print('  REMINDER: judged-gold above is equivalence to the 32-bit original, NOT proof the'
+          ' x64 build is right. See docs/GOAL_VS_THEIRS.md.')
     if do_link:
         print('x64 DLL        : %s   (%d linker errors)' % ('LINKED' if linked else 'not linked',
                                                             len(link_errs)))
@@ -171,6 +175,27 @@ def _judged_count():
         return 0
     return sum(1 for v in d.values()
                if v.get('tier') == 'gold' and v.get('verified'))
+
+
+def _judged_labels():
+    """Two words that must never be merged into one (docs/GOAL_VS_THEIRS.md):
+       judged  = proven equal to the ORIGINAL under the 32-bit GUEST harness
+       x64     = compiles as real 64-bit code with zero pointer-width warnings
+    A unit can be one, both, or neither. Gold under the guest harness does NOT prove the x64
+    build is right - it proves the rewrite still matches the 32-bit binary it came from."""
+    p = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')
+    gold = trusted = 0
+    if os.path.exists(p):
+        try:
+            d = json.load(open(p, encoding='utf-8'))
+        except (OSError, ValueError):
+            d = {}
+        for v in d.values():
+            if isinstance(v, dict) and v.get('tier') == 'gold':
+                gold += 1
+                if v.get('verified'):
+                    trusted += 1
+    return gold, trusted
 
 
 def gate_check32():
