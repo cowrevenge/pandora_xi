@@ -46995,6 +46995,22 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1016c5c0": {
+  "arg_types": [
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "KO_StartSpCorrect_1016c5c0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KO_StartSpCorrect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1016e7c0": {
   "arg_types": [],
   "block_entries": false,
@@ -48559,6 +48575,40 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "YmCombineWeather_SetHead",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1018ad70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmCombineWeather_GetHead_1018ad70.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmCombineWeather_GetHead",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1018ad80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Blend_FindPrevious_1018ad80.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Blend_FindPrevious",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -52561,6 +52611,22 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "101b8cb0": {
+  "arg_types": [
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsTextInputDisplay__closeModeTag_101b8cb0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsTextInputDisplay__closeModeTag",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101b91b0": {
@@ -76104,6 +76170,23 @@
   "n_stack": 1,
   "name": "get_int_arg",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "103194e7": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "get_int64_arg_103194e7.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "get_int64_arg",
+  "ret": "u64",
   "self": false,
   "typed_class": false,
   "untyped_self": false

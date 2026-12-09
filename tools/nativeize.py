@@ -256,11 +256,44 @@ def load_layout():
     return {norm(k): (k, v) for k, v in idx.items()}
 
 
+UNIT_DEF = re.compile(r'([\w\s\*]+?)\s+([A-Za-z_]\w*)\s*\(\s*Guest\s*\*\s*g'
+                      r'\s*((?:,[^)]*)?)\)\s*\{')
+NOT_THE_UNIT = ('cow_adapter_', 'cow_entry_fix_', 'cow_bridge_', 'cow_diff_', 'cow_tick',
+                'cow_a_', 'cow_b_')
+
+
+def _unit_defs(region):
+    '''Definitions in `region` that take Guest* first and are not a vendor helper.'''
+    out = []
+    for m in UNIT_DEF.finditer(region):
+        nm = m.group(2)
+        if nm.startswith(NOT_THE_UNIT):
+            continue
+        out.append(m)
+    return out
+
+
+def pick_unit_def(txt):
+    '''The unit's own function, or None. Name-agnostic, but the known prefixes still win.
+
+    A definition named cow_fn_/cow_lift_<hex> is preferred exactly as before; the name-agnostic path
+    fires only when no such name is present and there is ONE remaining Guest* definition. Two is
+    ambiguity, and ambiguity is refused rather than guessed.
+    '''
+    region = txt.split('/* COW_ADAPTER BEGIN')[0]
+    defs = _unit_defs(region)
+    if not defs:
+        return None
+    pref = [m for m in defs if re.fullmatch(r'cow_(?:fn|lift)_[0-9a-f]+', m.group(2))]
+    if pref:
+        return pref[0]
+    return defs[0] if len(defs) == 1 else None
+
+
 def split_body(txt):
     # rise emits `uint32_t cow_fn_<e>(Guest* g)`; the Ghidra lifts emit
-    # `void cow_lift_<e>(Guest* g, CowU32 param_1, ...)`. Both are in scope.
-    m = re.search(r'(?:uint32_t|void|int|CowU32)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g[^)]*\)\s*\{',
-                  txt)
+    # `void cow_lift_<e>(Guest* g, CowU32 param_1, ...)`; some units carry the real symbol name.
+    m = pick_unit_def(txt)
     if not m:
         return None, None
     i = m.end() - 1
@@ -306,11 +339,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # and the Ghidra lifts carry no COW_CONTRACT at all - their parameters are already C
     # parameters. Dropping the signature on the contract path produced native functions whose body
     # referenced parameters that were never declared.
-    sig = re.search(r'([\w\s\*]+?)\s+cow_(?:fn|lift)_[0-9a-f]+\(Guest\s*\*\s*g\s*((?:,[^)]*)?)\)\s*\{',
-                    txt)
+    sig = pick_unit_def(txt)
     if not sig:
-        return None, None, None, 'no readable cow_fn_<e>(Guest*, ...) signature'
-    param_decls = [p.strip() for p in sig.group(2).split(',') if p.strip()]
+        return None, None, None, ('no readable <T> f(Guest* g, ...) definition (the unit does not '
+                                  'name its own function uniquely)')
+    # UNIT_DEF groups: 1 = return type, 2 = name, 3 = the parameter list after Guest *g
+    param_decls = [p.strip() for p in sig.group(3).split(',') if p.strip()]
     param_names = [p.split()[-1] for p in param_decls]
     contract = re.search(r'COW_CONTRACT\s+ret=(\w+)\s+stack_args=(\d+)', txt)
     if contract:
@@ -318,8 +352,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     else:
         ret_kind = 'void' if sig.group(1).strip() in ('void',) else 'u32'
         stack_args = 0
-    orig_fn = re.search(r'\b(cow_(?:fn|lift)_[0-9a-f]+)\s*\(', txt)
-    orig_fn = orig_fn.group(1) if orig_fn else 'cow_fn_%s' % entry
+    orig_fn = sig.group(2) if sig else 'cow_fn_%s' % entry
     # --- mid-function block entries. Rise emits a switch on the harness's cow_entry_at whose cases
     # load the registers that block expects and goto E_<addr>; the labels come from COW_AT(<addr>).
     # That is a switch, assignments and labels: plain C. Translate it, and refuse only what is not

@@ -27,12 +27,12 @@ python tools/gen_classes.py       # types/classes.h, types/check32.c, types/UNKN
 
 | number | value |
 |---|---|
-| units on disk | 4,623 |
-| native typed C | 4,542 (81 still carry a guest shape) |
-| compiled x64 (0 errors, 0 pointer-width warnings) | 4,607 (16 listed in `build/x64_fails.txt`) |
-| compiled x86 | 4,610 (13) |
-| judged (gold **and** survived sabotage) | 3,601 of 3,632 gold |
-| x64 DLL | LINKED, 4,607 objects, 0 linker errors |
+| units on disk | 4,628 |
+| native typed C | 4,547 (81 still carry a guest shape) |
+| compiled x64 (0 errors, 0 pointer-width warnings) | 4,612 (16 listed in `build/x64_fails.txt`) |
+| compiled x86 | 4,615 (13) |
+| judged (gold **and** survived sabotage) | 3,726 of 3,757 gold |
+| x64 DLL | LINKED, 4,612 objects, 0 linker errors |
 
 This pass took three classes that blocked the most units: the mid-function **block entries**
 (3,487 rows - rise's `COW_BLOCK_ENTRY` switch is now translated, including the cases that restore
@@ -89,6 +89,22 @@ names. Each conversion is logged to `types/HAZARDS.csv`.
 failures before, 16 after — the long tail of individually broken units, not a new class of error.
 This is what the goal's ordering buys: `build/block_radius.py` ranks by the units blocked BEHIND a
 cause, and this cause was sitting at the root of most of the tree.
+
+## Pass: identifying the unit's own function, and STEP1 output 4
+
+`split_body`, the signature read and `orig_fn` all hard-coded `cow_(fn|lift)_[0-9a-f]+`, so 298 units
+that name their function after the real symbol (`void OnKeyDown_9CTkDrawMessageWindow(Guest* g)`) were
+refused as having no body at all. The function is now identified by what it *is* - the definition
+taking `Guest *g` first, outside the adapter block, that is not one of the vendor's helpers - with the
+known prefixes still preferred and **ambiguity refused rather than guessed**.
+
+`tools/gen_fixups.py` produces `types/FIXUPS.csv` (goal step 5, the pointers that come from file
+bytes): it takes the literal image addresses our native units hand to the boundary macros, reads the
+4 bytes the PE actually carries at each one, and keeps only what is proven - 1,247 rows, **27 of them
+pointers whose stored word points back into the image** (those are the ones a 64-bit load must repair),
+94 that are plainly integers, and 1,126 listed as `unknown` with `action=NOT-IN-FILE` because the
+packed image carries no bytes there. Unknowns are listed, never guessed, and a vendor name is attached
+only where a define's value is exactly that address.
 
 `judged` is never folded into `compiled`. A unit can compile and not be proved; it cannot be
 counted as proved unless the poisoned build fails.
