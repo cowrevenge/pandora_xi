@@ -27,12 +27,12 @@ python tools/gen_classes.py       # types/classes.h, types/check32.c, types/UNKN
 
 | number | value |
 |---|---|
-| units on disk | 4,628 |
-| native typed C | 4,547 (81 still carry a guest shape) |
-| compiled x64 (0 errors, 0 pointer-width warnings) | 4,612 (16 listed in `build/x64_fails.txt`) |
-| compiled x86 | 4,615 (13) |
+| units on disk | 4,777 |
+| native typed C | 4,652 (125 still carry a guest shape) |
+| compiled x64 (0 errors, 0 pointer-width warnings) | 4,756 (21 listed in `build/x64_fails.txt`) |
+| compiled x86 | 4,759 (18) |
 | judged (gold **and** survived sabotage) | 3,726 of 3,757 gold |
-| x64 DLL | LINKED, 4,612 objects, 0 linker errors |
+| x64 DLL | LINKED, 4,756 objects, 0 linker errors |
 
 This pass took three classes that blocked the most units: the mid-function **block entries**
 (3,487 rows - rise's `COW_BLOCK_ENTRY` switch is now translated, including the cases that restore
@@ -89,6 +89,39 @@ names. Each conversion is logged to `types/HAZARDS.csv`.
 failures before, 16 after — the long tail of individually broken units, not a new class of error.
 This is what the goal's ordering buys: `build/block_radius.py` ranks by the units blocked BEHIND a
 cause, and this cause was sitting at the root of most of the tree.
+
+## Pass: the x87 model (the largest root cause, 1,239 units)
+
+The census (`build/x87_census.py`) turned a scary bucket into two calls: `fr(g, x)` 12,621 times and
+`fpush(g, v)` 1,265 times, both defined in `runtime/guest.h:199-217` and touching only `g->fcw`,
+`g->st[]`, `g->top`. Rule 2 of `docs/FLOAT_RULE.md` already said the register stack is not the
+contract for a native unit - the store and the return value are - so the unit keeps an ordinary local
+stack and the shim seeds it and copies it back:
+
+```
+fr(g, x)      -> xi_fr(pnx_fcw, x)                     (the vendor's PC=00 single-precision rule)
+fpush(g, v)   -> xi_fpush(pnx_st, pnx_top, v)
+g->top        -> (*pnx_top)                            (already a pointer: the shim owns it)
+```
+
+The model is **proved against the vendor**, not assumed: `build/x87_equivalence.c` compiles my helpers
+next to transcriptions of `runtime/guest.h` and requires bit-identical results for four control words
+(including the `0x007F` / `0x027F` the judge plants) and push/pop order from every starting `top`.
+
+It also closed a class of bug I had been shipping: `xi_native.h` is the only header a native unit
+includes by right, and it was **missing five helpers the lifts still name** (`cow_f2bits`, `cow_bits2f`,
+`cow_bits2d`, `cow_i64`, `cow_i64d`) and `math.h`, which the float code needs. They are transcribed
+from `layout/cow_rise.h` rather than re-derived, so we cannot disagree with the side we are judged
+against, and the block is guarded by a real sentinel - `#ifndef cow_f2bits` guards nothing, because a
+function definition defines no macro. `rdf80`/`wrf80` is refused by name per rule 5 (there is no
+80-bit long double on this target), and a lift's tail-jump `return;` in a non-void function now claims
+`eax` **and logs that it is a claim**, so the judge decides instead of us hiding it.
+
+**Honest state:** `compiled` moved 4,612 -> 4,756, but `judged` did not move. The 149 units using the
+x87 model are listed: the prover files them `nocompile / compile_blocked`, yet its own compile log for
+them shows no error and the link returns 0 - so it is the prover's generic attribution bucket, and the
+next step there is `build/lift_pnx/syntax_unparsed.log`, not more state authoring. They are in
+`notes/NOT_SHIPPED.csv`, and the two numbers stay separate rather than one flattering one.
 
 ## Pass: identifying the unit's own function, and STEP1 output 4
 

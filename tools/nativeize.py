@@ -202,6 +202,66 @@ FLOAT_WRITE_OPS = {'wrf32', 'wrf64'}
 GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
                   ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
 # x87 / float-stack helpers: a native unit may not use these until docs/FLOAT_RULE.md's model lands
+X87_SUPPORTED = ('fr', 'fpush', 'fpop')
+
+
+def _balanced_args(text, open_idx):
+    '''Index just past the matching close paren of the '(' at open_idx, or -1.'''
+    depth, j = 0, open_idx
+    while j < len(text):
+        if text[j] == '(':
+            depth += 1
+        elif text[j] == ')':
+            depth -= 1
+            if depth == 0:
+                return j + 1
+        j += 1
+    return -1
+
+
+def x87_rewrite(rest):
+    '''Rewrite the modelled x87 helpers. Returns (text, unsupported_or_None).'''
+    names = set(re.findall(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|'
+                           r'fprem)\s*\(', rest))
+    names = {n.split('(')[0].strip() for n in names}
+    bad = sorted(n for n in names if n not in X87_SUPPORTED)
+    if bad:
+        return rest, bad
+    out = rest
+    # fr(g, x) -> xi_fr(pnx_fcw, x); fpush(g, v) -> xi_fpush(pnx_st, &pnx_top, v)
+    for nm, repl in (('fr', lambda a: 'xi_fr(pnx_fcw, %s)' % a),
+                     ('fpush', lambda a: 'xi_fpush(pnx_st, pnx_top, %s)' % a)):
+        pat = re.compile(r'(?<![\w.])%s\s*\(' % nm)
+        pos = 0
+        while True:
+            m = pat.search(out, pos)
+            if not m:
+                break
+            end = _balanced_args(out, m.end() - 1)
+            if end < 0:
+                pos = m.end()
+                continue
+            inner = out[m.end():end - 1].strip()
+            if not inner.startswith('g'):
+                pos = m.end()
+                continue
+            parts = split_args(inner)
+            if len(parts) != 2 or parts[0].strip() != 'g':
+                pos = m.end()
+                continue
+            out = out[:m.start()] + repl(parts[1].strip()) + out[end:]
+            pos = m.start() + 32
+    out = re.sub(r'(?<![\w.])fpop\s*\(\s*g\s*\)', 'xi_fpop(pnx_st, pnx_top)', out)
+    # the state the helpers used to reach through g. Both are PARAMETERS THE SHIM OWNS (it seeds and
+    # copies them back), so they are already pointers: taking & of one is a pointer-to-pointer.
+    out = re.sub(r'\bg->st\s*\[', 'pnx_st[', out)
+    out = re.sub(r'\bg->top\b', '(*pnx_top)', out)
+    out = re.sub(r'\bg->fcw\b', 'pnx_fcw', out)
+    return out, (None if not re.search(
+        r'(?<![\w.])(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\('
+        r'|\bg->(?:st|top|fcw)\b', out) else ['leftover'])
+
+
 X87_USE = re.compile(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\(')
 # rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
 OFF = r'(?:0x([0-9a-fA-F]+)|(\d+))u?'
@@ -909,6 +969,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # receive the ADDRESS, not the dereferenced object
             return '*out_%s = (uint32_t)(uintptr_t)(%s);' % (r, expr)
         return '*out_%s = %s;' % (r, expr)
+    if re.search(r'(?<![\w.])(?:rd|wr)f?80\s*\(', rest):
+        return None, None, None, ('x87 80-bit access not modelled (rdf80/wrf80): there is no 80-bit '
+                                  'long double on the x64 target (docs/FLOAT_RULE.md rule 5)')
+    x87_state = bool(X87_USE.search(rest))
+    if x87_state:
+        rest, _x87_bad = x87_rewrite(rest)
+        if _x87_bad:
+            # rule 5 of docs/FLOAT_RULE.md: an x87 opcode we have not modelled refuses the unit and
+            # NAMES it - one opaque 'x87 helper' bucket of 1,239 units cannot be planned against
+            return None, None, None, ('x87 opcode not modelled: %s (docs/FLOAT_RULE.md rule 5)'
+                                      % ','.join(_x87_bad))
+        hazards_frame.append('models x87 with a local st[]/top and an fcw input '
+                             '(docs/FLOAT_RULE.md rule 2: the store is the contract)')
     _gpr = r'eax|ecx|edx|ebx|esi|edi|ebp'
     _mach = _gpr + r'|cf|pf|af|zf|sf|of|df|top|eip' if block_entries else _gpr
     rest = re.sub(r'g->(' + _mach + r')\s*=\s*([^;]+);', _w, rest)
@@ -1477,8 +1550,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if problems:
         uniq = sorted(set(problems))
         return None, None, None, '; '.join(uniq)[:150]
-    if re.search(r'\brd\d+\(|\bwr\d+\(|COW_IMG|cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
-                 r'|cow_call|cow_bridge|\bg\b', out):
+    if re.search(r'\brt_[a-z_]+\s*\(|\brd\d+\(|\bwr\d+\(|COW_IMG|cow_thiscall|cow_cdecl'
+                 r'|cow_stdcall|cow_fastcall|cow_call|cow_bridge|\bg\b', out):
         # name the surviving shapes: 'guest plumbing' as a single bucket of 1,289 units cannot be
         # planned against, and the goal says take the class blocking the most of the build
         left = [t for t, pat in (
@@ -1487,6 +1560,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('guest call helper', r'cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
                                   r'|cow_call_regs|cow_call_va'),
             ('generated bridge call', r'cow_bridge'),
+            ('runtime helper (the guest model leaking in)', r'\brt_[a-z_]+\s*\('),
             ('bare Guest pointer g', r'\bg\b'),
             ('machine register g->', r'\bg->'),
             ('guest frame sp0/sp1', r'\bsp0\b|\bsp1\b'),
@@ -1509,6 +1583,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # --- signatures
     args = []
     marsh = []
+    if x87_state:
+        # The unit owns its x87 state as ordinary locals; the shim seeds them from the Guest and
+        # copies them back, so the world the harness compares (st0, top) is still the same world.
+        # The DECLARATIONS are appended at the end of the parameter list below, where the matching
+        # _argv entries go - declaring them first and passing them last is how 90 units got
+        # 'incompatible pointer types passing'.
+        marsh.append('    double pnx_st_v[8];\n    unsigned pnx_top_v = 0u;\n'
+                     '    for (unsigned i = 0; i < 8u; ++i) pnx_st_v[i] = g->st[i];\n'
+                     '    pnx_top_v = g->top;\n    const uint32_t pnx_fcw_v = g->fcw;')
     if block_entries:
         # the harness's entry-block address, as a value the caller hands us. The shim is the only
         # place allowed to name the machine, so it reads cow_entry_at when the harness defines it
@@ -1547,6 +1630,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                      % (ctype, name,
                         ('xi_as_f32(%s)' % load) if ctype == 'float' else
                         ('(%s)(%s)' % (ctype, load))))
+    if x87_state:
+        args.append('double *pnx_st')
+        args.append('unsigned *pnx_top')
+        args.append('uint32_t pnx_fcw')
     outs = sorted(out_regs)
     for r in outs:
         args.append('uint32_t *out_%s' % r)
@@ -1716,6 +1803,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         has_eax = re.search(r'\b(?:uint32_t|int)\s+eax\b', native_body) or re.search(
             r'\beax\s*=', native_body)
         fallback = '    return eax;\n' if has_eax else '    return 0u;\n'
+        # A tail-jump path in the lift ends in a bare `return;` - the callee returned for us, so the
+        # lift has no value to give - and that does not compile in a non-void function. The machine
+        # would have left the result in eax, so claim that where the unit has such a local; the
+        # alternative is 0u. Either way it is a CLAIM, logged, and the judge decides.
+        _rv = 'eax' if has_eax else '0u'
+        # statement level: rise writes short branches on one line (`if (x) { ...; return; }`), so a
+        # line anchor leaves a mid-line bare return in place (its own control caught that)
+        _bare = re.compile(r'(?<![\w.])return\s*;')
+        n_tail = len(_bare.findall(native_body))
+        if n_tail:
+            native_body = _bare.sub('return %s;' % _rv, native_body)
+            hazards.append('%d tail-jump return(s) had no value in the lift; they now return %s '
+                           'and the judge decides' % (n_tail, _rv))
     else:
         fallback = ''
     _inc = ''.join('#include "%s"\n' % h for h in sorted(callee_headers))
@@ -1789,6 +1889,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
               '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'
               % (entry, stem, _inc, rtype, fname, ', '.join(args), native_body, fallback))
     tail = ''
+    if x87_state:
+        tail += ('    for (unsigned i = 0; i < 8u; ++i) g->st[i] = pnx_st_v[i];\n'
+                 '    g->top = pnx_top_v;\n')
     for r in outs:
         tail += '    g->%s = out_%s_v;\n' % (r, r)
     _argv = ', '.join((['pnx_entry'] if block_entries else [])
@@ -1798,7 +1901,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                       + [v for v, _o in stack_args_vars]
                       + [n for _off, (n, _c, _w) in sorted(frame_args.items())]
                       + [v for v, _r in sorted(in_regs.items())]
-                      + ['&out_%s_v' % r for r in outs])
+                      + ['&out_%s_v' % r for r in outs]
+                      + (['pnx_st_v', '&pnx_top_v', 'pnx_fcw_v'] if x87_state else []))
     shim_sig = ', '.join(['Guest* g'] + param_decls)
     if param_names:
         # Ghidra lift: the parameters arrive as real arguments; forward them unchanged

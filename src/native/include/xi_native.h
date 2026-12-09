@@ -21,6 +21,7 @@
 #define PANDORA_XI_NATIVE_H
 
 #include <stdint.h>
+#include <math.h>     /* the x87 units are the float code; they call libm */
 #include <stddef.h>
 #include <string.h>
 
@@ -153,3 +154,68 @@ static inline void xi_stf32(unsigned char *p, float v) { memcpy(p, &v, sizeof v)
 static inline void xi_stf64(unsigned char *p, double v) { memcpy(p, &v, sizeof v); }
 
 #endif /* PANDORA_XI_NATIVE_H */
+
+
+/* --- x87 model (docs/FLOAT_RULE.md) -----------------------------------------------------------
+ * The vendor's helpers (runtime/guest.h:199-217) touch only g->fcw, g->st[] and g->top. A native
+ * unit keeps an ordinary local stack instead, and the shim seeds and copies it back, so the world
+ * the harness compares still matches. Rule 2: the store and the return value are the contract. */
+#ifndef XI_NATIVE_X87_MODEL
+#define XI_NATIVE_X87_MODEL
+static inline double xi_fr(uint32_t fcw, double x)
+{
+    /* Precision control: PC=00 (24-bit) rounds every result to single precision, exactly as the
+     * runtime's fr_cw does. Anything else keeps the double. */
+    return (((fcw >> 8) & 3u) == 0u) ? (double)(float)x : x;
+}
+static inline void xi_fpush(double *st, unsigned *top, double v)
+{
+    *top = (*top - 1u) & 7u;
+    st[*top] = v;
+}
+static inline double xi_fpop(double *st, unsigned *top)
+{
+    double v = st[*top];
+    *top = (*top + 1u) & 7u;
+    return v;
+}
+
+
+/* --- two-word and bit-cast helpers, transcribed from the vendor's layout/cow_rise.h (read only).
+ * A native unit includes only its own header, xi_native.h and classes.h, so anything the lift still
+ * names has to be declared HERE - and these are the same bit casts the original performs, so they
+ * are copied rather than re-derived (re-deriving risks disagreeing with the side we are judged
+ * against). Guarded by a sentinel of our own: a function definition defines no macro, so
+ * `#ifndef cow_f2bits` never guards anything and a TU that reaches this header twice gets it twice. */
+#ifndef XI_NATIVE_BIT_HELPERS
+#define XI_NATIVE_BIT_HELPERS
+static inline uint32_t cow_f2bits(double x)
+{
+    float f = (float)x;
+    uint32_t u;
+    memcpy(&u, &f, 4);
+    return u;
+}
+static inline double cow_bits2f(uint32_t u)
+{
+    float f;
+    memcpy(&f, &u, 4);
+    return (double)f;
+}
+static inline double cow_bits2d(uint32_t lo, uint32_t hi)
+{
+    const uint64_t u = ((uint64_t)hi << 32) | lo;
+    double d;
+    memcpy(&d, &u, 8);
+    return d;
+}
+static inline int64_t cow_i64(uint32_t lo, uint32_t hi)
+{
+    return (int64_t)(((uint64_t)hi << 32) | lo);
+}
+static inline double cow_i64d(uint32_t lo, uint32_t hi)
+{
+    return (double)(int64_t)(((uint64_t)hi << 32) | lo);
+}
+#endif /* XI_NATIVE_BIT_HELPERS */
+#endif /* XI_NATIVE_X87_MODEL */
