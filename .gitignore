@@ -1,0 +1,23 @@
+# Build output only. Never ignore a proven artifact: units, types/, *.csv outputs,
+# REPORT.md and assets are source here and must be committable.
+build/
+out/
+obj/
+bin/
+.cache/
+__pycache__/
+*.pyc
+
+# compiler/linker droppings
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+
+# editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.log

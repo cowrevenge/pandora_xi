@@ -1,0 +1,4 @@
+[submodule "vendor/cow_ffxi_disassembly"]
+	path = vendor/cow_ffxi_disassembly
+	url = https://github.com/cowrevenge/cow_ffxi_disassembly.git
+	branch = main
