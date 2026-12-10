@@ -22,7 +22,7 @@ L_10233fd8: ;
         eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax - 1u);
     }
     arg_0x4 = (uint32_t)((uint8_t)eax);
-    if (xi_ld32(XI_PTR(unsigned char *, self + (uint8_t)arg_0x4 * 4u + 0x68u)) != 0u) goto L_10233ffe;
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg_0x4 * 4u + 0x68u)) != 0u) goto L_10233ffe;
     if ((int32_t)(edx + 1u) < 8)
     {
         edx = edx + 1u;

@@ -10,8 +10,8 @@ uint32_t cf;
     eax = (uint32_t)(uintptr_t)(self);
     esi = 0u;
 L_1010e07c: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) > xi_ld32(XI_PTRP(unsigned char *, arg1 + eax - self))) goto L_1010e097;
-    cf = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) < xi_ld32(XI_PTRP(unsigned char *, arg1 + eax - self));
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) > xi_ld32(XI_PTRP(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)(self)))) goto L_1010e097;
+    cf = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) < xi_ld32(XI_PTRP(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)(self)));
     if (cf) goto L_1010e090;
     if ((int32_t)(esi + 1u) < 3)
     {

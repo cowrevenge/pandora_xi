@@ -14,7 +14,7 @@ uint32_t eax;
     esi = 1u;
     edi = ((uint32_t)(uintptr_t)self->field_0x284);
 L_10114928: ;
-    if (xi_ld32(XI_PTR(unsigned char *, self + (uint16_t)esi * 0x1cu + 0x284u)) < edi) goto L_1011494a;
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint16_t)esi * 0x1cu + 0x284u)) < edi) goto L_1011494a;
     if ((uint16_t)(esi + 1u) < 8u)
     {
         esi = esi + 1u;
@@ -28,10 +28,10 @@ L_1011494e: ;
         eax = 0u;
 L_10114960: ;
         if ((uint16_t)ebx <= (uint16_t)loc_4) goto L_101149b8;
-        if (xi_ld32(XI_PTR(unsigned char *, self + (ebx & 7u) * 0x1cu + 0x284u)) != 0u)
+        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (ebx & 7u) * 0x1cu + 0x284u)) != 0u)
         {
             ecx = ebx & 7u;
-            esi = ecx * 0x1cu + self + 0x280u;
+            esi = ecx * 0x1cu + (uint32_t)(uintptr_t)(self) + 0x280u;
             edi = arg1 + (uint16_t)eax * 0x1cu;
             ecx = 7u;
             while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

@@ -21,7 +21,7 @@ L_101e2588: ;
     ecx = (uint32_t)(uintptr_t)(self + 0xau);
     edx = 0u;
 L_101e258f: ;
-    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) != xi_ld16(XI_PTRP(unsigned char *, arg1 + ecx - self)))
+    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) != xi_ld16(XI_PTRP(unsigned char *, arg1 + ecx - (uint32_t)(uintptr_t)(self))))
     {
         eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
         goto L_101e2582;

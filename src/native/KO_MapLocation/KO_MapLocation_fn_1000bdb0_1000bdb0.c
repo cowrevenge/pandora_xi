@@ -16,19 +16,19 @@ uint32_t eax;
         eax = arg1 - 0x100u;
         goto L_1000be02;
     }
-    esi = self + 0x93cu;
+    esi = (uint32_t)(uintptr_t)(self) + 0x93cu;
     edi = arg2;
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     return;
 L_1000bddb: ;
-    esi = self + 0x9bcu;
+    esi = (uint32_t)(uintptr_t)(self) + 0x9bcu;
     edi = arg2;
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     return;
 L_1000bdf1: ;
-    esi = self + 0x97cu;
+    esi = (uint32_t)(uintptr_t)(self) + 0x97cu;
     edi = arg2;
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

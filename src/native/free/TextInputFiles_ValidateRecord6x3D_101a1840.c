@@ -17,8 +17,8 @@ uint32_t eax;
     eax = 0u;
     edx = in_edx;
 L_101a1846: ;
-    if (xi_ld8(XI_PTRP(unsigned char *, eax + self + 0x172u)) == 0u) goto L_101a1857;
-    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, eax + self + 0x172u));
+    if (xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0x172u)) == 0u) goto L_101a1857;
+    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0x172u));
     if ((int32_t)(eax + 1u) < 9)
     {
         eax = eax + 1u;

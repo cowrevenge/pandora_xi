@@ -14,7 +14,7 @@ uint32_t ecx;
     edx = arg2;
 L_101b9899: ;
     t1 = xi_ld8(XI_PTR(unsigned char *, edx) + (0));
-    xi_st8(XI_PTRP(unsigned char *, edx + self - arg2 + 8u), (uint8_t)((uint8_t)t1));
+    xi_st8(XI_PTRP(unsigned char *, edx + (uint32_t)(uintptr_t)(self) - arg2 + 8u), (uint8_t)((uint8_t)t1));
     if ((uint8_t)t1 != 0u)
     {
         ecx = (ecx & 0xffffff00u) | t1;

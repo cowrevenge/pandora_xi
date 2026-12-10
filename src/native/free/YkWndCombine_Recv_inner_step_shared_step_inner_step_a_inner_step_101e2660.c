@@ -24,7 +24,7 @@ uint32_t eax;
     edx = (uint32_t)(uintptr_t)(self + 0xau);
     esi = ((t3 ^ t4) & 0x7fffu) ^ (((in_edx | t1 | t2) & 0xffff0000u) | t4);
 L_101e269a: ;
-    t5 = xi_ld16(XI_PTRP(unsigned char *, arg1 + edx - self));
+    t5 = xi_ld16(XI_PTRP(unsigned char *, arg1 + edx - (uint32_t)(uintptr_t)(self)));
     xi_st16(XI_PTR(unsigned char *, edx) + (0), (uint16_t)((uint16_t)t5));
     if (eax != 1u)
     {

@@ -56,7 +56,7 @@ unsigned af;
     ebp = ecx;
     edi = ecx;
 L_100397da: ;
-    t1 = xi_ld8(XI_PTRP(unsigned char *, arg1 + eax - self));
+    t1 = xi_ld8(XI_PTRP(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)(self)));
     xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)((uint8_t)t1));
     if (edi != 1u)
     {

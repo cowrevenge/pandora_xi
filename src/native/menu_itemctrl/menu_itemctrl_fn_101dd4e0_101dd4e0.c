@@ -10,7 +10,7 @@ uint32_t eax;
     uint32_t esi;
 
     eax = arg1 * 0x29u;
-    edx = arg1 * 0x7bu + self + 0x1au;
+    edx = arg1 * 0x7bu + (uint32_t)(uintptr_t)(self) + 0x1au;
     esi = 0u;
 L_101dd4f4: ;
     if (xi_ld8(XI_PTR(unsigned char *, edx) + (0)) == 0u)

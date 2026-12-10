@@ -17,7 +17,7 @@ L_101e2625: ;
     ecx = 0u;
     ebx = in_ebx;
 L_101e262e: ;
-    if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) != xi_ld16(XI_PTRP(unsigned char *, arg1 + eax - self))) goto L_101e261d;
+    if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) != xi_ld16(XI_PTRP(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)(self)))) goto L_101e261d;
     ebx = (ebx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
     if ((int32_t)(ecx + 1u) < 8)
     {

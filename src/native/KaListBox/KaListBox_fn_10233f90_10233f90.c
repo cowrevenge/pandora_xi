@@ -24,7 +24,7 @@ L_10233f98: ;
         arg_0x4 = (uint32_t)(0u);
         eax = eax & 0xffffff00u;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, self + (uint8_t)arg_0x4 * 4u + 0x68u)) != 0u) goto L_10233fc0;
+    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg_0x4 * 4u + 0x68u)) != 0u) goto L_10233fc0;
     if ((int32_t)(edx + 1u) < 8)
     {
         edx = edx + 1u;

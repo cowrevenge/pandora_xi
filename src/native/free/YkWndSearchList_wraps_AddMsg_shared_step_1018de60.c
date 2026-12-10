@@ -96,8 +96,8 @@ L_1018ded3: ;
                 edx = 0xffffffecu;
                 esi = esi + 1u;
             }
-            xi_st8(XI_PTRP(unsigned char *, esi * 0x14u + self + 8u), (uint8_t)(0u));
-            xi_st32(XI_PTRP(unsigned char *, esi * 0x14u + self + 0x18u), (uint32_t)(0u));
+            xi_st8(XI_PTRP(unsigned char *, esi * 0x14u + (uint32_t)(uintptr_t)(self) + 8u), (uint8_t)(0u));
+            xi_st32(XI_PTRP(unsigned char *, esi * 0x14u + (uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t)(0u));
             loc_4 = 1u;
         }
         if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(self + (4)))

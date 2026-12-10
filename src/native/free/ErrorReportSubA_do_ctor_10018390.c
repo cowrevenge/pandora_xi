@@ -26,7 +26,7 @@ uint32_t eax;
     ecx = t1;
 L_100183ae: ;
     t2 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    xi_st8(XI_PTRP(unsigned char *, eax + self - arg1 + 0xcu), (uint8_t)((uint8_t)t2));
+    xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 0xcu), (uint8_t)((uint8_t)t2));
     if ((uint8_t)t2 != 0u)
     {
         eax = eax + 1u;
@@ -42,7 +42,7 @@ L_100183d2: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t4));
     t5 = xi_ld8(XI_PTR(unsigned char *, arg1 + eax + 0x14cu));
-    xi_st8(XI_PTRP(unsigned char *, eax + self + 0x158u), (uint8_t)((uint8_t)t5));
+    xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0x158u), (uint8_t)((uint8_t)t5));
     if ((int32_t)(eax + 1u) < 16)
     {
         eax = eax + 1u;

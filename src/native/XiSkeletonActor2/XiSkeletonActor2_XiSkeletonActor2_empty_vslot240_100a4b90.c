@@ -11,18 +11,18 @@ uint32_t cf;
     uint32_t sf;
     uint32_t zf;
 
-    if (xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) == (uint16_t)arg2)
+    if (xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) == (uint16_t)arg2)
     {
         edx = (in_edx & 0xffff0000u) | (uint16_t)arg2;
     }
     else
     {
-        cf = xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) < (uint16_t)arg2;
-        pf = PARITY((uint8_t)(xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2));
-        zf = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2) == 0u;
-        sf = (int16_t)(xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2) < 0;
-        of = ((xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) ^ (uint16_t)arg2) & (xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) ^ (uint16_t)(xi_ld16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2))) >> 0xfu;
-        xi_st16(XI_PTR(unsigned char *, self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u), (uint16_t)((uint16_t)arg2));
+        cf = xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) < (uint16_t)arg2;
+        pf = PARITY((uint8_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2));
+        zf = (uint16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2) == 0u;
+        sf = (int16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2) < 0;
+        of = ((xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) ^ (uint16_t)arg2) & (xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) ^ (uint16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u)) - (uint16_t)arg2))) >> 0xfu;
+        xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)arg1 * 2u + 0xa12u), (uint16_t)((uint16_t)arg2));
         self->field_0xa0e = (uint16_t)((uint16_t)((self->field_0xa0e) | 1u << (arg1 & 0x1fu)));
 ;
         edx = 1u << (arg1 & 0x1fu);

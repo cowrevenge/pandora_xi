@@ -24,7 +24,7 @@ L_101cea47: ;
             goto L_101cea47;
         }
 L_101cea53: ;
-        xi_st32(XI_PTRP(unsigned char *, edx * 4u + self + 0x70u), (uint32_t)(arg1));
+        xi_st32(XI_PTRP(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)(self) + 0x70u), (uint32_t)(arg1));
         t1 = xi_ld32(self + (108)) + 1u;
         xi_st32(self + (108), (uint32_t)(t1));
     }

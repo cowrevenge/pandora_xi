@@ -14,7 +14,7 @@ uint32_t eax;
     ecx = (uint32_t)(uintptr_t)(self);
 L_10084178: ;
         t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-        xi_st8(XI_PTRP(unsigned char *, eax + self - arg1 + 0xb8u), (uint8_t)((uint8_t)t1));
+        xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 0xb8u), (uint8_t)((uint8_t)t1));
         if ((uint8_t)t1 != 0u)
         {
             eax = eax + 1u;

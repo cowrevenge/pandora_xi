@@ -6,7 +6,7 @@ uint32_t PlantMenu_GetGridCellByte(unsigned char *self, uint32_t arg1, uint32_t 
 {
 uint32_t t1;
 
-    t1 = xi_ld8(XI_PTRP(unsigned char *, arg1 * 0xd0u + arg2 * 8u + arg3 + self));
+    t1 = xi_ld8(XI_PTRP(unsigned char *, arg1 * 0xd0u + arg2 * 8u + arg3 + (uint32_t)(uintptr_t)(self)));
     return t1;
     return 0u;
 }

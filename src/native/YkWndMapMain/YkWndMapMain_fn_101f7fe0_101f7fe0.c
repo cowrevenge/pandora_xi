@@ -9,7 +9,7 @@ uint32_t eax;
     uint32_t edx;
     uint32_t esi;
 
-    ecx = self + 0x6d4u;
+    ecx = (uint32_t)(uintptr_t)(self) + 0x6d4u;
     esi = 2u;
 L_101f7fef: ;
     edx = 0xau;

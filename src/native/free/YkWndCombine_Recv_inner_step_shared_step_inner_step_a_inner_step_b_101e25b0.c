@@ -20,7 +20,7 @@ L_101e25df: ;
     ecx = (uint32_t)(uintptr_t)(self + 4u);
     edx = 0u;
 L_101e25e6: ;
-    if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) != xi_ld16(XI_PTRP(unsigned char *, arg1 + eax - self))) goto L_101e25d9;
+    if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) != xi_ld16(XI_PTRP(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)(self)))) goto L_101e25d9;
     ecx = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
     if ((int32_t)(edx + 1u) < 8)
     {

@@ -30,9 +30,9 @@ uint32_t edx;
                 }
                 else
                 {
-                    xi_st8(XI_PTRP(unsigned char *, arg1 + self), (uint8_t)((uint8_t)arg2));
-                    xi_st32(XI_PTRP(unsigned char *, arg1 * 4u + self + 0x28u), (uint32_t)(arg3));
-                    xi_st32(XI_PTRP(unsigned char *, arg1 * 4u + self + 8u), (uint32_t)(arg4));
+                    xi_st8(XI_PTRP(unsigned char *, arg1 + (uint32_t)(uintptr_t)(self)), (uint8_t)((uint8_t)arg2));
+                    xi_st32(XI_PTRP(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 0x28u), (uint32_t)(arg3));
+                    xi_st32(XI_PTRP(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 8u), (uint32_t)(arg4));
                     xi_st8(self + (80), (uint8_t)(0u));
                     edx = arg4;
                 }

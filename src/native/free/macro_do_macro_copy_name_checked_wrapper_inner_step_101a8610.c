@@ -31,8 +31,8 @@ L_101a8636: ;
     }
 L_101a8653: ;
     t1 = xi_ld8(self + (1644));
-    xi_st8(XI_PTRP(unsigned char *, self + (uint8_t)arg1 * 2u + 0x645u), (uint8_t)((uint8_t)t1));
-    xi_st8(XI_PTRP(unsigned char *, self + (uint8_t)arg1 * 2u + 0x644u), (uint8_t)(arg_0x8));
+    xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg1 * 2u + 0x645u), (uint8_t)((uint8_t)t1));
+    xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg1 * 2u + 0x644u), (uint8_t)(arg_0x8));
     arg_0x8 = (uint32_t)((uint8_t)arg1);
     t2 = arg_0x8;
     xi_st8(self + (1644), (uint8_t)((uint8_t)arg1));
@@ -40,7 +40,7 @@ L_101a8653: ;
     edx = 0u;
 L_101a8684: ;
     if ((int32_t)edx < 19) goto L_101a8696;
-    xi_st8(XI_PTRP(unsigned char *, self + (uint8_t)eax * 2u + 0x645u), (uint8_t)(0xffu));
+    xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)eax * 2u + 0x645u), (uint8_t)(0xffu));
 L_101a86ab: ;
     if ((int32_t)(edx + 1u) < 20)
     {
@@ -52,15 +52,15 @@ L_101a86b1: ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
 L_101a8641: ;
-    xi_st8(XI_PTRP(unsigned char *, esi * 2u + self + 0x645u), (uint8_t)(xi_ld8(XI_PTRP(unsigned char *, self + (uint8_t)arg1 * 2u + 0x645u))));
+    xi_st8(XI_PTRP(unsigned char *, esi * 2u + (uint32_t)(uintptr_t)(self) + 0x645u), (uint8_t)(xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg1 * 2u + 0x645u))));
     goto L_101a8653;
 L_101a8696: ;
-    if (xi_ld8(XI_PTRP(unsigned char *, self + (uint8_t)eax * 2u + 0x645u)) == 0xffu)
+    if (xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)eax * 2u + 0x645u)) == 0xffu)
     {
-        eax = xi_ld8(XI_PTRP(unsigned char *, self + (uint8_t)eax * 2u + 0x645u));
+        eax = xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)eax * 2u + 0x645u));
         goto L_101a86b1;
     }
-    eax = xi_ld8(XI_PTRP(unsigned char *, self + (uint8_t)eax * 2u + 0x645u));
+    eax = xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)eax * 2u + 0x645u));
     arg_0x8 = (uint32_t)((uint8_t)eax);
     eax = arg_0x8;
     goto L_101a86ab;

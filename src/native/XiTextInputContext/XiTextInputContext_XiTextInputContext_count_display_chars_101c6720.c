@@ -8,7 +8,7 @@ uint32_t ecx;
     uint32_t edx;
 
     if ((int32_t)arg2 <= 0) goto L_101c6785;
-    ecx = self;
+    ecx = (uint32_t)(uintptr_t)(self);
     edx = 0u;
 L_101c672f: ;
     if (xi_ld8(XI_PTR(unsigned char *, arg1 + edx)) != 0x7fu)

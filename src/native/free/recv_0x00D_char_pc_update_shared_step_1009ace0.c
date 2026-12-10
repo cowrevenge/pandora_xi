@@ -6,11 +6,11 @@ void recv_0x00D_char_pc_update_shared_step(unsigned char *self, uint32_t arg1, u
 {
 uint32_t t1;
 
-    if (xi_ld8(XI_PTRP(unsigned char *, self + (uint16_t)arg1 + 0x212u)) != (uint8_t)arg2)
+    if (xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint16_t)arg1 + 0x212u)) != (uint8_t)arg2)
     {
         t1 = (xi_ld32(self + (300)) & 0xffffff00u) | (uint8_t)(xi_ld32(self + (300)) | 0x80u);
         xi_st32(self + (300), (uint32_t)(t1));
-        xi_st8(XI_PTRP(unsigned char *, self + (uint16_t)arg1 + 0x212u), (uint8_t)((uint8_t)arg2));
+        xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint16_t)arg1 + 0x212u), (uint8_t)((uint8_t)arg2));
     }
     return;
 }

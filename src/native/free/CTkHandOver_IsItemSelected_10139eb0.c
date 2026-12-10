@@ -20,7 +20,7 @@ L_10139ebc: ;
     }
     return 0u;
 L_10139ecf: ;
-    t1 = xi_ld8(XI_PTRP(unsigned char *, eax * 4u + self + 0x17u));
+    t1 = xi_ld8(XI_PTRP(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)(self) + 0x17u));
     return t1;
     return eax;
 }

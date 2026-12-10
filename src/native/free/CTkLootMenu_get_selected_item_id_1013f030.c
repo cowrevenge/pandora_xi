@@ -13,7 +13,7 @@ uint32_t eax;
     }
     eax = (in_eax & 0xffff0000u) | xi_ld16(self + (350));
     if ((uint16_t)eax == 0xffffu) goto L_1013f054;
-    return ((uint16_t)eax << 5u & 0xffff0000u) | xi_ld16(XI_PTRP(unsigned char *, self + (uint16_t)eax * 0x20u + 0x1cu));
+    return ((uint16_t)eax << 5u & 0xffff0000u) | xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint16_t)eax * 0x20u + 0x1cu));
 L_1013f054: ;
     return eax & 0xffff0000u;
     return eax;

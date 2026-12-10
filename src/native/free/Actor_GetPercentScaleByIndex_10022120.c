@@ -22,9 +22,9 @@ L_10022130: ;
     (ErrorReport_NoOpVarargsB(), 0u);
     eax = 0u;
 L_1002213f: ;
-    if (xi_ld8(XI_PTRP(unsigned char *, eax + self + 0xau)) != 0xffu)
+    if (xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0xau)) != 0xffu)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, eax + self + 0xau));
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0xau));
         goto L_10022151;
     }
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));

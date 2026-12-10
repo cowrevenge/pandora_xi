@@ -14,11 +14,11 @@ uint32_t ecx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(0u));
     if ((uint8_t)t1 == 0u)
     {
-        ecx = (self & 0xffffff00u) | t1;
+        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | t1;
     }
     else
     {
-        ecx = (self & 0xffffff00u) | t1;
+        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | t1;
         if ((xi_ld32(XI_PTR(unsigned char *, 0x10631fd0u + (uint8_t)ecx * 0x70u)) & 0xffffff00u) == 0x62676c00u)
         {
             ecx = 0x10631fd0u + (uint8_t)ecx * 0x70u;

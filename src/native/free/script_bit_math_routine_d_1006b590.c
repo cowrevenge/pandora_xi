@@ -22,13 +22,13 @@ uint32_t eax;
     esi = 0u;
     edi = 0xffffffffu;
 L_1006b5a4: ;
-    if (xi_ld8(XI_PTRP(unsigned char *, esi + self)) != 0x5cu)
+    if (xi_ld8(XI_PTRP(unsigned char *, esi + (uint32_t)(uintptr_t)(self))) != 0x5cu)
     {
-        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, esi + self));
+        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, esi + (uint32_t)(uintptr_t)(self)));
     }
     else
     {
-        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, esi + self));
+        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, esi + (uint32_t)(uintptr_t)(self)));
         edi = esi;
     }
     if ((uint8_t)edx == 0u) goto L_1006b5ba;
@@ -36,14 +36,14 @@ L_1006b5a4: ;
     esi = esi + 1u;
     goto L_1006b5a4;
 L_1006b5ba: ;
-    if (xi_ld8(XI_PTRP(unsigned char *, edi + self + 1u)) == 0u)
+    if (xi_ld8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) + 1u)) == 0u)
     {
-        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, edi + self + 1u));
+        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) + 1u));
         esi = 0u;
     }
     else
     {
-        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, edi + self + 1u));
+        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) + 1u));
     ecx = (uint32_t)(uintptr_t)(edi + (uint32_t)(uintptr_t)(self) + 1u);
         esi = 0u;
 L_1006b5c8: ;

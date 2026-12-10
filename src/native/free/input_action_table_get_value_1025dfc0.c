@@ -6,7 +6,7 @@ uint32_t input_action_table_get_value(unsigned char *self, uint32_t arg1, uint32
 {
 if ((int16_t)arg1 < 0) goto L_1025dfdb;
     if ((int16_t)arg1 >= 256) goto L_1025dfdb;
-    return ((uint32_t)(int16_t)arg1 & 0xffff0000u) | xi_ld16(XI_PTRP(unsigned char *, self + (uint32_t)(int16_t)arg1 * 4u + 2u));
+    return ((uint32_t)(int16_t)arg1 & 0xffff0000u) | xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)arg1 * 4u + 2u));
 L_1025dfdb: ;
     return (in_eax & 0xffff0000u) | (uint16_t)(arg1 | 0xffffu);
     return 0u;

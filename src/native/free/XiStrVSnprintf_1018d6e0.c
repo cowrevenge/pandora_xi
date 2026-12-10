@@ -102,7 +102,7 @@ L_1018d757: ;
     eax = arg1;
 L_1018d770: ;
     t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    xi_st8(XI_PTRP(unsigned char *, eax + self - arg1 + 8u), (uint8_t)((uint8_t)t4));
+    xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 8u), (uint8_t)((uint8_t)t4));
     if ((uint8_t)t4 != 0u)
     {
         eax = eax + 1u;
@@ -146,7 +146,7 @@ L_1018d7aa: ;
     eax = arg1;
 L_1018d7c3: ;
     t2 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    xi_st8(XI_PTRP(unsigned char *, eax + self - arg1 + 8u), (uint8_t)((uint8_t)t2));
+    xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 8u), (uint8_t)((uint8_t)t2));
     if ((uint8_t)t2 != 0u)
     {
         eax = eax + 1u;

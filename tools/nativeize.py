@@ -116,6 +116,96 @@ CRT_NAMES = frozenset((
 ))
 
 
+def _ptr_arith_to_int(body, names):
+    """Cast typed pointers to integer VALUES where the guest used an address as data.
+
+    The guest kept pointers in 32-bit registers, so `ecx = (self & 0xffffff00) | tag` and
+    `ecx = self + 0x6d4` are arithmetic ON an address. Our `self` is a real typed pointer, so the
+    same text is a 64-bit type error, and `self + 0x6d4` would also scale by sizeof(struct) - the
+    guest added BYTES. Wrapping the name (not the whole expression) makes both right.
+
+    Only two contexts are touched, both of which need a value and not a pointer: the right side of
+    an assignment to a non-pointer local, and the address argument of the boundary macros when it
+    contains arithmetic. A bare `XI_PTR(unsigned char *, arg1)` is left exactly as it was.
+    """
+    names = [x for x in names if x and re.fullmatch(r'[A-Za-z_]\w*', x)]
+    if not names:
+        return body, 0
+    # a local DECLARED as a pointer wants a pointer; only an integer-named target wants the address
+    decl_ptr = set(re.findall(r'(?:const\s+)?[A-Za-z_][\w\s]*\*+\s*([A-Za-z_\[]\w*)\s*(?:=|;|,)',
+                              body))
+    ordered = sorted(names, key=len, reverse=True)
+    count = [0]
+
+    def _mask_accesses(e):
+        """Hide load/store call spans: their first argument is a POINTER by contract, so a
+        pointer there is already correct and must not be turned into an address value."""
+        spans = []
+        out, i = [], 0
+        pat = re.compile(r'\bxi_(?:ld|st)\w*\s*\(')
+        while True:
+            m = pat.search(e, i)
+            if not m:
+                out.append(e[i:])
+                break
+            depth, j = 0, m.end() - 1
+            while j < len(e):
+                if e[j] == '(':
+                    depth += 1
+                elif e[j] == ')':
+                    depth -= 1
+                    if depth == 0:
+                        break
+                j += 1
+            if j >= len(e):                          # unbalanced: leave the tail alone
+                out.append(e[i:])
+                break
+            out.append(e[i:m.start()])
+            spans.append(e[m.start():j + 1])
+            out.append('\x01%d\x01' % (len(spans) - 1))
+            i = j + 1
+        return ''.join(out), spans
+
+    def _wrap(e):
+        masked, spans = _mask_accesses(e)
+        out = masked
+        for nm in ordered:
+            out = re.sub(r'(?<![\w.>])(?<!\(uintptr_t\)\()%s\b(?!\s*(?:->|\[|::))' % re.escape(nm),
+                         '(uint32_t)(uintptr_t)(%s)' % nm, out)
+        for k, sp in enumerate(spans):
+            out = out.replace('\x01%d\x01' % k, sp)
+        return out
+
+    for nm in ordered:
+        # 1. an assignment whose right side does arithmetic with a pointer
+        pat = re.compile(r'(?m)^(\s*)([A-Za-z_]\w*)\s*=\s*([^;]*\b%s\b[^;]*);' % re.escape(nm))
+
+        def _sub(m, nm=nm):
+            if (m.group(2) in names or m.group(2) in decl_ptr
+                    or 'uintptr_t' in m.group(3) or '[' in m.group(2)):
+                return m.group(0)
+            new = _wrap(m.group(3))
+            if new != m.group(3):
+                count[0] += new.count('(uint32_t)(uintptr_t)(')
+            return '%s%s = %s;' % (m.group(1), m.group(2), new)
+        body = pat.sub(_sub, body)
+        # 2. the boundary macros want a 32-bit address; here the argument is a pointer expression
+        pat2 = re.compile(r'(XI_(?:PTR|PTRP|CAST|GLOBAL)\s*\(\s*[^,()]+,\s*)'
+                          r'((?:[^()]|\([^()]*\))*)\)')
+
+        def _sub2(m, nm=nm):
+            e = m.group(2)
+            if (nm not in e or 'uintptr_t' in e
+                    or not re.search(r'[&|^*/%<>-]|\+(?!\+)', e)):
+                return m.group(0)
+            new = _wrap(e)
+            if new != e:
+                count[0] += 1
+            return '%s%s)' % (m.group(1), new)
+        body = pat2.sub(_sub2, body)
+    return body, count[0]
+
+
 def _is_crt_name(nm):
     """Would a free function called this collide with a declaration the headers already give us?"""
     if not nm:
@@ -1960,6 +2050,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             continue
         native_body = re.sub(r'\(\s*uint32_t\s*\)\s*\(?%s\b' % re.escape(_nm),
                              '(uint32_t)(uintptr_t)(%s' % _nm, native_body)
+    # a typed pointer in a numeric context is the pointer-width hazard itself: the guest held the
+    # address in a register, so the native body needs its VALUE, taken through uintptr_t
+    native_body, _ptr_fixed = _ptr_arith_to_int(
+        native_body,
+        (set([self_var] if self_var else []) | set(ptr_locals or []) | set(ptr_params or [])))
+    if _ptr_fixed:
+        hazards_frame.append('converts a typed pointer to an integer value %d time(s) where the '
+                             'guest used its address as data (through uintptr_t)' % _ptr_fixed)
 
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'

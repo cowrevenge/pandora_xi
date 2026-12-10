@@ -31,7 +31,7 @@ uint32_t eax;
             else
             {
                 eax = 0u;
-                ecx = self + 0x6cu;
+                ecx = (uint32_t)(uintptr_t)(self) + 0x6cu;
 L_101577a3: ;
                 t1 = xi_ld32(XI_PTR(unsigned char *, arg1 + eax * 4u));
                 xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t1));
