@@ -514,7 +514,11 @@ def x87_rewrite(rest):
                 pos = m.end()
                 continue
             out = out[:m.start()] + repl(parts[1].strip()) + out[end:]
-            pos = m.start() + 32
+            # resume AT the replacement, not past it: a nested `fr(g, fr(g, x))` begins inside the
+            # 15-character `xi_fr(pnx_fcw, ` prefix we just wrote, and skipping it refused the unit
+            # for a helper we already model (564 of them). Our own output cannot re-match: the
+            # matcher needs a word boundary before the name, and `xi_fr(` has none.
+            pos = m.start()
     # ST(i) is the vendor's own macro (runtime/guest.h: (g->st[(g->top+(i))&7u])). It reads the
     # stack the shim owns, so it becomes a call to xi_st with the same index
     out = re.sub(r'(?<![\w.])ST\s*\(\s*([^()]*?)\s*\)', r'xi_st(pnx_st, pnx_top, \1)', out)
