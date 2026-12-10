@@ -2127,7 +2127,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return None
         return _out
 
-    def callN_sub(helper, tgt, tail, tail_semi=True):
+    def _inside_return(txt, s):
+        """Is the span at `s` already the operand of a `return`?
+
+        The lift writes `return cow_tailcall(g, ...)`, so a rule that emits its own `return` there
+        produces `return return f(x);` - which is what cost two x64 errors. Find where the statement
+        begins and look for a return in what remains; casts and parentheses between the return and the
+        call do not matter, because they are all inside the same statement.
+        """
+        k = max(txt.rfind(';', 0, s), txt.rfind('{', 0, s), txt.rfind('}', 0, s),
+                txt.rfind(':', 0, s))
+        return re.search(r'\breturn\b', txt[k:s]) is not None
+
+    def callN_sub(helper, tgt, tail, tail_semi=True, in_return=False):
         # `tail_semi` is only consulted by the cow_tailcall branch: it says whether the guest's
         # ';' follows the call, which is what makes a `return` we write here a legal statement.
         ent = registry.get('%08x' % tgt)
@@ -2258,10 +2270,21 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                 'after the jmp)' % (tgt, len(out_regs)))
                 return None
             if _cret == 'void' and ret_kind == 'void':
+                if in_return:
+                    # the lift already wrote `return cow_tailcall(...)`, and `return <void call>;` is
+                    # legal in a void function (C99 6.8.6.4) - which is also what the guest did
+                    hazards.append('tail call to 0x%x (%s): written inside the units own return, so '
+                                   'the native form is just the call' % (tgt, ent['name']))
+                    return _call
                 hazards.append('tail call to 0x%x (%s): neither side returns a value, so the native '
                                'form is the call followed by a bare return' % (tgt, ent['name']))
                 return '%s; return' % _call
             if _cret != 'void' and ret_kind != 'void':
+                if in_return:
+                    hazards.append('tail call to 0x%x (%s): already the operand of a return, so the '
+                                   'native form is the call and the guest return supplies the rest'
+                                   % (tgt, ent['name']))
+                    return _call
                 hazards.append('tail call to 0x%x (%s): the callee produced the value this unit '
                                'returns, so the native form returns it' % (tgt, ent['name']))
                 return 'return %s' % _call
@@ -2288,7 +2311,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # a statement of its own - the span covers the call's parentheses and the guest's ';' stays
             # where it was, so ask before emitting it
             repl = callN_sub(helper, tgt, tail,
-                             tail_semi=(out[e:].lstrip()[:1] == ';'))
+                             tail_semi=(out[e:].lstrip()[:1] == ';'),
+                             in_return=_inside_return(out, s))
             if repl is None or repl == out[s:e]:
                 continue
             out = out[:s] + repl + out[e:]
