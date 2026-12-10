@@ -29305,3 +29305,11 @@ entry,class,hazard,why_it_matters
 10070ca0,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10070ca0,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10070ca0,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10057bd0,YmSchedulerTask,pointer field self->field_0x0 used as a value (1 site(s)),pointer width: 32-bit guest code moved addresses in ints
+10057bd0,YmSchedulerTask,"treats ptr as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10157720,CTkInputCtrl,float store to self->field_0x8c (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10157720,CTkInputCtrl,float store to self->field_0x90 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10157720,CTkInputCtrl,image global 0x10329a08u,pointer width: 32-bit guest code moved addresses in ints
+10157720,CTkInputCtrl,image global 0x106218b8u,pointer width: 32-bit guest code moved addresses in ints
+10157720,CTkInputCtrl,image global 0x106218bau,pointer width: 32-bit guest code moved addresses in ints
+10157720,CTkInputCtrl,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints

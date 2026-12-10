@@ -16223,6 +16223,22 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10057bd0": {
+  "arg_types": [
+   "struct YmSchedulerTask *"
+  ],
+  "block_entries": false,
+  "header": "YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset_10057bd0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "1005dff0": {
   "arg_types": [
    "uint32_t",
@@ -69504,6 +69520,27 @@
   "name": "CTkInputCtrl_fn_101576f0",
   "ret": "u32",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10157720": {
+  "arg_types": [
+   "struct CTkInputCtrl *",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkInputCtrl_fn_10157720_10157720.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CTkInputCtrl_fn_10157720",
+  "ret": "void",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },

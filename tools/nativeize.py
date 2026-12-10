@@ -1273,8 +1273,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return '(%s)(uintptr_t)(%s)' % (ctype, inner)
 
         out = re.sub(r'\((%s)\)\s*\(([^()]*(?:\([^()]*\)[^()]*)*)\)' % INT_CASTS, sub, out)
-        out = re.sub(r'\((%s)\)\s*\b(%s)\b' % (INT_CASTS, alt),
-                     lambda m: '(%s)(uintptr_t)(%s)' % (m.group(1), m.group(2)), out)
+        # and a cast written on a NAME must not stop at the name when the name is the base of a
+        # member or subscript access: `(uint32_t)self->field_0x0` is ALREADY a cast of the field
+        # value (postfix `->` binds tighter than a cast), so the parentheses have to cover the whole
+        # postfix chain. Wrapping only the name moved the `->` onto the integer and x64 said
+        # "member reference type 'uint32_t' is not a pointer" (0x10057bd0, pass 16). With no postfix
+        # the new group is empty and this is the same replacement it always was.
+        _post = r'((?:\s*->\s*\w+|\s*\[[^\]\n]*\])*)'
+        out = re.sub(r'\((%s)\)\s*\b(%s)\b%s' % (INT_CASTS, alt, _post),
+                     lambda m: '(%s)(uintptr_t)(%s%s)'
+                     % (m.group(1), m.group(2), (m.group(3) or '').strip()), out)
         if out != text:
             hazards.append('routes an integer cast of a pointer through uintptr_t (a cast rise '
                            'wrote on a register that our typing made a pointer)')
@@ -3074,6 +3082,39 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # a rewrite that removes a statement can cut a vendor comment block in half (the tail-call
     # emitter did exactly that to 1028a040). This is the LAST place it can be fixed: after it, the
     # text is the file, and x64 cannot read past an unclosed comment.
+    # --- a cast that wraps ONLY the base of a member access is the same defect arriving from a
+    # different pass (line 3058 and the pointer-field crossing at line 2000 both write casts around
+    # names). It is never what the guest did: the machine loaded the FIELD, so the cast belongs on
+    # the value. Move the closing parenthesis across the postfix chain. If the shape is absent this
+    # returns the text unchanged.
+    def _repair_cast_base(body):
+        names = sorted(set([self_var] if self_var else []) | set(ptr_locals or {})
+                       | set(ptr_params or []), key=len, reverse=True)
+        names = [n for n in names if n and re.fullmatch(r'[A-Za-z_]\w*', n)]
+        if not names:
+            return body, 0
+        alt = '|'.join(re.escape(n) for n in names)
+        cast = r'(?:\(\s*(?:u?int(?:8|16|32|64)_t|uintptr_t|intptr_t|size_t)\s*\)\s*)+'
+        # `(casts)(name)` then the closes of the OUTER casts, then the postfix chain. The chain has
+        # to end up inside the parentheses around the name; the outer closes stay where they are,
+        # so the parenthesis count of the line never changes.
+        pat = re.compile(r'(%s)\(\s*(%s)\s*\)((?:\)\s*)*)((?:->\s*\w+|\[[^\]\n]*\])*)'
+                         % (cast, alt))
+
+        def sub(m):
+            post = (m.group(4) or '').strip()
+            if not post:
+                return m.group(0)                  # not a member access: leave the cast alone
+            return '%s(%s%s)%s' % (m.group(1), m.group(2), post, m.group(3) or '')
+
+        new, n = pat.subn(sub, body)
+        return new, n
+
+    native_body, _n_castbase = _repair_cast_base(native_body)
+    if _n_castbase:
+        hazards_frame.append('moves %d cast(s) from the base of a member access onto its value '
+                             '(a cast that wraps only `self` asks the compiler for a member of an '
+                             'integer; the guest read the field)' % _n_castbase)
     _unbal = native_body.count('/*') - native_body.count('*/')
     if _unbal > 0:
         native_body = native_body.rstrip() + (
@@ -3296,6 +3337,7 @@ def main():
     os.makedirs(JUDGE_SRC, exist_ok=True)
     registry = load_registry()          # so a call can target a unit we made native on an earlier pass
     done, refusals = 0, []
+    touched = set()                           # entries this run considered; see _write_report
     for fn in sorted(os.listdir(LIFTED)):
         m = re.fullmatch(r'cow_([0-9a-f]{8})\.c', fn)
         if not m:
@@ -3303,6 +3345,7 @@ def main():
         e = m.group(1)
         if wanted is not None and e not in wanted:
             continue
+        touched.add(e)
         cls = oracle.get(e)
         txt = open(os.path.join(LIFTED, fn), encoding='utf-8', errors='replace').read()
         probe = txt.split('/* COW_ADAPTER BEGIN')[0]
@@ -3349,21 +3392,37 @@ def main():
     # chunks. PNX_APPEND=1 makes a chunk ADD to the two reports instead of clobbering the previous
     # chunk's; unset, the behaviour is exactly what it was.
     _append = os.environ.get('PNX_APPEND') == '1'
-    _mode = 'a' if _append else 'w'
-    with open(HAZARDS, _mode, encoding='utf-8', newline='') as fh:
-        w = csv.writer(fh)
-        if _mode == 'w' or not (os.path.exists(HAZARDS) and os.path.getsize(HAZARDS)):
-            w.writerow(['entry', 'class', 'hazard', 'why_it_matters'])
-        for e, c, h in UNIT_HAZARDS:
-            w.writerow([e, c, h, 'pointer width: 32-bit guest code moved addresses in ints'])
-    with open(REFUSALS, _mode, encoding='utf-8', newline='') as fh:
-        w = csv.writer(fh)
-        if _mode == 'w' or not (os.path.exists(REFUSALS) and os.path.getsize(REFUSALS)):
-            w.writerow(['entry', 'class', 'why'])
-        w.writerows(refusals)
+    # Both reports used to be opened 'w' unless PNX_APPEND=1, and that env var is the CHUNKED
+    # driver's knob, not a promise a one-off call makes: `nativeize --entries <two units>` replaced
+    # types/HAZARDS.csv (29,307 rows at HEAD) and build/native_refusals.csv - the blocker census the
+    # board reads - with its own two rows, quietly (pass 16). Only a FULL run replaces a report now;
+    # a narrower run keeps every row for an entry it did not consider and replaces the rows for the
+    # entries it did, so it can neither wipe the table nor duplicate a row.
+    _full = not (args.entries or args.cls or args.limit) and not _append
+
+    def _write_report(path, header, rows):
+        keep = []
+        if not _full and os.path.exists(path) and os.path.getsize(path):
+            with open(path, encoding='utf-8', newline='') as fh:
+                for r in csv.reader(fh):
+                    if not r or r[0] == header[0] or r[0] in touched:
+                        continue               # old header, or this run has a newer answer
+                    keep.append(r)
+        with open(path, 'w', encoding='utf-8', newline='') as fh:
+            w = csv.writer(fh)
+            w.writerow(header)
+            w.writerows(keep)
+            w.writerows(rows)
+        return len(keep) + len(rows)
+
+    _n_haz = _write_report(HAZARDS, ['entry', 'class', 'hazard', 'why_it_matters'],
+                           [[e, c, h, 'pointer width: 32-bit guest code moved addresses in ints']
+                            for e, c, h in UNIT_HAZARDS])
+    _n_ref = _write_report(REFUSALS, ['entry', 'class', 'why'], refusals)
     by = collections.Counter(r[2].split(' ')[0] + ' ' + r[2].split(' ')[1] for r in refusals)
     print('native units written : %d  -> src/native/' % done)
-    print('refused              : %d  -> build/native_refusals.csv' % len(refusals))
+    print('refused              : %d  -> build/native_refusals.csv (%d rows kept in the census,'
+          ' %s)' % (len(refusals), _n_ref, 'full run replaced it' if _full else 'merged'))
     for k, c in by.most_common(8):
         print('   %6d  %s' % (c, k))
     return 0
