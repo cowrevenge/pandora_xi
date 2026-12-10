@@ -524,9 +524,10 @@ def x87_rewrite(rest):
     out = re.sub(r'\bg->st\s*\[', 'pnx_st[', out)
     out = re.sub(r'\bg->top\b', '(*pnx_top)', out)
     out = re.sub(r'\bg->fcw\b', 'pnx_fcw', out)
-    return out, (None if not re.search(
-        r'(?<![\w.])(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem|ST)\s*\('
-        r'|\bg->(?:st|top|fcw)\b', out) else ['leftover'])
+    _surv = sorted({m.group(1) for m in re.finditer(
+        r'(?<![\w.])(fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem|ST)\s*\(',
+        out)} | {'g->' + m for m in re.findall(r'\bg->(st|top|fcw)\b', out)})
+    return out, (None if not _surv else _surv)
 
 
 X87_USE = re.compile(r'(?<![\w.])(?:\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)|ST)\s*\(')
@@ -1923,11 +1924,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # (`Name: cow_lift_10246930`), and the gate used to refuse a unit for its own name
     _scan = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
     _scan = re.sub(r'//[^\n]*', ' ', _scan)
-    _COW_OK = (r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dlo|entry_at|block_entry'
+    _COW_OK = (r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dhi|dlo|entry_at|block_entry'
                r'|tick|lift_[0-9a-f]{6,8})')
     # these are not 'a vendor helper' - they are a guest call, the guest frame, and x87, and the
     # goal asks for the class blocking the most of the build, which needs the classes to be true
-    _COW_OTHER = r'(?:tailcall|frame|fsw_g|fsw|take_float)'
+    _COW_OTHER = (r'(?:tailcall|frame|fsw_g|fsw|take_float|append_string'
+                  r'|repne_scasb_find_zero|fn_[0-9a-f]{6,8})')
     if re.search(r'\brt_[a-z_]+\s*\(|\brd\d+\(|\bwr\d+\(|COW_IMG'
                  r'|\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r')\w+\s*\('
                  r'|\bcow_(?:' + _COW_OTHER + r')\s*\('
@@ -1944,6 +1946,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('guest frame cow_frame', r'\bcow_frame\s*\('),
             ('x87 helper (docs/FLOAT_RULE.md)',
              r'\bcow_(?:fsw_g|fsw|take_float)\s*\('),
+            ('guest call (direct call to another lifted unit)',
+             r'\bcow_fn_[0-9a-f]{6,8}\s*\('),
+            ('guest string helper (not modelled)',
+             r'\bcow_(?:append_string|repne_scasb_find_zero)\s*\('),
             ('vendor helper call (not modelled)',
              r'\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r')\w+\s*\('),
             ('runtime helper (the guest model leaking in)', r'\brt_[a-z_]+\s*\('),

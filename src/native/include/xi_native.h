@@ -95,6 +95,22 @@ static inline int64_t cow_muls(uint32_t a, uint32_t b)
     return (int64_t)(int32_t)a * (int64_t)(int32_t)b;
 }
 static inline uint32_t cow_qlo(int64_t q) { return (uint32_t)(uint64_t)q; }
+static inline uint32_t cow_dlo(double d)
+{
+    /* the vendor's own definition (layout/cow_rise.h): the low half of the IEEE-754 bits */
+    uint64_t u;
+    memcpy(&u, &d, 8);
+    return (uint32_t)u;
+}
+
+static inline uint32_t cow_dhi(double d)
+{
+    /* the vendor's own definition (layout/cow_rise.h): the high half */
+    uint64_t u;
+    memcpy(&u, &d, 8);
+    return (uint32_t)(u >> 32);
+}
+
 static inline uint32_t cow_qhi(int64_t q) { return (uint32_t)((uint64_t)q >> 32); }
 #endif /* COW_LAYOUT_RISE_H */
 
