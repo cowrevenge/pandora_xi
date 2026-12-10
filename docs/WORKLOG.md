@@ -136,3 +136,48 @@ were one class seen from three sides: a HOST POINTER where a 32-bit GUEST ADDRES
 switch whose arms all return), two callee-arity (`YmSchedulerTask_IncTag` expects 5, the call site
 has 2 - the callee's out-parameters and x87 state the caller never passes), and four
 pointer/int mixes in typed-class field access. Those are goal step 1 (type it), next pass.
+
+## 2026-12-10 (pass 3) - the class the whole build waits on: its own callees
+
+**Class taken.** The refusal census (clause-level, `0x…` and digits normalised) is not a list of
+odd shapes - it is a dependency list:
+
+    4,931  callee ADDR not native yet (cow_thiscall)
+    4,588  bridge target ADDR not native yet
+    3,781  callee ADDR not native yet (cow_cdecl)
+    1,414  callee ADDR reads/writes machine registers (n_in N, n_outs N)
+
+and 753 units wait on ONE address (`0x10311bf0`), which itself waits on one callee. So "the class
+blocking the most of the build" is *the unit's callee*, and the chains stop at the same rule: we
+refused to call a native callee that declares the registers it reads (`in_edx`) or writes
+(`out_eax`), because the call helpers never modelled register effects.
+
+**The decision, and why it is honest.** The caller is the only party that can answer that question.
+It has the registers as locals, so it hands over `edx` for an input. For an output there is nothing
+to hand over, so it passes the address of a scratch local - which is exactly what the guest call did
+at that site: the callee changed a register nobody here reads. Both claims are logged in
+`types/HAZARDS.csv` and the judge decides, the same deal as every other conversion in this tree.
+Anything we cannot name (an x87 parameter, a tail parameter that is neither a register slot nor a
+call argument) keeps the old refusal with the same reason - the generator does not get to guess a
+signature.
+
+**Fixed as goal step 4 (this class's own x64 errors), each measured with build/x64_groups.py**
+
+- `*out_ecx = self;` - the guest stored a POINTER into what our marshalling makes a `uint32_t *`.
+- `XI_CAST(unsigned char *, self)` truncates a host pointer to 32 bits; `XI_PTRP` is the macro that
+  means this, and it now covers `XI_CAST` as well as `XI_PTR` (5 units).
+- `too few arguments, expected 8, have 5` - we consulted the registry counters, which do not cover
+  the x87 parameters a callee declares. We now consult the callee's own HEADER, and if it declares
+  more than the call site supplies we fill or refuse - never emit a short call.
+- `call to undeclared function cow_append_string` - a vendor runtime helper that SHIPPED because
+  my final gate only named the helpers I had happened to see. It now catches any `cow_*` call
+  except the bit/math helpers our header transcribes from the vendor, and names the cause.
+
+**Numbers.** native 5,120 -> **5,515**; units on disk 5,519; judged gold (survived sabotage) 4,242
+-> **4,258**; x64 compile failures 8 -> **11 on a bigger tree** (the 191 new units brought 8 of
+their own, still listed); x64 DLL **LINKED, 5,508 objects, 0 linker errors**.
+
+**Left in this class, named.** 11 x64 failures: two `use of undeclared identifier` (`buf`, `eax`),
+two callee-arity, and seven single-occurrence pointer/int mixes in typed-class field access. Those
+are goal step 1 - type the class - not a rewrite bug. 96 rows are still queued for judging and the
+loop is resumable.

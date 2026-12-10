@@ -6,24 +6,26 @@
 
 
 
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 24.1% native, 19.7% judged gold
 
-x64 DLL: LINKED (5,535 objects) | x64 errors 4 | pointer-width warnings 0 (the family is -Werror) | x86 errors 2, 73 unmeasured | updated 2026-12-10 17:23 JST, commit 0123ead
+x64 DLL: LINKED (5,535 objects) | x64 errors 4 | pointer-width warnings 0 (the family is -Werror) | x86 errors 2, 73 unmeasured | updated 2026-12-10 17:33 JST, commit a973f9b
 
 ```
 native   #####...............  24.1%  5,190 / 21,505 functions
-judged   ####................  19.7%  4,242 / 21,505
+judged   ####................  19.7%  4,244 / 21,505
 typed    #################...  86.5%  428 / 495 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 5,190 | 24.1% |
-| of which judged gold | 4,242 | 81.7% |
-| compiled x64, not judged yet | 944 | 4.4% |
-| judged, failed (vendor lift is the reference) | 1,106 | 5.1% |
+| of which judged gold | 4,244 | 81.8% |
+| compiled x64, not judged yet | 942 | 4.4% |
+| judged, failed (vendor lift is the reference) | 1,163 | 5.4% |
 | still vendor lift, not native yet | 16,315 | 75.9% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -40,13 +42,15 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: untypeable address expression (image global + register index, base+index) and the pointer/address boundary, +609 native, +282 gold, x64 errors 21 -> 8
+Last pass: the units wait on their own callees: register-declaring native callees now callable, +395 native, +16 gold, x64 errors 8 -> 11
 
 Two numbers, on purpose: **native** is what the tree says it is; **judged gold** is what
 the 32-bit judge proved equal to the original and that survived the sabotage control.
 Compiled is a third, separate number (x64 5,186 ok, x86 5,115 ok of 5,519 units on disk).
 
 <!-- PANDORA-STATUS:END -->
+
+
 
 
 
