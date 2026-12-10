@@ -5,6 +5,7 @@
 uint32_t GeneratorRelease_CopyFromPtr(uint32_t *dst, uint32_t *src, uint32_t *out_edx)
 {
     uint32_t edx = 0u;
+    uint32_t eax = 0u;
 edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u))));
     *(uint32_t *)((char *)(dst) + 0u) = (uint32_t)(edx);
 ;

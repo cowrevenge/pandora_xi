@@ -173,6 +173,12 @@ static inline void xi_fpush(double *st, unsigned *top, double v)
     *top = (*top - 1u) & 7u;
     st[*top] = v;
 }
+static inline double xi_st(const double *st, const unsigned *top, unsigned i)
+{
+    /* the vendor's own definition (runtime/guest.h: ST(i) = g->st[(g->top+(i))&7u]) */
+    return st[(*top + i) & 7u];
+}
+
 static inline double xi_fpop(double *st, unsigned *top)
 {
     double v = st[*top];

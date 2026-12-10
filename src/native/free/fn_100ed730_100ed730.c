@@ -12,11 +12,10 @@ uint32_t cf;
     uint32_t sf;
     uint32_t t1;
     uint32_t zf;
-    const uint32_t in_cf = in_cf;
-    const uint32_t in_zf = in_zf;
-    const uint32_t in_sf = in_sf;
-    const uint32_t in_of = in_of;
-    const uint32_t in_pf = in_pf;
+
+
+
+
 
     ecx = 1u;
     cf = in_cf;

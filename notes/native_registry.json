@@ -49105,12 +49105,12 @@
    "uint32_t"
   ],
   "block_entries": false,
-  "header": "abs_10162cc0.h",
+  "header": "fn_10162cc0_10162cc0.h",
   "n_in": 0,
   "n_outs": 0,
   "n_plain": 0,
   "n_stack": 3,
-  "name": "abs",
+  "name": "fn_10162cc0",
   "ret": "u32",
   "self": false,
   "typed_class": false,
@@ -77224,12 +77224,11 @@
   "arg_types": [
    "uint32_t",
    "uint32_t",
-   "uint32_t",
    "uint32_t"
   ],
   "block_entries": false,
   "header": "png_get_uint_16_102c4582.h",
-  "n_in": 3,
+  "n_in": 2,
   "n_outs": 0,
   "n_plain": 1,
   "n_stack": 0,
@@ -80289,12 +80288,11 @@
  "1031667e": {
   "arg_types": [
    "uint32_t",
-   "uint32_t *",
-   "uint32_t"
+   "uint32_t *"
   ],
   "block_entries": false,
   "header": "free_NLG_Notify_1031667e_1031667e.h",
-  "n_in": 1,
+  "n_in": 0,
   "n_outs": 0,
   "n_plain": 2,
   "n_stack": 0,

@@ -105,10 +105,23 @@ def _arg_type(decl):
     return (m.group(1) + m.group(2)).strip()
 
 
+# Names the headers xi_native.h pulls in (<math.h>, <string.h>, <stdlib.h>) already declare at
+# file scope. A lifted function called abs is real (the game has one) and redeclaring it with our
+# signature is a compile error, so it gets namespaced the way the reserved names already do.
+CRT_NAMES = frozenset((
+    'abs', 'labs', 'div', 'ldiv', 'free', 'malloc', 'calloc', 'realloc', 'exit', 'abort',
+    'getenv', 'atof', 'atoi', 'strtod', 'strtol', 'strtoul', 'bsearch', 'qsort',
+    'pow', 'fabs', 'floor', 'ceil', 'sqrt', 'sin', 'cos', 'tan', 'exp', 'log', 'log10', 'fmod',
+    'printf', 'sprintf', 'snprintf', 'sscanf', 'vprintf',
+))
+
+
 def _is_crt_name(nm):
     """Would a free function called this collide with a declaration the headers already give us?"""
     if not nm:
         return False
+    if nm in CRT_NAMES:
+        return True
     return nm.startswith(CRT_PREFIX) or nm in ('main', 'wmain')
 
 
@@ -202,7 +215,7 @@ FLOAT_WRITE_OPS = {'wrf32', 'wrf64'}
 GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
                   ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
 # x87 / float-stack helpers: a native unit may not use these until docs/FLOAT_RULE.md's model lands
-X87_SUPPORTED = ('fr', 'fpush', 'fpop')
+X87_SUPPORTED = ('fr', 'fpush', 'fpop', 'ST')
 
 
 def _balanced_args(text, open_idx):
@@ -222,7 +235,7 @@ def _balanced_args(text, open_idx):
 def x87_rewrite(rest):
     '''Rewrite the modelled x87 helpers. Returns (text, unsupported_or_None).'''
     names = set(re.findall(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|'
-                           r'fprem)\s*\(', rest))
+                           r'fprem|(?<![\w.])ST)\s*\(', rest))
     names = {n.split('(')[0].strip() for n in names}
     bad = sorted(n for n in names if n not in X87_SUPPORTED)
     if bad:
@@ -251,6 +264,9 @@ def x87_rewrite(rest):
                 continue
             out = out[:m.start()] + repl(parts[1].strip()) + out[end:]
             pos = m.start() + 32
+    # ST(i) is the vendor's own macro (runtime/guest.h: (g->st[(g->top+(i))&7u])). It reads the
+    # stack the shim owns, so it becomes a call to xi_st with the same index
+    out = re.sub(r'(?<![\w.])ST\s*\(\s*([^()]*?)\s*\)', r'xi_st(pnx_st, pnx_top, \1)', out)
     out = re.sub(r'(?<![\w.])fpop\s*\(\s*g\s*\)', 'xi_fpop(pnx_st, pnx_top)', out)
     # the state the helpers used to reach through g. Both are PARAMETERS THE SHIM OWNS (it seeds and
     # copies them back), so they are already pointers: taking & of one is a pointer-to-pointer.
@@ -258,11 +274,11 @@ def x87_rewrite(rest):
     out = re.sub(r'\bg->top\b', '(*pnx_top)', out)
     out = re.sub(r'\bg->fcw\b', 'pnx_fcw', out)
     return out, (None if not re.search(
-        r'(?<![\w.])(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\('
+        r'(?<![\w.])(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem|ST)\s*\('
         r'|\bg->(?:st|top|fcw)\b', out) else ['leftover'])
 
 
-X87_USE = re.compile(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)\s*\(')
+X87_USE = re.compile(r'(?<![\w.])(?:\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)|ST)\s*\(')
 # rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
 OFF = r'(?:0x([0-9a-fA-F]+)|(\d+))u?'
 # A file-scope symbol we invent must not be one the implementation already owns. `_errcode` is
@@ -997,12 +1013,24 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if 'esp' in left:
             return None, None, None, 'touches the guest stack (esp) plus %s' % ','.join(left)
         return None, None, None, 'writes machine %s' % ','.join(left)
+    # rise's own entry bindings: `const uint32_t in_cf = g->cf;`. These are already the shape we
+    # want - a named input the shim fills - so CONSUME them: register the field as a parameter and
+    # delete the line. Left alone, the read pass below rewrites the right-hand side and the unit
+    # ends up with a parameter and a self-initialised local of the same name.
+    _bind = re.compile(r'(?m)^[ \t]*(?:const\s+)?(?:uint32_t|unsigned)\s+(in_\w+)\s*=\s*g->('
+                       + _mach + r')\s*;\s*$')
+    for _m in _bind.finditer(rest):
+        _nm, _fl = _m.group(1), _m.group(2)
+        if _nm not in in_regs and _nm not in set(param_names):
+            in_regs[_nm] = _fl
+    rest = _bind.sub('', rest)
     # inline reads of the machine: `if (g->eax == 0)` never got a binding line. Turn each one
     # into a parameter and let the shim fill it from the Guest, so the native unit still has no g->.
     regs_read = set(re.findall(r'g->(' + _mach + r')', rest))
     for r in sorted(regs_read):
         pname = 'in_' + r
-        if pname in set(in_regs) | {self_var} | {v for v, _o in stack_args_vars}:
+        if pname in (set(in_regs) | {self_var} | set(param_names) | set(types)
+                     | {v for v, _o in stack_args_vars}):
             pname = 'machine_' + r
         in_regs[pname] = r
         rest = re.sub(r'g->%s\b' % r, pname, rest)
@@ -1020,7 +1048,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     for _r in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp'):
         if not re.search(r'(?<![\w.])%s(?![\w])' % _r, rest):
             continue
-        if _r in types or _r in in_regs or _r == self_var:
+        if _r in types or _r in in_regs or _r == self_var or _r in set(param_names):
             continue
         if re.search(r'\b(?:uint32_t|int|unsigned(?:\s+int)?|uint8_t|uint16_t)\s+%s\s*[;=,)]' % _r, rest):
             continue                      # the body declares it itself; a parameter would duplicate it
@@ -1867,7 +1895,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     _decl = set()
     for _a in args:
         _decl.add(_a.rsplit(' ', 1)[-1].lstrip('*'))
-    for _m in re.finditer(r'(?:const\s+)?[A-Za-z_][\w ]*\s+\**([A-Za-z_]\w*)\s*(?:=|;|,)',
+    for _m in re.finditer(r'(?m)^[ \t]*(?:const\s+)?(?!return\b|case\b|else\b|goto\b'
+                          r'|break\b|continue\b|if\b|while\b|do\b)'
+                          r'[A-Za-z_][\w ]*\s+\**([A-Za-z_]\w*)\s*(?:=|;|,)',
                           native_body):
         _decl.add(_m.group(1))
     _need = []

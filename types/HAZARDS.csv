@@ -8949,7 +8949,6 @@ entry,class,hazard,why_it_matters
 102c3440,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset -1",pointer width: 32-bit guest code moved addresses in ints
 102c4582,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 102c4582,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +1",pointer width: 32-bit guest code moved addresses in ints
-102c4582,,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints
 102c4582,,declares the bare register edx as a machine input,pointer width: 32-bit guest code moved addresses in ints
 102c828e,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +9",pointer width: 32-bit guest code moved addresses in ints
 102c828e,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +100",pointer width: 32-bit guest code moved addresses in ints
@@ -9759,7 +9758,6 @@ entry,class,hazard,why_it_matters
 1031667e,,"treats base as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
 1031667e,,"treats base as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
 1031667e,,"treats base as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
-1031667e,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
 10316dd0,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10316dd0,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10317270,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_NLG_Notify_1031667e(uint32_t eax, uint32_t *ebp, uint32_t eax);
+void free_NLG_Notify_1031667e(uint32_t eax, uint32_t *ebp);

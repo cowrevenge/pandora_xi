@@ -4,7 +4,7 @@
 
 uint32_t free_convertTOStoQNaN_1031b1ac(uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-const double xin0 = ST(0);
+const double xin0 = xi_st(pnx_st, pnx_top, 0);
 
     if ((in_eax & 0x80000u) == 0u) goto L_1031b1b9;
     return 7u;

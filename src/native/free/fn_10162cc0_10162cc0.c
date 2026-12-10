@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10162cc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "abs_10162cc0.h"
+#include "fn_10162cc0_10162cc0.h"
 
-uint32_t abs(uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t fn_10162cc0(uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
 uint32_t eax;
     uint32_t esi;

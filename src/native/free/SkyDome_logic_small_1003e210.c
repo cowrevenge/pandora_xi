@@ -12,8 +12,7 @@ unsigned cf;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const uint32_t in_cf = in_cf;
-    const uint32_t in_of = in_of;
+
 
     t1 = xi_ld8(self + (2));
     eax = (in_eax & 0xffffff00u) | t1;

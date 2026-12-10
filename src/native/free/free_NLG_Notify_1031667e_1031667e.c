@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_NLG_Notify_1031667e_1031667e.h"
 
-void free_NLG_Notify_1031667e(uint32_t eax, uint32_t *ebp, uint32_t eax)
+void free_NLG_Notify_1031667e(uint32_t eax, uint32_t *ebp)
 {
     uint32_t v = 0u;
 const uint32_t base = 0x103D0370u;

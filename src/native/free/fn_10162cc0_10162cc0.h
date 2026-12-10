@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t abs(uint32_t arg1, uint32_t arg2, uint32_t arg3);
+uint32_t fn_10162cc0(uint32_t arg1, uint32_t arg2, uint32_t arg3);

@@ -1,10 +1,12 @@
 # Pandora XI
 
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 21.9% native, 17.5% judged gold
 
-x64 DLL: LINKED (4,783 objects) | x64 errors not measured for 4,716 | pointer-width warnings gate open | updated 2026-12-10 13:17 JST, commit 4e2f623
+x64 DLL: LINKED (4,865 objects) | x64 errors not measured for 1,179 | pointer-width warnings gate open | updated 2026-12-10 13:48 JST, commit 13bf5fc
 
 ```
 native   ####................  21.9%  4,716 / 21,505 functions
@@ -28,7 +30,7 @@ typed    #################...  86.5%  428 / 495 classes
 | Unknown fields | 1,619 |
 | Conflicts | 1,245 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 9,890 |
+| HAZARDS.csv rows | 9,888 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 4,055 | untypeable address expression 3,199 | guest plumbing left after rewrite 2,109 | x87 opcode not modelled 621 | ambiguous this pointer 558 | caller word float/int conflict 239
 
@@ -38,9 +40,11 @@ Last pass: not recorded yet (notes/last_pass.json)
 
 Two numbers, on purpose: **native** is what the tree says it is; **judged gold** is what
 the 32-bit judge proved equal to the original and that survived the sabotage control.
-Compiled is a third, separate number (x64 0 ok, x86 0 ok of 4,855 units on disk).
+Compiled is a third, separate number (x64 3,537 ok, x86 0 ok of 4,855 units on disk).
 
 <!-- PANDORA-STATUS:END -->
+
+
 A complete rewrite and homage 64-bit game engine designed for LandSandBoat.
 
 The real code comes from `vendor/cow_ffxi_disassembly` (FFXiMain.dll as proven C, every function named).
