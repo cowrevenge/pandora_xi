@@ -1,0 +1,68 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100df7c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "huffman_encode_buffer_100df7c0.h"
+#include "huffman_encode_buffer_inner_step_100df6e0.h"
+
+uint32_t huffman_encode_buffer(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t loc_4;
+    uint32_t t1;
+    uint32_t t2;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    t1 = arg4 * 8u - 8u;
+    if (arg2 == 0u)
+    {
+        eax = 0u;
+        loc_4 = t1;
+        goto L_100df828;
+    }
+    loc_4 = t1;
+    eax = 0u;
+    edi = 0u;
+L_100df7e5: ;
+    if (eax + xi_ld32(XI_PTR(unsigned char *, arg5 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi)) * 4u + 0x600u)) >= loc_4) goto L_100df838;
+    ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi));
+    edx = xi_ld32(XI_PTR(unsigned char *, arg5 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi)) * 4u + 0x600u));
+    ebx = eax + xi_ld32(XI_PTR(unsigned char *, arg5 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi)) * 4u + 0x600u));
+    t2 = arg5 + ecx * 4u + 0x200u;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+    huffman_encode_buffer_inner_step(arg3 + 1u, arg4 - 1u, eax, t2, 4u, 0u, edx);
+    if (edi + 1u < arg2)
+    {
+        eax = ebx;
+        edi = edi + 1u;
+        goto L_100df7e5;
+    }
+    eax = ebx;
+L_100df828: ;
+    xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)(1u));
+    return eax + 8u;
+L_100df838: ;
+    if (arg4 >= arg2 + 1u) goto L_100df84c;
+    return 0xffffffffu;
+L_100df84c: ;
+    edi = arg3;
+    eax = 0u;
+    ecx = arg4 >> 2u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    ecx = arg4 & 3u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)(uint8_t)eax)); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+    esi = arg1;
+    edi = arg3 + 1u;
+    ecx = arg2 >> 2u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    ecx = arg2 & 3u;
+    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+    xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)(0u));
+    return arg2 * 8u + 8u;
+    return eax;
+}
