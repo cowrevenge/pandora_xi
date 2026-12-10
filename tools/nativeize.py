@@ -1069,7 +1069,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 i = k + 1
         return ''.join(outp)
 
+    def _starts_as_pointer_cast(e):
+        """Does this expression already arrive as a host pointer? `(unsigned char *)(uintptr_t)(x)`
+        and `(char *)y` are the shapes our own crossings emit; treating them as a GUEST address would
+        pick XI_PTR, which truncates to 32 bits - the exact pointer-width error this build forbids.
+        """
+        s = e.strip()
+        return bool(re.match(r'^\(\s*(?:const\s+)?[A-Za-z_][\w ]*\s*\*\s*\)', s))
+
     def _is_ptr_expr(e):
+        if _starts_as_pointer_cast(e):
+            return True
         names = _ptr_names()
         if not names:
             return False
@@ -1478,8 +1488,33 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # Only a FUNCTION-SCOPE declaration counts. `case 0u: { uint32_t eax; ... return eax; }`
         # declares eax six scopes away from the `return eax;` after the switch, and trusting it is
         # what produced 'use of undeclared identifier eax' at the tail of that switch.
-        if re.search(r'(?m)^[ \t]{0,4}(?:const\s+)?(?:uint32_t|int|unsigned(?:\s+int)?|uint8_t'
-                     r'|uint16_t)\s+%s\s*[;=,)]' % _r, rest):
+        # a stack argument can be NAMED after a register (`uint32_t eax = rd32(sp0 + 8u);`), and
+        # then the stack/frame loops already declared it: guarding only against param_names/in_regs/
+        # types produced 'redefinition of parameter eax' twice in one header
+        if _r in {v for v, _o in stack_args_vars} \
+                or _r in {n for n, _c, _w in frame_args.values()}:
+            continue
+        # and the body's own declaration may use ANY integer spelling the lifts emit. This list was
+        # written when they only ever said uint32_t, so `int32_t eax = ...` was invisible to it and
+        # we declared a second `eax` over the top ('redefinition of eax with a different type')
+        if re.search(r'(?m)^[ \t]{0,4}(?:const\s+)?(?:u?int(?:8|16|32|64)_t|long|unsigned'
+                     r'(?:\s+long)?|unsigned(?:\s+int)?|size_t|short|int|char|float|double|bool)'
+                     r'\s+%s\s*[;=,)]' % _r, rest):
+            # ... but WHERE does it declare it? A body that reads a register before the line that
+            # declares it is 'use of undeclared identifier' at x64, and the hoist that would fix it
+            # is not a line we can prepend here (it took x64 errors from 1 to 16 when tried). So
+            # refuse, with the register and the reason named: the vendor lift stays the reference and
+            # the next pass sees the cause in the map instead of a compiler log.
+            _no = re.sub(r'/\*.*?\*/', ' ', rest, flags=re.S)
+            _no = re.sub(r'//[^\n]*', ' ', _no)
+            _dm = re.search(r'(?m)^[ \t]*(?:const\s+)?(?:u?int(?:8|16|32|64)_t|long|unsigned'
+                            r'(?:\s+long)?|unsigned(?:\s+int)?|size_t|short|int|char|float|double'
+                            r'|bool)\s+%s\s*=' % _r, _no)
+            _um = re.search(r'(?<![\w.])%s\b' % _r, _no)
+            if _dm and _um and _um.start() < _dm.start():
+                return None, None, None, ('the body uses the register %s before the line that '
+                                          'declares it (needs a hoist this pass has not earned)'
+                                          % _r)
             continue                      # the body declares it itself; a parameter would duplicate it
         in_regs[_r] = _r
         hazards_frame.append('declares the bare register %s as a machine input' % _r)
@@ -2208,6 +2243,55 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return '%s%s = (%s)(uintptr_t)(%s);' % (m.group(1), _nm, _ct, rhs)
 
         out = _pat.sub(_into_pointer, out)
+
+    # A rewrite that wraps an expression can unbalance the statement it touched (three nested
+    # `(uint32_t)(uintptr_t)` and a stray `)` is 'extraneous ) before ;' at x64). Better to refuse
+    # the unit with the line quoted than to ship a file the compiler cannot read: the vendor lift
+    # stays the reference and the cause lands in the map. Measured over the whole body, not line by
+    # line - a call that spans four lines is balanced only at its end, and a line-wise test would
+    # condemn every one of them.
+    _bal = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
+    _bal = re.sub(r'//[^\n]*', ' ', _bal)
+    # strings and chars carry parentheses that are not syntax (`rt_fatal(g, site, "smile :)"`) - they
+    # must not decide this test, or the guard would refuse units that compile today (and cost gold)
+    _bal = re.sub(r'"(?:\\.|[^"\\])*"', 'S', _bal)
+    _bal = re.sub(r"'(?:\\.|[^'\\])*'", 'S', _bal)
+    if _bal.count('(') != _bal.count(')'):
+        _depth = 0
+        _bad_line = ''
+        for _ln_no, _ln in enumerate(_bal.splitlines(), 1):
+            _depth += _ln.count('(') - _ln.count(')')
+            if _depth < 0:
+                _bad_line = 'line %d: %s' % (_ln_no, ' '.join(_ln.split())[:70])
+                break
+        if not _bad_line:
+            _bad_line = 'the body ends with %d unclosed parenthesis(s)' % _depth
+        return None, None, None, ('a rewrite of ours left unbalanced parentheses (%s)' % _bad_line)
+
+    # --- a name the body reads with nothing declaring it is a compile error we are about to ship.
+    # This is the compiler's own rule, applied here: seven register names, and for each one, is there
+    # ANY declaration before the first use - a parameter, a machine input, a stack or frame argument,
+    # or a declaration line? The register-hoist loop above cannot answer it (other passes have
+    # already edited the body by then; that is how 'use of undeclared identifier edx' got shipped),
+    # but the gate reads the text that is about to become a file.
+    _already_declared = (set(param_names) | set(in_regs) | {v for v, _o in stack_args_vars}
+                         | {v for v, _c, _w in frame_args.values()} | set(ptr_locals or [])
+                         | set(ptr_params or []) | set(types) | {self_var} - {None})
+    _body_nc = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
+    _body_nc = re.sub(r'//[^\n]*', ' ', _body_nc)
+    for _rg in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp'):
+        if _rg in _already_declared:
+            continue
+        _u = re.search(r'(?<![\w.])%s\b' % _rg, _body_nc)
+        if not _u:
+            continue
+        _d = re.search(r'(?:const\s+)?(?:u?int(?:8|16|32|64)_t|long|unsigned(?:\s+long)?'
+                       r'|unsigned(?:\s+int)?|size_t|short|int|char|float|double|bool)\s+%s\s*[=;]'
+                       % _rg, _body_nc)
+        if _d and _d.start() < _u.start():
+            continue
+        return None, None, None, ('the body reads the register %s with nothing declaring it before '
+                                  'the use (a pass removed or never emitted its declaration)' % _rg)
 
     # --- name WHAT was left behind before the gate condemns the unit. A bucket that says only
     # 'guest call helper' cannot be planned against; these clauses tell the next pass which import

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSchedulerTask_YmSchedulerTask_GetRuntimeClass_10063050.h"
 
-uint32_t YmSchedulerTask_YmSchedulerTask_GetRuntimeClass(uint32_t self, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_edx)
+uint32_t YmSchedulerTask_YmSchedulerTask_GetRuntimeClass(struct YmSchedulerTask *self, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_edx)
 {
 /* sub ecx, 0x34 modifies flags and ecx, but since we don't return ecx or flags explicitly 
        (and the judge compares eax/edx/memory), we just need to ensure the logic flows.

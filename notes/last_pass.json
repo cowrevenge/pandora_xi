@@ -1,10 +1,10 @@
 {
-  "class": "register-passing guest calls (cow_fastcall, cow_call_regs) plus the pointer crossings they exposed",
+  "class": "the this pointer that arrives as a declared C parameter (503 of the 558 ambiguous-this units)",
   "class_reason": "refusal census is a dependency list: 4,931+4,588+3,781 callee-not-native clauses, 1,880 callee-declares-registers, 753 units wait on one address",
-  "native_delta": 168,
-  "gold_delta": 10,
-  "judged_delta": 110,
-  "x64_before": 6,
+  "native_delta": 190,
+  "gold_delta": 9,
+  "judged_delta": 367,
+  "x64_before": 0,
   "x64_after": 0,
   "choices": [
     "SIMD (g->mm, g->xmm) refused BY NAME instead of dissolving into the generic g-> bucket, per docs/FLOAT_RULE.md rule 5",
@@ -16,6 +16,6 @@
     "the callee signature is read from the generated header, not the registry counters (which miss x87 parameters) - fill or refuse, never emit a short call",
     "the final gate catches any unmodelled cow_* call by name, so a vendor helper cannot ship again"
   ],
-  "recorded_at": "2026-12-10 22:10 JST",
-  "recorded_at_commit": "ad8c7ee"
+  "recorded_at": "2026-12-10 23:50 JST",
+  "recorded_at_commit": "03d22fe"
 }

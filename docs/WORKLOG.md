@@ -428,3 +428,86 @@ named by the vendor's own comment) is now measurable but unanswered; and the big
 blockers by unit count are `bridge target not native yet` 4,041, `untypeable address expression` 1,514,
 `guest plumbing left after rewrite` 1,475, `ambiguous this pointer` 558, `caller word float/int
 conflict` 239, SIMD 151.
+
+---
+
+## Pass 9 (2026-12-11): the object that arrives as a parameter was being called ambiguous
+
+**Class taken, priced before writing.** With the refusal map honest at last (pass 8), the biggest
+class released by ONE rule was `ambiguous this pointer` - 614 units whose whole wait chain reduces to
+that clause, 679 including the `saved_esi` variant. Before touching it I asked what those bodies
+actually say (build/self_probe.py). 558 units, and the answer is not ambiguity:
+**503 declare the object as a real C parameter of the lift** (`uint32_t cow_fn_x(Guest* g, uint32_t
+self)`), 36 bind it from a provable address (`= COW_IMG(...)` / `= rd32(global)`), and 12 mention
+`self` with no declaration at all. We only ever looked for the binding line
+`const uint32_t self = g->ecx;`, so a lift that hands us the object as a parameter - the shape the
+goal asks for - was refused with a word that described our blindness.
+
+**The decision.** A parameter named `self` IS the object: it becomes a pointer parameter (`struct X *`
+when the class is typed, `unsigned char *` when only the layout is unknown), it is declared once, in
+its own position, and no `g->` marshalling is emitted for it because it does not come from a register.
+Three follow-on claims had to be true at the same time, and each is recorded rather than assumed: the
+type table keeps the pointer type (the parameter loop would otherwise re-type the object as a plain
+integer and undo every field claim); the signature counters stop counting the object twice (`declared
+= self + n_plain + n_stack` is what every caller compares its call site to - counting it twice made
+this unit look like it took an extra argument and refused every call to it); and the registry says
+`self: true` so callers can still treat it as a method. Controls are in
+build/control_self_param.py against the INSTALLED file: the five units that broke, a negative set
+(a `self` that is neither parameter, binding, nor address stays refused), and the regression set (a
+unit that binds `self = g->ecx` still marshals from the register).
+
+**What this class then created at x64 (goal step 4), each read from the source.** x64 went 0 -> 5:
+1. `int32_t eax = ...` in a body plus our own `uint32_t eax` machine input: 'redefinition of eax with
+   a different type'. The loop that declares a bare register asks whether the body declares it itself,
+   but the type list it recognises was written when lifts only said `uint32_t`. Widened to every
+   integer spelling the lifts emit.
+2. `uint32_t eax = rd32(sp0 + 8u)` is a STACK ARGUMENT named after a register, already declared by the
+   stack/frame loop; the bare-register loop declared `eax` again. 'redefinition of parameter eax'.
+3. `self = XI_PTR(unsigned char *, (unsigned char *)(uintptr_t)(arg_0x4))` - XI_PTR truncates to 32
+   bits because its argument is normally a GUEST address; when the argument already IS a host pointer
+   the answer is XI_PTRP, and `_is_ptr_expr` did not recognise a leading pointer-type cast, so it
+   picked the truncating one - the exact pointer-width error this build keeps as -Werror.
+4. One unit shipped a statement our own wraps left with unbalanced parentheses ('extraneous ) before
+   ;'). The answer is not to ship it and hope the reader notices: the gate now refuses a body whose
+   parentheses do not balance and quotes the line, with strings and comments stripped so a `":)"` in
+   a message cannot condemn a unit. Measured effect: 5 units refused, all of them ones that would not
+   have compiled - the registry did not shrink by anything else.
+
+**A fix that did not survive its own measurement.** The last failure was
+`YmGenerater_fn_10049520`: the body reads `edx` in a call six lines above the line that declares it
+(`uint32_t edx = rd32(eax3 + 0x1cu);`), which C calls 'use of undeclared identifier'. The obvious
+answer - hoist the declaration - was written, run, and REVERTED: it took x64 errors from 1 to 16,
+because the place I prepend declarations is shared with the frame and scratch locals and a hoisted
+register above them changes what the later passes see. What shipped instead is the honest guard: at
+the gate, where the finished body text is visible, a body that reads one of the seven registers with
+nothing declaring it before the use is refused with the register named. It refuses exactly one unit,
+and the cause is in the map instead of a build log nobody reads. Two related traps recorded on the
+way: a guard inside the register loop never fired because other passes had already edited the body
+(move the check to where the text is final), and a comment mentioning a register name must not count
+as a use (strip comments first).
+
+**A number the board got wrong, and why it will not again.** After this drain the board printed
+`judged gold 0` while the store held 4,329 gold rows. `tier` lives in the row dict and the prover
+rewrites rows; `verified` is kept in its own file and stamped back - and the last tool to write the
+store (the control pass) had not stamped. So the rule is now mechanical: stamp after EVERY writer,
+then print the board (build/stamp_judged.py reports 'rows re-stamped N', which is the proof that the
+stamp was missing). Judged gold is 4,290 of 5,634 native; the store says gold 4,329 with 4,305
+verified.
+
+**Numbers (all measured).**
+
+| | pass 8 end | now |
+| :-- | --: | --: |
+| native typed C | 5,444 | 5,634 (+190) |
+| units on disk | 5,950 | 6,161 (+211) |
+| judged gold (of native) | 4,291 | 4,290 |
+| store gold / verified | 4,330 / 4,299 | 4,329 / 4,305 |
+| x64 errors | 0 | 0 |
+| x86 errors | 0 | 0 |
+| x64 DLL | LINKED | LINKED (6,177 objects, 0 linker errors) |
+
+**Left open, named.** `guest plumbing left after rewrite` is 1,523 (now with named causes and
+surviving fragments, so it is a queue); untypeable address expression 1,518; `bridge target not native
+yet` 4,034 - the hot bottom is still `0x10311bf0` (618 bridge callers plus 174/136 more), which waits
+on `0x10312eed` and its fastcall callees; `caller word float/int conflict` 239; SIMD 151; and the
+import class (IAT calls the vendor already named in a comment) is measured but unanswered.

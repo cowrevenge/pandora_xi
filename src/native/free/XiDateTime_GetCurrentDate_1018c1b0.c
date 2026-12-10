@@ -1,0 +1,24 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c1b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiDateTime_GetCurrentDate_1018c1b0.h"
+#include "XiDateTime_GetTotalDays_1018bd30.h"
+#include "XiDateTime_XiDateTime_split_game_time_1018bfa0.h"
+#include "XiDateTime_ctor_v_1018bbb0.h"
+
+void XiDateTime_GetCurrentDate(unsigned char *self, uint32_t *out_ptr, uint32_t sp0)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+const unsigned char *saved_ecx = pnx_sp0 + (-4);
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+
+    (XiDateTime_ctor_v(XI_PTRP(uint32_t *, saved_ecx)), 0u);
+
+    const uint32_t eax = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, 0x1065cb1cu));
+
+    (XiDateTime_XiDateTime_split_game_time(XI_PTRP(struct XiDateTime *, saved_ecx), eax), 0u);
+
+    *(uint32_t *)((char *)(out_ptr) + 0u) = (uint32_t)(xi_ld32(pnx_sp0 + (-4)));
+;
+}
