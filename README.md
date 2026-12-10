@@ -2,24 +2,26 @@
 
 
 
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 21.9% native, 17.5% judged gold
+## Pandora XI: 21.9% native, 18.4% judged gold
 
-x64 DLL: LINKED (4,865 objects) | x64 errors not measured for 1,179 | pointer-width warnings gate open | updated 2026-12-10 13:48 JST, commit 13bf5fc
+x64 DLL: LINKED (4,865 objects) | x64 errors 9 | pointer-width warnings 0 (the family is -Werror) | x86 errors 9 | updated 2026-12-10 14:47 JST, commit 1969333
 
 ```
 native   ####................  21.9%  4,716 / 21,505 functions
-judged   ####................  17.5%  3,765 / 21,505
+judged   ####................  18.4%  3,967 / 21,505
 typed    #################...  86.5%  428 / 495 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 4,716 | 21.9% |
-| of which judged gold | 3,765 | 79.8% |
-| compiled x64, not judged yet | 0 | 0.0% |
-| judged, failed (vendor lift is the reference) | 716 | 3.3% |
+| of which judged gold | 3,967 | 84.1% |
+| compiled x64, not judged yet | 740 | 3.4% |
+| judged, failed (vendor lift is the reference) | 871 | 4.1% |
 | still vendor lift, not native yet | 16,789 | 78.1% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -36,13 +38,15 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: not recorded yet (notes/last_pass.json)
+Last pass: scalar Guest fields hoisted (flags/TEB/MXCSR) + ST(i) modelled + vendor entry bindings consumed, +64 native, +202 gold, x64 errors 21 -> 17
 
 Two numbers, on purpose: **native** is what the tree says it is; **judged gold** is what
 the 32-bit judge proved equal to the original and that survived the sabotage control.
-Compiled is a third, separate number (x64 3,537 ok, x86 0 ok of 4,855 units on disk).
+Compiled is a third, separate number (x64 4,707 ok, x86 4,707 ok of 4,855 units on disk).
 
 <!-- PANDORA-STATUS:END -->
+
+
 
 
 A complete rewrite and homage 64-bit game engine designed for LandSandBoat.

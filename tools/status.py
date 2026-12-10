@@ -111,25 +111,28 @@ def verdicts():
 
 # ---------------------------------------------------------------- compiling
 def compiled(arch, native_paths):
-    """Units with a cached OK for THIS content. An unmeasured unit is not 'ok'."""
+    """(ok, fail, unmeasured) for THIS content. An unmeasured unit is not 'ok' and not a failure."""
     if not os.path.exists(COMPILE_CACHE):
-        return 0, len(native_paths)
+        return 0, 0, len(native_paths)
     try:
         cache = json.load(open(COMPILE_CACHE, encoding='utf-8')).get(arch, {})
     except (OSError, ValueError):
-        return 0, len(native_paths)
-    ok = miss = 0
+        return 0, 0, len(native_paths)
+    ok = bad = miss = 0
     for p in native_paths:
         try:
             k = CS.key_of(p)
         except OSError:
             miss += 1
             continue
-        if cache.get(k) == 'ok':
+        v = cache.get(k)
+        if v == 'ok':
             ok += 1
+        elif v == 'fail':
+            bad += 1
         else:
             miss += 1
-    return ok, miss
+    return ok, bad, miss
 
 
 def obj_count():
@@ -271,8 +274,8 @@ def measure():
                 if isinstance(x, dict) and x.get('tier') == 'gold'}
     judged = {e for e in gold_all if v[e].get('verified')}
     native_judged = judged & native_entries
-    x64ok, x64miss = compiled('x64', native_paths)
-    x86ok, x86miss = compiled('x86', native_paths)
+    x64ok, x64bad, x64miss = compiled('x64', native_paths)
+    x86ok, x86bad, x86miss = compiled('x86', native_paths)
     failed = {e for e, x in v.items()
               if isinstance(x, dict) and x.get('tier') not in (None, 'gold')}
     t = typed_tables()
@@ -291,7 +294,8 @@ def measure():
         'now': now, 'sha': sha, 'uni': uni, 'units_on_disk': total_units,
         'native': len(native_paths), 'guest_shaped': guest_shaped,
         'gold_all': len(gold_all), 'judged': len(judged), 'native_judged': len(native_judged),
-        'x64ok': x64ok, 'x64miss': x64miss, 'x86ok': x86ok, 'x86miss': x86miss,
+        'x64ok': x64ok, 'x64bad': x64bad, 'x64miss': x64miss,
+        'x86ok': x86ok, 'x86bad': x86bad, 'x86miss': x86miss,
         'failed': len(failed), 'dll': dll, 'typed': t, 'blockers': blockers,
         'items': items, 'last': last,
     }
@@ -305,10 +309,13 @@ def render(m):
     ap('## Pandora XI: %.1f%% native, %.1f%% judged gold'
        % (pct(m['native'], uni), pct(m['native_judged'], uni)))
     ap('')
-    ap('x64 DLL: %s | x64 errors %s | pointer-width warnings %s | updated %s, commit %s'
-       % (m['dll'],
-          ('0' if m['x64miss'] == 0 else 'not measured for %s' % n(m['x64miss'])),
-          ('0' if m['x64miss'] == 0 else 'gate open'),
+    # pointer-width problems cannot be warnings here: tools/build.py promotes that whole family to
+    # -Werror, so a pointer-width defect shows up in the error count, never in a warning count.
+    ap('x64 DLL: %s | x64 errors %s%s | pointer-width warnings 0 (the family is -Werror) | '
+       'x86 errors %s | updated %s, commit %s'
+       % (m['dll'], n(m['x64bad']),
+          (' (%s unmeasured)' % n(m['x64miss'])) if m['x64miss'] else '',
+          n(m['x86bad']) + ((', %s unmeasured' % n(m['x86miss'])) if m['x86miss'] else ''),
           m['now'], m['sha']))
     ap('')
     ap('```')

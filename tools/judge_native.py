@@ -37,6 +37,62 @@ _NATIVE_INDEX = None
 _NATIVE_COUNT = -1
 
 
+_REG = None
+
+
+def _registry():
+    global _REG
+    if _REG is None:
+        p = os.path.join(ROOT, 'notes', 'native_registry.json')
+        try:
+            _REG = json.load(open(p, encoding='utf-8'))
+        except (OSError, ValueError):
+            _REG = {}
+    return _REG
+
+
+def callee_closure(entry, depth=3, cap=24):
+    """Generated files of the native units this unit calls, transitively and bounded.
+
+    A call we rewrote into a real call is a link dependency the prover must satisfy. Depth and cap
+    exist because a chain through the menu system would otherwise drag hundreds of units into one
+    exe, and a row that needs that many callees is telling us something else.
+    """
+    reg = _registry()
+    if not reg:
+        return []
+    by_name = {}
+    for e, x in reg.items():
+        nm = (x or {}).get('name')
+        if nm:
+            by_name.setdefault(nm, []).append(e)
+    call = re.compile(r'(?<![\w.])([A-Za-z_]\w*)\s*\(')
+    out, seen, frontier = [], {entry}, [entry]
+    for _round in range(depth):
+        nxt = []
+        for e in frontier:
+            for p in native_files_for(e):
+                if not p.endswith('.c'):
+                    continue
+                try:
+                    t = open(p, encoding='utf-8', errors='replace').read()
+                except OSError:
+                    continue
+                for nm in call.findall(t):
+                    for ce in by_name.get(nm, ()):
+                        if ce in seen:
+                            continue
+                        seen.add(ce)
+                        out.extend(native_files_for(ce))
+                        nxt.append(ce)
+                        if len(out) >= cap:
+                            return out
+        frontier = nxt
+        if not frontier:
+            break
+    return out
+
+
 def native_files_for(entry):
     """Every generated file belonging to one entry: <name>_<entry>.{c,h}.
 
@@ -81,6 +137,10 @@ def assemble(entries):
         # compiles a flat tree, so a header that resolves on disk would still be 'file not found'
         # here, and the prover files that as nocompile for the whole chunk.
         want = []
+        # a real call to another native unit is a real LINK dependency (LNK2019 otherwise)
+        for path in callee_closure(e):
+            if not os.path.exists(os.path.join(TREE, os.path.basename(path))):
+                shutil.copy(path, TREE)
         for path in native_files_for(e):
             shutil.copy(path, TREE)
             if path.endswith('.c'):
