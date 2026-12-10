@@ -1,0 +1,15 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10281bd0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "SqgxTexture_bit_math_small_a_10281bd0.h"
+
+void SqgxTexture_bit_math_small_a(uint32_t param_1, uint32_t param_2, uint32_t param_3)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    xi_st32(XI_PTR(unsigned char *, 0x1099d61cu + 4u * (uint32_t)(param_1 * 10)), (uint32_t)(param_2));
+      xi_st32(XI_PTR(unsigned char *, 0x1099d620u + 4u * (uint32_t)(param_1 * 10)), (uint32_t)(param_3));
+      return;
+/* COW_LIFTED END */
+}

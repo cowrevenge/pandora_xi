@@ -695,6 +695,33 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         alt = '|'.join(re.escape(n) for n in sorted(names, key=len, reverse=True))
         return bool(re.search(r'\b(%s)\b' % alt, _mask_loaders_of(e)))
 
+    def _is_address_arith(e):
+        """Can this expression be typed as an address? identifiers, literals and arithmetic only.
+
+        A call or a subscript in an address is a different claim (it needs the callee or the array
+        to be typed first), so it stays refused. COW_IMG is allowed because that is how the lift
+        names an image global, and the value it denotes is the guest address.
+        """
+        if not e or not e.strip():
+            return False
+        if '->' in e or '[' in e or '?' in e or ',' in e:
+            return False
+        # every name must be a variable, a cast to a known integer type, or COW_IMG - never a call
+        for m in re.finditer(r'([A-Za-z_]\w*)\s*\(', e):
+            nm = m.group(1)
+            if nm != 'COW_IMG' and nm not in ('uint8_t', 'uint16_t', 'uint32_t', 'uint64_t',
+                                              'int8_t', 'int16_t', 'int32_t', 'int64_t',
+                                              'unsigned', 'size_t', 'uintptr_t', 'intptr_t'):
+                return False
+        rest = re.sub(r'COW_IMG\s*\([^()]*\)', ' X ', e)
+        rest = re.sub(r'\(\s*(?:u?int(?:8|16|32|64)_t|long|unsigned|size_t|uintptr_t|intptr_t)\s*\)',
+                      ' ', rest)
+        rest = re.sub(r'\b0[xX][0-9a-fA-F]+[uUlL]*\b|\b\d+[uUlL]*\b', ' ', rest)
+        if not re.search(r'[A-Za-z_]\w+', rest):
+            return False                      # all constants: the fold above should have had it
+        return bool(re.fullmatch(r'[A-Za-z_0-9 \t\r\n+*/%&|^<>()-]*', rest))
+
+
     def _xiptr(ctype, expr):
         """The boundary, chosen from what the expression actually is.
 
@@ -1234,6 +1261,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                'the boundary macro at that point, %s at offset %+d'
                                % (base[:40], tag, off))
                 return 'PTR:%s + (%d)' % (_xiptr('unsigned char *', base), off), ''
+        # the displacement is a VALUE, not a number: `COW_IMG(0x1034f4a0u) + eax * 8u` is an array
+        # indexed by a register, `eax + edi` is base plus index. The guest had this expression in
+        # the address position of a load or a store, which is the evidence; type the whole thing as
+        # the address and let the one boundary macro convert it. Logged, never trusted.
+        if _is_address_arith(expr):
+            hazards.append('treats %s as an address (the displacement is a value, not a constant); '
+                           'converted at the single boundary in xi_native.h' % expr[:60])
+            return 'PTR:%s' % _xiptr('unsigned char *', expr), ''
         return None, 'address expression we cannot type: %s' % expr[:48]
 
     if X87_USE.search(rest):

@@ -1,0 +1,69 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a1840.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "TextInputFiles_ValidateRecord6x3D_101a1840.h"
+#include "TextInputFiles_ClearRecord6x3D_101a17e0.h"
+
+uint32_t TextInputFiles_ValidateRecord6x3D(unsigned char *self, uint32_t in_edx, uint32_t *out_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    eax = 0u;
+    edx = in_edx;
+L_101a1846: ;
+    if (xi_ld8(XI_PTRP(unsigned char *, eax + self + 0x172u)) == 0u) goto L_101a1857;
+    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, eax + self + 0x172u));
+    if ((int32_t)(eax + 1u) < 9)
+    {
+        eax = eax + 1u;
+        goto L_101a1846;
+    }
+    eax = eax + 1u;
+L_101a1857: ;
+    if (eax != 9u)
+    {
+        edi = 0u;
+    }
+    else
+    {
+        edi = 1u;
+    }
+    edx = (uint32_t)(uintptr_t)(self + 4u);
+    esi = 6u;
+L_101a1869: ;
+    eax = 0u;
+L_101a186b: ;
+    if (xi_ld8(XI_PTR(unsigned char *, eax + edx)) == 0u) goto L_101a1877;
+    if ((int32_t)(eax + 1u) < 61)
+    {
+        eax = eax + 1u;
+        goto L_101a186b;
+    }
+    eax = eax + 1u;
+L_101a1877: ;
+    if (eax == 0x3du)
+    {
+        edi = edi + 1u;
+    }
+    if (esi != 1u)
+    {
+        edx = edx + 0x3du;
+        esi = esi - 1u;
+        goto L_101a1869;
+    }
+    edx = edx + 0x3du;
+    if (edi == 0u) goto L_101a1891;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = (uint32_t)(uintptr_t)((TextInputFiles_ClearRecord6x3D((uint32_t)(uintptr_t)(self)), 0u));
+    return t1 & 0xffffff00u;
+L_101a1891: ;
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
+}
