@@ -217,7 +217,8 @@ def _ptr_arith_to_int(body, names):
         return out
     for nm in ordered:
         # 1. an assignment whose right side does arithmetic with a pointer
-        pat = re.compile(r'(?m)^(\s*)([A-Za-z_]\w*)\s*=\s*([^;]*\b%s\b[^;]*);' % re.escape(nm))
+        pat = re.compile(r'(?m)^(\s*)([A-Za-z_]\w*)\s*=(?!=)\s*([^;]*\b%s\b[^;]*);'
+                          % re.escape(nm))
 
         def _sub(m, nm=nm):
             if m.group(2) in names or m.group(2) in decl_ptr or '[' in m.group(2):
@@ -232,7 +233,7 @@ def _ptr_arith_to_int(body, names):
         # the guest address must be taken as a value - and the first version only knew assignments,
         # which left 'incompatible pointer to integer conversion initializing uint32_t'.
         patd = re.compile(r'(?m)^(\s*)((?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
-                          r'[A-Za-z_]\w*(?:\s+[A-Za-z_]\w*)*\s+)(\w+)\s*=\s*([^;]*\b%s\b[^;]*);'
+                          r'[A-Za-z_]\w*(?:\s+[A-Za-z_]\w*)*\s+)(\w+)\s*=(?!=)\s*([^;]*\b%s\b[^;]*);'
                           % re.escape(nm))
 
         def _subd(m, nm=nm):
@@ -330,7 +331,7 @@ def _ptr_arith_to_int(body, names):
         body = pat4.sub(_sub4, body)
         # 5. an output slot: `*out_ecx = self;` - the guest stored a POINTER into what is a uint32_t
         #    slot in our marshalling, so the slot needs the address VALUE
-        pat5 = re.compile(r'(?m)^(\s*\*out_[A-Za-z_]\w*\s*=\s*)([^;]*\b%s\b[^;]*);'
+        pat5 = re.compile(r'(?m)^(\s*\*out_[A-Za-z_]\w*\s*=(?!=)\s*)([^;]*\b%s\b[^;]*);'
                           % re.escape(nm))
 
         def _sub5(m, nm=nm):
@@ -1440,7 +1441,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # x87 pass's, mm/xmm are SIMD state we have not modelled, and both now refuse by name below.
     _scalar = (r'cf|pf|af|zf|sf|of|df|c0|c1|c2|c3|fswx|fs_base|mxcsr|top|fcw|eip')
     _mach = _gpr + '|' + _scalar
-    rest = re.sub(r'g->(' + _mach + r')\s*=\s*([^;]+);', _w, rest)
+    rest = re.sub(r'g->(' + _mach + r')\s*=(?!=)\s*([^;]+);', _w, rest)
     if re.search(r'g->\w+\s*=[^=]', rest):
         left = sorted(set(re.findall(r'g->(\w+)\s*=', rest)))
         if left == ['esp']:
@@ -2551,9 +2552,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         def sub_decl(m):
             r = _fix_assign(m.group(1), m.group(2))
             return r if r else m.group(0)
-        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=\s*([^;]+);\s*$', sub_decl,
-                      text, flags=re.M)
-        text = re.sub(r'^\s*(\w+)\s*=\s*([^;]+);\s*$', sub_decl, text, flags=re.M)
+        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=(?!=)\s*([^;]+);\s*$',
+                      sub_decl, text, flags=re.M)
+        text = re.sub(r'^\s*(\w+)\s*=(?!=)\s*([^;]+);\s*$', sub_decl, text, flags=re.M)
         if ret_kind != 'void':
             def sub_ret(m):
                 if _is_ptr_expr(m.group(1)):
