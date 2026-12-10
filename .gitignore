@@ -28,3 +28,8 @@ __pycache__/
 *.bak-pass9*
 tools/*.bak*
 build/native_dump/
+
+*.bak
+*.bak-pass*
+*.pre_*.bak
+*.orig
