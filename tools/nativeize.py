@@ -983,7 +983,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         hazards_frame.append('models x87 with a local st[]/top and an fcw input '
                              '(docs/FLOAT_RULE.md rule 2: the store is the contract)')
     _gpr = r'eax|ecx|edx|ebx|esi|edi|ebp'
-    _mach = _gpr + r'|cf|pf|af|zf|sf|of|df|top|eip' if block_entries else _gpr
+    # The Guest's SCALAR members (runtime/guest.h): the flags, the condition codes the x87 sets, the
+    # guest TEB base and MXCSR. They get exactly the treatment the GPRs get - the shim is the only
+    # place allowed to name the machine. The arrays (st[], mm[], xmm[]) deliberately do NOT: st is the
+    # x87 pass's, mm/xmm are SIMD state we have not modelled, and both now refuse by name below.
+    _scalar = (r'cf|pf|af|zf|sf|of|df|c0|c1|c2|c3|fswx|fs_base|mxcsr|top|fcw|eip')
+    _mach = _gpr + '|' + _scalar
     rest = re.sub(r'g->(' + _mach + r')\s*=\s*([^;]+);', _w, rest)
     if re.search(r'g->\w+\s*=[^=]', rest):
         left = sorted(set(re.findall(r'g->(\w+)\s*=', rest)))
@@ -1001,6 +1006,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             pname = 'machine_' + r
         in_regs[pname] = r
         rest = re.sub(r'g->%s\b' % r, pname, rest)
+    if re.search(r'\bg->(?:mm|xmm)\b', rest):
+        # SIMD state is real guest state we have not modelled; name it instead of hiding it in a
+        # generic bucket the next pass cannot plan against (the same rule FLOAT_RULE.md applies to an
+        # unmodelled x87 opcode)
+        _simd = sorted({m for m in re.findall(r'\bg->(mm|xmm)\b', rest)})
+        return None, None, None, ('SIMD state not modelled: g->%s (runtime/simd.h); the lift needs '
+                                  'MMX/SSE registers a native unit does not have' % '/'.join(_simd))
     if re.search(r'\bg->', rest):
         return None, None, None, 'reads g-> outside the bindings'
     # a register the binding pass never saw (a Ghidra lift that just names `esi`): declare it as a
@@ -1893,7 +1905,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         tail += ('    for (unsigned i = 0; i < 8u; ++i) g->st[i] = pnx_st_v[i];\n'
                  '    g->top = pnx_top_v;\n')
     for r in outs:
-        tail += '    g->%s = out_%s_v;\n' % (r, r)
+        # a uint8 Guest field copied back from a uint32 out-parameter needs the cast the vendor's own
+        # REGS_STORE uses, or we silently widen the guest's byte state to four bytes in the shim
+        _cw = ('(uint8_t)' if r in ('cf', 'pf', 'af', 'zf', 'sf', 'of', 'df',
+                                    'c0', 'c1', 'c2', 'c3', 'fswx')
+               else ('(uint16_t)' if r == 'fcw' else ''))
+        tail += '    g->%s = %sout_%s_v;\n' % (r, _cw, r)
     _argv = ', '.join((['pnx_entry'] if block_entries else [])
                       + [('XI_PTR(uint32_t *, %s)' % p) if p in ptr_params else p
                        for p in param_names if p != 'pnx_entry']

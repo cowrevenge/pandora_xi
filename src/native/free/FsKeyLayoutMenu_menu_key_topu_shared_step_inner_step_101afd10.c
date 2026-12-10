@@ -1,0 +1,160 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101afd10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step_101afd10.h"
+
+uint32_t FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step(uint32_t arg1, uint32_t in_df)
+{
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+
+    if ((XI_GLOBAL(uint32_t, 0x1037c3dcu)) == arg1)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x1037c3dcu));
+        goto L_101afef5;
+    }
+    edi = 0x10662c40u;
+    eax = 0u;
+    ecx = 0x40u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    XI_GLOBAL(uint32_t, 0x10662c4bu) = (uint8_t)(0x30u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c42u) = (uint8_t)(0x31u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c43u) = (uint8_t)(0x32u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c44u) = (uint8_t)(0x33u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c45u) = (uint8_t)(0x34u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c46u) = (uint8_t)(0x35u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c47u) = (uint8_t)(0x36u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c48u) = (uint8_t)(0x37u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c49u) = (uint8_t)(0x38u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c4au) = (uint8_t)(0x39u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c5eu) = (uint8_t)(0x41u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c70u) = (uint8_t)(0x42u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c6eu) = (uint8_t)(0x43u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c60u) = (uint8_t)(0x44u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c52u) = (uint8_t)(0x45u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c61u) = (uint8_t)(0x46u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c62u) = (uint8_t)(0x47u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c63u) = (uint8_t)(0x48u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c57u) = (uint8_t)(0x49u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c64u) = (uint8_t)(0x4au);
+;
+    XI_GLOBAL(uint32_t, 0x10662c65u) = (uint8_t)(0x4bu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c66u) = (uint8_t)(0x4cu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c72u) = (uint8_t)(0x4du);
+;
+    XI_GLOBAL(uint32_t, 0x10662c71u) = (uint8_t)(0x4eu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c58u) = (uint8_t)(0x4fu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c59u) = (uint8_t)(0x50u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c50u) = (uint8_t)(0x51u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c53u) = (uint8_t)(0x52u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c5fu) = (uint8_t)(0x53u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c54u) = (uint8_t)(0x54u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c56u) = (uint8_t)(0x55u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c6fu) = (uint8_t)(0x56u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c51u) = (uint8_t)(0x57u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c6du) = (uint8_t)(0x58u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c55u) = (uint8_t)(0x59u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c6cu) = (uint8_t)(0x5au);
+;
+    XI_GLOBAL(uint32_t, 0x10662c4cu) = (uint8_t)(0x2du);
+;
+    XI_GLOBAL(uint32_t, 0x10662c73u) = (uint8_t)(0x2cu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c74u) = (uint8_t)(0x2eu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c5au) = (uint8_t)(0x5bu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c5bu) = (uint8_t)(0x5du);
+;
+    XI_GLOBAL(uint32_t, 0x10662cd2u) = (uint8_t)(0x3au);
+;
+    XI_GLOBAL(uint32_t, 0x10662c67u) = (uint8_t)(0x3bu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c6bu) = (uint8_t)(0x5cu);
+;
+    XI_GLOBAL(uint32_t, 0x10662cd0u) = (uint8_t)(0x5eu);
+;
+    XI_GLOBAL(uint32_t, 0x10662cd1u) = (uint8_t)(0x40u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c4du) = (uint8_t)(0x3du);
+;
+    XI_GLOBAL(uint32_t, 0x10662c68u) = (uint8_t)(0x27u);
+;
+    XI_GLOBAL(uint32_t, 0x10662cbdu) = (uint8_t)(0xffu);
+;
+    if (arg1 == 2u) goto L_101afec5;
+    ecx = (ecx & 0xffffff00u) | 0x32u;
+    if (arg1 != 3u)
+    {
+        eax = arg1 - 3u;
+        goto L_101afeef;
+    }
+    XI_GLOBAL(uint32_t, 0x10662d38u) = (uint8_t)(0xf8u);
+;
+    XI_GLOBAL(uint32_t, 0x10662d39u) = (uint8_t)(0x24u);
+;
+    XI_GLOBAL(uint32_t, 0x10662d3au) = (uint8_t)(0x2au);
+;
+    XI_GLOBAL(uint32_t, 0x10662d3bu) = (uint8_t)((uint8_t)ecx);
+;
+    XI_GLOBAL(uint32_t, 0x10662d3cu) = (uint8_t)(0x29u);
+;
+    XI_GLOBAL(uint32_t, 0x10662d3du) = (uint8_t)(0x21u);
+;
+    XI_GLOBAL(uint32_t, 0x1037c3dcu) = (uint32_t)(arg1);
+;
+    return (arg1 - 3u & 0xffffff00u) | 1u;
+L_101afec5: ;
+    XI_GLOBAL(uint32_t, 0x10662d30u) = (uint8_t)(0xf0u);
+;
+    XI_GLOBAL(uint32_t, 0x10662d32u) = (uint8_t)(0xf2u);
+;
+    XI_GLOBAL(uint32_t, 0x10662d31u) = (uint8_t)(0xf1u);
+;
+    XI_GLOBAL(uint32_t, 0x10662d33u) = (uint8_t)(0xf3u);
+;
+    XI_GLOBAL(uint32_t, 0x10662c5au) = (uint8_t)(0x2bu);
+;
+    XI_GLOBAL(uint32_t, 0x10662c5bu) = (uint8_t)(0x23u);
+;
+    eax = arg1 - 2u;
+L_101afeef: ;
+    XI_GLOBAL(uint32_t, 0x1037c3dcu) = (uint32_t)(arg1);
+;
+L_101afef5: ;
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
+}
