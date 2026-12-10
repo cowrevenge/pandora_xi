@@ -34,9 +34,12 @@ ASHITA = os.path.join(ROOT, 'vendor', 'Ashita-v4beta', 'plugins', 'sdk', 'ffxi')
 OUT = os.path.join(ROOT, 'types', 'fields.csv')
 
 # ops and the width they read/write
-OPS = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'wr8': 1, 'wr16': 2, 'wr32': 4,
+# wrf32/wrf64 were MISSING while rdf32/rdf64 were present: the vendor writes a float with
+# `wrf32(self + 0x890u, (float)d1)`, so a float field that is only ever STORED through self was invisible
+# to SELF_ACC, and the board's float figure counted reads and not writes.
+OPS = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'wr8': 1, 'wr16': 2, 'wr32': 4, 'wrf32': 4, 'wrf64': 8,
        'rdf32': 4, 'rdf64': 8, 'wr64': 8}
-FLOAT_OPS = {'rdf32', 'rdf64'}
+FLOAT_OPS = {'rdf32', 'rdf64', 'wrf32', 'wrf64'}
 OP_ALTS = '|'.join(sorted(OPS, key=len, reverse=True))
 
 SELF_ACC = re.compile(r'\b(%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*[,)]' % OP_ALTS)
@@ -272,6 +275,25 @@ def mine_unit(txt):
         # rd32 is a LOAD WIDTH, not a kind. The kind comes from how the value is USED.
         if op in FLOAT_OPS:
             rec['float'] = True
+    # --- embedded members: the code takes the ADDRESS of `self + OFF` without ever reading or writing
+    # a scalar there (it passes it to a callee, stores it, or hands it as another object's `this`). The
+    # discovery loop above only sees an offset when an op is applied to it, so these offsets did not
+    # exist at all: not `unknown` (which is listed), not typed (which is emitted) - just missing, and
+    # every unit touching them died with `offset 0x.. not typed on <Class>` (435 units). Recorded as its
+    # own kind: a pointer is a WORD holding an address, this is the address OF a member.
+    # An occurrence that is the operand of a guest access (`rd32(self + 0x890)`) is NOT this - that is a
+    # scalar load the rules above decide - so the lookbehind excludes an op with its open paren in front.
+    for m in re.finditer(r'(?<![\w.])self\s*\+\s*(0x[0-9a-fA-F]+)u?\s*[,)]', body):
+        _pre = body[max(0, m.start() - 14):m.start()]
+        if re.search(r'\b(?:%s)\(\s*$' % OP_ALTS, _pre):
+            continue
+        off = offset_of(' + ' + m.group(1))
+        if off is None or off < 0 or off > 0x20000:
+            continue
+        rec = acc.setdefault(off, {'widths': set(), 'addr': False, 'float': False,
+                                   'arith': False, 'ops': set()})
+        rec['subobj'] = True
+
     if not acc:
         return None, len(set(binds))
 
@@ -333,8 +355,22 @@ def kind_of(rec):
     void* and then got XORed)."""
     if rec.get('float'):
         return 'float'
+    if rec.get('subobj') and not rec.get('ops') and not rec.get('arith'):
+        # ONLY ever its address taken. Not `pointer` (that is a stored address), not `int` (no value was
+        # ever read): an embedded sub-object. If the same word is also loaded or used in arithmetic, the
+        # rules below decide it and this adds nothing - a superset, never an overwrite.
+        return 'subobject'
     addr = rec.get('addr') or rec.get('vtable')
     arith = rec.get('arith')
+    if rec.get('vtable') and addr and not rec.get('float'):
+        # The vtable word. The miner detected and RECORDED this (offset 0 of a class whose fields are
+        # used as addresses), and then kind_of ignored it: a unit doing `rd32(rd32(self) + 0x24u)` sets
+        # both addr and arith, and the tie became 'conflict' - which lists the field and blocks every
+        # unit that dispatches through it (24 for CMoProcessor alone). Indexing a table is how a vtable
+        # is used: that addition is pointer arithmetic, not value arithmetic. Narrow on purpose - only
+        # the word the miner itself flagged, only when no float was ever stored through it, and only to
+        # break the tie that would otherwise be a conflict.
+        return 'pointer'
     if addr and arith:
         return 'conflict'
     if addr:
@@ -354,6 +390,8 @@ def kinds_seen(rec):
         seen.append('vtable0')
     if rec.get('arith'):
         seen.append('arith')
+    if rec.get('subobj'):
+        seen.append('subobj')
     if rec.get('ops'):
         seen.append('load:' + '|'.join(sorted(rec['ops'])))
     return '|'.join(seen)

@@ -20717,6 +20717,72 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "1006fb80": {
+  "arg_types": [
+   "struct CMoProcessor *",
+   "uint32_t",
+   "uint32_t",
+   "float",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoProcessor_fn_1006fb80_1006fb80.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CMoProcessor_fn_1006fb80",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1006fbc0": {
+  "arg_types": [
+   "struct CMoProcessor *",
+   "uint32_t",
+   "uint32_t",
+   "float",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoProcessor_fn_1006fbc0_1006fbc0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CMoProcessor_fn_1006fbc0",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1006fc00": {
+  "arg_types": [
+   "struct CMoProcessor *",
+   "uint32_t",
+   "uint32_t",
+   "float",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoProcessor_fn_1006fc00_1006fc00.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CMoProcessor_fn_1006fc00",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "1006fdf0": {
   "arg_types": [
    "uint32_t",
@@ -20875,6 +20941,72 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "10070c20": {
+  "arg_types": [
+   "struct CMoProcessor *",
+   "uint32_t",
+   "uint32_t",
+   "float",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoProcessor_fn_10070c20_10070c20.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CMoProcessor_fn_10070c20",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10070c60": {
+  "arg_types": [
+   "struct CMoProcessor *",
+   "uint32_t",
+   "uint32_t",
+   "float",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoProcessor_fn_10070c60_10070c60.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CMoProcessor_fn_10070c60",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10070ca0": {
+  "arg_types": [
+   "struct CMoProcessor *",
+   "uint32_t",
+   "uint32_t",
+   "float",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoProcessor_fn_10070ca0_10070ca0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CMoProcessor_fn_10070ca0",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
   "untyped_self": false
  },
  "10070da0": {

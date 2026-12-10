@@ -29263,3 +29263,45 @@ entry,class,hazard,why_it_matters
 10326f1e,,COW_IMG used as a value became the guest address 0x1033ce70u,pointer width: 32-bit guest code moved addresses in ints
 10326f1e,,inlined 1 generated address name(s) as literals (['1033CE70']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
 10327527,,COW_IMG used as a value became the guest address 0x1034B4D0u,pointer width: 32-bit guest code moved addresses in ints
+1006fb80,CMoProcessor,float store to self->field_0x864 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fb80,CMoProcessor,float store to self->field_0x868 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fb80,CMoProcessor,float store to self->field_0x874 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fb80,CMoProcessor,float store to self->field_0x878 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fb80,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006fb80,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006fb80,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+1006fbc0,CMoProcessor,float store to self->field_0x890 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fbc0,CMoProcessor,float store to self->field_0x898 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fbc0,CMoProcessor,float store to self->field_0x8b0 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fbc0,CMoProcessor,float store to self->field_0x8b8 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fbc0,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006fbc0,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006fbc0,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+1006fc00,CMoProcessor,float store to self->field_0x8d0 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fc00,CMoProcessor,float store to self->field_0x8d4 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fc00,CMoProcessor,float store to self->field_0x8e0 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fc00,CMoProcessor,float store to self->field_0x8e4 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+1006fc00,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006fc00,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006fc00,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10070c20,CMoProcessor,float store to self->field_0x864 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c20,CMoProcessor,float store to self->field_0x868 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c20,CMoProcessor,float store to self->field_0x874 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c20,CMoProcessor,float store to self->field_0x878 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c20,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10070c20,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10070c20,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10070c60,CMoProcessor,float store to self->field_0x890 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c60,CMoProcessor,float store to self->field_0x898 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c60,CMoProcessor,float store to self->field_0x8b0 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c60,CMoProcessor,float store to self->field_0x8b8 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070c60,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10070c60,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10070c60,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10070ca0,CMoProcessor,float store to self->field_0x8d0 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070ca0,CMoProcessor,float store to self->field_0x8d4 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070ca0,CMoProcessor,float store to self->field_0x8e0 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070ca0,CMoProcessor,float store to self->field_0x8e4 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+10070ca0,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10070ca0,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10070ca0,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints

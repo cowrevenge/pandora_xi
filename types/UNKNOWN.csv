@@ -7,8 +7,9 @@ ActorColorDriveTask,0x83,uint8_t,dropped,offset behind a previous member,1
 ActorColorDriveTask,0x84,,rejected,kind conflict (used as address and as a value),2
 ActorColorDriveTask,0x85,,rejected,kind conflict (used as address and as a value),1
 ActorTechLoadPollingTask,0x0,void *,named/typed with a gap,pointer with unknown target,4
-ActorTechLoadPollingTask,0x34,,rejected,kind conflict (used as address and as a value),2
+ActorTechLoadPollingTask,0x34,,rejected,kind conflict (used as address and as a value),3
 ActorTechLoadPollingTask,0x38,,rejected,kind conflict (used as address and as a value),2
+ActorTechLoadPollingTask,0x78,,rejected,kind unknown (used as address and as a value),1
 ActorTechLoadPollingTask,0x7c,,rejected,kind conflict (used as address and as a value),1
 CAcc,0x0,void *,named/typed with a gap,pointer with unknown target,2
 CAcc,0xc,void *,named/typed with a gap,pointer with unknown target,3
@@ -17,6 +18,7 @@ CAcc,0x14,void *,named/typed with a gap,pointer with unknown target,1
 CAcc,0x18,void *,named/typed with a gap,pointer with unknown target,1
 CApp,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CApp,0xc,,rejected,kind conflict (used as address and as a value),1
+CApp,0x20,,rejected,kind unknown (used as address and as a value),1
 CApp,0x84,void *,named/typed with a gap,pointer with unknown target,1
 CApp,0x88,void *,named/typed with a gap,pointer with unknown target,1
 CApp,0x8c,void *,named/typed with a gap,pointer with unknown target,1
@@ -26,6 +28,7 @@ CBaseVideoRenderer,0x18,void *,named/typed with a gap,pointer with unknown targe
 CBaseVideoRenderer,0x20,,rejected,kind conflict (used as address and as a value),1
 CBaseVideoRenderer,0x24,,rejected,kind conflict (used as address and as a value),1
 CBaseVideoRenderer,0x78,void *,named/typed with a gap,pointer with unknown target,1
+CBaseVideoRenderer,0x7c,,rejected,kind unknown (used as address and as a value),1
 CBaseVideoRenderer,0xac,,rejected,kind conflict (used as address and as a value),1
 CBaseVideoRenderer,0xf0,,rejected,kind conflict (used as address and as a value),2
 CBaseVideoRenderer,0xf4,,rejected,kind conflict (used as address and as a value),4
@@ -48,15 +51,24 @@ CIwHnHead,0x28,,rejected,kind conflict (used as address and as a value),2
 CIwHnHead,0x2c,,rejected,kind conflict (used as address and as a value),2
 CIwHnHead,0x30,,rejected,kind conflict (used as address and as a value),1
 CIwHnHead,0xc40,,rejected,kind conflict (used as address and as a value),3
+CIwHnList,0x20,,rejected,kind unknown (used as address and as a value),1
+CIwHnList,0x50,,rejected,kind unknown (used as address and as a value),1
+CIwHnName,0x14,,rejected,kind unknown (used as address and as a value),2
 CIwHnName,0x2c,,rejected,kind conflict (used as address and as a value),2
 CIwHnName,0x34,,rejected,kind conflict (used as address and as a value),5
+CIwHnWarning,0x18,,rejected,kind unknown (used as address and as a value),1
 CIwHnYesNo,0x14,,rejected,kind conflict (used as address and as a value),2
 CIwHnYesNo,0x18,,rejected,kind conflict (used as address and as a value),1
+CIwHnYesNo,0x1c,,rejected,kind unknown (used as address and as a value),1
+CIwHnYesNo,0x34,,rejected,kind unknown (used as address and as a value),1
+CIwHnYesNo,0x44,,rejected,kind unknown (used as address and as a value),1
 CIwJobsMenu,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CIwLicenceMenu,0x1c,,rejected,kind conflict (used as address and as a value),1
 CIwNameMenu,0x0,void *,named/typed with a gap,pointer with unknown target,3
-CIwNameMenu,0x14,,rejected,kind conflict (used as address and as a value),1
+CIwNameMenu,0x14,,rejected,kind conflict (used as address and as a value),2
 CIwOkMenu,0x14,,rejected,kind conflict (used as address and as a value),2
+CIwOkMenu,0x1c,,rejected,kind unknown (used as address and as a value),1
+CIwOkMenu,0x24c,,rejected,kind unknown (used as address and as a value),1
 CIwOkMenu,0x258,,rejected,kind conflict (used as address and as a value),1
 CIwOnePic,0x18,,rejected,kind conflict (used as address and as a value),1
 CIwOnePic,0x1c,,rejected,kind conflict (used as address and as a value),1
@@ -64,8 +76,16 @@ CIwOnePic,0x20,,rejected,kind conflict (used as address and as a value),1
 CIwOnePic,0x24,,rejected,kind conflict (used as address and as a value),2
 CIwOnePic,0x2c,void *,named/typed with a gap,pointer with unknown target,2
 CIwOnePic,0x34,,rejected,kind conflict (used as address and as a value),3
+CIwPassMenu,0x1c,,rejected,kind unknown (used as address and as a value),1
+CIwPatchSub1,0x14,,rejected,kind unknown (used as address and as a value),1
+CIwPatchSub1,0x214,,rejected,kind unknown (used as address and as a value),1
+CIwPatchSub1,0x414,,rejected,kind unknown (used as address and as a value),1
+CIwPatchSub2,0x18,,rejected,kind unknown (used as address and as a value),1
 CIwPatchSub3,0x18,,rejected,kind conflict (used as address and as a value),1
+CIwPatchSub3,0x24,,rejected,kind unknown (used as address and as a value),1
 CIwRaceMenu,0x0,void *,named/typed with a gap,pointer with unknown target,1
+CIwSelectMenu,0xb38,,rejected,kind unknown (used as address and as a value),1
+CIwServMenu,0x18,,rejected,kind unknown (used as address and as a value),1
 CIwSizeMenu,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CIwTopMenu,0x14,,rejected,kind conflict (used as address and as a value),2
 CIwTopMenu,0x18,,rejected,kind conflict (used as address and as a value),1
@@ -74,26 +94,39 @@ CIwVerUpMenu,0x14,,rejected,kind conflict (used as address and as a value),2
 CIwVerUpMenu,0x18,,rejected,kind conflict (used as address and as a value),3
 CIwVerUpMenu,0xa5bc,,rejected,kind conflict (used as address and as a value),2
 CIwWarnMenu,0x14,,rejected,kind conflict (used as address and as a value),1
+CIwWarnMenu,0x20,,rejected,kind unknown (used as address and as a value),1
 CIwYesNoMenu,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CIwYesNoMenu,0x18,,rejected,kind conflict (used as address and as a value),1
+CIwYesNoMenu,0x20,,rejected,kind unknown (used as address and as a value),1
 CIwYesNoMenu,0x30,,rejected,kind conflict (used as address and as a value),2
+CIwYesNoMenu,0x34,,rejected,kind unknown (used as address and as a value),1
 CIwYesNoMenu,0xa5d4,,rejected,kind conflict (used as address and as a value),2
 CIwYesNoMenu,0xa5d8,,rejected,kind conflict (used as address and as a value),3
 CIwYesNoMenu,0xa5dc,,rejected,kind conflict (used as address and as a value),2
 CIwYesNoMenu,0xa5e0,,rejected,kind conflict (used as address and as a value),4
 CIwYesNoMenu,0xa5e1,,rejected,kind conflict (used as address and as a value),2
+CIwYesNoMenu,0xa600,,rejected,kind unknown (used as address and as a value),2
 CIwYesNoMenu,0xa640,,rejected,kind conflict (used as address and as a value),2
+CIwYesNoMenu,0xa654,,rejected,kind unknown (used as address and as a value),1
+CIwYesNoMenu,0xa754,,rejected,kind unknown (used as address and as a value),1
 CMoDX,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CMoDX,0xd4c,,rejected,kind conflict (used as address and as a value),1
 CMoDX,0xd58,,rejected,kind conflict (used as address and as a value),2
 CMoDX,0xdc8,,rejected,kind conflict (used as address and as a value),2
+CMoDX,0xdcc,,rejected,kind unknown (used as address and as a value),1
 CMoDX,0xea4,,rejected,kind conflict (used as address and as a value),2
 CMoDX,0xebc,void *,named/typed with a gap,pointer with unknown target,2
 CMoOcclusionMng,0x0,void *,named/typed with a gap,pointer with unknown target,2
-CMoOcclusionMng,0x18,,rejected,kind conflict (used as address and as a value),1
+CMoOcclusionMng,0x18,,rejected,kind conflict (used as address and as a value),2
 CMoOtTask,0x0,void *,named/typed with a gap,pointer with unknown target,1
+CMoOtTask,0xa0,,rejected,kind unknown (used as address and as a value),1
 CMoOtTask,0xb4,,rejected,kind conflict (used as address and as a value),2
-CMoProcessor,0x0,,rejected,kind conflict (used as address and as a value),17
+CMoProcessor,0x0,void *,named/typed with a gap,pointer with unknown target,17
+CMoProcessor,0x850,,rejected,kind unknown (used as address and as a value),6
+CMoProcessor,0xaa0,,rejected,kind unknown (used as address and as a value),1
+CMoProcessor,0xae0,,rejected,kind unknown (used as address and as a value),1
+CShader,0xc,,rejected,kind unknown (used as address and as a value),4
+CShader,0x10,,rejected,kind unknown (used as address and as a value),1
 CShader,0x14,,rejected,kind conflict (used as address and as a value),3
 CTkBattleMode,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkBattleMode,0x50,,rejected,kind conflict (used as address and as a value),2
@@ -102,13 +135,29 @@ CTkBattleMode,0x54,,rejected,kind conflict (used as address and as a value),2
 CTkChat,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkChat,0x18,,rejected,kind conflict (used as address and as a value),2
 CTkDbAccount,0x0,void *,named/typed with a gap,pointer with unknown target,1
+CTkDbAccount,0x16,,rejected,kind unknown (used as address and as a value),1
+CTkDbAccount,0x36,,rejected,kind unknown (used as address and as a value),1
+CTkDbAccount,0x56,,rejected,kind unknown (used as address and as a value),1
+CTkDbAccount,0x76,,rejected,kind unknown (used as address and as a value),2
+CTkDbAccount,0x96,,rejected,kind unknown (used as address and as a value),1
+CTkDbAccount,0xb6,,rejected,kind unknown (used as address and as a value),1
+CTkDbAccount,0xd6,,rejected,kind unknown (used as address and as a value),1
+CTkDbAccount,0xf6,,rejected,kind unknown (used as address and as a value),1
 CTkDbAccount,0x138,void *,named/typed with a gap,pointer with unknown target,6
 CTkDbAccount,0x13c,void *,named/typed with a gap,pointer with unknown target,5
 CTkDbAccount,0x140,void *,named/typed with a gap,pointer with unknown target,5
 CTkDbAccount,0x144,void *,named/typed with a gap,pointer with unknown target,5
+CTkDelivery,0x14,,rejected,kind unknown (used as address and as a value),2
+CTkDelivery,0x18,,rejected,kind unknown (used as address and as a value),1
+CTkDelivery,0x1c,,rejected,kind unknown (used as address and as a value),1
+CTkDelivery,0x20,,rejected,kind unknown (used as address and as a value),1
+CTkDelivery,0x24,,rejected,kind unknown (used as address and as a value),1
 CTkDelivery,0x1b6,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),8
+CTkDelivery,0x1c6,,rejected,kind unknown (used as address and as a value),1
 CTkDrawCtrlButton,0xc,,rejected,kind conflict (used as address and as a value),3
 CTkDrawCtrlButton,0x10,,rejected,kind conflict (used as address and as a value),2
+CTkDrawCtrlButton,0x1c,,rejected,kind unknown (used as address and as a value),1
+CTkDrawCtrlButton,0x20,,rejected,kind unknown (used as address and as a value),1
 CTkDrawCtrlButton,0x24,,rejected,kind conflict (used as address and as a value),1
 CTkDrawCtrlButton,0x32,,rejected,kind conflict (used as address and as a value),2
 CTkDrawCtrlButton,0x34,,rejected,kind conflict (used as address and as a value),2
@@ -134,12 +183,18 @@ CTkEquip,0x0,void *,named/typed with a gap,pointer with unknown target,4
 CTkEquip,0x14,,rejected,kind conflict (used as address and as a value),1
 CTkEquip,0x1c,,rejected,kind conflict (used as address and as a value),1
 CTkEquip,0x20,,rejected,kind conflict (used as address and as a value),1
+CTkEquip,0x34,,rejected,kind unknown (used as address and as a value),4
+CTkEquip,0x74,,rejected,kind unknown (used as address and as a value),1
+CTkEquip,0x1cc,,rejected,kind unknown (used as address and as a value),1
+CTkEquip,0x1ea,,rejected,kind unknown (used as address and as a value),1
 CTkEventCtrl,0x1c,,rejected,kind conflict (used as address and as a value),5
 CTkEventCtrl,0x20,,rejected,kind conflict (used as address and as a value),4
 CTkEventCtrl,0x28,,rejected,kind conflict (used as address and as a value),2
 CTkEventCtrl,0x30,,rejected,kind conflict (used as address and as a value),4
+CTkEventMenber,0x42,,rejected,kind unknown (used as address and as a value),1
 CTkEventMenber,0x83c,,rejected,kind conflict (used as address and as a value),2
 CTkEventMsg,0x0,void *,named/typed with a gap,pointer with unknown target,1
+CTkEventMsg,0x14,,rejected,kind unknown (used as address and as a value),2
 CTkEventMsg,0x38,,rejected,kind conflict (used as address and as a value),1
 CTkEventMsg,0x3a,,rejected,kind conflict (used as address and as a value),1
 CTkEventMsg,0x48,,rejected,kind conflict (used as address and as a value),2
@@ -156,6 +211,7 @@ CTkFullLog,0x2d,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]
 CTkFullLog,0x54,,rejected,kind conflict (used as address and as a value),6
 CTkFullLog,0x58,,rejected,kind conflict (used as address and as a value),6
 CTkFullLog,0x60,,rejected,kind conflict (used as address and as a value),3
+CTkFullLog,0x68,,rejected,kind unknown (used as address and as a value),1
 CTkFullLog,0xd8,void *,named/typed with a gap,pointer with unknown target,2
 CTkFullLog,0xdc,void *,named/typed with a gap,pointer with unknown target,2
 CTkGift,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -163,8 +219,10 @@ CTkGift,0x30,,rejected,kind conflict (used as address and as a value),1
 CTkHandOver,0x3c,,rejected,kind conflict (used as address and as a value),4
 CTkHandOver,0x40,,rejected,kind conflict (used as address and as a value),2
 CTkHandOver,0x44,void *,named/typed with a gap,pointer with unknown target,1
+CTkHelp,0x20,,rejected,kind unknown (used as address and as a value),1
 CTkInputCtrl,0x20,,rejected,kind conflict (used as address and as a value),2
 CTkInputCtrl,0x22,,rejected,kind conflict (used as address and as a value),5
+CTkInputCtrl,0x28,,rejected,kind unknown (used as address and as a value),5
 CTkInputCtrl,0x50,,rejected,kind conflict (used as address and as a value),1
 CTkInputCtrl,0x59,,rejected,kind conflict (used as address and as a value),5
 CTkInputCtrl,0x5c,,rejected,kind conflict (used as address and as a value),5
@@ -176,6 +234,9 @@ CTkInputCtrl,0xc8,,rejected,kind conflict (used as address and as a value),4
 CTkInputCtrl,0xcc,,rejected,kind conflict (used as address and as a value),1
 CTkInspect,0x0,void *,named/typed with a gap,pointer with unknown target,7
 CTkInspect,0x1c,,rejected,kind conflict (used as address and as a value),2
+CTkInspect,0x78,,rejected,kind unknown (used as address and as a value),1
+CTkInspect,0x79,,rejected,kind unknown (used as address and as a value),1
+CTkInspect,0x7a,,rejected,kind unknown (used as address and as a value),1
 CTkInspect,0x140,void *,named/typed with a gap,pointer with unknown target,2
 CTkInspect,0x144,void *,named/typed with a gap,pointer with unknown target,2
 CTkInspect,0x14c,,rejected,kind conflict (used as address and as a value),1
@@ -201,7 +262,21 @@ CTkItemInfo,0x278,,rejected,kind conflict (used as address and as a value),3
 CTkItemInfo,0x340,,rejected,kind conflict (used as address and as a value),3
 CTkItemInfo,0x34e,,rejected,kind conflict (used as address and as a value),7
 CTkItemInfo,0x374,,rejected,kind conflict (used as address and as a value),5
+CTkItemInfo,0x38e,,rejected,kind unknown (used as address and as a value),1
+CTkItemInfo,0x39a,,rejected,kind unknown (used as address and as a value),1
 CTkLoot,0x0,void *,named/typed with a gap,pointer with unknown target,1
+CTkLoot,0x1c,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x1e,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x20,,rejected,kind unknown (used as address and as a value),2
+CTkLoot,0x22,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x24,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x28,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x2c,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x30,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x34,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x36,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x37,,rejected,kind unknown (used as address and as a value),1
+CTkLoot,0x38,,rejected,kind unknown (used as address and as a value),1
 CTkLoot,0x15c,,rejected,kind conflict (used as address and as a value),4
 CTkLoot,0x15e,,rejected,kind conflict (used as address and as a value),3
 CTkLoot,0x160,,rejected,kind conflict (used as address and as a value),1
@@ -209,7 +284,7 @@ CTkLoot,0x164,,rejected,kind conflict (used as address and as a value),2
 CTkLootMenu,0x20,,rejected,kind conflict (used as address and as a value),1
 CTkMenuCtrlData,0xc,,rejected,kind conflict (used as address and as a value),6
 CTkMenuCtrlData,0x10,,rejected,kind conflict (used as address and as a value),4
-CTkMenuCtrlData,0x14,,rejected,kind conflict (used as address and as a value),3
+CTkMenuCtrlData,0x14,,rejected,kind conflict (used as address and as a value),25
 CTkMenuCtrlData,0x1a,,rejected,kind conflict (used as address and as a value),1
 CTkMenuCtrlData,0x1c,,rejected,kind conflict (used as address and as a value),1
 CTkMenuCtrlData,0x1e,,rejected,kind conflict (used as address and as a value),1
@@ -240,17 +315,18 @@ CTkMenuCtrlData,0x9b,,rejected,kind conflict (used as address and as a value),2
 CTkMenuCtrlData,0x9e,uint16_t,dropped,offset behind a previous member,2
 CTkMenuCtrlData,0xa2,uint16_t,dropped,offset behind a previous member,2
 CTkMenuCtrlData,0xb8,,rejected,kind conflict (used as address and as a value),2
-CTkMenuData,0x0,,rejected,kind conflict (used as address and as a value),4
+CTkMenuData,0x0,void *,named/typed with a gap,pointer with unknown target,4
 CTkMenuData,0xc,,rejected,kind conflict (used as address and as a value),5
 CTkMenuData,0x12,uint16_t,dropped,offset behind a previous member,1
 CTkMenuData,0x1a,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 CTkMenuData,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
-CTkMenuMng,0x0,,rejected,kind conflict (used as address and as a value),4
+CTkMenuData,0x46,,rejected,kind unknown (used as address and as a value),1
+CTkMenuMng,0x0,void *,named/typed with a gap,pointer with unknown target,4
 CTkMenuMng,0xc,,rejected,kind conflict (used as address and as a value),4
 CTkMenuMng,0x18,,rejected,kind conflict (used as address and as a value),10
-CTkMenuMng,0x1c,,rejected,kind conflict (used as address and as a value),5
+CTkMenuMng,0x1c,,rejected,kind conflict (used as address and as a value),10
 CTkMenuMng,0x29,,rejected,kind conflict (used as address and as a value),1
-CTkMenuMng,0x38,,rejected,kind conflict (used as address and as a value),1
+CTkMenuMng,0x38,,rejected,kind conflict (used as address and as a value),3
 CTkMenuMng,0x3c,,rejected,kind conflict (used as address and as a value),3
 CTkMenuMng,0x40,,rejected,kind conflict (used as address and as a value),2
 CTkMenuMng,0x4d,,rejected,kind conflict (used as address and as a value),1
@@ -265,6 +341,7 @@ CTkMenuMng,0xaa,uint8_t,dropped,offset behind a previous member,2
 CTkMenuMng,0xac,,rejected,kind conflict (used as address and as a value),2
 CTkMenuMng,0xb8,,rejected,kind conflict (used as address and as a value),2
 CTkMenuWind,0x14,void *,named/typed with a gap,pointer with unknown target,1
+CTkMenuWind,0x18,,rejected,kind unknown (used as address and as a value),1
 CTkMoneyCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkMoneyCtrl,0x20,,rejected,kind conflict (used as address and as a value),3
 CTkMoneyCtrl,0x24,void *,named/typed with a gap,pointer with unknown target,2
@@ -274,7 +351,7 @@ CTkMouse,0x40,void *,named/typed with a gap,pointer with unknown target,1
 CTkMouse,0x4c,,rejected,kind conflict (used as address and as a value),3
 CTkMouse,0x58,,rejected,kind conflict (used as address and as a value),3
 CTkMouse,0x60,,rejected,kind conflict (used as address and as a value),3
-CTkMsgWinData,0x0,,rejected,kind conflict (used as address and as a value),5
+CTkMsgWinData,0x0,void *,named/typed with a gap,pointer with unknown target,5
 CTkMsgWinData,0xc,,rejected,kind conflict (used as address and as a value),2
 CTkMsgWinData,0x10,,rejected,kind conflict (used as address and as a value),4
 CTkMsgWinData,0x14,,rejected,kind conflict (used as address and as a value),4
@@ -282,9 +359,12 @@ CTkMsgWinData,0x18,,rejected,kind conflict (used as address and as a value),1
 CTkMsgWinData,0x1a,,rejected,kind conflict (used as address and as a value),2
 CTkMsgWinData,0x1c,,rejected,kind conflict (used as address and as a value),4
 CTkMsgWinData,0x20,,rejected,kind conflict (used as address and as a value),3
+CTkMsgWinData,0x78,,rejected,kind unknown (used as address and as a value),1
 CTkMyRoom2,0x0,void *,named/typed with a gap,pointer with unknown target,1
-CTkPersona,0x14,,rejected,kind conflict (used as address and as a value),3
+CTkPersona,0x14,,rejected,kind conflict (used as address and as a value),4
 CTkPersona,0x1e,,rejected,kind conflict (used as address and as a value),3
+CTkPersonaCombine,0x94,,rejected,kind unknown (used as address and as a value),1
+CTkPersonaCombine,0x11c,,rejected,kind unknown (used as address and as a value),1
 CTkPersonaJob,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkPersonaJob,0x14,,rejected,kind conflict (used as address and as a value),3
 CTkPersonaJob,0x15,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),3
@@ -293,39 +373,53 @@ CTkPersonaJob,0x80,,rejected,kind conflict (used as address and as a value),3
 CTkPersonaMain,0x15,uint8_t,dropped,offset behind a previous member,3
 CTkPersonaMain,0x16,uint8_t,dropped,offset behind a previous member,2
 CTkPersonaMain,0x61c,,rejected,kind conflict (used as address and as a value),1
+CTkPersonaProf,0x810,,rejected,kind unknown (used as address and as a value),1
+CTkPersonaProf,0x860,,rejected,kind unknown (used as address and as a value),1
 CTkPost,0x18,,rejected,kind conflict (used as address and as a value),12
 CTkPost,0x1c,,rejected,kind conflict (used as address and as a value),14
 CTkPost,0x20,,rejected,kind conflict (used as address and as a value),3
 CTkPost,0x24,,rejected,kind conflict (used as address and as a value),4
 CTkSocial,0x0,void *,named/typed with a gap,pointer with unknown target,1
+CTkSpoolMsg,0x14,,rejected,kind unknown (used as address and as a value),3
 CTkSpoolMsg,0x36,,rejected,kind conflict (used as address and as a value),1
 CTkSpoolMsg,0x4e,,rejected,kind conflict (used as address and as a value),1
 CTkSpoolMsg,0x64,,rejected,kind conflict (used as address and as a value),1
+CTkSpoolMsgBase,0x14,,rejected,kind unknown (used as address and as a value),2
+CTkSpoolMsgBase,0x30,,rejected,kind unknown (used as address and as a value),1
 CTkSpoolMsgBase,0x48,,rejected,kind conflict (used as address and as a value),3
 CTkSpoolMsgBase,0x4e,,rejected,kind conflict (used as address and as a value),2
 CTkSpoolMsgBase,0x64,,rejected,kind conflict (used as address and as a value),2
 CTkSpoolMsgData,0x140,,rejected,kind conflict (used as address and as a value),2
 CTkSpoolMsgData,0x14c,void *,named/typed with a gap,pointer with unknown target,1
 CTkStringDlg,0x18,,rejected,kind conflict (used as address and as a value),1
+CTkStringDlg,0x28,,rejected,kind unknown (used as address and as a value),1
+CTkStringDlg,0x40,,rejected,kind unknown (used as address and as a value),1
+CTkStringDlg,0x48,,rejected,kind unknown (used as address and as a value),1
+CTkStringDlg,0x50,,rejected,kind unknown (used as address and as a value),1
+CTkStringDlg,0xd8,,rejected,kind unknown (used as address and as a value),1
 CTkStringDlg,0x15c,,rejected,kind conflict (used as address and as a value),4
 CTkStringDlg,0x164,,rejected,kind conflict (used as address and as a value),5
 CTkTarget,0x14,,rejected,kind conflict (used as address and as a value),2
 CTkTarget,0x48,,rejected,kind conflict (used as address and as a value),2
-CTkTarget,0x4c,,rejected,kind conflict (used as address and as a value),1
+CTkTarget,0x4c,,rejected,kind conflict (used as address and as a value),2
+CTkTarget,0x54,,rejected,kind unknown (used as address and as a value),1
 CTkTarget,0x5c,void *,named/typed with a gap,pointer with unknown target,2
 CTkTarget,0x65,,rejected,kind conflict (used as address and as a value),3
 CTkTarget,0x6c,,rejected,kind conflict (used as address and as a value),3
 CTkTarget,0x70,void *,named/typed with a gap,pointer with unknown target,3
 CTkTarget,0x74,,rejected,kind conflict (used as address and as a value),3
+CTkTarget,0x78,,rejected,kind unknown (used as address and as a value),1
 CTkTarget,0xb8,,rejected,kind conflict (used as address and as a value),2
 CTkTarget,0xba,,rejected,kind conflict (used as address and as a value),2
 CTkTarget,0xbc,,rejected,kind conflict (used as address and as a value),2
 CTkTarget,0xc2,,rejected,kind conflict (used as address and as a value),2
 CTkTitle,0x14,,rejected,kind conflict (used as address and as a value),2
+CTkTitle,0xa4,,rejected,kind unknown (used as address and as a value),1
 CTkTrade,0x0,void *,named/typed with a gap,pointer with unknown target,2
 CTkTrade,0x20,,rejected,kind conflict (used as address and as a value),3
 CTkTrade,0x24,,rejected,kind conflict (used as address and as a value),3
 CTkTrade,0x28,,rejected,kind conflict (used as address and as a value),4
+CTkTrade,0x2c,,rejected,kind unknown (used as address and as a value),1
 CTkTrade,0x70,,rejected,kind conflict (used as address and as a value),7
 CTkTrade,0x74,,rejected,kind conflict (used as address and as a value),5
 CTkTrade,0x78,,rejected,kind conflict (used as address and as a value),6
@@ -351,7 +445,7 @@ CYyOs2VtxBuffer,0x38,,rejected,kind conflict (used as address and as a value),2
 CYyOs2VtxBuffer,0x3c,,rejected,kind conflict (used as address and as a value),4
 CYyOs2VtxBuffer,0x40,void *,named/typed with a gap,pointer with unknown target,4
 CYyOs2VtxBuffer,0x4c,,rejected,kind conflict (used as address and as a value),4
-CYyOs2VtxBuffer,0x58,,rejected,kind conflict (used as address and as a value),4
+CYyOs2VtxBuffer,0x58,,rejected,kind conflict (used as address and as a value),5
 CYyOs2VtxBuffer,0x5c,,rejected,kind conflict (used as address and as a value),4
 CYyOs2VtxBuffer,0x60,,rejected,kind conflict (used as address and as a value),4
 CYyOs2VtxBuffer,0x76,,rejected,kind conflict (used as address and as a value),3
@@ -369,6 +463,7 @@ CalcMove,0xa0,void *,named/typed with a gap,pointer with unknown target,2
 CalcMove,0x120,,rejected,kind conflict (used as address and as a value),2
 CalcMove,0x1bd,,rejected,kind conflict (used as address and as a value),2
 Cell,0x2e,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),2
+Cell,0x32,,rejected,kind unknown (used as address and as a value),3
 Cell,0x4c,,rejected,kind conflict (used as address and as a value),4
 Cell,0xc0,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 ChimeTask,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -376,29 +471,31 @@ ChimeTask,0x3c,,rejected,kind conflict (used as address and as a value),1
 FDtCondition,0xc,void *,named/typed with a gap,pointer with unknown target,1
 FDtCondition,0x18,,rejected,kind conflict (used as address and as a value),2
 FDtCondition,0x1c,,rejected,kind conflict (used as address and as a value),2
+FDtCondition,0x20,,rejected,kind unknown (used as address and as a value),1
 FDtCondition,0x24,,rejected,kind conflict (used as address and as a value),1
-FDtDataSet,0x0,,rejected,kind conflict (used as address and as a value),7
+FDtDataSet,0x0,void *,named/typed with a gap,pointer with unknown target,7
 FDtDataSet,0xc,,rejected,kind conflict (used as address and as a value),2
 FDtDataSet,0x18,,rejected,kind conflict (used as address and as a value),2
 FDtDataSet,0x20,,rejected,kind conflict (used as address and as a value),3
 FDtDataSet,0x30,,rejected,kind conflict (used as address and as a value),2
 FDtDataSet,0x32,,rejected,kind conflict (used as address and as a value),3
-FDtDataSet,0x34,void *,named/typed with a gap,pointer with unknown target,2
+FDtDataSet,0x34,void *,named/typed with a gap,pointer with unknown target,3
 FDtDataSet,0x3c,,rejected,kind conflict (used as address and as a value),2
 FDtDataSet,0x40,void *,named/typed with a gap,pointer with unknown target,2
 FDtDataSet,0x44,void *,named/typed with a gap,pointer with unknown target,3
 FDtDataSet,0x54,,rejected,kind conflict (used as address and as a value),2
 FDtDataSet,0x56,,rejected,kind conflict (used as address and as a value),3
 FDtDataSet,0x60,,rejected,kind conflict (used as address and as a value),3
-FDtDataSet,0x64,void *,named/typed with a gap,pointer with unknown target,2
+FDtDataSet,0x64,void *,named/typed with a gap,pointer with unknown target,3
 FDtDataSet,0x68,void *,named/typed with a gap,pointer with unknown target,3
-FDtDataSet,0x6c,,rejected,kind conflict (used as address and as a value),2
+FDtDataSet,0x6c,,rejected,kind conflict (used as address and as a value),3
 FDtDataSet,0x80c,void *,named/typed with a gap,pointer with unknown target,1
 FDtDataSet,0x1004,void *,named/typed with a gap,pointer with unknown target,1
 FDtDataSet,0x1008,,rejected,kind conflict (used as address and as a value),1
 FDtDataSet,0x100e,,rejected,kind conflict (used as address and as a value),1
+FDtDataSet,0x1010,,rejected,kind unknown (used as address and as a value),2
 FDtDataSet,0x1014,,rejected,kind conflict (used as address and as a value),1
-FDtFileParser,0x0,,rejected,kind conflict (used as address and as a value),4
+FDtFileParser,0x0,void *,named/typed with a gap,pointer with unknown target,4
 FDtFileParser,0x10,,rejected,kind conflict (used as address and as a value),2
 FDtFileParser,0x18,void *,named/typed with a gap,pointer with unknown target,2
 FDtFileParser,0x1c,void *,named/typed with a gap,pointer with unknown target,1
@@ -406,9 +503,10 @@ FDtFileParser,0x804,,rejected,kind conflict (used as address and as a value),2
 FDtFileParser,0x810,,rejected,kind conflict (used as address and as a value),2
 FDtFileParser,0x814,void *,named/typed with a gap,pointer with unknown target,2
 FDtFileParser,0x81a,,rejected,kind conflict (used as address and as a value),2
-FDtHist,0x0,,rejected,kind conflict (used as address and as a value),6
+FDtFileParser,0x8e0,,rejected,kind unknown (used as address and as a value),1
+FDtHist,0x0,void *,named/typed with a gap,pointer with unknown target,6
 FDtHist,0xa,,rejected,kind conflict (used as address and as a value),6
-FDtHist,0xc,,rejected,kind conflict (used as address and as a value),4
+FDtHist,0xc,,rejected,kind conflict (used as address and as a value),5
 FDtHist,0x10,void *,named/typed with a gap,pointer with unknown target,4
 FDtHist,0x14,,rejected,kind conflict (used as address and as a value),6
 FDtHist,0x18,,rejected,kind conflict (used as address and as a value),5
@@ -423,13 +521,22 @@ FDtHist,0x3c,void *,named/typed with a gap,pointer with unknown target,4
 FDtHist,0x40,void *,named/typed with a gap,pointer with unknown target,4
 FDtHist,0x44,,rejected,kind conflict (used as address and as a value),6
 FDtHist,0x64,,rejected,kind conflict (used as address and as a value),1
-FDtHistPathIter,0x0,,rejected,kind conflict (used as address and as a value),3
-FDtLink,0x0,,rejected,kind conflict (used as address and as a value),2
+FDtHistPathIter,0x0,void *,named/typed with a gap,pointer with unknown target,3
+FDtLink,0x0,void *,named/typed with a gap,pointer with unknown target,2
+FDtNode,0xc,,rejected,kind unknown (used as address and as a value),1
+FDtNode,0x10,,rejected,kind unknown (used as address and as a value),2
+FDtNode,0x14,,rejected,kind unknown (used as address and as a value),1
+FDtNode,0x18,,rejected,kind unknown (used as address and as a value),2
+FDtNode,0x1c,,rejected,kind unknown (used as address and as a value),1
 FDtNode,0x28,void *,named/typed with a gap,pointer with unknown target,1
 FDtNode,0x2a,,rejected,kind conflict (used as address and as a value),1
+FDtNode,0x38,,rejected,kind unknown (used as address and as a value),1
 FDtNode,0x54,void *,named/typed with a gap,pointer with unknown target,2
-FDtQuestionNode,0x0,,rejected,kind conflict (used as address and as a value),4
+FDtQuestionNode,0x0,void *,named/typed with a gap,pointer with unknown target,4
+FDtQuestionNode,0x10,,rejected,kind unknown (used as address and as a value),1
+FDtQuestionNode,0x18,,rejected,kind unknown (used as address and as a value),1
 FDtQuestionNode,0x28,,rejected,kind conflict (used as address and as a value),1
+FDtQuestionNode,0x2c,,rejected,kind unknown (used as address and as a value),1
 FDtQuestionNode,0x34,,rejected,kind conflict (used as address and as a value),2
 FDtQuestionNode,0x38,void *,named/typed with a gap,pointer with unknown target,1
 FDtQuestionNode,0x3c,void *,named/typed with a gap,pointer with unknown target,1
@@ -440,38 +547,50 @@ FDtQuestionNode,0x54,,rejected,kind conflict (used as address and as a value),1
 FDtQuestionNode,0x5c,void *,named/typed with a gap,pointer with unknown target,1
 FDtQuestionNode,0x60,,rejected,kind conflict (used as address and as a value),1
 FDtSelectionNode,0x0,void *,named/typed with a gap,pointer with unknown target,10
+FDtSelectionNode,0xc,,rejected,kind unknown (used as address and as a value),1
 FDtSelectionNode,0x10,,rejected,kind conflict (used as address and as a value),9
-FDtSelectionNode,0x14,,rejected,kind conflict (used as address and as a value),9
+FDtSelectionNode,0x14,,rejected,kind conflict (used as address and as a value),10
 FDtSelectionNode,0x18,void *,named/typed with a gap,pointer with unknown target,9
-FDtSelectionNode,0x1c,void *,named/typed with a gap,pointer with unknown target,9
+FDtSelectionNode,0x1c,void *,named/typed with a gap,pointer with unknown target,10
 FDtSelectionNode,0x28,void *,named/typed with a gap,pointer with unknown target,1
 FDtSelectionNode,0x2a,,rejected,kind conflict (used as address and as a value),2
 FDtSelectionNode,0x34,,rejected,kind conflict (used as address and as a value),3
-FDtSelectionNode,0x38,void *,named/typed with a gap,pointer with unknown target,1
+FDtSelectionNode,0x38,void *,named/typed with a gap,pointer with unknown target,2
 FDtSelectionNode,0x3c,void *,named/typed with a gap,pointer with unknown target,2
 FDtSelectionNode,0x40,,rejected,kind conflict (used as address and as a value),1
 FDtSelectionNode,0x44,void *,named/typed with a gap,pointer with unknown target,1
 FDtSelectionNode,0x48,void *,named/typed with a gap,pointer with unknown target,1
 FDtSelectionNode,0x4c,void *,named/typed with a gap,pointer with unknown target,1
 FDtSelectionNode,0x60,void *,named/typed with a gap,pointer with unknown target,1
+FDtSelectionNode,0x8e8,,rejected,kind unknown (used as address and as a value),1
 FDtSelectionNode,0x8fc,,rejected,kind conflict (used as address and as a value),3
 FDtSelectionNode,0x900,,rejected,kind conflict (used as address and as a value),3
 FDtSelectionNode,0x980,,rejected,kind conflict (used as address and as a value),1
+FDtSlot,0xc,,rejected,kind unknown (used as address and as a value),1
 FDtSlot,0x10,,rejected,kind conflict (used as address and as a value),1
+FDtSlot,0x14,,rejected,kind unknown (used as address and as a value),1
+FDtSlot,0x1c,,rejected,kind unknown (used as address and as a value),1
 FDtSlot,0x20,,rejected,kind conflict (used as address and as a value),1
 FDtSlot,0x24,,rejected,kind conflict (used as address and as a value),1
 FDtSlot,0x28,,rejected,kind conflict (used as address and as a value),1
 FDtSlot,0x36,,rejected,kind conflict (used as address and as a value),1
 FDtSlot,0x40,void *,named/typed with a gap,pointer with unknown target,1
-FDtSubSlot,0x0,,rejected,kind conflict (used as address and as a value),2
+FDtSlot,0x44,,rejected,kind unknown (used as address and as a value),1
+FDtSubSlot,0x0,void *,named/typed with a gap,pointer with unknown target,2
+FDtSubSlot,0xc,,rejected,kind unknown (used as address and as a value),3
 FDtXi,0x0,void *,named/typed with a gap,pointer with unknown target,4
 FDtXi,0x108,,rejected,kind conflict (used as address and as a value),3
 FDtXi,0x10a,,rejected,kind conflict (used as address and as a value),3
+FDtXi,0x280,,rejected,kind unknown (used as address and as a value),1
+FDtXi,0x282,,rejected,kind unknown (used as address and as a value),1
 FDtXi,0x284,void *,named/typed with a gap,pointer with unknown target,2
+FDtXi,0x288,,rejected,kind unknown (used as address and as a value),1
 FDtXiErrorReportCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
 FDtXiErrorReportCtrl,0x108,,rejected,kind conflict (used as address and as a value),2
+FDtXiErrorReportCtrl,0x110,,rejected,kind unknown (used as address and as a value),3
 FDtXiErrorReportCtrl,0x232,,rejected,kind conflict (used as address and as a value),3
 FDtXiErrorReportCtrl,0x234,,rejected,kind conflict (used as address and as a value),2
+FDtXiErrorReportCtrl,0x238,,rejected,kind unknown (used as address and as a value),2
 FDtXiErrorReportCtrl,0x278,,rejected,kind conflict (used as address and as a value),2
 FDtXiErrorReportCtrl,0x27e,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
 FDtXiErrorReportCtrl,0x360,,rejected,kind conflict (used as address and as a value),2
@@ -479,6 +598,7 @@ FDtXiErrorReportCtrl,0x366,uint16_t,named/typed with a gap,pointer claim dropped
 FDtXiErrorReportCtrl,0x44a,,rejected,kind conflict (used as address and as a value),2
 FDtXiErrorReportCtrl,0x450,,rejected,kind conflict (used as address and as a value),2
 FFMsg,0x20,void *,named/typed with a gap,pointer with unknown target,1
+FFMsg,0x44,,rejected,kind unknown (used as address and as a value),1
 FFMsg,0x208,,rejected,kind conflict (used as address and as a value),1
 FFwTextLabel,0xc,,rejected,kind conflict (used as address and as a value),1
 FFwTextLabel,0x10,,rejected,kind conflict (used as address and as a value),1
@@ -505,6 +625,7 @@ FaqWndMainW,0x68,uint16_t,named/typed with a gap,pointer claim dropped (widths [
 FaqWndMainW,0x250,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),5
 FaqWndMainW,0x254,,rejected,kind conflict (used as address and as a value),5
 FaqWndMainW,0x258,,rejected,kind conflict (used as address and as a value),6
+FaqWndMainW,0x25a,,rejected,kind unknown (used as address and as a value),1
 FaqWndMainW,0x2a8,,rejected,kind conflict (used as address and as a value),3
 FaqWndMainW,0x2ac,,rejected,kind conflict (used as address and as a value),3
 FaqWndMainW,0x2b0,,rejected,kind conflict (used as address and as a value),2
@@ -520,7 +641,7 @@ FsBufferedLog,0xc,,rejected,kind conflict (used as address and as a value),3
 FsBufferedLog,0x18,,rejected,kind conflict (used as address and as a value),2
 FsBufferedLog,0x54,,rejected,kind conflict (used as address and as a value),2
 FsBufferedLog,0xc8,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),1
-FsCSKButtons,0x14,void *,named/typed with a gap,pointer with unknown target,1
+FsCSKButtons,0x14,void *,named/typed with a gap,pointer with unknown target,2
 FsCSKButtons,0x18,,rejected,kind conflict (used as address and as a value),5
 FsCSKButtons,0x1e,,rejected,kind conflict (used as address and as a value),1
 FsCSKLogic,0xc,,rejected,kind conflict (used as address and as a value),3
@@ -536,6 +657,7 @@ FsCSKTools,0x1c,,rejected,kind conflict (used as address and as a value),1
 FsCandidateList,0x21d0,,rejected,kind conflict (used as address and as a value),2
 FsCandidateMenu,0x0,void *,named/typed with a gap,pointer with unknown target,3
 FsCandidateMenu,0x14,void *,named/typed with a gap,pointer with unknown target,3
+FsCandidateMenu,0x18,,rejected,kind unknown (used as address and as a value),3
 FsCandidateMenu,0x2201,,rejected,kind conflict (used as address and as a value),2
 FsCandidateMenu,0x2202,,rejected,kind conflict (used as address and as a value),1
 FsCandidateMenu,0x2218,,rejected,kind conflict (used as address and as a value),3
@@ -565,20 +687,28 @@ FsKeyboardConfigMenu,0x24,,rejected,kind conflict (used as address and as a valu
 FsKeyboardConfigMenu,0x40,,rejected,kind conflict (used as address and as a value),2
 FsKeyboardConfigMenuInterface,0x14,,rejected,kind conflict (used as address and as a value),2
 FsKeyboardConfigMenuInterface,0x24,,rejected,kind conflict (used as address and as a value),1
+FsLanguageConfigEngMenu,0x14,,rejected,kind unknown (used as address and as a value),1
 FsLanguageConfigEngMenu,0x3e,,rejected,kind conflict (used as address and as a value),1
 FsLanguageConfigMenu,0x3e,,rejected,kind conflict (used as address and as a value),1
+FsLogPage,0x64,,rejected,kind unknown (used as address and as a value),1
 FsLogPage,0xc8,,rejected,kind conflict (used as address and as a value),3
 FsLogPage,0xd0,,rejected,kind conflict (used as address and as a value),1
 FsLogPage,0xd8,,rejected,kind conflict (used as address and as a value),4
 FsLogPage,0xda,,rejected,kind conflict (used as address and as a value),1
 FsMPaletteOneMenu,0x20,,rejected,kind conflict (used as address and as a value),4
 FsMPaletteOneMenu,0x24,void *,named/typed with a gap,pointer with unknown target,3
+FsMPaletteOneMenu,0x2a,,rejected,kind unknown (used as address and as a value),1
 FsMPaletteTwoMenu,0x20,,rejected,kind conflict (used as address and as a value),4
 FsMPaletteTwoMenu,0x24,void *,named/typed with a gap,pointer with unknown target,2
 FsMPaletteTwoMenu,0x28,,rejected,kind conflict (used as address and as a value),3
+FsMPaletteTwoMenu,0x2a,,rejected,kind unknown (used as address and as a value),2
 FsMacroContainer,0x1dbc,,rejected,kind conflict (used as address and as a value),2
 FsMacroContainer,0x1dc0,,rejected,kind conflict (used as address and as a value),3
+FsMacroContainer,0x1dc6,,rejected,kind unknown (used as address and as a value),2
+FsMacroContainer,0x1f06,,rejected,kind unknown (used as address and as a value),2
+FsMacroContainer,0x2048,,rejected,kind unknown (used as address and as a value),2
 FsMacroContainer,0x21c8,,rejected,kind conflict (used as address and as a value),1
+FsMacroContainer,0x21d0,,rejected,kind unknown (used as address and as a value),2
 FsMacroController,0xc,,rejected,kind conflict (used as address and as a value),3
 FsMacroController,0x10,,rejected,kind conflict (used as address and as a value),1
 FsMacroController,0x14,,rejected,kind conflict (used as address and as a value),1
@@ -591,21 +721,30 @@ FsMacroEditMenu,0x28,,rejected,kind conflict (used as address and as a value),1
 FsMacroEditMenu,0x44,,rejected,kind conflict (used as address and as a value),7
 FsMacroEditOne,0x20,,rejected,kind conflict (used as address and as a value),5
 FsMacroEditOne,0x24,,rejected,kind conflict (used as address and as a value),4
+FsMacroEditOne,0x28,,rejected,kind unknown (used as address and as a value),1
 FsMacroEditTwo,0x20,,rejected,kind conflict (used as address and as a value),5
 FsMacroEditTwo,0x24,,rejected,kind conflict (used as address and as a value),4
+FsMacroEditTwo,0x28,,rejected,kind unknown (used as address and as a value),1
 FsMiscConfigMenu,0x24,,rejected,kind conflict (used as address and as a value),2
 FsPhraseConstructor,0x0,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),2
 FsPhraseConstructor,0x38,,rejected,kind conflict (used as address and as a value),1
+FsPhraseConstructor,0x40,,rejected,kind unknown (used as address and as a value),1
 FsPhraseConstructor,0x70,,rejected,kind conflict (used as address and as a value),1
+FsPhraseConstructor,0x74,,rejected,kind unknown (used as address and as a value),1
 FsPhraseConstructor,0xa4,,rejected,kind conflict (used as address and as a value),1
+FsPhraseConstructor,0xa8,,rejected,kind unknown (used as address and as a value),2
 FsPhraseConstructor,0x6bc,void *,named/typed with a gap,pointer with unknown target,1
+FsPhraseConstructor,0x6c3,,rejected,kind unknown (used as address and as a value),1
+FsPhraseConstructor,0x6c4,,rejected,kind unknown (used as address and as a value),8
 FsPhraseConstructor,0x888,,rejected,kind conflict (used as address and as a value),10
+FsPhraseConstructor,0x88c,,rejected,kind unknown (used as address and as a value),6
 FsPhraseConstructor,0xa54,,rejected,kind conflict (used as address and as a value),7
 FsPhraseConstructor,0xa58,,rejected,kind conflict (used as address and as a value),9
 FsPhraseConstructor,0xc70,,rejected,kind conflict (used as address and as a value),2
 FsPhraseConstructor,0xc74,,rejected,kind conflict (used as address and as a value),2
 FsPreParser,0x108,,rejected,kind conflict (used as address and as a value),1
-FsPs2TextInput,0x0,,rejected,kind conflict (used as address and as a value),7
+FsPs2TextInput,0x0,void *,named/typed with a gap,pointer with unknown target,7
+FsPs2TextInput,0x7e30,,rejected,kind unknown (used as address and as a value),4
 FsPs2TextInput,0xf0ec,,rejected,kind conflict (used as address and as a value),3
 FsPs2TextInput,0xf0f4,,rejected,kind conflict (used as address and as a value),3
 FsPs2TextInput,0xf0f8,,rejected,kind conflict (used as address and as a value),2
@@ -614,6 +753,8 @@ FsPs2TextInput,0xf108,,rejected,kind conflict (used as address and as a value),1
 FsPs2TextInput,0xf10c,,rejected,kind conflict (used as address and as a value),3
 FsPs2TextInput,0xf123,,rejected,kind conflict (used as address and as a value),3
 FsPs2TextInput,0xf128,,rejected,kind conflict (used as address and as a value),3
+FsPs2TextInput,0xf12c,,rejected,kind unknown (used as address and as a value),1
+FsReadingPages,0x18,,rejected,kind unknown (used as address and as a value),1
 FsShortcutConfigMenu,0x29,uint8_t,dropped,offset behind a previous member,1
 FsShortcutConfigMenu,0x2a,uint8_t,dropped,offset behind a previous member,1
 FsShortcutConfigMenu,0x2b,uint8_t,dropped,offset behind a previous member,1
@@ -642,26 +783,33 @@ FsTextBuffer,0x1c4,,rejected,kind conflict (used as address and as a value),3
 FsTextBuffer,0x1c8,,rejected,kind conflict (used as address and as a value),3
 FsTextColorCategoryMenu,0x18,,rejected,kind conflict (used as address and as a value),3
 FsTextColorCategoryMenu,0x1c,,rejected,kind conflict (used as address and as a value),2
+FsTextColorCategoryMenu,0x20,,rejected,kind unknown (used as address and as a value),1
 FsTextColorCategoryMenu,0x28,,rejected,kind conflict (used as address and as a value),3
 FsTextColorCategoryMenu,0x2c,,rejected,kind conflict (used as address and as a value),2
 FsTextColorColorMenu,0x14,,rejected,kind conflict (used as address and as a value),2
 FsTextColorColorMenu,0x20,,rejected,kind conflict (used as address and as a value),1
+FsTextColorColorMenu,0x3c,,rejected,kind unknown (used as address and as a value),1
 FsTextColorSampleMenu,0x20,,rejected,kind conflict (used as address and as a value),1
 FsTextColorSampleMenu,0x24,,rejected,kind conflict (used as address and as a value),1
-FsTextInput,0x0,,rejected,kind conflict (used as address and as a value),16
+FsTextInput,0x0,void *,named/typed with a gap,pointer with unknown target,16
 FsTextInput,0x3c,void *,named/typed with a gap,pointer with unknown target,1
 FsTextInput,0x21cc,,rejected,kind conflict (used as address and as a value),1
 FsTextInput,0x21d0,,rejected,kind conflict (used as address and as a value),2
 FsTextInput,0x21d4,,rejected,kind conflict (used as address and as a value),2
-FsTextInput,0x21d8,,rejected,kind conflict (used as address and as a value),1
+FsTextInput,0x21d8,,rejected,kind conflict (used as address and as a value),2
 FsTextInput,0x21e0,,rejected,kind conflict (used as address and as a value),2
+FsTextInput,0x7e30,,rejected,kind unknown (used as address and as a value),15
 FsTextInput,0x8aa0,,rejected,kind conflict (used as address and as a value),1
+FsTextInput,0x8aac,,rejected,kind unknown (used as address and as a value),3
 FsTextInput,0x8c80,,rejected,kind conflict (used as address and as a value),2
+FsTextInput,0x8c88,,rejected,kind unknown (used as address and as a value),1
 FsTextInput,0xec28,,rejected,kind conflict (used as address and as a value),1
 FsTextInput,0xec2c,,rejected,kind conflict (used as address and as a value),3
 FsTextInput,0xec2d,,rejected,kind conflict (used as address and as a value),3
 FsTextInput,0xec2e,,rejected,kind conflict (used as address and as a value),3
 FsTextInput,0xec2f,,rejected,kind conflict (used as address and as a value),3
+FsTextInput,0xec34,,rejected,kind unknown (used as address and as a value),1
+FsTextInput,0xef23,,rejected,kind unknown (used as address and as a value),1
 FsTextInput,0xf0ec,,rejected,kind conflict (used as address and as a value),10
 FsTextInput,0xf0f4,,rejected,kind conflict (used as address and as a value),3
 FsTextInput,0xf100,,rejected,kind conflict (used as address and as a value),4
@@ -674,25 +822,27 @@ FsTextInput,0xf11c,,rejected,kind conflict (used as address and as a value),2
 FsTextInput,0xf121,,rejected,kind conflict (used as address and as a value),2
 FsTextInput,0xf123,,rejected,kind conflict (used as address and as a value),3
 FsTextInput,0xf128,,rejected,kind conflict (used as address and as a value),2
+FsTextInput,0xf12c,,rejected,kind unknown (used as address and as a value),1
 FsTextInputDisplay,0x20,,rejected,kind conflict (used as address and as a value),2
 FsTextInputDisplay,0x2c,,rejected,kind conflict (used as address and as a value),3
 FsTextInputDisplay,0x30,,rejected,kind conflict (used as address and as a value),2
 FsUserData,0x10c,void *,named/typed with a gap,pointer with unknown target,3
 FsUserData,0x110,,rejected,kind conflict (used as address and as a value),2
 FsUserData,0x114,,rejected,kind conflict (used as address and as a value),2
-FsWindowConfigMenu,0x0,,rejected,kind conflict (used as address and as a value),1
+FsWindowConfigMenu,0x0,void *,named/typed with a gap,pointer with unknown target,1
 FsWindowConfigMenu,0x20,,rejected,kind conflict (used as address and as a value),2
 FsWindowConfigMenu,0x21,,rejected,kind conflict (used as address and as a value),2
 FsWindowConfigMenu,0x22,,rejected,kind conflict (used as address and as a value),2
 FsWindowConfigMenu,0x23,,rejected,kind conflict (used as address and as a value),2
 FsWindowConfigMenu,0x2c,,rejected,kind conflict (used as address and as a value),1
-FsWordCategory,0x0,,rejected,kind conflict (used as address and as a value),3
+FsWordCategory,0x0,void *,named/typed with a gap,pointer with unknown target,3
 FsWordCategory,0x15,uint8_t,dropped,offset behind a previous member,1
 FsWordCategory,0x18,,rejected,kind conflict (used as address and as a value),4
 FsWordCategory,0x1c,,rejected,kind conflict (used as address and as a value),2
 FsWordCategory,0x20,,rejected,kind conflict (used as address and as a value),1
-FsWordCompletion,0x0,,rejected,kind conflict (used as address and as a value),8
+FsWordCompletion,0x0,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),8
 FsWordCompletion,0xc,,rejected,kind conflict (used as address and as a value),3
+FsWordCompletion,0x18,,rejected,kind unknown (used as address and as a value),1
 FsWordCompletion,0x1f4,,rejected,kind conflict (used as address and as a value),3
 FsWordCompletion,0x1f8,,rejected,kind conflict (used as address and as a value),2
 FsWordCompletion,0x1f9,,rejected,kind conflict (used as address and as a value),2
@@ -710,29 +860,41 @@ FsWordCompletion,0x220,void *,named/typed with a gap,pointer with unknown target
 FsWordCompletion,0x224,,rejected,kind conflict (used as address and as a value),7
 FsWordCompletion,0x228,,rejected,kind conflict (used as address and as a value),3
 FurnitureLocatedInfo,0x6c,,rejected,kind conflict (used as address and as a value),1
-GNString,0x0,,rejected,kind conflict (used as address and as a value),1
+FurnitureLocatedInfo,0x70,,rejected,kind unknown (used as address and as a value),1
+GNString,0x0,void *,named/typed with a gap,pointer with unknown target,1
 JkJobChangeRoot,0x0,void *,named/typed with a gap,pointer with unknown target,2
 JkJobChangeRoot,0x1c,,rejected,kind conflict (used as address and as a value),3
 JkJobChangeRoot,0x28,,rejected,kind conflict (used as address and as a value),4
+JkJobChangeRoot,0x34,,rejected,kind unknown (used as address and as a value),1
 JkJobChangeRoot,0x74,,rejected,kind conflict (used as address and as a value),4
 KO,0x48,,rejected,kind conflict (used as address and as a value),5
 KO,0x4c,void *,named/typed with a gap,pointer with unknown target,2
-KO,0x60,,rejected,kind conflict (used as address and as a value),3
+KO,0x60,,rejected,kind conflict (used as address and as a value),4
+KO,0x6c,,rejected,kind unknown (used as address and as a value),1
 KO,0x12c,,rejected,kind conflict (used as address and as a value),1
+KO,0x178,,rejected,kind unknown (used as address and as a value),1
 KO_MapLocation,0x0,void *,named/typed with a gap,pointer with unknown target,1
 KO_MapLocation,0xc,void *,named/typed with a gap,pointer with unknown target,27
+KO_MapLocation,0x30,,rejected,kind unknown (used as address and as a value),1
+KO_MapLocation,0x70,,rejected,kind unknown (used as address and as a value),1
 KO_MapLocation,0x90,void *,named/typed with a gap,pointer with unknown target,2
 KO_MapLocation,0x158,,rejected,kind conflict (used as address and as a value),5
+KO_MapLocation,0x190,,rejected,kind unknown (used as address and as a value),1
+KO_MapLocation,0x1dc,,rejected,kind unknown (used as address and as a value),1
 KO_MapLocation,0x1f0,,rejected,kind conflict (used as address and as a value),1
+KO_MapLocation,0x1f4,,rejected,kind unknown (used as address and as a value),1
 KO_MapLocation,0x810,,rejected,kind conflict (used as address and as a value),5
-KO_MapLocation,0x814,,rejected,kind conflict (used as address and as a value),1
+KO_MapLocation,0x814,,rejected,kind conflict (used as address and as a value),2
 KO_MapLocation,0x818,void *,named/typed with a gap,pointer with unknown target,1
-KO_MapLocation,0x81c,void *,named/typed with a gap,pointer with unknown target,1
+KO_MapLocation,0x81c,void *,named/typed with a gap,pointer with unknown target,2
 KO_MapLocation,0x820,void *,named/typed with a gap,pointer with unknown target,1
 KO_MapLocation,0x824,void *,named/typed with a gap,pointer with unknown target,3
-KO_MapLocation,0x82c,,rejected,kind conflict (used as address and as a value),2
+KO_MapLocation,0x82c,,rejected,kind conflict (used as address and as a value),3
+KO_MapLocation,0x834,,rejected,kind unknown (used as address and as a value),1
 KO_MapLocation,0x858,,rejected,kind conflict (used as address and as a value),1
 KO_MapLocation,0x874,,rejected,kind conflict (used as address and as a value),1
+KO_MapLocation,0x9bc,,rejected,kind unknown (used as address and as a value),2
+KO_MapLocation,0xa04,,rejected,kind unknown (used as address and as a value),2
 KO_Rid,0xc,,rejected,kind conflict (used as address and as a value),1
 KO_Rid,0x10,,rejected,kind conflict (used as address and as a value),1
 KaComDataBuf,0xc,,rejected,kind conflict (used as address and as a value),2
@@ -746,6 +908,8 @@ KaComDataBuf,0x30,,rejected,kind conflict (used as address and as a value),1
 KaCompass,0x2c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 KaHelpMes,0x10,,rejected,kind conflict (used as address and as a value),2
 KaHelpMes,0x12,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),3
+KaHelpMes,0x18,,rejected,kind unknown (used as address and as a value),2
+KaHelpMes,0x30,,rejected,kind unknown (used as address and as a value),2
 KaHelpMes,0x4c,,rejected,kind conflict (used as address and as a value),3
 KaHelpMes,0x50,,rejected,kind conflict (used as address and as a value),3
 KaHelpMes,0x5c,,rejected,kind conflict (used as address and as a value),1
@@ -755,7 +919,7 @@ KaHelpMes,0x68,void *,named/typed with a gap,pointer with unknown target,2
 KaHelpMes,0x6c,void *,named/typed with a gap,pointer with unknown target,2
 KaHelpMes,0x70,,rejected,kind conflict (used as address and as a value),4
 KaHelpMes,0x3a0,,rejected,kind conflict (used as address and as a value),3
-KaListBox,0x0,,rejected,kind conflict (used as address and as a value),4
+KaListBox,0x0,void *,named/typed with a gap,pointer with unknown target,4
 KaListBox,0x20,,rejected,kind conflict (used as address and as a value),4
 KaListBox,0x24,void *,named/typed with a gap,pointer with unknown target,1
 KaListBox,0x30,,rejected,kind conflict (used as address and as a value),5
@@ -769,6 +933,7 @@ KaListBox,0x54,,rejected,kind conflict (used as address and as a value),2
 KaListBox,0x5c,,rejected,kind conflict (used as address and as a value),1
 KaListBox,0x78,,rejected,kind conflict (used as address and as a value),1
 KaListBox,0x8e,,rejected,kind conflict (used as address and as a value),1
+KaMagicData,0x80,,rejected,kind unknown (used as address and as a value),1
 KaMenuAbilitySel,0x0,void *,named/typed with a gap,pointer with unknown target,3
 KaMenuAbilitySel,0x14,,rejected,kind conflict (used as address and as a value),2
 KaMenuAbilitySel,0x20,,rejected,kind conflict (used as address and as a value),4
@@ -779,6 +944,7 @@ KaMenuAbilitySel,0x68,,rejected,kind conflict (used as address and as a value),5
 KaMenuAbilitySel,0x6c,,rejected,kind conflict (used as address and as a value),4
 KaMenuAbilitySel,0xd0,,rejected,kind conflict (used as address and as a value),3
 KaMenuAbilitySel,0xd1,,rejected,kind conflict (used as address and as a value),4
+KaMenuAbilitySel,0x160,,rejected,kind unknown (used as address and as a value),1
 KaMenuAbilitySort,0x20,,rejected,kind conflict (used as address and as a value),1
 KaMenuAbilitySort,0x30,,rejected,kind conflict (used as address and as a value),1
 KaMenuAbilitySort,0x64,,rejected,kind conflict (used as address and as a value),1
@@ -786,13 +952,20 @@ KaMenuAbilitySort,0x68,,rejected,kind conflict (used as address and as a value),
 KaMenuBuff,0x20,,rejected,kind conflict (used as address and as a value),1
 KaMenuBuff,0x30,,rejected,kind conflict (used as address and as a value),3
 KaMenuBuff,0x40,,rejected,kind conflict (used as address and as a value),3
+KaMenuBuff,0x68,,rejected,kind unknown (used as address and as a value),2
+KaMenuBuff,0x268,,rejected,kind unknown (used as address and as a value),1
+KaMenuBuff,0x290,,rejected,kind unknown (used as address and as a value),1
+KaMenuBuff,0x2f0,,rejected,kind unknown (used as address and as a value),1
 KaMenuBuff,0x376,,rejected,kind conflict (used as address and as a value),3
+KaMenuEvitemSub,0x74,,rejected,kind unknown (used as address and as a value),1
 KaMenuMagicSel,0x0,void *,named/typed with a gap,pointer with unknown target,1
 KaMenuMagicSel,0x30,,rejected,kind conflict (used as address and as a value),5
 KaMenuMagicSel,0x40,,rejected,kind conflict (used as address and as a value),3
 KaMenuMagicSel,0x64,,rejected,kind conflict (used as address and as a value),3
 KaMenuMagicSel,0x6c,,rejected,kind conflict (used as address and as a value),3
 KaMenuMagicSel,0x70,void *,named/typed with a gap,pointer with unknown target,2
+KaMenuMagicSel,0x74,,rejected,kind unknown (used as address and as a value),1
+KaMenuMagicSel,0x98,,rejected,kind unknown (used as address and as a value),1
 KaMenuMagicSel,0xbd,,rejected,kind conflict (used as address and as a value),2
 KaMenuMagicSel,0xc0,,rejected,kind conflict (used as address and as a value),5
 KaMenuYN,0x40,void *,named/typed with a gap,pointer with unknown target,2
@@ -802,15 +975,39 @@ KaMenuYN,0x88,,rejected,kind conflict (used as address and as a value),3
 KaMenuYN,0x8e,,rejected,kind conflict (used as address and as a value),1
 KaMenuYN,0x90,,rejected,kind conflict (used as address and as a value),1
 KmItem,0xc,,rejected,kind conflict (used as address and as a value),4
+KmItem,0x18,,rejected,kind unknown (used as address and as a value),2
+KmItem,0x1368,,rejected,kind unknown (used as address and as a value),1
 KzAfb,0x14,,rejected,kind conflict (used as address and as a value),1
 KzAfb,0x18,,rejected,kind conflict (used as address and as a value),1
+KzAfb,0x30,,rejected,kind unknown (used as address and as a value),1
 KzAfterImage,0x0,void *,named/typed with a gap,pointer with unknown target,1
+KzAfterImage,0x34,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x40,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x44,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x48,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x540,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x544,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x548,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xa40,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xa44,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xa48,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xa4c,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xf40,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xf44,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xf48,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0xf4c,,rejected,kind unknown (used as address and as a value),2
 KzAfterImage,0x14a0,,rejected,kind conflict (used as address and as a value),2
 KzAfterImage,0x14a8,,rejected,kind conflict (used as address and as a value),3
 KzAfterImage,0x14ac,,rejected,kind conflict (used as address and as a value),3
 KzAfterImage,0x14b0,void *,named/typed with a gap,pointer with unknown target,2
 KzAfterImage,0x14c0,,rejected,kind conflict (used as address and as a value),3
+KzAfterImage,0x14cc,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x14dc,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x14ec,,rejected,kind unknown (used as address and as a value),2
+KzAfterImage,0x14fc,,rejected,kind unknown (used as address and as a value),1
+KzAfterImage,0x1520,,rejected,kind unknown (used as address and as a value),1
 KzOSM,0x0,void *,named/typed with a gap,pointer with unknown target,3
+KzOSM,0x10,,rejected,kind unknown (used as address and as a value),1
 KzOSM,0x20,,rejected,kind conflict (used as address and as a value),3
 KzResfList,0x1c,,rejected,kind conflict (used as address and as a value),1
 LockColorDriveTask,0x0,void *,named/typed with a gap,pointer with unknown target,2
@@ -819,7 +1016,7 @@ MainFlow,0x50,,rejected,kind conflict (used as address and as a value),1
 NT_SYS,0x14,,rejected,kind conflict (used as address and as a value),2
 NT_SYS,0x88,,rejected,kind conflict (used as address and as a value),2
 NT_SYS,0xa0,void *,named/typed with a gap,pointer with unknown target,2
-OnDrawCalc,0x0,,rejected,kind conflict (used as address and as a value),1
+OnDrawCalc,0x0,void *,named/typed with a gap,pointer with unknown target,1
 OnDrawCalc,0x14,,rejected,kind conflict (used as address and as a value),2
 OnDrawCalc,0x15,,rejected,kind conflict (used as address and as a value),1
 OnDrawCalc,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
@@ -835,7 +1032,7 @@ OnKeyDown,0x7e,,rejected,kind conflict (used as address and as a value),1
 OnKeyDown,0x82,uint16_t,dropped,offset behind a previous member,1
 OnKeyDown,0x89,,rejected,kind conflict (used as address and as a value),1
 OnKeyDown,0x90,,rejected,kind conflict (used as address and as a value),1
-OnMove,0x0,,rejected,kind conflict (used as address and as a value),18
+OnMove,0x0,void *,named/typed with a gap,pointer with unknown target,18
 OnMove,0x3d,uint8_t,dropped,offset behind a previous member,1
 OnMove,0x3e,uint16_t,dropped,offset behind a previous member,2
 OnMove,0x3f,uint8_t,dropped,offset behind a previous member,1
@@ -850,15 +1047,18 @@ PathDriveActorTask,0xa0,,rejected,kind conflict (used as address and as a value)
 PathDriveActorTask,0xa1,,rejected,kind conflict (used as address and as a value),1
 PathDriveActorTask,0xa3,,rejected,kind conflict (used as address and as a value),1
 TkMyroomJobKind,0x18,,rejected,kind conflict (used as address and as a value),2
+TkMyroomJobKind,0x1c,,rejected,kind unknown (used as address and as a value),2
 TkMyroomJobKind,0x34,,rejected,kind conflict (used as address and as a value),3
 TkMyroomJobKind,0x35,,rejected,kind conflict (used as address and as a value),3
 VCalibrate2,0x48,,rejected,kind conflict (used as address and as a value),3
 VCalibrate2,0x4c,,rejected,kind conflict (used as address and as a value),1
 VCalibrate2,0x60,,rejected,kind conflict (used as address and as a value),3
-WorkDirectKeyRot,0x0,,rejected,kind conflict (used as address and as a value),1
-WorkKeyRot,0x0,,rejected,kind conflict (used as address and as a value),1
-WorkKeyTimeRot,0x0,,rejected,kind conflict (used as address and as a value),2
-XiActor,0x0,,rejected,kind conflict (used as address and as a value),20
+VCalibrate2,0x178,,rejected,kind unknown (used as address and as a value),7
+WorkDirectKeyRot,0x0,void *,named/typed with a gap,pointer with unknown target,1
+WorkKeyRot,0x0,void *,named/typed with a gap,pointer with unknown target,1
+WorkKeyTimeRot,0x0,void *,named/typed with a gap,pointer with unknown target,2
+XiActor,0x0,void *,named/typed with a gap,pointer with unknown target,20
+XiActor,0x5c,,rejected,kind unknown (used as address and as a value),1
 XiActor,0x68,,rejected,kind conflict (used as address and as a value),9
 XiActor,0x6c,,rejected,kind conflict (used as address and as a value),7
 XiActor,0x70,,rejected,kind conflict (used as address and as a value),21
@@ -872,14 +1072,17 @@ XiArea,0x0,void *,named/typed with a gap,pointer with unknown target,2
 XiArea,0x10,,rejected,kind conflict (used as address and as a value),1
 XiArea,0x14,void *,named/typed with a gap,pointer with unknown target,2
 XiArea,0x18,,rejected,kind conflict (used as address and as a value),2
+XiAtelActor,0x34,,rejected,kind unknown (used as address and as a value),1
 XiAtelActor,0x68,,rejected,kind conflict (used as address and as a value),1
 XiAtelActor,0x6c,,rejected,kind conflict (used as address and as a value),1
-XiAtelBuff,0x0,,rejected,kind conflict (used as address and as a value),3
+XiAtelActor,0xc4,,rejected,kind unknown (used as address and as a value),1
+XiAtelBuff,0x0,void *,named/typed with a gap,pointer with unknown target,3
 XiAtelBuff,0x74,,rejected,kind conflict (used as address and as a value),4
 XiAtelBuff,0x78,,rejected,kind conflict (used as address and as a value),13
 XiAtelBuff,0xa0,,rejected,kind conflict (used as address and as a value),36
 XiAtelBuff,0xa4,,rejected,kind conflict (used as address and as a value),7
 XiAtelBuff,0xa8,,rejected,kind conflict (used as address and as a value),2
+XiAtelBuff,0xac,,rejected,kind unknown (used as address and as a value),2
 XiAtelBuff,0xcc,,rejected,kind conflict (used as address and as a value),2
 XiAtelBuff,0xd0,,rejected,kind conflict (used as address and as a value),2
 XiAtelBuff,0xd4,,rejected,kind conflict (used as address and as a value),10
@@ -926,10 +1129,12 @@ XiAtelBuff,0x1fe,,rejected,kind conflict (used as address and as a value),2
 XiAtelBuff,0x1ff,,rejected,kind conflict (used as address and as a value),9
 XiAtelBuff,0x202,,rejected,kind conflict (used as address and as a value),3
 XiAtelBuff,0x210,,rejected,kind conflict (used as address and as a value),6
+XiAtelBuff,0x214,,rejected,kind unknown (used as address and as a value),1
+XiAtelBuff,0x235,,rejected,kind unknown (used as address and as a value),1
 XiAtelBuff,0x250,,rejected,kind conflict (used as address and as a value),1
 XiAtelBuff,0x294,,rejected,kind conflict (used as address and as a value),2
 XiAtelBuff,0x29c,,rejected,kind conflict (used as address and as a value),1
-XiAtelMess,0x0,,rejected,kind conflict (used as address and as a value),17
+XiAtelMess,0x0,void *,named/typed with a gap,pointer with unknown target,17
 XiAtelMess,0x10,void *,named/typed with a gap,pointer with unknown target,5
 XiAtelMess,0x14,void *,named/typed with a gap,pointer with unknown target,5
 XiAtelMess,0x18,,rejected,kind conflict (used as address and as a value),4
@@ -938,18 +1143,34 @@ XiAtelMess,0x20,,rejected,kind conflict (used as address and as a value),2
 XiAtelMess,0x24,,rejected,kind conflict (used as address and as a value),2
 XiAtelMess,0x38,void *,named/typed with a gap,pointer with unknown target,2
 XiAtelMess,0x3c,void *,named/typed with a gap,pointer with unknown target,2
+XiAtelMess,0x50,,rejected,kind unknown (used as address and as a value),5
+XiAtelMess,0x58,,rejected,kind unknown (used as address and as a value),1
 XiAtelMess,0x6f0,,rejected,kind conflict (used as address and as a value),4
 XiAtelMess,0x700,,rejected,kind conflict (used as address and as a value),2
 XiAtelMess,0x704,,rejected,kind conflict (used as address and as a value),7
+XiAtelMess,0x708,,rejected,kind unknown (used as address and as a value),1
+XiAtelMess,0x714,,rejected,kind unknown (used as address and as a value),1
+XiAtelMess,0x720,,rejected,kind unknown (used as address and as a value),1
 XiAtelMess,0x754,void *,named/typed with a gap,pointer with unknown target,2
 XiAtelMess,0x784,,rejected,kind conflict (used as address and as a value),2
-XiCollisionActor,0x0,,rejected,kind conflict (used as address and as a value),3
+XiAtelMess,0x788,,rejected,kind unknown (used as address and as a value),1
+XiAtelMess,0x810,,rejected,kind unknown (used as address and as a value),1
+XiAtelMess,0x858,,rejected,kind unknown (used as address and as a value),1
+XiAtelMess,0x860,,rejected,kind unknown (used as address and as a value),1
+XiCollisionActor,0x0,void *,named/typed with a gap,pointer with unknown target,3
+XiCollisionActor,0x34,,rejected,kind unknown (used as address and as a value),1
 XiCollisionActor,0x70,,rejected,kind conflict (used as address and as a value),1
+XiCollisionActor,0xc4,,rejected,kind unknown (used as address and as a value),1
+XiCollisionActor,0xd4,,rejected,kind unknown (used as address and as a value),1
 XiCollisionActor,0x103,,rejected,kind conflict (used as address and as a value),1
 XiCollisionActor,0x104,,rejected,kind conflict (used as address and as a value),1
+XiCollisionActor,0x160,,rejected,kind unknown (used as address and as a value),1
+XiCollisionActor,0x5c4,,rejected,kind unknown (used as address and as a value),1
 XiCollisionActor,0x5f4,,rejected,kind conflict (used as address and as a value),2
-XiControlActor,0x0,,rejected,kind conflict (used as address and as a value),15
+XiControlActor,0x0,void *,named/typed with a gap,pointer with unknown target,15
+XiControlActor,0x14,,rejected,kind unknown (used as address and as a value),1
 XiControlActor,0x20,,rejected,kind conflict (used as address and as a value),1
+XiControlActor,0x5c,,rejected,kind unknown (used as address and as a value),1
 XiControlActor,0x68,,rejected,kind conflict (used as address and as a value),1
 XiControlActor,0x70,,rejected,kind conflict (used as address and as a value),3
 XiControlActor,0x88,,rejected,kind conflict (used as address and as a value),1
@@ -959,29 +1180,47 @@ XiControlActor,0x102,,rejected,kind conflict (used as address and as a value),3
 XiControlActor,0x103,,rejected,kind conflict (used as address and as a value),3
 XiControlActor,0x104,,rejected,kind conflict (used as address and as a value),3
 XiControlActor,0x598,,rejected,kind conflict (used as address and as a value),3
+XiControlActor,0x5a0,,rejected,kind unknown (used as address and as a value),2
 XiControlActor,0x5ae,,rejected,kind conflict (used as address and as a value),2
 XiControlActor,0x5b1,,rejected,kind conflict (used as address and as a value),2
+XiControlActor,0x5b4,,rejected,kind unknown (used as address and as a value),1
+XiControlActor,0x5c4,,rejected,kind unknown (used as address and as a value),2
+XiControlActor,0x5fc,,rejected,kind unknown (used as address and as a value),2
 XiDancerActor,0x0,void *,named/typed with a gap,pointer with unknown target,1
+XiDancerActor,0x34,,rejected,kind unknown (used as address and as a value),1
+XiDancerActor,0x44,,rejected,kind unknown (used as address and as a value),1
 XiDancerActor,0x70,,rejected,kind conflict (used as address and as a value),3
-XiDollActor,0x0,,rejected,kind conflict (used as address and as a value),2
+XiDancerActor,0xa0c,,rejected,kind unknown (used as address and as a value),1
+XiDollActor,0x0,void *,named/typed with a gap,pointer with unknown target,2
 XiDollActor,0x6c,,rejected,kind conflict (used as address and as a value),2
 XiDollActor,0x84,,rejected,kind conflict (used as address and as a value),2
-XiDoorActor,0x0,,rejected,kind conflict (used as address and as a value),7
+XiDoorActor,0x0,void *,named/typed with a gap,pointer with unknown target,7
 XiDoorActor,0x70,,rejected,kind conflict (used as address and as a value),2
+XiDoorActor,0x198,,rejected,kind unknown (used as address and as a value),1
+XiDoorActor,0x5e4,,rejected,kind unknown (used as address and as a value),2
+XiDoorActor,0x5e8,,rejected,kind unknown (used as address and as a value),2
+XiDoorActor,0x5ec,,rejected,kind unknown (used as address and as a value),2
+XiDoorActor,0x5f0,,rejected,kind unknown (used as address and as a value),1
+XiDoorActor,0x624,,rejected,kind unknown (used as address and as a value),1
+XiDoorActor,0x628,,rejected,kind unknown (used as address and as a value),1
+XiDoorActor,0x62c,,rejected,kind unknown (used as address and as a value),1
 XiDoorActor,0x664,,rejected,kind conflict (used as address and as a value),4
 XiDoorActor,0x668,,rejected,kind conflict (used as address and as a value),3
+XiDoorActor,0x66c,,rejected,kind unknown (used as address and as a value),1
 XiDoorActor,0x870,,rejected,kind conflict (used as address and as a value),2
 XiDoorActor,0x874,void *,named/typed with a gap,pointer with unknown target,2
 XiDoorActor,0x880,,rejected,kind conflict (used as address and as a value),1
 XiDoorActor,0x884,,rejected,kind conflict (used as address and as a value),2
 XiDoorActor,0x888,,rejected,kind conflict (used as address and as a value),2
-XiEvent,0x0,,rejected,kind conflict (used as address and as a value),5
+XiDoorActor,0x88c,,rejected,kind unknown (used as address and as a value),2
+XiEvent,0x0,void *,named/typed with a gap,pointer with unknown target,5
 XiEvent,0xc,,rejected,kind conflict (used as address and as a value),4
 XiEvent,0x10,,rejected,kind conflict (used as address and as a value),4
-XiEvent,0x14,void *,named/typed with a gap,pointer with unknown target,2
+XiEvent,0x14,void *,named/typed with a gap,pointer with unknown target,3
 XiEvent,0x1e,uint16_t,dropped,offset behind a previous member,1
 XiEvent,0x20,,rejected,kind conflict (used as address and as a value),58
-XiEvent,0x26,uint16_t,dropped,offset behind a previous member,1
+XiEvent,0x26,uint16_t,dropped,offset behind a previous member,3
+XiEvent,0x3c,,rejected,kind unknown (used as address and as a value),1
 XiEvent,0x54,void *,named/typed with a gap,pointer with unknown target,1
 XiEvent,0x84,void *,named/typed with a gap,pointer with unknown target,2
 XiEvent,0xa0,,rejected,kind conflict (used as address and as a value),1
@@ -990,24 +1229,49 @@ XiEvent,0x120,,rejected,kind conflict (used as address and as a value),1
 XiEvent,0x256,,rejected,kind conflict (used as address and as a value),134
 XiEvent,0x258,,rejected,kind conflict (used as address and as a value),13
 XiEvent,0x260,,rejected,kind conflict (used as address and as a value),22
+XiEvent,0x708,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x714,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x720,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x72c,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x754,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x788,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x7f0,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x858,,rejected,kind unknown (used as address and as a value),1
+XiEvent,0x8c0,,rejected,kind unknown (used as address and as a value),1
 XiFileImpl,0xc,void *,named/typed with a gap,pointer with unknown target,1
+XiFileImpl,0x48,,rejected,kind unknown (used as address and as a value),1
 XiFileImpl,0x80,,rejected,kind conflict (used as address and as a value),5
 XiFileImpl,0xbc,,rejected,kind conflict (used as address and as a value),3
 XiFileImpl,0xc4,,rejected,kind conflict (used as address and as a value),4
 XiFileImpl,0xc8,,rejected,kind conflict (used as address and as a value),4
 XiFileImpl,0xcc,,rejected,kind conflict (used as address and as a value),2
+XiFileImpl,0x1f4,,rejected,kind unknown (used as address and as a value),5
 XiLiftActor,0x0,void *,named/typed with a gap,pointer with unknown target,2
+XiLiftActor,0xc,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x10,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x38,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x3c,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x40,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x68,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x6c,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x70,,rejected,kind unknown (used as address and as a value),1
+XiLiftActor,0x198,,rejected,kind unknown (used as address and as a value),1
 XiLiftActor,0x5c4,,rejected,kind conflict (used as address and as a value),3
 XiLiftActor,0x5f4,void *,named/typed with a gap,pointer with unknown target,3
-XiModelActor,0x0,,rejected,kind conflict (used as address and as a value),9
+XiLiftActor,0x5fc,,rejected,kind unknown (used as address and as a value),1
+XiModelActor,0x0,void *,named/typed with a gap,pointer with unknown target,9
+XiModelActor,0x34,,rejected,kind unknown (used as address and as a value),2
 XiModelActor,0x68,void *,named/typed with a gap,pointer with unknown target,1
 XiModelActor,0x70,void *,named/typed with a gap,pointer with unknown target,1
 XiModelActor,0xb4,,rejected,kind conflict (used as address and as a value),1
 XiModelActor,0x103,,rejected,kind conflict (used as address and as a value),1
 XiModelActor,0x104,,rejected,kind conflict (used as address and as a value),1
 XiModelActor,0x5c4,,rejected,kind conflict (used as address and as a value),4
+XiModelActor,0x5c8,,rejected,kind unknown (used as address and as a value),1
+XiModelActor,0x608,,rejected,kind unknown (used as address and as a value),1
 XiModelActor,0x774,void *,named/typed with a gap,pointer with unknown target,2
 XiModelActor,0x778,,rejected,kind conflict (used as address and as a value),3
+XiModelActor,0x77c,,rejected,kind unknown (used as address and as a value),1
 XiPng,0x0,void *,named/typed with a gap,pointer with unknown target,1
 XiPng,0xc,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),1
 XiPng,0x208,void *,named/typed with a gap,pointer with unknown target,1
@@ -1016,10 +1280,14 @@ XiSkeletonActor,0x36,uint32_t,dropped,offset behind a previous member,1
 XiSkeletonActor,0x44,float,dropped,offset behind a previous member,3
 XiSkeletonActor,0x4e,uint32_t,dropped,offset behind a previous member,1
 XiSkeletonActor,0x70,,rejected,kind conflict (used as address and as a value),20
+XiSkeletonActor,0x74,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x80,,rejected,kind conflict (used as address and as a value),5
 XiSkeletonActor,0x88,,rejected,kind conflict (used as address and as a value),5
+XiSkeletonActor,0x90,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x9c,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0xb2,,rejected,kind conflict (used as address and as a value),9
 XiSkeletonActor,0xb4,,rejected,kind conflict (used as address and as a value),2
+XiSkeletonActor,0xe4,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0xf8,,rejected,kind conflict (used as address and as a value),5
 XiSkeletonActor,0xf9,,rejected,kind conflict (used as address and as a value),1
 XiSkeletonActor,0x101,,rejected,kind conflict (used as address and as a value),2
@@ -1027,12 +1295,24 @@ XiSkeletonActor,0x102,,rejected,kind conflict (used as address and as a value),1
 XiSkeletonActor,0x103,,rejected,kind conflict (used as address and as a value),1
 XiSkeletonActor,0x104,,rejected,kind conflict (used as address and as a value),1
 XiSkeletonActor,0x598,,rejected,kind conflict (used as address and as a value),1
+XiSkeletonActor,0x5b4,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x5c4,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x63c,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x648,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x64c,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x674,,rejected,kind unknown (used as address and as a value),33
+XiSkeletonActor,0x678,,rejected,kind unknown (used as address and as a value),7
+XiSkeletonActor,0x688,,rejected,kind unknown (used as address and as a value),4
+XiSkeletonActor,0x6a8,,rejected,kind unknown (used as address and as a value),2
+XiSkeletonActor,0x710,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x764,,rejected,kind conflict (used as address and as a value),4
-XiSkeletonActor,0x768,,rejected,kind conflict (used as address and as a value),10
+XiSkeletonActor,0x768,,rejected,kind conflict (used as address and as a value),12
 XiSkeletonActor,0x76c,,rejected,kind conflict (used as address and as a value),4
+XiSkeletonActor,0x770,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x790,,rejected,kind conflict (used as address and as a value),3
 XiSkeletonActor,0x794,,rejected,kind conflict (used as address and as a value),1
 XiSkeletonActor,0x7a4,,rejected,kind conflict (used as address and as a value),2
+XiSkeletonActor,0x7a8,,rejected,kind unknown (used as address and as a value),5
 XiSkeletonActor,0x7c4,,rejected,kind conflict (used as address and as a value),4
 XiSkeletonActor,0x7c8,,rejected,kind conflict (used as address and as a value),3
 XiSkeletonActor,0x7d8,,rejected,kind conflict (used as address and as a value),4
@@ -1041,12 +1321,13 @@ XiSkeletonActor,0x7fc,,rejected,kind conflict (used as address and as a value),2
 XiSkeletonActor,0x810,void *,named/typed with a gap,pointer with unknown target,2
 XiSkeletonActor,0x814,,rejected,kind conflict (used as address and as a value),5
 XiSkeletonActor,0x818,,rejected,kind conflict (used as address and as a value),2
+XiSkeletonActor,0x82c,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x838,,rejected,kind conflict (used as address and as a value),2
 XiSkeletonActor,0x840,,rejected,kind conflict (used as address and as a value),10
 XiSkeletonActor,0x85c,,rejected,kind conflict (used as address and as a value),3
-XiSkeletonActor,0x864,,rejected,kind conflict (used as address and as a value),2
+XiSkeletonActor,0x864,,rejected,kind conflict (used as address and as a value),3
 XiSkeletonActor,0x86c,,rejected,kind conflict (used as address and as a value),3
-XiSkeletonActor,0x878,,rejected,kind conflict (used as address and as a value),3
+XiSkeletonActor,0x878,,rejected,kind conflict (used as address and as a value),6
 XiSkeletonActor,0x879,,rejected,kind conflict (used as address and as a value),3
 XiSkeletonActor,0x87a,,rejected,kind conflict (used as address and as a value),3
 XiSkeletonActor,0x87b,,rejected,kind conflict (used as address and as a value),3
@@ -1062,21 +1343,51 @@ XiSkeletonActor,0x8ab,,rejected,kind conflict (used as address and as a value),2
 XiSkeletonActor,0x8b4,,rejected,kind conflict (used as address and as a value),2
 XiSkeletonActor,0x8b5,,rejected,kind conflict (used as address and as a value),5
 XiSkeletonActor,0x8d4,,rejected,kind conflict (used as address and as a value),3
+XiSkeletonActor,0x8f0,,rejected,kind unknown (used as address and as a value),4
+XiSkeletonActor,0x998,,rejected,kind unknown (used as address and as a value),2
 XiSkeletonActor,0x9f0,,rejected,kind conflict (used as address and as a value),2
 XiSkeletonActor,0x9fc,,rejected,kind conflict (used as address and as a value),2
 XiSkeletonActor,0xa00,void *,named/typed with a gap,pointer with unknown target,2
 XiSkeletonActor,0xa08,void *,named/typed with a gap,pointer with unknown target,3
-XiString,0x0,,rejected,kind conflict (used as address and as a value),5
+XiString,0x0,void *,named/typed with a gap,pointer with unknown target,5
+XiString,0x14,,rejected,kind unknown (used as address and as a value),1
 XiTextInputContext,0x0,void *,named/typed with a gap,pointer with unknown target,3
 XiTextInputContext,0x11,uint8_t,dropped,offset behind a previous member,1
-XiTextInputContext,0x12,uint8_t,dropped,offset behind a previous member,2
+XiTextInputContext,0x12,uint8_t,dropped,offset behind a previous member,5
 XiTextInputContext,0xc4,void *,named/typed with a gap,pointer with unknown target,1
 XiTextInputContext,0x124,,rejected,kind conflict (used as address and as a value),1
-XiTextInputContext,0x6a4,,rejected,kind conflict (used as address and as a value),2
+XiTextInputContext,0x1d5,,rejected,kind unknown (used as address and as a value),4
+XiTextInputContext,0x6a4,,rejected,kind conflict (used as address and as a value),4
+XiWorldEnv,0xc,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x12,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x1c,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x20,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x24,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x28,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x2c,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x30,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x34,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x38,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x3c,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x40,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x44,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x48,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x4c,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x50,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x54,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x58,,rejected,kind unknown (used as address and as a value),1
+XiWorldEnv,0x5c,,rejected,kind unknown (used as address and as a value),1
 XiZone,0x10,,rejected,kind conflict (used as address and as a value),2
 XiZone,0x14,void *,named/typed with a gap,pointer with unknown target,2
 XiZone,0x18,,rejected,kind conflict (used as address and as a value),2
+XiZone,0xe4,,rejected,kind unknown (used as address and as a value),1
+XiZone,0xf4,,rejected,kind unknown (used as address and as a value),1
+XiZone,0x14c,,rejected,kind unknown (used as address and as a value),1
+XiZone,0x16c,,rejected,kind unknown (used as address and as a value),1
+XiZone,0x17c,,rejected,kind unknown (used as address and as a value),1
+XiZone,0x19c,,rejected,kind unknown (used as address and as a value),1
 XiZone,0x1bc,,rejected,kind conflict (used as address and as a value),1
+XiZone,0x1c8,,rejected,kind unknown (used as address and as a value),1
 YkBitmap,0xc,,rejected,kind conflict (used as address and as a value),2
 YkFurniture,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YkFurniture,0x14,,rejected,kind conflict (used as address and as a value),8
@@ -1087,6 +1398,18 @@ YkFurniture,0x64,,rejected,kind conflict (used as address and as a value),6
 YkFurniture,0x68,void *,named/typed with a gap,pointer with unknown target,2
 YkFurniture,0x6c,,rejected,kind conflict (used as address and as a value),9
 YkFurniture,0xf0,,rejected,kind conflict (used as address and as a value),3
+YkJpeg,0x10,,rejected,kind unknown (used as address and as a value),1
+YkJpeg,0x41c,,rejected,kind unknown (used as address and as a value),2
+YkJpeg,0x51c,,rejected,kind unknown (used as address and as a value),2
+YkJpeg,0x65c,,rejected,kind unknown (used as address and as a value),1
+YkJpeg,0x69c,,rejected,kind unknown (used as address and as a value),1
+YkJpeg,0x6ac,,rejected,kind unknown (used as address and as a value),2
+YkJpeg,0x7ac,,rejected,kind unknown (used as address and as a value),1
+YkJpeg,0x7bc,,rejected,kind unknown (used as address and as a value),2
+YkJpeg,0x8bc,,rejected,kind unknown (used as address and as a value),1
+YkJpeg,0x8dc,,rejected,kind unknown (used as address and as a value),1
+YkJpeg,0xadc,,rejected,kind unknown (used as address and as a value),1
+YkJpeg,0xafc,,rejected,kind unknown (used as address and as a value),1
 YkMyroom,0x18,,rejected,kind conflict (used as address and as a value),3
 YkMyroom,0x1c,,rejected,kind conflict (used as address and as a value),5
 YkMyroom,0x1e,,rejected,kind conflict (used as address and as a value),3
@@ -1098,20 +1421,24 @@ YkMyroom,0x30,,rejected,kind conflict (used as address and as a value),2
 YkMyroom,0x38,,rejected,kind conflict (used as address and as a value),3
 YkMyroom,0x40,,rejected,kind conflict (used as address and as a value),3
 YkMyroom,0x48,,rejected,kind conflict (used as address and as a value),3
+YkMyroom,0x4c,,rejected,kind unknown (used as address and as a value),3
 YkMyroom,0x812,,rejected,kind conflict (used as address and as a value),3
+YkMyroom,0x818,,rejected,kind unknown (used as address and as a value),1
 YkMyroom,0x859,,rejected,kind conflict (used as address and as a value),2
 YkNetData,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndAuctionHistory,0x14,,rejected,kind conflict (used as address and as a value),1
+YkWndAuctionItem,0x7ec,,rejected,kind unknown (used as address and as a value),1
 YkWndAuctionItem,0x89c,,rejected,kind conflict (used as address and as a value),1
 YkWndAuctionItem,0x8bc,,rejected,kind conflict (used as address and as a value),1
 YkWndAuctionMain,0x15,uint8_t,dropped,offset behind a previous member,2
-YkWndBank,0x0,,rejected,kind conflict (used as address and as a value),10
+YkWndBank,0x0,void *,named/typed with a gap,pointer with unknown target,10
 YkWndBank,0x50,,rejected,kind conflict (used as address and as a value),3
 YkWndBank,0x52,,rejected,kind conflict (used as address and as a value),4
 YkWndBank,0x54,,rejected,kind conflict (used as address and as a value),5
 YkWndBank,0x58,,rejected,kind conflict (used as address and as a value),7
 YkWndBank,0x5c,,rejected,kind conflict (used as address and as a value),4
 YkWndBazarBuyCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
+YkWndBazarBuyCtrl,0x16,,rejected,kind unknown (used as address and as a value),1
 YkWndBazarMessage,0x14,,rejected,kind conflict (used as address and as a value),3
 YkWndBazarMessage,0x16,,rejected,kind conflict (used as address and as a value),4
 YkWndBazarMessage,0x17,,rejected,kind conflict (used as address and as a value),3
@@ -1135,12 +1462,17 @@ YkWndClinkList,0x16,uint16_t,dropped,offset behind a previous member,1
 YkWndClinkList,0x32,uint8_t,dropped,offset behind a previous member,1
 YkWndClinkName,0x14,,rejected,kind conflict (used as address and as a value),4
 YkWndClinkName,0x2c,,rejected,kind conflict (used as address and as a value),3
+YkWndClinkName,0x2e,,rejected,kind unknown (used as address and as a value),2
 YkWndClinkName,0x32,,rejected,kind conflict (used as address and as a value),2
 YkWndClinkName,0x33,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),2
-YkWndClinkName,0x34,,rejected,kind conflict (used as address and as a value),1
-YkWndCombine,0x0,,rejected,kind conflict (used as address and as a value),9
+YkWndClinkName,0x34,,rejected,kind conflict (used as address and as a value),3
+YkWndCombine,0x0,void *,named/typed with a gap,pointer with unknown target,9
+YkWndCombine,0x15,,rejected,kind unknown (used as address and as a value),1
+YkWndCombine,0x22,,rejected,kind unknown (used as address and as a value),1
+YkWndCombine,0x36,,rejected,kind unknown (used as address and as a value),1
 YkWndCombine,0x4a,,rejected,kind conflict (used as address and as a value),2
 YkWndCombine,0x4c,,rejected,kind conflict (used as address and as a value),4
+YkWndCombine,0x50,,rejected,kind unknown (used as address and as a value),1
 YkWndCombine,0x70,,rejected,kind conflict (used as address and as a value),5
 YkWndCombineResult,0x14,,rejected,kind conflict (used as address and as a value),3
 YkWndCombineResult,0x16,,rejected,kind conflict (used as address and as a value),3
@@ -1149,16 +1481,24 @@ YkWndConquestData,0x15,,rejected,kind conflict (used as address and as a value),
 YkWndConquestData,0x16,,rejected,kind conflict (used as address and as a value),1
 YkWndConquestData,0x17,,rejected,kind conflict (used as address and as a value),1
 YkWndConquestData,0x18,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),1
+YkWndConquestData,0x34,,rejected,kind unknown (used as address and as a value),1
+YkWndConquestData,0x40,,rejected,kind unknown (used as address and as a value),2
+YkWndConquestData,0x58,,rejected,kind unknown (used as address and as a value),1
 YkWndConquestMain,0x14,,rejected,kind conflict (used as address and as a value),3
+YkWndConquestMain,0xf4,,rejected,kind unknown (used as address and as a value),1
 YkWndConquestMain,0x158,,rejected,kind conflict (used as address and as a value),2
 YkWndConquestMain,0x15c,,rejected,kind conflict (used as address and as a value),5
 YkWndConquestMain,0x160,,rejected,kind conflict (used as address and as a value),5
 YkWndConquestMain,0x168,,rejected,kind conflict (used as address and as a value),4
 YkWndConquestMain,0x16c,,rejected,kind conflict (used as address and as a value),4
 YkWndConquestMain,0x170,,rejected,kind conflict (used as address and as a value),4
+YkWndConquestPow,0x18,,rejected,kind unknown (used as address and as a value),1
 YkWndFriendMain,0x50,void *,named/typed with a gap,pointer with unknown target,2
 YkWndFriendMain,0x54,,rejected,kind conflict (used as address and as a value),2
 YkWndFriendMain,0x5c,,rejected,kind conflict (used as address and as a value),3
+YkWndFriendMain,0x90,,rejected,kind unknown (used as address and as a value),1
+YkWndFriendMenuMess,0x14,,rejected,kind unknown (used as address and as a value),2
+YkWndFriendMenuMess,0x28,,rejected,kind unknown (used as address and as a value),2
 YkWndGuildBuyCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndGuildBuyCtrl,0x11,,rejected,kind conflict (used as address and as a value),2
 YkWndGuildMain,0x0,void *,named/typed with a gap,pointer with unknown target,3
@@ -1169,7 +1509,7 @@ YkWndImage,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2
 YkWndImage,0x1e,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),6
 YkWndImage,0x7a,,rejected,kind conflict (used as address and as a value),3
 YkWndImage,0x94,void *,named/typed with a gap,points_to _YK_WNDITEM not typed yet,3
-YkWndItem,0x0,,rejected,kind conflict (used as address and as a value),4
+YkWndItem,0x0,void *,named/typed with a gap,pointer with unknown target,4
 YkWndItem,0x20,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 YkWndItem,0x38,,rejected,kind conflict (used as address and as a value),1
 YkWndItem,0x50,,rejected,kind conflict (used as address and as a value),6
@@ -1177,6 +1517,8 @@ YkWndItem,0x54,,rejected,kind conflict (used as address and as a value),2
 YkWndItem,0x58,,rejected,kind conflict (used as address and as a value),4
 YkWndItem,0x5c,,rejected,kind conflict (used as address and as a value),8
 YkWndItem,0x60,,rejected,kind conflict (used as address and as a value),2
+YkWndItem,0x68,,rejected,kind unknown (used as address and as a value),1
+YkWndItem,0x78,,rejected,kind unknown (used as address and as a value),2
 YkWndItem,0x91,,rejected,kind conflict (used as address and as a value),2
 YkWndItem,0x92,,rejected,kind conflict (used as address and as a value),3
 YkWndItemCtrlAuction,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -1185,7 +1527,8 @@ YkWndItemCtrlAuction,0x89e,,rejected,kind conflict (used as address and as a val
 YkWndItemCtrlAuction,0x8a0,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
 YkWndItemCtrlAuction,0x8b8,,rejected,kind conflict (used as address and as a value),2
 YkWndItemCtrlAuction,0x8bc,,rejected,kind conflict (used as address and as a value),2
-YkWndItemCtrlEquip,0x0,,rejected,kind conflict (used as address and as a value),6
+YkWndItemCtrlEquip,0x0,void *,named/typed with a gap,pointer with unknown target,6
+YkWndItemCtrlEquip,0x34,,rejected,kind unknown (used as address and as a value),1
 YkWndItemCtrlPlnt,0x0,void *,named/typed with a gap,pointer with unknown target,4
 YkWndItemCtrlPlnt,0xc,,rejected,kind conflict (used as address and as a value),3
 YkWndItemCtrlTrade,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -1194,11 +1537,13 @@ YkWndItemUse,0x14,,rejected,kind conflict (used as address and as a value),2
 YkWndItemUse,0x14b4,,rejected,kind conflict (used as address and as a value),2
 YkWndItemUse,0x14bc,,rejected,kind conflict (used as address and as a value),1
 YkWndItemUse,0x151c,,rejected,kind conflict (used as address and as a value),1
-YkWndList,0x0,,rejected,kind conflict (used as address and as a value),6
+YkWndList,0x0,void *,named/typed with a gap,pointer with unknown target,6
 YkWndList,0x22,,rejected,kind conflict (used as address and as a value),3
 YkWndList,0x51,uint8_t,dropped,offset behind a previous member,1
 YkWndList,0x54,,rejected,kind conflict (used as address and as a value),3
 YkWndList,0x58,,rejected,kind conflict (used as address and as a value),3
+YkWndList,0x69,,rejected,kind unknown (used as address and as a value),1
+YkWndListItem,0x28,,rejected,kind unknown (used as address and as a value),2
 YkWndListItem,0x48,,rejected,kind conflict (used as address and as a value),1
 YkWndListItem,0x4c,,rejected,kind conflict (used as address and as a value),1
 YkWndMacroButtonEdit,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -1206,14 +1551,17 @@ YkWndMacroButtonEdit,0x14,,rejected,kind conflict (used as address and as a valu
 YkWndMacroButtonEdit,0x18,,rejected,kind conflict (used as address and as a value),2
 YkWndMacroButtonEdit,0x1e,,rejected,kind conflict (used as address and as a value),1
 YkWndMacroButtonEdit,0x1dbc,,rejected,kind conflict (used as address and as a value),2
+YkWndMacroButtonEdit,0x21d0,,rejected,kind unknown (used as address and as a value),2
+YkWndMacroButtonEdit,0x234c,,rejected,kind unknown (used as address and as a value),1
 YkWndMacroButtonEdit,0x235e,,rejected,kind conflict (used as address and as a value),1
 YkWndMacroLineEdit,0x0,void *,named/typed with a gap,pointer with unknown target,1
+YkWndMacroLineEdit,0x14,,rejected,kind unknown (used as address and as a value),1
 YkWndMacroLineEdit,0x51,,rejected,kind conflict (used as address and as a value),2
 YkWndMacroLineEdit,0x54,void *,named/typed with a gap,pointer with unknown target,1
 YkWndMapList,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndMapList,0x14,,rejected,kind conflict (used as address and as a value),7
 YkWndMapList,0x38,,rejected,kind conflict (used as address and as a value),6
-YkWndMapMain,0x0,,rejected,kind conflict (used as address and as a value),6
+YkWndMapMain,0x0,void *,named/typed with a gap,pointer with unknown target,6
 YkWndMapMain,0x14,,rejected,kind conflict (used as address and as a value),4
 YkWndMapMain,0x15,,rejected,kind conflict (used as address and as a value),2
 YkWndMapMain,0x16,,rejected,kind conflict (used as address and as a value),2
@@ -1227,18 +1575,21 @@ YkWndMapMain,0x10d,,rejected,kind conflict (used as address and as a value),2
 YkWndMapMain,0x118,,rejected,kind conflict (used as address and as a value),1
 YkWndMapMain,0x130,,rejected,kind conflict (used as address and as a value),1
 YkWndMapMain,0x67a,,rejected,kind conflict (used as address and as a value),2
+YkWndMapMain,0x69a,,rejected,kind unknown (used as address and as a value),1
+YkWndMapMain,0x69c,,rejected,kind unknown (used as address and as a value),1
 YkWndMapMain,0x6b4,,rejected,kind conflict (used as address and as a value),3
 YkWndMapMain,0x6b8,,rejected,kind conflict (used as address and as a value),2
 YkWndMapMain,0x6bc,,rejected,kind conflict (used as address and as a value),4
-YkWndMapMain,0x6c4,,rejected,kind conflict (used as address and as a value),4
+YkWndMapMain,0x6c4,,rejected,kind conflict (used as address and as a value),5
 YkWndMapMain,0x6c8,void *,named/typed with a gap,pointer with unknown target,2
+YkWndMapMain,0x6d4,,rejected,kind unknown (used as address and as a value),2
 YkWndMapMain,0xa46,,rejected,kind conflict (used as address and as a value),3
 YkWndMapMain,0xa47,,rejected,kind conflict (used as address and as a value),2
 YkWndMessage,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YkWndMessage,0x14,,rejected,kind conflict (used as address and as a value),12
 YkWndMessage,0x1c,,rejected,kind conflict (used as address and as a value),6
 YkWndMessage,0x20,void *,named/typed with a gap,pointer with unknown target,3
-YkWndMessage,0x53,,rejected,kind conflict (used as address and as a value),3
+YkWndMessage,0x53,,rejected,kind conflict (used as address and as a value),6
 YkWndMessage,0x200,,rejected,kind conflict (used as address and as a value),6
 YkWndMessage,0x208,,rejected,kind conflict (used as address and as a value),2
 YkWndMessage,0x20c,,rejected,kind conflict (used as address and as a value),3
@@ -1248,6 +1599,7 @@ YkWndMessageList,0x64,,rejected,kind conflict (used as address and as a value),1
 YkWndMessageList,0x68,,rejected,kind conflict (used as address and as a value),2
 YkWndMessageReply1,0x14,,rejected,kind conflict (used as address and as a value),1
 YkWndMessageReply1,0x20,void *,named/typed with a gap,pointer with unknown target,3
+YkWndMessageReply2,0x30,,rejected,kind unknown (used as address and as a value),1
 YkWndMogOut,0x14,,rejected,kind conflict (used as address and as a value),1
 YkWndMogOut,0x15,,rejected,kind conflict (used as address and as a value),1
 YkWndMogOut,0x18,,rejected,kind conflict (used as address and as a value),3
@@ -1256,34 +1608,40 @@ YkWndMogOut,0x1a,,rejected,kind conflict (used as address and as a value),4
 YkWndMogOut,0x1c,,rejected,kind conflict (used as address and as a value),3
 YkWndMyroomBankCtrlMove,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndMyroomBankCtrlMove,0x10,void *,named/typed with a gap,pointer with unknown target,1
-YkWndNetStat,0x0,,rejected,kind conflict (used as address and as a value),2
+YkWndNetStat,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YkWndNetStat,0x14,,rejected,kind conflict (used as address and as a value),3
-YkWndNetStat,0x1c,,rejected,kind conflict (used as address and as a value),1
+YkWndNetStat,0x1c,,rejected,kind conflict (used as address and as a value),2
 YkWndNetStat,0x20,,rejected,kind conflict (used as address and as a value),1
-YkWndParty,0x0,,rejected,kind conflict (used as address and as a value),1
+YkWndNetStat,0x44,,rejected,kind unknown (used as address and as a value),1
+YkWndParty,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndParty,0x14,,rejected,kind conflict (used as address and as a value),2
 YkWndParty,0x18,,rejected,kind conflict (used as address and as a value),2
 YkWndParty,0x1c,,rejected,kind conflict (used as address and as a value),1
+YkWndPartyJoin,0x14,,rejected,kind unknown (used as address and as a value),1
 YkWndPartyLeader1,0x18,,rejected,kind conflict (used as address and as a value),4
 YkWndPartySolo1,0x2c,,rejected,kind conflict (used as address and as a value),6
 YkWndPartySolo1,0x30,,rejected,kind conflict (used as address and as a value),2
 YkWndPasswd,0x14,,rejected,kind conflict (used as address and as a value),2
 YkWndPasswd,0x18,,rejected,kind conflict (used as address and as a value),2
 YkWndPasswd,0x38,void *,named/typed with a gap,pointer with unknown target,2
-YkWndSearchList,0x0,,rejected,kind conflict (used as address and as a value),3
+YkWndSearchList,0x0,void *,named/typed with a gap,pointer with unknown target,3
+YkWndSearchList,0x18,,rejected,kind unknown (used as address and as a value),1
+YkWndSearchList,0x5c,,rejected,kind unknown (used as address and as a value),2
 YkWndSearchMain,0x14,,rejected,kind conflict (used as address and as a value),2
 YkWndSearchMain,0x20,,rejected,kind conflict (used as address and as a value),2
+YkWndSearchMain,0x898,,rejected,kind unknown (used as address and as a value),1
 YkWndSearchMenu,0x14,,rejected,kind conflict (used as address and as a value),1
 YkWndSearchMenu,0x20,,rejected,kind conflict (used as address and as a value),1
 YkWndSearchMenuName,0x14,,rejected,kind conflict (used as address and as a value),3
-YkWndSearchMenuZone,0x0,,rejected,kind conflict (used as address and as a value),2
+YkWndSearchMenuName,0x18,,rejected,kind unknown (used as address and as a value),2
+YkWndSearchMenuZone,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YkWndSearchMenuZone,0x50,,rejected,kind conflict (used as address and as a value),1
 YkWndSearchMenuZone,0x54,,rejected,kind conflict (used as address and as a value),1
 YkWndSearchMenuZone,0x64,,rejected,kind conflict (used as address and as a value),1
 YkWndShop,0x14,void *,named/typed with a gap,pointer with unknown target,1
 YkWndShop,0x16,uint16_t,dropped,offset behind a previous member,1
 YkWndShop,0x54,,rejected,kind conflict (used as address and as a value),4
-YkWndShopBuyCtrl,0x0,,rejected,kind conflict (used as address and as a value),2
+YkWndShopBuyCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YkWndShopMain,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndShopSellCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndShopSellCtrl,0x14,,rejected,kind conflict (used as address and as a value),1
@@ -1299,6 +1657,7 @@ YkWndTrackMenu,0x14,void *,named/typed with a gap,pointer with unknown target,3
 YkWndYesno,0x14,void *,named/typed with a gap,pointer with unknown target,2
 YkWndYesno,0x18,void *,named/typed with a gap,pointer with unknown target,2
 YkWndYesno,0x1c,,rejected,kind conflict (used as address and as a value),1
+YkWndYesno,0x20,,rejected,kind unknown (used as address and as a value),2
 YkWndYesno,0x39,,rejected,kind conflict (used as address and as a value),1
 YkWndYesno,0x3a,,rejected,kind conflict (used as address and as a value),3
 YkWndYesno,0x40,,rejected,kind conflict (used as address and as a value),4
@@ -1306,29 +1665,51 @@ YkZip,0xc,void *,named/typed with a gap,pointer with unknown target,2
 YkZip,0x10,,rejected,kind conflict (used as address and as a value),4
 YkZip,0x14,,rejected,kind conflict (used as address and as a value),2
 YmAttachments,0x0,void *,named/typed with a gap,pointer with unknown target,4
+YmAttachments,0x14,,rejected,kind unknown (used as address and as a value),2
+YmAttachments,0x20,,rejected,kind unknown (used as address and as a value),2
 YmAttachments,0x68,void *,named/typed with a gap,pointer with unknown target,1
 YmAttachments,0x6c,void *,named/typed with a gap,pointer with unknown target,1
 YmAttachments,0x84,void *,named/typed with a gap,pointer with unknown target,1
+YmAttachments,0xc4,,rejected,kind unknown (used as address and as a value),8
 YmAttachments,0x424,,rejected,kind conflict (used as address and as a value),1
 YmAttachments,0x425,,rejected,kind conflict (used as address and as a value),1
 YmAttachments,0x426,,rejected,kind conflict (used as address and as a value),1
+YmCamera,0x30,,rejected,kind unknown (used as address and as a value),1
+YmCameraManager,0xa8,,rejected,kind unknown (used as address and as a value),1
+YmCameraManager,0xf8,,rejected,kind unknown (used as address and as a value),2
+YmCameraManager,0x104,,rejected,kind unknown (used as address and as a value),2
 YmCameraTask,0x0,void *,named/typed with a gap,pointer with unknown target,4
+YmCameraTask,0x2c,,rejected,kind unknown (used as address and as a value),1
+YmCameraTask,0x54,,rejected,kind unknown (used as address and as a value),1
 YmCameraTask,0x74,,rejected,kind conflict (used as address and as a value),4
+YmCameraTask,0x80,,rejected,kind unknown (used as address and as a value),2
 YmCameraTask,0xc4,,rejected,kind conflict (used as address and as a value),3
 YmCombineWeather,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YmCombineWeather,0x20,,rejected,kind conflict (used as address and as a value),1
 YmCombineWeather,0x2c,,rejected,kind conflict (used as address and as a value),1
+YmDB,0x154,,rejected,kind unknown (used as address and as a value),1
+YmDB,0x1d4,,rejected,kind unknown (used as address and as a value),1
 YmDB,0x326,,rejected,kind conflict (used as address and as a value),1
 YmDamValueProgElem,0xfc,,rejected,kind conflict (used as address and as a value),1
+YmDamValueProgElem,0x198,,rejected,kind unknown (used as address and as a value),1
+YmDistMmdElem,0xa0,,rejected,kind unknown (used as address and as a value),1
 YmDistVumElem,0x32,,rejected,kind conflict (used as address and as a value),2
 YmDistVumElem,0x3a,,rejected,kind conflict (used as address and as a value),1
 YmDistVumElem,0x3e,,rejected,kind conflict (used as address and as a value),1
+YmDistVumElem,0x40,,rejected,kind unknown (used as address and as a value),1
+YmDistVumElem,0x50,,rejected,kind unknown (used as address and as a value),1
+YmDistVumElem,0xa0,,rejected,kind unknown (used as address and as a value),1
 YmDistVumElem,0x104,,rejected,kind conflict (used as address and as a value),1
-YmElem,0x0,,rejected,kind conflict (used as address and as a value),7
+YmDistVumElem,0x194,,rejected,kind unknown (used as address and as a value),1
+YmDistVumElem,0x1a8,,rejected,kind unknown (used as address and as a value),1
+YmElem,0x0,void *,named/typed with a gap,pointer with unknown target,7
 YmElem,0x14,,rejected,kind conflict (used as address and as a value),1
+YmElem,0x34,,rejected,kind unknown (used as address and as a value),1
 YmElem,0x38,,rejected,kind conflict (used as address and as a value),1
 YmElem,0x40,void *,named/typed with a gap,pointer with unknown target,1
 YmElem,0x44,,rejected,kind conflict (used as address and as a value),1
+YmElem,0xa0,,rejected,kind unknown (used as address and as a value),4
+YmElem,0xf8,,rejected,kind unknown (used as address and as a value),1
 YmElem,0xfc,,rejected,kind conflict (used as address and as a value),8
 YmElem,0x104,,rejected,kind conflict (used as address and as a value),1
 YmElem,0x108,,rejected,kind conflict (used as address and as a value),2
@@ -1337,8 +1718,9 @@ YmElem,0x164,,rejected,kind conflict (used as address and as a value),1
 YmElem,0x16c,,rejected,kind conflict (used as address and as a value),3
 YmElem,0x179,,rejected,kind conflict (used as address and as a value),3
 YmElem,0x17a,,rejected,kind conflict (used as address and as a value),1
+YmElem,0x17f,,rejected,kind unknown (used as address and as a value),1
 YmElem,0x9c0,,rejected,kind conflict (used as address and as a value),1
-YmGenerater,0x0,,rejected,kind conflict (used as address and as a value),3
+YmGenerater,0x0,void *,named/typed with a gap,pointer with unknown target,3
 YmGenerater,0x14,,rejected,kind conflict (used as address and as a value),7
 YmGenerater,0x34,,rejected,kind conflict (used as address and as a value),2
 YmGenerater,0x36,,rejected,kind conflict (used as address and as a value),2
@@ -1359,13 +1741,17 @@ YmGenerater,0xfc,void *,named/typed with a gap,pointer with unknown target,1
 YmGenerater,0x100,,rejected,kind conflict (used as address and as a value),1
 YmGenerater,0x108,void *,named/typed with a gap,pointer with unknown target,1
 YmIcon,0xc,,rejected,kind conflict (used as address and as a value),2
+YmIcon,0x10,,rejected,kind unknown (used as address and as a value),1
+YmLfdElem,0xf8,,rejected,kind unknown (used as address and as a value),1
 YmLfdElem,0x104,,rejected,kind conflict (used as address and as a value),1
+YmLfdElem,0x17f,,rejected,kind unknown (used as address and as a value),1
 YmLightMapMmdElem,0x104,,rejected,kind conflict (used as address and as a value),1
 YmLoadResourceTask,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YmLoadResourceTask,0x45,void *,named/typed with a gap,pointer with unknown target,1
 YmMcb,0xd58,,rejected,kind conflict (used as address and as a value),1
 YmMenuShape,0x20,,rejected,kind conflict (used as address and as a value),3
 YmMenuShape,0x24,,rejected,kind conflict (used as address and as a value),2
+YmMmdElem,0xa0,,rejected,kind unknown (used as address and as a value),1
 YmMmdElem,0x104,,rejected,kind conflict (used as address and as a value),1
 YmMmdElem,0x170,,rejected,kind conflict (used as address and as a value),1
 YmMusicLoadTask,0x0,void *,named/typed with a gap,pointer with unknown target,2
@@ -1381,11 +1767,13 @@ YmPointLightProgElem,0x1b0,,rejected,kind conflict (used as address and as a val
 YmResource,0x0,void *,named/typed with a gap,pointer with unknown target,8
 YmResource,0xc,,rejected,kind conflict (used as address and as a value),1
 YmResource,0x10,void *,named/typed with a gap,pointer with unknown target,2
-YmResource,0x14,,rejected,kind conflict (used as address and as a value),4
-YmResource,0x20,,rejected,kind conflict (used as address and as a value),2
+YmResource,0x14,,rejected,kind conflict (used as address and as a value),5
+YmResource,0x20,,rejected,kind conflict (used as address and as a value),3
 YmResource,0x24,,rejected,kind conflict (used as address and as a value),2
+YmResource,0x30,,rejected,kind unknown (used as address and as a value),1
 YmScheduler,0x14,void *,named/typed with a gap,pointer with unknown target,3
-YmScheduler,0x30,,rejected,kind conflict (used as address and as a value),2
+YmScheduler,0x30,,rejected,kind conflict (used as address and as a value),3
+YmScheduler,0x31,,rejected,kind unknown (used as address and as a value),2
 YmScheduler,0x34,,rejected,kind conflict (used as address and as a value),4
 YmScheduler,0x36,,rejected,kind conflict (used as address and as a value),5
 YmScheduler,0x37,,rejected,kind conflict (used as address and as a value),1
@@ -1393,10 +1781,13 @@ YmScheduler,0x3c,,rejected,kind conflict (used as address and as a value),4
 YmScheduler,0x42,uint32_t,dropped,offset behind a previous member,2
 YmScheduler,0x44,void *,named/typed with a gap,pointer with unknown target,2
 YmScheduler,0x4e,uint32_t,dropped,offset behind a previous member,2
+YmScheduler,0x50,,rejected,kind unknown (used as address and as a value),1
 YmScheduler,0x5e,,rejected,kind conflict (used as address and as a value),2
 YmScheduler,0x74,,rejected,kind conflict (used as address and as a value),1
-YmSchedulerTask,0x0,,rejected,kind conflict (used as address and as a value),5
+YmSchedulerTask,0x0,void *,named/typed with a gap,pointer with unknown target,5
 YmSchedulerTask,0x14,,rejected,kind conflict (used as address and as a value),1
+YmSchedulerTask,0x38,,rejected,kind unknown (used as address and as a value),2
+YmSchedulerTask,0x3c,,rejected,kind unknown (used as address and as a value),1
 YmSchedulerTask,0x70,,rejected,kind conflict (used as address and as a value),1
 YmSchedulerTask,0x74,,rejected,kind conflict (used as address and as a value),1
 YmSchedulerTask,0x78,,rejected,kind conflict (used as address and as a value),1
@@ -1405,17 +1796,20 @@ YmSchedulerTask,0x84,void *,named/typed with a gap,pointer with unknown target,2
 YmSchedulerTask,0x88,,rejected,kind conflict (used as address and as a value),4
 YmSchedulerTask,0x90,,rejected,kind conflict (used as address and as a value),5
 YmSchedulerTask,0xac,,rejected,kind conflict (used as address and as a value),2
+YmSchedulerTask,0xb4,,rejected,kind unknown (used as address and as a value),2
+YmSchedulerTask,0xc0,,rejected,kind unknown (used as address and as a value),1
 YmSchedulerTask,0x141,,rejected,kind conflict (used as address and as a value),2
 YmSkeletonElem,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YmSkeletonElem,0xfc,,rejected,kind conflict (used as address and as a value),1
 YmSkeletonElem,0x104,void *,named/typed with a gap,pointer with unknown target,1
 YmSkeletonElem,0x1d5,,rejected,kind conflict (used as address and as a value),3
-YmSoundElem,0x0,,rejected,kind conflict (used as address and as a value),5
+YmSoundElem,0x0,void *,named/typed with a gap,pointer with unknown target,5
 YmSoundElem,0xc,,rejected,kind conflict (used as address and as a value),3
 YmSoundElem,0xfc,,rejected,kind conflict (used as address and as a value),1
 YmSoundElem,0x104,,rejected,kind conflict (used as address and as a value),3
 YmSoundElem,0x1e0,,rejected,kind conflict (used as address and as a value),3
 YmSpecularVumElem,0x0,void *,named/typed with a gap,pointer with unknown target,1
+YmSpecularVumElem,0xa0,,rejected,kind unknown (used as address and as a value),1
 YmSpecularVumElem,0x104,,rejected,kind conflict (used as address and as a value),2
 YmSpecularVumElem,0x179,,rejected,kind conflict (used as address and as a value),1
 YmSpecularVumElem,0x1a8,,rejected,kind conflict (used as address and as a value),2
@@ -1430,20 +1824,30 @@ YmTask,0x34,,rejected,kind conflict (used as address and as a value),4
 YmTask,0x38,,rejected,kind conflict (used as address and as a value),2
 YmTask,0x44,,rejected,kind conflict (used as address and as a value),1
 YmTask,0x48,,rejected,kind conflict (used as address and as a value),3
+YmTask,0x54,,rejected,kind unknown (used as address and as a value),1
 YmTask,0x58,,rejected,kind conflict (used as address and as a value),2
 YmTask,0x64,,rejected,kind conflict (used as address and as a value),2
 YmTask,0x6c,,rejected,kind conflict (used as address and as a value),2
+YmTask,0x70,,rejected,kind unknown (used as address and as a value),1
+YmTask,0x8c,,rejected,kind unknown (used as address and as a value),1
+YmTask,0xf0,,rejected,kind unknown (used as address and as a value),2
+YmTask,0xd04,,rejected,kind unknown (used as address and as a value),2
 YmTask,0xd4c,,rejected,kind conflict (used as address and as a value),2
 YmTask,0xd50,,rejected,kind conflict (used as address and as a value),3
-YmVtxList,0x0,,rejected,kind conflict (used as address and as a value),1
+YmVtxList,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YmVuAnmElem,0x104,,rejected,kind conflict (used as address and as a value),1
+YmVuAnmElem,0x194,,rejected,kind unknown (used as address and as a value),2
+YmVuAnmElem,0x1dd,,rejected,kind unknown (used as address and as a value),2
 YmVuAnmElem,0x229,,rejected,kind conflict (used as address and as a value),1
+YmVuDistProgElem,0x198,,rejected,kind unknown (used as address and as a value),1
+YmVumElem,0x60,,rejected,kind unknown (used as address and as a value),1
 YmVumElem,0xfc,,rejected,kind conflict (used as address and as a value),1
 YmVumElem,0x104,,rejected,kind conflict (used as address and as a value),2
-fdtbrowser,0x0,,rejected,kind conflict (used as address and as a value),9
+YmVumElem,0x188,,rejected,kind unknown (used as address and as a value),1
+fdtbrowser,0x0,void *,named/typed with a gap,pointer with unknown target,9
 fdtbrowser,0x8f0,,rejected,kind conflict (used as address and as a value),5
 fdthistiter,0x34,void *,named/typed with a gap,pointer with unknown target,1
-fdtnodeslotiter,0x0,,rejected,kind conflict (used as address and as a value),3
+fdtnodeslotiter,0x0,void *,named/typed with a gap,pointer with unknown target,3
 fdtnodeslotiter,0x10,,rejected,kind conflict (used as address and as a value),7
 ffmsg_msgoperation,0x18,void *,named/typed with a gap,pointer with unknown target,4
 ffmsg_msgoperation,0x20,,rejected,kind conflict (used as address and as a value),8
@@ -1452,8 +1856,11 @@ ffmsg_msgoperation,0xac,void *,named/typed with a gap,pointer with unknown targe
 ffmsg_msgoperation,0xc8,,rejected,kind conflict (used as address and as a value),1
 ffmsg_msgoperation,0xca,,rejected,kind conflict (used as address and as a value),1
 ffmsg_msgoperation,0xcc,,rejected,kind conflict (used as address and as a value),1
-ffmsg_msgoperation,0x208,,rejected,kind conflict (used as address and as a value),3
+ffmsg_msgoperation,0x208,,rejected,kind conflict (used as address and as a value),4
 ffmsg_msgoperation,0x20c,,rejected,kind conflict (used as address and as a value),2
+ffmsg_msgoperation,0x21c,,rejected,kind unknown (used as address and as a value),1
+ffmsg_msgoperation,0xc48,,rejected,kind unknown (used as address and as a value),1
+ffmsg_msgoperation,0xe48,,rejected,kind unknown (used as address and as a value),3
 ffmsg_msgoperation,0x104c,,rejected,kind conflict (used as address and as a value),12
 ffmsg_msgoperation,0x1050,,rejected,kind conflict (used as address and as a value),12
 ffmsg_msgoperation,0x1054,,rejected,kind conflict (used as address and as a value),7
@@ -1471,12 +1878,14 @@ fsfilequeue,0x10,,rejected,kind conflict (used as address and as a value),5
 fsfilequeue,0x14,,rejected,kind conflict (used as address and as a value),4
 fsfilequeue,0x18,,rejected,kind conflict (used as address and as a value),5
 fsfilequeue,0x1c,void *,named/typed with a gap,points_to FsSemaphore not typed yet,7
+fshistory,0x9b,,rejected,kind unknown (used as address and as a value),1
+fshistory,0x5f0,,rejected,kind unknown (used as address and as a value),1
 fshistory,0x614,,rejected,kind conflict (used as address and as a value),1
-kascrollbar,0x0,,rejected,kind conflict (used as address and as a value),1
+kascrollbar,0x0,void *,named/typed with a gap,pointer with unknown target,1
 kascrollbar,0xc,,rejected,kind conflict (used as address and as a value),2
 kascrollbar,0x10,,rejected,kind conflict (used as address and as a value),2
 kascrollbar,0x29,,rejected,kind conflict (used as address and as a value),1
-menu_abisortw,0x0,,rejected,kind conflict (used as address and as a value),4
+menu_abisortw,0x0,void *,named/typed with a gap,pointer with unknown target,4
 menu_abisortw,0x14,,rejected,kind conflict (used as address and as a value),1
 menu_abisortw,0x38,,rejected,kind conflict (used as address and as a value),1
 menu_abisortw,0x40,,rejected,kind conflict (used as address and as a value),3
@@ -1497,7 +1906,7 @@ menu_cmbhwin,0xc,,rejected,kind conflict (used as address and as a value),2
 menu_cmbhwin,0x10,,rejected,kind conflict (used as address and as a value),1
 menu_cmbhwin,0x50,,rejected,kind conflict (used as address and as a value),1
 menu_cmbhwin,0x58,void *,named/typed with a gap,pointer with unknown target,1
-menu_cnqframe,0x0,,rejected,kind conflict (used as address and as a value),1
+menu_cnqframe,0x0,void *,named/typed with a gap,pointer with unknown target,1
 menu_cnqframe,0x15,,rejected,kind conflict (used as address and as a value),1
 menu_cnqframe,0x16,,rejected,kind conflict (used as address and as a value),1
 menu_cnqframe,0x1a,,rejected,kind conflict (used as address and as a value),1
@@ -1546,6 +1955,8 @@ menu_level,0x18,,rejected,kind conflict (used as address and as a value),1
 menu_link4,0x14,,rejected,kind conflict (used as address and as a value),1
 menu_lobbywin,0x28,,rejected,kind conflict (used as address and as a value),3
 menu_lobbywin,0x2c,,rejected,kind conflict (used as address and as a value),1
+menu_lobbywin,0x30,,rejected,kind unknown (used as address and as a value),1
+menu_lobbywin,0x68,,rejected,kind unknown (used as address and as a value),1
 menu_lobbywin,0x130,,rejected,kind conflict (used as address and as a value),1
 menu_lobbywin,0x134,void *,named/typed with a gap,pointer with unknown target,1
 menu_maplist,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -1556,17 +1967,23 @@ menu_maplist,0x6c,void *,named/typed with a gap,pointer with unknown target,1
 menu_mcresmn,0x1c,,rejected,kind conflict (used as address and as a value),1
 menu_mcrselop,0x1c,,rejected,kind conflict (used as address and as a value),3
 menu_mcrselop,0x20,,rejected,kind conflict (used as address and as a value),2
+menu_mcrselop,0x28,,rejected,kind unknown (used as address and as a value),1
 menu_miss00,0x40,,rejected,kind conflict (used as address and as a value),1
 menu_mp,0x58,void *,named/typed with a gap,pointer with unknown target,1
+menu_mp,0x168,,rejected,kind unknown (used as address and as a value),1
+menu_query,0x14,,rejected,kind unknown (used as address and as a value),2
 menu_query,0x30,,rejected,kind conflict (used as address and as a value),2
 menu_query,0x32,,rejected,kind conflict (used as address and as a value),4
 menu_query,0x34,,rejected,kind conflict (used as address and as a value),2
+menu_query,0x38,,rejected,kind unknown (used as address and as a value),1
 menu_query,0x542,,rejected,kind conflict (used as address and as a value),2
 menu_raid2,0x0,void *,named/typed with a gap,pointer with unknown target,1
+menu_rem4line,0x14,,rejected,kind unknown (used as address and as a value),3
 menu_rem4line,0x24,,rejected,kind conflict (used as address and as a value),2
+menu_rem4line,0x30,,rejected,kind unknown (used as address and as a value),1
 menu_rem4line,0x64,,rejected,kind conflict (used as address and as a value),3
 menu_rem4line,0x6c,,rejected,kind conflict (used as address and as a value),1
-menu_roomlist,0x0,,rejected,kind conflict (used as address and as a value),4
+menu_roomlist,0x0,void *,named/typed with a gap,pointer with unknown target,4
 menu_roomlist,0x16,,rejected,kind conflict (used as address and as a value),1
 menu_roomlist,0x18,,rejected,kind conflict (used as address and as a value),2
 menu_roomlist,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
@@ -1588,9 +2005,13 @@ menu_textcol3,0x20,,rejected,kind conflict (used as address and as a value),2
 menu_textcol3,0x38,void *,named/typed with a gap,pointer with unknown target,2
 menu_textcol3,0x39,uint8_t,dropped,offset behind a previous member,1
 menu_textcol3,0x3a,uint8_t,dropped,offset behind a previous member,1
+menu_textcol3,0x40,,rejected,kind unknown (used as address and as a value),1
+menu_tskill2,0x15,,rejected,kind unknown (used as address and as a value),2
+menu_tskill2,0x22,,rejected,kind unknown (used as address and as a value),1
+menu_tskill2,0x36,,rejected,kind unknown (used as address and as a value),2
 menu_windowps,0xc,void *,named/typed with a gap,pointer with unknown target,5
-menu_windowps,0x10,void *,named/typed with a gap,pointer with unknown target,2
-menu_windowps,0x14,,rejected,kind conflict (used as address and as a value),4
+menu_windowps,0x10,void *,named/typed with a gap,pointer with unknown target,3
+menu_windowps,0x14,,rejected,kind conflict (used as address and as a value),6
 menu_windowps,0x3c,,rejected,kind conflict (used as address and as a value),3
 menu_windowps,0x40,,rejected,kind conflict (used as address and as a value),1
 menu_windowps,0x8c,,rejected,kind conflict (used as address and as a value),2
@@ -1603,11 +2024,14 @@ menu_windowps,0x128,,rejected,kind conflict (used as address and as a value),3
 menu_windowps,0x144,,rejected,kind conflict (used as address and as a value),2
 menu_windowps,0x154,,rejected,kind conflict (used as address and as a value),3
 menu_windowps,0x178,,rejected,kind conflict (used as address and as a value),6
-menu_windowps,0x17c,,rejected,kind conflict (used as address and as a value),6
+menu_windowps,0x17c,,rejected,kind conflict (used as address and as a value),7
 menu_windowps,0x17e,,rejected,kind conflict (used as address and as a value),6
-menu_windowps,0x18a,,rejected,kind conflict (used as address and as a value),3
+menu_windowps,0x18a,,rejected,kind conflict (used as address and as a value),4
 menu_windowps,0x18c,,rejected,kind conflict (used as address and as a value),3
 menu_windowps,0x192,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),3
+menu_windowps,0x198,,rejected,kind unknown (used as address and as a value),1
+menu_windowps,0x1a6,,rejected,kind unknown (used as address and as a value),1
+menu_windowps,0x1b4,,rejected,kind unknown (used as address and as a value),1
 menu_windowps,0x1c3,,rejected,kind conflict (used as address and as a value),2
 menu_windowps,0x1c4,,rejected,kind conflict (used as address and as a value),2
 tkdrawctrlcursol,0x14,,rejected,kind conflict (used as address and as a value),2

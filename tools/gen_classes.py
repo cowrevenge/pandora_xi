@@ -27,7 +27,7 @@ UNKNOWN = os.path.join(ROOT, 'types', 'UNKNOWN.csv')
 PS2_TYPES = os.path.join(ROOT, 'vendor', 'DancingMad', 'tools', 'ps2_dwarf', 'ps2_types.json')
 
 IDENT = re.compile(r'^[A-Za-z_][A-Za-z_0-9]*$')
-KNOWN_KINDS = ('pointer', 'float', 'int')
+KNOWN_KINDS = ('pointer', 'float', 'int', 'subobject')
 
 
 def norm(n):
@@ -84,6 +84,13 @@ def c_type(rec, typed_names):
     maxw = max(widths)
     if kind == 'float':
         return 'float', ''
+    if kind == 'subobject':
+        # The code only ever takes this member's ADDRESS (an embedded sub-object handed to a callee).
+        # One byte is the smallest claim that gives it an address and an offsetof check without
+        # pretending to know an extent the code never shows; the note keeps it LISTED in UNKNOWN.csv
+        # (gen_classes emits the member and still records the note), which is how an unknown stays a
+        # listed unknown instead of a guessed size.
+        return 'uint8_t', 'extent unknown: only its address is taken'
     if kind == 'pointer':
         if 4 not in widths:
             # Only ever touched at width != 4. That is not evidence of a pointer, whatever the

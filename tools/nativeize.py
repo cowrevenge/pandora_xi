@@ -1806,6 +1806,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             mm = layout.get(key)[1].get('0x%x' % off)
             if not mm:
                 return None, 'offset 0x%x not typed on %s' % (off, cls_name)
+            if mm.get('kind') == 'subobject':
+                # the guest used the ADDRESS of an embedded member (it passed it on, stored it, or made
+                # it another call's `this`), so the C is the address of the field - not its value. Its
+                # extent is unknown and listed in types/UNKNOWN.csv; nothing here pretends otherwise.
+                member_types['&%s->%s' % (self_var, mm['name'])] = 'uint8_t *'
+                return '&%s->%s' % (self_var, mm['name']), ''
             member_types['%s->%s' % (self_var, mm['name'])] = mm['c_type']
             return '%s->%s' % (self_var, mm['name']), ''
         # a parameter the body treats as an address: read and write through it with the C type the
