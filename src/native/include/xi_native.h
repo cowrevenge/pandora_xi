@@ -247,6 +247,33 @@ static inline double cow_i64d(uint32_t lo, uint32_t hi)
 #endif /* XI_NATIVE_BIT_HELPERS */
 #endif /* XI_NATIVE_X87_MODEL */
 
+#ifndef XI_NATIVE_TRAP
+#define XI_NATIVE_TRAP
+/* The vendor's switch defaults and unimplemented arms call rt_fatal(g, addr, what), which logs the
+ * guest registers - the only thing it uses `g` for - and abort()s (vendor/runtime/runtime.c). A native
+ * unit has no Guest to print, and abort() would take the whole harness down with it, so the arm keeps
+ * its ADDRESS and its REASON and loses the crash, falling through to the `return` the lift already
+ * wrote. That is the same trade this header already makes for the divide helpers below, and the same
+ * safety net: tools/nativeize.py records the loss as a hazard per unit, and if a judge state ever
+ * reaches the arm the original aborts where we return, the row disagrees, and the unit is listed
+ * rather than shipped on a guess. A debug build still sees where it died. */
+#ifndef NDEBUG
+#include <stdio.h>
+#define XI_TRAP(addr, what)                                                 \
+    do {                                                                    \
+        fprintf(stderr, "[xi] FATAL at %08x: %s\n", (unsigned)(addr),      \
+                (what) ? (what) : "(no reason)");                           \
+        fflush(NULL);                                                       \
+    } while (0)
+#else
+#define XI_TRAP(addr, what)                                                 \
+    do {                                                                    \
+        (void)(addr);                                                       \
+        (void)(what);                                                       \
+    } while (0)
+#endif
+#endif /* XI_NATIVE_TRAP */
+
 #ifndef XI_NATIVE_DIV_MODEL
 #define XI_NATIVE_DIV_MODEL
 /* The vendor's cow_divu/cow_modu/cow_divs/cow_mods (layout/cow_rise.h) take `Guest* g` for one

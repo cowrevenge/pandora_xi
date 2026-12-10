@@ -2503,6 +2503,26 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             problems.append('callee 0x%s not native yet (cow_%s)' % (_mh.group(1), _m.group(1)))
         else:
             problems.append('call target %s not resolvable (cow_%s)' % (_tgt[:36], _m.group(1)))
+    # `rt_fatal(g, addr, what)` is the vendor's switch-default trap, and the ONLY thing it uses `g`
+    # for is to print the guest registers (vendor/runtime/runtime.c: log, optional hook, abort). A
+    # native unit has no Guest to print and must not abort the harness, so it keeps the address and the
+    # reason through XI_TRAP and loses the crash - the same trade xi_native.h already documents for the
+    # divide helpers, with the same net: the loss is recorded per unit, and if a judge state reaches the
+    # arm the row disagrees and the unit is listed instead of published. Every OTHER rt_ helper still
+    # refuses by name (rt_cpuid, rt_call_indirect, rt_arg read or drive guest state).
+    _traps = []
+
+    def _xi_trap(m):
+        _traps.append(m.group(0))
+        return 'XI_TRAP(%s, %s)' % (m.group(1).strip(), m.group(2).strip())
+
+    out = re.sub(r'\brt_fatal\s*\(\s*g\s*,\s*([^,]+?)\s*,\s*("(?:[^"\\]|\\.)*")\s*\)',
+                 _xi_trap, out)
+    if _traps:
+        hazards.append('loses the vendor trap in %d place(s) (%s): the arm now returns where the '
+                       'original called rt_fatal and aborted, so a judge state that reaches it will '
+                       'disagree and the unit is listed, not published'
+                       % (len(_traps), _traps[0][:80]))
     for _m in re.finditer(r'\brt_([a-z_]+)\s*\(\s*g\s*[,)]', out):
         problems.append('runtime helper rt_%s (the guest model, not our code)' % _m.group(1))
     for _m in re.finditer(r'\bcow_(tailcall|frame|bridge_indirect|bridge_tail_[0-9a-f]{6,8}'
