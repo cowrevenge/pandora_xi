@@ -1169,13 +1169,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return False                      # a subscript or a ternary is a different claim
         if not _arith_scan(e):
             return False                      # a call that is not ours, or a stray character
-        # peel our own vocabulary and see whether a real name is still in there
-        rest = re.sub(r'\b(?:COW_IMG|XI_GLOBAL|XI_PTRP|XI_PTR|XI_CAST'
-                      r'|xi_ld(?:8|16|32|64|f32|f64))\b', ' ', e)
+        # Peel the casts and the literals, but NOT our own macro names: a sum built only from
+        # COW_IMG / XI_GLOBAL / xi_ld* has no variable in it and still names real words of the guest
+        # world, which is the whole point of the rule. The version before this one peeled the macro
+        # names too and refused those as "all constants", stranding the residual class.
         rest = re.sub(r'\b(?:u?int(?:8|16|32|64)_t|long|unsigned|signed|size_t|uintptr_t|intptr_t'
-                      r'|char|short|float|double)\b', ' ', rest)
+                      r'|char|short|float|double)\b', ' ', e)
         rest = re.sub(r'\b0[xX][0-9a-fA-F]+[uUlL]*\b|\b\d+[uUlL]*\b', ' ', rest)
-        if not re.search(r'[A-Za-z_]\w+', rest):
+        if not re.search(r'[A-Za-z_]\w*', rest):
+            # a single-letter local (the lifts name a loop counter `i`) is a name: `\w+` needed two
+            # characters and threw the whole residual class out as if it were constants
             return False                      # all constants: the fold above should have had it
         return True
 
@@ -1775,7 +1778,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             hazards.append('treats %s as an address (the displacement is a value, not a constant); '
                            'converted at the single boundary in xi_native.h' % expr[:60])
             return 'PTR:%s' % _xiptr('unsigned char *', expr), ''
-        return None, 'address expression we cannot type: %s' % expr[:48]
+        return None, 'address expression we cannot type: %s' % expr[:220]
 
     if X87_USE.search(rest):
         return None, None, None, 'x87 helper (needs docs/FLOAT_RULE.md model)'
