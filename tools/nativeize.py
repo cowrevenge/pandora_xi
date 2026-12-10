@@ -1970,11 +1970,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                r'|tick|lift_[0-9a-f]{6,8})')
     # these are not 'a vendor helper' - they are a guest call, the guest frame, and x87, and the
     # goal asks for the class blocking the most of the build, which needs the classes to be true
+    # the CALL helpers are not 'a vendor helper': they are a guest call waiting for a callee, and
+    # they already have their own labels below. Excluding them here is what keeps the biggest bucket
+    # truthful, which is what 'take the class blocking the most of the build' depends on.
+    _COW_CALLS = (r'(?:thiscall_cdecl|thiscall|cdecl|stdcall|fastcall|call_regs|call_va'
+                  r'|call_regs_tail|call|bridge_indirect|bridge_tail_[0-9a-f]{8}'
+                  r'|bridge_[0-9a-f]{8})')
+    # x87 helpers the float rule owns; naming them there is where the next pass will look
+    _COW_X87 = r'(?:faddp|fsubp|fmulp|fdivp|fcompp|fldcw|fstcw|fnstcw|finit|fxch)'
     _COW_OTHER = (r'(?:tailcall|frame|fsw_g|fsw|take_float|append_string'
                   r'|repne_scasb_find_zero|fn_[0-9a-f]{6,8})')
     if re.search(r'\brt_[a-z_]+\s*\(|\brd\d+\(|\bwr\d+\(|COW_IMG'
-                 r'|\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r')\w+\s*\('
-                 r'|\bcow_(?:' + _COW_OTHER + r')\s*\('
+                 r'|\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r'|' + _COW_CALLS + r'|'
+                 + _COW_X87 + r')\w+\s*\('
+                 r'|\bcow_(?:' + _COW_OTHER + r'|' + _COW_CALLS + r'|' + _COW_X87 + r')\s*\('
                  r'|\bg\b', _scan):
         # name the surviving shapes: 'guest plumbing' as a single bucket of 1,289 units cannot be
         # planned against, and the goal says take the class blocking the most of the build
@@ -1987,13 +1996,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('guest call (tail call)', r'\bcow_tailcall\s*\('),
             ('guest frame cow_frame', r'\bcow_frame\s*\('),
             ('x87 helper (docs/FLOAT_RULE.md)',
-             r'\bcow_(?:fsw_g|fsw|take_float)\s*\('),
+             r'\bcow_(?:fsw_g|fsw|take_float|' + _COW_X87 + r')\s*\('),
+            ('guest call (indirect bridge)', r'\bcow_bridge_indirect\s*\('),
             ('guest call (direct call to another lifted unit)',
              r'\bcow_fn_[0-9a-f]{6,8}\s*\('),
             ('guest string helper (not modelled)',
              r'\bcow_(?:append_string|repne_scasb_find_zero)\s*\('),
             ('vendor helper call (not modelled)',
-             r'\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r')\w+\s*\('),
+             r'\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r'|' + _COW_CALLS + r'|'
+             + _COW_X87 + r')\w+\s*\('),
             ('runtime helper (the guest model leaking in)', r'\brt_[a-z_]+\s*\('),
             ('bare Guest pointer g', r'\bg\b'),
             ('machine register g->', r'\bg->'),
