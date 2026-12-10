@@ -263,3 +263,39 @@ x86 6, unmeasured 0; x64 DLL LINKED, 5,553 objects, 0 linker errors. Judging que
 **Next class, named with evidence:** 564 units refuse on a surviving `fr(g, expr)` - ordinary
 float-rounding calls our x87 pass should have taken. That is the x87/float-fidelity class, and
 `build/control_ptr_int2.py` is where its known-answer cases belong.
+
+## 2026-12-10 (pass 6) - the x87 class: our own rewriter skipped what it could have done
+
+**Class taken:** `x87 opcode not modelled` - 564 units, and after pass 5 the refusal NAMED the
+opcode, which is what made this findable: they all named `fr`, a helper we already model.
+
+**The cause, found by reproducing instead of reasoning** (`build/x87_fr_probe.py` runs the installed
+rewriter over the real bodies and prints the survivors):
+
+    d33 = xi_fr(pnx_fcw, sqrt(fr(g, d32 + d32)))      the outer call converted, the inner one did not
+    d35 = xi_fr(pnx_fcw, fr(g, fr(g, ...)))
+
+The rewrite loop advanced with `pos = m.start() + 32`, past the 15-character `xi_fr(pnx_fcw, `
+prefix it had just written - so a nested call beginning inside that prefix was never seen, and the
+unit was refused for a helper we support. Resuming at `m.start()` is safe because the matcher needs
+a word boundary before the name and `xi_fr(` has none.
+
+**Goal step 4 then produced a class of my own making.** Fixing `Mat4_PreMultiply`
+(`XI_PTR(unsigned char *, eax + ... - self - 0x40u)`, a pointer inside an integer expression) I
+first un-masked any store whose destination opened with a boundary macro - which also exposed the
+VALUE argument, so a nested `xi_ld32(self + (0))` lost its pointer base: **32 regressions**. The
+real defect was narrower: the macro-argument rule matched with a regex that tolerates ONE level of
+parentheses, so it never matched that argument at all. Fixed by restoring the mask and matching the
+macro argument with a balanced, recursive scan. Controls pin all four shapes: the deep nesting, the
+regression case, the bare destination, and the Mat4 case.
+
+**Measured** (full build both widths, every unit on disk): native typed C 5,217 -> **5,276**;
+judged gold among native 4,263 -> **4,281** (gold overall 4,322, 4,285 controlled); x64 errors
+7 -> **6**; x86 **6**; x64 DLL **LINKED, 5,685 objects, 0 linker errors**; judging queue drained to
+zero.
+
+**Left, named:** 6 x64 failures (`buf`/`eax` undeclared, `FsMacroContainer_getLine`,
+`NetCellFont_FindChar`, `StAvatar_GetValue2A`, `TextInputFiles_InitWithCallback`) - all
+single-occurrence typed-class field decisions, i.e. goal step 1. 415 shipped files still carry a
+guest shape and are listed, not counted. One unit shipped with an unterminated comment; the emitter
+should balance it and say so - still open.

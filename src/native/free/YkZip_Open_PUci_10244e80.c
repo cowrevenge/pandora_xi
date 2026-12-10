@@ -16,12 +16,12 @@ uint32_t eax;
     {
         if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)) != 2u)
         {
-            eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (8))) + (76)) - 2u;
+            eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)) - 2u;
             edx = 0x31u;
         }
         else
         {
-            eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (8))) + (76)) - 2u;
+            eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)) - 2u;
             edx = 0x32u;
         }
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669078u))) + (44), (uint32_t)(edx));

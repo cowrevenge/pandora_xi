@@ -13,7 +13,7 @@ uint32_t eax;
         edx = 0u;
         goto L_10067b5d;
     }
-    eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (4))) + (0));
+    eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0));
     esi = xi_ld32(self + (4));
     edx = 0u;
 L_10067b50: ;

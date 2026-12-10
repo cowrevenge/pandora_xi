@@ -17,7 +17,7 @@ double d1;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
-    (SqVec_Sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(pnx_sp0 + (-12))), XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
+    (SqVec_Sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
     d1 = (double)xi_ldf32(pnx_sp0 + (-4));
     d2 = (double)xi_ldf32(pnx_sp0 + (-8));
     d3 = (double)xi_ldf32(pnx_sp0 + (-12));

@@ -45,7 +45,7 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0x31u));
     eax = 0u;
 L_102334be: ;
-    if (arg1 == (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)(pnx_sp0 + (-80))))) goto L_102334eb;
+    if (arg1 == (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))))) goto L_102334eb;
     if (eax + 1u < 0xau)
     {
         eax = eax + 1u;

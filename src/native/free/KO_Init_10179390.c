@@ -53,7 +53,7 @@ uint32_t ecx;
     t9 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t7 + 0x44u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(pnx_sp0 + (-12))), t7 + 0x44u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), t7 + 0x44u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     t10 = xi_ld32(pnx_sp0 + (-12));
     t11 = xi_ld32(pnx_sp0 + (-4));
     t12 = xi_ld32(pnx_sp0 + (-8));

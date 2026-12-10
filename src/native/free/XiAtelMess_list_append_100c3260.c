@@ -14,7 +14,7 @@ uint32_t t1;
     *out_edx = 0u;
     return;
 L_100c327c: ;
-    xi_st32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (4))) + (92), (uint32_t)(arg1));
+    xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92), (uint32_t)(arg1));
     t1 = xi_ld32(self + (4));
     xi_st32(XI_PTR(unsigned char *, arg1) + (96), (uint32_t)(t1));
     xi_st32(self + (4), (uint32_t)(arg1));

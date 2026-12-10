@@ -6,7 +6,7 @@ uint32_t CMoSchedularTask_Interpret_inner_step_f(unsigned char *self, double *pn
 {
 uint32_t t1;
 
-    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (136))) + (4));
+    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (136))) + (4));
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)xi_ldf32(self + (156))));
     return 0u;
     return 0u;

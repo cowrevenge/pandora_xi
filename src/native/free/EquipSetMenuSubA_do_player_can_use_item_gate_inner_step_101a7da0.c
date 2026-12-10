@@ -21,7 +21,7 @@ uint32_t eax;
     xi_st8(pnx_sp0 + (-4), (uint8_t)(3u));
     eax = 0u;
 L_101a7dd5: ;
-    if ((uint8_t)arg1 == xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(pnx_sp0 + (-12))))) goto L_101a7de7;
+    if ((uint8_t)arg1 == xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))))) goto L_101a7de7;
     if (eax + 1u < 9u)
     {
         eax = eax + 1u;

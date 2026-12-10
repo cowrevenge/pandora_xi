@@ -27,9 +27,9 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (4))) + (24));
-    t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (24));
-    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (24)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4188)) * xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176));
+    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (24));
+    t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24));
+    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4188)) * xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176));
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24)) >= xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4188)) * xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176)))
     {
         edx = xi_ld32(self + (0));
@@ -38,7 +38,7 @@ uint32_t eax;
     {
         eax = t2;
         edx = xi_ld32(self + (0));
-        ebp = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176));
+        ebp = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176));
         edi = t3;
         loc_20 = t1;
         loc_10 = t2;
@@ -70,13 +70,13 @@ L_102ded71: ;
         eax = loc_10;
         edi = loc_4;
 L_102dee26: ;
-        t9 = loc_20 + xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (4))) + (4176));
-        t10 = eax + xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176)) * 2u;
+        t9 = loc_20 + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (4176));
+        t10 = eax + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176)) * 2u;
         if (eax + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176)) * 2u < edi)
         {
             eax = t10;
             edx = xi_ld32(self + (0));
-            ebp = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176));
+            ebp = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176));
             loc_20 = t9;
             loc_10 = t10;
             goto L_102ded48;

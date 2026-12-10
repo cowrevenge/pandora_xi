@@ -15,7 +15,7 @@ uint32_t eax;
         goto L_10074da4;
     }
 L_10074d85: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (3424))) + (12));
+    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (3424))) + (12));
     t2 = xi_ld32(self + (3424));
     xi_st32(self + (3424), (uint32_t)(t1));
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (24)) != arg1)

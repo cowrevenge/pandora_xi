@@ -26,7 +26,7 @@ uint32_t t1;
 L_100dd813: ;
     xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
     xi_st32(pnx_sp0 + (-140), xi_ld32(pnx_sp0 + (-104)));
-    (MD5Init(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(pnx_sp0 + (-104)))), 0u);
+    (MD5Init(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)))), 0u);
     xi_st32(pnx_sp0 + (-112), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-116), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));

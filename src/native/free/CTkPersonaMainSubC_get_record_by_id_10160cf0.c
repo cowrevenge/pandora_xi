@@ -17,7 +17,7 @@ L_10160d05: ;
     {
         ecx = ((arg1 & 0x8000001fu) - 1u | 0xffffffe0u) + 1u;
     }
-    if ((xi_ld32(XI_PTRP(unsigned char *, self + (uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 0x1fu)) >> 5u) * 4u + 0x1cu)) & 1u << (ecx & 0x1fu)) == 0u) goto L_10160d33;
+    if ((xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 0x1fu)) >> 5u) * 4u + 0x1cu)) & 1u << (ecx & 0x1fu)) == 0u) goto L_10160d33;
     *out_edx = (uint32_t)((int32_t)arg1 >> 0x1fu) & 0x1fu;
     return 0xffffffffu;
 L_10160d33: ;

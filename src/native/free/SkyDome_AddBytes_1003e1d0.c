@@ -18,6 +18,6 @@ uint32_t t1;
     xi_st8(self + (1), (uint8_t)((uint8_t)(t3 + t4)));
     t5 = xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
     xi_st8(self + (0), (uint8_t)((uint8_t)(t5 + xi_ld8(self + (0)))));
-    xi_st8(XI_PTRP(unsigned char *, self) + (3), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (3)) + xi_ld8((uint32_t)(uintptr_t)(self) + (3)))));
+    xi_st8(XI_PTRP(unsigned char *, self) + (3), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (3)) + xi_ld8(self + (3)))));
     return;
 }

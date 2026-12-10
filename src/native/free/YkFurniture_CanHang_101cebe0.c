@@ -4,6 +4,6 @@
 
 uint32_t YkFurniture_CanHang(unsigned char *self)
 {
-return xi_ld8(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (240))) + (0)) & 1u;
+return xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (240))) + (0)) & 1u;
     return 0u;
 }

@@ -131,7 +131,7 @@ L_10307215: ;
     eax = 0u;
     ecx = 0u;
 L_10307249: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-1068)))) <= (int32_t)loc_c)
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1068)))) <= (int32_t)loc_c)
     {
         xi_st8(XI_PTR(unsigned char *, arg3 + (uint32_t)(uintptr_t)(eax)), (uint8_t)((uint8_t)ecx));
         eax = eax + 1u;

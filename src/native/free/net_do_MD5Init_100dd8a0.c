@@ -31,7 +31,7 @@ L_100dd8ad: ;
 L_100dd8b4: ;
     xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
     xi_st32(pnx_sp0 + (-144), xi_ld32(pnx_sp0 + (-108)));
-    (MD5Init(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(pnx_sp0 + (-104)))), 0u);
+    (MD5Init(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)))), 0u);
     xi_st32(pnx_sp0 + (-116), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
@@ -54,7 +54,7 @@ L_100dd8b4: ;
     edx = t3;
     ebx = in_ebx;
 L_100dd908: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(pnx_sp0 + (-16)))) != xi_ld8(XI_PTR(unsigned char *, arg1 + eax)))
+    if (xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) != xi_ld8(XI_PTR(unsigned char *, arg1 + eax)))
     {
         edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         goto L_100dd8ad;
