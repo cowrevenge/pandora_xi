@@ -237,9 +237,9 @@ def _ptr_arith_to_int(body, names):
             head = m.group(1)
             # the name is a HOST pointer in our tree; XI_PTR would truncate it to 32 bits, and the
             # header already has the right macro for that case
-            if e.strip() == nm and head.rstrip().startswith('XI_PTR('):
+            if e.strip() == nm and re.match(r'XI_(?:PTR|CAST)\s*\(', head.strip()):
                 count[0] += 1
-                return head.replace('XI_PTR(', 'XI_PTRP(', 1) + e + ')'
+                return re.sub(r'XI_(?:PTR|CAST)\s*\(', 'XI_PTRP(', head, count=1) + e + ')'
             if not re.search(r'[&|^*/%<>-]|\+(?!\+)', e):
                 return m.group(0)
             new = _wrap(e)
@@ -273,7 +273,98 @@ def _ptr_arith_to_int(body, names):
                 count[0] += 1
             return '%s%s;' % (m.group(1), new)
         body = pat4.sub(_sub4, body)
+        # 5. an output slot: `*out_ecx = self;` - the guest stored a POINTER into what is a uint32_t
+        #    slot in our marshalling, so the slot needs the address VALUE
+        pat5 = re.compile(r'(?m)^(\s*\*out_[A-Za-z_]\w*\s*=\s*)([^;]*\b%s\b[^;]*);'
+                          % re.escape(nm))
+
+        def _sub5(m, nm=nm):
+            new = _wrap(m.group(2))
+            if new != m.group(2):
+                count[0] += 1
+            return '%s%s;' % (m.group(1), new)
+        body = pat5.sub(_sub5, body)
     return body, count[0]
+
+
+_NATIVE_HEADERS = None
+
+
+def _header_index():
+    """file name -> path, for the headers we generated (built once per process)."""
+    global _NATIVE_HEADERS
+    if _NATIVE_HEADERS is None:
+        _NATIVE_HEADERS = {}
+        for dirpath, _d, files in os.walk(NATIVE):
+            for fn in files:
+                if fn.endswith('.h'):
+                    _NATIVE_HEADERS[fn] = os.path.join(dirpath, fn)
+    return _NATIVE_HEADERS
+
+
+def callee_params(header_name, fname):
+    """The declared parameter names of a generated unit, read from the header we wrote for it.
+
+    The registry records how many inputs and outputs a unit has; the header says WHAT they are
+    called, and the names are the evidence (in_/machine_/out_ are this generator's own spellings).
+    """
+    p = _header_index().get(header_name or '')
+    if not p or not os.path.exists(p):
+        return None
+    try:
+        t = open(p, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return None
+    m = re.search(r'\b%s\s*\((.*?)\)\s*;' % re.escape(fname or ''), t, re.S)
+    if not m:
+        return None
+    out = []
+    for x in split_args(m.group(1)):
+        x = x.strip()
+        if not x:
+            continue
+        out.append(x.split()[-1].lstrip('*'))
+    return out
+
+
+def fill_reg_tail(tail, body_text, scratch):
+    """Values for a callee's register parameters, from what the CALLER has.
+
+    Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
+    a frame argument in the tail means our picture of the signature is wrong, and guessing is what
+    the judge is there to catch, not the generator.
+    """
+    vals, notes = [], []
+    for pn in tail:
+        if pn == 'pnx_entry':
+            # the block-entry address: 0 matches no case, so the callee runs its normal entry
+            vals.append('0u')
+            notes.append('calls the block-entry callee at its normal entry (pnx_entry = 0)')
+            continue
+        if pn.startswith('in_') or pn.startswith('machine_'):
+            reg = pn.split('_', 1)[1]
+            if reg in ('st', 'top', 'fcw') or not re.fullmatch(r'[A-Za-z_]\w*', reg):
+                return None, 'callee register input %s is not a nameable value' % pn
+            if re.search(r'(?<![\w.])%s\b' % re.escape(reg), body_text):
+                vals.append(reg)
+                notes.append('gives the callee its register input %s from the caller local %s'
+                             % (reg, reg))
+            else:
+                vals.append('0u')
+                notes.append('gives the callee 0u for its register input %s (the call helper never '
+                             'modelled it, so the caller has no such value)' % reg)
+            continue
+        if pn.startswith('out_'):
+            reg = pn[4:]
+            if not re.fullmatch(r'[A-Za-z_]\w*', reg):
+                return None, 'callee register output %s is not a nameable slot' % pn
+            nm = scratch.setdefault(reg, 'pnx_callee_%s' % reg)
+            vals.append('&' + nm)
+            notes.append('drops the callee register output %s into %s (the call helper never '
+                         'modelled register effects, and nobody here reads it)' % (reg, nm))
+            continue
+        return None, 'callee parameter %s is neither a register slot we model nor a call argument' % pn
+    return vals, notes
 
 
 def _is_crt_name(nm):
@@ -1604,6 +1695,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
 
     # --- real calls for the positional helpers (module docstring of find_call_sites explains the
     # safety rules). The callee's declared inputs must match the values the call site actually has.
+    _callee_scratch = {}
     _ptr_arg_names = set(ptr_locals or []) | set(ptr_params or [])
     if self_var:
         _ptr_arg_names.add(self_var)
@@ -1640,16 +1732,27 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                % (_a[:32], tgt))
             else:
                 _out.append(_a)
+        # the callee may also declare the registers it reads and writes. The call helpers never
+        # modelled register effects, so the CALLER answers: its own register locals for inputs, a
+        # scratch local for outputs. Every claim is logged; the judge decides.
+        params = callee_params(ent.get('header'), ent.get('name'))
+        if params is not None and len(params) > len(_out):
+            # the header declares more than the call site supplied: register inputs and outputs,
+            # and (because those counters do not cover them) the x87 state the callee shares
+            vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch)
+            if vals is None:
+                return None
+            _out.extend(vals)
+            for t in notes:
+                hazards.append('0x%x: %s' % (tgt, t))
+        elif int(ent.get('n_in', 0) or 0) or int(ent.get('n_outs', 0) or 0):
+            return None
         return _out
 
     def callN_sub(helper, tgt, tail):
         ent = registry.get('%08x' % tgt)
         if not ent:
             problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
-            return None
-        if int(ent.get('n_in', 0)) or int(ent.get('n_outs', 0)):
-            problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
-                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
             return None
         vals = [v.strip() for v in tail]
         if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
@@ -1677,6 +1780,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return None
         callee_headers.add(ent['header'])
         _conv = conv_args(ent, supplied, tgt, helper)
+        if _conv is None:
+            problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+            return None
         hazards.append('real %s to 0x%x (%s) with %d argument(s)'
                        % (helper, tgt, ent['name'], len(supplied)))
         _call = '%s(%s)' % (ent['name'], ', '.join(_conv))
@@ -1708,10 +1815,6 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if not ent:
             problems.append('bridge target 0x%x not native yet' % tgt)
             return None
-        if int(ent.get('n_in', 0)) or int(ent.get('n_outs', 0)):
-            problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
-                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
-            return None
         if ent.get('block_entries'):
             problems.append('bridge target 0x%x is a block-entry unit (needs the entry parameter)'
                             % tgt)
@@ -1742,6 +1845,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         hazards.append('real call to the bridge target 0x%x (%s), %d argument(s)%s'
                        % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
         _conv = conv_args(ent, supplied, tgt, 'bridge')
+        if _conv is None:
+            problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+            return None
         _call = '%s(%s)' % (ent['name'], ', '.join(_conv))
         if ent.get('ret') == 'void':
             return '(%s, 0u)' % _call
@@ -1798,8 +1905,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if problems:
         uniq = sorted(set(problems))
         return None, None, None, '; '.join(uniq)[:150]
-    if re.search(r'\brt_[a-z_]+\s*\(|\brd\d+\(|\bwr\d+\(|COW_IMG|cow_thiscall|cow_cdecl'
-                 r'|cow_stdcall|cow_fastcall|cow_call|cow_bridge|\bg\b', out):
+    # any call to a `cow_*` runtime helper is the guest model leaking in, EXCEPT the bit/math
+    # helpers our own header transcribes from the vendor's layout/cow_rise.h (cow_f2bits and
+    # friends), which are plain arithmetic. `cow_append_string` shipped once because the list
+    # below only named the helpers I happened to have seen.
+    _COW_OK = r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dlo|entry_at|block_entry|tick)'
+    if re.search(r'\brt_[a-z_]+\s*\(|\brd\d+\(|\bwr\d+\(|COW_IMG'
+                 r'|\bcow_(?!' + _COW_OK + r'\b)\w+\s*\('
+                 r'|\bg\b', out):
         # name the surviving shapes: 'guest plumbing' as a single bucket of 1,289 units cannot be
         # planned against, and the goal says take the class blocking the most of the build
         left = [t for t, pat in (
@@ -1808,6 +1921,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('guest call helper', r'cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
                                   r'|cow_call_regs|cow_call_va'),
             ('generated bridge call', r'cow_bridge'),
+            ('vendor helper call (not modelled)',
+             r'\bcow_(?!' + _COW_OK + r'\b)\w+\s*\('),
             ('runtime helper (the guest model leaking in)', r'\brt_[a-z_]+\s*\('),
             ('bare Guest pointer g', r'\bg\b'),
             ('machine register g->', r'\bg->'),
@@ -2145,6 +2260,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         hazards_frame.append('converts a typed pointer to an integer value %d time(s) where the '
                              'guest used its address as data (through uintptr_t)' % _ptr_fixed)
 
+    if _callee_scratch:
+        native_body = ''.join('    uint32_t %s = 0u;\n' % s
+                              for s in sorted(_callee_scratch.values())) + native_body
+        hazards_frame.append('declares %d scratch local(s) for register values a callee writes that '
+                             'this unit never reads' % len(_callee_scratch))
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
               '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'

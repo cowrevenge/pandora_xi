@@ -47,7 +47,7 @@ L_101a1982: ;
         ecx = (ecx & 0xffffff00u) | t1;
         goto L_101a1982;
     }
-    *out_edx = (uint32_t)(uintptr_t)(self + 0x172u - arg1);
+    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x172u - arg1);
     return 1u;
     return eax;
 }

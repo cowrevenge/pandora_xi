@@ -40,10 +40,10 @@ uint32_t eax;
     }
     if (eax <= (uint32_t)(uintptr_t)(self) + 0x40004u) goto L_10074218;
 L_10074212: ;
-    *out_edx = (uint32_t)(uintptr_t)(self + 8u);
+    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
     return (eax & 0xffffff00u) | 1u;
 L_10074218: ;
-    *out_edx = (uint32_t)(uintptr_t)(self + 8u);
+    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
     return eax & 0xffffff00u;
     return eax;
 }

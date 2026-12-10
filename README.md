@@ -5,25 +5,26 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 23.8% native, 19.7% judged gold
+## Pandora XI: 24.1% native, 19.7% judged gold
 
-x64 DLL: LINKED (5,344 objects) | x64 errors 4 | pointer-width warnings 0 (the family is -Werror) | x86 errors 3 | updated 2026-12-10 16:57 JST, commit 4a871c6
+x64 DLL: LINKED (5,535 objects) | x64 errors 4 | pointer-width warnings 0 (the family is -Werror) | x86 errors 2, 73 unmeasured | updated 2026-12-10 17:23 JST, commit 0123ead
 
 ```
-native   #####...............  23.8%  5,120 / 21,505 functions
+native   #####...............  24.1%  5,190 / 21,505 functions
 judged   ####................  19.7%  4,242 / 21,505
 typed    #################...  86.5%  428 / 495 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 5,120 | 23.8% |
-| of which judged gold | 4,242 | 82.9% |
-| compiled x64, not judged yet | 874 | 4.1% |
-| judged, failed (vendor lift is the reference) | 1,059 | 4.9% |
-| still vendor lift, not native yet | 16,385 | 76.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 5,190 | 24.1% |
+| of which judged gold | 4,242 | 81.7% |
+| compiled x64, not judged yet | 944 | 4.4% |
+| judged, failed (vendor lift is the reference) | 1,106 | 5.1% |
+| still vendor lift, not native yet | 16,315 | 75.9% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
@@ -33,9 +34,9 @@ typed    #################...  86.5%  428 / 495 classes
 | Unknown fields | 1,619 |
 | Conflicts | 1,245 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 12,358 |
+| HAZARDS.csv rows | 14,021 |
 
-Biggest blockers (top 6, units each): guest call: bridge target not native yet 4,053 | guest plumbing left after rewrite 2,447 | untypeable address expression 1,403 | x87 opcode not modelled 621 | ambiguous this pointer 558 | caller word float/int conflict 239
+Biggest blockers (top 6, units each): guest call: bridge target not native yet 4,044 | guest plumbing left after rewrite 2,662 | untypeable address expression 1,403 | x87 opcode not modelled 621 | ambiguous this pointer 558 | caller word float/int conflict 239
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
@@ -43,9 +44,10 @@ Last pass: untypeable address expression (image global + register index, base+in
 
 Two numbers, on purpose: **native** is what the tree says it is; **judged gold** is what
 the 32-bit judge proved equal to the original and that survived the sabotage control.
-Compiled is a third, separate number (x64 5,116 ok, x86 5,117 ok of 5,325 units on disk).
+Compiled is a third, separate number (x64 5,186 ok, x86 5,115 ok of 5,519 units on disk).
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

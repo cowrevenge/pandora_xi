@@ -10,8 +10,8 @@ uint32_t forward_to_CMoActorRotationDriveTask_GetRuntimeClass_stub(unsigned char
     r = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a) - b)));
     /* Update flags as per the original instruction semantics */
     *out_cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a) < (uint32_t)b);
-    *out_of = (uint32_t)(uintptr_t)(((((a) ^ (b)) & ((a) ^ (r))) >> 31) & 1u);
-    *out_af = (uint32_t)(uintptr_t)((((a) ^ (b) ^ (r)) >> 4) & 1u);
+    *out_of = (uint32_t)(uintptr_t)((((((uint32_t)(uintptr_t)(a)) ^ (b)) & (((uint32_t)(uintptr_t)(a)) ^ (r))) >> 31) & 1u);
+    *out_af = (uint32_t)(uintptr_t)(((((uint32_t)(uintptr_t)(a)) ^ (b) ^ (r)) >> 4) & 1u);
     *out_zf = (uint32_t)r == 0;
     *out_sf = ((r) >> 31) & 1u;
     /* pf calculation: parity of the low 8 bits */
