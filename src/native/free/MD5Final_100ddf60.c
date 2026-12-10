@@ -49,7 +49,7 @@ uint32_t eax;
 L_100ddfa1: ;
     t2 = ((xi_ld8(XI_PTR(unsigned char *, eax) + (1)) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (0))) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (-1))) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
     t3 = xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
-    xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-64))), (uint32_t)(t2));
+    xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(t2));
     if (esi + 1u < 0xeu)
     {
         eax = eax + 4u;

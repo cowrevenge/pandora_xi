@@ -60,7 +60,7 @@ L_100ddefc: ;
 L_100ddf0f: ;
             t3 = ((xi_ld8(XI_PTR(unsigned char *, eax) + (1)) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (0))) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (-1))) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
             t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
-            xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-64))), (uint32_t)(t3));
+            xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(t3));
             if (esi + 1u < 0x10u)
             {
                 eax = eax + 4u;

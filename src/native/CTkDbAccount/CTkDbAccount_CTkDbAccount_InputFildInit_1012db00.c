@@ -24,7 +24,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     eax = 0x103d3c84u;
     ecx = arg1;
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-40)))) - 0x103d3c84u;
+    edx = xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)))) - 0x103d3c84u;
 L_1012db5e: ;
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
     xi_st8(XI_PTR(unsigned char *, eax + edx), (uint8_t)((uint8_t)t1));

@@ -17,7 +17,7 @@ uint32_t edx;
 L_1023eb93: ;
     t2 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t2) + (105), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (104), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (8))) + (104), (uint8_t)(0u));
     *out_edx = t2;
     return;
 }

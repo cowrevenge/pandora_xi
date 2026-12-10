@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     const unsigned char *sp0 = pnx_sp0 + (0);
-    t1 = (XI_GLOBAL(uint32_t, 0x10456e40u)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)) * 0x3cu;
+    t1 = (XI_GLOBAL(uint32_t, 0x10456e40u)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (66))) + (0)) * 0x3cu;
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)) <= 0)
     {
         loc_4 = t1;
@@ -48,7 +48,7 @@ L_10023222: ;
         (vec3_add_inplace(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
         if ((int32_t)(ebx + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)))
         {
-            eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0));
+            eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (66))) + (0));
             edx = xi_ld32(self + (66));
             ebx = ebx + 1u;
             edi = edi + 0x3cu;
@@ -73,7 +73,7 @@ L_1002325f: ;
         (vec3_add_inplace(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
         if ((int32_t)(ebp + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (2)))
         {
-            eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (2));
+            eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (66))) + (2));
             edx = xi_ld32(self + (66));
             ebp = ebp + 1u;
             edi = edi + 0x3cu;

@@ -35,7 +35,7 @@ uint32_t eax;
             ebp = 4u;
             esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
 L_1030feb7: ;
-            t1 = xi_ld8(XI_PTR(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)(pnx_sp0 + (-8))));
+            t1 = xi_ld8(XI_PTR(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
             t2 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
             xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)((uint8_t)(t1 - t2)));
             if (ebp != 1u)

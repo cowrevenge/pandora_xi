@@ -227,12 +227,15 @@ def _ptr_arith_to_int(body, names):
             return '%s%s = %s;' % (m.group(1), m.group(2), new)
         body = pat.sub(_sub, body)
         # 2. the boundary macros want a 32-bit address; here the argument is a pointer expression
-        pat2 = re.compile(r'(XI_(?:PTR|PTRP|CAST|GLOBAL)\s*\(\s*[^,()]+,\s*)'
-                          r'((?:[^()]|\([^()]*\))*)\)')
+        # the argument of a boundary macro can nest arbitrarily deep -
+        # `XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(sp0 + (0)) - self - 0x40u)` - so it is
+        # found by a balanced scan, not by a pattern that tolerates one level of parentheses. When it
+        # did not match, the pointers inside stayed pointers and the compiler saw uint32_t + char *.
+        pat2 = re.compile(r'(?<![\w.])(XI_(?:PTR|PTRP|CAST|GLOBAL)\s*\(\s*[^,()]+,\s*)')
 
         def _sub2(m, nm=nm):
             e = m.group(2)
-            if nm not in e or 'uintptr_t' in e:
+            if nm not in e:
                 return m.group(0)
             head = m.group(1)
             # the name is a HOST pointer in our tree; XI_PTR would truncate it to 32 bits, and the
@@ -246,7 +249,42 @@ def _ptr_arith_to_int(body, names):
             if new != e:
                 count[0] += 1
             return '%s%s)' % (m.group(1), new)
-        body = pat2.sub(_sub2, body)
+        def _fill_macro(t, nm=nm):
+            """Convert pointers inside the ADDRESS argument of a boundary macro, recursively."""
+            out, i = [], 0
+            while True:
+                m = pat2.search(t, i)
+                if not m:
+                    out.append(t[i:])
+                    break
+                depth, j = 1, m.end()          # just past the macro's own open paren
+                while j < len(t) and depth:
+                    if t[j] == '(':
+                        depth += 1
+                    elif t[j] == ')':
+                        depth -= 1
+                        if depth == 0:
+                            break
+                    j += 1
+                if j >= len(t):                 # unbalanced: leave the rest alone
+                    out.append(t[i:])
+                    break
+                head, arg = m.group(1), t[m.end():j]
+                if nm in arg:
+                    if arg.strip() == nm and re.match(r'XI_(?:PTR|CAST)\s*\(', head.strip()):
+                        # a host pointer handed to the macro that truncates to 32 bits
+                        new = re.sub(r'XI_(?:PTR|CAST)\s*\(', 'XI_PTRP(', head, count=1) + arg + ')'
+                    elif re.search(r'[&|^*/%<>-]|\+(?!\+)', arg):
+                        new = head + _wrap(_fill_macro(arg)) + ')'
+                    else:
+                        new = head + _fill_macro(arg) + ')'
+                else:
+                    new = head + _fill_macro(arg) + ')'
+                out.append(t[i:m.start()])
+                out.append(new)
+                i = j + 1                       # the arg was already handled recursively
+            return ''.join(out)
+        body = _fill_macro(body)
         # 3. `return self + 0x18 & 0xffffff00;` - the guest returned an address as a VALUE
         pat3 = re.compile(r'(?m)^(\s*)return\s+([^;]*\b%s\b[^;]*);' % re.escape(nm))
 

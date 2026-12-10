@@ -16,10 +16,10 @@ uint32_t cf;
     uint32_t loc_c;
 
     eax = xi_ld32(self + (0));
-    edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24));
-    ebx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (24));
-    esi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4188)) * xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176));
-    edi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176));
+    edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (24));
+    ebx = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (4))) + (24));
+    esi = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (24)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4188)) * xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176));
+    edi = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176));
 L_102dea81: ;
     if (edx < esi)
     {
@@ -41,9 +41,9 @@ L_102dea65: ;
         goto L_102dea2f;
     }
     eax = xi_ld32(self + (0));
-    edx = edx + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176)) * 2u;
-    ebx = loc_14 + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (4176));
-    edi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176));
+    edx = edx + xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176)) * 2u;
+    ebx = loc_14 + xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (4))) + (4176));
+    edi = xi_ld32(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (4176));
     goto L_102dea81;
 L_102dea2f: ;
     xi_st8(XI_PTR(unsigned char *, loc_c) + (0), (uint8_t)((uint8_t)((xi_ld8(XI_PTR(unsigned char *, loc_10) + (0)) + xi_ld8(XI_PTR(unsigned char *, loc_8) + (0)) + xi_ld8(XI_PTR(unsigned char *, edi) + (1)) + xi_ld8(XI_PTR(unsigned char *, loc_8) + (1)) + 2u) >> 2u)));

@@ -56,10 +56,10 @@ L_100dd8b4: ;
 L_100dd908: ;
     if (xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(pnx_sp0 + (-16)))) != xi_ld8(XI_PTR(unsigned char *, arg1 + eax)))
     {
-        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(pnx_sp0 + (-16))));
+        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         goto L_100dd8ad;
     }
-    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(pnx_sp0 + (-16))));
+    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + eax));
     if (eax != 1u)
     {

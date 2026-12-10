@@ -11,7 +11,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (20));
+    t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld32((uint32_t)(uintptr_t)(self) + (0))) + (20));
     if ((int32_t)t1 <= 0) goto L_1011b649;
     edx = t1;
     t2 = xi_ld32(self + (4));

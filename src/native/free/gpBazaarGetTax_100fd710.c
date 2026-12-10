@@ -94,9 +94,9 @@ L_100fd7ab: ;
         ecx = 0u;
         esi = 0u;
 L_100fd7b4: ;
-        t6 = xi_divu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)(pnx_sp0 + (-16)))) * arg2, 0x64u);
-        t7 = xi_modu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)(pnx_sp0 + (-16)))) * arg2, 0x64u);
-        xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)(pnx_sp0 + (-16))), (uint8_t)((uint8_t)t7));
+        t6 = xi_divu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * arg2, 0x64u);
+        t7 = xi_modu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * arg2, 0x64u);
+        xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), (uint8_t)((uint8_t)t7));
         if ((int32_t)(ecx + 1u) < 10)
         {
             ecx = ecx + 1u;
@@ -110,12 +110,12 @@ L_100fd7b4: ;
 L_100fd7e0: ;
     if ((int32_t)(ecx + 1u) < 10)
     {
-        esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)(pnx_sp0 + (-16)))) * eax;
+        esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * eax;
         eax = eax * 0x64u;
         ecx = ecx + 1u;
         goto L_100fd7e0;
     }
-    esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)(pnx_sp0 + (-16)))) * eax;
+    esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * eax;
     if (esi != 0u)
     {
         eax = esi;

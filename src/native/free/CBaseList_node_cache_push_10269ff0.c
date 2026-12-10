@@ -32,7 +32,7 @@ L_10269ffe: ;
         if (xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) != 0u)
         {
             edx = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
-            xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(xi_ld32(self + (0))));
+            xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(xi_ld32((uint32_t)(uintptr_t)(self) + (0))));
         }
         if (xi_ld32(self + (0)) != 0u)
         {
@@ -42,7 +42,7 @@ L_10269ffe: ;
         }
         if (xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) == 0u)
         {
-            xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(xi_ld32(self + (0))));
+            xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(xi_ld32((uint32_t)(uintptr_t)(self) + (0))));
         }
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
         t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));

@@ -63,7 +63,7 @@ L_102334d1: ;
     (MenuPanelsSubC_do_game_get_global_indirect_f_shared_step(ecx, eax * arg3, XI_CAST(uint32_t *, arg4), XI_CAST(uint32_t *, arg5)), 0u);
     return;
 L_102334eb: ;
-    ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)(pnx_sp0 + (-78))));
-    eax = xi_ld32(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)(pnx_sp0 + (-76))));
+    ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-78))));
+    eax = xi_ld32(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
     goto L_102334d1;
 }

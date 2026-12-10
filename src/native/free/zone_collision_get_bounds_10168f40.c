@@ -36,7 +36,7 @@ double d1;
     xi_st8(XI_PTR(unsigned char *, arg1) + (33), (uint8_t)((uint8_t)t9));
     t10 = xi_ld8(self + (213342));
     xi_st8(XI_PTR(unsigned char *, arg1) + (34), (uint8_t)((uint8_t)t10));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (35), (uint8_t)(xi_ld8(self + (213343))));
+    xi_st8(XI_PTR(unsigned char *, arg1) + (35), (uint8_t)(xi_ld8((uint32_t)(uintptr_t)(self) + (213343))));
     t11 = xi_ld32(self + (213336));
     xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(t11));
     return;

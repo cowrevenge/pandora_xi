@@ -108,7 +108,7 @@ L_103071c6: ;
 L_10307269: ;
         eax = eax - (arg2 + 0x18u);
 L_10307215: ;
-        xi_st32(XI_PTR(unsigned char *, loc_8 * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-1068))), (uint32_t)(esi));
+        xi_st32(XI_PTR(unsigned char *, loc_8 * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1068))), (uint32_t)(esi));
         if ((int32_t)(ecx + eax * eax) >= (int32_t)loc_c)
         {
             eax = loc_8;

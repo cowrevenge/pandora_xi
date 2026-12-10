@@ -16,7 +16,7 @@ void TextInputFiles_InitWithCallback(uint32_t *param_1, uint32_t param_2, uint32
       iVar2 = 8 - (int)param_3;
       do {
         cVar1 = xi_ld8(XI_PTR(unsigned char *, param_3) + (0));
-        xi_st8(XI_PTRP(unsigned char *, param_3 + 1u * (uint32_t)(uintptr_t)((int)param_1 + iVar2)), (uint8_t)(cVar1));
+        xi_st8(XI_PTRP(unsigned char *, param_3 + 1u * (uint32_t)(uintptr_t)((int)(uint32_t)(uintptr_t)(param_1) + iVar2)), (uint8_t)(cVar1));
         param_3 = param_3 + 1;
       } while (cVar1 != '\0');
       *(uint32_t *)((char *)(param_1) + 276u) = (uint32_t)(param_4);

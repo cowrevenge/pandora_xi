@@ -25,8 +25,8 @@ uint32_t eax;
         eax = xi_ld32(self + (0));
         t1 = xi_ld16(self + (4));
         xi_st16(XI_PTR(unsigned char *, arg1) + (2), (uint16_t)((uint16_t)t1));
-        xi_st16(XI_PTR(unsigned char *, arg1) + (8), (uint16_t)(xi_ld16(self + (6))));
-        xi_st16(XI_PTR(unsigned char *, arg1) + (6), (uint16_t)(xi_ld16(self + (26))));
+        xi_st16(XI_PTR(unsigned char *, arg1) + (8), (uint16_t)(xi_ld16((uint32_t)(uintptr_t)(self) + (6))));
+        xi_st16(XI_PTR(unsigned char *, arg1) + (6), (uint16_t)(xi_ld16((uint32_t)(uintptr_t)(self) + (26))));
         if (xi_ld16(self + (26)) == 0u)
         {
             xi_st8(XI_PTR(unsigned char *, arg1) + (10), (uint8_t)(0u));

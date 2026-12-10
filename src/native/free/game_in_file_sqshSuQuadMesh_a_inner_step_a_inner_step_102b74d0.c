@@ -71,10 +71,10 @@ L_102b753e: ;
         eax = edx & 0x80000003u;
         eax = (eax - 1u | 0xfffffffcu) + 1u;
     }
-    t4 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-40))));
+    t4 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
     xi_st32(XI_PTR(unsigned char *, ebp + ecx * 4u), (uint32_t)(t4));
-    t5 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-24))));
-    t6 = xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(pnx_sp0 + (-8))));
+    t5 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
+    t6 = xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(XI_PTR(unsigned char *, ebx + ecx * 4u), (uint32_t)(t5));
     xi_st8(XI_PTR(unsigned char *, ebp + ecx + 0x20u), (uint8_t)((uint8_t)t6));
     if ((int32_t)(ecx + 1u) < 4)
