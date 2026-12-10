@@ -7,8 +7,8 @@ void D3DX_jcopy_sample_rows(uint32_t sp0, uint32_t param1, uint32_t param2, uint
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
-const uint32_t counter_addr = (uint32_t)(uintptr_t)(pnx_sp0 + (8));   /* [ebp + 0xc] */
-    const uint32_t length_addr  = (uint32_t)(uintptr_t)(pnx_sp0 + (24));  /* [ebp + 0x1c] */
+const uint32_t counter_addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));   /* [ebp + 0xc] */
+    const uint32_t length_addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24));  /* [ebp + 0x1c] */
 
     if ((int32_t)param5 <= 0)
         return;

@@ -22,7 +22,7 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x103372f4u));
     *out_eax = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)((FsMacro_check((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) + 0x21d0u), 0u));
+    t1 = (uint32_t)(uintptr_t)((FsMacro_check((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21d0u)), 0u));
     t2 = machine_edx;
     *out_edx = t2;
     t3 = (FsMacro_check(XI_CAST(uint32_t *, t1 + 0x2048u)), 0u);

@@ -33,7 +33,7 @@ uint32_t ecx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (uint32_t)(uintptr_t)((ZoneMap_GetHitCount((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) + 0x178u, &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((ZoneMap_GetHitCount((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), &pnx_callee_eax), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(self + (233772), (uint32_t)(t1));

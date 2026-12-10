@@ -23,4 +23,6 @@ const uint32_t a1 = param1 + 0x1Cu;
      * tail jump, start the helper call with esp positioned so that the helper's
      * pushed arguments and return;
     (sq_matrix44_copy(a1, a2, 0u), 0u);
+    /* (closed by tools/nativeize.py: a rewrite removed the end of this vendor comment) */
+
 }

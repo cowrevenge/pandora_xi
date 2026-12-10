@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t crc32(uint32_t sp0, uint32_t seed, uint32_t ptr, uint32_t len, uint32_t arg_0xc, uint32_t *out_edx);
+uint32_t crc32(uint32_t sp0, uint32_t seed, uint32_t ptr, uint32_t len, uint32_t edi, uint32_t arg_0xc, uint32_t *out_edx);

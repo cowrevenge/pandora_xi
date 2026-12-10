@@ -7,8 +7,7 @@ uint32_t NetCellFont_FindChar(uint32_t sp0, uint32_t p, uint32_t first_byte, uin
 uint32_t eax = p;
 
     uint8_t cl = (uint8_t)first_byte;
-    ecx = ((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)cl;
-
+    ecx = (unsigned char *)(uintptr_t)(uintptr_t)(((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)cl);
     if (cl == 0u)
     {
         *out_edx = edx;
@@ -29,7 +28,7 @@ uint32_t eax = p;
         }
 
         cl = (uint8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-        ecx = ((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)cl;
+        ecx = (unsigned char *)(uintptr_t)(uintptr_t)(((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)cl);
         eax = eax + 1u;
 
         if (cl == 0u)

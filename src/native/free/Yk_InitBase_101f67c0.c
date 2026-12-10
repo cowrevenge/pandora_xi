@@ -13,7 +13,7 @@ uint32_t t1;
     const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self) + 4u), 0u);
+    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     xi_st8(self + (12), (uint8_t)(1u));

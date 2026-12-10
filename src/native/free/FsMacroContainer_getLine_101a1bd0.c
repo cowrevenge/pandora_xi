@@ -16,7 +16,7 @@ uint32_t t1;
     if ((int32_t)arg1 >= 20) goto L_101a1bf6;
     *out_edx = arg1 * 0x60u - arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)(TextInputFiles_GetMcrEntryLine((unsigned char *)(uintptr_t)arg1 * 0x17cu + (uint32_t)(uintptr_t)(self) + 4u, arg2, &pnx_callee_edx));
+    t1 = (uint32_t)(uintptr_t)(TextInputFiles_GetMcrEntryLine((unsigned char *)(uintptr_t)(uintptr_t)(arg1 * 0x17cu + (uint32_t)(uintptr_t)(self) + 4u), arg2, &pnx_callee_edx));
     t2 = in_edx;
     *out_edx = t2;
     return t1;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t SqMatrixConnect_logic_small(uint32_t *src, uint32_t dst, uint32_t *out_edx);
+uint32_t SqMatrixConnect_logic_small(uint32_t *src, uint32_t dst, uint32_t edx, uint32_t *out_edx);

@@ -10,7 +10,7 @@ uint32_t NetCellFont_ClearWords_wrapper_h(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self) + 4u), 0u);
+    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
     xi_st16(self + (14), (uint16_t)(0xffffu));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st32(self + (20), (uint32_t)(0u));

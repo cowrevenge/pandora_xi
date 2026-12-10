@@ -124,9 +124,10 @@ def _ptr_arith_to_int(body, names):
     same text is a 64-bit type error, and `self + 0x6d4` would also scale by sizeof(struct) - the
     guest added BYTES. Wrapping the name (not the whole expression) makes both right.
 
-    Only two contexts are touched, both of which need a value and not a pointer: the right side of
-    an assignment to a non-pointer local, and the address argument of the boundary macros when it
-    contains arithmetic. A bare `XI_PTR(unsigned char *, arg1)` is left exactly as it was.
+    The contexts are the places that need a value and not a pointer: the right side of an
+    assignment to a non-pointer local, a DECLARATION with an initialiser (`uint32_t s = buf;`, where
+    buf is the frame pointer cow_frame handed back), and the address argument of the boundary macros
+    when it contains arithmetic. A bare `XI_PTR(unsigned char *, arg1)` is left exactly as it was.
     """
     names = [x for x in names if x and re.fullmatch(r'[A-Za-z_]\w*', x)]
     # a local DECLARED as a pointer wants a pointer; only an integer-named target wants the address
@@ -226,6 +227,22 @@ def _ptr_arith_to_int(body, names):
                 count[0] += new.count('(uint32_t)(uintptr_t)(')
             return '%s%s = %s;' % (m.group(1), m.group(2), new)
         body = pat.sub(_sub, body)
+        # 1b. a DECLARATION with an initialiser: `uint32_t s = buf;` where buf is the frame pointer
+        # cow_frame handed back. Same need as the assignment above - the left side is an integer, so
+        # the guest address must be taken as a value - and the first version only knew assignments,
+        # which left 'incompatible pointer to integer conversion initializing uint32_t'.
+        patd = re.compile(r'(?m)^(\s*)((?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
+                          r'[A-Za-z_]\w*(?:\s+[A-Za-z_]\w*)*\s+)(\w+)\s*=\s*([^;]*\b%s\b[^;]*);'
+                          % re.escape(nm))
+
+        def _subd(m, nm=nm):
+            if '*' in m.group(2) or m.group(3) in names or '[' in m.group(3):
+                return m.group(0)          # a pointer declaration wants the pointer, not its value
+            new = _wrap(m.group(4))
+            if new != m.group(4):
+                count[0] += new.count('(uint32_t)(uintptr_t)(')
+            return '%s%s%s = %s;' % (m.group(1), m.group(2), m.group(3), new)
+        body = patd.sub(_subd, body)
         # 2. the boundary macros want a 32-bit address; here the argument is a pointer expression
         # the argument of a boundary macro can nest arbitrarily deep -
         # `XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(sp0 + (0)) - self - 0x40u)` - so it is
@@ -365,7 +382,35 @@ def callee_params(header_name, fname):
     return out
 
 
-def fill_reg_tail(tail, body_text, scratch, regvals=None):
+def callee_param_types(header_name, fname):
+    """The declared parameter types of a generated unit, from the header we wrote for it.
+
+    The registry keeps arg_types, but it records what the BODY showed us; a call that also fills a
+    register tail passes more arguments than that list, and appending those raw is how a pointer
+    reached a uint32_t parameter. The header is the callee's own declaration, so it wins.
+    """
+    p = _header_index().get(header_name or '')
+    if not p or not os.path.exists(p):
+        return None
+    try:
+        t = open(p, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return None
+    m = re.search(r'\b%s\s*\((.*?)\)\s*;' % re.escape(fname or ''), t, re.S)
+    if not m:
+        return None
+    out = []
+    for x in split_args(m.group(1)):
+        x = ' '.join(x.split())
+        if not x:
+            continue
+        nm = x.split()[-1].lstrip('*')
+        ty = x[:len(x) - len(nm)].strip() or 'uint32_t'
+        out.append(ty)
+    return out
+
+
+def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -409,6 +454,30 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None):
                          'modelled register effects, and nobody here reads it)' % (reg, nm))
             continue
         return None, 'callee parameter %s is neither a register slot we model nor a call argument' % pn
+    # The callee DECLARED these parameters. A value that is a pointer by our own type claim must
+    # cross to the integer the callee asked for, and a pointer parameter wants the boundary form -
+    # doing it here is the only place that knows both sides (conv_args does the positional ones).
+    _names = ptrnames or set()
+
+    def _is_ptr_value(v):
+        if 'XI_PTR' in v or 'xi_ld' in v or '&' == v[:1]:
+            return True
+        return any(re.search(r'(?<![\w.])%s\b' % re.escape(x), v)
+                   for x in sorted(_names, key=len, reverse=True) if x)
+
+    for _i, _v in enumerate(vals):
+        _t = (ptypes or [None] * len(vals))[_i] if _i < len(ptypes or []) else None
+        if not _t:
+            continue
+        if _t.rstrip().endswith('*'):
+            if _v.startswith('&'):
+                continue             # our own scratch slot for a register OUTPUT: already the right type
+            if '(uintptr_t)' not in _v and _t.split()[0] not in _v:
+                vals[_i] = '(%s)(uintptr_t)(%s)' % (_t, _v)
+                notes.append('crosses %s to the pointer parameter %s at the boundary' % (_v[:24], pn))
+        elif _is_ptr_value(_v) and '(uint32_t)(uintptr_t)' not in _v:
+            vals[_i] = '(uint32_t)(uintptr_t)(%s)' % _v
+            notes.append('passes the address %s to the integer parameter %s' % (_v[:24], pn))
     return vals, notes
 
 
@@ -1170,7 +1239,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             hazards_frame.append('dropped the guest stack probe cow_frame(g, sp0, %d): the native '
                                  'frame is a local array, so the probe protected nothing (it wrote '
                                  'no memory on either side)' % n)
-            text = text[:m.start()] + ';' + text[m.end():]
+            # cow_frame RETURNS the address it moved esp to (layout/cow_call.h:157-163), so a local
+            # that captured it is not bookkeeping we may delete: deleting the binding left every
+            # later use of the name undeclared. It names a place in OUR frame buffer, so it is a
+            # pointer, based once, in the house style.
+            _keep = ('    const unsigned char *%s = pnx_sp0 - (%d);' % (m.group(1), n)
+                     if m.group(1) else ';')
+            text = text[:m.start()] + _keep + text[m.end():]
         # 3. the accesses themselves, innermost first so a nested base is a number by the time the
         #    outer access needs it
         for _round in range(8):
@@ -1389,7 +1464,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             continue
         if _r in types or _r in in_regs or _r == self_var or _r in set(param_names):
             continue
-        if re.search(r'\b(?:uint32_t|int|unsigned(?:\s+int)?|uint8_t|uint16_t)\s+%s\s*[;=,)]' % _r, rest):
+        # Only a FUNCTION-SCOPE declaration counts. `case 0u: { uint32_t eax; ... return eax; }`
+        # declares eax six scopes away from the `return eax;` after the switch, and trusting it is
+        # what produced 'use of undeclared identifier eax' at the tail of that switch.
+        if re.search(r'(?m)^[ \t]{0,4}(?:const\s+)?(?:uint32_t|int|unsigned(?:\s+int)?|uint8_t'
+                     r'|uint16_t)\s+%s\s*[;=,)]' % _r, rest):
             continue                      # the body declares it itself; a parameter would duplicate it
         in_regs[_r] = _r
         hazards_frame.append('declares the bare register %s as a machine input' % _r)
@@ -1760,15 +1839,46 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     _ptr_arg_names = set(ptr_locals or []) | set(ptr_params or [])
     if self_var:
         _ptr_arg_names.add(self_var)
+    # the frame pass declares its OWN pointer locals (`const unsigned char *arg1_addr = pnx_sp0 +
+    # (8);`), and those are exactly the names that reach a callee as a register-tail argument.
+    # Reading only ptr_locals/ptr_params missed them and passed a pointer into a uint32_t.
+    for _nm, _ct in (types or {}).items():
+        if isinstance(_ct, str) and _ct.rstrip().endswith('*'):
+            _ptr_arg_names.add(_nm)
+    # and every name the BODY declared with a star. `const unsigned char *arg1_addr = pnx_sp0 + (8);`
+    # is the frame pass naming an argument word, and it is in neither ptr_locals nor types - which
+    # is how Mdl_GetEntryTable(arg1_addr, 0u) passed a pointer into a parameter declared uint32_t.
+    # the type may be SEVERAL words: `const unsigned char *arg1_addr = ...` is one declaration and
+    # a pattern that reads only the first identifier before the star misses every typedef like it.
+    for _m in re.finditer(r'(?m)^\s*(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
+                          r'[A-Za-z_]\w*\s*(?:(?:const|volatile)\s+)*\*\s*([A-Za-z_]\w*)\s*=',
+                          out):
+        _ptr_arg_names.add(_m.group(1))
 
     def conv_args(ent, supplied, tgt, helper, regvals=None):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
+        _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
         _out = []
         for _i, _a in enumerate(supplied):
             _t = _at[_i] if _i < len(_at) else None
+            if _i >= len(_at) and _i < len(_ht):
+                _t = _ht[_i]              # a tail argument: the header is the callee's word
             if not _t:
-                _out.append(_a)
+                # we do not know what the callee wants. If the value is a pointer by OUR OWN type
+                # claim, the safe native form is the integer one - a register value - and the
+                # crossing is recorded; passing a bare pointer into an unknown parameter is what
+                # produced 'incompatible pointer to integer conversion' at x64.
+                if _is_ptr_expr(_a) or (
+                        _ptr_arg_names and re.search(
+                            r'(?<![\w.])%s\b' % '|'.join(re.escape(x) for x in sorted(
+                                _ptr_arg_names, key=len, reverse=True) if x), _a)):
+                    _out.append('(uint32_t)(uintptr_t)(%s)' % _a)
+                    hazards.append('passes the address %s to 0x%x as an integer (the callee '
+                                   'declares nothing we can read for that position)'
+                                   % (_a[:32], tgt))
+                else:
+                    _out.append(_a)
                 continue
             _want_ptr = _t.rstrip().endswith('*')
             # TWO claims, answering two questions. `_is_ptr_expr` reads the TEXT (a load, a macro, a
@@ -1785,8 +1895,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 hazards.append('passes %s to 0x%x as %s (the callee proved it is an address)'
                                % (_a[:32], tgt, _t))
             elif _want_ptr and _got_ptr and _t not in _a:
-                # from an integer to a pointer type the only width-safe route is uintptr_t
-                _out.append('(%s)(uintptr_t)%s' % (_t, _a))
+                # from an integer to a pointer type the only width-safe route is uintptr_t, and the
+                # VALUE must be parenthesised: `(unsigned char *)(uintptr_t)a * 4u` casts `a`, so
+                # x64 computes pointer-times-integer and rejects it
+                _out.append('(%s)(uintptr_t)(%s)' % (_t, _a))
             elif _by_type and not _want_ptr:
                 _out.append('(uint32_t)(uintptr_t)(%s)' % _a)
                 hazards.append('passes the address %s to 0x%x as an integer register value'
@@ -1800,7 +1912,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if params is not None and len(params) > len(_out):
             # the header declares more than the call site supplied: register inputs and outputs,
             # and (because those counters do not cover them) the x87 state the callee shares
-            vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch, regvals)
+            vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch, regvals,
+                                        (_ht or [None] * len(params))[len(_out):] if _ht else None,
+                                        _ptr_arg_names)
             if vals is None:
                 return None
             _out.extend(vals)
@@ -2042,6 +2156,46 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                  % (_dn, _dn))
     # the gate reads a COPY WITH THE COMMENTS REMOVED: a unit's own header comment names itself
     # (`Name: cow_lift_10246930`), and the gate used to refuse a unit for its own name
+    # --- COW_RET(site) is the vendor macro that hand-writes the RETURN-ADDRESS WORD for the next
+    # guest call (layout/cow_call.h). A native call pushes a real return address, so the statement
+    # has no meaning here - and COW_RET is not declared in a native unit, so leaving it is a
+    # compile error. Removing it is a claim, so it is recorded.
+    _ret_n = len(re.findall(r'^\s*COW_RET\s*\([^;]*\)\s*;\s*$', out, flags=re.M))
+    if _ret_n:
+        out = re.sub(r'^\s*COW_RET\s*\([^;]*\)\s*;\s*$', '', out, flags=re.M)
+        hazards.append('%d COW_RET(site) statement(s) dropped: a native call pushes its own real '
+                       'return address, the guest had to be told the one it would return to'
+                       % _ret_n)
+    # --- a name WE typed as a pointer, assigned an integer. The guest held a value in a register
+    # that another unit dereferences; both claims are true of the same word, and the x64 build is
+    # the place where they stop fitting. Cross it at the boundary with the declared type.
+    for _nm, _ct in sorted(types.items()):
+        if not _ct.endswith('*'):
+            continue
+        _pat = re.compile(r'(?m)^(\s*)%s\s*=\s*(?!=)([^;]+);\s*$' % re.escape(_nm))
+
+        def _into_pointer(m, _nm=_nm, _ct=_ct):
+            rhs = m.group(2).strip()
+            if not rhs or rhs.startswith('(') and _ct.rstrip('*').strip() in rhs:
+                return m.group(0)
+            # ONLY a genuine pointer value may skip the crossing. The first version also asked
+            # _is_ptr_expr(), which said yes to `((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) |
+            # (uint32_t)cl` because the name ecx is a pointer - and left an integer assignment to a
+            # pointer variable, which is the error this pass exists to remove. A bit mask or a bit
+            # or makes the value an integer whatever the names inside it are.
+            if 'XI_PTR' in rhs or 'xi_ld' in rhs:
+                return m.group(0)
+            if re.search(r'[&|^]|\b<<\b|\b>>\b', rhs):
+                pass                                   # arithmetic on the bits: it is an integer
+            elif _is_ptr_expr(rhs) and '(uintptr_t)' not in rhs:
+                return m.group(0)
+            hazards.append('assigns the integer value %s to %s, which another unit proved is an '
+                           'address (%s): crossed at the single boundary'
+                           % (rhs[:28], _nm, _ct))
+            return '%s%s = (%s)(uintptr_t)(%s);' % (m.group(1), _nm, _ct, rhs)
+
+        out = _pat.sub(_into_pointer, out)
+
     # --- name WHAT was left behind before the gate condemns the unit. A bucket that says only
     # 'guest call helper' cannot be planned against; these clauses tell the next pass which import
     # or callee the unit waits on. The API name is free: the vendor lift puts it in a comment on
@@ -2140,14 +2294,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # each call was left behind, and without it this class is an unusable bucket
         _why = 'guest plumbing left after rewrite: %s' % ','.join(left)
         if _snip:
-            _why += ' ~ left: ' + ' || '.join(_snip[:3])
+            _why += ' ~ left: ' + ' | '.join(_snip[:3])
         if problems:
             _seen, _uniq = set(), []
             for _p in problems:
                 if _p not in _seen:
                     _seen.add(_p)
                     _uniq.append(_p)
-            _why += ' | waits: ' + '; '.join(_uniq[:4])
+            # ' | ' not '; ': the census splits a cell on ';' to get one clause per cause, and a
+            # wait that contained a semicolon was read as two causes (that is how 'cal' and ']'
+            # became census entries)
+            _why += ' | waits: ' + ' | '.join(_uniq[:6])
         # the waits section is the CAUSE; cutting it at 300 characters left the census reading
         # 'cal' and 'callee A' as if they were reasons (they were fragments of a truncated wait)
         return None, None, None, _why[:1200]
@@ -2476,6 +2633,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                               for s in sorted(_callee_scratch.values())) + native_body
         hazards_frame.append('declares %d scratch local(s) for register values a callee writes that '
                              'this unit never reads' % len(_callee_scratch))
+    # a rewrite that removes a statement can cut a vendor comment block in half (the tail-call
+    # emitter did exactly that to 1028a040). This is the LAST place it can be fixed: after it, the
+    # text is the file, and x64 cannot read past an unclosed comment.
+    _unbal = native_body.count('/*') - native_body.count('*/')
+    if _unbal > 0:
+        native_body = native_body.rstrip() + (
+            '\n    /* (closed by tools/nativeize.py: a rewrite removed the end of this vendor '
+            'comment) */\n')
+        hazards_frame.append('closed %d unterminated vendor block comment(s) left by a rewrite'
+                             % _unbal)
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
               '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'

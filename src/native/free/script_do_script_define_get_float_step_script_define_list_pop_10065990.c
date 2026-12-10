@@ -25,13 +25,13 @@ uint32_t cf;
     const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (script_dump_defines_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)(self) + 0x10cu), 0u);
+    (script_dump_defines_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x10cu)), 0u);
     t1 = machine_edx;
     *out_edx = t1;
-    (script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)(self) + 0x10cu, &pnx_callee_eax), 0u);
+    (script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x10cu), &pnx_callee_eax), 0u);
     t2 = machine_edx;
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) + 0x10cu, &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10cu), &pnx_callee_eax), 0u));
     t4 = machine_edx;
     if (t3 == 0u) goto L_100659f8;
     eax = t3;
@@ -70,7 +70,7 @@ L_100659e7: ;
     if (ecx == 0u) goto L_10065a01;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) + 0x10cu, &pnx_callee_eax), 0u));
+    t5 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10cu), &pnx_callee_eax), 0u));
     t6 = machine_edx;
     if (t5 != 0u)
     {

@@ -23,3 +23,5 @@ __pycache__/
 *.log
 
 *.pre_*.bak
+
+*.bak-pass8*

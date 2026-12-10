@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCliinitProc_copy_block_switch_routine_100f9ba0.h"
 
-uint32_t gcLoginCliinitProc_copy_block_switch_routine(uint32_t dest, uint32_t src, uint32_t *out_edx)
+uint32_t gcLoginCliinitProc_copy_block_switch_routine(uint32_t dest, uint32_t src, uint32_t eax, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t *out_edx)
 {
 uint32_t selector = (uint32_t)xi_ld8(XI_PTR(unsigned char *, src) + (4)) - 1u;
 

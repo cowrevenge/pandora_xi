@@ -25,7 +25,7 @@ const uint32_t esi = arg0;
     const unsigned char *arg1_addr = pnx_sp0 + (8);
     {
 
-        Mdl_GetEntryTable(arg1_addr, 0u);
+        Mdl_GetEntryTable((uint32_t)(uintptr_t)(arg1_addr), 0u);
 
         *out_ebx = saved_ebx;
         *out_esi = saved_esi;

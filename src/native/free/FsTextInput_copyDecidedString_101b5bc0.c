@@ -26,7 +26,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((FsTextInput_GetActiveBuffer((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), &pnx_callee_eax), 0u));
     t2 = machine_edx;
-    t3 = (uint32_t)(uintptr_t)((FsPhraseConstructor_getIndexedStringLen((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) + 0x7e30u, &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)((FsPhraseConstructor_getIndexedStringLen((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), &pnx_callee_eax), 0u));
     if (t3 == 0u) goto L_101b5c0a;
     eax = t3;
     esi = t1;

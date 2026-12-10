@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "auction_copy_block_small_100dfcf0.h"
 
-uint32_t auction_copy_block_small(uint32_t dest, uint32_t src, uint32_t limit, uint32_t entry_eax, uint32_t entry_ecx, uint32_t entry_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t auction_copy_block_small(uint32_t dest, uint32_t src, uint32_t limit, uint32_t entry_eax, uint32_t entry_ecx, uint32_t entry_edx, uint32_t edi, uint32_t esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t eax = entry_eax;
     uint32_t ecx = entry_ecx;
