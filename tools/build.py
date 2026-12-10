@@ -115,6 +115,42 @@ def compile_unit(path, arch, extra=None):
     return ('ok' if p.returncode == 0 else 'fail'), errs, warns
 
 
+SUPPORT = [os.path.join(ROOT, 'runtime', 'xi_image.c')]
+
+
+def support_objs(arch):
+    """Objects the standalone link needs that are NOT units (runtime/xi_image.c and friends).
+
+    A native unit may read XI_BASE / XI_RD, which are declared extern in xi_native.h because the judge
+    harness's own runtime defines them. Our DLL links only our objects, so it needs its own definitions;
+    they live outside src/native so the board never counts them as functions of FFXiMain. A file that
+    fails to compile contributes nothing, so the linker error comes back rather than the DLL going
+    quietly false-LINKED.
+    """
+    out = []
+    for src in SUPPORT:
+        if not os.path.exists(src):
+            continue
+        obj = os.path.join(BUILD, arch,
+                           'support_' + os.path.basename(src).replace('.c', '.obj'))
+        os.makedirs(os.path.dirname(obj), exist_ok=True)
+        need = (not os.path.exists(obj)
+                or os.path.getmtime(obj) < os.path.getmtime(src))
+        if need:
+            cmd = [CLANG] + BASE + ARCH[arch] + ['-c', src, '-o', obj]
+            try:
+                p = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+            except subprocess.TimeoutExpired:
+                continue
+            if p.returncode != 0 or not os.path.exists(obj):
+                print('[support] %s failed to compile: %s'
+                      % (os.path.basename(src),
+                         ((p.stdout or '') + (p.stderr or ''))[-300:]))
+                continue
+        out.append(obj)
+    return out
+
+
 def board(do_link=False):
     us = units()
     stats = collections.Counter()
@@ -143,6 +179,9 @@ def board(do_link=False):
     if do_link and native_list:
         objs = [os.path.join(BUILD, 'x64', n.replace('/', '_') + '.obj') for n in native_list]
         objs = [o for o in objs if os.path.exists(o)]
+        # the DLL's own image facts (runtime/xi_image.c): without them a unit that reads XI_RD links
+        # against a symbol nobody defines
+        objs += [o for o in support_objs('x64') if os.path.exists(o)]
         dll = os.path.join(BUILD, 'pandora_xi_x64.dll')
         # At 1,200 objects the command line exceeds the Windows limit (WinError 206, filename or
         # extension is too long) and the link never even starts. Pass them through a response file.

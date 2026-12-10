@@ -863,3 +863,115 @@ an import; the APIs are named by the vendor's own comment, headed by
 `EnterCriticalSection`/`LeaveCriticalSection`/`WaitForSingleObject`); caller word float/int conflict 239;
 SIMD 151; `esp used beyond a push or a slot` 147; the 29 uncovered bridge types; and `10015340` still
 sits in `notes/JUDGE_SUSPECTS.csv`, gold but untrusted.
+
+## Pass 13 (2026-12-11): the trap that was not the guest model, and the base that was not the base
+
+**Class taken:** `guest plumbing left after rewrite`, specifically its runtime-helper bucket - 211 units
+whose *only* root clause was `PLUMB[runtime helper (the guest model leaking in), bare Guest pointer g]`,
+and 433 refusals naming `rt_fatal`.
+
+**Read the vendor before calling something the guest model.** `vendor/runtime/runtime.c` is read-only,
+and it settles this one:
+
+```c
+void rt_fatal(Guest* g, uint32_t addr, const char* what)
+{
+    rt_log("\n[recomp] FATAL at %08x: %s\n", addr, what);
+    rt_log("  eax=%08x ...\n", g->eax, g->ecx, ...);      /* the ONLY use of g */
+    rt_log("  guest stack:"); for (...) rt_log(" %08x", rd32(g->esp + 4u*i));
+    if (g_fatal_hook) g_fatal_hook(addr, what);
+    fflush(NULL);
+    abort();
+}
+```
+
+`g` is a printf argument. The trap itself is `abort()`. The lifts emit 1,001 sites of
+`default: rt_fatal(g, COW_IMG(0x10314a45u), "switch");`, so what was blocking those units was a
+diagnostic, not guest state we had failed to model. This header already made the same call for the
+divide helpers ("a native unit keeps the arithmetic and loses the fault ... if any judge state exercises
+it the row fails and the unit is listed rather than shipped on a guess"), so `XI_TRAP(addr, what)` in
+`xi_native.h` keeps the address and the reason (visible in a debug build) and loses the crash, falling
+through to the `return` the lift already wrote - and `nativeize` records the loss per unit as a hazard.
+The judge decides, which is the entire reason a judge exists. **`rt_fatal` is the only helper released:**
+censusing the vendor tree named the others (`rt_cpuid` 26 sites, `rt_call_indirect` 19, `rt_arg` 10) and
+each still refuses *by name*, because those do read or drive guest state.
+
+**Then my own rule exposed a hole that predated it.** After the trap rule shipped, x64 had **87** errors,
+all one line: `switch (t1 - RD)` → `use of undeclared identifier 'RD'`. The trap rule did not create
+them; it removed the refusal that had been hiding them. `RD` appears 124 times in shipped bodies, no
+rule ever rewrote it, and - the worse half - **the classifier did not name it**, so units carrying a
+symbol the compiler could not resolve were being counted as native typed C.
+
+**The obvious replacement was wrong, and reading again caught it.** There are two bases:
+
+```
+guest.h:28   extern unsigned char* rt_guest_base;     /* the reserved 4 GB guest window = XI_BASE  */
+guest.h:148  extern uint32_t rt_reloc_delta;          /* #define RD rt_reloc_delta                */
+runtime.c:42 rt_reloc_delta = runtime_base - rt_image_base;
+```
+
+`RD` is the *image* relocation delta - it turns a runtime code address back into the static VA that the
+jump table's `case` labels use. Substituting `XI_BASE` would have compiled and been wrong: on the 32-bit
+target the guest window is 0 and the relocation delta is not, so the two are equal only by accident on
+one of the two builds we grade on. So the boundary header gained a **second, distinctly named** base
+(`XI_RD`, with the comment spelling out the difference and warning nobody to "simplify" one into the
+other), the rewriter maps `RD` onto it, and `tools/build.py`'s `GUEST_TELLS` gained `RD`/`WR` so this
+class of silent uncountability cannot recur.
+
+**The link was the last thing standing.** `XI_RD` is `extern`, which is right in the judge harness (the
+prover links the vendor runtime, which defines it) and wrong for our standalone DLL, which links only our
+own objects: `lld-link: error: undefined symbol: rt_reloc_delta`. The fix is `runtime/xi_image.c`, which
+sits **outside** `src/native/` deliberately - everything under `src/native` is counted as a function of
+FFXiMain, and this file implements no game code, it holds two numbers the loader sets. It defines both
+bases as 0, which is the honest starting value rather than a placeholder: the vendor computes
+`runtime_base - rt_image_base`, so an image that loaded where it asked has delta 0, and the DAT/image
+loader (board: loaders NOT STARTED) is what will put real values here. If a unit were graded against a
+rebased image before then, the judge would see it and the row would fail - which is the difference
+between a defined value and a lie.
+
+**Controls, and the trap that keeps teaching.** `control_rt_fatal_trap.py` and `control_xi_rd.py` were
+both run **before** installing (positives failing, negatives holding) and after (all pass). Two of my own
+arms were wrong first, and both wrong in ways that would have made them silently pass:
+
+  * `control_xi_rd.py` picked positives by scanning vendor text for `RD`, which selects units refused for
+    unrelated reasons, and it called `transpile()` by hand with an empty class name - losing the typed
+    class the CLI passes, so units "refused" for reasons the shipped tree never sees. It now takes its
+    positives from the units that actually **failed x64** and regenerates them through the real CLI,
+    then asks the **compiler**;
+  * `control_bridge_type_deficit.py` and `control_rt_fatal_trap.py` came back with **empty positive
+    arms** once their classes were released - a control that selects nothing asserts nothing. They now
+    fall back to a pinned known-answer sample (the units each rule came for) so the arm keeps teeth as
+    the tree moves. This is the same failure I hit with `control_call_regs.py` in pass 11, and it is
+    worth writing down as a house rule: **a control arm that finds no case is a failure, not a pass.**
+
+Nine controls pass against the shipped text at the end of this pass: `control_arith_scan`,
+`control_comma_decls`, `control_bridge_type_deficit`, `control_bridge_semicolon`,
+`control_rt_fatal_trap`, `control_xi_rd`, `control_self_param`, `control_bridge_slots`,
+`control_call_regs`.
+
+**Numbers (measured, `tools/status.py`, full build of every unit on disk).**
+
+| | pass 12 end | pass 13 end |
+| :-- | --: | --: |
+| native typed C | 6,335 | **6,427 (+92)** |
+| units on disk | 6,994 | 7,114 |
+| judged gold (of native) | 4,506 | **4,538 (+32)** |
+| store gold / trusted | 4,527 / - | 4,562 / 4,557 |
+| x64 errors | 0 | **0** (87 appeared mid-pass from this class and were fixed) |
+| x86 errors | 0 | 0 |
+| x64 DLL | LINKED (7,010) | **LINKED (7,131 objects, 0 linker errors)** |
+| runtime-helper blocker | 1,671 | 1,580 |
+
+The drain is resumable and still has 117 rows in its queue (`todo 117`); `build/stamp_judged.py` ran
+after the last writer, and `notes/judged.json` is 6,084 rows at this commit.
+
+**Left open, named for pass 14.** the released-but-failing units (one more attempt each, then they rest
+as vendor lifts in `notes/NOT_SHIPPED.csv`, 2,471 rows); `guest plumbing left after rewrite` 1,580 - the
+biggest sub-bucket is still the **virtual call** (a target read out of guest memory,
+`cow_thiscall(g, xi_ld32(XI_PTR(unsigned char *, t1) + (0x24)), ...)`, refused as `call target ... not
+resolvable`), which needs a decided answer for calling a guest address from native code, not a permissive
+guess; `bridge target not native yet` 3,585 (a release ORDER; hot bottom `0x10311bf0` → `0x10312eed`);
+caller word float/int conflict 239; SIMD 151; `esp used beyond a push or a slot` 147; the import class
+(69 units whose only cause is a named import, headed by `EnterCriticalSection` /
+`LeaveCriticalSection` / `WaitForSingleObject`); the 29 uncovered bridge types; `runtime/xi_image.c`'s
+zeros until the DAT loader runs; and `10015340` still listed in `notes/JUDGE_SUSPECTS.csv`.

@@ -1,12 +1,12 @@
 {
-  "class": "guest call bridge target not native yet (and the two generator defects behind it)",
-  "class_reason": "the census on the bridge parameter-type clause was one-sided, 684 of 684 said declared > supplied, which is not how two sides disagree",
-  "native_delta": 175,
-  "gold_delta": 0,
-  "judged_delta": 112,
-  "x64_before": 3,
+  "class": "guest plumbing left after rewrite, the runtime-helper bucket (rt_fatal) plus the RD hole it exposed",
+  "class_reason": "root_causes gave 211 units whose ONLY root was the runtime helper clause, and reading vendor/runtime/runtime.c showed rt_fatal uses g solely to print the guest registers before abort",
+  "native_delta": 92,
+  "gold_delta": 32,
+  "judged_delta": 76,
+  "x64_before": 87,
   "x64_after": 0,
-  "choices": "admit a deficit only up to what n_outs plus the object account for (634 of 684) and refuse the rest naming the count",
-  "recorded_at": "2026-12-11 04:36 JST",
-  "recorded_at_commit": "ee00638"
+  "choices": "keep the address and the reason and lose the crash the way xi_native.h already does for the divide helpers",
+  "recorded_at": "2026-12-11 05:39 JST",
+  "recorded_at_commit": "804b85f"
 }
