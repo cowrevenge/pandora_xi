@@ -1,12 +1,12 @@
 {
-  "class": "the generated bridge arity (a bridge's forwarded register slots are the callee's leading parameters) + the stale judge tree that filed 191 rows as C2197",
-  "class_reason": "the refusal census after pass 9 had ONE clause standing alone on 703 units (bridge declares N stack args, the bridge hands M) and nothing else",
-  "native_delta": 194,
-  "gold_delta": 5,
-  "judged_delta": 15,
+  "class": "untypeable address expression (and the two generator defects it exposed)",
+  "class_reason": "the rule refused every comma and every call-looking name though by pass 10 these expressions were filled with our own pure vocabulary XI_PTR/XI_GLOBAL/xi_ld",
+  "native_delta": 332,
+  "gold_delta": 211,
+  "judged_delta": 211,
   "x64_before": 0,
   "x64_after": 0,
-  "choices": "bridge register slots supply leading parameters and every such claim is logged in types/HAZARDS.csv for the judge to disprove|six assignment patterns now require an equals that is not part of a comparison (g->edi == 0u had become *out_edi = = 0u)|the judge tree copies a callee's .c and .h on every run, never only when missing (a stale prototype is a wrong input, not a cache hit)|the use-before-declare guard refuses rather than shipping a file that cannot compile",
-  "recorded_at": "2026-12-11 00:47 JST",
-  "recorded_at_commit": "8a8fd28"
+  "choices": "scanner over a closed list of pure calls instead of two comma-blind blacklists",
+  "recorded_at": "2026-12-11 03:36 JST",
+  "recorded_at_commit": "db7c834"
 }

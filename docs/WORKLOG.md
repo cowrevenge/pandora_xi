@@ -586,3 +586,185 @@ expression` 2,356; caller-word float/int conflict 368; SIMD 272; `esp used beyon
 258. Still open from earlier passes and unchanged in shape: the IAT import class (the vendor already
 names the API in a comment, so the queue is readable), the 535 shipped files that still carry a guest
 shape, and `build/block_radius.py`'s substring bucketing.
+
+## Pass 11 (2026-12-11): the address rule was refusing our own vocabulary
+
+**Class taken (board blocker 2,356):** `untypeable address expression`.
+
+**What it actually was.** `_is_address_arith` is the last resort that lets an expression into the
+address position of a load or a store: the guest held this value in a register and used it as an
+address, so the native form is the same sum crossed once at the boundary in `xi_native.h`. It refused
+anything containing a comma, and every call-looking name except `COW_IMG` and the integer casts - and
+then re-checked the text with a `re.fullmatch` whitelist over `[A-Za-z_0-9 \t\r\n+*/%&|^<>()-]`, which
+has **no comma in it either**. So the rule had two independent comma-blind blacklists in series, and
+even if the head had let a macro through, the tail would have refused it.
+
+Meanwhile the rewriter itself, by pass 10, had filled exactly these expressions with our own boundary
+vocabulary. The census (`build/addrexpr_probe.py`) said 3,120 clauses over 1,574 units, and the shapes
+were dominated by names we wrote:
+
+```
+COW_IMG(0x100023b0u) + xi_ld8(XI_PTR(unsigned char *, ...))          273
+xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) * 0x18u               89+66
+(arg1 & 0x1fu) * 0x24u + xi_ld32(XI_PTR(unsigned char *, self+4u))     24
+esi * 4u + (XI_GLOBAL(uint32_t, 0x104dfd94u))                          57+36
+```
+
+and the hot chains bottom out here: `0x10311bf0`, waited on by 956 units, dies one level down on
+`(XI_GLOBAL(uint32_t, A)) * 4u + xi_ld32(...)`. We had been refusing our own words.
+
+**The choice, and why it is still a refusal machine.** The rule became a scanner (`_arith_scan`)
+instead of two blacklists: an identifier used as a call is admitted only from a **closed list of pure
+forms** - `COW_IMG`, `XI_GLOBAL`, `XI_PTR`, `XI_PTRP`, `XI_CAST`, the `xi_ld*` loaders, and the integer
+casts the lifts put on register values. None of those calls the guest; each denotes a guest word or a
+guest address. A comma is legal only inside the balanced parentheses of one of them. A `->` is allowed
+as a typed member read, because `self->field_0xc` is a value in a typed class we already proved. A
+subscript, a ternary, or any other call name is still refused - that is a claim about somebody else's
+data or a real guest call, which is precisely what this rule exists to avoid guessing. The tail kept
+its meaning: with macros, casts and literals peeled away a real name must still remain, so an
+expression that is nothing but constants still goes back to the folder. Everything it accepts is still
+logged to `types/HAZARDS.csv`, and the judge still has to agree before it counts.
+
+`vendor/` untouched; the change is confined to `tools/nativeize.py` and went in through
+`build/patch_arith_scan.py` (asserted-unique anchors verified before anything is written, `.bak` +
+`--revert`, `py_compile` gate).
+
+**The control that made me trust it.** `_is_address_arith` is a nested function inside `transpile()`,
+so it cannot be imported; `build/control_arith_scan.py` cuts the shipped text out of
+`tools/nativeize.py`, dedents it and execs it - the control tests the characters that will run, not a
+copy that drifted. Run **before** installing it reported 6 of 7 positives `MISS` (the control bites),
+and **after** all 16 cases pass: the four real shapes from the census plus `self->field_0xc` type,
+while `SomeGuestFn(a, b) + 4u`, `arr[3]`, `x ? y : z`, `foo(1,2) + 3u`, `0x10480af0u` alone, an
+unbalanced paren and a stray `$` all still refuse.
+
+One patch-script mistake worth recording: my first hunk replaced the `def` line of the rule and forgot
+to re-emit it, so the rule's body silently merged into the scanner above it - `py_compile` was happy
+(bare expression statements are legal) and only the control caught it by raising `KeyError` for the
+missing name. A patch that edits a nested function must anchor **above** the `def`, not on it.
+
+**A control that had quietly stopped testing anything.** After installing, `build/control_call_regs.py`
+reported two failures, entries `10001d20` and `100097f0` no longer shipping. I did not assume pass 11
+caused it: I reverted pass 11 and re-ran the control, and they failed identically. Both wait on
+unanswered IAT imports (`kernel32.dll!GlobalAlloc`, `user32.dll!LoadCursorA`, ...) - the import class
+that has been open since pass 8. The real finding is that the control's **positive list had gone
+vacuous**: `build/fastcall_releasable.json` was generated in pass 8, and the class it sampled is now
+fully released (`price_fastcall.py` regenerates it with 0 entries), so the arm that used to prove the
+register-call rewrite still worked had been asserting nothing while the negatives kept biting. I
+regenerated the list; it is empty, which is the honest result - and means that class needs a new
+positive sample before it can be trusted again.
+
+**Numbers (all measured, `tools/status.py`, full build of every unit on disk).**
+
+| | pass 10 end | now |
+| :-- | --: | --: |
+| native typed C | 5,828 | 6,146 (+318) |
+| units on disk | 6,363 | 6,783 (+420) |
+| judged gold (of native) | 4,295 | 4,472 (+177) |
+| store gold / verified | 4,344 / 4,310 | 4,516 / 4,491 |
+| untypeable address expression (blocker) | 2,356 | **130** |
+| x64 errors | 0 | 0 |
+| x86 errors | 0 | 0 |
+| x64 DLL | LINKED (6,379 objects) | LINKED (6,799 objects, 0 linker errors) |
+
+Two regeneration cycles over all 21,505 vendor units (cycle 32, so a chain of callees can resolve),
+`build/prune_stale_native3.py` found 0 stale files, and the 420 units whose generated code differs
+from `24deb29` had no prior verdict - so no gold was dropped to make room for this class. The judge
+queue was drained to `todo 0` and `build/control_pass.py` finished the poison control on every row
+(`0 of N still gold after sabotage` is the pass condition: a real gold must fail when sabotaged).
+
+**Left open, named for the next pass.** `guest call: bridge target not native yet` 3,802 is the top
+blocker and it is a **release order**, not a new rule - the census is a dependency list, and the hot
+bottom is `0x10311bf0` waiting on `0x10312eed`; `guest plumbing left after rewrite` 1,637 (named
+causes and surviving fragments, so plannable); caller word float/int conflict 239; SIMD 151; `esp used
+beyond a push or a slot` 147; the 130 address expressions that still refuse (foreign calls inside an
+address - the correct refusal); the IAT import class, now the reason two named units sit unshipped;
+and the 637 shipped files that still carry a guest shape.
+
+### Pass 11 continued (same day): the class did not end where the first rule said it would
+
+The scanner landed and the blocker went 2,356 -> 130, which is the point at which a pass usually gets
+declared finished. It was not finished: 131 units still carried `address expression we cannot type`,
+and every one of them was a shape the new rule should already have accepted. Reading the refusals is
+what found the rest, and the first obstacle to reading them was **our own refusal message**, which
+clipped the expression at 48 characters - the same lesson that made pass 8 raise the `_why` cap. So
+`build/patch_expr_cap.py` prints 220 now (`a refusal we cannot read is a refusal we cannot price`).
+With the text visible, two more defects fell out, both ours, both from pass 11:
+
+**1. A one-letter local is a name (`build/patch_single_letter_name.py`).** The rule's last test peels
+the casts and literals and refuses if no name is left. It asked for `[A-Za-z_]\w+`, which needs **two**
+characters - so `COW_IMG(0x1034f8ecu) + i`, where `i` is a loop counter the lift declared, was thrown
+out as "all constants". The control had to grow these cases *before* the fix, and it reported 3 MISS.
+
+**2. Our own macro calls are names (`build/patch_keep_macro_names.py`).** The same test was peeling
+`COW_IMG` / `XI_GLOBAL` / `xi_ld*` away as "our vocabulary" and then asking whether a name remained. An
+address built from named image globals and a guest word - `COW_IMG(0x10350858u) +
+(uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x1047d2c0u)) * 4u` (25 units), `(XI_GLOBAL(uint32_t, ...)) +
+xi_ld32(XI_PTR(unsigned char *, ...) + (4))` (51 units) - has no variable in it, and the rule before
+the scanner had handled that by substituting a placeholder for `COW_IMG`. I deleted that placeholder
+when I replaced the blacklists. This is the shape of my own bug: I widened the head of the rule and
+narrowed its tail in the same edit.
+
+**3. A comma list declares every name in it (`build/patch_comma_decls.py`).** With the address class
+closed, x64 showed one failing unit - and it was a defect the pass had just created:
+
+```
+src/native/free/KzElemRef_MultiInvGlobalMatrix_1002cb80.c:5: error: redefinition of 'esi'
+...:15: error: redefinition of 'w' / 'kind' / 'u' / 'cx'
+```
+
+The vendor says `uint32_t i, w, kind, u, cx, esi;`. Three guards ask "does the body declare this name
+itself?", and all three matched a type and **one** identifier, so they saw only `i` and let us declare
+the other five again above the vendor's own line. One shared helper (`body_declared_names`, with
+`_declarator_names` splitting on commas at paren/bracket depth 0, so an initializer call's commas are
+not declarator boundaries) now answers the question, and the hoist gate gained `_decl_statement` so a
+comma-list declaration is where it finds the declaration.
+
+**The mistake inside the fix, which is the part worth keeping.** The first version *replaced* the
+invented-locals regex with a typed one, and the x64 error count went **1 -> 16**, all of them
+`redefinition of 'bVarN' with a different type: '_Bool' vs 'uint32_t'`. The lifts spell a boolean
+`_Bool`; my type list said `bool`. A replacement must be a **superset of what it replaced**, never a
+reinterpretation - so each of the three sites now runs its ORIGINAL test `or` the comma-list lookup,
+and the helper keeps each site's own scope rule instead of unifying them (`max_indent=4` on the register
+guard, because a declaration nested inside a `case` is not function scope - the bug that shipped
+'use of undeclared identifier eax' before). The control (`build/control_comma_decls.py`) tests `_Bool`,
+a bool comma list, the array declarator, a comma inside a call, and both indent rules.
+
+**A gold that survives sabotage is not a gold.** The drain finished (queue `todo 0`, gold 4,526) but
+25 rows never became trusted. `control_pass.py` asks the poison question of a whole batch and never
+bisects, and `judge_loop.py`'s verify path can never record a per-row result (it skips the run, so it
+has no verdicts in hand and marks the batch untrusted) - so the batch just repeated. `
+build/which_untrusted.py` runs the control **per row** and records it: 24 of 25 flipped to fail under
+sabotage and are now trusted; one, `10015340` (`Matrix_set_g_screenFadeLevel_indirect`), stayed gold.
+Its body is a single store to an image global plus a return, with no call line for the poison to sit
+behind, so the judge is comparing something our code does not decide. Per the standing rule that a
+judged count must be a number we may publish, it is **not** counted: it is listed in
+`notes/JUDGE_SUSPECTS.csv` with its evidence and stays gold-but-unverified. The unit also carries an
+unreachable second `return` and the lift's own reasoning in a comment, so it needs a real rewrite, not
+a re-ask.
+
+**Numbers, pass 10 end -> pass 11 end** (all measured, `tools/status.py`, full build of every unit):
+
+| | pass 10 end | pass 11 end |
+| :-- | --: | --: |
+| native typed C | 5,828 | **6,160 (+332)** |
+| units on disk | 6,363 | 6,799 |
+| judged gold (of native) | 4,295 | **4,506 (+211)** |
+| store gold / verified | 4,344 / 4,310 | 4,526 / 4,501 |
+| untypeable address expression (blocker) | 2,356 | **130 -> residual 12 clauses / 9 units, all correct refusals** |
+| x64 errors | 0 | **0** |
+| x86 errors | 0 | **0** |
+| x64 DLL | LINKED (6,379 objects) | LINKED (6,815 objects, 0 linker errors) |
+
+Five controls run against the shipped text at the end of the pass: `control_arith_scan`,
+`control_comma_decls`, `control_self_param`, `control_bridge_slots`, `control_call_regs` - all pass.
+Four full regeneration cycles were run (33, 35/36, 39/40, 41/42) because each rule change invalidates
+the tree; `build/native_pass.py` now returns from `--start-cycle` instead of also working, because a
+120s subprocess timeout overran the shell cap twice and killed a chunk mid-write.
+
+**Left open, named for pass 12.** `guest call: bridge target not native yet` 3,802 (the release ORDER;
+hot bottom `0x10311bf0` -> `0x10312eed`); `guest plumbing left after rewrite` 1,637; caller word
+float/int conflict 239; SIMD 151; `esp used beyond a push or a slot` 147; the 9 remaining address
+expressions, which are `cow_qhi`/`cow_f2bits`/`cow_bits2f` calls and clamp ternaries and belong to the
+SIMD/x87 classes; the IAT import class (two named units, `10001d20` and `100097f0`, wait on it, and the
+pass-8 register-call control now has an **empty positive list** - it needs a fresh sample before it
+tests anything again); and `10015340`, the suspect gold above.

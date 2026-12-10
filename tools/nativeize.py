@@ -774,6 +774,61 @@ def member(layout, cls_key, off):
     return (cname, f), ''
 
 
+_DECL_TYPE_ALT = (r'_Bool|bool|u?int(?:8|16|32|64)_t|long|unsigned(?:\s+long)?'
+                  r'|unsigned(?:\s+int)?|size_t|short|int|char|float|double')
+_DECL_TYPE_MULTI = r'(?:const\s+)?(?:(?:' + _DECL_TYPE_ALT + r')\s+)+'
+
+
+def _declarator_names(decl):
+    """The names a declarator list declares: `i, w kind[4], u = 0` -> i, w, kind, u."""
+    out = []
+    depth = 0
+    part = ''
+    for ch in decl:
+        if ch in '([':
+            depth += 1
+        elif ch in ')]':
+            depth -= 1
+        if ch == ',' and depth == 0:
+            out.append(part)
+            part = ''
+        else:
+            part += ch
+    out.append(part)
+    names = []
+    for p in out:
+        m = re.match(r'\s*(?:\*\s*|&\s*)*([A-Za-z_]\w*)', p)
+        if m:
+            names.append(m.group(1))
+    return names
+
+
+def body_declared_names(text, max_indent=None):
+    """Names a body declares for itself, INCLUDING the rest of a comma list.
+
+    The three guards that ask this question all matched a type and a single identifier, which sees only
+    the first declarator of `uint32_t i, w, kind, u, cx, esi;`. The unit then got a second copy of five
+    of those names from us and the build died with 'redefinition of esi'. `max_indent` is what lets a
+    caller keep its own scope rule (the register guard does not trust a declaration nested in a case).
+    """
+    span = '8' if max_indent is None else str(max_indent)
+    out = set()
+    for m in re.finditer(r'(?m)^[ \t]{0,' + span + r'}(?:const\s+)?(?:(?:' + _DECL_TYPE_ALT
+                         + r')\s+)+([^;{}]*);', text):
+        for n in _declarator_names(m.group(1)):
+            out.add(n)
+    return out
+
+
+def _decl_statement(text, name):
+    """Where a body declares `name` (any declarator of a list), or None. Hoist/gate use this."""
+    for m in re.finditer(r'(?m)^[ \t]{0,8}(?:const\s+)?(?:(?:' + _DECL_TYPE_ALT + r')\s+)+([^;{}]*);',
+                         text):
+        if name in _declarator_names(m.group(1)):
+            return m
+    return None
+
+
 def transpile(entry, txt, layout, names, cls, registry=None):
     """-> (native_src, header_src, shim_src, why) ; why non-empty means refused."""
     body, adapter = split_body(txt)
@@ -1567,9 +1622,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # and the body's own declaration may use ANY integer spelling the lifts emit. This list was
         # written when they only ever said uint32_t, so `int32_t eax = ...` was invisible to it and
         # we declared a second `eax` over the top ('redefinition of eax with a different type')
+        # its own adjacency test, OR the name is a later declarator of a comma list (the
+        # old test saw only the first one, which is how a second `esi` got declared over the
+        # vendor's `uint32_t i, w, kind, u, cx, esi;`)
         if re.search(r'(?m)^[ \t]{0,4}(?:const\s+)?(?:u?int(?:8|16|32|64)_t|long|unsigned'
-                     r'(?:\s+long)?|unsigned(?:\s+int)?|size_t|short|int|char|float|double|bool)'
-                     r'\s+%s\s*[;=,)]' % _r, rest):
+                     r'(?:\s+long)?|unsigned(?:\s+int)?|size_t|short|int|char|float|double|bool'
+                     r'|_Bool)'
+                     r'\s+%s\s*[;=,)]' % _r, rest) or _r in body_declared_names(rest, max_indent=4):
             # ... but WHERE does it declare it? A body that reads a register before the line that
             # declares it is 'use of undeclared identifier' at x64, and the hoist that would fix it
             # is not a line we can prepend here (it took x64 errors from 1 to 16 when tried). So
@@ -1577,9 +1636,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # the next pass sees the cause in the map instead of a compiler log.
             _no = re.sub(r'/\*.*?\*/', ' ', rest, flags=re.S)
             _no = re.sub(r'//[^\n]*', ' ', _no)
-            _dm = re.search(r'(?m)^[ \t]*(?:const\s+)?(?:u?int(?:8|16|32|64)_t|long|unsigned'
-                            r'(?:\s+long)?|unsigned(?:\s+int)?|size_t|short|int|char|float|double'
-                            r'|bool)\s+%s\s*=' % _r, _no)
+            _dm = re.search(r'(?m)^[ \t]*(?:const\s+)?(?:_Bool|u?int(?:8|16|32|64)_t'
+                            r'|long|unsigned(?:\s+long)?|unsigned(?:\s+int)?|size_t|short|int|char'
+                            r'|float|double|bool)\s+%s\s*=' % _r,
+                            _no) or _decl_statement(_no, _r)
             _um = re.search(r'(?<![\w.])%s\b' % _r, _no)
             if _dm and _um and _um.start() < _dm.start():
                 return None, None, None, ('the body uses the register %s before the line that '
@@ -2376,9 +2436,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         _u = re.search(r'(?<![\w.])%s\b' % _rg, _body_nc)
         if not _u:
             continue
-        _d = re.search(r'(?:const\s+)?(?:u?int(?:8|16|32|64)_t|long|unsigned(?:\s+long)?'
-                       r'|unsigned(?:\s+int)?|size_t|short|int|char|float|double|bool)\s+%s\s*[=;]'
-                       % _rg, _body_nc)
+        _d = re.search(r'(?:const\s+)?(?:_Bool|u?int(?:8|16|32|64)_t|long|unsigned'
+                       r'(?:\s+long)?|unsigned(?:\s+int)?|size_t|short|int|char|float|double|bool)'
+                       r'\s+%s\s*[=;]' % _rg,
+                       _body_nc) or _decl_statement(_body_nc, _rg)
+        # the same adjacency flaw in a THIRD place, and this gate stands in for the compiler: a body
+        # that declares `uint32_t i, w, kind, u, cx, esi;` was condemned for reading esi because the
+        # type spelling is not touching the name
         if _d and _d.start() < _u.start():
             continue
         return None, None, None, ('the body reads the register %s with nothing declaring it before '
@@ -2794,6 +2858,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                           r'[A-Za-z_][\w ]*\s+\**([A-Za-z_]\w*)\s*(?:=|;|,)',
                           native_body):
         _decl.add(_m.group(1))
+    # the regex above stops at the FIRST comma, so the tail of a comma list was invisible and we
+    # declared those names again; this adds the rest of the list and keeps the original rule intact
+    for _n in body_declared_names(native_body):
+        _decl.add(_n)
     _need = []
     for _m in re.finditer(r'(?m)^\s*([A-Za-z_]\w*)\s*=[^=]|^\s*return\s+([A-Za-z_]\w*)\s*;',
                           native_body):
