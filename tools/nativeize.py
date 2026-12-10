@@ -2370,6 +2370,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if problems:
         uniq = sorted(set(problems))
         return None, None, None, '; '.join(uniq)[:150]
+    # `RD` is the lift's spelling of the IMAGE relocation delta (rt_reloc_delta), not the guest base.
+    # It survived every previous pass because nothing rewrote it and the classifier did not name it, so
+    # units carrying it were counted native while x64 could not read them (`switch (t1 - RD)`, 87 of
+    # them once the trap rule released those units). Map it onto the distinctly named boundary macro.
+    _rd = len(re.findall(r'(?<![\w.])RD(?![\w])', out))
+    if _rd:
+        out = re.sub(r'(?<![\w.])RD(?![\w])', 'XI_RD', out)
+        hazards.append('uses the image relocation delta in %d place(s): the lift said RD '
+                       '(rt_reloc_delta), which is NOT the guest base XI_BASE - see xi_native.h' % _rd)
+
     # any call to a `cow_*` runtime helper is the guest model leaking in, EXCEPT the bit/math
     # helpers our own header transcribes from the vendor's layout/cow_rise.h (cow_f2bits and
     # friends), which are plain arithmetic. `cow_append_string` shipped once because the list

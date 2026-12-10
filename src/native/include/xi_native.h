@@ -42,6 +42,17 @@ extern unsigned char *rt_guest_base;
 /* A guest address becoming a usable pointer. USE THIS AT THE BOUNDARY ONLY, and let the rewriter
    log it to types/HAZARDS.csv: it turns a 32-bit value into a pointer, which is the pointer-width
    hazard the x64 gate exists to keep out of everything else. */
+/* TWO BASES, AND THEY ARE NOT THE SAME NUMBER. XI_BASE above is rt_guest_base: the reserved 4 GB
+ * window that holds GUEST memory. XI_RD is rt_reloc_delta (vendor/runtime/guest.h:148,
+ * runtime.c:42 `rt_reloc_delta = runtime_base - rt_image_base`): the difference between where the PE
+ * asked to load and where it actually did, which the lifts add to a STATIC image VA to make it a
+ * runtime address - and subtract to go the other way. The jump-table form `switch (t1 - RD)` is that
+ * subtraction: t1 is a runtime code address and the `case` labels are static VAs. Do not "simplify"
+ * one into the other: on the 32-bit target the guest window collapses to 0 and the relocation delta
+ * does not, so they are only equal by accident on one of the two builds we grade on. */
+extern uint32_t rt_reloc_delta;
+#define XI_RD ((uint32_t)rt_reloc_delta)
+
 #define XI_PTR(type, guest_addr) ((type)(XI_BASE + (uintptr_t)(uint32_t)(guest_addr)))
 
 /* The same boundary for a value that is ALREADY a host pointer: no 32-bit truncation and no second
