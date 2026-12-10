@@ -2304,10 +2304,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return '(%s, 0u)' % _call
         return _call
 
-    def bridge_stmt(repl, is_tail):
+    def bridge_stmt(repl, is_tail, standalone=True):
         # A tail bridge is the unit's last word: the callee's own ret returned for this entry.
+        # `standalone` is whether the call was the whole statement: a bridge in the right-hand side of
+        # a store or inside an `if` condition must NOT bring a ';' with it, and x64 said so three times
+        # (`(f(&pnx_callee_eax), 0u);)` is not C) once the deficit rule started releasing those units.
         if not is_tail:
-            return repl + ';'
+            return (repl + ';') if standalone else repl
         if ret_kind == 'void':
             return '%s;\n    return;' % repl
         return 'return %s;' % repl
@@ -2323,10 +2326,22 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 continue
             tail = out[e:].lstrip()[:1]
             semi = (tail == ';')
-            # bridge_stmt supplies its own ';', and the span ends just past the ')' - so out[e] IS
-            # the original semicolon. Taking out[e + 1:] was deleting it and merging two statements.
-            new_text = bridge_stmt(repl, is_tail)
-            out = out[:s] + new_text + (out[e + 1:] if semi else out[e:])
+            # Is this bridge the whole statement, or an expression inside one? The line so far decides:
+            # only if nothing but indentation precedes it (and the call is followed by ';') is the call
+            # a statement of its own, and only then may we write - or delete - a semicolon.
+            _head = out[:s]
+            _line_start = _head.rfind('\n') + 1
+            standalone = bool(semi) and _head[_line_start:].strip() == ''
+            if is_tail and not standalone:
+                problems.append('a tail bridge to 0x%x sits inside an expression, not on a line of '
+                                'its own (its return would land mid-expression)' % tgt)
+                continue
+            # bridge_stmt supplies its own ';' when it writes a statement, and the span ends just past
+            # the ')' - so out[e] IS the original semicolon. Deleting it is only correct when we are
+            # the ones that wrote a statement; otherwise the guest's ';' must stay where it was.
+            new_text = bridge_stmt(repl, is_tail, standalone)
+            _ate = semi and (standalone or is_tail)
+            out = out[:s] + new_text + (out[e + 1:] if _ate else out[e:])
             changed = True
         if not changed:
             break
