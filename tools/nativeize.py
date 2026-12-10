@@ -1087,31 +1087,97 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         alt = '|'.join(re.escape(n) for n in sorted(names, key=len, reverse=True))
         return bool(re.search(r'\b(%s)\b' % alt, _mask_loaders_of(e)))
 
-    def _is_address_arith(e):
-        """Can this expression be typed as an address? identifiers, literals and arithmetic only.
+    ARITH_PURE_CALLS = frozenset((
+        'COW_IMG', 'XI_GLOBAL', 'XI_PTR', 'XI_PTRP', 'XI_CAST',
+        'xi_ld8', 'xi_ld16', 'xi_ld32', 'xi_ld64', 'xi_ldf32', 'xi_ldf64',
+        'uint8_t', 'uint16_t', 'uint32_t', 'uint64_t', 'int8_t', 'int16_t', 'int32_t', 'int64_t',
+        'unsigned', 'signed', 'size_t', 'uintptr_t', 'intptr_t', 'long', 'char', 'short',
+        'float', 'double'))
 
-        A call or a subscript in an address is a different claim (it needs the callee or the array
-        to be typed first), so it stays refused. COW_IMG is allowed because that is how the lift
-        names an image global, and the value it denotes is the guest address.
+    def _arith_scan(e):
+        # Is every call in this expression one of OUR pure forms, with pure arguments?
+        #
+        # Walks the text with a paren stack: a comma is only legal inside the parentheses of an
+        # allowed call, and an identifier followed by `(` must be an allowed name. A `->` is allowed
+        # only as a typed member read (`self->field_0xc` is a value the guest already had in hand),
+        # which is what the typed classes give us. Anything unexpected says no, and the caller
+        # refuses with the expression named.
+        i, n = 0, len(e)
+        stack = 0
+        while i < n:
+            ch = e[i]
+            if ch.isalnum() or ch == '_':
+                j = i
+                while j < n and (e[j].isalnum() or e[j] == '_'):
+                    j += 1
+                name = e[i:j]
+                k = j
+                while k < n and e[k] in ' \t':
+                    k += 1
+                if k < n and e[k] == '(':
+                    if name not in ARITH_PURE_CALLS:
+                        return False
+                    stack += 1
+                    i = k + 1
+                    continue
+                i = j
+                continue
+            if ch == '(':
+                stack += 1
+                i += 1
+                continue
+            if ch == ')':
+                if not stack:
+                    return False
+                stack -= 1
+                i += 1
+                continue
+            if ch == ',':
+                if not stack:
+                    return False              # a comma at the top level is not one of ours
+                i += 1
+                continue
+            if ch == '-' and e[i + 1:i + 2] == '>':
+                j = i + 2
+                k = j
+                while k < n and (e[k].isalnum() or e[k] == '_'):
+                    k += 1
+                if k == j:
+                    return False              # `->` with no member name is not a field read
+                i = k
+                continue
+            if ch in '+-*/%&|^~<>=! \t\r\n.':
+                i += 1
+                continue
+            return False                      # an unexpected character: do not guess
+        return stack == 0
+
+    def _is_address_arith(e):
+
+        """Can this expression be typed as an address? values we already have, summed once.
+
+        The guest had this number in a register and used it as an address, so the native form is the
+        same arithmetic crossed into host space exactly once, at the boundary in xi_native.h. That
+        makes it safe to admit our OWN vocabulary here - COW_IMG, XI_GLOBAL and the xi_ld* loaders all
+        denote a guest word or address and none of them calls the guest. Somebody else's call name, a
+        subscript or a ternary is a different claim (it needs the callee or the array typed first), so
+        those stay refused by _arith_scan.
         """
         if not e or not e.strip():
             return False
-        if '->' in e or '[' in e or '?' in e or ',' in e:
-            return False
-        # every name must be a variable, a cast to a known integer type, or COW_IMG - never a call
-        for m in re.finditer(r'([A-Za-z_]\w*)\s*\(', e):
-            nm = m.group(1)
-            if nm != 'COW_IMG' and nm not in ('uint8_t', 'uint16_t', 'uint32_t', 'uint64_t',
-                                              'int8_t', 'int16_t', 'int32_t', 'int64_t',
-                                              'unsigned', 'size_t', 'uintptr_t', 'intptr_t'):
-                return False
-        rest = re.sub(r'COW_IMG\s*\([^()]*\)', ' X ', e)
-        rest = re.sub(r'\(\s*(?:u?int(?:8|16|32|64)_t|long|unsigned|size_t|uintptr_t|intptr_t)\s*\)',
-                      ' ', rest)
+        if '[' in e or '?' in e or ':' in e:
+            return False                      # a subscript or a ternary is a different claim
+        if not _arith_scan(e):
+            return False                      # a call that is not ours, or a stray character
+        # peel our own vocabulary and see whether a real name is still in there
+        rest = re.sub(r'\b(?:COW_IMG|XI_GLOBAL|XI_PTRP|XI_PTR|XI_CAST'
+                      r'|xi_ld(?:8|16|32|64|f32|f64))\b', ' ', e)
+        rest = re.sub(r'\b(?:u?int(?:8|16|32|64)_t|long|unsigned|signed|size_t|uintptr_t|intptr_t'
+                      r'|char|short|float|double)\b', ' ', rest)
         rest = re.sub(r'\b0[xX][0-9a-fA-F]+[uUlL]*\b|\b\d+[uUlL]*\b', ' ', rest)
         if not re.search(r'[A-Za-z_]\w+', rest):
             return False                      # all constants: the fold above should have had it
-        return bool(re.fullmatch(r'[A-Za-z_0-9 \t\r\n+*/%&|^<>()-]*', rest))
+        return True
 
 
     def _xiptr(ctype, expr):
