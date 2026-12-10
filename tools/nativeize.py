@@ -2271,10 +2271,26 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
         if len(_at) < len(supplied) and len(_ht) >= len(supplied):
             _at = _ht                      # the header is the callee's own declaration
-        if len(_at) and len(_at) != len(supplied):
-            problems.append('bridge target 0x%x declares %d parameter type(s) for %d argument(s)'
-                            % (tgt, len(_at), len(supplied)))
+        # A length mismatch here is not a disagreement about the callee UNLESS it is in this
+        # direction. `arg_types` is the callee's whole declared signature, and two groups in it are not
+        # the caller's to supply: the register OUT parameters (the shim's own `uint32_t *out_eax`
+        # tail, counted by n_outs) and the object, which pass 9 types from the class table. The census
+        # is one-sided - 599 clauses covered by n_outs, 35 by n_outs + self, and never once does the
+        # callee declare FEWER types than we hand - so admitting exactly that much is arithmetic, not
+        # a guess. Anything beyond it is a missing type, and we still refuse with the count named.
+        _outs = int(ent.get('n_outs', 0) or 0)
+        _slack = _outs + (1 if ent.get('self') else 0)
+        if len(_at) and len(_at) - _slack > len(supplied):
+            problems.append('bridge target 0x%x declares %d parameter type(s) for %d argument(s): '
+                            '%d accounted for by its %d register out-parameter(s)%s, so %d typed '
+                            'parameter(s) have no type in any table'
+                            % (tgt, len(_at), len(supplied),
+                               min(_slack, max(len(_at) - len(supplied), 0)),
+                               _outs, ' and the object' if ent.get('self') else '',
+                               len(_at) - _slack - len(supplied)))
             return None
+        # the other direction needs no test here: `need < 0` above already refused a bridge that hands
+        # more than the callee declares, so an over-supply cannot reach this line
         callee_headers.add(ent['header'])
         hazards.append('real call to the bridge target 0x%x (%s), %d argument(s)%s'
                        % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
