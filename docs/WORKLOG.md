@@ -975,3 +975,85 @@ caller word float/int conflict 239; SIMD 151; `esp used beyond a push or a slot`
 (69 units whose only cause is a named import, headed by `EnterCriticalSection` /
 `LeaveCriticalSection` / `WaitForSingleObject`); the 29 uncovered bridge types; `runtime/xi_image.c`'s
 zeros until the DAT loader runs; and `10015340` still listed in `notes/JUDGE_SUSPECTS.csv`.
+
+## Pass 14 (2026-12-11): the word the guest used twice is one cell with two views
+
+**Class taken:** `caller word float/int conflict` - 239 units, #3 on the board.
+
+**Priced before written, and it came back unusually clean** (`build/price_floatint.py`):
+
+```
+units with the clause: 239
+conflicts per unit:    239 units have exactly ONE
+the kind pairs:        237 float vs uint32_t, 2 double vs uint32_t
+what the word IS:      239 frame slots (sp0+0x4, sp0+0x8, ... the caller's words)
+```
+
+Every unit had one such word, always a caller slot, always the same pair. The guard refused because a
+parameter has one C type:
+
+```python
+elif ent[1] != ctype:
+    return None, ('caller word sp0+0x%x used as both %s and %s' % (off, ent[1], ctype))
+```
+
+**Why the refusal was asking the wrong question.** The guest did not *convert* that word. It put 32 bits
+in a stack slot and looked at them twice - once as a float, once as an integer. A conversion changes the
+bits, and the bits are exactly what the other view is there to read: `1.0f` parked in a slot and read
+back as an integer is `0x3F800000`, not `1`. So the slot now crosses the boundary as what the frame
+actually holds (`uint32_t`, raw) and each use takes its own view through `xi_as_f32` / the new
+`xi_as_u32`. The header already had `xi_as_f32` and the `union xi_u32_f32` under it, with the same
+justification written down ("bits on the frame and a float in the code"); it simply never had the other
+half. Union reads, not casts - so nothing leans on strict aliasing, and this follows
+`docs/FLOAT_RULE.md` instead of inventing a policy. **`double` still refuses** (the 2 cases): 8 bytes
+over the 4-byte word the caller left is somebody else's bug, and absorbing it would silently truncate it.
+
+**The control put a number on what the rule is worth, and it is not a big number.** Writing it surfaced
+two of my own mistakes, both worth recording:
+
+  * the first positive arm demanded the units **ship**, and they did not - they now refuse for *other*
+    reasons (callees, machine registers). That is not the rule failing; it is the ordering. The frame
+    pass refuses **before** the call-site pass ever runs, so the census had recorded "the alias was the
+    only cause" when the truth was "the alias was the only cause **we had gotten to see**". The arm now
+    asserts what this rule owns: the clause is gone.
+  * so the release arm cannot use the census at all - once the rule lands, the row disappears. It now
+    re-derives the class **from the vendor source**, which is the rule's own condition (a frame offset
+    reached both by an `rdf32`/`wrf32` and by a `rd32`/`wr32`): 396 members, self-maintaining.
+
+That arm reports the honest yield: **1 of 56 checked shipped** with a bit view. This was a
+peel-one-layer rule, not a release - its value is the causes that were hidden behind the early refusal
+and are now visible for the passes that follow. `native` moved +4 and `judged gold` did not move at all.
+The float/int class has left the board's top-6 blockers, which is what the pass was for.
+
+**Controls** (ten, all run against the shipped text, all passing): `control_arith_scan`,
+`control_comma_decls`, `control_bridge_type_deficit`, `control_bridge_semicolon`,
+`control_rt_fatal_trap`, `control_xi_rd`, `control_frame_alias`, `control_self_param`,
+`control_bridge_slots`, `control_call_regs`. The new one has a **semantic** arm, because "it compiles"
+would not have caught a conversion pretending to be a bit view: it compiles `xi_as_u32` / `xi_as_f32` for
+both targets and requires `1.0f -> 0x3F800000` and `0x40490FDB -> pi`. Pre-patch it failed on all five
+arms (including the semantic one, which could not even compile the missing twin).
+
+**Numbers** (`tools/status.py`, full build of every unit on disk):
+
+| | pass 13 end | pass 14 end |
+| :-- | --: | --: |
+| native typed C | 6,427 | 6,431 (+4) |
+| units on disk | 7,114 | 7,133 |
+| judged gold (of native) | 4,552 | 4,552 |
+| store gold / trusted | 4,572 / - | 4,572 / 4,571 |
+| judged, failed (vendor lift is the reference) | 2,554 | 2,573 |
+| x64 errors / x86 errors | 0 / 0 | **0 / 0** |
+| x64 DLL | LINKED (7,131) | **LINKED (7,150 objects, 0 linker errors)** |
+| caller word float/int conflict | 239 | **off the top-6 list** |
+
+Judge queue drained to `todo 0`; `notes/judged.json` is 6,198 rows at this commit.
+
+**Left open, named for pass 15.** `guest plumbing left after rewrite` 1,606 (grown, as predicted, because
+the alias no longer hides what was behind it) whose dominant sub-bucket remains the **virtual call** - a
+target read out of guest memory, `cow_thiscall(g, xi_ld32(XI_PTR(unsigned char *, t1) + (0x24)), ...)`,
+refused as `call target ... not resolvable`: that needs a *decision* about how native code calls a guest
+address, not another permissive rule. Then `bridge target not native yet` 3,585 (release ORDER, hot bottom
+`0x10311bf0` → `0x10312eed`), SIMD 152, `esp used beyond a push or a slot` 147, the named-callee buckets
+(`0x10118f70` 117, `0x102858b0` 115), the 69-unit import class, the 29 uncovered bridge types, the 2
+double-alias units, `runtime/xi_image.c`'s zeros until the DAT loader runs, and `10015340` in
+`notes/JUDGE_SUSPECTS.csv`.

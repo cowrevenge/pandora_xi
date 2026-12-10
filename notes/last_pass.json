@@ -1,12 +1,12 @@
 {
-  "class": "guest plumbing left after rewrite, the runtime-helper bucket (rt_fatal) plus the RD hole it exposed",
-  "class_reason": "root_causes gave 211 units whose ONLY root was the runtime helper clause, and reading vendor/runtime/runtime.c showed rt_fatal uses g solely to print the guest registers before abort",
-  "native_delta": 92,
-  "gold_delta": 32,
-  "judged_delta": 76,
-  "x64_before": 87,
+  "class": "caller word float/int conflict (239, now off the blocker list)",
+  "class_reason": "the frame pass refused a caller word used as both float and uint32_t because a parameter has one C type, but the guest kept 32 BITS there and looked at them twice, so a conversion would lose what the other view reads",
+  "native_delta": 4,
+  "gold_delta": 0,
+  "judged_delta": 19,
+  "x64_before": 0,
   "x64_after": 0,
-  "choices": "keep the address and the reason and lose the crash the way xi_native.h already does for the divide helpers",
-  "recorded_at": "2026-12-11 05:39 JST",
-  "recorded_at_commit": "804b85f"
+  "choices": "cross the slot as raw uint32_t and give each use its view through xi_as_f32 or the new xi_as_u32 (both union reads, not casts, per docs/FLOAT_RULE.md)",
+  "recorded_at": "2026-12-11 06:25 JST",
+  "recorded_at_commit": "41c835a"
 }
