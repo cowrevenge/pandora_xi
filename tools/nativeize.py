@@ -365,7 +365,7 @@ def callee_params(header_name, fname):
     return out
 
 
-def fill_reg_tail(tail, body_text, scratch):
+def fill_reg_tail(tail, body_text, scratch, regvals=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -383,6 +383,13 @@ def fill_reg_tail(tail, body_text, scratch):
             reg = pn.split('_', 1)[1]
             if reg in ('st', 'top', 'fcw') or not re.fullmatch(r'[A-Za-z_]\w*', reg):
                 return None, 'callee register input %s is not a nameable value' % pn
+            if regvals and reg in regvals:
+                # the call helper named this register at the call site, so this is not a guess
+                # from the caller scope, it is the value the guest actually had there
+                vals.append(regvals[reg])
+                notes.append('gives the callee register input %s the value the call site named '
+                             'for that register' % reg)
+                continue
             if re.search(r'(?<![\w.])%s\b' % re.escape(reg), body_text):
                 vals.append(reg)
                 notes.append('gives the callee its register input %s from the caller local %s'
@@ -1250,9 +1257,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         #     pointer in a 32-bit register, so the guest value is an integer: emit the buffer address
         #     as one, and record it, because an address the guest held in an int is now an address we
         #     hold in a pointer and that conversion must be on purpose.
+        _BIND = re.compile(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\))'
+                           r'\s*;\s*$')
+
         def _frame_values(text):
             out_lines = []
             for i, ln in enumerate(text.splitlines()):
+                # THE BINDING ITSELF, not a use of it. Rewriting it here turned
+                # `uint32_t sp0 = COW_ENTRY_SP0(g);` into `uint32_t xi_st32(pnx_sp0 + (0),
+                # (uint32_t)(COW_ENTRY_SP0(g)));`, which step 4 below could no longer recognise as
+                # the line it deletes - so the unit was refused for a bare `g` that OUR pass wrote.
+                # ';' keeps the line count the rules above depend on.
+                if _BIND.match(ln):
+                    out_lines.append('    ;')
+                    continue
                 # NOT skipped when the line already mentions pnx_sp0: that is precisely the mixed
                 # line (`wr32(sp0 - 4u, sp0 - 0x20u)` has its base replaced and its value left), and
                 # the lookbehind in the pattern below already protects pnx_sp0 from a second pass.
@@ -1743,7 +1761,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if self_var:
         _ptr_arg_names.add(self_var)
 
-    def conv_args(ent, supplied, tgt, helper):
+    def conv_args(ent, supplied, tgt, helper, regvals=None):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
         _out = []
@@ -1782,7 +1800,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if params is not None and len(params) > len(_out):
             # the header declares more than the call site supplied: register inputs and outputs,
             # and (because those counters do not cover them) the x87 state the callee shares
-            vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch)
+            vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch, regvals)
             if vals is None:
                 return None
             _out.extend(vals)
@@ -1798,12 +1816,48 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
             return None
         vals = [v.strip() for v in tail]
+        # Which helper hands out what is read off the vendor header (layout/cow_call.h), and the
+        # two register-passing helpers do not have the positional shape the else branch assumes:
+        #   cow_fastcall  (g, T, ecx, edx, N, a...) the first two arguments travel in registers
+        #   cow_call_regs (g, T, eax, ecx, edx, who_pops, N, a...) every register the callee reads
+        # `supplied` stays None for those two: the CALLEE declares which of the named values it
+        # took as parameters, and that is decided below from its own recorded signature.
+        regvals = {}
         if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
             if not vals:
                 problems.append('thiscall to 0x%x with no object value' % tgt)
                 return None
             self_expr, count_txt, explicit = vals[0], vals[1] if len(vals) > 1 else '0u', vals[2:]
             supplied = [self_expr] + explicit
+            # the helper puts the object in ecx, so a callee that declares ecx as a register INPUT
+            # must be given THIS value, not the caller's unrelated local named ecx
+            regvals = {'ecx': self_expr}
+        elif helper == 'cow_fastcall':
+            if len(vals) < 3:
+                problems.append('fastcall to 0x%x does not name ecx, edx and an argument count'
+                                % tgt)
+                return None
+            regvals = {'ecx': vals[0], 'edx': vals[1]}
+            count_txt, explicit = vals[2], vals[3:]
+            supplied = None
+        elif helper == 'cow_call_regs':
+            if len(vals) < 5:
+                # eax, ecx, edx, who-pops and the count are mandatory; the VALUES may be none
+                problems.append('cow_call_regs to 0x%x does not name eax, ecx, edx, who pops and a '
+                                'count' % tgt)
+                return None
+            pops = re.sub(r'u$', '', vals[3].strip())
+            if pops not in ('0', '1'):
+                problems.append('cow_call_regs to 0x%x says someone else decides who pops (%s)'
+                                % (tgt, vals[3]))
+                return None
+            regvals = {'eax': vals[0], 'ecx': vals[1], 'edx': vals[2]}
+            count_txt, explicit = vals[4], vals[5:]
+            supplied = None
+            hazards.append('cow_call_regs to 0x%x: the guest put eax/ecx/edx in those registers '
+                           'here and the %s popped the stack; the native call carries each value '
+                           'only where the callee declares it, and who pops is now the C compiler'
+                           % (tgt, 'caller' if pops == '1' else 'callee'))
         else:
             if not vals:
                 problems.append('%s to 0x%x with no argument count' % (helper, tgt))
@@ -1817,12 +1871,36 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return None
         declared = (1 if ent.get('self') else 0) + int(ent.get('n_plain', 0)) \
             + int(ent.get('n_stack', 0))
+        if supplied is None:
+            # A register-passing call. The callee's declaration decides: the object is ecx, and if
+            # it declares MORE positional parameters than the stack carried, the missing ones came
+            # in registers in the order ecx then edx (that is what __fastcall means on x86). Any
+            # value still unclaimed is a register INPUT, and conv_args fills those from regvals.
+            supplied = list(explicit)
+            if ent.get('self'):
+                if 'ecx' not in regvals:
+                    problems.append('callee 0x%x is a method but the %s call names no ecx'
+                                    % (tgt, helper))
+                    return None
+                supplied = [regvals['ecx']] + supplied
+            need = declared - len(supplied)
+            if need > 0:
+                pool = [v for k, v in (('ecx', regvals.get('ecx')), ('edx', regvals.get('edx')))
+                        if v is not None and not (ent.get('self') and k == 'ecx')]
+                if need > len(pool):
+                    problems.append('callee 0x%x declares %d positional input(s), the %s call '
+                                    'supplies %d' % (tgt, declared, helper, len(supplied)))
+                    return None
+                supplied = pool[:need] + supplied
+                hazards.append('0x%x: %s passed %d argument(s) in registers; the native call '
+                               'passes them positionally because that is what the callee declares'
+                               % (tgt, helper, need))
         if declared != len(supplied):
             problems.append('callee 0x%x declares %d input(s), the call site supplies %d (%s)'
                             % (tgt, declared, len(supplied), helper))
             return None
         callee_headers.add(ent['header'])
-        _conv = conv_args(ent, supplied, tgt, helper)
+        _conv = conv_args(ent, supplied, tgt, helper, regvals)
         if _conv is None:
             problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
                             % (tgt, ent.get('n_in'), ent.get('n_outs')))
@@ -1964,6 +2042,37 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                  % (_dn, _dn))
     # the gate reads a COPY WITH THE COMMENTS REMOVED: a unit's own header comment names itself
     # (`Name: cow_lift_10246930`), and the gate used to refuse a unit for its own name
+    # --- name WHAT was left behind before the gate condemns the unit. A bucket that says only
+    # 'guest call helper' cannot be planned against; these clauses tell the next pass which import
+    # or callee the unit waits on. The API name is free: the vendor lift puts it in a comment on
+    # that very line (`/* kernel32.dll!GlobalAlloc */`).
+    for _m in re.finditer(r'\bcow_(thiscall|thiscall_cdecl|cdecl|stdcall|fastcall|call_regs)\s*\(',
+                          out):
+        _i = _m.end() - 1
+        _j = _balanced_args(out, _i)
+        if _j < 0:
+            continue
+        _a = split_args(out[_i + 1:_j - 1])
+        if len(_a) < 2 or _a[0].strip() != 'g':
+            continue
+        _tgt = _a[1].strip()
+        _cmt = re.search(r'/\*\s*([\w.\-]+![\w@?]+)\s*\*/', out[_j:_j + 160])
+        _mh = re.fullmatch(r'(?:rd32\(\s*)?(?:COW_IMG\(\s*|XI_GLOBAL\(\s*uint32_t\s*,\s*)'
+                           r'0x([0-9a-fA-F]+)u?\s*\)+', _tgt)
+        if _cmt:
+            problems.append('import %s (through the IAT word the guest read) not answered natively'
+                            ' (cow_%s)' % (_cmt.group(1), _m.group(1)))
+        elif _mh:
+            problems.append('callee 0x%s not native yet (cow_%s)' % (_mh.group(1), _m.group(1)))
+        else:
+            problems.append('call target %s not resolvable (cow_%s)' % (_tgt[:36], _m.group(1)))
+    for _m in re.finditer(r'\brt_([a-z_]+)\s*\(\s*g\s*[,)]', out):
+        problems.append('runtime helper rt_%s (the guest model, not our code)' % _m.group(1))
+    for _m in re.finditer(r'\bcow_(tailcall|frame|bridge_indirect|bridge_tail_[0-9a-f]{6,8}'
+                          r'|bridge_[0-9a-f]{6,8}|take_float)\s*\(', out):
+        problems.append('guest call shape cow_%s (not modelled by this pass)'
+                        % _m.group(1).replace('bridge_', 'bridge '))
+
     _scan = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
     _scan = re.sub(r'//[^\n]*', ' ', _scan)
     _COW_OK = (r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dhi|dlo|entry_at|block_entry'
@@ -1987,7 +2096,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                  r'|\bg\b', _scan):
         # name the surviving shapes: 'guest plumbing' as a single bucket of 1,289 units cannot be
         # planned against, and the goal says take the class blocking the most of the build
-        left = [t for t, pat in (
+        _SHAPES = (
             ('rd/wr field access', r'\brd\d+\(|\bwr\d+\('),
             ('image global COW_IMG', r'COW_IMG'),
             ('guest call helper', r'cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
@@ -2010,10 +2119,28 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('machine register g->', r'\bg->'),
             ('guest frame sp0/sp1', r'\bsp0\b|\bsp1\b'),
             ('Guest*', r'Guest\s*\*'))
-            if re.search(pat, _scan)]
+        left = [t for t, pat in _SHAPES if re.search(pat, _scan)]
+        # The label says WHICH shape survived; the fragment says what it actually is. Without the
+        # text a bucket like 'guest call helper' cannot be debugged at all - this pass found the
+        # fastcall/call_regs gap only by re-running the bodies through a probe.
+        _snip = []
+        for t, pat in _SHAPES:
+            _m = re.search(pat, _scan)
+            if _m:
+                _snip.append('%s[%s]' % (t, re.sub(r'\s+', ' ',
+                                                    _scan[max(0, _m.start() - 24):_m.start() + 56])))
+        if os.environ.get('PNX_DUMP') == '1':
+            # every earlier attempt at this problem was reasoning about text nobody could see. The
+            # gate fires on `out`, so dump `out`: one file per refused entry, build/ is gitignored.
+            _d = os.path.join(ROOT, 'build', 'native_dump')
+            os.makedirs(_d, exist_ok=True)
+            with open(os.path.join(_d, 'cow_%s.c' % entry), 'w', encoding='utf-8') as _fh:
+                _fh.write(out)
         # name the CAUSE, not just the surviving shape: the call passes recorded in `problems` why
         # each call was left behind, and without it this class is an unusable bucket
         _why = 'guest plumbing left after rewrite: %s' % ','.join(left)
+        if _snip:
+            _why += ' ~ left: ' + ' || '.join(_snip[:3])
         if problems:
             _seen, _uniq = set(), []
             for _p in problems:
@@ -2021,7 +2148,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     _seen.add(_p)
                     _uniq.append(_p)
             _why += ' | waits: ' + '; '.join(_uniq[:4])
-        return None, None, None, _why[:300]
+        # the waits section is the CAUSE; cutting it at 300 characters left the census reading
+        # 'cal' and 'callee A' as if they were reasons (they were fragments of a truncated wait)
+        return None, None, None, _why[:1200]
     for h in sorted(set(hazards)) + sorted(set(hazards_frame)):
         UNIT_HAZARDS.append((entry, cls, h))
 
@@ -2466,7 +2595,11 @@ def find_call_sites(text):
     docs/CALL_REWRITING.md already records one probe that reported 0 constant targets because its
     regex missed a trailing 'u'.
     """
-    for helper in ('cow_thiscall_cdecl', 'cow_thiscall', 'cow_cdecl', 'cow_stdcall'):
+    # cow_fastcall and cow_call_regs were MISSING here while the gate's 'guest call helper'
+    # pattern named them: the site was never seen, so it recorded no cause and the unit was
+    # refused with a shape. The two are the biggest unplannable bucket in the tree (1,821 units).
+    for helper in ('cow_thiscall_cdecl', 'cow_thiscall', 'cow_cdecl', 'cow_stdcall',
+                   'cow_fastcall', 'cow_call_regs'):
         for m in re.finditer(r'\b%s\s*\(' % helper, text):
             i = m.end() - 1
             depth = 0
@@ -2598,14 +2731,21 @@ def main():
             break
 
     save_registry(registry)
-    with open(HAZARDS, 'w', encoding='utf-8', newline='') as fh:
+    # The shell caps one command at about five minutes, so a full pass over 21,505 units is run in
+    # chunks. PNX_APPEND=1 makes a chunk ADD to the two reports instead of clobbering the previous
+    # chunk's; unset, the behaviour is exactly what it was.
+    _append = os.environ.get('PNX_APPEND') == '1'
+    _mode = 'a' if _append else 'w'
+    with open(HAZARDS, _mode, encoding='utf-8', newline='') as fh:
         w = csv.writer(fh)
-        w.writerow(['entry', 'class', 'hazard', 'why_it_matters'])
+        if _mode == 'w' or not (os.path.exists(HAZARDS) and os.path.getsize(HAZARDS)):
+            w.writerow(['entry', 'class', 'hazard', 'why_it_matters'])
         for e, c, h in UNIT_HAZARDS:
             w.writerow([e, c, h, 'pointer width: 32-bit guest code moved addresses in ints'])
-    with open(REFUSALS, 'w', encoding='utf-8', newline='') as fh:
+    with open(REFUSALS, _mode, encoding='utf-8', newline='') as fh:
         w = csv.writer(fh)
-        w.writerow(['entry', 'class', 'why'])
+        if _mode == 'w' or not (os.path.exists(REFUSALS) and os.path.getsize(REFUSALS)):
+            w.writerow(['entry', 'class', 'why'])
         w.writerows(refusals)
     by = collections.Counter(r[2].split(' ')[0] + ' ' + r[2].split(' ')[1] for r in refusals)
     print('native units written : %d  -> src/native/' % done)
