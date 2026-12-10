@@ -181,3 +181,51 @@ their own, still listed); x64 DLL **LINKED, 5,508 objects, 0 linker errors**.
 two callee-arity, and seven single-occurrence pointer/int mixes in typed-class field access. Those
 are goal step 1 - type the class - not a rewrite bug. 96 rows are still queued for judging and the
 loop is resumable.
+
+## 2026-12-10 (pass 4) - the board was lying, and a class that was really three
+
+**The board first (the user caught it).** `x64 errors not measured for 1,179`, `x86 0 ok of 4,855`,
+`native 4,716` on the board against `4,855` in the commit message, and `Last pass: not recorded`.
+Cause: `tools/status.py` read a content-hash compile cache instead of building, and a cache is a
+memory, not a measurement. Rewritten: it now **compiles every unit on disk for both widths, on
+every run**, with 16 workers (~90s), verifies the object exists before counting an `ok`, and
+reports `unmeasured` loudly instead of folding it into `ok` - which is the same defect that once
+dropped 149 units out of the DLL link. `--record-pass` writes `notes/last_pass.json` so 'Last pass'
+can never be left unrecorded again, and `--commit-line` prints the numbers so a commit message and
+the board cannot drift apart.
+
+**Three numbers, deliberately still three:** units on disk (what the generator shipped) 5,560;
+native typed C (classifier clean) **5,217**; judged gold (survived sabotage) **4,256**. The 343
+that differ are shipped files that still carry a guest shape - listed in `NOT_SHIPPED.csv`, not
+counted as native.
+
+**The class.** `guest frame not modelled` led blast radius (5,075 downstream), but the clause under
+it was `guest plumbing left after rewrite: vendor helper call` - 1,030 units refused by the gate I
+added in pass 3. The census of the helper names showed my single bucket was really three things:
+
+    388 cow_tailcall   283 cow_fsw   202 cow_frame   68 cow_divs   68 cow_mods
+     21 cow_divu       21 cow_modu    17 cow_take_float  6 cow_divu64  6 cow_modu64
+
+- The **divide helpers are arithmetic**. The vendor passes `g` to them only to `rt_fatal` a divide
+  error. They are now transcribed into `xi_native.h` (`xi_divu`, `xi_mods64`, ...) with the `g`
+  dropped, and the lost `#DE` is a logged hazard per unit: a state that exercises it fails the row
+  and the unit is listed. That is the same deal as every other conversion here.
+- `cow_tailcall` is a GUEST CALL, `cow_frame` is the GUEST FRAME, `cow_fsw`/`cow_fsw_g`/
+  `cow_take_float` are x87. They are labelled as what they are, because the goal says take the
+  class blocking the most of the build and a bucket that mixes three classes cannot be planned
+  against.
+- `cow_lift_<entry>` is the unit's OWN name in its header comment, and the gate was scanning
+  comments - so a unit could be refused for naming itself. The gate reads a comment-stripped copy.
+
+**A consistency bug the new board exposed.** `prune_stale_native2` keyed only on the registry, so
+four units the generator had *started refusing* (`10183d70`, `10057c00`, `10155610`, `10015490`)
+stayed on disk as shipped files - and four of my eleven x64 errors were those ghosts.
+`build/prune_stale_native3.py` deletes a file whose entry is in the refusals list and drops it from
+the registry, so the three numbers can only agree. Registry and disk are both 5,560 now.
+
+**Numbers.** native 5,190 -> **5,217**; judged gold 4,244 -> **4,256**; x64 errors 11 -> **7**;
+x86 10 -> **6**; unmeasured 0 on both; DLL **LINKED, 5,553 objects, 0 linker errors**.
+
+**Left, named.** 7 x64 failures (`buf`/`eax` undeclared, and single-occurrence pointer/int mixes in
+typed-class field access - goal step 1 work), 43 rows still queued for judging (resumable), and the
+divide model deliberately not raising `#DE`.

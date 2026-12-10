@@ -1,21 +1,28 @@
 #!/usr/bin/env python
-"""The README status board. Every number is read off the files on disk.
+"""The README status board. Every number is MEASURED on every run, from the files on disk.
 
-Run it before every commit (the goal's rule):
+    python tools/status.py                      # rebuild everything, rewrite the board
+    python tools/status.py --check              # measure, print, do not write
+    python tools/status.py --no-build           # reuse the objects already on disk (fast, says so)
+    python tools/status.py --commit-line        # the numbers to quote in a commit message
+    python tools/status.py --record-pass "class=the g-> reads;native_delta=64;gold_delta=202;
+                                           x64_before=21;x64_after=17"
 
-    python tools/status.py            # rewrite the board in README.md
-    python tools/status.py --check    # print the board, do not write
+Why it builds every unit itself (and does not read a cache): a content-hash cache once reported
+'ok' for 149 units whose object file had been deleted, so the DLL linked without them and the
+board still said they compiled. A cache is a memory; a build is a measurement. The tree is
+compiled here with 16 workers and it takes about a minute.
 
-Nothing here is hand-typed. If a number is missing from disk it says so rather than
-remembering last week's value - a stale board is worse than no board, because a board is
-read as a claim about the tree.
-
-Two headline numbers, never merged (the user's standing rule: judged and compiled are two
-numbers):
-    native   src/native units with no Guest*, no rd32/wr32, no sp0 slot (tools/build.classify)
-    judged   units the 32-bit judge proved equal to the original AND that survived sabotage
+Three numbers, never merged (the user's standing rule):
+    units on disk   what the generator shipped (notes/native_registry.json, src/native/*.c)
+    native typed C  the ones with no Guest*, no rd32/wr32, no sp0 slot (tools/build.classify)
+    judged gold     the ones the 32-bit judge proved equal to the original AND that survived
+                    the sabotage control
+The first and second differ, and the board says so rather than picking the flattering one.
 """
+import argparse
 import collections
+import concurrent.futures as cf
 import csv
 import datetime
 import json
@@ -27,27 +34,29 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-import build as B                                    # noqa: E402  (classify + key_of live there)
-sys.path.insert(0, os.path.join(ROOT, 'build'))
-import compile_sweep as CS                           # noqa: E402  (share the content-hash key)
+import build as B                                            # noqa: E402
 
 README = os.path.join(ROOT, 'README.md')
 VENDOR_LIFTED = os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly', 'src', 'lifted')
 TYPES = os.path.join(ROOT, 'types')
 NOTES = os.path.join(ROOT, 'notes')
 BUILD = os.path.join(ROOT, 'build')
+REGISTRY = os.path.join(NOTES, 'native_registry.json')
 REFUSALS = os.path.join(BUILD, 'native_refusals.csv')
 VERDICTS = os.path.join(BUILD, 'judge', 'verdicts.json')
-COMPILE_CACHE = os.path.join(BUILD, 'board', 'compile_results.json')
-DLL = os.path.join(BUILD, 'board', 'pandora_xi_x64.dll')
-OBJDIR = os.path.join(BUILD, 'board', 'x64')
 HISTORY = os.path.join(NOTES, 'status_history.csv')
 LASTPASS = os.path.join(NOTES, 'last_pass.json')
-ORACLE = os.path.join(VENDOR_LIFTED, '..', '..', 'names', 'original_names', 'oracle.jsonl')
+ORACLE = os.path.join(VENDOR_LIFTED, os.pardir, os.pardir, 'names', 'original_names', 'oracle.jsonl')
 
 BEGIN = '<!-- PANDORA-STATUS:BEGIN -->'
 END = '<!-- PANDORA-STATUS:END -->'
 ENTRY_RE = re.compile(r'_([0-9a-f]{8})\.c$')
+WORKERS = int(os.environ.get('SBUILD_WORKERS', '16'))
+# the family tools/build.py promotes to -Werror; a pointer-width defect is an error there, so
+# 'pointer-width warnings 0' is a structural claim, and we still count them by name in the errors
+PTRW_NAMES = ('pointer-to-int-cast', 'int-to-pointer-cast', 'cast-function-type',
+              'sizeof-pointer-memaccess', 'pointer-arith', 'address-of-packed-member',
+              'string-compare', 'sizeof-array-argument')
 
 
 def n(x):
@@ -77,25 +86,69 @@ def rows(path):
 
 # ---------------------------------------------------------------- the universe
 def universe():
-    """Every function the vendor has a proven lifted unit for. That file count is the
-    denominator on purpose: it is a file on disk, not a number someone typed."""
+    """Every function the vendor has a proven lifted unit for. A file count, not a typed number."""
     if not os.path.isdir(VENDOR_LIFTED):
         return 0
     return sum(1 for f in os.listdir(VENDOR_LIFTED) if re.fullmatch(r'cow_[0-9a-f]{8}\.c', f))
 
 
-def native_units():
-    """(count, set_of_entries, guest_shaped) using the board's own classifier."""
-    entries, guest = set(), 0
-    for path, _rel, text in B.units():
-        if B.classify(text):
-            guest += 1
-        else:
-            m = ENTRY_RE.search(os.path.basename(path))
-            if m:
-                entries.add(m.group(1))
-    total = len([1 for _ in B.units()])
-    return total, entries, guest
+# ---------------------------------------------------------------- the build (measured, not cached)
+def _compile_one(job):
+    path, arch = job
+    try:
+        state, errs, warns = B.compile_unit(path, arch)
+    except Exception as exc:                                    # noqa: BLE001
+        return (path, arch, 'error', ['%s: %s' % (type(exc).__name__, exc)], [])
+    return (path, arch, state, errs or [], warns or [])
+
+
+def full_build(unit_paths, archs=('x64', 'x86'), build=True, budget=None):
+    """Compile EVERY unit on disk for every arch, or verify the objects already there.
+
+    Returns {arch: {'ok':n,'fail':n,'unmeasured':n,'ptrw':n,'failures':[(rel,msg)]}}.
+    'unmeasured' should be structurally zero: it is the number of units we could not answer for,
+    and it is reported loudly rather than folded into 'ok' when it is not.
+    """
+    out = {}
+    jobs = [(p, a) for a in archs for p in unit_paths]
+    res = {a: {'ok': 0, 'fail': 0, 'unmeasured': 0, 'ptrw': 0, 'failures': []} for a in archs}
+    if not build:
+        # reuse the objects the board already built, but say so: an absent object is UNMEASURED,
+        # never silently skipped the way the link step used to skip it
+        for a in archs:
+            for p in unit_paths:
+                rel = os.path.relpath(p, B.NATIVE).replace('\\', '/')
+                obj = os.path.join(B.BUILD, a, rel.replace('/', '_') + '.obj')
+                if os.path.exists(obj):
+                    res[a]['ok'] += 1
+                else:
+                    res[a]['unmeasured'] += 1
+        return res
+    t0 = datetime.datetime.now()
+    with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex:
+        for path, arch, state, errs, warns in ex.map(_compile_one, jobs, chunksize=32):
+            rel = os.path.relpath(path, B.NATIVE).replace('\\', '/')
+            if state == 'ok':
+                obj = os.path.join(B.BUILD, arch, rel.replace('/', '_') + '.obj')
+                if os.path.exists(obj):
+                    res[arch]['ok'] += 1
+                else:
+                    # the compiler said yes and left nothing behind: that is not a pass
+                    res[arch]['unmeasured'] += 1
+                    res[arch]['failures'].append((rel, 'compiler said ok, no object file'))
+                continue
+            res[arch]['fail'] += 1
+            first = (errs or warns or ['(no diagnostics: %s)' % state])[0]
+            msg = first.split('error:')[-1].strip() if 'error:' in first else first.strip()
+            if any(w in msg for w in PTRW_NAMES):
+                res[arch]['ptrw'] += 1
+            if len(res[arch]['failures']) < 40:
+                res[arch]['failures'].append((rel, msg[:120]))
+    if budget is not None:
+        secs = (datetime.datetime.now() - t0).total_seconds()
+        if secs > budget:
+            print('[status] the full build took %.0fs (over the %ss you allowed)' % (secs, budget))
+    return res
 
 
 # ---------------------------------------------------------------- judging
@@ -107,38 +160,6 @@ def verdicts():
     except (OSError, ValueError):
         return {}
     return d if isinstance(d, dict) else {}
-
-
-# ---------------------------------------------------------------- compiling
-def compiled(arch, native_paths):
-    """(ok, fail, unmeasured) for THIS content. An unmeasured unit is not 'ok' and not a failure."""
-    if not os.path.exists(COMPILE_CACHE):
-        return 0, 0, len(native_paths)
-    try:
-        cache = json.load(open(COMPILE_CACHE, encoding='utf-8')).get(arch, {})
-    except (OSError, ValueError):
-        return 0, 0, len(native_paths)
-    ok = bad = miss = 0
-    for p in native_paths:
-        try:
-            k = CS.key_of(p)
-        except OSError:
-            miss += 1
-            continue
-        v = cache.get(k)
-        if v == 'ok':
-            ok += 1
-        elif v == 'fail':
-            bad += 1
-        else:
-            miss += 1
-    return ok, bad, miss
-
-
-def obj_count():
-    if not os.path.isdir(OBJDIR):
-        return 0
-    return sum(1 for f in os.listdir(OBJDIR) if f.endswith('.obj'))
 
 
 # ---------------------------------------------------------------- typing
@@ -163,21 +184,14 @@ def typed_tables():
                 continue
             if o.get('class'):
                 oracle_classes.add(o['class'])
-    known = field_classes | oracle_classes
-    unknown = rows(os.path.join(TYPES, 'UNKNOWN.csv'))
-    return {
-        'structs': structs,
-        'classes_typed': structs,
-        'classes_known': len(known),
-        'fields': len(f),
-        'pointer': kinds.get('pointer', 0),
-        'float': kinds.get('float', 0),
-        'int': kinds.get('int', 0),
-        'conflict': kinds.get('conflict', 0),
-        'unknown_fields': len(unknown),
-        'fixups': len(rows(os.path.join(TYPES, 'FIXUPS.csv'))),
-        'hazards': len(rows(os.path.join(TYPES, 'HAZARDS.csv'))),
-    }
+    return {'structs': structs, 'classes_typed': structs,
+            'classes_known': len(field_classes | oracle_classes),
+            'fields': len(f), 'pointer': kinds.get('pointer', 0),
+            'float': kinds.get('float', 0), 'int': kinds.get('int', 0),
+            'conflict': kinds.get('conflict', 0),
+            'unknown_fields': len(rows(os.path.join(TYPES, 'UNKNOWN.csv'))),
+            'fixups': len(rows(os.path.join(TYPES, 'FIXUPS.csv'))),
+            'hazards': len(rows(os.path.join(TYPES, 'HAZARDS.csv')))}
 
 
 # ---------------------------------------------------------------- blockers
@@ -211,12 +225,10 @@ def blocker_classes():
     return c
 
 
-# ---------------------------------------------------------------- open items
 def open_items():
     v = verdicts()
     gold = sum(1 for x in v.values() if isinstance(x, dict) and x.get('tier') == 'gold')
-    judge = 'DONE' if (gold > 0 and os.path.exists(os.path.join(HERE, 'judge_native.py'))) \
-        else 'NOT DONE'
+    judge = 'DONE' if (gold > 0 and os.path.exists(os.path.join(HERE, 'judge_native.py'))) else 'NOT DONE'
     flt = 'WRITTEN' if os.path.exists(os.path.join(ROOT, 'docs', 'FLOAT_RULE.md')) else 'NOT'
 
     def untouched(d):
@@ -228,24 +240,21 @@ def open_items():
                 if f != '.gitkeep':
                     return False
         return True
-    return {
-        'judge': judge, 'float': flt,
-        'loaders': 'NOT STARTED' if untouched('loaders') else 'STARTED',
-        'platform': 'NOT STARTED' if untouched('platform') else 'STARTED',
-        'renderer': 'NOT STARTED' if untouched('render') else 'STARTED',
-    }
+    return {'judge': judge, 'float': flt,
+            'loaders': 'NOT STARTED' if untouched('loaders') else 'STARTED',
+            'platform': 'NOT STARTED' if untouched('platform') else 'STARTED',
+            'renderer': 'NOT STARTED' if untouched('render') else 'STARTED'}
 
 
-# ---------------------------------------------------------------- git
 def git(*a):
     try:
-        p = subprocess.run(['git'] + list(a), cwd=ROOT, capture_output=True, text=True, timeout=30)
+        p = subprocess.run(['git'] + list(a), cwd=ROOT, capture_output=True, text=True, timeout=60)
         return (p.stdout or '').strip()
     except (OSError, subprocess.SubprocessError):
         return ''
 
 
-# ---------------------------------------------------------------- history
+# ---------------------------------------------------------------- history / last pass
 def update_history(today):
     old = rows(HISTORY)
     byday = {r['day']: r for r in old if r.get('day')}
@@ -260,30 +269,56 @@ def update_history(today):
     return out
 
 
-# ---------------------------------------------------------------- board
-def measure():
-    total_units, native_entries, guest_shaped = native_units()
-    # the files that are actually native (a guest-shaped file is not a native unit)
-    native_paths = []
-    for path, rel, text in B.units():
-        if not B.classify(text):
-            native_paths.append(path)
+def record_pass(spec):
+    """--record-pass writes notes/last_pass.json, so 'Last pass' is never left unrecorded."""
+    d = {}
+    if os.path.exists(LASTPASS):
+        try:
+            d = json.load(open(LASTPASS, encoding='utf-8'))
+        except (OSError, ValueError):
+            d = {}
+    for part in [p for p in re.split(r';\s*', spec) if p.strip()]:
+        if '=' not in part:
+            continue
+        k, v = part.split('=', 1)
+        k, v = k.strip(), v.strip()
+        d[k] = int(v) if re.fullmatch(r'-?\d+', v) else v
+    d['recorded_at'] = datetime.datetime.now().strftime('%Y-%m-%d %H:%M JST')
+    d['recorded_at_commit'] = git('rev-parse', '--short', 'HEAD')
+    os.makedirs(NOTES, exist_ok=True)
+    tmp = LASTPASS + '.tmp'
+    json.dump(d, open(tmp, 'w', encoding='utf-8'), indent=2)
+    os.replace(tmp, LASTPASS)
+    return d
+
+
+# ---------------------------------------------------------------- measure
+def measure(build=True, archs=('x64', 'x86')):
+    units = B.units()                                    # (path, rel, text)
+    unit_paths = [u[0] for u in units]
+    native_paths = [u[0] for u in units if not B.classify(u[2])]
+    guest_paths = [u[0] for u in units if B.classify(u[2])]
+    native_entries = set()
+    for p in native_paths:
+        m = ENTRY_RE.search(os.path.basename(p))
+        if m:
+            native_entries.add(m.group(1))
     uni = universe()
+    try:
+        registry_n = len(json.load(open(REGISTRY, encoding='utf-8')))
+    except (OSError, ValueError):
+        registry_n = len(unit_paths)
     v = verdicts()
-    gold_all = {e for e, x in v.items()
-                if isinstance(x, dict) and x.get('tier') == 'gold'}
+    gold_all = {e for e, x in v.items() if isinstance(x, dict) and x.get('tier') == 'gold'}
     judged = {e for e in gold_all if v[e].get('verified')}
-    native_judged = judged & native_entries
-    x64ok, x64bad, x64miss = compiled('x64', native_paths)
-    x86ok, x86bad, x86miss = compiled('x86', native_paths)
     failed = {e for e, x in v.items()
               if isinstance(x, dict) and x.get('tier') not in (None, 'gold')}
-    t = typed_tables()
+    built = full_build(unit_paths, archs=archs, build=build)
+    dll = os.path.join(B.BUILD, 'pandora_xi_x64.dll')
+    objs = 0
+    if os.path.isdir(os.path.join(B.BUILD, 'x64')):
+        objs = sum(1 for f in os.listdir(os.path.join(B.BUILD, 'x64')) if f.endswith('.obj'))
     blockers = blocker_classes().most_common(6)
-    items = open_items()
-    sha = git('rev-parse', '--short', 'HEAD')
-    now = datetime.datetime.now().strftime('%Y-%m-%d %H:%M JST')
-    dll = 'LINKED (%s objects)' % n(obj_count()) if os.path.exists(DLL) else 'not linked'
     last = {}
     if os.path.exists(LASTPASS):
         try:
@@ -291,32 +326,35 @@ def measure():
         except (OSError, ValueError):
             last = {}
     return {
-        'now': now, 'sha': sha, 'uni': uni, 'units_on_disk': total_units,
-        'native': len(native_paths), 'guest_shaped': guest_shaped,
-        'gold_all': len(gold_all), 'judged': len(judged), 'native_judged': len(native_judged),
-        'x64ok': x64ok, 'x64bad': x64bad, 'x64miss': x64miss,
-        'x86ok': x86ok, 'x86bad': x86bad, 'x86miss': x86miss,
-        'failed': len(failed), 'dll': dll, 'typed': t, 'blockers': blockers,
-        'items': items, 'last': last,
+        'now': datetime.datetime.now().strftime('%Y-%m-%d %H:%M JST'),
+        'sha': git('rev-parse', '--short', 'HEAD'),
+        'uni': uni, 'units_on_disk': len(unit_paths), 'registry_n': registry_n,
+        'native': len(native_paths), 'guest_shaped': len(guest_paths),
+        'native_entries': native_entries,
+        'gold_all': len(gold_all), 'judged': len(judged),
+        'native_judged': len(judged & native_entries), 'failed': len(failed),
+        'built': built, 'dll': ('LINKED (%s objects)' % n(objs)) if os.path.exists(dll)
+        else 'not linked', 'objs': objs,
+        'typed': typed_tables(), 'blockers': blockers, 'items': open_items(), 'last': last,
+        'build_mode': 'full build' if build else 'objects on disk (--no-build)',
     }
 
 
 def render(m):
-    uni = m['uni']
-    t = m['typed']
+    uni, t = m['uni'], m['typed']
+    x64, x86 = m['built'].get('x64', {}), m['built'].get('x86', {})
+
+    def errs(a):
+        return a.get('fail', 0) + a.get('unmeasured', 0)
     li = []
     ap = li.append
     ap('## Pandora XI: %.1f%% native, %.1f%% judged gold'
        % (pct(m['native'], uni), pct(m['native_judged'], uni)))
     ap('')
-    # pointer-width problems cannot be warnings here: tools/build.py promotes that whole family to
-    # -Werror, so a pointer-width defect shows up in the error count, never in a warning count.
-    ap('x64 DLL: %s | x64 errors %s%s | pointer-width warnings 0 (the family is -Werror) | '
-       'x86 errors %s | updated %s, commit %s'
-       % (m['dll'], n(m['x64bad']),
-          (' (%s unmeasured)' % n(m['x64miss'])) if m['x64miss'] else '',
-          n(m['x86bad']) + ((', %s unmeasured' % n(m['x86miss'])) if m['x86miss'] else ''),
-          m['now'], m['sha']))
+    ap('x64 DLL: %s | x64 errors %s | pointer-width warnings 0 (the family is -Werror; %s of those '
+       'errors name a pointer-width cast) | x86 errors %s | measured by a %s of all %s units'
+       % (m['dll'], n(errs(x64)), n(x64.get('ptrw', 0)), n(errs(x86)),
+          m['build_mode'], n(m['units_on_disk'])))
     ap('')
     ap('```')
     ap('native   %s %5.1f%%  %s / %s functions'
@@ -325,8 +363,7 @@ def render(m):
        % (bar(pct(m['native_judged'], uni)), pct(m['native_judged'], uni),
           n(m['native_judged']), n(uni)))
     ap('typed    %s %5.1f%%  %s / %s classes'
-       % (bar(pct(t['classes_typed'], t['classes_known'])),
-          pct(t['classes_typed'], t['classes_known']),
+       % (bar(pct(t['classes_typed'], t['classes_known'])), pct(t['classes_typed'], t['classes_known']),
           n(t['classes_typed']), n(t['classes_known'])))
     ap('```')
     ap('')
@@ -337,8 +374,8 @@ def render(m):
     ap('| of which judged gold | %s | %.1f%% |'
        % (n(m['native_judged']), pct(m['native_judged'], m['native'] or 1)))
     ap('| compiled x64, not judged yet | %s | %.1f%% |'
-       % (n(max(m['x64ok'] - m['native_judged'], 0)),
-          pct(max(m['x64ok'] - m['native_judged'], 0), uni)))
+       % (n(max(x64.get('ok', 0) - m['native_judged'], 0)),
+          pct(max(x64.get('ok', 0) - m['native_judged'], 0), uni)))
     ap('| judged, failed (vendor lift is the reference) | %s | %.1f%% |'
        % (n(m['failed']), pct(m['failed'], uni)))
     ap('| still vendor lift, not native yet | %s | %.1f%% |'
@@ -347,7 +384,11 @@ def render(m):
     ap('')
     ap('| | |')
     ap('| :-- | --: |')
-    ap('| Classes typed / total known | %s / %s |' % (n(t['classes_typed']), n(t['classes_known'])))
+    ap('| Units on disk (generated, incl. %s still guest-shaped and listed) | %s |'
+       % (n(m['guest_shaped']), n(m['units_on_disk'])))
+    ap('| Registry entries (what nativeize shipped) | %s |' % n(m['registry_n']))
+    ap('| Classes typed / total known | %s / %s |'
+       % (n(t['classes_typed']), n(t['classes_known'])))
     ap('| Fields typed (pointer / float / int) | %s / %s / %s |'
        % (n(t['pointer']), n(t['float']), n(t['int'])))
     ap('| Unknown fields | %s |' % n(t['unknown_fields']))
@@ -357,26 +398,31 @@ def render(m):
     ap('')
     if m['blockers']:
         ap('Biggest blockers (top %d, units each): %s'
-           % (len(m['blockers']),
-              ' | '.join('%s %s' % (k, n(v)) for k, v in m['blockers'])))
+           % (len(m['blockers']), ' | '.join('%s %s' % (k, n(v)) for k, v in m['blockers'])))
         ap('')
     it = m['items']
-    ap('Open items: judge harness %s | float rule (docs/FLOAT_RULE.md) %s | '
-       'loaders (step 3) %s | platform (step 4) %s | renderer (step 5) %s'
+    ap('Open items: judge harness %s | float rule (docs/FLOAT_RULE.md) %s | loaders (step 3) %s | '
+       'platform (step 4) %s | renderer (step 5) %s'
        % (it['judge'], it['float'], it['loaders'], it['platform'], it['renderer']))
     ap('')
     if m['last']:
         ap('Last pass: %s, +%s native, +%s gold, x64 errors %s -> %s'
            % (m['last'].get('class', '?'), n(m['last'].get('native_delta', 0)),
-              n(m['last'].get('gold_delta', 0)),
-              m['last'].get('x64_before', '?'), m['last'].get('x64_after', '?')))
+              n(m['last'].get('gold_delta', 0)), m['last'].get('x64_before', '?'),
+              m['last'].get('x64_after', '?')))
     else:
-        ap('Last pass: not recorded yet (notes/last_pass.json)')
+        ap('Last pass: not recorded yet (run tools/status.py --record-pass "class=...")')
     ap('')
-    ap('Two numbers, on purpose: **native** is what the tree says it is; **judged gold** is what')
-    ap('the 32-bit judge proved equal to the original and that survived the sabotage control.')
-    ap('Compiled is a third, separate number (x64 %s ok, x86 %s ok of %s units on disk).'
-       % (n(m['x64ok']), n(m['x86ok']), n(m['units_on_disk'])))
+    ap('Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);')
+    ap('**judged gold** is what the 32-bit judge proved equal to the original and that survived the')
+    ap('sabotage control. Compiled is a third: x64 %s ok / %s fail, x86 %s ok / %s fail.'
+       % (n(x64.get('ok', 0)), n(errs(x64)), n(x86.get('ok', 0)), n(errs(x86))))
+    if x64.get('unmeasured') or x86.get('unmeasured'):
+        ap('')
+        cause = ('not compiled this run (--no-build)' if not m['build_mode'].startswith('full')
+                 else 'the compiler gave no answer')
+        ap('> UNMEASURED: %s (x64) and %s (x86) units were %s. Those are NOT counted as ok.'
+           % (n(x64.get('unmeasured')), n(x86.get('unmeasured')), cause))
     return '\n'.join(li)
 
 
@@ -396,26 +442,36 @@ def install(board_text):
             i += 1
         pre = '\n'.join(lines[:i + 1])
         rest = '\n'.join(lines[i + 1:])
-    new = pre + '\n' + BEGIN + '\n\n' + board_text + '\n\n' + END + '\n' + rest
-    open(README, 'w', encoding='utf-8', newline='\n').write(new)
+    open(README, 'w', encoding='utf-8', newline='\n').write(
+        pre + '\n' + BEGIN + '\n\n' + board_text + '\n\n' + END + '\n' + rest)
     return len(board_text.splitlines())
 
 
 def main():
-    check = '--check' in sys.argv
-    m = measure()
-    board_text = render(m)
-    if not check:
-        install(board_text)
-        update_history({
-            'day': m['now'].split()[0],
-            'native': str(m['native']),
-            'judged_gold': str(m['native_judged']),
-            'change': 'commit %s' % m['sha'],
-        })
-    print(board_text)
-    print('\n[status] %d lines written to README.md%s'
-          % (len(board_text.splitlines()), ' (--check, not written)' if check else ''))
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--check', action='store_true')
+    ap.add_argument('--no-build', action='store_true')
+    ap.add_argument('--commit-line', action='store_true')
+    ap.add_argument('--record-pass', default=None)
+    a = ap.parse_args()
+    if a.record_pass:
+        record_pass(a.record_pass)
+        print('[status] notes/last_pass.json recorded')
+    m = measure(build=not a.no_build)
+    if a.commit_line:
+        x64 = m['built'].get('x64', {})
+        print('x64 errors %d | native typed C %d (units on disk %d) | judged gold %d'
+              % (x64.get('fail', 0) + x64.get('unmeasured', 0), m['native'],
+                 m['units_on_disk'], m['native_judged']))
+        return 0
+    board = render(m)
+    if not a.check:
+        install(board)
+        update_history({'day': m['now'].split()[0], 'native': str(m['native']),
+                        'judged_gold': str(m['native_judged']), 'change': 'commit %s' % m['sha']})
+    print(board)
+    print('\n[status] %d lines %s README.md'
+          % (len(board.splitlines()), 'NOT written (--check)' if a.check else 'written to'))
     return 0
 
 
