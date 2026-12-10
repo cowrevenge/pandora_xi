@@ -336,7 +336,7 @@ def measure(build=True, archs=('x64', 'x86')):
         'built': built, 'dll': ('LINKED (%s objects)' % n(objs)) if os.path.exists(dll)
         else 'not linked', 'objs': objs,
         'typed': typed_tables(), 'blockers': blockers, 'items': open_items(), 'last': last,
-        'build_mode': 'full build' if build else 'objects on disk (--no-build)',
+        'build_mode': 'full build' if build else 'existing objects on disk',
     }
 
 
@@ -352,7 +352,7 @@ def render(m):
        % (pct(m['native'], uni), pct(m['native_judged'], uni)))
     ap('')
     ap('x64 DLL: %s | x64 errors %s | pointer-width warnings 0 (the family is -Werror; %s of those '
-       'errors name a pointer-width cast) | x86 errors %s | measured by a %s of all %s units'
+       'errors name a pointer-width cast) | x86 errors %s | measured by %s (all %s units on disk)'
        % (m['dll'], n(errs(x64)), n(x64.get('ptrw', 0)), n(errs(x86)),
           m['build_mode'], n(m['units_on_disk'])))
     ap('')

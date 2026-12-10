@@ -299,3 +299,29 @@ zero.
 single-occurrence typed-class field decisions, i.e. goal step 1. 415 shipped files still carry a
 guest shape and are listed, not counted. One unit shipped with an unterminated comment; the emitter
 should balance it and say so - still open.
+
+## 2026-12-10 (pass 7) - the map was lying, so I fixed the map
+
+**Class taken:** the biggest bucket, `guest frame not modelled` (5,470 downstream). It did not
+survive contact with the data. `build/helper_namer.py` prints what the gate's *generic* pattern
+actually catches in the 1,974 units that carry `vendor helper call (not modelled)`:
+
+    2081 cow_thiscall  1971 cow_call_regs  570 cow_fastcall  551 cow_stdcall
+     221 cow_thiscall_cdecl  219 cow_bridge_indirect  173 cow_cdecl  163 cow_faddp
+
+Seven of those are **call helpers that already have their own label**. The generic pattern did not
+exclude them, so every unit waiting on a callee was also told it was waiting on a mystery helper -
+and `take the class blocking the most of the build` is only actionable if the classes are true.
+
+**Changes (labelling only; nothing modelled that we cannot prove):** call helpers and
+`cow_bridge_indirect` are excluded from the generic helper pattern, `cow_bridge_indirect` gets
+`guest call (indirect bridge)`, and `cow_faddp`/`fsubp`/`fmulp`/`fdivp`/`fcompp`/`fldcw`/`fstcw`
+are labelled as x87 - which is where the next pass belongs, per docs/FLOAT_RULE.md. Controls pin
+each token to its label, including that a genuine unknown (`cow_something_unheard_of`) is still
+caught.
+
+**Measured:** no unit's bytes changed (`drop_changed_verdicts2 --since 4855566` reports 0), so gold
+stays 4,322 / judged gold among native 4,281, x64 errors 6, x86 6, DLL linked 5,685 objects.
+**The real blocker, now correctly named:** units waiting on a guest call whose callee is not native
+- hot waits `0x10311bf0` (753 callers), `0x102858b0` (311), `0x10152ef0` (260). Pass 8 is the chain
+release, not a new rewrite rule.

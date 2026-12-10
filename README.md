@@ -14,11 +14,13 @@
 
 
 
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 24.5% native, 19.9% judged gold
 
-x64 DLL: LINKED (5,711 objects) | x64 errors 6 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 6 | measured by a objects on disk (--no-build) of all 5,691 units
+x64 DLL: LINKED (5,711 objects) | x64 errors 6 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 6 | measured by existing objects on disk (all 5,691 units on disk)
 
 ```
 native   #####...............  24.5%  5,276 / 21,505 functions
@@ -50,7 +52,7 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: nested x87 calls (fr/fpush inside their own arguments) and boundary-macro arguments converted by a balanced scan, +59 native, +18 gold, x64 errors 7 -> 6
+Last pass: gate labelling: a guest call helper is no longer called a vendor helper (cow_faddp to x87, cow_bridge_indirect to guest call), +0 native, +0 gold, x64 errors 6 -> 6
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
@@ -59,6 +61,8 @@ sabotage control. Compiled is a third: x64 5,685 ok / 6 fail, x86 5,685 ok / 6 f
 > UNMEASURED: 6 (x64) and 6 (x86) units were not compiled this run (--no-build). Those are NOT counted as ok.
 
 <!-- PANDORA-STATUS:END -->
+
+
 
 
 
