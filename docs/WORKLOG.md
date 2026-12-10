@@ -1190,3 +1190,66 @@ callers, and `0x10311bf0` -> `0x10312eed` behind 977); SIMD 152; `esp used beyon
 the import class (69 units, APIs named in the vendor's own comments); the 29 uncovered bridge types; the
 2 double-alias words; `runtime/xi_image.c`'s two zeros until the DAT loader runs (step 3, board: NOT
 STARTED).
+
+## Pass 16 opened on goal step 1, and stopped at the evidence (2026-12-11)
+
+**Class taken:** the untyped-field class - `offset 0x.. not typed on <Class>`. It is the brief's own step 1
+in disguise: **435 units** wait on it across 642 clauses, headed by `CMoProcessor` (52 clauses, 24 units),
+`XiAtelBuff` 33, `XiActor` 29, `XiFileManager` 21, `CTkMenuMng` 18.
+
+I started with the biggest single-lever bottom instead, and the answer came back "not a rule":
+`1031d077` - which gates `10312f57`/`10312faf` → `10312eed` → `10311bf0`, **977 callers** - is an IAT thunk
+(`target = rd32(COW_IMG(0x10329188u))`, then `cow_stdcall(g, target, 1u, arg)`). Calling the real Win32
+API is what a real 64-bit DLL should do, **but the judge's original side does not execute imports, it
+answers them** (`judge_import_pops.h`, and the five pinned `on_call` imports). So a native unit that calls
+the live API is compared against a stubbed return, and the disagreement would be systematic rather than
+informative. That makes the import class a harness decision - which side answers, and does the native unit
+go through the same answering mechanism - not something to paper over with a rewrite rule. Left named, not
+guessed.
+
+**Then I priced the field class properly** (`build/field_evidence.py`, which prints every way the waiting
+units touch each offset, because the brief demands evidence and `mine_fields.py` already encodes the rules:
+float = `rdf32/rdf64`; pointer = the value is used as an address; int = everything else with the width from
+the read size; and, deliberately, `rd32(self + K) == 0` is **not** evidence of a pointer). For
+`CMoProcessor`, whose struct currently has 7 typed fields, the missing offsets are not scalar fields at
+all:
+
+```
+0x890   wr32(sp0 + 0xcu, self + 0x890u);                     wrf32(self + 0x8b0u, (float)d2);
+0x8d0   cow_thiscall(g, rd32(t7 + 0x24u), self, 3, arg1, self + 0x8d0u, self + 0x890u);
+        cow_thiscall(g, rd32(edi + 0x24u), self, 3, arg1, eax, self + 0x8d0u);
+```
+
+The value stored or passed is the **address of an embedded sub-object**, not the contents of a word. Under
+the brief's rules that reads as "pointer", but the honest C is a member the rewriter must take the address
+of - which means two things at once: `types/classes.h` must model the sub-object (an embedded struct at a
+fixed offset, with its own `offsetof`/`sizeof` checks in `types/check32.c`), and the rewriter needs an
+address-of-field form it does not have today. `0x8b0` is the one genuine scalar in that sample and it is a
+**float** (`wrf32`), which is exactly the kind of field the board's float count should grow by.
+
+**Why I stopped there rather than ship.** `types/fields.csv` drives `types/classes.h`, which drives the
+board's `typed classes`, `fields typed (pointer/float/int)` and `Conflicts` numbers, and the class layout
+nativeize trusts when it emits `this->field`. Pasting `int` at `0x890`/`0x8d0` to unblock 24 units would
+have recorded a kind the evidence does not support, silently fixed a `conflict` row at `0x0` by overriding
+it, and made the typed figure a number we cannot publish - the specific failure the standing rules warn
+about ("unknowns are listed, never guessed"; "judged and compiled are two numbers"). The sub-object +
+address-of work is the right pass 16, and it deserves the same measure-first treatment the last five rules
+got: price the forms, write the struct with its checks, add one emitter, and let the judge decide.
+
+**State left clean and pushed:** native **6,432 / 21,505 (29.9%)**, judged gold **4,552 (21.2%)**, x64
+errors **0**, pointer-width warnings **0**, x86 errors **0**, x64 DLL **LINKED (7,163 objects, 0 linker
+errors)**, judge queue `todo 0`, eleven controls passing, `notes/judged.json` committed with the push.
+
+**Pass 16 queue, in the order the evidence supports:**
+1. Embedded sub-objects: model them in `classes.h` with `offsetof`/`sizeof` checks, and give the rewriter
+   an address-of-field form for `self + 0xN` used as a value. Unblocks the `CMoProcessor` 24 units and the
+   same shape across `XiAtelBuff` (33) / `XiActor` (29) / `XiFileManager` (21).
+2. The one genuine scalar found (`CMoProcessor +0x8b0`, float) and any other `wrf32`/`rdf32` offsets the
+   collector reports - those can go into `fields.csv` today with their evidence and `example_fn`.
+3. Resolve the `conflict` rows (1,245 of them, including `CMoProcessor +0x0`) rather than override them, so
+   the board's Conflicts figure goes down for a reason.
+4. The import class **after** deciding which side answers imports; until then `1031d077`'s chain (977
+   callers) stays named, not guessed.
+5. Then the standing list: `bridge target not native yet` 3,585, SIMD 152, `esp used beyond a push or a
+   slot` 147, the 29 uncovered bridge types, the 2 double-alias words, and `runtime/xi_image.c`'s two zeros
+   until the DAT loader runs.
