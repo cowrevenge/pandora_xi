@@ -1,0 +1,21 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a5680.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiControlActor_XiControlActor_forward_to_ActorHandle_Destructor_100a5680.h"
+#include "ActorHandle_Destructor_100814e0.h"
+
+void XiControlActor_XiControlActor_forward_to_ActorHandle_Destructor(struct XiControlActor *self, uint32_t in_eax, uint32_t in_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t ecx;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    if ((XI_GLOBAL(uint32_t, 0x10487f18u)) & 1u) goto L_100a569e;
+    ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f18u));
+    XI_GLOBAL(uint32_t, 0x10487f18u) = (uint8_t)((uint8_t)(ecx | 1u));
+;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    return;
+L_100a569e: ;
+    return;
+}

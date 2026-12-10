@@ -397,6 +397,7 @@ entry,state,why,blocks,clean,decided_by
 10074280,nocompile,compile_blocked,,,judge
 100743d0,error,link_error,,,judge
 10074650,nocompile,compile_blocked,,,judge
+100747d0,fail,fault,0/9,,judge
 100747f0,fail,eax,17/29,723,judge
 10074850,fail,out-of-region write,10/10,949,judge
 10074870,nocompile,compile:C2197,,,judge
@@ -418,6 +419,7 @@ entry,state,why,blocks,clean,decided_by
 10081600,fail,call count,26/59,44,judge
 100816c0,fail,fault,9/26,75,judge
 10081780,fail,esp,0/3,,judge
+100817a0,fail,eax,0/10,,judge
 10081b30,fail,memory,5/14,22,judge
 10081ec0,nocompile,compile_blocked,,,judge
 10081ed0,nocompile,compile_blocked,,,judge
@@ -575,7 +577,9 @@ entry,state,why,blocks,clean,decided_by
 100a4b90,fail,fault,0/11,,judge
 100a4bc0,nocompile,compile:C2197,,,judge
 100a5660,fail,esp,0/3,,judge
+100a5680,fail,eax,0/10,,judge
 100a56b0,fail,esp,0/3,,judge
+100a56d0,fail,eax,0/10,,judge
 100a5700,fail,esp,0/3,,judge
 100a5720,fail,esp,0/3,,judge
 100a57c0,nocompile,compile_blocked,,,judge
@@ -958,6 +962,7 @@ entry,state,why,blocks,clean,decided_by
 101091a0,fail,eax,5/5,76,judge
 101093f0,fail,fault,27/27,548,judge
 10109570,nocompile,compile_blocked,,,judge
+101095d0,fail,eax,0/15,,judge
 10109730,nocompile,compile_blocked,,,judge
 10109830,nocompile,compile_blocked,,,judge
 10109880,nocompile,compile_blocked,,,judge
@@ -1267,6 +1272,7 @@ entry,state,why,blocks,clean,decided_by
 10152dc0,fail,esp,0/3,,judge
 10152e00,fail,esp,0/3,,judge
 10152e40,fail,esp,0/3,,judge
+10152e80,fail,call count,3/3,105,judge
 10152ec0,fail,esp,0/3,,judge
 10153090,fail,edx,0/46,,judge
 10153100,fail,fault,12/12,81,judge
@@ -1510,6 +1516,7 @@ entry,state,why,blocks,clean,decided_by
 1019eac0,fail,esp,0/3,,judge
 1019f490,unjudged,link_error,,,judge
 1019f6b0,fail,esp,0/3,,judge
+1019f6d0,fail,eax,0/10,,judge
 101a0a40,fail,call count,9/9,70,judge
 101a1400,timeout,loop_timeout,,,judge
 101a1790,fail,fault,0/30,,judge
@@ -1612,6 +1619,7 @@ entry,state,why,blocks,clean,decided_by
 101c96d0,fail,callee-saved register,0/67,,judge
 101cba50,error,link_error,,,judge
 101cba80,error,link_error,,,judge
+101cbbe0,fail,fault,12/15,17,judge
 101cbc70,fail,call count,28/28,152,judge
 101cbcb0,fail,eax,28/28,103,judge
 101cbcf0,fail,call count,28/28,99,judge
@@ -2144,6 +2152,7 @@ entry,state,why,blocks,clean,decided_by
 1027c6e0,error,link_error,,,judge
 1027d100,fail,st0,6/16,5,judge
 1027d290,fail,fault,30/40,44,judge
+1027e080,fail,fault,0/16,,judge
 1027e1d0,nocompile,compile_blocked,,,judge
 1027e470,fail,memory,18/18,129,judge
 1027edd0,fail,eax,0/73,,judge
@@ -2183,6 +2192,7 @@ entry,state,why,blocks,clean,decided_by
 1028dbd0,fail,memory,19/24,3,judge
 1028dc40,fail,out-of-region write,21/21,292,judge
 1028de60,error,link_error,,,judge
+1028e370,fail,fault,0/24,,judge
 1028ec00,fail,out-of-region write,5/5,1307,judge
 1028ece0,nocompile,compile:C4013,,,judge
 1028f200,fail,eax,9/9,11,judge
@@ -2201,6 +2211,7 @@ entry,state,why,blocks,clean,decided_by
 10291620,error,link_error,,,judge
 102916b0,error,link_error,,,judge
 102916d0,error,link_error,,,judge
+10291ef0,fail,memory,0/13,,judge
 10291f20,fail,out-of-region write,7/7,1340,judge
 102934d0,fail,st0,3/3,14,judge
 102934e0,fail,fault,0/37,,judge
@@ -2262,8 +2273,10 @@ entry,state,why,blocks,clean,decided_by
 102acba0,error,link_error,,,judge
 102acf60,error,link_error,,,judge
 102adb20,fail,fault,0/88,,judge
+102af190,fail,fault,0/17,,judge
 102af780,fail,eax,11/19,32,judge
 102b2a30,error,link_error,,,judge
+102b2c50,fail,fault,0/13,,judge
 102b32e0,fail,memory,31/35,39,judge
 102b3c00,fail,eax,19/19,243,judge
 102b4f30,fail,st0,0/10,,judge

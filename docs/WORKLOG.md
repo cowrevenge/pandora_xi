@@ -1106,3 +1106,87 @@ judge store are currently clean and pushed.
 State at this point: **native 6,431 / 21,505 (29.9%), judged gold 4,552 (21.2%)**, x64 errors 0,
 pointer-width warnings 0, x86 errors 0, x64 DLL LINKED from 7,150 objects with 0 linker errors, judge
 queue `todo 0`, ten controls passing, tree clean and pushed.
+
+## Pass 15 (2026-12-11): the tail call nobody had ever parsed, and the tool that ate the board's number
+
+**Class taken:** `guest plumbing left after rewrite`, its tail-call bucket. The rewriter refused
+`cow_tailcall` with a shape (`guest call shape cow_tailcall (not modelled by this pass)`) and - the part
+that made it a bucket instead of a cause - **nothing had ever parsed it**: `find_call_sites` did not
+include the helper, so the site was invisible to the cause recorder. 526 units carried that name.
+
+**Priced first** (`build/price_tailcall.py`, reading the vendor bodies and the registry): 610 real sites,
+372 with a constant target, **99 whose target is already native**, and of those 99 **74 are `void`**. The
+contract came from the vendor (`layout/cow_rise.h`, read only): `cow_tailcall(g, target, eax, ecx, edx)`
+sets the three registers, calls, and sets `cow_away` - "the target runs on the caller's return address
+and arguments and **returns for us**". So the native form is a `return`, not a call whose value we use.
+
+**What the rule checks instead of assuming.** `build/patch_tailcall.py` adds the helper to the site finder
+and a `cow_tailcall` branch to `callN_sub` (reusing its arithmetic rather than re-inventing it: the object
+is `ecx`, leading parameters come from the `ecx/edx/eax` slots, and a callee declaring more than that is a
+real disagreement), then three guards before it emits anything:
+
+  * the site must be a **statement** (we write `return ...` / `...; return`, which rely on the guest's `;`
+    sitting just after the span) - the lesson pass 12b already paid for;
+  * this unit must **not still owe register outputs**: after a jmp nobody fills `*out_eax`;
+  * the **return kinds must agree**. `void -> void` becomes the call and a bare return; `value -> value`
+    becomes `return f(x)`; a mismatch refuses naming both. That third guard is the whole pass: a void
+    callee cannot hand us the `u32` our contract promises, because the guest read it out of `eax` *after*
+    the callee returned, and a native unit has no such register left. Shipping it would compile, would
+    judge gold on states that never reach it, and would be wrong in the DLL.
+
+**A bug in my own text, caught by the compiler.** Two x64 errors appeared, both `expected expression`:
+
+```
+return return CTkItemData_do_..._inner_step(ecx + 0x10u, in_edx);
+return (uint32_t)(uintptr_t)(return GNString_GetAt(...));
+```
+
+The lift had already written `return cow_tailcall(...)`, and my guard only looked **forwards** for the
+semicolon. `build/patch_tailcall_inreturn.py` adds `_inside_return(out, s)` - walk back to the start of the
+statement (the last `;{}:`) and look for a `return` in what remains - and when it's there the rule emits
+the plain call and lets the guest's own `return` do its job. `void` under a `void` unit is legal as
+`return <void call>;` (C99 6.8.6.4), which is also precisely what the guest did. The two units are now
+**pinned in the control** with an arm that asserts no `return return` and no `return` inside a cast, and
+compiles both targets.
+
+**Then my own tool ate the board's judged number, and the reason matters.** After the drain I ran
+`build/which_untrusted.py`, and the board came back `of which judged gold | 0`. The store was healthy
+(gold 4,572, 4,571 in the verified set) - what had vanished was the `verified` **flag on the rows**, which
+is what `tools/status.py` reads. `which_untrusted.py` calls `JN.run`, and `JN.run` rewrites
+`verdicts.json` from the prover's own row dicts, which carry no `verified` key - the exact failure
+`build/stamp_judged.py`'s own docstring describes. I had run the probe *after* the last stamp. The rule
+"stamp after the last writer" was right; what was wrong was treating a diagnostic as a non-writer. Fixed
+in depth: the tool now stamps the store itself on the way out, and the board reads 4,552 again.
+
+**Numbers** (`tools/status.py`, full build of every unit on disk):
+
+| | pass 14 end | pass 15 end |
+| :-- | --: | --: |
+| native typed C | 6,431 | 6,432 (+1) |
+| units on disk | 7,133 | 7,146 |
+| judged gold (of native) | 4,552 | 4,552 |
+| judged, failed (vendor lift is the reference) | 2,573 | 2,586 |
+| store gold / verified | 4,572 / 4,571 | 4,572 / 4,571 |
+| x64 errors / x86 errors | 0 / 0 | **0 / 0** (2 appeared from this class and were fixed) |
+| x64 DLL | LINKED (7,150) | **LINKED (7,163 objects, 0 linker errors)** |
+| guest plumbing left after rewrite | 1,606 | **1,305 (-301)** |
+
+**The number I am not going to dress up.** This pass released **one** unit. It removed a bucket from
+301 units and turned `cow_tailcall` from an unparsed shape into a named cause with three possible
+refusals, which is what the next passes plan against - but by the board's headline it is +1 native and +0
+gold, and that is the honest size of it. The 13 units it did ship judged **fail**, are listed in
+`notes/NOT_SHIPPED.csv` (2,591 rows), and keep the vendor lift as their reference. The one gold row still
+without a durable control record is `10015340`, the known suspect in `notes/JUDGE_SUSPECTS.csv` - no new
+suspect appeared.
+
+Eleven controls pass against the shipped text: the ten from pass 14 plus `control_tailcall` (its own
+arms are derived from the vendor source and the registry, so they survive the census row disappearing).
+
+**Left open, named for pass 16.** the virtual-call decision (238 computed tail targets and the ~700-unit
+`PLUMB[guest call helper, bare Guest pointer g]` bucket - how native code calls a guest address: a
+function-pointer field typed in `types/classes.h`, or a dispatch table over the registry);
+`bridge target not native yet` 3,585 (release ORDER; hot bottoms `0x102858b0` 122 and `0x10118f70` 117
+callers, and `0x10311bf0` -> `0x10312eed` behind 977); SIMD 152; `esp used beyond a push or a slot` 147;
+the import class (69 units, APIs named in the vendor's own comments); the 29 uncovered bridge types; the
+2 double-alias words; `runtime/xi_image.c`'s two zeros until the DAT loader runs (step 3, board: NOT
+STARTED).

@@ -1,12 +1,12 @@
 {
-  "class": "caller word float/int conflict (239, now off the blocker list)",
-  "class_reason": "the frame pass refused a caller word used as both float and uint32_t because a parameter has one C type, but the guest kept 32 BITS there and looked at them twice, so a conversion would lose what the other view reads",
-  "native_delta": 4,
+  "class": "guest plumbing left after rewrite, the tail-call bucket (cow_tailcall, which nothing had ever parsed)",
+  "class_reason": "the lift emits return cow_tailcall(g,T,eax,ecx,edx) and the rewriter refused it as a shape, so 526 units carried a bucket name instead of a cause",
+  "native_delta": 1,
   "gold_delta": 0,
-  "judged_delta": 19,
-  "x64_before": 0,
+  "judged_delta": 13,
+  "x64_before": 2,
   "x64_after": 0,
-  "choices": "cross the slot as raw uint32_t and give each use its view through xi_as_f32 or the new xi_as_u32 (both union reads, not casts, per docs/FLOAT_RULE.md)",
-  "recorded_at": "2026-12-11 06:25 JST",
-  "recorded_at_commit": "41c835a"
+  "choices": "parse it and make a tail call to a native unit a return, but require the return kinds to agree and the unit to owe no register outputs (74 of the 99 ready targets are void, so a mismatch is refused with both kinds named)",
+  "recorded_at": "2026-12-11 07:04 JST",
+  "recorded_at_commit": "e8bc9c5"
 }
