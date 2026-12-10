@@ -1,10 +1,10 @@
 {
-  "class": "the vendor divide helpers are arithmetic, not the guest model (pass 4)",
+  "class": "naming the vendor helper bucket and transcribing cow_dlo/cow_dhi (pass 5)",
   "class_reason": "refusal census is a dependency list: 4,931+4,588+3,781 callee-not-native clauses, 1,880 callee-declares-registers, 753 units wait on one address",
-  "native_delta": 27,
-  "gold_delta": 12,
-  "judged_delta": 12,
-  "x64_before": 11,
+  "native_delta": 0,
+  "gold_delta": 8,
+  "judged_delta": 7,
+  "x64_before": 7,
   "x64_after": 7,
   "choices": [
     "SIMD (g->mm, g->xmm) refused BY NAME instead of dissolving into the generic g-> bucket, per docs/FLOAT_RULE.md rule 5",
@@ -16,6 +16,6 @@
     "the callee signature is read from the generated header, not the registry counters (which miss x87 parameters) - fill or refuse, never emit a short call",
     "the final gate catches any unmodelled cow_* call by name, so a vendor helper cannot ship again"
   ],
-  "recorded_at": "2026-12-10 18:17 JST",
-  "recorded_at_commit": "f1622d6"
+  "recorded_at": "2026-12-10 18:31 JST",
+  "recorded_at_commit": "20bd667"
 }

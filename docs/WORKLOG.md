@@ -229,3 +229,37 @@ x86 10 -> **6**; unmeasured 0 on both; DLL **LINKED, 5,553 objects, 0 linker err
 **Left, named.** 7 x64 failures (`buf`/`eax` undeclared, and single-occurrence pointer/int mixes in
 typed-class field access - goal step 1 work), 43 rows still queued for judging (resumable), and the
 divide model deliberately not raising `#DE`.
+
+## 2026-12-10 (pass 5) - the labels were the work
+
+**Class taken:** the bucket that `build/block_radius.py` and the census both put behind the
+callee-wait: `guest plumbing left after rewrite: vendor helper call` (1,570 clauses). Naming its
+members showed almost none of it was a vendor helper at all:
+
+    cow_dhi 11   cow_append_string 3   cow_repne_scasb_find_zero 3   cow_fn_<hex> many
+    and 564 units refused for `x87 opcode not modelled: leftover` - which names nothing
+
+**Decisions (each keeps the vendor read only and the numbers honest)**
+
+- `cow_dlo` / `cow_dhi` (the two halves of a double) are pure arithmetic, so they are transcribed
+  into `xi_native.h` - **inside** the `COW_LAYOUT_RISE_H` stand-down block, next to `cow_qhi`. The
+  control asserts they are inside it, because outside it the judge TU (which includes the vendor's
+  `layout/cow_rise.h` first) gets the `C2084 already has a body` error that once capped the whole
+  board. No shipped unit called them, so this is latent-correctness, not a rescue.
+- A call to `cow_fn_<hex>` is a call to ANOTHER LIFTED UNIT: a guest call waiting for a callee, not
+  a helper mystery. `cow_append_string` / `cow_repne_scasb_find_zero` are guest STRING helpers.
+  Both now say so.
+- The x87 refusal names the surviving helper (`fr`, `fstcw`, ...) instead of `leftover`, per
+  docs/FLOAT_RULE.md rule 5.
+- `build/prune_stale_native3.py` deletes a shipped file whose entry is in the refusals list and
+  drops it from the registry. Four units were on disk as 'shipped' while the generator already
+  refused them - and four of my eleven x64 errors were those ghosts. Registry and disk now agree at
+  5,560, which is what lets the board's three numbers be trusted together.
+
+**Measured this pass** (full build, both widths, every unit on disk): native typed C 5,217;
+judged gold among native 4,263; gold overall 4,304 with 4,278 surviving sabotage; x64 errors 7,
+x86 6, unmeasured 0; x64 DLL LINKED, 5,553 objects, 0 linker errors. Judging queue drained to zero.
+
+**Next class, named with evidence:** 564 units refuse on a surviving `fr(g, expr)` - ordinary
+float-rounding calls our x87 pass should have taken. That is the x87/float-fidelity class, and
+`build/control_ptr_int2.py` is where its known-answer cases belong.

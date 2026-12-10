@@ -11,6 +11,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 24.3% native, 19.8% judged gold
@@ -19,16 +20,16 @@ x64 DLL: LINKED (5,579 objects) | x64 errors 7 | pointer-width warnings 0 (the f
 
 ```
 native   #####...............  24.3%  5,217 / 21,505 functions
-judged   ####................  19.8%  4,256 / 21,505
+judged   ####................  19.8%  4,263 / 21,505
 typed    #################...  86.5%  428 / 495 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 5,217 | 24.3% |
-| of which judged gold | 4,256 | 81.6% |
-| compiled x64, not judged yet | 1,297 | 6.0% |
-| judged, failed (vendor lift is the reference) | 1,246 | 5.8% |
+| of which judged gold | 4,263 | 81.7% |
+| compiled x64, not judged yet | 1,290 | 6.0% |
+| judged, failed (vendor lift is the reference) | 1,275 | 5.9% |
 | still vendor lift, not native yet | 16,288 | 75.7% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -47,7 +48,7 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: the vendor divide helpers are arithmetic, not the guest model (pass 4), +27 native, +12 gold, x64 errors 11 -> 7
+Last pass: naming the vendor helper bucket and transcribing cow_dlo/cow_dhi (pass 5), +0 native, +8 gold, x64 errors 7 -> 7
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
@@ -56,6 +57,7 @@ sabotage control. Compiled is a third: x64 5,553 ok / 7 fail, x86 5,554 ok / 6 f
 > UNMEASURED: 7 (x64) and 6 (x86) units were not compiled this run (--no-build). Those are NOT counted as ok.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
