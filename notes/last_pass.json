@@ -1,12 +1,12 @@
 {
-  "class": "guest plumbing left after rewrite, the tail-call bucket (cow_tailcall, which nothing had ever parsed)",
-  "class_reason": "the lift emits return cow_tailcall(g,T,eax,ecx,edx) and the rewriter refused it as a shape, so 526 units carried a bucket name instead of a cause",
-  "native_delta": 1,
-  "gold_delta": 0,
-  "judged_delta": 13,
-  "x64_before": 2,
+  "class": "untyped fields (goal step 1)",
+  "class_reason": "the miner could not see a float store through self (wrf32 and wrf64 were absent from OPS) nor an address-taken member, and threw away the vtable word it had already detected, so 435 units waited on fields nobody had asked about",
+  "native_delta": 2,
+  "gold_delta": 2,
+  "judged_delta": 2,
+  "x64_before": 1,
   "x64_after": 0,
-  "choices": "parse it and make a tail call to a native unit a return, but require the return kinds to agree and the unit to owe no register outputs (74 of the 99 ready targets are void, so a mismatch is refused with both kinds named)",
-  "recorded_at": "2026-12-11 07:04 JST",
-  "recorded_at_commit": "e8bc9c5"
+  "choices": "address-taken members get a subobject kind (uint8_t member plus an UNKNOWN row) instead of pasting int",
+  "recorded_at": "2026-12-11 08:33 JST",
+  "recorded_at_commit": "e3ee501"
 }

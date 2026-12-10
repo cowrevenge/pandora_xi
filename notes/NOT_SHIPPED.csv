@@ -11,7 +11,7 @@ entry,state,why,blocks,clean,decided_by
 10002e10,fail,st0,3/3,10,judge
 10003640,fail,esp,0/3,,judge
 100037d0,fail,call count,23/65,112,judge
-10004e90,nocompile,compile:C2197,,,judge
+10004e90,fail,fault,0/11,,judge
 100050a0,fail,eax,10/10,285,judge
 10005100,fail,eax,10/10,182,judge
 100055a0,fail,fault,0/24,,judge
@@ -20,12 +20,12 @@ entry,state,why,blocks,clean,decided_by
 10008870,fail,edx,5/5,105,judge
 10008890,fail,eax,5/5,68,judge
 100088b0,fail,eax,0/5,,judge
-10009620,nocompile,compile:C2197,,,judge
+10009620,fail,memory,0/7,,judge
 10009750,nocompile,compile_blocked,,,judge
 1000bdb0,fail,fault,0/31,,judge
 1000d2e0,fail,eax,4/4,7,judge
 1000d2f0,fail,eax,4/4,3,judge
-1000d400,nocompile,compile:C2197,,,judge
+1000d400,fail,out-of-region write,29/170,866,judge
 10010340,fail,esp,0/3,,judge
 10010360,fail,esp,0/3,,judge
 10010700,fail,eax,0/87,,judge
@@ -52,12 +52,12 @@ entry,state,why,blocks,clean,decided_by
 10017100,fail,eax,25/25,21,judge
 10018350,fail,memory,12/12,76,judge
 10018390,fail,fault,0/38,,judge
-10018410,nocompile,compile:C2197,,,judge
+10018410,fail,memory,4/4,77,judge
 10018430,fail,fault,0/20,,judge
 10018550,fail,memory,10/10,84,judge
-10018590,nocompile,compile:C2197,,,judge
+10018590,fail,memory,4/4,72,judge
 10018c50,fail,fault,0/16,,judge
-10018ce0,nocompile,compile:C2197,,,judge
+10018ce0,fail,fault,0/10,,judge
 100192f0,fail,esp,0/3,,judge
 100194e0,fail,esp,0/3,,judge
 10019600,fail,call count,23/23,69,judge
@@ -73,8 +73,8 @@ entry,state,why,blocks,clean,decided_by
 1001e070,fail,memory,11/11,8,judge
 1001e2f0,fail,eax,0/15,,judge
 1001e380,fail,fault,0/13,,judge
-1001e3d0,nocompile,compile:C2197,,,judge
-1001e3f0,nocompile,compile:C2197,,,judge
+1001e3d0,fail,fault,0/11,,judge
+1001e3f0,fail,fault,0/9,,judge
 1001e4d0,fail,fault,0/11,,judge
 1001e4f0,fail,fault,0/50,,judge
 1001e6c0,fail,esp,0/4,,judge
@@ -124,8 +124,8 @@ entry,state,why,blocks,clean,decided_by
 100276a0,fail,eax,0/24,,judge
 100278e0,fail,fault,0/22,,judge
 100279f0,fail,eax,0/35,,judge
-10027cd0,nocompile,compile:C2197,,,judge
-10027cf0,nocompile,compile:C2197,,,judge
+10027cd0,gold,,11/11,100,judge
+10027cf0,gold,,9/9,100,judge
 10027e90,fail,fault,0/72,,judge
 10027f60,fail,fault,0/89,,judge
 10028050,fail,fault,0/89,,judge
@@ -169,7 +169,7 @@ entry,state,why,blocks,clean,decided_by
 1002c710,fail,fault,0/8,,judge
 1002c800,fail,eax,0/26,,judge
 1002c870,fail,eax,4/4,8,judge
-1002cb80,nocompile,compile:C2197,,,judge
+1002cb80,unjudged,awaiting_solo,,,judge
 10030b50,fail,eax,6/13,24,judge
 10030f80,fail,eax,6/19,41,judge
 10032a40,fail,fault,7/7,74,judge
@@ -195,7 +195,7 @@ entry,state,why,blocks,clean,decided_by
 10036820,fail,eax,2/6,,judge
 10036980,fail,memory,0/5,,judge
 100369a0,fail,call count,10/14,161,judge
-100395b0,nocompile,compile:C2197,,,judge
+100395b0,fail,fault,5/9,9,judge
 100397a0,fail,fault,0/52,,judge
 10039810,nocompile,compile:C2197,,,judge
 10039900,nocompile,compile:C2197,,,judge
@@ -270,6 +270,7 @@ entry,state,why,blocks,clean,decided_by
 10057100,nocompile,compile_blocked,,,judge
 10057150,nocompile,compile_blocked,,,judge
 100571a0,nocompile,compile_blocked,,,judge
+10057bd0,nocompile,compile:C2197,,,judge
 10057c00,nocompile,compile:C1083,,,judge
 1005dff0,nocompile,compile_blocked,,,judge
 1005e130,nocompile,compile:C2197,,,judge
@@ -362,10 +363,16 @@ entry,state,why,blocks,clean,decided_by
 1006d980,fail,memory,20/20,8,judge
 1006e8f0,fail,fault,0/44,,judge
 1006f610,fail,fault,0/32,,judge
+1006fb80,fail,fault,0/20,,judge
+1006fbc0,fail,fault,0/20,,judge
+1006fc00,fail,fault,0/20,,judge
 1006fdf0,fail,fault,0/44,,judge
 100707c0,fail,fault,0/32,,judge
 10070870,fail,eax,0/28,,judge
 10070920,fail,fault,0/20,,judge
+10070c20,fail,fault,0/20,,judge
+10070c60,fail,fault,0/20,,judge
+10070ca0,fail,fault,0/20,,judge
 10070da0,fail,fault,0/44,,judge
 100711d0,nocompile,compile:C2197,,,judge
 100711e0,nocompile,compile:C2197,,,judge
@@ -1304,6 +1311,7 @@ entry,state,why,blocks,clean,decided_by
 10156bb0,fail,esp,0/3,,judge
 10157310,error,link_error,,,judge
 101576f0,fail,call count,7/17,34,judge
+10157720,fail,memory,0/23,,judge
 10157780,fail,fault,17/25,380,judge
 101577d0,nocompile,compile:C2197,,,judge
 101577f0,nocompile,compile:C2197,,,judge

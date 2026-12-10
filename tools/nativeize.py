@@ -3137,10 +3137,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                     'c0', 'c1', 'c2', 'c3', 'fswx')
                else ('(uint16_t)' if r == 'fcw' else ''))
         tail += '    g->%s = %sout_%s_v;\n' % (r, _cw, r)
+    def _shim_arg(p):
+        # the object, when the lift took it as a DECLARED parameter, was declared by the parameter
+        # loop with the type our typing gave it, so the shim converts the guest value the same way -
+        # not as uint32_t *, which is what the first version did while the native parameter is
+        # `struct X *` (0x10057bd0, MSVC C2197 too many arguments, pass 16)
+        if self_var and p == self_var and _self_declared:
+            return (('XI_PTR(unsigned char *, %s)' % p) if untyped_self
+                    else 'XI_CAST(struct %s *, %s)' % (cls_name, p))
+        return ('XI_PTR(uint32_t *, %s)' % p) if p in ptr_params else p
+
     _argv = ', '.join((['pnx_entry'] if block_entries else [])
-                      + [('XI_PTR(uint32_t *, %s)' % p) if p in ptr_params else p
-                       for p in param_names if p != 'pnx_entry']
-                      + ([self_var] if self_var else [])
+                      + [_shim_arg(p) for p in param_names if p != 'pnx_entry']
+                      + ([self_var] if self_var and not _self_declared else [])
                       + [v for v, _o in stack_args_vars]
                       + [n for _off, (n, _c, _w) in sorted(frame_args.items())]
                       + [v for v, _r in sorted(in_regs.items())]

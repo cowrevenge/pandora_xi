@@ -1253,3 +1253,112 @@ errors)**, judge queue `todo 0`, eleven controls passing, `notes/judged.json` co
 5. Then the standing list: `bridge target not native yet` 3,585, SIMD 152, `esp used beyond a push or a
    slot` 147, the 29 uncovered bridge types, the 2 double-alias words, and `runtime/xi_image.c`'s two zeros
    until the DAT loader runs.
+
+## Pass 16 closed - goal step 1 (typing), then goal step 4, and a population that had been stranded
+
+**Board:** native 6,434 / 21,505 (29.9%), judged gold 4,554 (21.2%), classes 431 / 497, x64 errors
+**0**, x86 errors **0**, pointer-width warnings 0, DLL LINKED (7,171 objects). `Last pass: untyped
+fields (goal step 1), +2 native, +2 gold, x64 errors 1 -> 0`.
+
+### What the typing actually bought, said plainly
+
+Three collector rules (address-taken `subobject` members, the missing `wrf32`/`wrf64` write ops, the
+vtable word the miner had already detected and thrown away) moved fields.csv 4,847 -> 5,346 rows,
+classes 428 -> 431, conflicts 1,245 -> 1,190, and the float figure 339 -> 453 - because the miner
+counted float *reads* and not float *writes*, so the number the board printed was not measuring what
+its name claimed. Two full regeneration cycles (59, 60) then released **+2 native and +2 judged
+gold** of the 435 units that had been waiting on untyped fields. That is the honest yield: the typing
+was necessary and was not sufficient - the rest still owe a callee or a bridge decision, and the
+board now says so with separate numbers instead of one flattering one.
+
+### Goal step 4: the error the class introduced, and the C rule behind it
+
+One x64 and one x86 error, in `YmSchedulerTask_..._10057bd0.c`:
+
+    error: member reference type 'uint32_t' (aka 'unsigned int') is not a pointer
+
+`build/dbg_10057bd0.py` (hooks every `out =` / `native_body =` in `transpile()` and prints the first
+one where the bad shape appears, so the pass is *named* rather than guessed) pointed at
+`_fix_int_casts`, whose second sub writes a cast on a bare name:
+
+    (uint32_t)self->field_0x0   ->   (uint32_t)(uintptr_t)(self)->field_0x0
+
+That is wrong for a reason worth keeping: in C the postfix `->` binds **tighter** than a cast, so the
+original already meant "the field value as an integer" - the right meaning - and wrapping only the
+name moved the arrow onto the integer. The parentheses have to cover the whole postfix chain. Fixed
+in `_fix_int_casts` (the new group is empty when there is no postfix, so every line that compiled
+before is character-for-character unchanged - the superset rule) plus a last-chance repair before
+assembly for the other two passes that write casts around names. `build/control_cast_postfix.py`
+compiles the pinned unit at both arches, requires the good shape to exist somewhere in the tree so
+the arm cannot pass by finding nothing, and its negative arm removes **both** hunks (importing the
+patch's own HUNKS list instead of re-typing them) and demands the defect return.
+
+### The accident I caused, and the class of bug it is
+
+To regenerate two units I ran `nativeize --entries ...`, and it left `types/HAZARDS.csv` at **9
+lines where HEAD holds 29,307** and `build/native_refusals.csv` - the blocker census the board reads -
+at one header line. Both reports are opened `'w'` unless `PNX_APPEND=1`, and that variable is the
+chunked driver's knob, not a promise a one-off call makes. This is the third time this tree has been
+hurt the same way (the `layout/calls.c` default, the five unit-path sites): **when an entire
+population's data depends on one caller remembering one env var, fix the default, not the caller.**
+A full run still replaces a report; anything narrower now keeps every row for an entry it did not
+consider and replaces only the rows for the entries it did. `build/control_report_merge.py` runs the
+CLI against a sandbox (the module's own path constants redirected into a temp dir) and its negative
+arm wipes the foreign row with the hunks removed, which is what proves the arm is real.
+
+### The find: 197 units had been filed `nocompile` by the harness, not by the unit
+
+The pinned unit judged `nocompile / compile:C2197` (too many arguments) while compiling cleanly at
+both arches on its own. Its shim called
+
+    KzElemRef_...(XI_PTR(unsigned char *, self), self)      # two arguments
+
+against a one-parameter prototype. `self` was contributed twice: once by the parameter loop (for a
+lift that binds the object from a **declared parameter** rather than a register) and once by the
+object clause. The declaration side already guards this with `_self_declared`; the call side had no
+such guard, and it also crossed the value as `uint32_t *` where the parameter is `struct X *`.
+
+`build/control_shim_self_param.py` asserts the structural invariant over the whole tree - for every
+unit, the parameter count of the generated prototype must equal the argument count of the generated
+shim's call - and it found **197 units** carrying it, **260,601 bytes of vendor lift**, every one of
+them filed `nocompile` and **none of them gold**, which is why nobody had noticed: the number that
+matters (judged gold) never mentioned them.
+
+Why the stores hid it: the regrade tool hashes the **native unit**, and this bug lives in the
+**shim**. After the fix all 197 `.c` files are byte-identical, so `drop_changed_verdicts2.py`
+correctly reported "entries whose generated code differs: 0" and the judge loop said `todo 0` - a
+stale verdict, produced by a broken harness, had become the row's final answer forever. Added
+`build/drop_verdicts_for.py` (drop rows by name, tiers printed so the drop is auditable),
+`build/requeue_shim_fix.py` (refuses to drop gold silently; the list is kept in
+`notes/requeue_shim_arity.txt` so it survives a fresh clone), and `build/verify_rows.py`.
+
+That last one exists because of a second measurement: `control_pass.py` sabotages a **batch** and
+marks every row in it untrusted if **one** row survives, so 0x10027cd0 and 0x10027cf0 - the first two
+golds the arity fix produced (11/11 and 9/9 blocks, clean 100) - were sitting at `verified: false`
+because an unrelated neighbour was insensitive to sabotage. Sabotaged one row at a time they are
+trusted. **A row that never had its own control is not a judged row.**
+
+### State of the requeued 197, honestly
+
+2 gold (both individually verified), 8 judged `fail` (their vendor lift stays the reference and they
+are listed in `notes/NOT_SHIPPED.csv`), and the remaining rows deliberately **dropped** rather than
+left as `nocompile`: a verdict the fixed generator no longer produces is not evidence, and the board
+must not be allowed to count it either way. They are queued by name.
+
+### Controls: 15, all against the shipped text
+
+`arith_scan`, `comma_decls`, `bridge_type_deficit`, `bridge_semicolon`, `rt_fatal_trap`, `xi_rd`,
+`frame_alias`, `tailcall`, `subobject`, `self_param`, `bridge_slots`, `call_regs`, and the three new
+ones `cast_postfix`, `report_merge`, `shim_self_param`. One repair along the way: `control_xi_rd`
+pinned its positives from a **stale x64 failure list**, so three units that now refuse for unrelated
+reasons (unmet callees, guest plumbing) failed an arm that no longer owned them - the arm takes its
+positives from the shipped tree whose vendor source contains a bare `RD`, and asks the old list only
+that the refusal not name RD. Same lesson as pass 14: **assert the clause the rule owns.**
+
+### Next
+
+Drain the requeued 197 (single-row grading, x3 golds only), then the standing queue: `bridge target
+not native yet` 3,585 as a release order (hot callees `0x102858b0` 122, `0x10118f70` 117, and the
+977-caller chain behind `0x10311bf0`), `guest plumbing` 1,331, SIMD 152, `esp used beyond a push or a
+slot` 147, the 29 uncovered bridge types, the import and virtual-call decisions, and the DAT loader
+(step 3, still NOT STARTED) which owns the two zeros in `runtime/xi_image.c` and `types/FIXUPS.csv`.
