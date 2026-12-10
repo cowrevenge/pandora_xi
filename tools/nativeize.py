@@ -2127,7 +2127,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return None
         return _out
 
-    def callN_sub(helper, tgt, tail):
+    def callN_sub(helper, tgt, tail, tail_semi=True):
+        # `tail_semi` is only consulted by the cow_tailcall branch: it says whether the guest's
+        # ';' follows the call, which is what makes a `return` we write here a legal statement.
         ent = registry.get('%08x' % tgt)
         if not ent:
             problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
@@ -2175,6 +2177,26 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                            'here and the %s popped the stack; the native call carries each value '
                            'only where the callee declares it, and who pops is now the C compiler'
                            % (tgt, 'caller' if pops == '1' else 'callee'))
+        elif helper == 'cow_tailcall':
+            # (g, target, eax, ecx, edx) - three register values and NO argument count, because a jmp
+            # carries no pushed words: whatever the callee pops is its own business, and the values it
+            # reads are the three the guest put in the registers before the jump.
+            if len(vals) != 3:
+                problems.append('cow_tailcall to 0x%x does not name exactly eax, ecx and edx '
+                                '(%d value(s))' % (tgt, len(vals)))
+                return None
+            if not tail_semi:
+                # we emit `return ...` / `...; return`, which rely on the site being a statement
+                problems.append('a tail call to 0x%x is not a statement of its own (the return would '
+                                'land inside an expression)' % tgt)
+                return None
+            regvals = {'eax': vals[0], 'ecx': vals[1], 'edx': vals[2]}
+            count_txt, explicit = '0u', []
+            supplied = None
+            hazards.append('cow_tailcall to 0x%x: the guest JMPed there and the callee ran on the '
+                           'callers return address and returned for us (vendor layout/cow_rise.h sets '
+                           'cow_away for exactly this); the native form is a return, and the three '
+                           'register values travel only where the callee declares them' % tgt)
         else:
             if not vals:
                 problems.append('%s to 0x%x with no argument count' % (helper, tgt))
@@ -2225,6 +2247,31 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         hazards.append('real %s to 0x%x (%s) with %d argument(s)'
                        % (helper, tgt, ent['name'], len(supplied)))
         _call = '%s(%s)' % (ent['name'], ', '.join(_conv))
+        if helper == 'cow_tailcall':
+            # The callee returned FOR US, so this is a return and not a value we then use. Two things
+            # can make that false, and both must refuse rather than ship:
+            _cret = ent.get('ret') or 'u32'
+            if out_regs:
+                # our shim still expects these filled; after a jmp nobody will
+                problems.append('a tail call to 0x%x leaves %d register output(s) for this unit to '
+                                'fill, but the callee returned for it (the guest took them from eax '
+                                'after the jmp)' % (tgt, len(out_regs)))
+                return None
+            if _cret == 'void' and ret_kind == 'void':
+                hazards.append('tail call to 0x%x (%s): neither side returns a value, so the native '
+                               'form is the call followed by a bare return' % (tgt, ent['name']))
+                return '%s; return' % _call
+            if _cret != 'void' and ret_kind != 'void':
+                hazards.append('tail call to 0x%x (%s): the callee produced the value this unit '
+                               'returns, so the native form returns it' % (tgt, ent['name']))
+                return 'return %s' % _call
+            # 74 of the ready targets are void; a void callee cannot hand us the u32 our contract
+            # promises, because the guest read that from eax after the callee's ret - and a native
+            # unit has no such register left to read. Shipping it would look fine until a judge state
+            # noticed, which is the definition of a guess.
+            problems.append('a tail call to 0x%x cannot give this unit what it must return (the '
+                            'callee returns %s, this unit returns %s)' % (tgt, _cret, ret_kind))
+            return None
         if ent.get('ret') == 'void':
             # the body uses this call's RESULT; a void call has none, so the value is 0u and the
             # call still happens. `(f(x), 0u)` is valid as a statement too, so one form covers both.
@@ -2237,7 +2284,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             break
         changed = False
         for helper, tgt, tail, s, e in sites:
-            repl = callN_sub(helper, tgt, tail)
+            # a tail call becomes `return ...` (or `...; return`), which is only valid C if the site is
+            # a statement of its own - the span covers the call's parentheses and the guest's ';' stays
+            # where it was, so ask before emitting it
+            repl = callN_sub(helper, tgt, tail,
+                             tail_semi=(out[e:].lstrip()[:1] == ';'))
             if repl is None or repl == out[s:e]:
                 continue
             out = out[:s] + repl + out[e:]
@@ -3127,8 +3178,12 @@ def find_call_sites(text):
     # cow_fastcall and cow_call_regs were MISSING here while the gate's 'guest call helper'
     # pattern named them: the site was never seen, so it recorded no cause and the unit was
     # refused with a shape. The two are the biggest unplannable bucket in the tree (1,821 units).
+    # cow_tailcall was missing here while the gate named it in its tell list: the site was never seen,
+    # so it recorded no cause and the unit was refused with a shape - the same failure that hid
+    # cow_fastcall/cow_call_regs until pass 8. Its arguments are (g, target, eax, ecx, edx): three
+    # register VALUES and no pushed words, because this is a jmp.
     for helper in ('cow_thiscall_cdecl', 'cow_thiscall', 'cow_cdecl', 'cow_stdcall',
-                   'cow_fastcall', 'cow_call_regs'):
+                   'cow_fastcall', 'cow_call_regs', 'cow_tailcall'):
         for m in re.finditer(r'\b%s\s*\(' % helper, text):
             i = m.end() - 1
             depth = 0
