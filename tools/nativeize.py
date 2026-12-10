@@ -828,6 +828,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # --- what the unit binds from the machine
     self_var, in_regs, stack_args_vars, reg_writes, out_regs = None, {}, [], {}, set()
     self_reg = 'ecx'
+    self_from_param = False
     rest_lines = []
     cand = []                                  # every `const uint32_t X = g->reg;`
     for line in body.splitlines():
@@ -852,6 +853,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     named_self = [c for c in cand if c[0] == 'self']
     if named_self:
         self_var, self_reg = named_self[0]
+    elif 'self' in param_names:
+        # The lift declared the object as a real C parameter: `uint32_t cow_fn_x(Guest* g, uint32_t
+        # self)`. 503 of the 558 'ambiguous this pointer' units are this shape, and the word
+        # 'ambiguous' was wrong - we had simply never looked at the parameter list when deciding who
+        # the object is. It arrives as a parameter, so there is no register to marshal it from
+        # (self_reg stays None and the marshalling branch below is skipped).
+        self_var, self_reg = 'self', None
+        self_from_param = True
     else:
         ecx_only = [c for c in cand if c[1] == 'ecx']
         if len(ecx_only) == 1 and not re.search(r'\bself\b', body):
@@ -902,6 +911,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # an object with no named class is still a pointer, only its layout is unknown
     _early_hit = layout.get(norm(cls))
     untyped_self = self_var if (self_var and not _early_hit and not cls) else None
+    # (the case below keeps its own condition; a self that arrived as a parameter follows exactly
+    # the same rule - the class is unknown, so the layout is, but the TYPE is a pointer)
     frame_ptr = {}                           # local name -> offset it points at, from entry esp
     frame_span = [0, 0]                      # bytes of buffer we actually need
     frame_used = [False]
@@ -1537,7 +1548,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     types.update({self_var: ('unsigned char *' if untyped_self else 'struct %s *' % cls_name)}
                  if self_var else {})
     for pn in param_names:
-        types[pn] = 'uint32_t'
+        if self_var and pn == self_var:
+            continue          # the loop below would re-type the object as a plain integer and every
+        types[pn] = 'uint32_t'   # pointer claim we just made would be undone by the parameter list
     for v, _off in stack_args_vars:
         types[v] = 'uint32_t'
     for v, _r in in_regs.items():
@@ -2330,21 +2343,36 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         args.append('uint32_t pnx_entry')
         marsh.append('#ifdef COW_BLOCK_ENTRY\n    const uint32_t pnx_entry = cow_entry_at;\n'
                      '#else\n    const uint32_t pnx_entry = 0u;\n#endif')
+    _self_declared = False
+    if self_from_param:
+        hazards_frame.append('takes the object as a declared parameter (self), not a register '
+                             'binding: the caller hands us the object and we declare its type')
+    _self_declared = False
     for pn in param_names:               # Ghidra lifts: their params are already C parameters
+        if self_var and pn == self_var:
+            # the object came in as a parameter: declare it with the type our typing gave it, in
+            # the position the lift put it in, and skip the g-> marshalling below
+            _self_declared = True
+            args.append('unsigned char *%s' % pn if untyped_self
+                        else 'struct %s *%s' % (cls_name, pn))
+            continue
         if pn in ptr_params:
             # the body proved it is an address; declare the pointer and let the shim do the
             # guest->host conversion once, at the boundary, instead of in the body
             args.append('uint32_t *%s' % pn)
         else:
             args.append('uint32_t %s' % pn)
-    if self_var and untyped_self:
-        args.append('unsigned char *%s' % self_var)
-        marsh.append('    unsigned char *%s = XI_PTR(unsigned char *, g->%s);'
-                     % (self_var, self_reg))
-    elif self_var:
-        args.append('struct %s *%s' % (cls_name, self_var))
-        marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
-                     % (cls_name, self_var, cls_name, self_reg))
+    if self_var and not _self_declared:
+        if untyped_self:
+            args.append('unsigned char *%s' % self_var)
+            if self_reg:
+                marsh.append('    unsigned char *%s = XI_PTR(unsigned char *, g->%s);'
+                             % (self_var, self_reg))
+        else:
+            args.append('struct %s *%s' % (cls_name, self_var))
+            if self_reg:
+                marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
+                             % (cls_name, self_var, cls_name, self_reg))
     for v, off in stack_args_vars:
         args.append('uint32_t %s' % v)
         marsh.append('    const uint32_t %s = rd32(g->esp + 0x%xu);' % (v, off))
@@ -2696,7 +2724,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
            'untyped_self': bool(untyped_self), 'typed_class': bool(cls_name),
            'block_entries': bool(block_entries),
            'arg_types': [_arg_type(a) for a in args],
-           'n_plain': len(param_names), 'n_stack': len(stack_args_vars) + len(frame_args),
+           # a parameter that IS the object is counted as the self, not as a plain argument too:
+           # `declared = self + n_plain + n_stack` is what every caller compares its call site to,
+           # and counting the object twice would make this unit look like it takes one more
+           # argument than it does and refuse every call to it
+           'n_plain': len([p for p in param_names if not (self_var and p == self_var)]),
+           'n_stack': len(stack_args_vars) + len(frame_args),
            'n_in': len(in_regs), 'n_outs': len(outs), 'ret': ret_kind}
     return native, header, shim, '', sig
 
