@@ -511,3 +511,78 @@ surviving fragments, so it is a queue); untypeable address expression 1,518; `br
 yet` 4,034 - the hot bottom is still `0x10311bf0` (618 bridge callers plus 174/136 more), which waits
 on `0x10312eed` and its fastcall callees; `caller word float/int conflict` 239; SIMD 151; and the
 import class (IAT calls the vendor already named in a comment) is measured but unanswered.
+
+---
+
+## Pass 10 (2026-12-11): a bridge carries its arguments in the registers too - and our own judge cache was lying
+
+**Class taken, priced before writing.** After pass 9 the census (build/root_causes.py, which walks a
+unit's whole wait chain and counts only the causes that are not "somebody else is not native yet")
+put one clause alone on 703 units: `bridge target 0xX declares N stack argument(s), the bridge hands
+M` (402) and its sibling `declares N parameter type(s) for N argument(s)` (301). Those are claims
+about OUR arithmetic, so build/bridge_probe.py printed, for real units, the bridge call, the callee's
+registry counters, and the header the generator wrote:
+
+    cow_bridge_100170a0(g, COW_IMG(COW_ADDR_LIFT_10002C23), 3u,
+                        (const CowU32[]){ param_1, param_2, param_3 },
+                        (g->eax + 500u), g->edx, rd32(...), 0u)
+    GammaRamp_SetRGB(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+
+Four parameters, three pushed words - and the first one sitting in the bridge's ecx slot, exactly
+where MSVC puts it. `bridge_sub` had been comparing the callee's declaration against the PUSH ARRAY
+only. Same reason, same fix as pass 8's `cow_fastcall`: the object comes from ecx when the callee is a
+method, the leading parameters come from the forwarded slots in the order ecx, edx, eax, and the
+pushed words are the trailing ones. It refuses only when the totals still disagree, and now names both
+numbers in the clause. Every parameter taken from a register is written to types/HAZARDS.csv - it is a
+claim, and the judge is the thing that gets to disprove it. Controls
+(build/control_bridge_slots.py) use the four units the probe produced, a negative set that must still
+refuse, and a method-bridge regression set.
+
+**Then the x64 error this class created (goal step 4), which was not a bridge problem at all.** One
+unit shipped `if (*out_edi = = 0u)` from `if (g->edi == 0u)`: the machine-write rule
+`g->(reg)\s*=\s*([^;]+);` matched a COMPARISON and took `= 0u` as the right-hand side. Six rules in
+the rewriter assign by that shape - the machine-write pass, the two `_int_casts` patterns, the
+assignment context of the pointer-to-value converter, the declaration context added in pass 8, and the
+`*out_` store rule - and all six now require an `=` that is not part of `==`. The control is the exact
+line that broke, which is the only kind of control this tree has ever learned from.
+
+**The defect that was costing gold, found in the judge, not the generator.** 482 rows were filed
+`nocompile`, and 191 of them said C2197 - 'too many actual parameters'. Nothing in our C was wrong:
+`judge_native.assemble()` copied a callee's generated .c and .h into the judge tree **only when the
+file was missing there**, and the tree persists between runs. A callee whose signature changed in a
+later pass (a parameter added by the register-tail rule, a type corrected by the typing pass) was
+still being judged against the prototype from the first time it was copied. So the prover was
+reporting on a stale input, and rows were booked as compile failures we had not earned. The rule is
+now: a file we generate is copied on every run - a stale copy of your own output is not a cache hit,
+it is a wrong input. Re-queued with build/requeue_stale_compile.py (it takes only the rows whose cause
+is a compile failure we may have caused, never a tier the judge decided) and the gold count moved up
+while nothing else changed: 4,329 -> 4,344 in the store, 4,290 -> 4,295 among native units.
+
+**Also fixed on the way, with its own measurement.** The census itself had been over-counting: a
+`guest plumbing` clause that CARRIES a waits section is the waits talking (the shape survived because
+the callee is not native), so it is no longer scored as an extra cause of its own. That is what
+surfaced the bridge class instead of drowning it in plumbing buckets - the same lesson as pass 8, in a
+different instrument.
+
+**Numbers (all measured; `tools/status.py` rebuilds every unit on disk on every run).**
+
+| | pass 9 end | now |
+| :-- | --: | --: |
+| native typed C | 5,634 | 5,828 (+194) |
+| units on disk | 6,161 | 6,363 (+202) |
+| judged gold (of native) | 4,290 | 4,295 |
+| store gold / verified | 4,329 / - | 4,344 / 4,310 |
+| x64 errors | 0 | 0 |
+| x86 errors | 0 | 0 |
+| x64 DLL | LINKED | LINKED (6,379 objects, 0 linker errors) |
+
+Judge queue drained to todo 0 at this commit.
+
+**Left open, named for the next pass.** `bridge target not native yet` is now the top blocker at 5,627
+(the hot bottom is still `0x10311bf0`, which waits on `0x10312eed` and its fastcall callees) - the
+census is a dependency list, so the work is a release ORDER, not a new rule; `guest plumbing left after
+rewrite` 2,377 (with named causes and surviving fragments, so it is plannable); `untypeable address
+expression` 2,356; caller-word float/int conflict 368; SIMD 272; `esp used beyond a push or a slot`
+258. Still open from earlier passes and unchanged in shape: the IAT import class (the vendor already
+names the API in a comment, so the queue is readable), the 535 shipped files that still carry a guest
+shape, and `build/block_radius.py`'s substring bucketing.
