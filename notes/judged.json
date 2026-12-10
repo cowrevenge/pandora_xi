@@ -3645,7 +3645,7 @@
   "blocks": "11/11",
   "clean": 100,
   "src": "native",
-  "verified": false
+  "verified": true
  },
  "10027cf0": {
   "tier": "gold",
@@ -3653,7 +3653,7 @@
   "blocks": "9/9",
   "clean": 100,
   "src": "native",
-  "verified": false
+  "verified": true
  },
  "10027e90": {
   "tier": "fail",
@@ -49828,6 +49828,22 @@
   "why": "fault",
   "blocks": "5/9",
   "clean": 9,
+  "src": "native",
+  "verified": false
+ },
+ "10039810": {
+  "tier": "fail",
+  "why": "fault",
+  "blocks": "0/12",
+  "clean": 0,
+  "src": "native",
+  "verified": false
+ },
+ "10039900": {
+  "tier": "fail",
+  "why": "fault",
+  "blocks": "0/3",
+  "clean": 0,
   "src": "native",
   "verified": false
  }

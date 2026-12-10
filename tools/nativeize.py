@@ -2342,10 +2342,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if not ent:
             problems.append('bridge target 0x%x not native yet' % tgt)
             return None
-        if ent.get('block_entries'):
-            problems.append('bridge target 0x%x is a block-entry unit (needs the entry parameter)'
-                            % tgt)
-            return None
+        # A block-entry unit declares the harness's entry-block address as its FIRST parameter
+        # (`uint32_t pnx_entry`; the body dispatches `switch (pnx_entry)` and 0 matches no case, so a
+        # normal call runs the normal entry). The direct-call path already answers that parameter -
+        # fill_reg_tail emits 0u and records the claim - and the bridge path simply never asked, so
+        # 41 units sat here. Answer it the same way, and count it in `declared`: the arity arithmetic
+        # below compares the callee's declaration with what the bridge hands, and this IS one of them.
+        entry_arg = ['0u'] if ent.get('block_entries') else []
+        if entry_arg:
+            hazards.append('bridge target 0x%x is a block-entry unit: passed 0u for its pnx_entry, '
+                           'which matches none of its cases, so it runs its normal entry (the same '
+                           'answer fill_reg_tail gives a direct call to the same callee)' % tgt)
         # A bridge carries BOTH conventions at once: the words it pushes are the callee's TRAILING
         # (stack) arguments, and the register slots it forwards - ecx, edx, eax in that order - are
         # where MSVC puts the LEADING ones. Counting only the push array refused 703 units whose
@@ -2353,9 +2360,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # reached by a bridge that pushes three words and carries the first in the ecx slot.
         n_plain = int(ent.get('n_plain', 0))
         n_stack = int(ent.get('n_stack', 0))
-        declared = (1 if ent.get('self') else 0) + n_plain + n_stack
+        declared = len(entry_arg) + (1 if ent.get('self') else 0) + n_plain + n_stack
         supplied = list(values)
-        head = []
+        head = list(entry_arg)
         pool = [r.strip() for r in (regs or [])]
         if ent.get('self'):
             if not pool or pool[0] in ('0u', '0'):
@@ -2393,7 +2400,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # callee declare FEWER types than we hand - so admitting exactly that much is arithmetic, not
         # a guess. Anything beyond it is a missing type, and we still refuse with the count named.
         _outs = int(ent.get('n_outs', 0) or 0)
-        _slack = _outs + (1 if ent.get('self') else 0)
+        # Four groups in the callee's declaration are not the caller's to hand positionally, and the
+        # machinery fills every one of them: the register OUTPUTS (the shim's own `uint32_t *out_eax`
+        # tail, admitted in pass 12), the OBJECT (typed from the class table, pass 9), the register
+        # INPUTS (`in_eax` ..., appended by the same loop that appends the outputs at line 2793,
+        # typed uint32_t by the entry, and filled from the values the call helper named at the site),
+        # and the ENTRY parameter of a block-entry unit (this pass). The first version of this rule
+        # counted two of the four, so 41 units whose only missing thing was a parameter the shim
+        # supplies were refused for it. What is left over is still a missing type, and is still
+        # refused with the count named.
+        _ins = int(ent.get('n_in', 0) or 0)
+        _slack = _outs + _ins + (1 if ent.get('self') else 0) + len(entry_arg)
         if len(_at) and len(_at) - _slack > len(supplied):
             problems.append('bridge target 0x%x declares %d parameter type(s) for %d argument(s): '
                             '%d accounted for by its %d register out-parameter(s)%s, so %d typed '
