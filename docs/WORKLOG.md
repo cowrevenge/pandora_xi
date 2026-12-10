@@ -1057,3 +1057,52 @@ address, not another permissive rule. Then `bridge target not native yet` 3,585 
 (`0x10118f70` 117, `0x102858b0` 115), the 69-unit import class, the 29 uncovered bridge types, the 2
 double-alias units, `runtime/xi_image.c`'s zeros until the DAT loader runs, and `10015340` in
 `notes/JUDGE_SUSPECTS.csv`.
+
+## Pass 15 opened and deliberately parked at the price point (2026-12-11)
+
+I priced the next class before writing it, and the price is the finding, so it is recorded rather than
+half-implemented.
+
+**Class considered:** the tail calls. 526 units mention one; the rewriter refuses `cow_tailcall` outright
+(`guest call shape cow_tailcall (not modelled by this pass)`). `build/price_tailcall.py` inspected the
+vendor bodies and counted the 610 real sites:
+
+```
+target is a CONSTANT address          372
+   of which the target is NATIVE       99     <- released by a correct rule, today
+target is COMPUTED                    238     (e.g. rd32(rd32(COW_IMG(A)) + A): a vtable jump)
+native tail targets by return kind:   74 void, 23 u32, 2 strict
+still waiting underneath:  bare Guest pointer g (526), guest frame sp0/sp1 (188), guest call helper (52)
+```
+
+**Why I stopped here rather than ship it.** A tail call to a unit we have native is genuinely
+`return f(args)` - the callee's `ret` returned for this entry - but there is **no parser for
+`cow_tailcall` in the rewriter at all** (the only two mentions are the refusal and the tell list), so the
+rule needs a new site finder, the register-slot mapping (`cow_tailcall(g, T, eax, ecx, edx)`: the object
+from `ecx`, leading parameters from `ecx/edx/eax`, and *no* pushed words), and the return-convention
+check that makes `return` legal at all: 74 of the 99 ready targets are `void`, and a void callee cannot
+be `return`ed from a unit whose contract returns `u32` (that would invent a value in `eax` the guest got
+from the callee). Reusing `callN_sub` is the right route, but it is a ~70-line change plus a control with
+a semantic arm, and starting it now risked leaving half-installed machinery in a tree whose board and
+judge store are currently clean and pushed.
+
+**The queue for whoever picks this up, in the order the numbers say to take it:**
+1. `cow_tailcall` with a constant target that is native (99 sites ready), requiring `n_stack == 0`,
+   `n_plain <= 3`, and the return kinds to agree; everything else keeps the existing refusal naming the
+   target. Expect fewer than 99 units to actually ship, because 526 of them also carry `bare Guest
+   pointer g` and 188 carry the frame - so the rule peels a layer as much as it releases.
+2. The **virtual call** decision (238 computed targets, and the ~700-unit `PLUMB[guest call helper, bare
+   Guest pointer g]` bucket): how does native code call a guest address? That is a design question with a
+   real answer to choose and write down - a dispatch table over the registry, or typing the vtable field
+   as a function-pointer member - not another permissive rule. `1031d077` (36 callers) and
+   `0x10311bf0 -> 0x10312eed` (977 + 357 callers waiting) are the chains that need it.
+3. The import class (69 units whose only cause is a named import; `EnterCriticalSection`,
+   `LeaveCriticalSection`, `WaitForSingleObject` lead the list, and the vendor already names the API in a
+   comment, so the queue is readable).
+4. SIMD 152, `esp used beyond a push or a slot` 147, the 29 uncovered bridge types, the 2 double-alias
+   words, `runtime/xi_image.c`'s two zeros until the DAT loader runs, and `10015340` in
+   `notes/JUDGE_SUSPECTS.csv`.
+
+State at this point: **native 6,431 / 21,505 (29.9%), judged gold 4,552 (21.2%)**, x64 errors 0,
+pointer-width warnings 0, x86 errors 0, x64 DLL LINKED from 7,150 objects with 0 linker errors, judge
+queue `todo 0`, ten controls passing, tree clean and pushed.
