@@ -137,10 +137,15 @@ def assemble(entries):
         # compiles a flat tree, so a header that resolves on disk would still be 'file not found'
         # here, and the prover files that as nocompile for the whole chunk.
         want = []
-        # a real call to another native unit is a real LINK dependency (LNK2019 otherwise)
+        # a real call to another native unit is a real LINK dependency (LNK2019 otherwise). Copy
+        # EVERY time, not only when the file is missing: the tree persists between runs, and a
+        # callee that changed signature since (a parameter added by the register-tail rule, a type
+        # corrected by the typing pass) would otherwise be judged against the OLD prototype - which
+        # is how 191 rows came to be filed 'compile:C2197' (too many actual parameters) for calls
+        # that match the header on disk. A stale copy of a file we generate is not a cache, it is a
+        # wrong input.
         for path in callee_closure(e):
-            if not os.path.exists(os.path.join(TREE, os.path.basename(path))):
-                shutil.copy(path, TREE)
+            shutil.copy(path, TREE)
         for path in native_files_for(e):
             shutil.copy(path, TREE)
             if path.endswith('.c'):
@@ -148,13 +153,18 @@ def assemble(entries):
                                     open(path, encoding='utf-8', errors='replace').read()):
                     want.append(h)
         for _round in range(4):
-            pend = [h for h in dict.fromkeys(want) if not os.path.exists(os.path.join(TREE, h))]
+            # every wanted header is copied on every run, not only the missing ones: the tree
+            # persists, and a prototype from an earlier generation of the callee is a wrong input
+            # (that staleness is what made 191 rows look like 'too many actual parameters')
+            pend = [h for h in dict.fromkeys(want)]
             if not pend:
                 break
             for h in pend:
                 mh = re.search(r'_([0-9a-f]{8})\.h$', h)
                 hit = native_files_for(mh.group(1)) if mh else []
                 for p in hit:
+                    # copy unconditionally (see callee_closure above): a header that survives from an
+                    # earlier generation of the unit is a wrong input, not a cache hit
                     shutil.copy(p, TREE)
                     if p.endswith('.c'):
                         for h2 in re.findall(r'#include\s+"([\w.]+\.h)"',

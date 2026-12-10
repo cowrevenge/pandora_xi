@@ -9,7 +9,7 @@ void menu_logic_small(uint32_t param_1, uint32_t param_2, uint32_t in_edx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (menu_compare_small(XI_CAST(unsigned char *, param_2), param_1), 0u);
+    (menu_compare_small(XI_CAST(unsigned char *, param_1), param_2), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

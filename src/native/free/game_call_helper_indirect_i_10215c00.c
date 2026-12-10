@@ -9,7 +9,7 @@ void game_call_helper_indirect_i(uint32_t param_1, uint32_t param_2, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (game_call_helper_indirect_i_inner_step(XI_CAST(unsigned char *, in_eax), in_ecx), 0u);
+    (game_call_helper_indirect_i_inner_step(XI_CAST(unsigned char *, in_ecx), in_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

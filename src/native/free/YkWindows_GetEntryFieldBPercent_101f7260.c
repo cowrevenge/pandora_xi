@@ -9,7 +9,7 @@ void YkWindows_GetEntryFieldBPercent(uint32_t param_1, uint32_t param_2, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = YkWindows_GetEntryFieldB(XI_CAST(unsigned char *, in_eax), in_ecx);
+    iVar1 = YkWindows_GetEntryFieldB(XI_CAST(unsigned char *, in_ecx), in_eax);
       *out_eax = (uint32_t)((uint32_t)(iVar1 * 100) / 15000); return;
 /* COW_LIFTED END */
 }

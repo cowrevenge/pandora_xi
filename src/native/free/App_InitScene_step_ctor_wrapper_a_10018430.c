@@ -1,0 +1,41 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10018430.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "App_InitScene_step_ctor_wrapper_a_10018430.h"
+#include "XiFileBase_ctor_wrapper_10018550.h"
+#include "XiFileBase_ctor_wrapper_a_10018350.h"
+
+uint32_t App_InitScene_step_ctor_wrapper_a(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    (XiFileBase_ctor_wrapper_a((uint32_t)(uintptr_t)(self + 0x18u), 0u, (uint32_t)(uintptr_t)(self + 0x18u), edx, &pnx_callee_eax), 0u);
+    t1 = machine_edx;
+    edx = t1;
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x184u);
+    edi = 2u;
+L_10018448: ;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    (XiFileBase_ctor_wrapper(esi, 0u, esi, edx, &pnx_callee_eax), 0u);
+    t2 = machine_edx;
+    if (edi != 1u)
+    {
+        edx = t2;
+        esi = esi + 0xcu;
+        edi = edi - 1u;
+        goto L_10018448;
+    }
+    xi_st32(self + (0), (uint32_t)(0x10329f8cu));
+    return (uint32_t)(uintptr_t)(self);
+    return 0u;
+}

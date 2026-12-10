@@ -9,7 +9,7 @@ void CTkInputCtrl_fn_10157850(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, 271798848u), 1u, in_ecx), 0u);
+    (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, in_ecx), 271798848u, 1u), 0u);
       return;
 /* COW_LIFTED END */
 }

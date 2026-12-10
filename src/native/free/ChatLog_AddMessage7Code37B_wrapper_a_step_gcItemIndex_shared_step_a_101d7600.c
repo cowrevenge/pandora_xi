@@ -9,7 +9,7 @@ void ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a(uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step(XI_CAST(unsigned char *, in_eax), in_ecx);
+    iVar1 = ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step(XI_CAST(unsigned char *, in_ecx), in_eax);
       if (iVar1 != 0) {
         xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(0xffffffff));
       }

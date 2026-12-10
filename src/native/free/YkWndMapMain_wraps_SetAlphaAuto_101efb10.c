@@ -9,7 +9,7 @@ void YkWndMapMain_wraps_SetAlphaAuto(uint32_t in_eax, uint32_t in_ecx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkWndImage_SetAlphaAuto(XI_CAST(unsigned char *, 255u), 255u, in_ecx), 0u);
+    (YkWndImage_SetAlphaAuto(XI_CAST(unsigned char *, in_ecx), 255u, 255u), 0u);
       return;
 /* COW_LIFTED END */
 }

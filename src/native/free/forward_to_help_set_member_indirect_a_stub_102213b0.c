@@ -1,0 +1,16 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102213b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "forward_to_help_set_member_indirect_a_stub_102213b0.h"
+#include "help_set_member_indirect_a_10220e80.h"
+
+void forward_to_help_set_member_indirect_a_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (help_set_member_indirect_a(XI_CAST(uint32_t *, in_ecx), in_edx), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}
