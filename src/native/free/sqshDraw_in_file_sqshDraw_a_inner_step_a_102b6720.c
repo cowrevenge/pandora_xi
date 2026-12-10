@@ -67,7 +67,7 @@ void sqshDraw_in_file_sqshDraw_a_inner_step_a(uint32_t *param_1)
         *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(3);
 ;
       }
-    puVar2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(param_1 + 0x40));
+    puVar2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(param_1) + 0x40));
       iVar3 = 2;
       do {
         xi_st32(XI_PTR(unsigned char *, puVar2) + (60), (uint32_t)(0));

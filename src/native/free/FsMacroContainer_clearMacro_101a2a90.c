@@ -14,7 +14,7 @@ uint32_t t1;
     if ((int32_t)arg1 >= 20) goto L_101a2ab3;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)((TextInputFiles_ClearRecord6x3D((uint32_t)(uintptr_t)(arg1 * 0x17cu + self + 4u)), 0u));
+    t1 = (uint32_t)(uintptr_t)((TextInputFiles_ClearRecord6x3D((uint32_t)(uintptr_t)(arg1 * 0x17cu + (uint32_t)(uintptr_t)(self) + 4u)), 0u));
     return (t1 & 0xffffff00u) | 1u;
 L_101a2ab3: ;
     return arg1 & 0xffffff00u;

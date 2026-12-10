@@ -13,7 +13,7 @@ uint32_t eax;
     uint32_t t1;
 
     eax = arg1;
-    edx = (uint32_t)(uintptr_t)(self + 4u);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
     ebx = 6u;
 L_101a17a2: ;
     esi = eax;

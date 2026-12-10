@@ -13,7 +13,7 @@ uint32_t eax;
     uint32_t edi;
     const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (NetCellFont_ClearWords((uint32_t *)self + 4u), 0u);
+    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self) + 4u), 0u);
     xi_st16(self + (14), (uint16_t)(0xffffu));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st8(self + (12), (uint8_t)(1u));
@@ -32,7 +32,7 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x10334d60u));
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st32(self + (24), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)(self + 0x24u);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u);
     eax = 0u;
     ecx = 8u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

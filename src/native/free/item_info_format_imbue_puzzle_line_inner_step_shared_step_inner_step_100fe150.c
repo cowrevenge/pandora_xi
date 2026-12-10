@@ -39,7 +39,7 @@ uint32_t eax;
 L_100fe178: ;
     if ((uint16_t)ecx == 0u)
     {
-        xi_st8(XI_PTR(unsigned char *, pnx_sp0) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ebp) + (0))));
+        xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ebp) + (0))));
         ecx = 8u;
         ebp = ebp + 1u;
     }

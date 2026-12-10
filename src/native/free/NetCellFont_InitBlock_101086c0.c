@@ -7,7 +7,7 @@ void NetCellFont_InitBlock(unsigned char *self, uint32_t arg1, uint32_t arg2, ui
 uint32_t t1;
 
     xi_st32(self + (12), (uint32_t)(arg1));
-    xi_st32(self + (16), (uint32_t)(uintptr_t)(self + 0x14u));
+    xi_st32(self + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st16(self + (24), (uint16_t)(0u));
     xi_st16(self + (26), (uint16_t)((uint16_t)(arg2 - 0x14u)));

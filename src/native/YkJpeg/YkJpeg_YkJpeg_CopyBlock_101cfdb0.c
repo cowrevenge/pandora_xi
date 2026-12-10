@@ -13,7 +13,7 @@ void YkJpeg_YkJpeg_CopyBlock(uint32_t param_1, uint32_t param_2, uint32_t param_
     int iVar4;
     uVar1 = 0;
       iVar4 = 0;
-      iVar3 = param_1 * param_5;
+      iVar3 = param_1 * (uint32_t)(uintptr_t)(param_5);
       iVar2 = param_4;
       do {
         if ((((-1 < iVar2) && (-1 < param_5)) && (iVar2 < param_1)) && (param_5 < param_2)) {

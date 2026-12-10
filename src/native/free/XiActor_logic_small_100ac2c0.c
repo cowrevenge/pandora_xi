@@ -9,7 +9,7 @@ uint32_t eax;
 
     xi_st8(self + (1062), (uint8_t)(0u));
     xi_st32(self + (1036), (uint32_t)(arg1));
-    eax = (uint32_t)(uintptr_t)(self + 0x10cu);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10cu);
     ecx = 0x30u;
 L_100ac2dc: ;
     xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(arg1));

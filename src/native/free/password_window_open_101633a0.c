@@ -13,7 +13,7 @@ uint32_t t1;
     const unsigned char *sp0 = pnx_sp0 + (0);
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((CodeOPENPASSWIN_7XiEventFv_inner_step_shared_step((uint32_t *)self, arg1, arg2), 0u));
-    (password_window_open_set_member_helper((uint32_t *)self, arg3), 0u);
+    t1 = (uint32_t)(uintptr_t)((CodeOPENPASSWIN_7XiEventFv_inner_step_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2), 0u));
+    (password_window_open_set_member_helper((uint32_t *)(uintptr_t)(uintptr_t)(self), arg3), 0u);
     return;
 }

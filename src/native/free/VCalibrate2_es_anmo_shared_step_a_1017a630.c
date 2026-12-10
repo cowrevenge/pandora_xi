@@ -9,7 +9,7 @@ uint32_t eax;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    edx = (uint32_t)(uintptr_t)(self + 0x84u);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x84u);
     edi = 2u;
 L_1017a63f: ;
     if (xi_ld32(XI_PTR(unsigned char *, edx) + (-36)) == 0u)

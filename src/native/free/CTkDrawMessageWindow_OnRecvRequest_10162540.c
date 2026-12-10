@@ -23,7 +23,7 @@ uint32_t eax;
         *out_eax = in_eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = (CTkMsgWinData_CTkMsgWinData_Init(xi_ld32(self + (24))), 0u);
+        t1 = (CTkMsgWinData_CTkMsgWinData_Init((uint32_t)(uintptr_t)(xi_ld32(self + (24)))), 0u);
         t2 = machine_edx;
         eax = t1;
         edx = t2;

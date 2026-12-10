@@ -24,7 +24,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(1u);
     arg_0x6 = (uint32_t)(1u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)(pnx_sp0 + (4))));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     t1 = (XI_GLOBAL(uint32_t, 0x1057876cu));
     arg_0x7 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (0)));

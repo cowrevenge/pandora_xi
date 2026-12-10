@@ -41,7 +41,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(in_esi));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(in_edi));
         xi_st8(XI_PTR(unsigned char *, eax) + (2064), (uint8_t)(1u));
-        esi = (uint32_t)(uintptr_t)(pnx_sp0 + (-24));
+        esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
         edi = eax + 0x7f8u;
         ecx = 6u;
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

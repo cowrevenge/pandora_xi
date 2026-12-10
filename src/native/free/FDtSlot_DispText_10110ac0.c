@@ -26,8 +26,8 @@ L_10110adf: ;
     eax = xi_ld32(self + (84));
     return eax + 8u;
 L_10110ae5: ;
-    return (uint32_t)(uintptr_t)(self + 0xcu);
+    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu);
 L_10110afb: ;
-    return (uint32_t)(uintptr_t)(self + 0xcu);
+    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu);
     return eax;
 }

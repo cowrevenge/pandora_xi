@@ -129,11 +129,15 @@ def _ptr_arith_to_int(body, names):
     contains arithmetic. A bare `XI_PTR(unsigned char *, arg1)` is left exactly as it was.
     """
     names = [x for x in names if x and re.fullmatch(r'[A-Za-z_]\w*', x)]
+    # a local DECLARED as a pointer wants a pointer; only an integer-named target wants the address
+    decl_ptr = set(re.findall(r'(?:const\s+)?[A-Za-z_][\w\s]*\*+\s*(?:const\s+)?([A-Za-z_\[]\w*)'
+                              r'\s*(?:=|;|,)', body))
+    # and the body's own declarations are better evidence than the caller's list: `in_fs_base` is a
+    # pointer parameter the caller did not name, and XI_PTR was truncating it to 32 bits
+    names = sorted(set(names) | {x for x in decl_ptr if re.fullmatch(r'[A-Za-z_]\w*', x)},
+                   key=len, reverse=True)
     if not names:
         return body, 0
-    # a local DECLARED as a pointer wants a pointer; only an integer-named target wants the address
-    decl_ptr = set(re.findall(r'(?:const\s+)?[A-Za-z_][\w\s]*\*+\s*([A-Za-z_\[]\w*)\s*(?:=|;|,)',
-                              body))
     ordered = sorted(names, key=len, reverse=True)
     count = [0]
 
@@ -160,29 +164,62 @@ def _ptr_arith_to_int(body, names):
             if j >= len(e):                          # unbalanced: leave the tail alone
                 out.append(e[i:])
                 break
-            out.append(e[i:m.start()])
-            spans.append(e[m.start():j + 1])
+            # mask ONLY the destination argument: `xi_st16(self + (56), <value>)` has a pointer
+            # contract in the first slot and ordinary expressions in the rest, and masking the
+            # whole call hid `self & 0xffff0000u` in the value from the converter
+            inner = e[m.end():j]
+            depth2, k = 0, 0
+            cut = len(inner)
+            while k < len(inner):
+                ch = inner[k]
+                if ch in '([':
+                    depth2 += 1
+                elif ch in ')]':
+                    depth2 -= 1
+                elif ch == ',' and depth2 == 0:
+                    cut = k
+                    break
+                k += 1
+            out.append(e[i:m.end()])                     # through the open paren
+            spans.append(inner[:cut])                    # the destination: a pointer by contract
             out.append('\x01%d\x01' % (len(spans) - 1))
-            i = j + 1
+            # resume AT the value part, so a nested access inside it gets masked too
+            # (`xi_st32(self + (4), (uint32_t)(xi_ld32(self + (4)) - 1u))`). Jumping past the whole
+            # call left the inner load unmasked and its pointer base became an address value.
+            i = m.end() + cut
         return ''.join(out), spans
 
     def _wrap(e):
         masked, spans = _mask_accesses(e)
-        out = masked
-        for nm in ordered:
-            out = re.sub(r'(?<![\w.>])(?<!\(uintptr_t\)\()%s\b(?!\s*(?:->|\[|::))' % re.escape(nm),
-                         '(uint32_t)(uintptr_t)(%s)' % nm, out)
+        alt = '|'.join(re.escape(n) for n in ordered)
+        pat = re.compile(r'(?<![\w.>])(?:%s)\b(?!\s*(?:->|\[|::))' % alt)
+
+        def _repl(m):
+            before, after = masked[:m.start()], masked[m.end():]
+            # Leave the name alone when something already converts EXACTLY it: a uintptr_t cast
+            # (`(uint32_t)(uintptr_t)(self)`) or a pointer-type cast (`(char *)(param_1)`). Without
+            # the second one, `(char *)(param_1)` became `(char *)((uint32_t)(uintptr_t)(param_1))`
+            # and the compiler called that a cast to char * from a smaller integer (145 units).
+            if after.startswith(')'):
+                if before.endswith('(uint32_t)(uintptr_t)('):
+                    return m.group(0)
+                # a name that is the WHOLE argument of a boundary macro belongs to context 2,
+                # which decides between XI_PTR and XI_PTRP; wrapping it here would truncate first
+                if re.search(r'XI_(?:PTR|PTRP|CAST|GLOBAL)\s*\(\s*[^,()]+,\s*$', before):
+                    return m.group(0)
+                if re.search(r'\(\s*(?:const\s+)?[A-Za-z_][\w\s]*\*\s*\)\s*\(\s*$', before):
+                    return m.group(0)
+            return '(uint32_t)(uintptr_t)(%s)' % m.group(0)
+        out = pat.sub(_repl, masked)
         for k, sp in enumerate(spans):
             out = out.replace('\x01%d\x01' % k, sp)
         return out
-
     for nm in ordered:
         # 1. an assignment whose right side does arithmetic with a pointer
         pat = re.compile(r'(?m)^(\s*)([A-Za-z_]\w*)\s*=\s*([^;]*\b%s\b[^;]*);' % re.escape(nm))
 
         def _sub(m, nm=nm):
-            if (m.group(2) in names or m.group(2) in decl_ptr
-                    or 'uintptr_t' in m.group(3) or '[' in m.group(2)):
+            if m.group(2) in names or m.group(2) in decl_ptr or '[' in m.group(2):
                 return m.group(0)
             new = _wrap(m.group(3))
             if new != m.group(3):
@@ -195,14 +232,47 @@ def _ptr_arith_to_int(body, names):
 
         def _sub2(m, nm=nm):
             e = m.group(2)
-            if (nm not in e or 'uintptr_t' in e
-                    or not re.search(r'[&|^*/%<>-]|\+(?!\+)', e)):
+            if nm not in e or 'uintptr_t' in e:
+                return m.group(0)
+            head = m.group(1)
+            # the name is a HOST pointer in our tree; XI_PTR would truncate it to 32 bits, and the
+            # header already has the right macro for that case
+            if e.strip() == nm and head.rstrip().startswith('XI_PTR('):
+                count[0] += 1
+                return head.replace('XI_PTR(', 'XI_PTRP(', 1) + e + ')'
+            if not re.search(r'[&|^*/%<>-]|\+(?!\+)', e):
                 return m.group(0)
             new = _wrap(e)
             if new != e:
                 count[0] += 1
             return '%s%s)' % (m.group(1), new)
         body = pat2.sub(_sub2, body)
+        # 3. `return self + 0x18 & 0xffffff00;` - the guest returned an address as a VALUE
+        pat3 = re.compile(r'(?m)^(\s*)return\s+([^;]*\b%s\b[^;]*);' % re.escape(nm))
+
+        def _sub3(m, nm=nm):
+            e = m.group(2)
+            if e.strip() == nm or not re.search(r'[&|^*/%<>-]|\+(?!\+)', e):
+                return m.group(0)
+            new = _wrap(e)
+            if new != e:
+                count[0] += 1
+            return '%sreturn %s;' % (m.group(1), new)
+        body = pat3.sub(_sub3, body)
+        # 4. a store statement: its value argument is an ordinary expression and needs what an
+        #    assignment right side gets. The destination stays a pointer, because _wrap masks the
+        #    first argument of an access.
+        pat4 = re.compile(r'(?m)^(\s*)(xi_st\w*\(.*\))\s*;$')
+
+        def _sub4(m, nm=nm):
+            e = m.group(2)
+            if nm not in e:
+                return m.group(0)
+            new = _wrap(e)
+            if new != e:
+                count[0] += 1
+            return '%s%s;' % (m.group(1), new)
+        body = pat4.sub(_sub4, body)
     return body, count[0]
 
 
@@ -1534,6 +1604,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
 
     # --- real calls for the positional helpers (module docstring of find_call_sites explains the
     # safety rules). The callee's declared inputs must match the values the call site actually has.
+    _ptr_arg_names = set(ptr_locals or []) | set(ptr_params or [])
+    if self_var:
+        _ptr_arg_names.add(self_var)
+
     def conv_args(ent, supplied, tgt, helper):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
@@ -1544,14 +1618,23 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 _out.append(_a)
                 continue
             _want_ptr = _t.rstrip().endswith('*')
+            # TWO claims, answering two questions. `_is_ptr_expr` reads the TEXT (a load, a macro, a
+            # name we typed as a pointer) and decides how to hand a POINTER to the callee; the type
+            # set decides whether we may take an ADDRESS out of it. Using the broad notion for the
+            # pointer-parameter branch turned XI_CAST into a bare `(char *)` cast of an integer and
+            # broke 145 units, so the widening is confined to the branch that needs it.
             _got_ptr = _is_ptr_expr(_a)
+            _by_type = _got_ptr or bool(
+                _ptr_arg_names and re.search(r'(?<![\w.])%s\b' % '|'.join(
+                    re.escape(x) for x in sorted(_ptr_arg_names, key=len, reverse=True) if x), _a))
             if _want_ptr and not _got_ptr:
                 _out.append('XI_CAST(%s, %s)' % (_t, _a))
                 hazards.append('passes %s to 0x%x as %s (the callee proved it is an address)'
                                % (_a[:32], tgt, _t))
             elif _want_ptr and _got_ptr and _t not in _a:
-                _out.append('(%s)%s' % (_t, _a))
-            elif _got_ptr and not _want_ptr:
+                # from an integer to a pointer type the only width-safe route is uintptr_t
+                _out.append('(%s)(uintptr_t)%s' % (_t, _a))
+            elif _by_type and not _want_ptr:
                 _out.append('(uint32_t)(uintptr_t)(%s)' % _a)
                 hazards.append('passes the address %s to 0x%x as an integer register value'
                                % (_a[:32], tgt))
@@ -2026,8 +2109,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                           native_body):
         _decl.add(_m.group(1))
     _need = []
-    for _m in re.finditer(r'(?m)^\s*([A-Za-z_]\w*)\s*=[^=]', native_body):
-        _n = _m.group(1)
+    for _m in re.finditer(r'(?m)^\s*([A-Za-z_]\w*)\s*=[^=]|^\s*return\s+([A-Za-z_]\w*)\s*;',
+                          native_body):
+        _n = _m.group(1) or _m.group(2)
+        if not _n:
+            continue
         if _n in _decl or _n in ('return', 'if', 'else', 'while', 'case', 'default'):
             continue
         _need.append(_n)

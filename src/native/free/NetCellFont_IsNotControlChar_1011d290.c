@@ -42,7 +42,7 @@ uint32_t eax;
     xi_st8(pnx_sp0 + (-4), (uint8_t)(0x7fu));
     xi_st8(pnx_sp0 + (-3), (uint8_t)(0u));
     eax = (in_eax & 0xffffff00u) | 1u;
-    ecx = (uint32_t)(uintptr_t)(pnx_sp0 + (-32));
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
 L_1011d333: ;
     if ((uint8_t)eax == (uint8_t)arg1) goto L_1011d345;
     if (xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) != 0u)

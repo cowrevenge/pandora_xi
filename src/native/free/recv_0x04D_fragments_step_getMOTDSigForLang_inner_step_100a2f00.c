@@ -14,7 +14,7 @@ uint32_t eax;
 
 L_100a2f0c: ;
     if (self + 0x70u >= (uint32_t)(uintptr_t)(self) + 0xf0u) goto L_100a2f51;
-    edx = (uint32_t)(uintptr_t)(self + 0x70u);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x70u);
     ebx = 0u;
 L_100a2f15: ;
     if (xi_ld8(XI_PTR(unsigned char *, edx) + (0)) != 0u)

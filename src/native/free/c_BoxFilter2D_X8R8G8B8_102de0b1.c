@@ -23,7 +23,7 @@ uint32_t edi;
     uint32_t t8;
     uint32_t t9;
     const unsigned char *sp0 = pnx_sp0 + (0);
-    t1 = arg_0x8 + arg_0x10 * arg5;
+    t1 = arg_0x8 + arg_0x10 * (uint32_t)(uintptr_t)(arg5);
     if (arg_0x8 >= arg_0x8 + arg_0x10 * arg5)
     {
         edx = in_edx;
@@ -43,8 +43,8 @@ L_102de0e6: ;
             esi = edi + 4u;
             loc_14 = t4;
 L_102de105: ;
-            t5 = xi_ld32(XI_PTR(unsigned char *, arg5 + esi));
-            t6 = xi_ld32(XI_PTR(unsigned char *, arg5 + esi - 4u));
+            t5 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(arg5) + esi));
+            t6 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(arg5) + esi - 4u));
             t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (-4));
             t8 = (((t5 & 0xff00ffu) + (t6 & 0xff00ffu) + (t7 & 0xff00ffu) + (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0xff00ffu) + 0x20002u & 0x3fc03fcu) | ((t5 & 0xff00u) + (t6 & 0xff00u) + (t7 & 0xff00u) + (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0xff00u) + 0x200u & 0x3fc00u)) >> 2u;
             xi_st32(XI_PTR(unsigned char *, loc_8) + (0), (uint32_t)(t8));
@@ -58,8 +58,8 @@ L_102de105: ;
             edi = arg_0x8;
         }
         arg_0x4 = (uint32_t)(arg6 + arg_0x4);
-        arg_0x10 = (uint32_t)(arg5 * 2u + arg_0x10);
-        t9 = arg5 * 2u + edi;
+        arg_0x10 = (uint32_t)((uint32_t)(uintptr_t)(arg5) * 2u + arg_0x10);
+        t9 = (uint32_t)(uintptr_t)(arg5) * 2u + edi;
         arg_0x8 = (uint32_t)(t9);
         if (arg5 * 2u + edi < loc_1c)
         {

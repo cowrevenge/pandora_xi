@@ -18,7 +18,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0xdu));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     eax = 7u;
-    ecx = (uint32_t)(uintptr_t)(pnx_sp0 + (-20));
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     edx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
 L_1025be78: ;
     if (edx == eax) goto L_1025be8a;

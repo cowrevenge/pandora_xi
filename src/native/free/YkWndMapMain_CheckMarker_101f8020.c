@@ -15,10 +15,10 @@ uint32_t eax;
     uint32_t t2;
 
     xi_st32(self + (1740), (uint32_t)(0x58494d4bu));
-    ecx = (uint32_t)(uintptr_t)(self + 0x6d6u);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6d6u);
     edx = in_edx;
     ebp = in_ebp;
-    esi = (uint32_t)(uintptr_t)(self + 0x17au);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17au);
     loc_4 = 0u;
 L_101f8041: ;
     eax = esi;

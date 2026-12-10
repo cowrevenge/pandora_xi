@@ -68,7 +68,7 @@ L_100ddf0f: ;
                 goto L_100ddf0f;
             }
             edx = t4;
-            xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-64))));
+            xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
             xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1 + 8u));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-80)));

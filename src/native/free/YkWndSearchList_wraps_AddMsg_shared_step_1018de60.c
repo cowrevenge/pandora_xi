@@ -31,7 +31,7 @@ unsigned af;
         edx = in_edx;
         ebx = 0u;
         loc_4 = 0u;
-    loc_8 = (uint32_t)(uintptr_t)(self + 0x1cu);
+    loc_8 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu);
 L_1018de81: ;
         eax = loc_8 - 0x14u;
         ecx = loc_8;
@@ -110,7 +110,7 @@ L_1018ded3: ;
         ecx = loc_8 + 0x14u;
     }
     edx = 0u;
-    esi = (uint32_t)(uintptr_t)(self + 8u);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
 L_1018df17: ;
     edi = esi;
     eax = 0u;

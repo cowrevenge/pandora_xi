@@ -8,7 +8,7 @@ uint32_t eax;
     uint32_t edx;
 
     eax = 0u;
-    edx = (uint32_t)(uintptr_t)(self + 0xa4u);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa4u);
 L_1020fea8: ;
     xi_st16(XI_PTRP(unsigned char *, eax * 2u + (uint32_t)(uintptr_t)(self)), (uint16_t)(0u));
     xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(0xffffffffu));

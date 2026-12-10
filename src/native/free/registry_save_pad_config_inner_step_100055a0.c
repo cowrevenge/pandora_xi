@@ -21,7 +21,7 @@ unsigned af;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
     esi = 0x10455b10u;
-    edi = (uint32_t)(uintptr_t)(pnx_sp0 + (4));
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     ecx = 4u;
     cf = 0u;
     pf = PARITY(0u);

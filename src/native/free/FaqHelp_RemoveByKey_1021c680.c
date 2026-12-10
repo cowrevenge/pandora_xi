@@ -108,7 +108,7 @@ L_1021c718: ;
         xi_st32(XI_PTRP(unsigned char *, ebp * 8u + (uint32_t)(uintptr_t)(self) + t6 * 8u + 0x808u), (uint32_t)(0u));
         xi_st32(self + (8), (uint32_t)(0x52u));
         eax = 0u;
-    edx = (uint32_t)(uintptr_t)(ebp * 8u + self + t6 * 8u + 0x804u);
+    edx = (uint32_t)(uintptr_t)(ebp * 8u + (uint32_t)(uintptr_t)(self) + t6 * 8u + 0x804u);
     }
     goto L_1021c76b;
 L_1021c714: ;

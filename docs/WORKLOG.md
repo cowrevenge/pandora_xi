@@ -74,3 +74,65 @@ assigned from an integer (`NetCellFont_FindChar`), a `(uint32_t)` on a real poin
 out-parameters the caller never passes (`YmSchedulerTask_IncTag`), and one `cow_frame` local that
 is treated as a heap pointer because the store pass rewrites it before the frame pass sees it.
 Those are goal step 1 (type it), not step 2 (rewrite it).
+
+## 2026-12-10 (pass 2) - the address-expression class and the pointer/address boundary
+
+**Class taken:** `untypeable address expression` - 1,268 units refused outright and **4,465 waiting
+behind it** (build/block_radius.py, blast radius, not bucket size).
+
+**What it was.** `deref()` split `base + displacement` and then demanded a CONSTANT displacement.
+The guest's real idioms are not constants:
+
+    COW_IMG(0x1034f4a0u) + eax * 8u     an image array indexed by a register
+    COW_IMG(0x100023c8u) + eax          an image global indexed by a register
+    eax + edi                           base plus index
+
+The guest put those expressions in the ADDRESS POSITION of a load or a store. That is the evidence
+this tree has been demanding, so the whole expression is now typed as the address and converted at
+the one boundary in `xi_native.h`. It stays a logged hazard in `types/HAZARDS.csv`, and it is
+refused unless every term is an identifier, a literal, or arithmetic over those - a call or a
+subscript in an address is still too much to assume. **+609 native units.**
+
+**Then goal step 4 (fix this class's x64 errors) turned into three rounds, because the failures
+were one class seen from three sides: a HOST POINTER where a 32-bit GUEST ADDRESS is wanted.**
+
+- `XI_PTR(type, guest_addr)` truncates with `(uint32_t)`; `XI_PTRP(type, ptr)` does not. The
+  generator chose between them by the TEXT of the argument, so `XI_PTR(unsigned char *, pnx_sp0)`
+  truncated a host frame address (4 units). It now chooses from the argument's TYPE, with the
+  body's own declarations as the evidence - `in_fs_base`, a genuine guest address, still gets
+  `XI_PTR`.
+- A typed pointer in a numeric context becomes `(uint32_t)(uintptr_t)(name)`. The NAME is wrapped,
+  not the expression: `self + 0x6d4u` on a typed struct pointer would scale by `sizeof(struct)`,
+  which the guest never did - it added bytes.
+- A cast to a pointer type from an integer goes through `uintptr_t`, which is what the compiler is
+  asking for when it says *cast to 'uint32_t *' from smaller integer type 'uint32_t'*.
+
+**Three of my own defects, recorded because each one cost a run**
+
+- The load/store mask hid the WHOLE call, so `self & 0xffff0000u` inside a store's VALUE was never
+  converted; and it resumed scanning past the call, so a NESTED `xi_ld32(self + (4))` was left
+  unmasked and its pointer base became an address. It now hides only the destination argument and
+  resumes inside the call.
+- Round 1 shipped and broke 145 units: the double-wrap guard knew `(uint32_t)(uintptr_t)(` but not
+  `(char *)(`, so a legitimate pointer cast was wrapped again. The two cases that broke are now
+  permanent controls in `build/control_ptr_int2.py` (14 cases).
+- `compile_sweep` trusted a cached `ok` whose `.obj` had been deleted, and `link_only` skipped
+  missing objects silently: **149 units were absent from the x64 DLL** while the board said they
+  compiled. A cached verdict without its artifact is now recompiled (for the arch we link).
+
+**Numbers**
+
+| | pass start | now |
+| :-- | --: | --: |
+| native typed C | 4,716 | 5,120 |
+| units on disk | 4,855 | 5,325 |
+| judged gold, among native units (survived sabotage) | 3,975 | 4,242 |
+| x64 compile failures | 17 | 8 (4 of them native-classified) |
+| x86 compile failures | 13 | 7 |
+| x64 DLL | linked | linked, 5,317 objects, 0 linker errors |
+
+**Left, named (8 x64 failures, each its own shape):** two `use of undeclared identifier`
+(`buf` from a `cow_frame` local the store pass rewrites before the frame pass sees it; `eax` in a
+switch whose arms all return), two callee-arity (`YmSchedulerTask_IncTag` expects 5, the call site
+has 2 - the callee's out-parameters and x87 state the caller never passes), and four
+pointer/int mixes in typed-class field access. Those are goal step 1 (type it), next pass.

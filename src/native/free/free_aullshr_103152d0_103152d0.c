@@ -18,11 +18,11 @@ unsigned cf;
     eax = in_eax;
     ecx = (uint32_t)(uintptr_t)(self);
     edx = in_edx;
-    cf = (uint32_t)(uintptr_t)((uint8_t)(uintptr_t)(self) < 0x20u);
-    pf = (uint32_t)(uintptr_t)(PARITY((uint8_t)(uintptr_t)((uint8_t)(uintptr_t)(self) - 0x20u)));
-    zf = (uint32_t)(uintptr_t)((uint8_t)(uintptr_t)((uint8_t)(uintptr_t)(self) - 0x20u) == 0u);
-    sf = (uint32_t)(uintptr_t)((int8_t)(uintptr_t)((uint8_t)(uintptr_t)(self) - 0x20u) < 0);
-    of = (uint32_t)(uintptr_t)((((uint8_t)(uintptr_t)(self) ^ 0x20u) & ((uint8_t)(uintptr_t)(self) ^ (uint8_t)(uintptr_t)((uint8_t)(uintptr_t)(self) - 0x20u))) >> 7u);
+    cf = (uint32_t)(uintptr_t)((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) < 0x20u);
+    pf = (uint32_t)(uintptr_t)(PARITY((uint8_t)(uintptr_t)((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) - 0x20u)));
+    zf = (uint32_t)(uintptr_t)((uint8_t)(uintptr_t)((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) - 0x20u) == 0u);
+    sf = (uint32_t)(uintptr_t)((int8_t)(uintptr_t)((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) - 0x20u) < 0);
+    of = (uint32_t)(uintptr_t)((((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) ^ 0x20u) & ((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) ^ (uint8_t)(uintptr_t)((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) - 0x20u))) >> 7u);
     { /* shrd eax, edx, cl */ { unsigned c = (unsigned)((uint8_t)ecx) & 31u; if (c) { uint32_t a = eax, b = edx, r; r = (a >> c) | (b << (32 - c)); cf = (a >> (c - 1)) & 1u; of = ((r ^ a) >> 31) & 1u; zf = (uint32_t)r == 0; sf = ((r) >> 31) & 1u; pf = PARITY(r); eax = (uint32_t)(r); } } }
     *out_edx = edx >> (ecx & 0x1fu);
     return eax;

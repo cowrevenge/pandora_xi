@@ -50,7 +50,7 @@ unsigned af;
         edx = arg1;
         goto L_101a18fc;
     }
-    t1 = (uint32_t)(uintptr_t)(arg1 * 0x3du + self + 4u);
+    t1 = (uint32_t)(uintptr_t)(arg1 * 0x3du + (uint32_t)(uintptr_t)(self) + 4u);
     edi = t1;
     eax = 0u;
     ecx = 0xfu;

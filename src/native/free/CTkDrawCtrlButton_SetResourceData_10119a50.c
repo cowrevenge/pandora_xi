@@ -32,7 +32,7 @@ unsigned af;
     xi_st16(self + (50), (uint16_t)((uint16_t)t2));
     xi_st16(self + (52), (uint16_t)((uint16_t)t3));
     xi_st16(self + (54), (uint16_t)((uint16_t)(((in_ebx & 0xffff0000u) | t4) + ((t1 & 0xffff0000u) | t2))));
-    xi_st16(self + (56), (uint16_t)(uintptr_t)((uint16_t)(((self & 0xffff0000u) | t3) + ((in_edi & 0xffff0000u) | t5))));
+    xi_st16(self + (56), (uint16_t)(uintptr_t)((uint16_t)((((uint32_t)(uintptr_t)(self) & 0xffff0000u) | t3) + ((in_edi & 0xffff0000u) | t5))));
     t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t7 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (18));
     xi_st32(self + (64), (uint32_t)(0u));

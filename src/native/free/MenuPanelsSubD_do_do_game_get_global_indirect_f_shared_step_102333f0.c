@@ -57,7 +57,7 @@ L_102334cd: ;
 L_102334d1: ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg5));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg4));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)(eax * arg3));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)(eax * (uint32_t)(uintptr_t)(arg3)));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-80)));
     (MenuPanelsSubC_do_game_get_global_indirect_f_shared_step(ecx, eax * arg3, XI_CAST(uint32_t *, arg4), XI_CAST(uint32_t *, arg5)), 0u);

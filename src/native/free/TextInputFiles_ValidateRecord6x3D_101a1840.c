@@ -34,7 +34,7 @@ L_101a1857: ;
     {
         edi = 1u;
     }
-    edx = (uint32_t)(uintptr_t)(self + 4u);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
     esi = 6u;
 L_101a1869: ;
     eax = 0u;

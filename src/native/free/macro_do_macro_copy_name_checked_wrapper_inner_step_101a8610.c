@@ -17,7 +17,7 @@ uint32_t eax;
     *out_edx = arg1;
     return in_eax & 0xffffff00u;
 L_101a861e: ;
-    eax = (uint32_t)(uintptr_t)(self + 0x645u);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x645u);
     esi = 0u;
 L_101a862d: ;
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (-1)) == 0xffu) goto L_101a8636;

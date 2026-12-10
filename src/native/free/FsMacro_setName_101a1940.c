@@ -37,7 +37,7 @@ L_101a196c: ;
     xi_st32(self + (374), (uint32_t)(0u));
     xi_st8(self + (378), (uint8_t)(0u));
     eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self + 0x172u);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x172u);
 L_101a1982: ;
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
     xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 0x172u), (uint8_t)((uint8_t)t1));

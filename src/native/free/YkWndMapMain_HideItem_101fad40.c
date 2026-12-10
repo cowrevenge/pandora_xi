@@ -7,7 +7,7 @@ void YkWndMapMain_HideItem(unsigned char *self, uint32_t arg1)
 uint32_t eax;
     uint32_t ecx;
     uint32_t esi;
-    eax = (uint32_t)(uintptr_t)(self + 0x174u);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x174u);
     esi = 4u;
 L_101fad53: ;
     ecx = 0xau;

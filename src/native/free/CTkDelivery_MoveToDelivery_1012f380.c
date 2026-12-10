@@ -35,12 +35,12 @@ uint32_t eax;
     xi_st16(XI_PTRP(unsigned char *, eax * 0x34u + (uint32_t)(uintptr_t)(self) + 0x1cu), (uint16_t)((uint16_t)t1));
     t2 = xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     xi_st32(XI_PTRP(unsigned char *, eax * 0x34u + (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)(t2));
-    esi = (uint32_t)(uintptr_t)(self + 0x1c6u);
-    edi = (uint32_t)(uintptr_t)(eax * 0x34u + self + 0x28u);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1c6u);
+    edi = (uint32_t)(uintptr_t)(eax * 0x34u + (uint32_t)(uintptr_t)(self) + 0x28u);
     ecx = 8u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st16(self + (436), (uint16_t)(0xbu));
-    return (uint32_t)(uintptr_t)((eax * 0x34u + self + 0x14u & 0xffffff00u) | 1u);
+    return (uint32_t)(uintptr_t)((eax * 0x34u + (uint32_t)(uintptr_t)(self) + 0x14u & 0xffffff00u) | 1u);
 L_1012f3fa: ;
     return eax & 0xffffff00u;
     return eax;

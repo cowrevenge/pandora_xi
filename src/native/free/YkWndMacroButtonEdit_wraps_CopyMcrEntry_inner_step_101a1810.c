@@ -13,7 +13,7 @@ L_101a181a: ;
     return eax & 0xffffff00u;
 L_101a181d: ;
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self + 4u);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
 L_101a1822: ;
     if (xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) != 0u) goto L_101a181a;
     if ((int32_t)(eax + 1u) < 6)

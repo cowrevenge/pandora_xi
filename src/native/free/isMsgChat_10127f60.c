@@ -7,7 +7,7 @@ uint32_t isMsgChat(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    eax = (uint32_t)(uintptr_t)(arg1 * 0x78u + self);
+    eax = (uint32_t)(uintptr_t)(arg1 * 0x78u + (uint32_t)(uintptr_t)(self));
     edx = 0u;
 L_10127f74: ;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u) goto L_10127f7e;

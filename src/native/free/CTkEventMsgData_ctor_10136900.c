@@ -15,9 +15,9 @@ uint32_t eax;
     const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (NetCellFont_ClearWords((uint32_t *)self), 0u);
+    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
     t1 = machine_edx;
-    edi = (uint32_t)(uintptr_t)(self + 4u);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
     eax = 0u;
     ecx = 0x80u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

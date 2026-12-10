@@ -10,15 +10,15 @@ uint32_t eax;
 
     if (xi_ld16(self + (6)) != 0x73ffu) goto L_101e2572;
     if (xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) == 0x73ffu) goto L_101e2572;
-    return (uint32_t)(uintptr_t)(self + 4u & 0xffffff00u);
+    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u & 0xffffff00u);
 L_101e2572: ;
     if (((xi_ld16(XI_PTR(unsigned char *, arg1) + (8)) ^ xi_ld16(self + (8))) & 0x7fffu) == 0u) goto L_101e2588;
-    eax = (uint32_t)(uintptr_t)(self + 4u);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
 L_101e2582: ;
     return eax & 0xffffff00u;
 L_101e2588: ;
-    eax = (uint32_t)(uintptr_t)(self + 4u);
-    ecx = (uint32_t)(uintptr_t)(self + 0xau);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xau);
     edx = 0u;
 L_101e258f: ;
     if (xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) != xi_ld16(XI_PTRP(unsigned char *, arg1 + ecx - (uint32_t)(uintptr_t)(self))))

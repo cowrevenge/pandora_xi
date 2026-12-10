@@ -12,7 +12,7 @@ uint32_t eax;
 
     xi_st16(self + (632), (uint16_t)(0u));
     xi_st8(self + (634), (uint8_t)(1u));
-    (MenuPanels_reset_buff_list_reset_member_helper((uint32_t *)self), 0u);
+    (MenuPanels_reset_buff_list_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
     t1 = in_ecx;
     eax = 0u;
     ecx = t1;

@@ -18,7 +18,7 @@ uint32_t eax;
     const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    (FaqRecord_ctor((uint32_t *)self), 0u);
+    (FaqRecord_ctor((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
     t1 = in_edx;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x1033bda4u));
     edi = t1 + 4u;

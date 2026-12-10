@@ -13,7 +13,7 @@ uint32_t eax;
 L_101e261d: ;
     return eax & 0xffffff00u;
 L_101e2625: ;
-    eax = (uint32_t)(uintptr_t)(self + 0xau);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xau);
     ecx = 0u;
     ebx = in_ebx;
 L_101e262e: ;

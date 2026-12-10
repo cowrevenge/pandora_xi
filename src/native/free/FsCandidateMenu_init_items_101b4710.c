@@ -16,7 +16,7 @@ uint32_t eax;
     uint32_t t2;
     const unsigned char *sp0 = pnx_sp0 + (0);
     eax = in_eax;
-    edx = (uint32_t)(uintptr_t)(self + 8u);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
     edi = 0x3cu;
 L_101b471c: ;
     *out_eax = eax;
@@ -33,7 +33,7 @@ L_101b471c: ;
     }
     xi_st32(self + (0), (uint32_t)(0x103379c4u));
     xi_st32(self + (4), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)(self + 0x3c8u);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3c8u);
     eax = 0u;
     ecx = 0x780u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

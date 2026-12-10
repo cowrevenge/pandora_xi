@@ -17,7 +17,7 @@ uint32_t eax;
     const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(self + (0), (uint32_t)(0x10337920u));
     eax = 0x20u;
-    ecx = (uint32_t)(uintptr_t)(self + 0x2104u);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2104u);
     edx = in_edx;
 L_101ae3d1: ;
     *out_eax = eax;

@@ -15,7 +15,7 @@ uint32_t eax;
     const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x4;
     t2 = xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (1));
-    xi_st8(XI_PTR(unsigned char *, pnx_sp0) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t1) + (0))));
+    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t1) + (0))));
     arg_0x5 = (uint32_t)((uint8_t)t2);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) == 0u)
     {

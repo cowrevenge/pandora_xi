@@ -7,7 +7,7 @@ uint32_t CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_b(unsigned char *self, 
 uint32_t ebx;
     uint32_t ecx;
     uint32_t esi;
-    ecx = (uint32_t)(uintptr_t)(self + 0x78u);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x78u);
     ebx = in_ebx;
     esi = 0u;
 L_10135ea0: ;

@@ -6,7 +6,7 @@ uint32_t KO_bit_math_small(unsigned char *self, uint32_t arg1, uint32_t *out_edx
 {
 uint32_t eax;
     uint32_t edx;
-    eax = (uint32_t)(uintptr_t)(self + 0xbcu);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu);
     edx = 0u;
 L_1017a56d: ;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (-92)) == 0u) goto L_1017a578;

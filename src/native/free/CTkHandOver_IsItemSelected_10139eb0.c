@@ -9,7 +9,7 @@ uint32_t eax;
     uint32_t t1;
 
     eax = 0u;
-    edx = (uint32_t)(uintptr_t)(self + 0x16u);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16u);
 L_10139ebc: ;
     if (xi_ld8(XI_PTR(unsigned char *, edx) + (0)) == (uint8_t)arg1) goto L_10139ecf;
     if ((int32_t)(eax + 1u) < 10)

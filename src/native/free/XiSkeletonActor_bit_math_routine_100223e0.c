@@ -19,7 +19,7 @@ uint32_t t1;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = (uint32_t)(uintptr_t)((xi_ld32(self + (54)) - self - 0x30u) >> 1u);
+    t1 = (uint32_t)(uintptr_t)((xi_ld32(self + (54)) - (uint32_t)(uintptr_t)(self) - 0x30u) >> 1u);
     t2 = xi_ld32(self + (60));
     xi_st32(self + (54), (uint32_t)(t1));
     t3 = (uint32_t)(uintptr_t)((t2 - (uint32_t)(uintptr_t)(self) - 0x30u) >> 1u);

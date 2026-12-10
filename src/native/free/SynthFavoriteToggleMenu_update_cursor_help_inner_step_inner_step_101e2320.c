@@ -36,7 +36,7 @@ uint32_t eax;
             xi_st8(XI_PTR(unsigned char *, arg1) + (10), (uint8_t)(1u));
         }
         eax = arg1 + 0xcu;
-    ecx = (uint32_t)(uintptr_t)(self + 0x1cu);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu);
         edx = 0u;
         edi = in_edi;
 L_101e2365: ;

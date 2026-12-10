@@ -166,7 +166,7 @@ uint32_t ecx;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     esi = arg_0x8;
-    edi = (uint32_t)(uintptr_t)(pnx_sp0 + (-64));
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     t5 = t1 + xi_ld32(pnx_sp0 + (-64)) + ((~t3 & t2) | (t4 & t3)) - 0x28955b88u;

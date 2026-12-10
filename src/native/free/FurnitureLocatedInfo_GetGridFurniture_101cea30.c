@@ -14,7 +14,7 @@ uint32_t eax;
         edx = xi_ld32(self + (108));
         if ((int32_t)edx <= 0) goto L_101cea53;
         eax = 0u;
-    esi = (uint32_t)(uintptr_t)(self + 0x70u);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x70u);
 L_101cea47: ;
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == arg1) goto L_101cea5e;
         if ((int32_t)(eax + 1u) < (int32_t)edx)

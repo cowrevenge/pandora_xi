@@ -14,7 +14,7 @@ uint32_t t1;
     if ((int32_t)arg1 >= 20) goto L_101a2aea;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)((TextInputFiles_CopyMcrEntry((uint32_t)(uintptr_t)(arg1 * 0x17cu + self + 4u), (uint32_t)(uintptr_t)(self + 0x21d0u)), 0u));
+    t1 = (uint32_t)(uintptr_t)((TextInputFiles_CopyMcrEntry((uint32_t)(uintptr_t)(arg1 * 0x17cu + (uint32_t)(uintptr_t)(self) + 4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21d0u)), 0u));
     return (t1 & 0xffffff00u) | 1u;
 L_101a2aea: ;
     return arg1 & 0xffffff00u;

@@ -7,7 +7,7 @@ uint32_t forward_to_CMoActorRotationDriveTask_GetRuntimeClass_stub(unsigned char
     uint32_t r = 0u;
 /* sub ecx, 0x34 */
     uint32_t b = 0x34u;
-    r = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a - b)));
+    r = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a) - b)));
     /* Update flags as per the original instruction semantics */
     *out_cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a) < (uint32_t)b);
     *out_of = (uint32_t)(uintptr_t)(((((a) ^ (b)) & ((a) ^ (r))) >> 31) & 1u);

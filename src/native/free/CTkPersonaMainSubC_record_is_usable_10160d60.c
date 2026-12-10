@@ -31,7 +31,7 @@ uint32_t ecx;
     t1 = xi_ld32(XI_PTRP(unsigned char *, self + (uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 0x1fu)) >> 5u) * 4u + 0x1cu)) | 1u << (ecx & 0x1fu);
     xi_st32(XI_PTRP(unsigned char *, self + (uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 0x1fu)) >> 5u) * 4u + 0x1cu), (uint32_t)(t1));
     *out_edx = 1u << (ecx & 0x1fu);
-    return (uint32_t)(uintptr_t)(self + (uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 0x1fu)) >> 5u) * 4u + 0x1cu & 0xffffff00u);
+    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 0x1fu)) >> 5u) * 4u + 0x1cu & 0xffffff00u);
 L_10160da1: ;
     return (arg2 & 0xffffff00u) | 1u;
     return 0u;

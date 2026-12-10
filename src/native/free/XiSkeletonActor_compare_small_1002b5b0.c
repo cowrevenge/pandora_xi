@@ -10,7 +10,7 @@ uint32_t eax;
 
     if (xi_ld32(self + (68)) == 0u)
     {
-    eax = (uint32_t)(uintptr_t)(self + 0x44u);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u);
         edx = in_edx;
     }
     else
@@ -18,7 +18,7 @@ uint32_t eax;
         ecx = xi_ld32(self + (68));
         if (xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) == 0u)
         {
-    eax = (uint32_t)(uintptr_t)(self + 0x44u);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u);
             edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
             goto L_1002b5d0;
         }

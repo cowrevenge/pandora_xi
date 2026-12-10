@@ -8,7 +8,7 @@ uint32_t edx;
     uint32_t esi;
 
     edx = 0u;
-    esi = (uint32_t)(uintptr_t)(self + 8u);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
 L_101f4afa: ;
     xi_st8(XI_PTRP(unsigned char *, edx + (uint32_t)(uintptr_t)(self)), (uint8_t)(0u));
     xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(0u));

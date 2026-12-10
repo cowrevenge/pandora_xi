@@ -29,7 +29,7 @@ uint32_t eax;
     {
         if (((uint8_t)(1u << (arg1 & 0x1fu)) & xi_ld8(self + (424))) == 0u)
         {
-    eax = (uint32_t)(uintptr_t)(arg1 * 0x40u + self + 0x98u);
+    eax = (uint32_t)(uintptr_t)(arg1 * 0x40u + (uint32_t)(uintptr_t)(self) + 0x98u);
         }
         else
         {

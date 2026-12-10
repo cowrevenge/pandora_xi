@@ -29,7 +29,7 @@ L_10138f0e: ;
     ecx = (uint32_t)(uintptr_t)(self);
     ebx = in_ebx;
     esi = eax + 0x18u;
-    eax = (uint32_t)(uintptr_t)(self + 0x2cu);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu);
 L_10138f15: ;
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) != xi_ld8(XI_PTR(unsigned char *, esi) + (0)))
     {

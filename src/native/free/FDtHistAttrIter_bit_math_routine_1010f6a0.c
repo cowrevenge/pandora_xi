@@ -21,8 +21,8 @@ uint32_t eax;
     if (self + 0xcu != xi_ld32(XI_PTR(unsigned char *, eax) + (0)))
     {
         edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    eax = (uint32_t)(uintptr_t)(self + 0xcu);
-    edx = (uint32_t)(uintptr_t)(edx - (self + 0xcu));
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu);
+    edx = (uint32_t)(uintptr_t)(edx - ((uint32_t)(uintptr_t)(self) + 0xcu));
         esi = 3u;
 L_1010f6e8: ;
         t1 = xi_ld32(XI_PTR(unsigned char *, eax + edx));
@@ -37,8 +37,8 @@ L_1010f6e8: ;
     if (self + 0x18u != xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0)) + 0xcu)
     {
         edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0)) + 0xcu;
-    eax = (uint32_t)(uintptr_t)(self + 0x18u);
-    edx = (uint32_t)(uintptr_t)(edx - (self + 0x18u));
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
+    edx = (uint32_t)(uintptr_t)(edx - ((uint32_t)(uintptr_t)(self) + 0x18u));
         esi = 3u;
 L_1010f70b: ;
         t2 = xi_ld32(XI_PTR(unsigned char *, eax + edx));
@@ -67,7 +67,7 @@ L_1010f716: ;
         edx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
         goto L_1010f765;
     }
-    edx = (uint32_t)(uintptr_t)(self + 0xcu);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu);
     edi = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     eax = 0u;
 L_1010f73a: ;
@@ -80,7 +80,7 @@ L_1010f73a: ;
     }
     eax = 0u;
     edx = edi + 0xcu;
-    esi = (uint32_t)(uintptr_t)(self + 0x18u);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
 L_1010f751: ;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != xi_ld32(XI_PTR(unsigned char *, edx) + (0))) goto L_1010f765;
     if ((int32_t)(eax + 1u) < 3)
@@ -111,6 +111,6 @@ L_1010f779: ;
     xi_st32(self + (28), (uint32_t)(0u));
     xi_st32(self + (32), (uint32_t)(0u));
     *out_edx = 0u;
-    return (uint32_t)(uintptr_t)(self + 0x18u & 0xffffff00u);
+    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u & 0xffffff00u);
     return eax;
 }

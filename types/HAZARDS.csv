@@ -1558,6 +1558,7 @@ entry,class,hazard,why_it_matters
 10065cc0,,"treats puVar4 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10065cc0,,"treats puVar4 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10065d90,,passes the address self + 8u to 0x10065cc0 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
+10065d90,,passes the address xi_ld32(self + (0)) to 0x10065cc0 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
 10065d90,,real cow_thiscall to 0x10065cc0 (gcPMsgDbg_SearchLoopCB) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
 10065d90,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 10065d90,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
@@ -6126,6 +6127,7 @@ entry,class,hazard,why_it_matters
 10161fb0,,image global COW_ADDR_LIFT_10621938,pointer width: 32-bit guest code moved addresses in ints
 10161fb0,,inlined 1 generated address name(s) as literals (['10333360']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
 10161fb0,,"real call to the bridge target 0x10126330 (CTkObject_dtor), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+10162540,,passes the address xi_ld32(self + (24)) to 0x10127250 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
 10162540,,real cow_thiscall to 0x10127250 (CTkMsgWinData_CTkMsgWinData_Init) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
 10162540,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 10162540,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
@@ -7633,6 +7635,7 @@ entry,class,hazard,why_it_matters
 101dc660,YkWndMyroomBankCtrlMove,COW_IMG used as a value became the guest address 0x1034f2b8u,pointer width: 32-bit guest code moved addresses in ints
 101dc660,YkWndMyroomBankCtrlMove,inlined 1 generated address name(s) as literals (['1034F2B8']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
 101dc660,YkWndMyroomBankCtrlMove,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+101dd490,menu_itemctrl,passes the address self to 0x101dda90 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
 101dd490,menu_itemctrl,real cow_thiscall to 0x101dda90 (YkWndBazarMessage_ClearAll) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
 101dd490,menu_itemctrl,2 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 101dd490,menu_itemctrl,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
