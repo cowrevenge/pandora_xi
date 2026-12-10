@@ -2102,24 +2102,45 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             problems.append('bridge target 0x%x is a block-entry unit (needs the entry parameter)'
                             % tgt)
             return None
-        n_stack = int(ent.get('n_plain', 0)) + int(ent.get('n_stack', 0))
-        if len(values) != n_stack:
-            problems.append('bridge target 0x%x declares %d stack argument(s), the bridge hands %d'
-                            % (tgt, n_stack, len(values)))
-            return None
+        # A bridge carries BOTH conventions at once: the words it pushes are the callee's TRAILING
+        # (stack) arguments, and the register slots it forwards - ecx, edx, eax in that order - are
+        # where MSVC puts the LEADING ones. Counting only the push array refused 703 units whose
+        # arguments were all present, e.g. GammaRamp_SetRGB(uint32_t *, uint32_t, uint32_t, uint32_t)
+        # reached by a bridge that pushes three words and carries the first in the ecx slot.
+        n_plain = int(ent.get('n_plain', 0))
+        n_stack = int(ent.get('n_stack', 0))
+        declared = (1 if ent.get('self') else 0) + n_plain + n_stack
         supplied = list(values)
+        head = []
+        pool = [r.strip() for r in (regs or [])]
         if ent.get('self'):
-            if not regs or regs[0] in ('0u', '0'):
+            if not pool or pool[0] in ('0u', '0'):
                 problems.append('bridge target 0x%x is a method but the bridge hands no object'
                                 % tgt)
                 return None
-            supplied.append(regs[0])
-        declared = (1 if ent.get('self') else 0) + n_stack
-        if declared != len(supplied):
-            problems.append('bridge target 0x%x declares %d input(s), we can supply %d'
-                            % (tgt, declared, len(supplied)))
+            head.append(pool[0])
+            pool = pool[1:]              # ecx was the object; edx and eax may still be parameters
+        need = declared - len(head) - len(supplied)
+        if need > 0:
+            if need > len(pool):
+                problems.append('bridge target 0x%x declares %d input(s): the bridge pushes %d and '
+                                'has %d register slot(s) left to give' % (tgt, declared,
+                                                                          len(supplied), len(pool)))
+                return None
+            supplied = head + pool[:need] + supplied
+            hazards.append('bridge target 0x%x: %d parameter(s) taken from the forwarded register '
+                           'slots (%s), because the callee declares them and the bridge pushed only '
+                           '%d word(s)' % (tgt, need, ', '.join(pool[:need])[:60], len(values)))
+        elif need < 0:
+            problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
+                            % (tgt, declared, len(head) + len(supplied)))
             return None
+        else:
+            supplied = head + supplied
         _at = ent.get('arg_types') or []
+        _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
+        if len(_at) < len(supplied) and len(_ht) >= len(supplied):
+            _at = _ht                      # the header is the callee's own declaration
         if len(_at) and len(_at) != len(supplied):
             problems.append('bridge target 0x%x declares %d parameter type(s) for %d argument(s)'
                             % (tgt, len(_at), len(supplied)))
