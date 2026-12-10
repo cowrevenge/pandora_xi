@@ -1909,10 +1909,29 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # helpers our own header transcribes from the vendor's layout/cow_rise.h (cow_f2bits and
     # friends), which are plain arithmetic. `cow_append_string` shipped once because the list
     # below only named the helpers I happened to have seen.
-    _COW_OK = r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dlo|entry_at|block_entry|tick)'
+    # arithmetic, not the guest model: the vendor's divide helpers take `g` only to raise a
+    # divide error, so drop the `g` and use the transcribed version in xi_native.h. The lost fault
+    # is recorded per unit; a state that hits it fails the row and the unit is listed.
+    for _dn in ('divu64', 'modu64', 'divs64', 'mods64', 'divu', 'modu', 'divs', 'mods'):
+        _pat = re.compile(r'(?<![\w.])cow_%s\s*\(\s*g\s*,\s*' % _dn)
+        out, _nd = _pat.subn('xi_%s(' % _dn, out)
+        if _nd:
+            hazards_frame.append('uses xi_%s for cow_%s: the guest raised a divide error (#DE) '
+                                 'here through rt_fatal; the native form returns 0 instead'
+                                 % (_dn, _dn))
+    # the gate reads a COPY WITH THE COMMENTS REMOVED: a unit's own header comment names itself
+    # (`Name: cow_lift_10246930`), and the gate used to refuse a unit for its own name
+    _scan = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
+    _scan = re.sub(r'//[^\n]*', ' ', _scan)
+    _COW_OK = (r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dlo|entry_at|block_entry'
+               r'|tick|lift_[0-9a-f]{6,8})')
+    # these are not 'a vendor helper' - they are a guest call, the guest frame, and x87, and the
+    # goal asks for the class blocking the most of the build, which needs the classes to be true
+    _COW_OTHER = r'(?:tailcall|frame|fsw_g|fsw|take_float)'
     if re.search(r'\brt_[a-z_]+\s*\(|\brd\d+\(|\bwr\d+\(|COW_IMG'
-                 r'|\bcow_(?!' + _COW_OK + r'\b)\w+\s*\('
-                 r'|\bg\b', out):
+                 r'|\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r')\w+\s*\('
+                 r'|\bcow_(?:' + _COW_OTHER + r')\s*\('
+                 r'|\bg\b', _scan):
         # name the surviving shapes: 'guest plumbing' as a single bucket of 1,289 units cannot be
         # planned against, and the goal says take the class blocking the most of the build
         left = [t for t, pat in (
@@ -1921,14 +1940,18 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             ('guest call helper', r'cow_thiscall|cow_cdecl|cow_stdcall|cow_fastcall'
                                   r'|cow_call_regs|cow_call_va'),
             ('generated bridge call', r'cow_bridge'),
+            ('guest call (tail call)', r'\bcow_tailcall\s*\('),
+            ('guest frame cow_frame', r'\bcow_frame\s*\('),
+            ('x87 helper (docs/FLOAT_RULE.md)',
+             r'\bcow_(?:fsw_g|fsw|take_float)\s*\('),
             ('vendor helper call (not modelled)',
-             r'\bcow_(?!' + _COW_OK + r'\b)\w+\s*\('),
+             r'\bcow_(?!' + _COW_OK + r'\b|' + _COW_OTHER + r')\w+\s*\('),
             ('runtime helper (the guest model leaking in)', r'\brt_[a-z_]+\s*\('),
             ('bare Guest pointer g', r'\bg\b'),
             ('machine register g->', r'\bg->'),
             ('guest frame sp0/sp1', r'\bsp0\b|\bsp1\b'),
             ('Guest*', r'Guest\s*\*'))
-            if re.search(pat, out)]
+            if re.search(pat, _scan)]
         # name the CAUSE, not just the surviving shape: the call passes recorded in `problems` why
         # each call was left behind, and without it this class is an unusable bucket
         _why = 'guest plumbing left after rewrite: %s' % ','.join(left)

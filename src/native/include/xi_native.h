@@ -230,3 +230,48 @@ static inline double cow_i64d(uint32_t lo, uint32_t hi)
 }
 #endif /* XI_NATIVE_BIT_HELPERS */
 #endif /* XI_NATIVE_X87_MODEL */
+
+#ifndef XI_NATIVE_DIV_MODEL
+#define XI_NATIVE_DIV_MODEL
+/* The vendor's cow_divu/cow_modu/cow_divs/cow_mods (layout/cow_rise.h) take `Guest* g` for one
+ * reason: to call rt_fatal(g, 0, "divide error (#DE)") when the divisor is zero or the quotient
+ * overflows. The arithmetic itself has no guest in it, so a native unit keeps the arithmetic and
+ * loses the fault. tools/nativeize.py records that loss as a hazard per unit; if any judge state
+ * exercises it the row fails and the unit is listed rather than shipped on a guess. */
+static inline uint32_t xi_divu(uint32_t n, uint32_t d) { return d ? n / d : 0u; }
+static inline uint32_t xi_modu(uint32_t n, uint32_t d) { return d ? n % d : 0u; }
+static inline uint32_t xi_divs(uint32_t n, uint32_t d)
+{
+    if (!d || (n == 0x80000000u && d == 0xFFFFFFFFu)) return 0u;
+    return (uint32_t)((int32_t)n / (int32_t)d);
+}
+static inline uint32_t xi_mods(uint32_t n, uint32_t d)
+{
+    if (!d || (n == 0x80000000u && d == 0xFFFFFFFFu)) return 0u;
+    return (uint32_t)((int32_t)n % (int32_t)d);
+}
+static inline uint32_t xi_divu64(uint32_t hi, uint32_t lo, uint32_t d)
+{
+    const uint64_t nv = ((uint64_t)hi << 32) | lo;
+    if (!d || nv / d > 0xFFFFFFFFull) return 0u;
+    return (uint32_t)(nv / d);
+}
+static inline uint32_t xi_modu64(uint32_t hi, uint32_t lo, uint32_t d)
+{
+    const uint64_t nv = ((uint64_t)hi << 32) | lo;
+    if (!d || nv / d > 0xFFFFFFFFull) return 0u;
+    return (uint32_t)(nv % d);
+}
+static inline uint32_t xi_divs64(uint32_t hi, uint32_t lo, uint32_t d)
+{
+    const int64_t nv = (int64_t)(((uint64_t)hi << 32) | lo);
+    if (!d || (nv == INT64_MIN && (int32_t)d == -1)) return 0u;
+    return (uint32_t)(int32_t)(nv / (int32_t)d);
+}
+static inline uint32_t xi_mods64(uint32_t hi, uint32_t lo, uint32_t d)
+{
+    const int64_t nv = (int64_t)(((uint64_t)hi << 32) | lo);
+    if (!d || (nv == INT64_MIN && (int32_t)d == -1)) return 0u;
+    return (uint32_t)(int32_t)(nv % (int32_t)d);
+}
+#endif /* XI_NATIVE_DIV_MODEL */

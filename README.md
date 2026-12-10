@@ -8,11 +8,12 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 24.1% native, 19.7% judged gold
 
-x64 DLL: LINKED (5,535 objects) | x64 errors 4 | pointer-width warnings 0 (the family is -Werror) | x86 errors 2, 73 unmeasured | updated 2026-12-10 17:33 JST, commit a973f9b
+x64 DLL: LINKED (5,535 objects) | x64 errors 0 (5,190 unmeasured) | pointer-width warnings 0 (the family is -Werror) | x86 errors 0, 5,190 unmeasured | updated 2026-12-10 17:34 JST, commit f54f991
 
 ```
 native   #####...............  24.1%  5,190 / 21,505 functions
@@ -24,7 +25,7 @@ typed    #################...  86.5%  428 / 495 classes
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 5,190 | 24.1% |
 | of which judged gold | 4,244 | 81.8% |
-| compiled x64, not judged yet | 942 | 4.4% |
+| compiled x64, not judged yet | 0 | 0.0% |
 | judged, failed (vendor lift is the reference) | 1,163 | 5.4% |
 | still vendor lift, not native yet | 16,315 | 75.9% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
@@ -46,9 +47,10 @@ Last pass: the units wait on their own callees: register-declaring native callee
 
 Two numbers, on purpose: **native** is what the tree says it is; **judged gold** is what
 the 32-bit judge proved equal to the original and that survived the sabotage control.
-Compiled is a third, separate number (x64 5,186 ok, x86 5,115 ok of 5,519 units on disk).
+Compiled is a third, separate number (x64 0 ok, x86 0 ok of 5,519 units on disk).
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
