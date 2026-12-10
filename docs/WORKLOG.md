@@ -325,3 +325,106 @@ stays 4,322 / judged gold among native 4,281, x64 errors 6, x86 6, DLL linked 5,
 **The real blocker, now correctly named:** units waiting on a guest call whose callee is not native
 - hot waits `0x10311bf0` (753 callers), `0x102858b0` (311), `0x10152ef0` (260). Pass 8 is the chain
 release, not a new rewrite rule.
+
+---
+
+## Pass 8 (2026-12-11): the class the whole build waits on - calls that pass their arguments in registers
+
+**Class taken, and how it was chosen.** Not by bucket size: the refusal file writes several causes
+into one `why` field, so a count over the whole field over-credits whichever clause is longest. The
+instruments for this pass are `build/callee_chains.py` (the wait graph, and whether each callee is
+NATIVE / REFUSED / EXTERNAL), `build/root_causes.py` (walk a unit's whole wait chain and collect the
+causes that are not somebody-else-is-not-native, so a rule is priced by the units it actually
+releases), and `build/price_fastcall.py` (the price of one candidate rule before writing it). The
+first version of the census split the `why` cell on `;` alone, which cut ` | waits: callee 0x..`
+into fragments and reported `cal`, `callee`, `]` as if they were causes - 1,332 units were labelled
+"single cause" that were really waiting on a callee. That is the same failure mode as the board, and
+the same lesson: measure the map before believing the map.
+
+**What the measurement found.** 15,814 refused units; 8,358 of them wait ONLY on a lifted unit that
+is not native yet. The hottest callees are `0x10311bf0` (760 callers), `0x102858b0` (336),
+`0x10152ef0` (276), `0x1015e350` (227). But the single biggest fixable class was a defect of ours:
+`find_call_sites` loops over `cow_thiscall_cdecl / cow_thiscall / cow_cdecl / cow_stdcall`, while the
+gate's `guest call helper` pattern ALSO names `cow_fastcall` and `cow_call_regs`. So 1,821 units used
+a helper the finder never visits, were refused with a SHAPE and no CAUSE, and could never shrink the
+queue. 2,537 such call sites carry a constant target (1,970 `cow_call_regs`, 567 `cow_fastcall`); 149
+units had every target already native, i.e. a real call available today.
+
+**The decision.** Teach the finder the two register-passing helpers and route their values by the
+CALLEE'S OWN declaration, read off the header we wrote for it - not by the call-site position. The
+semantics came from the vendor header, read-only (`layout/cow_call.h`): `cow_fastcall(g, T, ecx, edx,
+N, a...)` and `cow_call_regs(g, T, eax, ecx, edx, who_pops, N, a...)`. The object is ecx; if the
+callee declares more positional parameters than the stack carried, the missing ones came from the
+registers in the order ecx then edx (that is what `__fastcall` means on x86); anything still unclaimed
+is a register INPUT and the tail filler gives it the value the call site named. Fail-closed: an
+unknown who-pops, a missing count, or more positional parameters than the call names still refuses,
+with the callee and the reason in the clause. Rejected for this pass: answering the IAT imports
+(`cow_stdcall(g, rd32(COW_IMG(0x10329114u)), ...) /* kernel32.dll!GlobalAlloc */`) natively - that is
+a real design decision (which prototypes, which shim, what the judge compares), so this pass only
+makes the refusal NAME the API, which turns a bucket into a queue.
+
+**Then the compile errors this class created (goal step 4), each read out of the source, not
+guessed.** x64 went 6 -> 9 when the register calls shipped; all six new ones were the pointer/address
+boundary at a place the generator had never had to cross before:
+1. `(unsigned char *)(uintptr_t)arg1 * 0x17cu + ...` - the crossing was emitted without parentheses,
+   so the cast bound to the first operand and x64 computed pointer-times-integer. Parenthesise.
+2. `conv_args` took parameter types from the registry's `arg_types`, and when that list is shorter
+   than the arguments it appended them RAW - which is how `self + 0x118u` reached a `uint32_t`
+   parameter. The header is the callee's own word, so `callee_param_types()` now answers for the tail.
+3. `fill_reg_tail` produced register-tail values without ever consulting the declared types; same
+   crossing added there.
+4. `const unsigned char *arg1_addr = pnx_sp0 + (8);` is a pointer the FRAME pass declared, and neither
+   `ptr_locals` nor `types` knew it, so it was passed as an integer... wrong way round. Now every name
+   the body declares with a star counts, and the type may be several words (`unsigned char *` - the
+   first pattern read one identifier before the star and missed every typedef).
+5. `uint32_t s = buf;` is a DECLARATION with an initialiser, and the pointer-as-value converter only
+   knew assignments. Added the context.
+6. `COW_RET(site)` is the vendor macro that hand-writes the return-address word for the NEXT guest
+   call; a native call pushes a real one, so the statement is meaningless here and `COW_RET` is not
+   declared in a native unit. Dropped, with the claim recorded.
+7. `ecx = ((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | cl` into a name we typed as a pointer: my first
+   int-to-pointer guard asked `_is_ptr_expr()` about that right-hand side, which said yes because the
+   NAME is a pointer - and skipped the crossing it was written to make. A bit mask or a bit or makes
+   the value an integer whatever the names inside it are.
+8. Two defects of our own that had been hiding behind other refusals: the frame pass rewrote the
+   entry's own binding `uint32_t sp0 = COW_ENTRY_SP0(g);` (turning it into
+   `uint32_t xi_st32(pnx_sp0 + (0), (uint32_t)(COW_ENTRY_SP0(g)));`) so the step that deletes it could
+   no longer see it - the unit was then refused for a bare `g` OUR code wrote ('bare Guest pointer g'
+   is 1,325 units, and this is part of it); and `cow_frame(g, sp0, N)` RETURNS the new stack address,
+   so the local that captured it is a frame pointer, not bookkeeping we may delete.
+9. `case 0u: { uint32_t eax; ... return eax; } ... } return eax;` - our hoist pass declined to declare
+   `eax` because the body "declares it itself", and the declaration it saw was six scopes inside a
+   case block. Only a FUNCTION-SCOPE declaration counts now.
+10. A tail-call rewrite shipped a file with an unterminated `/* comment`. The balancer I wrote for it
+    checked `out`; the file is assembled from `native_body`. Aim at the string you actually write.
+
+**The judge side of the same change.** A real call to another native unit is a LINK dependency:
+`assemble()` copied the callee into the tree so its header resolved, but the prover builds its source
+list from the entries plus `EXTRA_SRCS`, so the copy was never compiled and 413 rows were booked
+`error / link_error` - a machinery failure recorded as a verdict. `run()` now names the callee closure
+in `COW_LIFT_EXTRA_SRCS` (bounded at 300 files). Re-queued with `build/requeue_machinery.py` (it
+deletes only tiers the MACHINERY decided, never a tier the judge decided) and drained the queue to
+todo 0 with `build/judge_loop.py`, whose queue is now front-loaded by `build/judge_priority.py`: after
+a generator change the rows that MOVED go first, because "gold stays gold" is a sentence you say after
+the re-grade, not before it.
+
+**Numbers (all measured, `tools/status.py` builds every unit on disk on every run).**
+
+| | pass start (01ace99) | now |
+| :-- | --: | --: |
+| native typed C | 5,276 | 5,444 (+168) |
+| units on disk | 5,691 | 5,950 (+259) |
+| judged gold (of native) | 4,281 | 4,291 |
+| judged gold, sabotage-verified | 4,285 | 4,299 |
+| x64 errors | 6 | 0 |
+| x86 errors | 6 | 0 |
+| x64 DLL | LINKED | LINKED (5,966 objects, 0 linker errors) |
+
+**Left open, named so the next pass can plan against it.** 415 shipped files still carry a guest
+shape and are excluded from the native count (listed, not hidden); `block_radius.py` still buckets by
+substring over the whole multi-clause `why`; three old compile failures were fixed as side effects of
+this class and one (`sqxfXformMNew`) needed the balancer aimed correctly; the import class (IAT calls
+named by the vendor's own comment) is now measurable but unanswered; and the biggest remaining
+blockers by unit count are `bridge target not native yet` 4,041, `untypeable address expression` 1,514,
+`guest plumbing left after rewrite` 1,475, `ambiguous this pointer` 558, `caller word float/int
+conflict` 239, SIMD 151.

@@ -204,6 +204,22 @@ def run(entries):
     env['COW_LIFT_SRC'] = TREE
     env['COW_LIFT_TAG'] = 'pnx'
     env['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnx')
+    # A real call to another native unit is a link dependency the prover only satisfies if the
+    # callee's .c is in the set it compiles. assemble() copies it into the tree (so the header
+    # resolves), but the prover builds its source list from the entries plus EXTRA_SRCS, so the
+    # copy alone still links as LNK2019 'unresolved external'. Name them here.
+    _extras, _seen = [], set()
+    for e in entries:
+        for p in callee_closure(e):
+            if p.endswith('.c') and p not in _seen:
+                _seen.add(p)
+                _extras.append(p)
+            if len(_extras) >= 300:
+                break
+        if len(_extras) >= 300:
+            break
+    if _extras:
+        env['COW_LIFT_EXTRA_SRCS'] = 'layout/calls.c,' + ','.join(_extras)
     cmd = [sys.executable, PROVER, '--entries', ','.join(entries),
            '--out', out, '--rerun']
     # how many units the prover links into one exe. A chunk is all-or-nothing for the link, so a

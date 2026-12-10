@@ -21,24 +21,26 @@
 
 
 
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 25.3% native, 19.9% judged gold
+## Pandora XI: 25.3% native, 20.0% judged gold
 
-x64 DLL: LINKED (5,966 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 5,950 units on disk)
+x64 DLL: LINKED (5,966 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 5,950 units on disk)
 
 ```
 native   #####...............  25.3%  5,444 / 21,505 functions
-judged   ####................  19.9%  4,281 / 21,505
+judged   ####................  20.0%  4,291 / 21,505
 typed    #################...  86.5%  428 / 495 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 5,444 | 25.3% |
-| of which judged gold | 4,281 | 78.6% |
-| compiled x64, not judged yet | 1,669 | 7.8% |
-| judged, failed (vendor lift is the reference) | 1,386 | 6.4% |
+| of which judged gold | 4,291 | 78.8% |
+| compiled x64, not judged yet | 1,659 | 7.7% |
+| judged, failed (vendor lift is the reference) | 1,631 | 7.6% |
 | still vendor lift, not native yet | 16,061 | 74.7% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -57,13 +59,15 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: gate labelling: a guest call helper is no longer called a vendor helper (cow_faddp to x87, cow_bridge_indirect to guest call), +0 native, +0 gold, x64 errors 6 -> 6
+Last pass: register-passing guest calls (cow_fastcall, cow_call_regs) plus the pointer crossings they exposed, +168 native, +10 gold, x64 errors 6 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 5,950 ok / 0 fail, x86 5,950 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
+
 
 
 
