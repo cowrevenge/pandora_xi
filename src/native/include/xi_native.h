@@ -80,6 +80,17 @@ static inline float xi_as_f32(uint32_t v)
     return t.f;
 }
 
+/* The other half of the same pair, and it was missing: a caller word the guest stored a float INTO and
+ * later read back as an integer (or the reverse) is one 32-bit cell with two views, and the conversion
+ * direction must not round. 1.0f parked in a stack slot and read as an integer is 0x3F800000, not 1 -
+ * so the view is a union read, exactly like the one above, and the slot itself travels as uint32_t. */
+static inline uint32_t xi_as_u32(float v)
+{
+    union xi_u32_f32 t;
+    t.f = v;
+    return t.u;
+}
+
 /* PF: set when the low byte has an even number of 1 bits. This is the vendor's own macro, copied
    verbatim from runtime/guest.h:167 (0x6996 is the parity of each nibble). A native unit may not
    include guest.h - that is the guest model leaking in - but parity is a bit function with no

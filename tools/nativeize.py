@@ -963,6 +963,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     #   * [sp0] itself is the return address: refuse.
     callee_headers = set()                   # native units we call for real: their headers must be in
     frame_args = {}                          # offset -> [param name, ctype, written?]
+    frame_alias = {}                          # offset -> True when the guest used the word both ways
     # decided here, not at the class lookup below, because the frame pass needs it and runs first:
     # an object with no named class is still a pointer, only its layout is unknown
     _early_hit = layout.get(norm(cls))
@@ -1419,16 +1420,40 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     if ent is None:
                         frame_args[off] = ent = ['arg_0x%x' % off, ctype, False]
                     elif ent[1] != ctype:
-                        return None, ('caller word sp0+0x%x used as both %s and %s'
-                                      % (off, ent[1], ctype))
+                        # The guest used ONE caller word both ways: it put float bits in the slot and
+                        # read them back as an integer, or the reverse. That is NOT a conversion - a
+                        # conversion changes the bits, and the bits are exactly what the other view is
+                        # there to read. So the slot crosses the boundary as what the frame holds
+                        # (uint32_t, raw) and every use takes its own view through xi_as_f32 /
+                        # xi_as_u32, which are reads through the header's union and not casts.
+                        # 239 units, each with exactly one such word, all frame slots, all this pair.
+                        if {ent[1], ctype} == {'float', 'uint32_t'}:
+                            frame_alias[off] = True
+                            ent[1] = 'uint32_t'
+                            hazards_frame.append(
+                                'caller word sp0+0x%x is used as both float and uint32_t: it crosses '
+                                'as raw bits (uint32_t) and each use takes its view through '
+                                'xi_as_f32/xi_as_u32, so the bits survive - a conversion would not '
+                                'have preserved them' % off)
+                        else:
+                            # a double in a 4-byte caller word is somebody else's bug; do not absorb
+                            # it into a rule that would silently truncate it
+                            return None, ('caller word sp0+0x%x used as both %s and %s'
+                                          % (off, ent[1], ctype))
                     if op in _ST:
                         ent[2] = True
                         hazards_frame.append(
                             'writes its own argument word sp0+0x%x; the native unit updates a copy, '
                             'the original updated the frame' % off)
-                        repl = '%s = (%s)(%s)' % (ent[0], ctype, args[1])
+                        if frame_alias.get(off) and ctype == 'float':
+                            repl = '%s = xi_as_u32((float)(%s))' % (ent[0], args[1])
+                        else:
+                            repl = '%s = (%s)(%s)' % (ent[0], ctype, args[1])
                     else:
-                        repl = ent[0]
+                        if frame_alias.get(off) and ctype == 'float':
+                            repl = 'xi_as_f32(%s)' % ent[0]
+                        else:
+                            repl = ent[0]
                 else:
                     if root == 'sp':
                         if off < frame_span[0]:
