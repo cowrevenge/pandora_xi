@@ -1,0 +1,16 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009ac10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CodeCHOCOBO_7XiEventFv_forward_helper_1009ac10.h"
+#include "CodeCHOCOBO_7XiEventFv_forward_helper_shared_step_1009ac20.h"
+
+void CodeCHOCOBO_7XiEventFv_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(XI_CAST(unsigned char *, in_ecx), in_edx, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

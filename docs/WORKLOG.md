@@ -768,3 +768,98 @@ expressions, which are `cow_qhi`/`cow_f2bits`/`cow_bits2f` calls and clamp terna
 SIMD/x87 classes; the IAT import class (two named units, `10001d20` and `100097f0`, wait on it, and the
 pass-8 register-call control now has an **empty positive list** - it needs a fresh sample before it
 tests anything again); and `10015340`, the suspect gold above.
+
+## Pass 12 (2026-12-11): the bridge was refusing parameters that nobody is supposed to pass
+
+**Class taken (board blocker 1, 3,803 units):** `guest call: bridge target not native yet`. The board
+calls it a dependency problem and it partly is, but the census inside it was not: `root_causes` reported
+562 units whose *only* remaining clause was `bridge target A declares N parameter type(s) for N
+argument(s)`. Before touching it I priced it - a bucket that size is exactly where a wrong rule is
+expensive.
+
+**The measurement that chose the rule.** `build/price_bridge_arity.py` and then
+`build/price_bridge_deficit.py` read the clause out of every refusal and recomputed both sides from the
+registry the way `bridge_sub` does. The distribution came back **one-sided**:
+
+```
+registry over-declares 684 | bridge over-supplies 0 | equal 0
+covered by n_outs 599 | covered by n_outs + self 35 | NOT covered 29
+```
+
+Six hundred and eighty-four agreements about a callee never land on one side of the comparison. If
+callers and callees disagreed about arity, the errors would appear in both directions. They do not,
+because the missing parameters are not the caller's to supply: `n_outs` counts the
+`uint32_t *out_eax`-style register **out** parameters our own shim signature appends so a lifted unit can
+hand back register values, and `self` is typed by the class table (pass 9). The length test was
+condemning 634 units for parameters that, by construction of this tree, nobody passes.
+
+**The rule** (`build/patch_bridge_type_deficit.py`) admits a deficit **only** up to what those two tables
+account for, and refuses beyond it - naming how many typed parameters have no type anywhere, so the 29
+uncovered units arrive in the next pass as a queue rather than a bucket. Nothing is invented: every
+admitted parameter has a type in a table we already maintain. `build/control_bridge_type_deficit.py`
+selects its positive and negative arms with the *same* arithmetic (so the arms cannot drift from the
+rule), asserts the clause is gone on the positive side and still present with the count on the negative,
+and it was run **before** installing: 5 FAIL on the positives, negatives passing.
+
+**A second defect the first one exposed, in my own new code.** After the rule shipped, x64 had three
+errors and all three were the real calls the rule had just created:
+
+```
+free/FDtBrowser_Back_1010a4a0.c:14: error: expected ')'
+    (iVar1 = (FDtHist_Back(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);, iVar1 == 0)
+free/KzObject_SetRot_10035170.c:16: error: unexpected ';' before ')'
+free/ListUtil_forward_indirect_call_helper_helper_1002c870.c:13
+```
+
+The call was right; the semicolon was not. The splice already computes `semi = (out[e] == ';')` and
+then asks `bridge_stmt` for the replacement, which said - unconditionally, for a non-tail bridge -
+`return repl + ';'`. For a bridge that is the whole statement that is correct (the code even remembers
+to consume the original `;`, because deleting it once merged two statements). For a bridge sitting in
+the **right-hand side of a store** or **inside an `if` condition** - which is what these three are - it
+wrote a `;` into the middle of an expression. `build/patch_bridge_semicolon.py` moves statement-ness
+into `bridge_stmt` (`standalone`, decided by whether anything but indentation precedes the call) and
+makes the deletion of the guest's `;` follow whatever we actually wrote. A tail bridge found *inside* an
+expression is now refused with that reason named rather than shipped as a `return` in the middle of a
+parenthesised expression - the sort of thing only the compiler ever notices.
+
+The control for it (`build/control_bridge_semicolon.py`) does not argue about text: it regenerates the
+three units and **compiles them at x64**, because for goal step 4 the compiler is the only authority -
+and it protects the other direction too, by taking units that `types/HAZARDS.csv` recorded as emitting a
+standalone bridge call and requiring them to keep their `;` and still compile. Two lessons cost me a
+revision of that control: shipped files are named `<Name>_<entry>.c`, not `cow_<entry>.c`, and an arm
+that silently finds no sample is not a passing arm - it now fails the control instead of printing
+nothing.
+
+**Numbers (measured, `tools/status.py`, full build of every unit on disk).**
+
+| | pass 11 end | pass 12 end |
+| :-- | --: | --: |
+| native typed C | 6,160 | **6,335 (+175)** |
+| units on disk | 6,799 | 6,994 |
+| judged gold (of native) | 4,506 | 4,506 |
+| judged, failed (vendor lift is the reference) | 2,285 | 2,397 |
+| store gold / trusted | 4,526 / 4,501 | 4,526 / 4,525 |
+| x64 errors | 0 | **0** (3 appeared mid-pass from this class and were fixed) |
+| x86 errors | 0 | 0 |
+| x64 DLL | LINKED (6,815) | LINKED (7,010 objects, 0 linker errors) |
+| bridge target not native yet (blocker 1) | 3,803 | 3,589 |
+
+**The honest part of the number.** The 195 units this class released **judged FAIL, not gold** - so
+`gold_delta` is 0 and the board's `judged gold` did not move, while `judged, failed` grew by 112. No
+gold was ever at risk: `build/drop_changed_verdicts2.py --since 94bc484` reported 195 entries whose
+generated code differs and **0 verdicts dropped** (they had never been judged). Per the standing rule
+they are listed - `notes/NOT_SHIPPED.csv` is 2,403 rows - and the vendor lift stays the reference for
+them. Judging them singly is slower (batches of 8 time out at the prover's 90s and the loop retries
+singly), so the queue is still draining; it is resumable and writes per batch, and
+`build/stamp_judged.py` was run after the last writer.
+
+**Left open, named for pass 13.** the 195 failed units (a first attempt is spent; one more is allowed
+before they rest as vendor lifts); `guest plumbing left after rewrite` 1,671 - whose 700-unit
+`PLUMB[guest call helper, bare Guest pointer g]` bucket is dominated by **virtual calls**: a target read
+out of guest memory (`cow_thiscall(g, xi_ld32(XI_PTR(unsigned char *, t1) + (0x24)), ...)`), refused as
+`call target ... not resolvable`, which needs a decided answer for calling a guest address from native
+code rather than a permissive guess; the import class is small and specific (69 units whose only cause is
+an import; the APIs are named by the vendor's own comment, headed by
+`EnterCriticalSection`/`LeaveCriticalSection`/`WaitForSingleObject`); caller word float/int conflict 239;
+SIMD 151; `esp used beyond a push or a slot` 147; the 29 uncovered bridge types; and `10015340` still
+sits in `notes/JUDGE_SUSPECTS.csv`, gold but untrusted.

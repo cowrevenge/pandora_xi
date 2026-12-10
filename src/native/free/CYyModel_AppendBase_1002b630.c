@@ -1,0 +1,17 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002b630.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CYyModel_AppendBase_1002b630.h"
+#include "KzElemRef_fn_1002b5e0_1002b5e0.h"
+
+void CYyModel_AppendBase(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t puVar1;
+    puVar1 = (uint32_t)(KzElemRef_fn_1002b5e0(in_ecx, &pnx_callee_eax), 0u);
+      xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(param_1));
+      return;
+/* COW_LIFTED END */
+}
