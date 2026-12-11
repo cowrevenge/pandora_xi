@@ -2525,6 +2525,110 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return '(%s, 0u)' % _call
         return _call
 
+    def build_signature():
+        """The parameter list this unit is DEFINED with, and the shim marshalling for it.
+
+        Hoisted above the call rounds by pass 25 so it can be asked twice: once here, before any
+        call is converted, and once where the definition is emitted. A unit that calls ITSELF needs
+        its own prototype while it is still being generated - the register/frame tail filler reads
+        the callees header file, and for a self call that file IS the thing this run writes, so
+        every recursive call came out 'too few arguments' (five units failed x64 that way in pass
+        24, one filling 7 of the 24 parameters it declared).
+
+        The body is the block that used to sit under '# --- signatures', moved verbatim. It is
+        PURE: the single hazard it recorded is returned instead of appended, so calling it twice
+        cannot duplicate a claim, and args/marsh/outs/_self_declared are locals handed back to the
+        caller, which is the only thing that ever reads them. That purity is the whole contract, so
+        it is guarded twice over: build/check_hoist_safe_25.py asserts that nothing the body reads
+        (param_names, self_var, cls_name, untyped_self, ptr_params, stack_args_vars, in_regs,
+        frame_args, out_regs, x87_state, block_entries, self_reg, self_from_param) is written
+        between here and the definition, and build/control_prototype_hoist.py regenerates shipped
+        GOLD units with and without the hoist and requires byte-identical text. If either ever
+        fails, the snapshot below is stale and the arity guard refuses the unit rather than shipping
+        a call that fills the wrong prototype.
+        """
+        _a, _m = [], []
+        _hz = None
+        if x87_state:
+            # The unit owns its x87 state as ordinary locals; the shim seeds them from the Guest and
+            # copies them back, so the world the harness compares (st0, top) is still the same world.
+            # The DECLARATIONS are appended at the end of the parameter list below, where the matching
+            # _argv entries go - declaring them first and passing them last is how 90 units got
+            # 'incompatible pointer types passing'.
+            _m.append('    double pnx_st_v[8];\n    unsigned pnx_top_v = 0u;\n'
+                         '    for (unsigned i = 0; i < 8u; ++i) pnx_st_v[i] = g->st[i];\n'
+                         '    pnx_top_v = g->top;\n    const uint32_t pnx_fcw_v = g->fcw;')
+        if block_entries:
+            # the harness's entry-block address, as a value the caller hands us. The shim is the only
+            # place allowed to name the machine, so it reads cow_entry_at when the harness defines it
+            # and passes 0 otherwise - no case matches 0, and the unit runs its normal entry.
+            _a.append('uint32_t pnx_entry')
+            _m.append('#ifdef COW_BLOCK_ENTRY\n    const uint32_t pnx_entry = cow_entry_at;\n'
+                         '#else\n    const uint32_t pnx_entry = 0u;\n#endif')
+        if self_from_param:
+            _hz = ('takes the object as a declared parameter (self), not a register '
+                   'binding: the caller hands us the object and we declare its type')
+        _sd = False
+        for pn in param_names:               # Ghidra lifts: their params are already C parameters
+            if self_var and pn == self_var:
+                # the object came in as a parameter: declare it with the type our typing gave it, in
+                # the position the lift put it in, and skip the g-> marshalling below
+                _sd = True
+                _a.append('unsigned char *%s' % pn if untyped_self
+                            else 'struct %s *%s' % (cls_name, pn))
+                continue
+            if pn in ptr_params:
+                # the body proved it is an address; declare the pointer and let the shim do the
+                # guest->host conversion once, at the boundary, instead of in the body
+                _a.append('uint32_t *%s' % pn)
+            else:
+                _a.append('uint32_t %s' % pn)
+        if self_var and not _sd:
+            if untyped_self:
+                _a.append('unsigned char *%s' % self_var)
+                if self_reg:
+                    _m.append('    unsigned char *%s = XI_PTR(unsigned char *, g->%s);'
+                                 % (self_var, self_reg))
+            else:
+                _a.append('struct %s *%s' % (cls_name, self_var))
+                if self_reg:
+                    _m.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
+                                 % (cls_name, self_var, cls_name, self_reg))
+        for v, off in stack_args_vars:
+            _a.append('uint32_t %s' % v)
+            _m.append('    const uint32_t %s = rd32(g->esp + 0x%xu);' % (v, off))
+        for v, reg in sorted(in_regs.items()):
+            _a.append('uint32_t %s' % v)
+            _m.append('    const uint32_t %s = g->%s;' % (v, reg))
+        # caller words the body read straight off the frame (goal step 2 keeps them as INPUTS): the
+        # shim loads them from the real frame at entry, so the native body never mentions a stack
+        for off in sorted(frame_args):
+            name, ctype, _wrote_it = frame_args[off]
+            _a.append('%s %s' % (ctype, name))
+            load = 'rd32(g->esp + 0x%xu)' % off
+            _m.append('    const %s %s = %s;'
+                         % (ctype, name,
+                            ('xi_as_f32(%s)' % load) if ctype == 'float' else
+                            ('(%s)(%s)' % (ctype, load))))
+        if x87_state:
+            _a.append('double *pnx_st')
+            _a.append('unsigned *pnx_top')
+            _a.append('uint32_t pnx_fcw')
+        _outs = sorted(out_regs)
+        for r in _outs:
+            _a.append('uint32_t *out_%s' % r)
+            _m.append('    uint32_t out_%s_v = g->%s;' % (r, r))
+
+        return _a, _m, _sd, _outs, _hz
+
+    # The same list, asked for early. A self call has to be completed against the prototype the
+    # unit will ACTUALLY be defined with - which is this list, not the parameter list as it stands
+    # mid-flight through the rounds (comparing to the in-progress one is what let five partial
+    # recursive calls through in pass 24).
+    _own_decls = build_signature()[0]
+    _own_params = [d.split()[-1].lstrip('*') for d in _own_decls]
+    _own_types = [_arg_type(d) for d in _own_decls]
+
     # --- calls through a word whose ADDRESS is a compile-time constant (an IAT slot, or a function
     # pointer stored in .data). build/patch_iat_forward.py states the claim: the callee is unknown but
     # the site gives the address of the word, the convention and the stack-argument count, and in the
@@ -3063,78 +3167,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         UNIT_HAZARDS.append((entry, cls, h))
 
     # --- signatures
-    args = []
-    marsh = []
-    if x87_state:
-        # The unit owns its x87 state as ordinary locals; the shim seeds them from the Guest and
-        # copies them back, so the world the harness compares (st0, top) is still the same world.
-        # The DECLARATIONS are appended at the end of the parameter list below, where the matching
-        # _argv entries go - declaring them first and passing them last is how 90 units got
-        # 'incompatible pointer types passing'.
-        marsh.append('    double pnx_st_v[8];\n    unsigned pnx_top_v = 0u;\n'
-                     '    for (unsigned i = 0; i < 8u; ++i) pnx_st_v[i] = g->st[i];\n'
-                     '    pnx_top_v = g->top;\n    const uint32_t pnx_fcw_v = g->fcw;')
-    if block_entries:
-        # the harness's entry-block address, as a value the caller hands us. The shim is the only
-        # place allowed to name the machine, so it reads cow_entry_at when the harness defines it
-        # and passes 0 otherwise - no case matches 0, and the unit runs its normal entry.
-        args.append('uint32_t pnx_entry')
-        marsh.append('#ifdef COW_BLOCK_ENTRY\n    const uint32_t pnx_entry = cow_entry_at;\n'
-                     '#else\n    const uint32_t pnx_entry = 0u;\n#endif')
-    _self_declared = False
-    if self_from_param:
-        hazards_frame.append('takes the object as a declared parameter (self), not a register '
-                             'binding: the caller hands us the object and we declare its type')
-    _self_declared = False
-    for pn in param_names:               # Ghidra lifts: their params are already C parameters
-        if self_var and pn == self_var:
-            # the object came in as a parameter: declare it with the type our typing gave it, in
-            # the position the lift put it in, and skip the g-> marshalling below
-            _self_declared = True
-            args.append('unsigned char *%s' % pn if untyped_self
-                        else 'struct %s *%s' % (cls_name, pn))
-            continue
-        if pn in ptr_params:
-            # the body proved it is an address; declare the pointer and let the shim do the
-            # guest->host conversion once, at the boundary, instead of in the body
-            args.append('uint32_t *%s' % pn)
-        else:
-            args.append('uint32_t %s' % pn)
-    if self_var and not _self_declared:
-        if untyped_self:
-            args.append('unsigned char *%s' % self_var)
-            if self_reg:
-                marsh.append('    unsigned char *%s = XI_PTR(unsigned char *, g->%s);'
-                             % (self_var, self_reg))
-        else:
-            args.append('struct %s *%s' % (cls_name, self_var))
-            if self_reg:
-                marsh.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
-                             % (cls_name, self_var, cls_name, self_reg))
-    for v, off in stack_args_vars:
-        args.append('uint32_t %s' % v)
-        marsh.append('    const uint32_t %s = rd32(g->esp + 0x%xu);' % (v, off))
-    for v, reg in sorted(in_regs.items()):
-        args.append('uint32_t %s' % v)
-        marsh.append('    const uint32_t %s = g->%s;' % (v, reg))
-    # caller words the body read straight off the frame (goal step 2 keeps them as INPUTS): the
-    # shim loads them from the real frame at entry, so the native body never mentions a stack
-    for off in sorted(frame_args):
-        name, ctype, _wrote_it = frame_args[off]
-        args.append('%s %s' % (ctype, name))
-        load = 'rd32(g->esp + 0x%xu)' % off
-        marsh.append('    const %s %s = %s;'
-                     % (ctype, name,
-                        ('xi_as_f32(%s)' % load) if ctype == 'float' else
-                        ('(%s)(%s)' % (ctype, load))))
-    if x87_state:
-        args.append('double *pnx_st')
-        args.append('unsigned *pnx_top')
-        args.append('uint32_t pnx_fcw')
-    outs = sorted(out_regs)
-    for r in outs:
-        args.append('uint32_t *out_%s' % r)
-        marsh.append('    uint32_t out_%s_v = g->%s;' % (r, r))
+    args, marsh, _self_declared, outs, _sig_haz = build_signature()
+    if _sig_haz:
+        hazards_frame.append(_sig_haz)
 
     nm = names.get(entry, ('', ''))[0]
     tail_name = re.sub(r'[^0-9a-zA-Z_]', '', nm)
