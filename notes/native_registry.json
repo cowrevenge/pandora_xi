@@ -8306,6 +8306,27 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "100283c0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Mat4_InvertOrthonormal_100283c0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Mat4_InvertOrthonormal",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10028460": {
   "arg_types": [
    "unsigned char *",
@@ -131203,6 +131224,33 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "102f349f": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "D3DXDecodeDXT1_102f349f.h",
+  "n_in": 7,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "D3DXDecodeDXT1",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "102f3dd0": {
   "arg_types": [

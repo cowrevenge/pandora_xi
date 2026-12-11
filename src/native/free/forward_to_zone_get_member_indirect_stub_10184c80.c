@@ -5,8 +5,8 @@
 
 uint32_t forward_to_zone_get_member_indirect_stub(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
 {
-    double pnx_callee_t = 0.0;
-    unsigned pnx_callee_op = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     uint32_t new_ecx = 0u;
 /* add ecx, 0x178 */
     new_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u));
@@ -37,7 +37,7 @@ uint32_t forward_to_zone_get_member_indirect_stub(unsigned char *self, uint32_t 
        Wait, if FUN_10168fe0 takes param_1 in ecx, and we are calling it with new_ecx as self.
     */
     
-    uint32_t result = zone_get_member_indirect(XI_CAST(unsigned char *, new_ecx), 0u, &pnx_callee_t, &pnx_callee_op, 0u);
+    uint32_t result = zone_get_member_indirect(XI_CAST(unsigned char *, new_ecx), 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     
     /* The judge compares ALL of eax and edx. 
        We must ensure in_edx is set correctly if the callee modifies it or if we need to preserve it.

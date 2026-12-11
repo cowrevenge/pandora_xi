@@ -6,8 +6,8 @@
 
 void sqgxShapeBegin_step_M4fTranspose_a(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_edi)
 {
-    double pnx_callee_t = 0.0;
-    unsigned pnx_callee_op = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[188];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 148;
@@ -53,7 +53,7 @@ L_10297378: ;
         xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
         xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88))));
         xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-104)));
-        (M4fTransform((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), &pnx_callee_t, &pnx_callee_op, 0u), 0u);
+        (M4fTransform((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         d4 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-88)) * xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (296)) / (double)xi_ldf32(pnx_sp0 + (-80))));
         xi_stf32(pnx_sp0 + (-88), (float)((float)d4));
         d5 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-84)) * xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (296)) / (double)xi_ldf32(pnx_sp0 + (-80))));

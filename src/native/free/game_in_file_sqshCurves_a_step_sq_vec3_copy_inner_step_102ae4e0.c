@@ -5,8 +5,8 @@
 
 void game_in_file_sqshCurves_a_step_sq_vec3_copy_inner_step(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8, float arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_t = 0.0;
-    unsigned pnx_callee_op = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -201,6 +201,6 @@ L_102ae654: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(arg1));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-56)));
-    (game_in_file_sqshCurves_a_step_sq_vec3_copy_inner_step_inner_step(arg1, arg1, 0x40400000u, &pnx_callee_t, &pnx_callee_op, 0u), 0u);
+    (game_in_file_sqshCurves_a_step_sq_vec3_copy_inner_step_inner_step(arg1, arg1, 0x40400000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return;
 }

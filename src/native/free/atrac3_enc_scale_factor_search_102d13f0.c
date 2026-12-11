@@ -5,8 +5,8 @@
 
 uint32_t atrac3_enc_scale_factor_search(uint32_t arg4, uint32_t in_df, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
-    double pnx_callee_t = 0.0;
-    unsigned pnx_callee_op = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -58,7 +58,7 @@ L_102d1451: ;
     t7 = arg_0x8;
     arg_0x8 = (uint32_t)(t6);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (atrac3_enc_band_peak(t6, t5, t4, arg4, &pnx_callee_t, &pnx_callee_op, 0u), 0u);
+    (atrac3_enc_band_peak(t6, t5, t4, arg4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     if ((int32_t)ebx < 6)
     {
         ebp = arg4 + ebx * 4u + ecx * 0x218u + t7 * 0x20u + 0x12cu;
