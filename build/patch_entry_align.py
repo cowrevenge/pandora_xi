@@ -87,7 +87,16 @@ AFTER2 = """                if _pn == 'pnx_entry':
                                        'other call paths give)' % tgt)
 """
 
-HUNKS = [(BEFORE1, AFTER1), (BEFORE2, AFTER2)]
+HUNKS = [
+    (
+        '    def conv_args(ent, supplied, tgt, helper, regvals=None):\n        """Convert supplied arguments to the types the callee actually declares."""\n        _at = ent.get(\'arg_types\') or []\n        _ht = callee_param_types(ent.get(\'header\'), ent.get(\'name\')) or []\n        _out = []',
+        '    def conv_args(ent, supplied, tgt, helper, regvals=None):\n        """Convert supplied arguments to the types the callee actually declares."""\n        _at = ent.get(\'arg_types\') or []\n        _ht = callee_param_types(ent.get(\'header\'), ent.get(\'name\')) or []\n        # A block-entry unit declares `uint32_t pnx_entry` as its FIRST parameter and the guest call\n        # carries no such thing: the registry counts this callees declared inputs as\n        # (self?) + n_plain + n_stack and no counter includes the selector, so position 0 held the\n        # callers first real argument - which was being handed to the switch that decides which block\n        # the callee enters, while every later value sat one parameter left of its own. Give the\n        # selector the value the other three call paths give it (0u matches none of the cases, so the\n        # callee runs its normal entry) and do it HERE, before the positional loop below reads\n        # `_at[_i]` / `_ht[_i]`, or each value is converted against the wrong declared type.\n        _prm = callee_params(ent.get(\'header\'), ent.get(\'name\'))\n        _aligned = False\n        if supplied and ent.get(\'block_entries\') and _prm and _prm[0] == \'pnx_entry\':\n            supplied = [\'0u\'] + list(supplied)\n            _aligned = True\n            hazards.append(\'callee 0x%x is a block-entry unit: gave its pnx_entry selector 0u and \'\n                           \'shifted the call sites values onto the parameters they belong to (the \'\n                           \'registry declares its inputs without the selector, so the value at \'\n                           \'position 0 was the callers first argument, not an entry choice)\' % tgt)\n        _out = []',
+    ),
+    (
+        "                if _pn == 'pnx_entry':\n                    _out[_i] = '0u'\n                    hazards.append('0x%x: the callee is a block-entry unit and the call site covered '\n                                   'its pnx_entry positionally; 0u matches none of its cases, so it '\n                                   'runs its normal entry (the same answer both other call paths give)'\n                                   % tgt)",
+        "                if _pn == 'pnx_entry':\n                    if _out[_i] != '0u':\n                        _out[_i] = '0u'\n                        hazards.append('0x%x: the callee is a block-entry unit and the call site '\n                                       'covered its pnx_entry positionally; 0u matches none of its '\n                                       'cases, so it runs its normal entry (the same answer both '\n                                       'other call paths give)' % tgt)",
+    ),
+]
 
 
 def main():

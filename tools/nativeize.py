@@ -460,7 +460,7 @@ def callee_param_proved_unused(callee, entry, name):
 
 
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
-                  callee=None, callee_entry=None):
+                  callee=None, callee_entry=None, strict_inputs=False):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -524,6 +524,15 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                 notes.append('gives the callee its register input %s from the caller local %s'
                              % (reg, reg))
             else:
+                if strict_inputs:
+                    # The 0u fallback below is what pass 18 shipped units on, and it is a guess. This
+                    # call only EXISTS because the block-entry selector was just inserted (the call
+                    # refused before), so there is no shipped verdict to preserve here and no reason to
+                    # hand the callee a pointer we invented - it dereferences it and the row comes back
+                    # blocks=0/N clean=0. Refuse, and name the register that is missing.
+                    return None, ('callee register input %s has no value the caller can name, and '
+                                  'this call was enabled by aligning the block-entry selector, so 0u '
+                                  'would be invented state rather than preserved behaviour' % pn)
                 vals.append('0u')
                 notes.append('gives the callee 0u for its register input %s (the call helper never '
                              'modelled it, so the caller has no such value)' % reg)
@@ -2219,8 +2228,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # callee runs its normal entry) and do it HERE, before the positional loop below reads
         # `_at[_i]` / `_ht[_i]`, or each value is converted against the wrong declared type.
         _prm = callee_params(ent.get('header'), ent.get('name'))
+        _aligned = False
         if supplied and ent.get('block_entries') and _prm and _prm[0] == 'pnx_entry':
             supplied = ['0u'] + list(supplied)
+            _aligned = True
             hazards.append('callee 0x%x is a block-entry unit: gave its pnx_entry selector 0u and '
                            'shifted the call sites values onto the parameters they belong to (the '
                            'registry declares its inputs without the selector, so the value at '
@@ -2280,14 +2291,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # and (because those counters do not cover them) the x87 state the callee shares
             vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch, regvals,
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
-                                        _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt)
+                                        _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt,
+                                        strict_inputs=_aligned)
             if vals is None:
                 # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
                 # which parameter could not be named, so a census grouping on the clause saw 31 rows with
                 # "no named parameter" for a class where the parameter is right there in the callee header
                 # (it cost the pass-19 control its attribution and a pass-21 probe its whole class).
                 _conv_reason.append('the callee declares %s and %s'
-                                    % (', '.join(params[len(_out):])[:400],
+                                    % (', '.join(params[len(_out):])[:1600],
                                        (notes if isinstance(notes, str)
                                         else 'its tail cannot be named')))
                 return None
@@ -2579,7 +2591,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             supplied = head + pool[:need] + supplied
             hazards.append('bridge target 0x%x: %d parameter(s) taken from the forwarded register '
                            'slots (%s), because the callee declares them and the bridge pushed only '
-                           '%d word(s)' % (tgt, need, ', '.join(pool[:need])[:60], len(values)))
+                           '%d word(s)' % (tgt, need, ', '.join(pool[:need])[:1600], len(values)))
         elif need < 0:
             problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
                             % (tgt, declared, len(head) + len(supplied)))
@@ -2710,7 +2722,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # the census IS the diagnostic: clipping the joined reasons at 150 characters cut sentences
         # mid-list and made a diagnosable class look undiagnosable (31 rows read as "no named
         # parameter"). The per-transpile cap below is 1200; match it here so the two do not fight.
-        return None, None, None, '; '.join(uniq)[:1200]
+        return None, None, None, '; '.join(uniq)[:3600]
     # `RD` is the lift's spelling of the IMAGE relocation delta (rt_reloc_delta), not the guest base.
     # It survived every previous pass because nothing rewrote it and the classifier did not name it, so
     # units carrying it were counted native while x64 could not read them (`switch (t1 - RD)`, 87 of

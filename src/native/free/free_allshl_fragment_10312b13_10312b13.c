@@ -9,7 +9,7 @@ void free_allshl_fragment_10312b13(uint32_t param_1, uint32_t in_eax, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    free_isctype_mb_test_10312b5c(0u, param_1, 0, 4, 0u);
+    free_isctype_mb_test_10312b5c(0u, 0u, param_1, 0, 4);
       return;
 /* COW_LIFTED END */
 }

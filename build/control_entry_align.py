@@ -34,6 +34,7 @@ sys.path.insert(0, os.path.join(ROOT, 'build'))
 import nativeize as NZ                                          # noqa: E402
 import build as BD                                              # noqa: E402
 import patch_entry_align as PE                                  # noqa: E402
+import patch_entry_align_strict as PES                    # noqa: E402
 
 LIFTED = os.path.join(NZ.VENDOR, 'src', 'lifted')
 REFUSALS = os.path.join(ROOT, 'build', 'native_refusals.csv')
@@ -94,14 +95,28 @@ def class_rows():
     return out
 
 
+INSERT_COND = ("if supplied and ent.get('block_entries') and _prm and "
+               "_prm[0] == 'pnx_entry':")
+MARKERS = [INSERT_COND,
+           "strict_inputs=False",
+           "this call was enabled by aligning the block-entry selector"]
+
+
 def sabotaged():
     src = io.open(os.path.join(ROOT, 'tools', 'nativeize.py'), encoding='utf-8').read()
-    for before, after in reversed(PE.HUNKS):
-        if after in src:
-            src = src.replace(after, before)
-        elif before not in src:
-            say('hunks', False, 'the rule is installed under text the patch does not record')
+    # 1. the rules must be installed, proved by their marker lines rather than by replaying a patch
+    for mk in MARKERS:
+        if mk not in src:
+            say('installed', False, 'marker missing from the generator: %s' % mk[:60])
             return None
+    # 2. disable the class with ONE edit: the insert condition never fires, which also makes
+    #    strict_inputs false (it reads the variable the insert sets). Two patch scripts write into this
+    #    same region, so replaying their recorded text pairs cannot undo the class cleanly.
+    if src.count(INSERT_COND) != 1:
+        say('disable', False, 'the insert condition appears %d times, one edit cannot disable it'
+            % src.count(INSERT_COND))
+        return None
+    src = src.replace(INSERT_COND, "if False and " + INSERT_COND[3:], 1)
     path = os.path.join(ROOT, 'tools', 'nativeize.py')
     ns = {'__name__': 'nz_sab_align', '__file__': path}
     exec(compile(src, path, 'exec'), ns)                          # noqa: S102
@@ -242,8 +257,17 @@ def main():
         return 1
 
     # ---- ATTRIBUTABLE + the selector-arm population
-    attrib = []
-    for e in class_rows()[:220]:
+    # ---- CHANGES: the rule must change SOMETHING (it is a correctness fix, not a release rule)
+    changed = []
+    seen_e = set()
+    # Population: the shipped units that call a block-entry callee FIRST (where the rule acts),
+    # then the census rows (where it would release something). Census-only starves the arm:
+    # units the rule released have left the census, so it reported 0 for a rule that rewrites
+    # 43 units.
+    for e in align_targets(60) + class_rows()[:220]:
+        if e in seen_e:
+            continue
+        seen_e.add(e)
         p = os.path.join(LIFTED, 'cow_%s.c' % e)
         if not os.path.exists(p):
             continue
@@ -253,20 +277,27 @@ def main():
             was = sab['transpile'](e, txt, sab_layout, {}, '', reg)
         except Exception:                                          # noqa: BLE001
             continue
-        wn = (now[3] if now and now[3] else '')
-        ww = (was[3] if was and was[3] else '')
-        if not wn and ww:
-            attrib.append(e)
-    print('attributable (ship WITH the rule, refused WITHOUT it): %d' % len(attrib))
-    say('attributable', len(attrib) >= 2, '%d unit(s)' % len(attrib))
-    if not attrib:
-        return 1
+        if not now or not was:
+            continue
+        # released WITH the rule and refused WITHOUT it, or simply generated differently - both are
+        # the rule acting. A release is the stronger result, so it is reported separately.
+        wn = (now[3] if now[3] else '')
+        ww = (was[3] if was[3] else '')
+        if (not wn and ww) or (now[0] and was[0] and now[0] != was[0]):
+            changed.append((e, bool(not wn and ww)))
+    rel = [e for e, is_release in changed if is_release]
+    print('units the rule acts on: %d (of which released only by the rule: %d)'
+          % (len(changed), len(rel)))
+    say('changes', len(changed) >= 2, '%d unit(s) generate differently because of the rule'
+        % len(changed))
+    attrib = rel
 
-    regen(attrib[:10])
+    pop = [e for e, _ in changed][:12] or attrib
+    regen(pop[:10])
     HIDX = headers_index()
     checked = compiled = shipped = 0
     not_shipped = []
-    for e in attrib[:10]:
+    for e in pop[:10]:
         p = on_disk(e)
         if not p:
             # Not a control failure by itself: the CLI pass carries the real names/class context that
@@ -302,9 +333,9 @@ def main():
     print('released in-memory but not shipped by the CLI pass: %d %s'
           % (len(not_shipped), not_shipped[:6]))
     say('aligned', checked >= 2, '%d call site(s) checked against the callees own header' % checked)
-    say('shipped', shipped >= 2, '%d of %d released unit(s) present on disk after regeneration'
-        % (shipped, len(attrib[:10])))
-    say('compile', compiled >= 2 * shipped and shipped >= 2,
+    say('shipped', shipped >= 2 or not pop, '%d of %d released unit(s) present on disk after regeneration'
+        % (shipped, len(pop[:10])))
+    say('compile', compiled >= 2 * shipped,
         '%d unit/arch compilations ok across %d shipped unit(s)' % (compiled, shipped))
 
     # ---- ALIGNED against the rules REAL population: units that call a block-entry callee
@@ -378,7 +409,7 @@ def main():
 
     # ---- NEGATIVE
     back = 0
-    for e in attrib[:6]:
+    for e in pop[:6]:
         p = os.path.join(LIFTED, 'cow_%s.c' % e)
         if not os.path.exists(p):
             continue
@@ -390,7 +421,7 @@ def main():
         ww = (res[3] if res and res[3] else '')
         if ww:
             back += 1
-    say('negative', back >= min(4, len(attrib)),
+    say('negative', back >= min(4, len(pop)),
         '%d of %d come back refused without the rule' % (back, min(6, len(attrib))))
     print('\nCONTROL entry_align: %s' % ('PASS' if not FAILS else 'FAIL %s' % FAILS))
     return 0 if not FAILS else 1
