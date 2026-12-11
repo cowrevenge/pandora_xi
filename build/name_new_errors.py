@@ -15,10 +15,18 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import build as BD                                              # noqa: E402
 
 SINCE = sys.argv[1] if len(sys.argv) > 1 else 'df14fa9'
-out = subprocess.run(['git', 'diff', '--name-only', SINCE, 'HEAD', '--', 'src/native'],
+# `git diff` only sees TRACKED files, so a pass that ships new units (a cascade) shows up as zero changed
+# and the pass rule "new errors from this class are fixed before the next pass" is checked against an
+# empty list. Take modified AND untracked.
+out = subprocess.run(['git', 'status', '--porcelain', '--', 'src/native'],
                      capture_output=True, text=True, cwd=ROOT).stdout
-files = [f.strip().replace('/', os.sep) for f in out.splitlines() if f.endswith('.c')]
-print('units changed since %s: %d' % (SINCE, len(files)))
+files = []
+for line in out.splitlines():
+    tag, path = line[:2].strip(), line[3:].strip()
+    if tag == 'D' or not path.endswith('.c'):
+        continue
+    files.append(path.replace('/', os.sep))
+print('units added or changed since %s: %d' % (SINCE, len(files)))
 bad = 0
 for f in files:
     if not os.path.exists(f):

@@ -2525,6 +2525,91 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return '(%s, 0u)' % _call
         return _call
 
+    # --- calls through a word whose ADDRESS is a compile-time constant (an IAT slot, or a function
+    # pointer stored in .data). build/patch_iat_forward.py states the claim: the callee is unknown but
+    # the site gives the address of the word, the convention and the stack-argument count, and in the
+    # 32-bit judge build the words value is a real pointer. Everything this does not know is logged.
+    def iat_forward(txt):
+        n_done = 0
+        pos = 0
+        while True:
+            m = re.search(r'\bcow_(stdcall|cdecl)\s*\(', txt[pos:])
+            if not m:
+                break
+            s = pos + m.start()
+            i = pos + m.end() - 1
+            j = _balanced_args(txt, i)
+            if j < 0:
+                pos = i
+                continue
+            parts = [x.strip() for x in split_args(txt[i + 1:j - 1])]
+            helper = m.group(1)
+            if len(parts) < 2 or parts[0] != 'g':
+                pos = j
+                continue
+            tgt = parts[1]
+            if not re.fullmatch(r'[A-Za-z_]\w*', tgt):
+                pos = j
+                continue
+            # loosely matched, then checked narrowly: the value may be wrapped in parentheses by the
+            # passes that ran before this one (`= (XI_GLOBAL(uint32_t, 0x10329188u));`), and a pattern
+            # that insisted on an exact prefix matched none of them
+            decl = re.search(r'(?m)^\s*(?:const\s+)?(?:uint32_t|uintptr_t|unsigned(?:\s+int)?)'
+                             r'\s+%s\s*=\s*(.+?)\s*;' % re.escape(tgt), txt)
+            if not decl:
+                pos = j
+                continue
+            rhs = decl.group(1).strip()
+            while rhs.startswith('(') and rhs.endswith(')'):
+                inner = rhs[1:-1].strip()
+                if inner.count('(') != inner.count(')'):
+                    break
+                rhs = inner
+            am = re.fullmatch(r'(?:rd32\(\s*COW_IMG\(\s*|XI_GLOBAL\(\s*uint32_t\s*,\s*)'
+                              r'0x([0-9a-fA-F]+)u?\s*\)+', rhs)
+            if not am:
+                pos = j
+                continue
+            addr = int(am.group(1), 16)
+            # the word must be written only by its own declaration, or the pointer we call is not the
+            # one this site read
+            if len(re.findall(r'(?<![\w.])%s\s*=[^=]' % re.escape(tgt), txt)) != 1:
+                pos = j
+                continue
+            rest = parts[2:]
+            cnt = None
+            for k, p in enumerate(rest):
+                if re.fullmatch(r'\d+u?', p):
+                    cnt = int(p.rstrip('u'))
+                    args = rest[k + 1:]
+                    break
+            else:
+                args = rest
+            if cnt is None or cnt != len(args):
+                hazards.append('0x%x: left the call through %s alone (the stated argument count %s '
+                               'does not match the %d expression(s) written)'
+                               % (addr, tgt, cnt, len(args)))
+                pos = j
+                continue
+            if any(re.search(r'\brd\d+\(|\bwr\d+\(|\bg->|\bsp0\b|COW_IMG|cow_', a) for a in args):
+                hazards.append('0x%x: left the call through %s alone (an argument still carries guest '
+                               'plumbing)' % (addr, tgt))
+                pos = j
+                continue
+            proto = ', '.join(['uint32_t'] * cnt) if cnt else 'void'
+            repl = '((uint32_t (*)(%s))(uintptr_t)%s)(%s)' % (proto, tgt, ', '.join(args))
+            txt = txt[:s] + repl + txt[j:]
+            hazards.append('0x%x: calls through the word %s as a function of %d argument(s) (%s). The '
+                           'address of the word is a compile-time constant, the site states the '
+                           'convention and the count, and in the 32-bit judge build its value is a real '
+                           'pointer; what the guest also put in eax/ecx/edx before the call does not '
+                           'travel, which is why the judge and not this rule decides the row'
+                           % (addr, tgt, cnt, helper))
+            n_done += 1
+            pos = s + len(repl)
+        return txt, n_done
+
+    out, _iat_n = iat_forward(out)
     for _round in range(4):
         sites = sorted(list(find_call_sites(out)), key=lambda a: a[3], reverse=True)
         if not sites:
