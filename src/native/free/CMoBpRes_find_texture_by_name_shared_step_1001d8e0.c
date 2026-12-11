@@ -1,0 +1,50 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001d8e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CMoBpRes_find_texture_by_name_shared_step_1001d8e0.h"
+#include "CYyIcon_do_Copy16Bytes_1001d940.h"
+
+void CMoBpRes_find_texture_by_name_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx)
+{
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t ebx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(uintptr_t)(self));
+    t2 = (t1 & 0xffff00ffu) | (t1 >> 8u & 0xfeu) << 8u;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(t2));
+    if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (40))) + (0))) + (32)) != 0x65666665u)
+    {
+        edx = xi_ld32(self + (40));
+    }
+    else
+    {
+        ebx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (40))) + (0));
+        esi = t2;
+        if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (40))) + (0))) + (32)) != 0x74737973u)
+        {
+            edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (40))) + (0));
+        }
+        else
+        {
+            edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (40))) + (0));
+            xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(esi | 0x100u));
+        }
+    }
+    t3 = xi_ld8(self + (48)) >> 4u & 7u;
+    t4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(self + (48)) >> 7u);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    (CYyIcon_do_Copy16Bytes(0u, arg1, (uint32_t)(uintptr_t)(self + 0x31u), t4, t3, in_eax, ebx, in_ecx, 0u, t3, esi, 0u, ebx, 0u, t3, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    return;
+}

@@ -2210,6 +2210,21 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
         _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
+        # A block-entry unit declares `uint32_t pnx_entry` as its FIRST parameter and the guest call
+        # carries no such thing: the registry counts this callees declared inputs as
+        # (self?) + n_plain + n_stack and no counter includes the selector, so position 0 held the
+        # callers first real argument - which was being handed to the switch that decides which block
+        # the callee enters, while every later value sat one parameter left of its own. Give the
+        # selector the value the other three call paths give it (0u matches none of the cases, so the
+        # callee runs its normal entry) and do it HERE, before the positional loop below reads
+        # `_at[_i]` / `_ht[_i]`, or each value is converted against the wrong declared type.
+        _prm = callee_params(ent.get('header'), ent.get('name'))
+        if supplied and ent.get('block_entries') and _prm and _prm[0] == 'pnx_entry':
+            supplied = ['0u'] + list(supplied)
+            hazards.append('callee 0x%x is a block-entry unit: gave its pnx_entry selector 0u and '
+                           'shifted the call sites values onto the parameters they belong to (the '
+                           'registry declares its inputs without the selector, so the value at '
+                           'position 0 was the callers first argument, not an entry choice)' % tgt)
         _out = []
         for _i, _a in enumerate(supplied):
             _t = _at[_i] if _i < len(_at) else None
@@ -2267,8 +2282,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
                                         _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt)
             if vals is None:
+                # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
+                # which parameter could not be named, so a census grouping on the clause saw 31 rows with
+                # "no named parameter" for a class where the parameter is right there in the callee header
+                # (it cost the pass-19 control its attribution and a pass-21 probe its whole class).
                 _conv_reason.append('the callee declares %s and %s'
-                                    % (', '.join(params[len(_out):])[:70],
+                                    % (', '.join(params[len(_out):])[:400],
                                        (notes if isinstance(notes, str)
                                         else 'its tail cannot be named')))
                 return None
@@ -2293,11 +2312,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 if _i >= len(_out):
                     break
                 if _pn == 'pnx_entry':
-                    _out[_i] = '0u'
-                    hazards.append('0x%x: the callee is a block-entry unit and the call site covered '
-                                   'its pnx_entry positionally; 0u matches none of its cases, so it '
-                                   'runs its normal entry (the same answer both other call paths give)'
-                                   % tgt)
+                    if _out[_i] != '0u':
+                        _out[_i] = '0u'
+                        hazards.append('0x%x: the callee is a block-entry unit and the call site '
+                                       'covered its pnx_entry positionally; 0u matches none of its '
+                                       'cases, so it runs its normal entry (the same answer both '
+                                       'other call paths give)' % tgt)
                 elif _pn.startswith('out_'):
                     _reg = _pn[4:]
                     if not re.fullmatch(r'[A-Za-z_]\w*', _reg):
@@ -2687,7 +2707,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
 
     if problems:
         uniq = sorted(set(problems))
-        return None, None, None, '; '.join(uniq)[:150]
+        # the census IS the diagnostic: clipping the joined reasons at 150 characters cut sentences
+        # mid-list and made a diagnosable class look undiagnosable (31 rows read as "no named
+        # parameter"). The per-transpile cap below is 1200; match it here so the two do not fight.
+        return None, None, None, '; '.join(uniq)[:1200]
     # `RD` is the lift's spelling of the IMAGE relocation delta (rt_reloc_delta), not the guest base.
     # It survived every previous pass because nothing rewrote it and the classifier did not name it, so
     # units carrying it were counted native while x64 could not read them (`switch (t1 - RD)`, 87 of

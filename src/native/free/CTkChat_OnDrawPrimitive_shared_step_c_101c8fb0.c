@@ -13,7 +13,7 @@ void CTkChat_OnDrawPrimitive_shared_step_c(uint32_t param_1, uint32_t in_eax, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, in_ecx), 275131944u, 21u, in_eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, 0u), in_ecx, 275131944u, 21u, in_eax, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
       *out_eax = (uint32_t)(0x10662e28u); return;
 /* COW_LIFTED END */
 }
