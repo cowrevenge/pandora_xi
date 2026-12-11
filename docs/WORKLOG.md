@@ -1664,3 +1664,29 @@ and the board now says `loaders STARTED` because there is a loader in `loaders/`
 **Choice written down:** the vendor is used as a cross-check, not a source - the contract was read from
 them, the answer was taken from the game files, and the disagreement-oracle is the manifest rather than
 either implementation.
+
+## vana-client cross-reference, at population scale: no address in their notes is a hole in our tree
+
+The ten hand checks were the confirmation; the standing instruction is that **every** address and claim
+goes into `notes/vana_xref.csv`. `build/vana_xref_all.py` harvests their whole tree (`.rs`, `.md`,
+`.toml`), drops lines whose only build tag is November, dedupes to **8,877 distinct claimed addresses**,
+and classifies each from files on disk.
+
+Verdicts: `agree` **404**, `new info` **2,939**, `unconfirmed` **1,506**, `not a function` **4,028**,
+`no lift` **0**, `disagree` **0**. The hand-checked ten are stored separately
+(`notes/vana_xref_hand.csv`) and applied as **overrides marked `checked=hand`**, because a bulk token pass
+regenerating the table would otherwise quietly replace an evidence sentence a person read with a
+heuristic - the same class of mistake as a stale store row, and why the two files are separate.
+
+**The number that matters most is `no lift` = 0.** Every address their notes name is either one of our
+21,505 lifted functions or plainly not a function at all (data, a global, a mid-function site). That last
+distinction is doing real work: without it, 4,028 rows would have read as gaps in our code when they are
+table cells, which is exactly how a census invents a blocker. 283 of those rows name a `DAT_` global in
+their sentence, so they are global-naming candidates for the typing step rather than noise.
+
+**The number that limits what we may use is 16.** Only 16 of the 404 `agree` rows come from lines
+actually tagged `30261006_0`; the other 388 come from untagged lines, which is the population the
+November experiment showed cannot be trusted. So a name may be taken from a tagged agreement today; the
+untagged ones are recorded, dated, and not used. `disagree` is 0 - nothing they claim contradicts a name
+we have already proved, which is the reassuring direction but not proof, since `unconfirmed` (1,506) is
+where most of their semantic claims sit.

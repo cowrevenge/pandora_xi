@@ -41,11 +41,31 @@ So the November half of their notes points at functions our DLL does not have, e
 Tools that harvest their notes split the two populations: `build/vana_harvest.py` reports 250
 October-tagged claim lines, 123 November-tagged (flagged, not used), 14,809 untagged.
 
-**The 10 table checks** are in `notes/vana_xref.csv` (`build/vana_check.py` fills the facts,
-`build/vana_probe.py` prints the corroborating lines, `build/vana_verdicts.py` writes the verdicts).
-Result: **all ten of their October addresses resolved to a lifted unit at exactly that address**, and
-4 of the ten claims are corroborated by constants in our own unit (`agree`), 6 are `unconfirmed`
-(the unit exists but says nothing about their claim) and 0 `disagree`.
+**The table checks.** Ten were read by hand first (`notes/vana_xref_hand.csv`) and are preserved as
+overrides in the big table. Result: **all ten of their October addresses resolved to a lifted unit at
+exactly that address**, and 4 of the ten claims are corroborated by constants in our own unit (`agree`),
+6 are `unconfirmed` (the unit exists but says nothing about their claim) and 0 `disagree`.
+
+**The whole table, at population scale** (`python build/vana_xref_all.py` -> `notes/vana_xref.csv`).
+Their notes claim **8,877 distinct addresses**; each is classified from files on disk, and the hand
+verdicts are never overwritten:
+
+| verdict | rows | what it means |
+| :-- | --: | :-- |
+| `agree` | 404 | our unit exists and our own name shares a token with their sentence, or our body reads the very address/global their sentence names |
+| `new info` | 2,939 | we have no name for it and they do - a name **candidate**, not a rename |
+| `unconfirmed` | 1,506 | our unit exists but nothing in it speaks to the claim; their word alone |
+| `not a function` | 4,028 | outside the 21,505 lifted functions: data, a global, or a mid-function site - not a hole in our code |
+| `no lift` | **0** | there is **no address in their notes that should be a function and is missing from our tree** |
+| `disagree` | 0 | - |
+
+Two numbers matter for how much of this we may use. First, `no lift` is **0**: every claimed address is
+either one of our lifted functions or plainly not a function - their notes contain no gap in our coverage
+dressed up as one. Second, only **16** of the 404 `agree` rows are October-**tagged**; the other 388 come
+from lines with no build tag, which is exactly the population the caveat says not to trust. So the tagged
+agreements are the ones a name may be taken from today, and the untagged ones are recorded and dated but
+not used. Separately, **283** of the `not a function` rows name a `DAT_` global in their sentence - those
+are the global-naming candidates for the typing step.
 
 The corroborated ones are the useful signal:
 
