@@ -34126,3 +34126,51 @@ entry,class,hazard,why_it_matters
 10326f1e,,COW_IMG used as a value became the guest address 0x1033ce70u,pointer width: 32-bit guest code moved addresses in ints
 10326f1e,,inlined 1 generated address name(s) as literals (['1033CE70']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
 10327527,,COW_IMG used as a value became the guest address 0x1034B4D0u,pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,0x1018bc40: cow_tailcall passed 1 argument(s) in registers; the native call passes them positionally because that is what the callee declares,pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,"0x1018bc40: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,0x1018bc40: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,0x1018bc40: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,"cow_tailcall to 0x1018bc40: the guest JMPed there and the callee ran on the callers return address and returned for us (vendor layout/cow_rise.h sets cow_away for exactly this); the native form is a return, and the three register values travel only where the callee declares them",pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,passes t3 to 0x1018bc40 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,passes the address self to 0x1018bc40 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,real cow_tailcall to 0x1018bc40 (Time_Normalize) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,"tail call to 0x1018bc40 (Time_Normalize): neither side returns a value, so the native form is the call followed by a bare return",pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,"turns the tail call to 0x1018bc40 into a real call: the callee declares edx as slots it writes, so they are copied into this unit's own outputs before it returns (the guest left the same values in those registers before the jmp)",pointer width: 32-bit guest code moved addresses in ints
+1018be80,XiDateTime,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,0x1018bc40: cow_tailcall passed 1 argument(s) in registers; the native call passes them positionally because that is what the callee declares,pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,"0x1018bc40: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,0x1018bc40: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,0x1018bc40: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,"cow_tailcall to 0x1018bc40: the guest JMPed there and the callee ran on the callers return address and returned for us (vendor layout/cow_rise.h sets cow_away for exactly this); the native form is a return, and the three register values travel only where the callee declares them",pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,passes t5 to 0x1018bc40 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,passes the address self to 0x1018bc40 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,real cow_tailcall to 0x1018bc40 (Time_Normalize) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,"tail call to 0x1018bc40 (Time_Normalize): neither side returns a value, so the native form is the call followed by a bare return",pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,"turns the tail call to 0x1018bc40 into a real call: the callee declares edx as slots it writes, so they are copied into this unit's own outputs before it returns (the guest left the same values in those registers before the jmp)",pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,uses xi_divs for cow_divs: the guest raised a divide error (#DE) here through rt_fatal; the native form returns 0 instead,pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,uses xi_mods for cow_mods: the guest raised a divide error (#DE) here through rt_fatal; the native form returns 0 instead,pointer width: 32-bit guest code moved addresses in ints
+1018beb0,XiDateTime,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+1018c020,,0x1018bc40: cow_tailcall passed 1 argument(s) in registers; the native call passes them positionally because that is what the callee declares,pointer width: 32-bit guest code moved addresses in ints
+1018c020,,"0x1018bc40: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1018c020,,0x1018bc40: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018c020,,0x1018bc40: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018c020,,"cow_tailcall to 0x1018bc40: the guest JMPed there and the callee ran on the callers return address and returned for us (vendor layout/cow_rise.h sets cow_away for exactly this); the native form is a return, and the three register values travel only where the callee declares them",pointer width: 32-bit guest code moved addresses in ints
+1018c020,,passes t3 to 0x1018bc40 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1018c020,,passes the address self to 0x1018bc40 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
+1018c020,,real cow_tailcall to 0x1018bc40 (Time_Normalize) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1018c020,,"tail call to 0x1018bc40 (Time_Normalize): neither side returns a value, so the native form is the call followed by a bare return",pointer width: 32-bit guest code moved addresses in ints
+1018c020,,"turns the tail call to 0x1018bc40 into a real call: the callee declares edx as slots it writes, so they are copied into this unit's own outputs before it returns (the guest left the same values in those registers before the jmp)",pointer width: 32-bit guest code moved addresses in ints
+1018c020,,uses xi_divs for cow_divs: the guest raised a divide error (#DE) here through rt_fatal; the native form returns 0 instead,pointer width: 32-bit guest code moved addresses in ints
+1018c020,,uses xi_mods for cow_mods: the guest raised a divide error (#DE) here through rt_fatal; the native form returns 0 instead,pointer width: 32-bit guest code moved addresses in ints
+1018c020,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,0x1018bc40: cow_tailcall passed 1 argument(s) in registers; the native call passes them positionally because that is what the callee declares,pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,"0x1018bc40: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,0x1018bc40: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,0x1018bc40: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,"cow_tailcall to 0x1018bc40: the guest JMPed there and the callee ran on the callers return address and returned for us (vendor layout/cow_rise.h sets cow_away for exactly this); the native form is a return, and the three register values travel only where the callee declares them",pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,passes t2 to 0x1018bc40 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,passes the address self to 0x1018bc40 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,real cow_tailcall to 0x1018bc40 (Time_Normalize) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,"tail call to 0x1018bc40 (Time_Normalize): neither side returns a value, so the native form is the call followed by a bare return",pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,"turns the tail call to 0x1018bc40 into a real call: the callee declares edx as slots it writes, so they are copied into this unit's own outputs before it returns (the guest left the same values in those registers before the jmp)",pointer width: 32-bit guest code moved addresses in ints
+1018c0c0,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
