@@ -100,6 +100,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 31.5% native, 21.3% judged gold
@@ -108,16 +109,16 @@ x64 DLL: LINKED (7,585 objects) | x64 errors 0 | pointer-width warnings 0 (the f
 
 ```
 native   ######..............  31.5%  6,781 / 21,505 functions
-judged   ####................  21.3%  4,583 / 21,505
+judged   ####................  21.3%  4,591 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 6,781 | 31.5% |
-| of which judged gold | 4,583 | 67.6% |
-| compiled x64, not judged yet | 2,981 | 13.9% |
-| judged, failed (vendor lift is the reference) | 1,780 | 8.3% |
+| of which judged gold | 4,591 | 67.7% |
+| compiled x64, not judged yet | 2,973 | 13.8% |
+| judged, failed (vendor lift is the reference) | 1,800 | 8.4% |
 | still vendor lift, not native yet | 14,724 | 68.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -143,6 +144,7 @@ Two numbers on purpose: **native** is what the tree proves about itself (classif
 sabotage control. Compiled is a third: x64 7,564 ok / 0 fail, x86 7,564 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
