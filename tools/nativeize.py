@@ -686,6 +686,179 @@ def const_int(txt):
         return None
 
 
+# --- the esp walk (pass 25). The gate above keeps one number and folds with sp0 -> 0, so a write
+# whose right hand side goes through a local the lift introduced is beyond it and the unit refuses
+# with 'needs a real walk'. This is that walk: names are bound to a CONSTANT OFFSET FROM THE ENTRY
+# ESP, and a value that is not affine over the entry esp (a load, a call, a multiply - the alloca
+# family, where the frame size is a runtime number) stays UNKNOWN and keeps refusing.
+ESP_UNKNOWN = None
+_ESP_MEMOP = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(')
+_ESP_WRITE = re.compile(r'^\s*g->esp\s*(=|\+=|-=)\s*([^;]+);\s*(?:/\*.*\*/\s*)?$')
+_ESP_DECL = re.compile(r'^\s*(?:const\s+)?(?:uint32_t|uintptr_t|int|unsigned)\s+(\w+)\s*=\s*'
+                       r'([^;]+);\s*$')
+_ESP_FRAME = re.compile(r'^\s*(?:(?:const\s+)?uint32_t\s+\w+\s*=\s*)?cow_frame\s*\(\s*g\s*,\s*'
+                        r'sp0\s*,\s*([^;]+?)\s*\)\s*;\s*$')
+_ESP_ASSIGN = re.compile(r'^\s*(\w+)\s*=(?!=)\s*([^;]+);\s*$')
+_ESP_HEAD = re.compile(r'^(?:\} )?(?:else|if|for|while|switch|do|case\b|default\b)')
+_ESP_CAST = re.compile(r'\(\s*(?:const\s+)?(?:u?int(?:8|16|32|64)_t|uintptr_t|intptr_t|size_t|'
+                       r'unsigned|signed|long|char|short|float|double)\s*\)')
+_ESP_BASENAME = re.compile(r'\bg->esp\b|\bsp0\b|\bsp1\b|\bsp2\b|\bsaved_esp\b|\bprologue_esp\b')
+
+
+def esp_affine(expr, env):
+    """The constant offset of `expr` from the entry esp, or ESP_UNKNOWN.
+
+    An evaluator, not a pattern: + - unary minus parentheses and the AND/NOT the stack aligners use.
+    `g->esp` is one ATOM (it is replaced by a name before parsing, or the arrow reads as a subtraction
+    and every push and pop folds to unknown). Masking a value the walk KNOWS is exact uint32
+    arithmetic; masking one it does not know stays unknown, and that distinction is the rule.
+    """
+    s = (expr or '').strip()
+    if not s:
+        return ESP_UNKNOWN
+    s = re.sub(r'\b0x([0-9a-fA-F]+)[uU]*\b', lambda m: str(int(m.group(1), 16)), s)
+    s = re.sub(r'(?<=\d)[uU]\b', '', s)
+    s = s.replace('g->esp', '__ESP__').replace('g -> esp', '__ESP__')
+    s = _ESP_CAST.sub('', s)
+    if not re.fullmatch(r"[\w\s+\-()&~]*", s):
+        return ESP_UNKNOWN
+    toks = re.findall(r'\(|\)|&+|~|[A-Za-z_]\w*|[+\-]|\d+', s)
+    if any(t in ('|', '^', '*', '/', '%', '<', '>', '=') for t in toks):
+        return ESP_UNKNOWN
+    mask = (1 << 32) - 1
+    i = 0
+
+    def atom(t):
+        if t.isdigit():
+            return int(t) & mask
+        if t == '__ESP__':
+            return env.get('g->esp', ESP_UNKNOWN)
+        return env.get(t, ESP_UNKNOWN)
+
+    def unary():
+        nonlocal i
+        if i < len(toks) and toks[i] == '~':
+            i += 1
+            v = unary()
+            return ESP_UNKNOWN if v is ESP_UNKNOWN else (~v) & mask
+        if i < len(toks) and toks[i] == '-':
+            i += 1
+            v = unary()
+            return ESP_UNKNOWN if v is ESP_UNKNOWN else (-v) & mask
+        if i < len(toks) and toks[i] == '(':
+            i += 1
+            v = add()
+            if v is ESP_UNKNOWN or i >= len(toks) or toks[i] != ')':
+                return ESP_UNKNOWN
+            i += 1
+            return v
+        if i >= len(toks):
+            return ESP_UNKNOWN
+        t = toks[i]
+        i += 1
+        return atom(t)
+
+    def ands():
+        nonlocal i
+        v = unary()
+        while v is not ESP_UNKNOWN and i < len(toks) and toks[i].startswith('&'):
+            if len(toks[i]) != 1:
+                return ESP_UNKNOWN               # && is a condition, not a mask
+            i += 1
+            r = unary()
+            v = ESP_UNKNOWN if r is ESP_UNKNOWN else (v & r) & mask
+        return v
+
+    def add():
+        nonlocal i
+        v = ands()
+        while v is not ESP_UNKNOWN and i < len(toks) and toks[i] in ('+', '-'):
+            op = toks[i]
+            i += 1
+            r = ands()
+            if r is ESP_UNKNOWN:
+                return ESP_UNKNOWN
+            v = (v + r) & mask if op == '+' else (v - r) & mask
+        return v
+
+    val = add()
+    if not isinstance(val, int) or i != len(toks):
+        return ESP_UNKNOWN
+    # an offset from the entry esp is signed: `sp0 - 0x228u` is -552, which is what the frame code
+    # below expects, and a mask that wraps past 2**31 is a frame address below sp0, not a huge number
+    return val - (1 << 32) if val >= (1 << 31) else val
+
+
+def esp_walk_lines(lines):
+    """Per-line esp offsets in the SAME convention the gate uses (_cur = bytes below the entry esp),
+    or None when some line cannot be placed. It only ever runs when the cheap fold gave up."""
+    env = {'sp0': 0, 'g->esp': 0}
+    at, cur, brace = [], 0, 0
+    cf = []
+    for ln in lines:
+        at.append(cur)
+        code = re.sub(r'/\*.*?\*/', '', ln).rstrip()
+        if not code.strip():
+            continue
+        stripped = code.strip()
+        if _ESP_HEAD.match(stripped):
+            cf.append(brace + 1)
+        in_cf = any(m <= brace for m in cf)
+        brace += code.count('{') - code.count('}')
+        cf[:] = [m for m in cf if m <= brace]
+        m = _ESP_WRITE.match(code)
+        if m:
+            op, rhs = m.group(1), m.group(2)
+            if in_cf:
+                return None                      # an esp move on one path only: this walk has one path
+            env['g->esp'] = -cur                 # the expression speaks offsets; cur speaks bytes below
+            if op == '=':
+                v = esp_affine(rhs, env)
+            else:
+                d = esp_affine(rhs, env)
+                if d is ESP_UNKNOWN:
+                    return None
+                # `g->esp += N` pops and `g->esp -= N` pushes: the NEW esp is the old one moved by N.
+                # The cheap fold had no case for either form at all, which is why they refused.
+                v = (-cur + d) if op == '+=' else (-cur - d)
+            if v is ESP_UNKNOWN:
+                return None
+            cur = -v
+            env['g->esp'] = v
+            continue
+        m = _ESP_FRAME.match(code)
+        if m:
+            v = esp_affine(m.group(1), {'sp0': 0})
+            if v is ESP_UNKNOWN and re.search(r'\w', m.group(1)):
+                return None
+            cur = -(v if v is not ESP_UNKNOWN else 0)
+            env['g->esp'] = -cur
+            continue
+        m = _ESP_DECL.match(code)
+        if m and _ESP_BASENAME.search(m.group(2)):
+            if _ESP_MEMOP.search(m.group(2)):
+                continue       # a stack ACCESS, not a binding: legal, and says nothing about the esp
+            v = ESP_UNKNOWN if in_cf else esp_affine(m.group(2), env)
+            if v is ESP_UNKNOWN:
+                return None
+            env[m.group(1)] = v
+            continue
+        m = _ESP_ASSIGN.match(code)
+        if m and m.group(1) not in ('sp0', 'g->esp'):
+            name, rhs = m.group(1), m.group(2)
+            if _ESP_BASENAME.search(rhs) and not _ESP_MEMOP.search(rhs) and not in_cf:
+                v = esp_affine(rhs, env)
+                if v is ESP_UNKNOWN:
+                    return None                  # it feeds the frame and we cannot place it
+                env[name] = v
+            else:
+                env.pop(name, None)              # re-assigned: no longer a frame address at all
+            continue
+        if re.search(r'(?<![\w.])g->esp\b', code) and not _ESP_MEMOP.search(code):
+            return None
+    return at
+
+
 def find_accesses(text):
     """Every guest access with a BALANCED-PAREN scan -> (op, args, start, end).
 
@@ -1140,7 +1313,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _ok = False
             break
     if not _ok:
-        return None, None, None, 'g->esp used beyond a push or a slot (needs a real walk)'
+        # The loop above folds with sp0 substituted by zero, so it loses every esp write that goes
+        # through a local the lift introduced and every `g->esp += 4u` form. Those are what 'needs a
+        # real walk' meant; walk them, and keep refusing (unchanged) what the walk cannot place.
+        _wa = esp_walk_lines(_lines)
+        if _wa is None:
+            return None, None, None, ('g->esp used beyond a push or a slot (the walk could not '
+                                      'place it either)')
+        _esp_at = _wa
+        _cur = _esp_at[-1] if _esp_at else 0
+        hazards_frame.append('walks the guest stack pointer instead of substituting sp0: %d line(s) '
+                             'write g->esp or bind a frame local, and each was folded to a constant '
+                             'offset from the entry esp; a value that is not affine over it (a load, '
+                             'a call, a runtime alloca size) refuses the unit, so no unit ships on an '
+                             'esp this file cannot place' % len(_lines))
     _cf = [i for i, _l in enumerate(_lines)
            if re.search(r'\bif\s*\(|\bfor\s*\(|\bwhile\s*\(|\bgoto\b|\bswitch\b'
                         r'|^\s*case\b|^\s*default\b', _l)]
@@ -2701,7 +2887,39 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 pos = j
                 continue
             proto = ', '.join(['uint32_t'] * cnt) if cnt else 'void'
-            repl = '((uint32_t (*)(%s))(uintptr_t)%s)(%s)' % (proto, tgt, ', '.join(args))
+            # THIS rule states the callees parameter types (every one uint32_t, which is what the
+            # 32-bit caller had), so this rule owns the crossing: an argument the body proved is a
+            # pointer has to arrive as the VALUE the guest kept in a register. Through uintptr_t, not
+            # a bare (uint32_t), which is the pointer-width truncation this build forbids - the same
+            # form conv_args uses for a named call. Without it x64 says 'incompatible pointer to
+            # integer conversion passing const unsigned char * to parameter of type uint32_t'.
+            #
+            # `_is_ptr_expr` alone was not enough and x64 caught it: it knows the names this generator
+            # TYPED, but the frame pass declares its own pointer locals here (`const unsigned char
+            # *out_addr = pnx_sp0 + (-4);`), and this unit forwards exactly one of those. So scan the
+            # body for star-declared names too - the same gap conv_args documents at its own site.
+            _star_names = {m.group(1) for m in re.finditer(
+                r'(?m)^\s*(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
+                r'[A-Za-z_]\w*\s*(?:(?:const|volatile)\s+)*\*\s*([A-Za-z_]\w*)\s*=', txt)}
+
+            def _forward_is_ptr(a):
+                if _is_ptr_expr(a):
+                    return True
+                m = re.match(r'\s*([A-Za-z_]\w*)', a)
+                return bool(m and m.group(1) in _star_names)
+
+            _xargs, _ncross = [], 0
+            for _a in args:
+                if _forward_is_ptr(_a) and '(uintptr_t)' not in _a:
+                    _xargs.append('(uint32_t)(uintptr_t)(%s)' % _a)
+                    _ncross += 1
+                else:
+                    _xargs.append(_a)
+            if _ncross:
+                hazards.append('%d forwarded argument(s) crossed from a typed pointer to the integer '
+                               'the forwarded call declares (the rule states that prototype, so it '
+                               'takes responsibility for the crossing)' % _ncross)
+            repl = '((uint32_t (*)(%s))(uintptr_t)%s)(%s)' % (proto, tgt, ', '.join(_xargs))
             txt = txt[:s] + repl + txt[j:]
             hazards.append('0x%x: calls through the word %s as a function of %d argument(s) (%s). The '
                            'address of the word is a compile-time constant, the site states the '
@@ -3062,6 +3280,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # divide helpers, with the same net: the loss is recorded per unit, and if a judge state reaches the
     # arm the row disagrees and the unit is listed instead of published. Every OTHER rt_ helper still
     # refuses by name (rt_cpuid, rt_call_indirect, rt_arg read or drive guest state).
+    # `RT_DIVIDE(addr)` is not a helper to model, it is the vendors spelling OF the trap below:
+    # vendor/runtime/guest.h:192 `#define RT_DIVIDE(addr) do { REGS_STORE; rt_fatal(g, (addr),
+    # "divide error (#DE)"); } while (0)`. Expand it to that and let the rt_fatal rule handle it, so
+    # the reason string comes from the vendor and not from me, and a native body never names a
+    # Guest-only macro. Anything that does not match this shape is left alone and refused by name by
+    # the gate a few lines below, which is the safe direction for a macro this file has not read.
+    out, _n_rtdiv = re.subn(r'(?<![\w.])RT_DIVIDE\s*\(\s*([^,;()]+?)\s*\)\s*;',
+                            r'rt_fatal(g, \1, "divide error (#DE)");', out)
+    if _n_rtdiv:
+        hazards.append('expands RT_DIVIDE in %d place(s) to the rt_fatal the vendor macro is defined '
+                       'as (vendor/runtime/guest.h:192) so the trap rule below can turn it into '
+                       'XI_TRAP; the lost abort is recorded there, and a judge state that reaches it '
+                       'disagrees and lists the unit' % _n_rtdiv)
+
     _traps = []
 
     def _xi_trap(m):

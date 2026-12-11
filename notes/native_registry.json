@@ -1802,6 +1802,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1000ec90": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "call_RegCloseKey_1000ec90.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "call_RegCloseKey",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1000eec0": {
   "arg_types": [
    "unsigned char *",
@@ -87504,6 +87524,31 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101b4f20": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsTextBuffer_copy_block_small_101b4f20.h",
+  "n_in": 4,
+  "n_outs": 3,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FsTextBuffer_copy_block_small",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "101b4f60": {
   "arg_types": [
    "uint32_t",
@@ -88342,6 +88387,26 @@
   "n_stack": 0,
   "name": "FsTextInput_dtor",
   "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "101b9480": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "call_GetExitCodeThread_101b9480.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "call_GetExitCodeThread",
+  "ret": "strict",
   "self": true,
   "typed_class": false,
   "untyped_self": true
@@ -110067,6 +110132,27 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "std_do_std_Xran_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10255d50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "game_do_game_do_std_Xran_shared_step_e_10255d50.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "game_do_game_do_std_Xran_shared_step_e",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -132060,6 +132146,37 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102f58dd": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "D3DX_jround_up_102f58dd.h",
+  "n_in": 7,
+  "n_outs": 7,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "D3DX_jround_up",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102f58f5": {
   "arg_types": [
    "uint32_t",
@@ -135557,6 +135674,22 @@
   "n_stack": 0,
   "name": "AdjustPointer",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10321864": {
+  "arg_types": [
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "terminate_seh_filter_10321864.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "terminate_seh_filter",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
