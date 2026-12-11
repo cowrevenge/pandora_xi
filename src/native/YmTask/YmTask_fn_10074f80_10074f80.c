@@ -30,7 +30,7 @@ uint32_t eax;
     }
 E_10074f80:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (cmdf_COM_TARGNPC(0u, (uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (cmdf_COM_TARGNPC(0u, XI_PTRP(unsigned char *, self), arg1, eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     if ((int32_t)arg2 < 16)
     {
 E_10074f9e:

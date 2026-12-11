@@ -29,7 +29,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (uint32_t)(uintptr_t)(CYyTexMng_FindByNameInResource(0u, (XI_GLOBAL(uint32_t, 0x1047b970u)), (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047b970u)), edi, edx, 0u, ebp, ebx, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(CYyTexMng_FindByNameInResource(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (uint32_t)(uintptr_t)(self), arg1, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047b970u)), edi, edx, 0u, ebp, ebx, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = machine_edx;
     if (t1 != 0u)
     {

@@ -101,37 +101,38 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 31.5% native, 21.3% judged gold
+## Pandora XI: 31.6% native, 21.3% judged gold
 
-x64 DLL: LINKED (7,585 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 7,564 units on disk)
+x64 DLL: LINKED (7,619 objects) | x64 errors 5 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 5 | measured by full build (all 7,603 units on disk)
 
 ```
-native   ######..............  31.5%  6,781 / 21,505 functions
+native   ######..............  31.6%  6,793 / 21,505 functions
 judged   ####................  21.3%  4,591 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 6,781 | 31.5% |
-| of which judged gold | 4,591 | 67.7% |
-| compiled x64, not judged yet | 2,973 | 13.8% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 6,793 | 31.6% |
+| of which judged gold | 4,591 | 67.6% |
+| compiled x64, not judged yet | 3,007 | 14.0% |
 | judged, failed (vendor lift is the reference) | 1,800 | 8.4% |
-| still vendor lift, not native yet | 14,724 | 68.5% |
+| still vendor lift, not native yet | 14,712 | 68.4% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 783 still guest-shaped and listed) | 7,564 |
-| Registry entries (what nativeize shipped) | 7,564 |
+| Units on disk (generated, incl. 810 still guest-shaped and listed) | 7,603 |
+| Registry entries (what nativeize shipped) | 7,603 |
 | Classes typed / total known | 431 / 497 |
 | Fields typed (pointer / float / int) | 371 / 453 / 2,908 |
 | Unknown fields | 2,043 |
 | Conflicts | 1,190 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 34,122 |
+| HAZARDS.csv rows | 34,894 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 3,315 | guest plumbing left after rewrite 1,360 | SIMD state not modelled 152 | esp used beyond a push or a slot 147 | callee 0x102858b0 not native yet (cow_cdecl); ca 121 | callee 0x10118f70 not native yet (cow_call_regs) 117
 
@@ -141,9 +142,10 @@ Last pass: tail call leaves register outputs for this unit to fill (147 units, t
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 7,564 ok / 0 fail, x86 7,564 ok / 0 fail.
+sabotage control. Compiled is a third: x64 7,598 ok / 5 fail, x86 7,598 ok / 5 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

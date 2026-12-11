@@ -48,7 +48,7 @@ L_10108dba: ;
     xi_st16(self + (8), (uint16_t)((uint16_t)edx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)((GNString_Compare_RC8GNString(0u, (uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u));
+    t1 = (uint32_t)(uintptr_t)((GNString_Compare_RC8GNString(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u));
     t2 = in_ecx;
     eax = t1;
     ecx = t2;
