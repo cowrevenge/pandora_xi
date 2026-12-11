@@ -1855,3 +1855,72 @@ apart from the one already-listed `10015340`.
 decision (what a native unit may hand a callee it cannot prove) and on the two held decisions (which side
 answers imports, how a native unit makes a computed guest call). Then the esp-walk class (147), the
 block-entry re-points-self class (80), and the x87 fcw-reading callees (49).
+
+
+## Pass 22 - the 34-line gate, and the two rules that died on their own numbers
+
+**Method.** The census aggregates clause text, so its biggest lines are the names that hundreds of rows
+happen to share. The pass therefore started by walking each refusing row's *waits-on chain* to its real
+bottoms (`build/walk_bottoms_22.py`) and grouping bottoms by the clause that ends the chain. That is what
+identified `guest plumbing left after rewrite` as the class (~1,500 rows) and, inside it, why each call
+cannot be converted (`build/price_plumbing_split_22.py`): 788 target loaded from memory, 184 computed
+local, 97 `cow_bridge_indirect`, 94 `XI_GLOBAL` slot, 226 `cow_tailcall`, 115 x87.
+
+**Rule 1 that died: "call the callee when the target is a local that holds a constant."** Sound, cheap, and
+no new claims - if the local is assigned `0x1031d1bdu` the callee is known and the existing machinery does
+the rest. Population: **0**. The lifts assign those locals from stack reads, not constants. The measurement
+is kept (`build/price_indirect_split_22.py`).
+
+**Rule 2 that died: "type the vtable slot per (class, offset) and call through it."** This is literally
+step 1 of the goal, and it looked like the biggest win (788 sites). It has **no sound population**. fields.csv
+is keyed on (class, offset), so the claim is only about the right struct when the load base *is* the unit's
+own `self` and the object passed is that same self. Across 1,981 classed rows that case numbers **0** -
+every one of these calls goes through *another* object's field. Grouping by offset alone is visibly wrong
+too: `+0xc` has 20 distinct call shapes with the dominant one covering 31.8%, because the same offset is a
+different method in each class, while `+0x110` and `+0x29c` have a single shape across every site. So the
+class waits for a per-object type claim the tree cannot make yet; recorded rather than forced, with the
+`ALREADY POINTER / needs typing / needs a new field` split (`build/price_vtable_typing_22.py`) so the next
+pass can see what is actually missing.
+
+**What was taken instead, and why it was the right target.** The chain walk found the leverage: 914 rows
+hang on `0x10311bf0`, which is **27 lines**, which waits only on `0x10312eed`, whose callees include
+`0x1031d077` - **34 lines** whose only fault is
+
+    const uint32_t target = rd32(COW_IMG(0x10329188u));   // an IAT slot: the ADDRESS is a constant
+    cow_stdcall(g, target, 1u, arg);
+
+The callee is unknown, but the *site* states the address of the word, the convention, and the stack-argument
+count - and in the 32-bit judge build a game address **is** the real pointer the harness already assumes.
+So the native form is a call through a function-pointer type built from those stated facts
+(`build/patch_iat_forward.py`), with what the guest also put in `eax` logged as not travelling, for the judge
+to decide. Narrow by construction: only `stdcall`/`cdecl`; the word must be declared once and never
+reassigned; the stated count must equal the number of argument expressions; no argument may still carry
+guest plumbing.
+
+**The bug that would have hidden it.** Matched loosely, then checked narrowly - by the time the rule runs,
+earlier passes have rewritten the vendor spelling *and wrapped it*: the line is
+`(XI_GLOBAL(uint32_t, 0x10329188u));`. A pattern insisting the value begin with `rd32(`/`XI_GLOBAL(` matched
+**0 of 47** rows and the rule appeared dead while being correct.
+
+**Cascade, and the instruments that were hiding it.** 2 chain units shipped, then the frontier released 78
+more: native 6,781 → **6,885** on 7,681 units, judged gold 4,599 → **4,623**, x64 errors 0 → 0, x86 0,
+pointer-width 0, DLL **LINKED** 7,733 objects, 0 linker errors, 27/27 controls green. Three of my own tools
+were silently reporting nothing: `name_new_errors.py` used `git diff`, which only reports *tracked* files, so
+a cascade of brand-new files looked like "0 changed" and the pass rule "new x64 errors from this class get
+fixed before the next pass" was being checked against an empty list; the judge queue had the same blind spot,
+so `build/queue_pass_units.py` now builds it from the working tree plus anything the store has no verdict for;
+and `build/drop_orphan_verdicts.py` removes verdicts whose unit no longer exists (**34 orphans, 0 of them
+gold**) so a pruned unit can't keep counting as judged.
+
+**Controls.** `build/control_iat_forward.py` is new with 6 arms, including the one that makes the others
+trustworthy: 12 emitted calls checked against their own arity, and 10 *mutations* rejected by the predicate so
+the arm can demonstrably fail; plus 60 gold units regenerated with and without the rule, byte-identical (the
+arm that matters most, because rewriting a gold unit turns a proven verdict into an unjudged file). Two older
+controls needed the pass-21 lesson applied again - an evidence unit may be absent only when the *current*
+generator refuses it for a clause that is not the rule's own, printed - and `control_bridge_block_entry`'s
+released arm now takes its population from the shipped tree, after its first version searched unit text for
+`block-entry unit`, a phrase that lives in `HAZARDS.csv`, and stayed red while the rule was firing.
+
+**Still open in this family:** 788 vtable sites (need a per-object type claim), 226 `cow_tailcall`, 115 x87,
+and the two standing decisions about which side answers imports and how a native unit makes a computed guest
+call. The frontier is empty again, so the next gain is a rule, not a re-run.
