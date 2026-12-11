@@ -1,12 +1,12 @@
 {
-  "class": "guest call bridge target not native yet (3585 units, the largest)",
-  "class_reason": "censused instead of guessing - 41 units were refused for exactly one clause (a bridge to a block-entry callee never passed the entry parameter) while the direct-call path had answered that same parameter since pass 9, and the type-deficit rule admitted only 2 of the 4 groups the machinery fills",
-  "native_delta": 297,
-  "gold_delta": 0,
-  "judged_delta": 0,
-  "x64_before": 4,
+  "class": "machine-register calls (n_in/n_outs), the largest class after bridge-not-native",
+  "class_reason": "only +18 native - after the reason was carried out of conv_args the class split into 94 wanting x87 state (held), 10 from the bare register name rule, and a fully-covered sub-case with NO population (0 of 530 class rows and 0 of 1200 shipped units)",
+  "native_delta": 18,
+  "gold_delta": 29,
+  "judged_delta": -868,
+  "x64_before": 0,
   "x64_after": 0,
-  "choices": "the bridge path answers pnx_entry with 0u exactly as fill_reg_tail does",
-  "recorded_at": "2026-12-11 09:28 JST",
-  "recorded_at_commit": "3eeddcf"
+  "choices": "carry the reason before widening - credit the covered rule honestly (measured 0 population) - guard the params-None crash with the pre-rule refusal - fix the dangling label in the generator because the judge compiles with MSVC and the board with clang - requeue the 852 rows stranded by chunk blame instead of accepting their verdicts",
+  "recorded_at": "2026-12-11 13:47 JST",
+  "recorded_at_commit": "8d21cd9"
 }

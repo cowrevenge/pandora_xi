@@ -216,7 +216,7 @@ E_102f1291:
                             loc_c = loc_c - 1u;
                             goto L_102f1276;
                         }
-E_102f129c:
+E_102f129c: ;
                     }
                 }
                 else
@@ -282,7 +282,7 @@ E_102f1240:
                                 loc_c = loc_c - 1u;
                                 goto L_102f1224;
                             }
-E_102f124b:
+E_102f124b: ;
                         }
                     }
                 }
@@ -385,7 +385,7 @@ E_102f13c1:
             xi_st8(XI_PTR(unsigned char *, esi) + (9), (uint8_t)(8u));
             xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(ebx));
         }
-E_102f13c8:
+E_102f13c8: ;
     }
 E_102f13ca:
     *out_edx = edx;

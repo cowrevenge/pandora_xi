@@ -58,7 +58,7 @@ E_1018fb1e:
             esi = eax + esi;
             goto L_1018fb13;
         }
-E_1018fb27:
+E_1018fb27: ;
     }
 E_1018fb28:
     *out_ebx = in_ebx;

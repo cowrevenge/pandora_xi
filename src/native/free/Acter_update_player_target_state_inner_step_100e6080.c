@@ -87,7 +87,7 @@ E_100e60dc:
             edi = edi + 1u;
             goto L_100e60a9;
         }
-E_100e60e1:
+E_100e60e1: ;
     }
 E_100e60e2:
     xi_st8(XI_PTR(unsigned char *, arg1) + (184138), (uint8_t)(1u));

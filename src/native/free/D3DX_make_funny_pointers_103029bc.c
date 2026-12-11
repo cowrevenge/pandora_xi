@@ -154,7 +154,7 @@ E_10302ad2:
             loc_18 = loc_18 + 4u;
             goto L_103029f8;
         }
-E_10302ae9:
+E_10302ae9: ;
     }
 E_10302aea:
     return;

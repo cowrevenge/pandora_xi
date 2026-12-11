@@ -393,7 +393,7 @@ E_102c9b73:
             goto L_102c9b73;
         }
         ebx = ebx + 1u;
-E_102c9b7e:
+E_102c9b7e: ;
     }
     else
     {
@@ -443,7 +443,7 @@ E_102c9b53:
                 goto L_102c9b53;
             }
             ebx = ebx + 1u;
-E_102c9b5e:
+E_102c9b5e: ;
         }
         else
         {
@@ -482,7 +482,7 @@ E_102c9b33:
                 goto L_102c9b33;
             }
             ebx = ebx + 1u;
-E_102c9b3e:
+E_102c9b3e: ;
         }
     }
     goto L_102c9a24;

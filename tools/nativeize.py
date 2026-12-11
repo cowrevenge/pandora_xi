@@ -2002,6 +2002,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # unit is compared, not measured, so keep the label and drop the tick.
         out = re.sub(r'^\s*COW_AT\s*\(\s*([0-9a-fA-F]+)\s*\)\s*;?\s*$',
                      lambda m: 'E_%s:' % m.group(1), out, flags=re.M)
+        # A label must be followed by a STATEMENT. clang accepts a label as the last thing in a block,
+        # MSVC does not (`error C2143: missing ';' before '}'`), and the JUDGE compiles with MSVC - so
+        # a unit the board counts as compiled x64/x86 clean can be filed nocompile there forever. When
+        # the label this rule just made is the last thing before a closing brace, give it the empty
+        # statement C requires. Only these labels, only that position: nothing else changes.
+        out = re.sub(r'(?m)^([ \t]*E_[0-9a-f]+:)(?=[ \t]*\r?\n(?:[ \t]*\r?\n)*[ \t]*\})',
+                     r'\1 ;', out)
     else:
         out = re.sub(r'^\s*COW_AT\s*\([^;\n]*\)\s*;?\s*$', '', out, flags=re.M)
     # Any COW_ADDR_LIFT_<hex> that survived anywhere in the body becomes its literal (the suffix is
@@ -2185,7 +2192,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # effects. 142 of the 192 units in this class would fill cleanly (build/price_reg_tail.py),
             # so this was a bail-out, not a missing capability. Handle the covered positions by what
             # the callee's own declared names say - in_/machine_/out_/pnx_entry are this generator's
-            # spellings, so the names are the evidence.
+            # spellings, so the names are the evidence. With no declared list there is nothing to
+            # match the register counters against, and iterating None killed a whole regeneration
+            # cycle; the pre-rule code refused here, so refuse, with the reason the caller can print.
+            if params is None:
+                _conv_reason.append(
+                    'the registry declares register effects for it but no parameter list, so the '
+                    'declared positions cannot be named')
+                return None
             for _i, _pn in enumerate(params):
                 if _i >= len(_out):
                     break

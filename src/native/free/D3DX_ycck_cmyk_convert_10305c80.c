@@ -139,7 +139,7 @@ E_10305da4:
             loc_c = loc_c - 1u;
             goto L_10305cd0;
         }
-E_10305dad:
+E_10305dad: ;
     }
 E_10305daf:
     *out_edx = edx;

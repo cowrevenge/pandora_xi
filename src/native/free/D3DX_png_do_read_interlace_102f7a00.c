@@ -380,7 +380,7 @@ E_102f7c05:
                         loc_14 = loc_14 + 1u;
                         goto L_102f7bac;
                     }
-E_102f7c12:
+E_102f7c12: ;
                 }
                 else
                 {
@@ -496,7 +496,7 @@ E_102f7b5e:
                             loc_14 = loc_14 + 1u;
                             goto L_102f7b05;
                         }
-E_102f7b6b:
+E_102f7b6b: ;
                     }
                     else
                     {

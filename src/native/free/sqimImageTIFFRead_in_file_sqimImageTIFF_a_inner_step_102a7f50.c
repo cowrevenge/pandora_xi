@@ -93,7 +93,7 @@ E_102a7fef:
             goto L_102a7f6c;
         }
         eax = arg_0xc;
-E_102a7ffb:
+E_102a7ffb: ;
     }
 E_102a7ffe:
     return (eax & 0xffffff00u) | (uint8_t)(eax | 0xffu);

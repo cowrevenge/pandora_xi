@@ -72,7 +72,7 @@ E_102a5fd8:
                 eax = xi_ld32(XI_PTR(unsigned char *, eax) + (260));
                 goto L_102a5fa4;
             }
-E_102a5fe2:
+E_102a5fe2: ;
         }
     }
 E_102a5fe4:

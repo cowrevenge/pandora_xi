@@ -54,7 +54,7 @@ E_103228f4:
             eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
             goto L_103228e7;
         }
-E_103228fa:
+E_103228fa: ;
     }
 E_103228fb:
     return;

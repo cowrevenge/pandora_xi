@@ -1477,3 +1477,87 @@ gold, and the measurement says why. The two decisions still held - which side an
 how a native unit calls a computed guest address - remain the ones worth a user decision, because they
 gate the chains behind `0x10311bf0` (338 caller-units on one clause) and the `NO-LIFT` targets (604
 caller-mentions with nothing to generate from).
+
+---
+
+## Pass 18 - machine-register calls: the class was three failures under one label, and the release was smaller than the probe claimed
+
+**Board (measured):** native 6,759 -> **6,777** (+18), judged gold 4,554 -> **4,583** (+29),
+x64 errors **0 -> 0**, x86 errors **0**, pointer-width warnings **0**, DLL **LINKED (7,560 objects)**,
+typed classes 431/497. Store: gold 4,606, judged (gold+verified) 4,605.
+
+**What the pass set out to do.** Take the largest remaining class after `bridge target not native
+yet`: units refused with `callee 0x... reads/writes machine registers (n_in N, n_outs N)`. The prior
+session had a probe claiming 142 of 192 would fill. That probe was wrong in a way worth naming: it
+re-ran `fill_reg_tail` on the register-only tail, while the real call passes the non-register tail
+too, so the population it measured never reaches that code.
+
+**Step 1 was honesty, not a rule.** `conv_args` decided the refusal and the caller only printed
+`machine registers`, so the class could not be read. `build/patch_conv_reason.py` adds a one-slot
+`_conv_reason` set by every `return None` inside `conv_args` and appended by the two callers. Only
+then did the class separate: **94** units want x87 state (`pnx_st`, `pnx_top`, `pnx_fcw`) the caller
+does not model - still refused, now labelled as the held decision - about **10** want the callee's own
+bare register names, and the rest want plain arguments (`arg1`, `arg_0x8`, `saved_edx`) the call
+helper never carried.
+
+**Rules shipped, and what each is actually worth.** `build/patch_bare_reg_tail.py` teaches
+`fill_reg_tail` the callee's own bare GPR names (`uint32_t fn(uint32_t eax, uint32_t ecx, uint32_t
+*out_ecx)` is `in_eax` spelled by this same generator) and a caller-declared `self`, refusing rather
+than guessing. `build/patch_reg_tail_covered.py` stops `conv_args` throwing away a call whose register
+slots the call site already covered, filling by name (`out_` gets a slot because you cannot write to a
+value, `in_`/`machine_` keep the value the position holds, `pnx_entry` gets the normal entry).
+
+**The covered rule does not fire today, and the pass says so.** `build/price_pass18_rules.py` removes
+one rule at a time from the shipped generator and attributes a unit to a rule only if that rule alone
+is what ships it: over 2,001 shipped units, `bare_reg_tail` gets **10**, `reg_tail_covered` gets **0**,
+`conv_reason` gets **0**. `build/dbg_branch_hits2.py` counts the branch sub-cases directly: the
+fully-covered sub-case ran **0** times over 530 class rows and **0** times over 1,200 shipped units.
+So the +18 came from the bare-name rule and from unrelated callee progress, and `reg_tail_covered` is
+carried code for a state the registry describes. `build/control_reg_tail_covered.py` now prints that
+measurement instead of crediting the rule, and its attribution population comes from the hazards the
+class itself writes into `types/HAZARDS.csv` - the first version read the census, which starves the
+control exactly when the rules work (units that ship leave the census).
+
+**A crash the class was hiding.** The covered loop iterated `params`, and `callee_params` returns
+**None** for a callee shipped earlier in the same run: the header index is built once per process
+(`nativeize.py:349`), so a unit whose header was written this run is invisible to it. The whole
+regeneration died with `TypeError: NoneType is not iterable`. `build/patch_reg_tail_params_none.py`
+restores the pre-rule refusal, and `build/control_reg_tail_params_none.py` proves both directions by
+hiding a callee header: 3 of 3 refused with the reason naming the unreadable list, and **3 of 3 crash
+without the guard** - the arm that shows it is testing the guard and not something nearby.
+
+**Goal step 4 found a real compiler gap: the board and the judge use different compilers.** The board
+compiles with clang; the judge compiles the same unit with MSVC. One row came back `nocompile` and its
+own file had `D3DX_int_upsample_10305638.c(148): error C2143: missing ';' before '}'` - line 147 is
+`E_103056f7:`, the label our rewrite makes from the lift's `COW_AT(0x103056f7);`. C requires a label to
+be followed by a statement; clang lets a block close on a bare label, MSVC does not. So the unit sits on
+the board as compiled x64/x86 clean while the judge can never grade it. `build/count_dangling_labels.py`
+found **32** such units on the board; `build/patch_label_stmt.py` emits the empty statement, scoped to
+the labels this rule produces and the position that is illegal; `build/fix_dangling_labels.py`
+regenerated all 32 and the tree is now at **0**. `build/control_label_stmt.py` runs `cl /Zs` on the
+pinned units, asserts the tree-wide invariant over 7,543 units, and its negative puts the dangling
+label back on 3 of 3. `build/msvc_sweep.py` and `build/msvc_sweep_nocompile.py` are now the instruments
+for that gap: MSVC accepts **90 of 90** rows the judge had filed `nocompile`, which is what told me the
+rest were not our units' fault.
+
+**The stranding, and why 852 rows had no verdict at all.** The prover grades a chunk of rows in one
+exe; when one row fails it books `compile_blocked` / `not named by the compiler; a sibling in this chunk
+failed` on every neighbour, and those rows are then counted judged forever. Two rows I picked at random
+came back **gold** the moment they were graded away from their poisoned chunk. So instead of accepting
+those verdicts I requeued **852** rows (`notes/requeue_chunk.txt`, durable) and drained them - gold
+**4,574 -> 4,606** in the store, board judged gold **4,554 -> 4,583**. `judged_delta` on the board is
+therefore **negative** (-868): rows moved from a fake verdict back to todo on purpose, which is the
+honest direction, and the queue is committed so the next pass continues it.
+
+**Lessons written down.** (1) A prover that books a chunk-level failure as a row-level verdict needs a
+requeue path, not a re-grade - and a verdict in a batch is not a verdict per row. (2) `cl /Zs` is a
+cheap second opinion on the population the judge will actually compile; the clang-only number was
+already being audited by the user, and this is the same class of error. (3) After a killed run, verify
+the store parses - a truncated `verdicts.json` was restored from `notes/judged.json`, which is exactly
+why that snapshot is committed with every push. (4) A control must draw its population from what the
+rule leaves behind (hazards, registry) and not from a census the rule itself overwrites. (5) When two
+compilers disagree, say which one the number is from.
+
+**Controls:** 21 green (`build/run_controls.py`, including the two new ones here) plus
+`build/control_pass.py`. `10015340` stayed untrusted after single-row sabotage and remains listed in
+`notes/JUDGE_SUSPECTS.csv`.

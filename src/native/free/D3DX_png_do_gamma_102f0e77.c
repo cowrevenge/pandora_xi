@@ -243,7 +243,7 @@ E_102f1186:
                         goto L_102f1186;
                     }
                     edx = (t36 & 0xffffff00u) | t37;
-E_102f1192:
+E_102f1192: ;
                 }
             }
         }
@@ -269,7 +269,7 @@ E_102f1146:
                     goto L_102f1146;
                 }
                 edx = (t32 & 0xffffff00u) | (t34 & 0xf0u) | t35 >> 4u;
-E_102f1176:
+E_102f1176: ;
             }
         }
     }
@@ -322,7 +322,7 @@ E_102f100d:
                         goto L_102f100d;
                     }
                     edx = t24;
-E_102f105d:
+E_102f105d: ;
                 }
             }
             else
@@ -347,7 +347,7 @@ E_102f0fd8:
                         goto L_102f0fd8;
                     }
                     edx = (t16 & 0xffffff00u) | t17;
-E_102f0ff6:
+E_102f0ff6: ;
                 }
             }
         }
@@ -389,7 +389,7 @@ E_102f0fa4:
                             goto L_102f0fa4;
                         }
                         edx = edx - 1u;
-E_102f0fc1:
+E_102f0fc1: ;
                     }
                 }
                 else
@@ -412,7 +412,7 @@ E_102f0f83:
                             goto L_102f0f83;
                         }
                         edx = (t12 & 0xffffff00u) | t13;
-E_102f0f90:
+E_102f0f90: ;
                     }
                 }
             }
@@ -465,7 +465,7 @@ E_102f0f1b:
                                 goto L_102f0f1b;
                             }
                             edx = t10;
-E_102f0f6c:
+E_102f0f6c: ;
                         }
                     }
                     else
@@ -490,7 +490,7 @@ E_102f0ee5:
                                 goto L_102f0ee5;
                             }
                             edx = (t2 & 0xffffff00u) | t3;
-E_102f0f04:
+E_102f0f04: ;
                         }
                     }
                 }

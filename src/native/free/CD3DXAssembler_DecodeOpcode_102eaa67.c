@@ -360,7 +360,7 @@ E_102eb167:
         xi_st32(self + (456), (uint32_t)(edx));
         xi_st32(self + (460), (uint32_t)(loc_8));
 L_102eb179: ;
-E_102eb179:
+E_102eb179: ;
     }
     else
     {

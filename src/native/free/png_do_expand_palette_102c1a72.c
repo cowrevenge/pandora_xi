@@ -210,7 +210,7 @@ E_102c1b3d:
                             loc_8 = loc_8 - 1u;
                             goto L_102c1b22;
                         }
-E_102c1b48:
+E_102c1b48: ;
                     }
                 }
                 else
@@ -269,7 +269,7 @@ E_102c1aec:
                                 loc_8 = loc_8 - 1u;
                                 goto L_102c1ad0;
                             }
-E_102c1af7:
+E_102c1af7: ;
                         }
                     }
                 }

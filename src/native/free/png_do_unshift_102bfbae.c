@@ -214,7 +214,7 @@ E_102bfcfd:
                         esi = esi - 1u;
                         goto L_102bfcfd;
                     }
-E_102bfd0b:
+E_102bfd0b: ;
                 }
                 else
                 {
@@ -244,7 +244,7 @@ E_102bfccc:
                             goto L_102bfccc;
                         }
                         eax = t12;
-E_102bfcdf:
+E_102bfcdf: ;
                     }
                     else
                     {
@@ -281,7 +281,7 @@ E_102bfc85:
                                 goto L_102bfc85;
                             }
                             eax = arg_0x8;
-E_102bfcba:
+E_102bfcba: ;
                         }
                     }
                 }

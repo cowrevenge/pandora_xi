@@ -112,7 +112,7 @@ E_1029c5f5:
             edi = edi + 0xcu;
             goto L_1029c502;
         }
-E_1029c619:
+E_1029c619: ;
     }
 E_1029c61d:
     return;

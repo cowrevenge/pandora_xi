@@ -349,7 +349,7 @@ E_102ce041:
         }
         eax = loc_8 + 0x400u;
         edx = loc_c + 1u;
-E_102ce087:
+E_102ce087: ;
     }
 E_102ce08b:
     *out_edx = edx;

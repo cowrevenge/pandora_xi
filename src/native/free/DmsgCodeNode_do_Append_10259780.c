@@ -86,7 +86,7 @@ E_102597c9:
                 goto L_1025979c;
             }
             eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-E_102597d0:
+E_102597d0: ;
         }
 E_102597d1:
         xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(0u));

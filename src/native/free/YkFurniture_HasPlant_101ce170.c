@@ -122,7 +122,7 @@ E_101ce1cd:
                 goto L_101ce1ab;
             }
             eax = xi_ld32(self + (108));
-E_101ce1d8:
+E_101ce1d8: ;
         }
     }
 E_101ce1d9:
