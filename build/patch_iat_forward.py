@@ -120,7 +120,39 @@ AFTER = r"""    # --- calls through a word whose ADDRESS is a compile-time const
                 pos = j
                 continue
             proto = ', '.join(['uint32_t'] * cnt) if cnt else 'void'
-            repl = '((uint32_t (*)(%s))(uintptr_t)%s)(%s)' % (proto, tgt, ', '.join(args))
+            # THIS rule states the callees parameter types (every one uint32_t, which is what the
+            # 32-bit caller had), so this rule owns the crossing: an argument the body proved is a
+            # pointer has to arrive as the VALUE the guest kept in a register. Through uintptr_t, not
+            # a bare (uint32_t), which is the pointer-width truncation this build forbids - the same
+            # form conv_args uses for a named call. Without it x64 says 'incompatible pointer to
+            # integer conversion passing const unsigned char * to parameter of type uint32_t'.
+            #
+            # `_is_ptr_expr` alone was not enough and x64 caught it: it knows the names this generator
+            # TYPED, but the frame pass declares its own pointer locals here (`const unsigned char
+            # *out_addr = pnx_sp0 + (-4);`), and this unit forwards exactly one of those. So scan the
+            # body for star-declared names too - the same gap conv_args documents at its own site.
+            _star_names = {m.group(1) for m in re.finditer(
+                r'(?m)^\s*(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
+                r'[A-Za-z_]\w*\s*(?:(?:const|volatile)\s+)*\*\s*([A-Za-z_]\w*)\s*=', txt)}
+
+            def _forward_is_ptr(a):
+                if _is_ptr_expr(a):
+                    return True
+                m = re.match(r'\s*([A-Za-z_]\w*)', a)
+                return bool(m and m.group(1) in _star_names)
+
+            _xargs, _ncross = [], 0
+            for _a in args:
+                if _forward_is_ptr(_a) and '(uintptr_t)' not in _a:
+                    _xargs.append('(uint32_t)(uintptr_t)(%s)' % _a)
+                    _ncross += 1
+                else:
+                    _xargs.append(_a)
+            if _ncross:
+                hazards.append('%d forwarded argument(s) crossed from a typed pointer to the integer '
+                               'the forwarded call declares (the rule states that prototype, so it '
+                               'takes responsibility for the crossing)' % _ncross)
+            repl = '((uint32_t (*)(%s))(uintptr_t)%s)(%s)' % (proto, tgt, ', '.join(_xargs))
             txt = txt[:s] + repl + txt[j:]
             hazards.append('0x%x: calls through the word %s as a function of %d argument(s) (%s). The '
                            'address of the word is a compile-time constant, the site states the '

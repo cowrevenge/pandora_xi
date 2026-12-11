@@ -2027,3 +2027,66 @@ Nothing stale on disk: `prune_stale_native3` reports 0 and `unship_failing_units
 **Next, in order.** (1) The prototype hoist, which is the only thing between the 46-row self-call
 population and a release. (2) `g->esp used beyond a push or a slot` - **147 rows**, the biggest single-clause
 class that is not waiting on the lift station. (3) `cow_bridge_indirect` (97).
+
+
+## Pass 25 - the prototype hoist, and the esp walk that 147 rows were waiting on
+
+Two classes, both measured before being believed.
+
+**The hoist (kept).** The parameter list a unit is DEFINED with was built below the call rounds, so a
+unit that calls itself could never complete its own recursive call: the register/frame tail filler reads
+the callees header file, and for a self call that file *is* the thing this run writes. Pass 24 had
+closed that class by asserting the hoist was the only thing in the way. It is now landed - the block is a
+pure `build_signature()` (the single hazard it recorded is returned, not appended) called once before the
+rounds to snapshot the prototype and once where the definition is emitted - and its control says what
+"pure" means in measurements: 60/60 shipped gold units regenerate byte-identical with and without it,
+14,053 definition sites show zero stale snapshots, a mutation arm fires on a forced stale snapshot, and
+`build/check_hoist_safe_25.py` asserts that nothing the block reads is written in the window.
+
+**The self-call class, closed at one row.** With the hoist in, the rule (which pass 23 wrote and pass 24
+reverted) was re-applied and priced. Of 68 self-calling rows, **none refuses because of the self call any
+more** - the hoist fixed the thing the clause blamed. But `build/price_self_conditional_25.py`, which
+gives the registry a stand-in entry for every callee those rows wait on so the rule can be seen at all,
+finds it attributable for **exactly one** row. The population is gated on the lift station: 17 rows wait
+on `0x101086b0`, which the vendor never lifted. Third attempt spent; the rule is reverted, kept with its
+control as the specification, and the hoist stays because it is independently verified and is the
+prerequisite whoever goes back there needs. Pass 24's premise - that the hoist was the only thing between
+that class and a release - was wrong, and the correction is the value of measuring it.
+
+**The esp walk (kept).** `g->esp used beyond a push or a slot (needs a real walk)` held 147 rows, and
+`build/esp_only_25.py` shows every one of them is gated on that clause *alone*. The gold control came
+first, because two rules this pass already rejected had been justified only by the failing rows:
+`build/esp_shapes_25.py` measured the signature - a plain `g->esp` write - in **0 of 300 installed gold
+lifts**, so it genuinely separates the two populations. The walk (`build/patch_esp_walk.py`, installed
+only as a fallback so the accepted path never changes) binds names to a constant offset from the entry
+esp, invalidates a name the instant it is re-assigned to something it cannot place, reads `g->esp` through
+that table instead of substituting zero, treats AND/NOT as exact uint32 arithmetic on a *known* offset and
+as unknown on an unknown one, and refuses an esp write or binding under a branch - because this walk has
+one path and pretending otherwise ships a frame address that is only right on the common one. Its control
+has a can-fail arm with bodies built to differ (a frame local placed; a runtime alloca, a stale binding
+and a one-path esp write refused).
+
+**x64 then found two defects of its own** in the six rows the walk released, which is pass rule 4 doing
+its job. `RT_DIVIDE(0x102F58EDu)` was named from a native body: fixed not by a new idea but by expanding
+it to the `rt_fatal` that `vendor/runtime/guest.h:192` says it is, so the existing controlled trap rule
+turns it into `XI_TRAP`. And the pass-22 forwarded call passed a typed pointer into a parameter *that rule
+itself declares* `uint32_t` - so the crossing belongs where the prototype is stated, and it goes through
+`uintptr_t` because a bare `(uint32_t)` is the pointer-width truncation this build forbids. Both are
+proven attributable by an arm that compiles the sabotaged text and gets the identical error back.
+
+**Judged:** 2 gold (102f58dd 12/12 clean 100; 10255d50 17/17 clean 100) and 4 fail (101b9480, 101b4f20,
+10321864, 1000ec90 - all `why=fault`), which per the standing decision stay shipped as form with the
+vendor lift as the reference. 74 rows still carry the walk's own refusal sentence: that is the alloca
+family, where the frame size is a runtime value (`sp2 = sp0 - 0x228u - ((eax * 2u + 5u & 0xffffff00u) |
+...)`); placing those needs esp as a host pointer into the frame buffer, which is the same machinery the
+226 `cow_tailcall` rows want. Listed, not forced.
+
+**Instruments fixed, both silently blind.** My esp patch had edited *inside* the region
+`patch_iat_forward.py` records, so that control could no longer remove its own rule and reported a
+working rule as dead - `build/re_record_iat_25.py` re-anchors it on the shipped span, and the two patch
+scripts now overlap by design (an edit in either means re-recording both). And `run_controls` was timing
+out a control that passes on its own, so a control may now declare `CTRL_SECONDS` and the runner honours
+it. `controls run: 30, failing: 0`.
+
+**Board:** native 6,862 -> 6,868, judged gold 4,624 -> 4,627, x64 errors 0 -> 0, pointer-width warnings
+0, x86 errors 0, DLL LINKED on 7,747 objects / 7,670 units, store 6518 rows with 4651 gold.
