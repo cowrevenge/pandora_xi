@@ -1987,3 +1987,43 @@ filler can read it - the population (46 rows) is measured and waiting. (2) The m
 needs the decision about what register state a native unit may hand a callee it cannot prove (the same door
 `0x1031b860` and, above it, 974 rows sit behind). (3) 226 `cow_tailcall` rows, with the pass-20 stack lesson
 applied this time.
+
+
+## Pass 24 - self-recursion, second attempt: the guard was checking a structure against its own past
+
+**Why this pass ran at all.** Pass 23 reverted the self-call rule on the belief that the tail filler could
+not work, because it reads the callee's **header file** and for a self call that file is the thing being
+generated. That sample was wrong: the units I measured were already on disk, so their headers existed and
+the tail filled. The claim needed re-testing against rows that are *not* on disk.
+
+**What the re-test showed.** Running the rule over self-calling rows absent from `src/native`
+(`build/test_self_unshipped_24.py`) released 6 units - and then x64 named the truth: five failed with
+**too few arguments (expected 24, have 7)**.
+
+**The actual defect, which is worth keeping as a rule.** Pass 23's completeness guard compared the
+converted argument count with `param_names` *as it stood during the call rounds* - but the definition
+`transpile` finally writes appends more parameters after that point (`self`, the x87 state, the frame).
+So the guard validated the generated call against an **in-progress version of the same structure** and
+passed when it should not have. Standing lesson for this file: never validate a generated structure
+against a partial version of itself; validate against what was finally emitted, in the place where it
+exists.
+
+**Fixed, and the class closed honestly.** The check now runs where the truth is: after the recursion token
+is resolved to `fname`, it parses the definition out of the generated `native` text and requires every call
+to that name to fill it. All five bad units then **refused**, and the rule released **0**. Two attempts
+spent, so under the rules the class is listed rather than pushed: the patch and its control remain as the
+specification, and the work is a **hoist** - assemble the final prototype *before* the call rounds - not a
+new idea. `control_self_call.py` is skipped by `run_controls.py` with that reason printed, not deleted.
+
+**Also settled while measuring.** 17 of the remaining self-calling rows wait on one callee, `0x101086b0`,
+which has **no vendor lift**. They are gated on the lift station, not on this rewriter - listed, not
+guessed, and not a clue to chase with state.
+
+**Board at close.** native 6,860 → **6,862** (the 3 shipped units are ordering releases: a callee became
+native, so its dependents ship), judged gold 4,623 → **4,624**, rows judged 6,500 → 6,537, x64 errors
+0 → **0**, x86 0, pointer-width 0, DLL **LINKED** 7,739 objects on 7,664 units, 27/27 controls green.
+Nothing stale on disk: `prune_stale_native3` reports 0 and `unship_failing_units` reports 0 to remove.
+
+**Next, in order.** (1) The prototype hoist, which is the only thing between the 46-row self-call
+population and a release. (2) `g->esp used beyond a push or a slot` - **147 rows**, the biggest single-clause
+class that is not waiting on the lift station. (3) `cow_bridge_indirect` (97).

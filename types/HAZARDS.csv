@@ -33929,63 +33929,6 @@ entry,class,hazard,why_it_matters
 103273e0,,"0x1032917c: calls through the word target as a function of 0 argument(s) (stdcall). The address of the word is a compile-time constant, the site states the convention and the count, and in the 32-bit judge build its value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
 103273e0,,image global 0x1032917cu,pointer width: 32-bit guest code moved addresses in ints
 103273e0,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10009620,KO_MapLocation,int-to-pointer store at self->field_0x90,pointer width: 32-bit guest code moved addresses in ints
-100195c0,CXiTimerLow,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
-1001e070,YmScheduler,image global 0x1035120cu,pointer width: 32-bit guest code moved addresses in ints
-1001e070,YmScheduler,image global 0x10351210u,pointer width: 32-bit guest code moved addresses in ints
-1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
-1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
-1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
-10057bd0,YmSchedulerTask,pointer field self->field_0x0 used as a value (1 site(s)),pointer width: 32-bit guest code moved addresses in ints
-10057bd0,YmSchedulerTask,"treats ptr as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-100a4b90,XiSkeletonActor2,"treats self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-10114910,FDtXi,pointer field self->field_0x284 used as a value (1 site(s)),pointer width: 32-bit guest code moved addresses in ints
-10114910,FDtXi,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10114910,FDtXi,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10114910,FDtXi,"treats self + (ebx & 7u) * 0x1cu + 0x284u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-10114910,FDtXi,"treats self + (uint16_t)esi * 0x1cu + 0x284u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-10119bc0,CTkDrawCtrlButton,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10119bc0,CTkDrawCtrlButton,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
-1012f880,CTkDelivery,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +12",pointer width: 32-bit guest code moved addresses in ints
-1012f880,CTkDelivery,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +13",pointer width: 32-bit guest code moved addresses in ints
-1012f880,CTkDelivery,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +4",pointer width: 32-bit guest code moved addresses in ints
-1013cb80,CTkItemInfo,"treats self + idx * 4u + 0x383u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-1014cff0,CTkPost,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10157780,CTkInputCtrl,"treats arg1 + eax * 4u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-10157780,CTkInputCtrl,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-1015db80,CTkMenuMng,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +113",pointer width: 32-bit guest code moved addresses in ints
-1015db80,CTkMenuMng,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +152",pointer width: 32-bit guest code moved addresses in ints
-1018bae0,XiZone,COW_IMG used as a value became the guest address 0x10377c58u,pointer width: 32-bit guest code moved addresses in ints
-1018bae0,XiZone,image global 0x10377c58u,pointer width: 32-bit guest code moved addresses in ints
-1018bae0,XiZone,"treats COW_IMG(0x10377c58u) + arg1 * 4u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101a6560,menu_mcrselop,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +9053",pointer width: 32-bit guest code moved addresses in ints
-101a6560,menu_mcrselop,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +9054",pointer width: 32-bit guest code moved addresses in ints
-101d5ec0,YkMyroom,"treats arg2 * 4u + (self->smt_res) + xi_ld32(XI_PTR(unsigned char * as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101d5ec0,YkMyroom,"treats edx * 4u + (self->smt_res) + 0x34u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101deac0,YkWndBazarSellCtrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-101deac0,YkWndBazarSellCtrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-101deac0,YkWndBazarSellCtrl,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-101e0d90,menu_tskill2,"treats eax + self + 0x15u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101e0d90,menu_tskill2,"treats eax + self + 0x36u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101e0d90,menu_tskill2,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-101e0d90,menu_tskill2,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, st16 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-101e0d90,menu_tskill2,"treats self + (uint8_t)arg1 * 2u + 0x22u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101e0d90,menu_tskill2,"treats self + (uint8_t)arg1 + 0x15u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101e0d90,menu_tskill2,"treats self + (uint8_t)arg1 + 0x36u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-101e0df0,menu_tskill2,"treats self + 0x15u + i as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-1020c0f0,YkWndSearchMain,COW_IMG used as a value became the guest address 0x10385a07u,pointer width: 32-bit guest code moved addresses in ints
-1020c0f0,YkWndSearchMain,"treats COW_IMG(0x10385a07u) + ((uint32_t)((int32_t)arg1 >> 4u) & 0x as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-1020c0f0,YkWndSearchMain,"treats self + (arg1 & 0xfu) * 4u + xi_ld8(XI_PTR(unsigned char *, C as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,image global 0x10385b80u,pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,image global 0x10385b82u,pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,image global 0x10456a28u,pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,"treats (XI_GLOBAL(uint32_t, 0x10456a28u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,"treats (XI_GLOBAL(uint32_t, 0x10456a28u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +24",pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-1020f6c0,menu_itemctrl,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10233f70,KaListBox,"treats self + index * 4u + 0x68u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
 10312f57,,"0x1031d077: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 10312f57,,"0x1031d077: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 10312f57,,"0x1031d077: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
@@ -34203,6 +34146,35 @@ entry,class,hazard,why_it_matters
 101c33f0,,"0x1019fab0: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 101c33f0,,"0x1019fab0: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 101c33f0,,"real call to the bridge target 0x1019fab0 (TextInputFiles_SignalMember8), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"0x10072fb0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"inlined 2 generated address name(s) as literals (['10035305', '10035327']); a native unit may not depend on lifted_addresses.h",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,passes param_1 to 0x10035330 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"real call to the bridge target 0x10035330 (Skel_MarkChain), 3 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"real call to the bridge target 0x10072fb0 (YmResourceFile_fn_10072fb0), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"treats iVar3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +50",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+100352f0,,"treats uVar2 + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) +  as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10074a80,,"0x10074a50: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10074a80,,0x10074a50: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10074a80,,0x10074a50: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10074a80,,"cow_call_regs to 0x10074a50: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+10074a80,,passes edx to 0x10074a50 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+10074a80,,real cow_call_regs to 0x10074a50 (YmParentTask_Resume) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10074a80,,"treats t2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +34",pointer width: 32-bit guest code moved addresses in ints
+10074a80,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10074a80,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+101c4d40,,"0x101c33f0: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101c4d40,,"0x101c33f0: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101c4d40,,"0x101c33f0: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101c4d40,,"real call to the bridge target 0x101c33f0 (XiFileImpl_fileThreadResume), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+10035330,,COW_IMG used as a value became the guest address 0x10462438u,pointer width: 32-bit guest code moved addresses in ints
+10035330,,real cow_thiscall to 0x10035330 (Skel_MarkChain) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10035330,,"treats COW_IMG(0x10462438u) + esi as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10035330,,"treats arg1 + arg3 * 0x1eu + 0x34u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10035330,,"treats t1 + t2 as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10035330,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10035330,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 10064230,,"0x10064230: this unit calls ITSELF through cow_cow_thiscall, converted to a real recursive call. The callee is not in the registry because it IS this unit, and the signature used is the one being generated now (parameters, self and return all read off it); recursion depth is the programs business, the guest had the same loop, and the judge is what proves the row",pointer width: 32-bit guest code moved addresses in ints
 10064230,,"0x1006bb40: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 10064230,,passes the address self to 0x10064230 as an integer (the callee declares nothing we can read for that position),pointer width: 32-bit guest code moved addresses in ints
@@ -34277,6 +34249,15 @@ entry,class,hazard,why_it_matters
 10074a30,,"treats addr as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10074a30,,"treats addr as an address (the guest kept a pointer in an int); the boundary macro at that point, st16 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10074a30,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+10074a50,,"0x10074a50: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10074a50,,0x10074a50: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10074a50,,0x10074a50: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10074a50,,"cow_call_regs to 0x10074a50: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+10074a50,,passes esi to 0x10074a50 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+10074a50,,real cow_call_regs to 0x10074a50 (YmParentTask_Resume) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10074a50,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+10074a50,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10074a50,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 1017c820,KO,"0x1017c820: this unit calls ITSELF through cow_cow_fastcall, converted to a real recursive call. The callee is not in the registry because it IS this unit, and the signature used is the one being generated now (parameters, self and return all read off it); recursion depth is the programs business, the guest had the same loop, and the judge is what proves the row",pointer width: 32-bit guest code moved addresses in ints
 1017c820,KO,passes the address self to 0x1017c820 as an integer (the callee declares nothing we can read for that position),pointer width: 32-bit guest code moved addresses in ints
 1017c820,KO,real cow_fastcall to 0x1017c820 ( pnd_self_call) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
@@ -34290,22 +34271,6 @@ entry,class,hazard,why_it_matters
 1017c820,KO,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 1017c820,KO,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 1017c820,KO,"writes its own argument word sp0+0xc; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
-10035330,,COW_IMG used as a value became the guest address 0x10462438u,pointer width: 32-bit guest code moved addresses in ints
-10035330,,real cow_thiscall to 0x10035330 (Skel_MarkChain) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
-10035330,,"treats COW_IMG(0x10462438u) + esi as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-10035330,,"treats arg1 + arg3 * 0x1eu + 0x34u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-10035330,,"treats t1 + t2 as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-10035330,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
-10035330,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
-10074a50,,"0x10074a50: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10074a50,,0x10074a50: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
-10074a50,,0x10074a50: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
-10074a50,,"cow_call_regs to 0x10074a50: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
-10074a50,,passes esi to 0x10074a50 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-10074a50,,real cow_call_regs to 0x10074a50 (YmParentTask_Resume) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
-10074a50,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
-10074a50,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
-10074a50,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 101ce0f0,,"0x101ce0f0: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 101ce0f0,,0x101ce0f0: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
 101ce0f0,,passes ecx to 0x101ce0f0 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
@@ -34376,6 +34341,63 @@ entry,class,hazard,why_it_matters
 10292110,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +112",pointer width: 32-bit guest code moved addresses in ints
 10292110,,2 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 10292110,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+10009620,KO_MapLocation,int-to-pointer store at self->field_0x90,pointer width: 32-bit guest code moved addresses in ints
+100195c0,CXiTimerLow,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+1001e070,YmScheduler,image global 0x1035120cu,pointer width: 32-bit guest code moved addresses in ints
+1001e070,YmScheduler,image global 0x10351210u,pointer width: 32-bit guest code moved addresses in ints
+1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1001e070,YmScheduler,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10057bd0,YmSchedulerTask,pointer field self->field_0x0 used as a value (1 site(s)),pointer width: 32-bit guest code moved addresses in ints
+10057bd0,YmSchedulerTask,"treats ptr as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100a4b90,XiSkeletonActor2,"treats self + (uint32_t)(int8_t)arg1 * 2u + 0xa12u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10114910,FDtXi,pointer field self->field_0x284 used as a value (1 site(s)),pointer width: 32-bit guest code moved addresses in ints
+10114910,FDtXi,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10114910,FDtXi,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10114910,FDtXi,"treats self + (ebx & 7u) * 0x1cu + 0x284u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10114910,FDtXi,"treats self + (uint16_t)esi * 0x1cu + 0x284u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10119bc0,CTkDrawCtrlButton,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10119bc0,CTkDrawCtrlButton,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1012f880,CTkDelivery,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1012f880,CTkDelivery,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +13",pointer width: 32-bit guest code moved addresses in ints
+1012f880,CTkDelivery,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1013cb80,CTkItemInfo,"treats self + idx * 4u + 0x383u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1014cff0,CTkPost,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10157780,CTkInputCtrl,"treats arg1 + eax * 4u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10157780,CTkInputCtrl,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1015db80,CTkMenuMng,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +113",pointer width: 32-bit guest code moved addresses in ints
+1015db80,CTkMenuMng,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +152",pointer width: 32-bit guest code moved addresses in ints
+1018bae0,XiZone,COW_IMG used as a value became the guest address 0x10377c58u,pointer width: 32-bit guest code moved addresses in ints
+1018bae0,XiZone,image global 0x10377c58u,pointer width: 32-bit guest code moved addresses in ints
+1018bae0,XiZone,"treats COW_IMG(0x10377c58u) + arg1 * 4u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101a6560,menu_mcrselop,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +9053",pointer width: 32-bit guest code moved addresses in ints
+101a6560,menu_mcrselop,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +9054",pointer width: 32-bit guest code moved addresses in ints
+101d5ec0,YkMyroom,"treats arg2 * 4u + (self->smt_res) + xi_ld32(XI_PTR(unsigned char * as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101d5ec0,YkMyroom,"treats edx * 4u + (self->smt_res) + 0x34u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101deac0,YkWndBazarSellCtrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101deac0,YkWndBazarSellCtrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101deac0,YkWndBazarSellCtrl,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101e0d90,menu_tskill2,"treats eax + self + 0x15u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101e0d90,menu_tskill2,"treats eax + self + 0x36u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101e0d90,menu_tskill2,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101e0d90,menu_tskill2,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, st16 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101e0d90,menu_tskill2,"treats self + (uint8_t)arg1 * 2u + 0x22u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101e0d90,menu_tskill2,"treats self + (uint8_t)arg1 + 0x15u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101e0d90,menu_tskill2,"treats self + (uint8_t)arg1 + 0x36u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101e0df0,menu_tskill2,"treats self + 0x15u + i as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1020c0f0,YkWndSearchMain,COW_IMG used as a value became the guest address 0x10385a07u,pointer width: 32-bit guest code moved addresses in ints
+1020c0f0,YkWndSearchMain,"treats COW_IMG(0x10385a07u) + ((uint32_t)((int32_t)arg1 >> 4u) & 0x as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1020c0f0,YkWndSearchMain,"treats self + (arg1 & 0xfu) * 4u + xi_ld8(XI_PTR(unsigned char *, C as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,image global 0x10385b80u,pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,image global 0x10385b82u,pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,image global 0x10456a28u,pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,"treats (XI_GLOBAL(uint32_t, 0x10456a28u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,"treats (XI_GLOBAL(uint32_t, 0x10456a28u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1020f6c0,menu_itemctrl,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10233f70,KaListBox,"treats self + index * 4u + 0x68u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
 10108700,,"0x101088c0: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 10108700,,0x101088c0: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
 10108700,,0x101088c0: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints

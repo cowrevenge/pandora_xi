@@ -133,6 +133,29 @@ A3 = """    # The self call was emitted with a token instead of a name, so the n
         if SELF_TOKEN in native:
             return None, None, None, ('a self call left the recursion token unresolved, so the name '
                                       'would not match the definition')
+        # Now the definition exists, so the arity claim can be checked against the truth instead of
+        # against param_names as it stood during the rounds - which is the list BEFORE this function
+        # appended self, the x87 state and the frame parameters, and comparing to it let five units
+        # ship with a recursive call that passed 7 of 24 values (x64: too few arguments).
+        _dm = re.search(r'(?m)^(?:uint32_t|void)\s+%s\s*\(([^)]*)\)\s*\{' % re.escape(fname),
+                        native)
+        if not _dm:
+            return None, None, None, ('a self call was converted but the definition of %s cannot be '
+                                      'found in the generated unit to check it against' % fname)
+        _dseg = _dm.group(1).strip()
+        _ndef = 0 if not _dseg else len([x for x in split_args(_dseg) if x.strip()])
+        for _c in re.finditer(r'(?<![\w.])%s\s*\(' % re.escape(fname), native):
+            _i = _c.end() - 1
+            _j = _balanced_args(native, _i)
+            if _j < 0:
+                continue
+            _seg = native[_i + 1:_j - 1].strip()
+            _n = 0 if not _seg else len([x for x in split_args(_seg) if x.strip()])
+            if _n != _ndef:
+                return None, None, None, ('the recursive call to %s passes %d value(s) but this unit '
+                                          'declares %d parameter(s), so the recursion is left refused '
+                                          'until every slot can be filled'
+                                          % (fname, _n, _ndef))
     return native, header, shim, '', sig"""
 
 # the converter must be allowed to use the list we passed through instead of opening a header that
