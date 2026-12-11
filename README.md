@@ -245,6 +245,7 @@ ARM, Android, Apple, handheld builds. PlayOnline login.
 | folder | what |
 | :-- | :-- |
 | `vendor/cow_ffxi_disassembly` | the disassembly, as a git submodule, read only |
+| `vendor/vana-client` | a Rust/Vulkan FFXI client for LandSandBoat (MIT), pinned `e5197fb` - its notes cite retail FFXiMain addresses **by build**, and the October `30261006_0` set is our DLL's build; see `docs/VENDORS.md` and `notes/vana_xref.csv` |
 | `vendor/...` | other vendors, see VENDORS.md |
 | `types/` | struct definitions for every class (step 1) |
 | `src/` | native typed C (step 2) |

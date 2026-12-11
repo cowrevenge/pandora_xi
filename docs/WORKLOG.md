@@ -1561,3 +1561,62 @@ compilers disagree, say which one the number is from.
 **Controls:** 21 green (`build/run_controls.py`, including the two new ones here) plus
 `build/control_pass.py`. `10015340` stayed untrusted after single-row sabotage and remains listed in
 `notes/JUDGE_SUSPECTS.csv`.
+
+---
+
+## Vendor: vana-client added, and its build premise checked against ours before anything was trusted
+
+**What was added.** `vendor/vana-client`, a Rust FFXI client for LandSandBoat (Vulkan, Linux + Windows
+64-bit, MIT), as a submodule pinned at `e5197fb` (2026-12-10), joining the five existing vendors. Read
+only, reference only, nothing copied into `src/`. `docs/VENDORS.md` is written (the README pointed at it
+and it had never existed), and it now lists all six vendors with their pins and what each is for.
+
+**Why it is worth having, and the one claim that had to be proved first.** Their source comments cite
+retail FFXiMain addresses, and they name the build each address was measured against. Their baseline is
+`30261006_0`. If our DLL is that build, their addresses point straight at our functions and their notes
+become free cross-checks for names, DAT parsing, the renderer and the packet path. That was their claim,
+not our evidence, so it was checked against our own metadata: `vendor/cow_ffxi_disassembly/meta/builds.json`
+maps each install to the version string the lobby sees, and **2026-10-05 -> `30261006_0`** - which is our
+DLL. (The same table gives the others: 2026-08-22 `30260805_0`, 2026-09-03 `30260903_0`,
+2025-12-26 `30251226_0`, 2025-11-12 `30251101_2`.) The premise holds, and it holds from a file we own
+rather than from their README.
+
+**Ten table checks (`notes/vana_xref.csv`).** Ten October-tagged addresses, each answered with files on
+disk: does a lifted unit exist at exactly that address, what do we call it, what does the vendor name
+table call it, and does our body contain the constant their claim implies. **All ten resolved to a unit
+at exactly that address** - the first real confirmation that the address spaces line up. Verdicts: **4
+agree, 0 disagree, 6 unconfirmed**. `agree` was only used when our own unit carries the specific thing
+they name:
+
+- `0x1001ee60` - their camera note names `_DAT_10329a18`; our unit reads
+  `rdf32(COW_IMG(0x10329a18u))` in a distance compare. Same global, found independently.
+- `0x1009e700` - they say party mode 0 and alliance mode 5; our unit calls the same callee with `0u` and
+  with `5u`.
+- `0x10099430` - we already named this `recv_0x119_abil_recast`; they describe s2c 0x119 and the ability
+  recast table. Two sides, same packet, same table.
+- `0x100febe0` - a predicate over an item record (kind byte at `+0`, one flag bit at `+2`), which is the
+  shape of their "passes it = ready to use".
+
+The six `unconfirmed` rows are the honest part: the unit exists but says nothing about the claim (no
+`+0x102`, no `+0xa44`, no random-name shape), so their word is recorded and **not** taken into a name or
+a struct. The tools are committed with the CSV (`build/vana_check.py`, `build/vana_probe.py`,
+`build/vana_verdicts.py`, `build/vana_harvest.py`, `build/vana_build_split.py`) because a verdict whose
+probe cannot be re-run is an anecdote.
+
+**Their caveat is real, and it was tested rather than obeyed.** They warn that newer notes are for the
+November update `30261102_0` and only the bracketed October addresses may be used. `build/vana_build_split.py`
+measured it against our tree: of the addresses named on November-tagged lines, **22 have a lift and 22
+have none**, and the paired cases are unambiguous - `FUN_1023b550` is 143,405 B in our tree while the
+November name for the same function, `FUN_1023cb60`, has **no lift at all**; likewise `0x10124b70`
+(1,906 B) versus `FUN_1015fe20` (no lift). So half the November population is a different binary, and
+the rule is: use the October-tagged set (250 claim lines), flag the November set (123 lines), and
+**ignore the 14,809 untagged ones** - no build tag means no way to know which binary it was.
+
+**One name flagged, not fixed.** Our own shipped name `CTkEquip_IsEquipment_wrapper_shared_step` for
+`0x100febe0` reads a kind byte and a single flag bit - there is no equipment list or slot in it - while
+their use says charged-item-ready. Per the standing rule the name stands and is logged as
+`NAME_FLAGS.md` row 13 with the file:line that shows both sides.
+
+**Choice written down:** vana-client enters as a *cross-check*, not a source. Nothing is copied; names
+move only where our proven code already agrees; disagreements are listed; untagged addresses are not
+trusted. That keeps the vendor read only and keeps every board number ours.
