@@ -425,8 +425,32 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             vals.append('0u')
             notes.append('calls the block-entry callee at its normal entry (pnx_entry = 0)')
             continue
-        if pn.startswith('in_') or pn.startswith('machine_'):
-            reg = pn.split('_', 1)[1]
+        if pn == 'self':
+            # the callee takes an object. Pass the caller's own object if it has one; an object we
+            # cannot name is not something to invent.
+            _own = None
+            _plain_self = re.sub(r'/\*.*?\*/', ' ', body_text, flags=re.S)
+            _plain_self = re.sub(r'//[^\n]*', ' ', _plain_self)
+            for _c in ('self', 'this'):
+                if _c in body_declared_names(_plain_self):
+                    _own = _c
+                    break
+            if _own is None:
+                return None, 'the callee takes an object (self) and the caller names none'
+            vals.append(_own)
+            notes.append('gives the callee its object from the caller %s' % _own)
+            continue
+        # The callee KEEPS a register as a variable and its own header says so in plain C
+        # (`uint32_t fn_101f7100(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx)`). That
+        # is the same slot `in_eax` names, spelled by the same tool that wrote the callee, and this
+        # function did not know the spelling - so ~30 units were filed under "machine registers" for a
+        # name this generator chose itself (pass 18). One condition, so both spellings share the same
+        # three sources in the same order: the value the call helper named, a local the caller
+        # declares, then 0u with the claim logged. No new guessing.
+        if (pn.startswith('in_') or pn.startswith('machine_')
+                or pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')):
+            reg = (pn if pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
+                   else pn.split('_', 1)[1])
             if reg in ('st', 'top', 'fcw') or not re.fullmatch(r'[A-Za-z_]\w*', reg):
                 return None, 'callee register input %s is not a nameable value' % pn
             if regvals and reg in regvals:
@@ -2063,6 +2087,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # --- real calls for the positional helpers (module docstring of find_call_sites explains the
     # safety rules). The callee's declared inputs must match the values the call site actually has.
     _callee_scratch = {}
+    # `conv_args` is where a call is decided, and the two callers only know it returned None - so the
+    # REASON died there and the census filed three different failures under one label. One slot, read
+    # by the caller that asks.
+    _conv_reason = []
     _ptr_arg_names = set(ptr_locals or []) | set(ptr_params or [])
     if self_var:
         _ptr_arg_names.add(self_var)
@@ -2143,12 +2171,48 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
                                         _ptr_arg_names)
             if vals is None:
+                _conv_reason.append('the callee declares %s and %s'
+                                    % (', '.join(params[len(_out):])[:70],
+                                       (notes if isinstance(notes, str)
+                                        else 'its tail cannot be named')))
                 return None
             _out.extend(vals)
             for t in notes:
                 hazards.append('0x%x: %s' % (tgt, t))
         elif int(ent.get('n_in', 0) or 0) or int(ent.get('n_outs', 0) or 0):
-            return None
+            # No tail left: the pool logic filled EVERY declared position, including the register
+            # slots, and the old code threw the call away here because the callee says it has register
+            # effects. 142 of the 192 units in this class would fill cleanly (build/price_reg_tail.py),
+            # so this was a bail-out, not a missing capability. Handle the covered positions by what
+            # the callee's own declared names say - in_/machine_/out_/pnx_entry are this generator's
+            # spellings, so the names are the evidence.
+            for _i, _pn in enumerate(params):
+                if _i >= len(_out):
+                    break
+                if _pn == 'pnx_entry':
+                    _out[_i] = '0u'
+                    hazards.append('0x%x: the callee is a block-entry unit and the call site covered '
+                                   'its pnx_entry positionally; 0u matches none of its cases, so it '
+                                   'runs its normal entry (the same answer both other call paths give)'
+                                   % tgt)
+                elif _pn.startswith('out_'):
+                    _reg = _pn[4:]
+                    if not re.fullmatch(r'[A-Za-z_]\w*', _reg):
+                        _conv_reason.append('its register output %s is not a nameable slot' % _pn)
+                        return None
+                    _nm = _callee_scratch.setdefault(_reg, 'pnx_callee_%s' % _reg)
+                    _out[_i] = '&' + _nm
+                    hazards.append('0x%x: the callee writes its register output %s, so the value the '
+                                   'call site had in that position is replaced by the slot &%s'
+                                   % (tgt, _reg, _nm))
+                elif _pn.startswith('in_') or _pn.startswith('machine_'):
+                    _reg = _pn.split('_', 1)[1]
+                    if _reg in ('st', 'top', 'fcw'):
+                        _conv_reason.append('it reads machine state we do not model here (%s)' % _pn)
+                        return None
+                    hazards.append('0x%x: keeps the value the call site supplied for the callee '
+                                   'register input %s (the position covers it, so the guest had it '
+                                   'there)' % (tgt, _reg))
         return _out
 
     def _inside_return(txt, s):
@@ -2277,8 +2341,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         callee_headers.add(ent['header'])
         _conv = conv_args(ent, supplied, tgt, helper, regvals)
         if _conv is None:
-            problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
-                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+            problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s): %s'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs'),
+                               _conv_reason.pop() if _conv_reason else 'no reason recorded'))
             return None
         hazards.append('real %s to 0x%x (%s) with %d argument(s)'
                        % (helper, tgt, ent['name'], len(supplied)))
@@ -2438,7 +2503,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         _conv = conv_args(ent, supplied, tgt, 'bridge')
         if _conv is None:
             problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
-                            % (tgt, ent.get('n_in'), ent.get('n_outs')))
+                            ': %s'
+                            % (tgt, ent.get('n_in'), ent.get('n_outs'),
+                               _conv_reason.pop() if _conv_reason else 'no reason recorded'))
             return None
         _call = '%s(%s)' % (ent['name'], ', '.join(_conv))
         if ent.get('ret') == 'void':
