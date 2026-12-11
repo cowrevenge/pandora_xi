@@ -1690,3 +1690,66 @@ November experiment showed cannot be trusted. So a name may be taken from a tagg
 untagged ones are recorded, dated, and not used. `disagree` is 0 - nothing they claim contradicts a name
 we have already proved, which is the reassuring direction but not proof, since `unconfirmed` (1,506) is
 where most of their semantic claims sit.
+
+---
+
+## Pass 20 - the tail-call register outputs: a rule installed, controlled, and reverted on the judge's evidence
+
+**Class taken.** `a tail call to 0x... leaves N register output(s) for this unit to fill` - 147 units
+refused for that clause and nothing else, the largest single-clause bottom blocker left under the
+`not native yet` chains.
+
+**The census killed the easy reading twice before any code.**
+
+1. `build/price_tailcall_regs.py` hooks the generator to print the registers themselves (the refusal only
+   prints a count). The owed set contains **edx in all 147** - the `__int64` high half - and there is **no
+   eax-only row**. So the tempting rule ("the callee returned for us, so use its return value") saves
+   none of them; it only ever would have worked for eax.
+2. `build/price_tailcall_cover.py` first said 46 winnable rows. That was **my own probe lying**: the hook
+   fires per *tail call* and a row contains several, so it counted occurrences and treated "some call is
+   covered" as "the row is covered". A row ships only if **every** tail call in it is covered. Fixed, the
+   number is **10**, not 46 - and the printout now says occurrences and rows separately so nobody re-makes
+   that mistake.
+
+**What was installed.** For the covered case, turn the `jmp` into a real call: the callee declares
+`out_edx` (or a pointer parameter named for the register) as something it writes, so it fills a slot, we
+copy that slot into our own `*out_edx`, and return what it returned. Two guards, both learned the hard way
+earlier: the slot must be a plain `uint32_t` local (pass 19 typed x87 slots are doubles and must not be
+truncated into a register), and only the not-inside-a-`return` case converts, because splicing statements
+in front of a call that is already the operand of a `return` produces broken C. Everything else keeps
+refusing and now **names the registers it could not cover**.
+
+**The judge reverted it.** 4 units shipped, compiled at x64 and x86 clean, and the judge called **all 4
+fail** - `fault` and `esp`, `blocks 0/N`, `clean 0`. They fail on arrival: my "stack-wise it is identical"
+reasoning was wrong. With the guest's `jmp`, the callee's `ret N` pops the *original caller's* args and
+returns straight to our caller. Make it a call and the callee's `ret N` accounts for different bytes than
+it was written for, so our epilogue starts from the wrong esp. The rule is reverted, the 4 files pruned
+(registry back to 7,564), and the 141 remaining refusals all say the callee genuinely does not write the
+registers - a dependency, not a rule gap. The probes and the control stay: the control is now the
+specification for a stack-safe version (it would have to model the cleanup the callee's `ret` expects), and
+`run_controls.py` skips it **with a printed reason** instead of deleting it.
+
+**Three controls had drifted and were fixed rather than widened.**
+- `control_reg_tail_covered` could no longer attribute anything, because pass 19's x87 rule is now what
+  releases the population. Its `RULES` is the four rules that actually fill register slots, so the negative
+  removes what really protects the class; `arm_covered_reachable` still reports that *this* rule's own
+  sub-case has no population (0 in a sample of 300), so the re-scope cannot hide a dead rule.
+- `control_bridge_type_deficit` failed on `100153d0`, which still refuses - for a **different** target
+  (`0x10015490`). The arm asserted the whole row was clean; it now asserts the clause for the target it
+  classified, and the printed evidence shows exactly that other target.
+- `control_tailcall` failed on `10084560` claiming a void callee was returned from a void unit. The
+  **registry** said void; the header we generated says `uint32_t`, and the callee emits `double`. It was
+  testing its own stale metadata, not the shipped code. It now reads the emitted prototypes, and an
+  f64-callee-returned-from-integer-unit case is recorded as an implicit conversion for the float-rule
+  queue instead of being called a bug. It is pre-existing (the generator is byte-identical to the commit
+  before this pass), not caused today.
+
+**Board after the pass:** native **6,781**, judged gold **4,583**, x64 errors **0 -> 0**, pointer-width
+warnings 0, x86 errors 0, DLL **LINKED (7,585 objects)** on 7,564 units. Store gold 4,606, judged
+(gold+verified) 4,605; the only untrusted gold is the already-listed `10015340`, so no new exposure. All
+controls green (`control_tailcall_outs` skipped with its reason).
+
+**What the pass bought, honestly:** zero native and zero gold, one rule reverted, four failing units
+removed - and the class is now *priced in the right units*: 141 rows need callee-side register writes that
+do not exist yet, and 10 need a call that can reproduce a `jmp` stack. That is a different task from the one
+the pass started with, and the measurements say so.

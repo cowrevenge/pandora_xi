@@ -97,11 +97,14 @@
 
 
 
+
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 31.5% native, 21.3% judged gold
 
-x64 DLL: LINKED (7,581 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 7,564 units on disk)
+x64 DLL: LINKED (7,585 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 7,564 units on disk)
 
 ```
 native   ######..............  31.5%  6,781 / 21,505 functions
@@ -114,7 +117,7 @@ typed    #################...  86.7%  431 / 497 classes
 | Native typed C (no Guest*, rd32/wr32, sp0) | 6,781 | 31.5% |
 | of which judged gold | 4,583 | 67.6% |
 | compiled x64, not judged yet | 2,981 | 13.9% |
-| judged, failed (vendor lift is the reference) | 1,768 | 8.2% |
+| judged, failed (vendor lift is the reference) | 1,780 | 8.3% |
 | still vendor lift, not native yet | 14,724 | 68.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -133,13 +136,16 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 3
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: the x87 tail (callee declares pnx_st / pnx_top / pnx_fcw), the largest bottom-blocker under the not-native-yet chains, +4 native, +0 gold, x64 errors 0 -> 0
+Last pass: tail call leaves register outputs for this unit to fill (147 units, the largest single-clause bottom blocker), +0 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 7,564 ok / 0 fail, x86 7,564 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
+
+
 
 
 

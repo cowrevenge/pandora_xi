@@ -2455,49 +2455,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # The callee returned FOR US, so this is a return and not a value we then use. Two things
             # can make that false, and both must refuse rather than ship:
             _cret = ent.get('ret') or 'u32'
-            _tail_copies = []
             if out_regs:
-                # Our shim still expects these filled; after a jmp nobody will - UNLESS the callee is
-                # native and declares every one of them as something it WRITES. Then the jmp becomes a
-                # call, the callee fills the slots it asked for, and we copy them into our own outputs
-                # before returning. Measured: the owed set contains edx in all 147 rows (the __int64
-                # high half) and no row is eax-only, so this coverage test - not the return value - is
-                # the only honest way through the class (build/price_tailcall_regs.py,
-                # build/price_tailcall_cover.py: 46 of 147 qualify).
-                _need = sorted((r[4:] if str(r).startswith('out_') else str(r)) for r in out_regs)
-                _cp = callee_params(ent.get('header'), ent.get('name')) or []
-                _ct = callee_param_types(ent.get('header'), ent.get('name')) or []
-                _written = set()
-                for _i, _pn in enumerate(_cp):
-                    _ty = _ct[_i] if _i < len(_ct) else ''
-                    if str(_pn).startswith('out_'):
-                        _written.add(str(_pn)[4:])
-                    elif (_ty or '').rstrip().endswith('*') \
-                            and re.fullmatch(r'[a-z]{2,3}', str(_pn)):
-                        _written.add(str(_pn))
-                # the slot has to exist as a plain uint32_t local we can read back: fill_reg_tail
-                # registered it while converting the call. A typed slot (pass 19's x87 doubles) is not
-                # a register value and must not be truncated into one.
-                _slots = {}
-                for _r in _need:
-                    _v = _callee_scratch.get(_r) if _r in _written else None
-                    if not isinstance(_v, str):
-                        _slots = {}
-                        break
-                    _slots[_r] = _v
-                if _slots and not in_return:
-                    _tail_copies = ['*out_%s = %s;' % (_r, _slots[_r]) for _r in _need]
-                    hazards.append('turns the tail call to 0x%x into a real call: the callee declares '
-                                   '%s as slots it writes, so they are copied into this unit\'s own '
-                                   'outputs before it returns (the guest left the same values in those '
-                                   'registers before the jmp)' % (tgt, ', '.join(_need)))
-                else:
-                    _miss = ','.join(sorted(set(_need) - _written)) or 'no slot registered'
-                    problems.append('a tail call to 0x%x leaves %d register output(s) for this unit to '
-                                    'fill, but the callee returned for it (the guest took them from eax '
-                                    'after the jmp; cannot cover %s)'
-                                    % (tgt, len(out_regs), _miss))
-                    return None
+                # our shim still expects these filled; after a jmp nobody will
+                problems.append('a tail call to 0x%x leaves %d register output(s) for this unit to '
+                                'fill, but the callee returned for it (the guest took them from eax '
+                                'after the jmp)' % (tgt, len(out_regs)))
+                return None
             if _cret == 'void' and ret_kind == 'void':
                 if in_return:
                     # the lift already wrote `return cow_tailcall(...)`, and `return <void call>;` is
@@ -2507,7 +2470,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     return _call
                 hazards.append('tail call to 0x%x (%s): neither side returns a value, so the native '
                                'form is the call followed by a bare return' % (tgt, ent['name']))
-                return '%s%s; return' % (' '.join(_tail_copies), _call)
+                return '%s; return' % _call
             if _cret != 'void' and ret_kind != 'void':
                 if in_return:
                     hazards.append('tail call to 0x%x (%s): already the operand of a return, so the '
@@ -2516,7 +2479,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     return _call
                 hazards.append('tail call to 0x%x (%s): the callee produced the value this unit '
                                'returns, so the native form returns it' % (tgt, ent['name']))
-                return '%sreturn %s' % (' '.join(_tail_copies), _call)
+                return 'return %s' % _call
             # 74 of the ready targets are void; a void callee cannot hand us the u32 our contract
             # promises, because the guest read that from eax after the callee's ret - and a native
             # unit has no such register left to read. Shipping it would look fine until a judge state

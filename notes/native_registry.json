@@ -80387,42 +80387,6 @@
   "typed_class": true,
   "untyped_self": false
  },
- "1018be80": {
-  "arg_types": [
-   "struct XiDateTime *",
-   "uint32_t",
-   "uint32_t *"
-  ],
-  "block_entries": false,
-  "header": "XiDateTime_fn_1018be80_1018be80.h",
-  "n_in": 0,
-  "n_outs": 1,
-  "n_plain": 0,
-  "n_stack": 1,
-  "name": "XiDateTime_fn_1018be80",
-  "ret": "void",
-  "self": true,
-  "typed_class": true,
-  "untyped_self": false
- },
- "1018beb0": {
-  "arg_types": [
-   "struct XiDateTime *",
-   "uint32_t",
-   "uint32_t *"
-  ],
-  "block_entries": false,
-  "header": "XiDateTime_XiDateTime_split_real_time_1018beb0.h",
-  "n_in": 0,
-  "n_outs": 1,
-  "n_plain": 0,
-  "n_stack": 1,
-  "name": "XiDateTime_XiDateTime_split_real_time",
-  "ret": "void",
-  "self": true,
-  "typed_class": true,
-  "untyped_self": false
- },
  "1018bf00": {
   "arg_types": [
    "unsigned char *",
@@ -80494,24 +80458,6 @@
   "typed_class": false,
   "untyped_self": true
  },
- "1018c020": {
-  "arg_types": [
-   "unsigned char *",
-   "uint32_t",
-   "uint32_t *"
-  ],
-  "block_entries": false,
-  "header": "XiDateTime_SetMonthKeepTime_1018c020.h",
-  "n_in": 0,
-  "n_outs": 1,
-  "n_plain": 0,
-  "n_stack": 1,
-  "name": "XiDateTime_SetMonthKeepTime",
-  "ret": "void",
-  "self": true,
-  "typed_class": false,
-  "untyped_self": true
- },
  "1018c060": {
   "arg_types": [
    "unsigned char *",
@@ -80569,24 +80515,6 @@
   "n_stack": 0,
   "name": "XiDateTime_AddMinutes",
   "ret": "strict",
-  "self": true,
-  "typed_class": false,
-  "untyped_self": true
- },
- "1018c0c0": {
-  "arg_types": [
-   "unsigned char *",
-   "uint32_t",
-   "uint32_t *"
-  ],
-  "block_entries": false,
-  "header": "XiDateTime_AddHour_1018c0c0.h",
-  "n_in": 0,
-  "n_outs": 1,
-  "n_plain": 0,
-  "n_stack": 1,
-  "name": "XiDateTime_AddHour",
-  "ret": "void",
   "self": true,
   "typed_class": false,
   "untyped_self": true
