@@ -1439,3 +1439,41 @@ block-entry callee) so it cannot go stale, requires a minimum number to actually
 pass by finding nothing, and its negative removes both hunks in memory. `released_units` checks the
 flag-word and span rules the same way, with a `prose` arm and two negative arms that both bite. All
 18 pass against the shipped text.
+
+### Measured, not assumed: why the pass-17 release does not judge gold
+
+79 of the 334 newly native units have been graded: **66 fail, 5 error, 3 timeout, 2 nocompile, 0
+gold**. Cross-referenced against `types/HAZARDS.csv`, **63 of the 66 failures carry one hazard**:
+
+    gives the callee 0u for its register input <r> (the call helper never modelled it, so the caller
+    has no such value)
+
+So the class is not blocked by the two rules this pass fixed - those were real (197 rows had been
+stranded by a shim arity bug, 41 more by the entry parameter, and the deficit rule counted two of
+four groups). It is blocked one level deeper: at a call site the guest had a value in a register that
+our lift never named, and `fill_reg_tail` fills it with 0u. For an address or a size that is a guess
+the judge is entitled to punish, and it does.
+
+**The choice, written down so the next pass does not re-derive it.** Two ways to stop guessing were
+available and both were rejected for this pass:
+
+  * refuse the unit when a callee declares an unnameable register input - rejected *retroactively*,
+    because the same 0u path serves call sites in units that are already **judged gold** (their judge
+    states never exercise that input), and removing those files from `src/native` would delete proven
+    gold from the board. "Gold stays gold" is the harder rule.
+  * promote the input to a shim-seeded parameter from `g-><reg>`, the way x87 state already travels -
+    rejected for now because it would be a lie in the common case: the harness updates `g->cf` as the
+    original executes, while our native unit computes in C without touching the Guest, so a value read
+    from the Guest at entry is not the flags the machine had mid-function. It is only honest for a
+    value the unit provably cannot have changed.
+
+So the release stays (native is a fact about the tree: the classifier is clean and both arches
+compile), the failures are listed in `notes/NOT_SHIPPED.csv` with the vendor lift as the reference,
+and the census names the clause. The next pass should attack the 0u register input per site with
+evidence, rather than widen this rule again.
+
+**What this pass means for the plan:** `bridge target not native yet` was worth +297 native and 0
+gold, and the measurement says why. The two decisions still held - which side answers imports, and
+how a native unit calls a computed guest address - remain the ones worth a user decision, because they
+gate the chains behind `0x10311bf0` (338 caller-units on one clause) and the `NO-LIFT` targets (604
+caller-mentions with nothing to generate from).
