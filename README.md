@@ -96,6 +96,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 31.5% native, 21.3% judged gold
@@ -130,7 +131,7 @@ typed    #################...  86.7%  431 / 497 classes
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 3,315 | guest plumbing left after rewrite 1,360 | SIMD state not modelled 152 | esp used beyond a push or a slot 147 | callee 0x102858b0 not native yet (cow_cdecl); ca 121 | callee 0x10118f70 not native yet (cow_call_regs) 117
 
-Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
+Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
 Last pass: the x87 tail (callee declares pnx_st / pnx_top / pnx_fcw), the largest bottom-blocker under the not-native-yet chains, +4 native, +0 gold, x64 errors 0 -> 0
 
@@ -139,6 +140,7 @@ Two numbers on purpose: **native** is what the tree proves about itself (classif
 sabotage control. Compiled is a third: x64 7,564 ok / 0 fail, x86 7,564 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

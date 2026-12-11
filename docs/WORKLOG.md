@@ -1620,3 +1620,47 @@ their use says charged-item-ready. Per the standing rule the name stands and is 
 **Choice written down:** vana-client enters as a *cross-check*, not a source. Nothing is copied; names
 move only where our proven code already agrees; disagreements are listed; untagged addresses are not
 trusted. That keeps the vendor read only and keeps every board number ours.
+
+---
+
+## Pass 20 begins with the vendor that just arrived: the DAT index, and a known-answer test that is not a parser opinion
+
+**Why here.** The board had `loaders (step 3) NOT STARTED`, and the single largest thing the new vendor
+offers is exactly that: `vendor/vana-client/crates/vana-client/src/dat/mod.rs` (`DatIndex::open`) states
+the file-table contract and their notes use it, so parsing the same tables gives a second opinion for
+free. The install is on this box (read only) under the judge working clone:
+`.../vendor/game-files/SquareEnix/FINAL FANTASY XI/` with `FTABLE.DAT`, `VTABLE.DAT`, `FFXiMain.dll`,
+`file.txt`, `patch.txt`.
+
+**Their contract, read only.** `VTABLE{n}.DAT` is one byte per file id (0 = the id is absent);
+`FTABLE{n}.DAT` is one little-endian u16 per id, `dir << 7 | file`, so a DAT directory holds at most 128
+files; ROM 1 is the install root and ROMs 2..9 live under `ROM{n}`. Their code bails if `FTABLE` is
+shorter than `2 x VTABLE`.
+
+**The test is the part that is ours.** A parser agreeing with a parser proves little, so the answer came
+from the install itself: `file.txt` / `patch.txt` are manifests of `token:size:ROM/<dir>/<file>.DAT`. If
+the decode is right, every id the VTABLE marks present must name a DAT path the manifest already knows.
+
+Measured on this install (`python loaders/dat_index.py`, written to `notes/DAT_INDEX.md`):
+
+- `FTABLE.DAT` 219,402 B is exactly `2 x` `VTABLE.DAT` 109,701 B - so both tables cover all 109,701 ids.
+- **82,947** ids are present.
+- **82,947 of 82,947 (100.0%)** decode to a `ROM/<dir>/<file>.DAT` path that is in the manifest.
+  **0 unresolved**, across **388** distinct DAT directories.
+
+So their October-era claim about the file tables holds against our build, and our own reading of the
+tables agrees with the install without either side copying the other. That is step 3 open with evidence,
+and the board now says `loaders STARTED` because there is a loader in `loaders/`.
+
+**Two things listed, not explained** (the rule that unknowns are listed, never guessed):
+
+1. 82,947 ids land on only **48,392 distinct** paths - 34,555 ids (42%) alias a path another id uses.
+   Their code treats ids as the key and never claims uniqueness per path, so nothing contradicts it, but
+   42% is too much to call incidental without reading it. Until then nothing downstream may assume an id
+   is unique per path.
+2. Only ROM1 tables exist in this install, so `ROM2..ROM9` coverage is untested here. The loop is written
+   to their contract and will read them if an install has them.
+
+**Choice written down:** the vendor is used as a cross-check, not a source - the contract was read from
+them, the answer was taken from the game files, and the disagreement-oracle is the manifest rather than
+either implementation.
