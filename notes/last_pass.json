@@ -1,12 +1,12 @@
 {
-  "class": "machine-register calls (n_in/n_outs), the largest class after bridge-not-native",
-  "class_reason": "only +18 native - after the reason was carried out of conv_args the class split into 94 wanting x87 state (held), 10 from the bare register name rule, and a fully-covered sub-case with NO population (0 of 530 class rows and 0 of 1200 shipped units)",
-  "native_delta": 18,
-  "gold_delta": 29,
-  "judged_delta": -868,
+  "class": "the x87 tail (callee declares pnx_st / pnx_top / pnx_fcw), the largest bottom-blocker under the not-native-yet chains",
+  "class_reason": "+21 units shipped and +4 native. The census killed the obvious rule first (0 of 159 callers declare the x87 locals), so the evidence came from the callee header instead - 64 of 64 declare st and top by POINTER (the callee writes them, so a scratch local answers it) and only pnx_fcw comes in, filled just where the callees own unit proves it never reads it (15 of 64, while Mat4_PreMultiply reads it 28 times and still refuses)",
+  "native_delta": 4,
+  "gold_delta": 0,
+  "judged_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "choices": "carry the reason before widening - credit the covered rule honestly (measured 0 population) - guard the params-None crash with the pre-rule refusal - fix the dangling label in the generator because the judge compiles with MSVC and the board with clang - requeue the 852 rows stranded by chunk blame instead of accepting their verdicts",
-  "recorded_at": "2026-12-11 13:47 JST",
-  "recorded_at_commit": "8d21cd9"
+  "choices": "scratch locals carry a type now, old uint32_t spelling kept byte for byte so judged units do not move (740 checked). The retry queue was measured to have an empty frontier (all 8,392 rows wait on a callee refused for a real reason) so it stays in the driver unrun rather than burning a pass. vana-client added as a cross-check not a source, build premise proved from our own meta/builds.json",
+  "recorded_at": "2026-12-11 14:54 JST",
+  "recorded_at_commit": "f40575d"
 }

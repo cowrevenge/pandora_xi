@@ -91,6 +91,11 @@
 
 
 
+
+
+
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 31.5% native, 21.3% judged gold
@@ -127,13 +132,18 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 3
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) NOT STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: machine-register calls (n_in/n_outs), the largest class after bridge-not-native, +18 native, +29 gold, x64 errors 0 -> 0
+Last pass: the x87 tail (callee declares pnx_st / pnx_top / pnx_fcw), the largest bottom-blocker under the not-native-yet chains, +4 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 7,564 ok / 0 fail, x86 7,564 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
+
+
+
+
 
 
 
