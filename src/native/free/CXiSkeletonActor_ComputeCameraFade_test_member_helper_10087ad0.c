@@ -6,7 +6,7 @@
 uint32_t CXiSkeletonActor_ComputeCameraFade_test_member_helper(uint32_t eax)
 {
     uint32_t pnx_callee_eax = 0u;
-const uint32_t callee_result = (content_touch_globals_indirect_a(eax, &pnx_callee_eax), 0u);
+const uint32_t callee_result = (content_touch_globals_indirect_a(0u, &pnx_callee_eax), 0u);
     const uint8_t al = (uint8_t)callee_result;
 
     /*

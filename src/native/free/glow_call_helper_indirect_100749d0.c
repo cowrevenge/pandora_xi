@@ -1,0 +1,16 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100749d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "glow_call_helper_indirect_100749d0.h"
+#include "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a_10075020.h"
+
+void glow_call_helper_indirect(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(in_ecx, param_1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      return;
+/* COW_LIFTED END */
+}

@@ -436,7 +436,17 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                 notes.append('gives the callee register input %s the value the call site named '
                              'for that register' % reg)
                 continue
-            if re.search(r'(?<![\w.])%s\b' % re.escape(reg), body_text):
+            # The caller must actually HOLD that name. The first version searched the body text
+            # with the vendor's comments still in it, and the lifted comment blocks are English
+            # prose ("machine translation of the decompiler's output", "the `rep movsd` of 11
+            # dwords"), so a callee that declares `in_of` was handed the word `of` and x64 said
+            # "use of undeclared identifier 'of'" (0x1000d320 and two siblings, pass 17). `if`,
+            # `cf`, `sf`, `zf`, `pf` and `df` are all English too. Comments are removed, and the
+            # name must be one the body DECLARES.
+            _plain = re.sub(r'/\*.*?\*/', ' ', body_text, flags=re.S)
+            _plain = re.sub(r'//[^\n]*', ' ', _plain)
+            if reg in body_declared_names(_plain) \
+                    or re.search(r'(?<![\w.])%s\s*=' % re.escape(reg), _plain):
                 vals.append(reg)
                 notes.append('gives the callee its register input %s from the caller local %s'
                              % (reg, reg))
@@ -2447,7 +2457,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return 'return %s;' % repl
 
     for _round in range(4):
-        sites = sorted(list(find_bridge_sites(out)), key=lambda a: a[3], reverse=True)
+        # RIGHT to left, so a replacement cannot invalidate the span of the next one. The key used
+        # to be a[3], which is `is_tail` (a bool), not `s`: find_bridge_sites yields
+        # (tgt, values, regs, is_tail, s, e). Sorting on the bool put the tail bridges first and
+        # left the rest in ascending order, so a unit with two bridges rewrote the later one and then
+        # used a span measured against the text that no longer existed - a bridge call landed INSIDE
+        # another call's scratch slot and x64 read `call to undeclared function 'pnx'`
+        # (0x102117e0, pass 17).
+        sites = sorted(list(find_bridge_sites(out)), key=lambda a: a[4], reverse=True)
         if not sites:
             break
         changed = False

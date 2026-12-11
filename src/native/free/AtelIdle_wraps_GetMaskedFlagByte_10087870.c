@@ -6,7 +6,7 @@
 uint32_t AtelIdle_wraps_GetMaskedFlagByte(uint32_t eax)
 {
     uint32_t pnx_callee_eax = 0u;
-uint32_t callee_eax = (Acter_GetMaskedFlagByte(eax, &pnx_callee_eax), 0u);
+uint32_t callee_eax = (Acter_GetMaskedFlagByte(0u, &pnx_callee_eax), 0u);
     uint8_t al = (uint8_t)callee_eax;
 
     /* neg al sets CF = (al != 0); sbb eax, eax then makes eax either 0 or 0xFFFFFFFF. */

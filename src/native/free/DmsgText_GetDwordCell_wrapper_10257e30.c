@@ -6,7 +6,7 @@
 uint32_t DmsgText_GetDwordCell_wrapper(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-uint32_t eax = DmsgText_GetDwordCell(XI_CAST(unsigned char *, arg0), arg1, arg2, arg0, edx, &pnx_callee_edx);
+uint32_t eax = DmsgText_GetDwordCell(XI_CAST(unsigned char *, arg0), arg1, arg2, arg0, 0u, &pnx_callee_edx);
     *out_edx = edx;
     return eax;
     return eax;

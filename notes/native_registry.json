@@ -633,6 +633,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100035f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Gfx_InitObject_100035f0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Gfx_InitObject",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10003640": {
   "arg_types": [
    "uint32_t",
@@ -1564,6 +1585,46 @@
   "n_stack": 0,
   "name": "forward_to_ByteSwap_Swap16_stub",
   "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1000d320": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "ByteSwap_logic_small_1000d320.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "ByteSwap_logic_small",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1000d340": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_wrapper_1000d340.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_wrapper",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -5797,6 +5858,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "1001e3b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmCameraManager_fn_1001e3b0_1001e3b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmCameraManager_fn_1001e3b0",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "1001e3d0": {
   "arg_types": [
    "struct YmCameraManager *",
@@ -5905,6 +5986,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "1001e760": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Camera_SetPosition_1001e760.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "Camera_SetPosition",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1001e7d0": {
   "arg_types": [
    "uint32_t *",
@@ -5976,6 +6077,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YmCameraManager_YmCameraManager_empty_c",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1001ec90": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmCameraManager_YmCameraManager_call_helper_a_1001ec90.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmCameraManager_YmCameraManager_call_helper_a",
   "ret": "void",
   "self": false,
   "typed_class": true,
@@ -6385,6 +6506,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100231c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CYyModelDt_PrepareRenderStateSimple_100231c0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 4,
+  "n_stack": 0,
+  "name": "CYyModelDt_PrepareRenderStateSimple",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100231f0": {
   "arg_types": [
    "unsigned char *",
@@ -6466,6 +6608,25 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "10025010": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "KzOSM_fn_10025010_10025010.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KzOSM_fn_10025010",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "10025090": {
@@ -9260,6 +9421,25 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10029c00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "KzKickSourceChannel_10029c00.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KzKickSourceChannel",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10029c90": {
   "arg_types": [
    "uint32_t",
@@ -9399,6 +9579,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "KzOSM_KzOSM_SetEmapAlphaMode",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1002a890": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "KzObject_fn_1002a890_1002a890.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "KzObject_fn_1002a890",
   "ret": "void",
   "self": false,
   "typed_class": true,
@@ -10000,6 +10200,26 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10031010": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CYyOsmTask_ctor_wrapper_10031010.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CYyOsmTask_ctor_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10031180": {
@@ -10795,6 +11015,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10036360": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CYySoundElem_QueueIfAbsent_10036360.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CYySoundElem_QueueIfAbsent",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100363a0": {
   "arg_types": [
    "uint32_t *"
@@ -11052,6 +11293,41 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10036b90": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SoundVolume_SendStopToLobby_10036b90.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SoundVolume_SendStopToLobby",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10036be0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmSepRes_FadeOut_10036be0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YmSepRes_FadeOut",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10037280": {
   "arg_types": [
    "uint32_t *"
@@ -11112,6 +11388,40 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10037a10": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "LobbyThread_SendCmd6IfRunning_10037a10.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "LobbyThread_SendCmd6IfRunning",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10037a70": {
+  "arg_types": [
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmMusicServer_FadeOut_10037a70.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YmMusicServer_FadeOut",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10037a90": {
   "arg_types": [],
   "block_entries": false,
@@ -11152,6 +11462,26 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10038470": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SqsSeVolumeDirect_10038470.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "SqsSeVolumeDirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10038920": {
@@ -11213,6 +11543,44 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "10039400": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "call_config_get_value_stub_10039400.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "call_config_get_value_stub",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10039410": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Actor_SelectNearestLights_shared_step_10039410.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "Actor_SelectNearestLights_shared_step",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10039440": {
   "arg_types": [
@@ -11594,6 +11962,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1003ab40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TexMgr_set_tail_link_1003ab40.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "TexMgr_set_tail_link",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1003ab50": {
   "arg_types": [
    "uint32_t *",
@@ -11606,6 +11993,24 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "TexMgr_logic_small",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1003ab80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TexMgr_Enqueue_1003ab80.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "TexMgr_Enqueue",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -11717,6 +12122,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1003ae80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoBpRes_wraps_FindByName_1003ae80.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CMoBpRes_wraps_FindByName",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1003aea0": {
   "arg_types": [
@@ -11960,6 +12385,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1003b540": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CMoAttachments_Construct_1003b540.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CMoAttachments_Construct",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1003b570": {
   "arg_types": [
    "uint32_t",
@@ -12008,6 +12454,24 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "1003b640": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmAttachments_fn_1003b640_1003b640.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmAttachments_fn_1003b640",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "1003c740": {
@@ -12069,6 +12533,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YmCamera_Open",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1003cb30": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoCamera_SetPathData_1003cb30.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CMoCamera_SetPathData",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -12650,6 +13134,46 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "1003fcf0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmElem_GetRgbInt_1003fcf0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmElem_GetRgbInt",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1003fd70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmScheduler_fn_1003fd70_1003fd70.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmScheduler_fn_1003fd70",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10040210": {
   "arg_types": [],
   "block_entries": false,
@@ -13094,6 +13618,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100441c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CameraCache_CacheViewProjection_100441c0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CameraCache_CacheViewProjection",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10044690": {
   "arg_types": [],
   "block_entries": false,
@@ -13403,6 +13946,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10047c30": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoGeneratorClone_InitCloneFromSource_10047c30.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CMoGeneratorClone_InitCloneFromSource",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10047fc0": {
   "arg_types": [
    "uint32_t",
@@ -13509,6 +14070,63 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "100493c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmGenerater_fn_100493c0_100493c0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmGenerater_fn_100493c0",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "100493f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmGenerater_YmGenerater_call_helper_100493f0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmGenerater_YmGenerater_call_helper",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10049420": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmGenerater_YmGenerater_call_helper_a_10049420.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmGenerater_YmGenerater_call_helper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
  },
  "10049450": {
   "arg_types": [
@@ -16124,6 +16742,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100569d0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoResource_CopyHeaderAndBodyThenReset_100569d0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CMoResource_CopyHeaderAndBodyThenReset",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10056ac0": {
   "arg_types": [
    "uint32_t"
@@ -16352,6 +16990,25 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1005e070": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmSchedulerTime_subtract_1005e070.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 2,
+  "name": "YmSchedulerTime_subtract",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "1005e0b0": {
   "arg_types": [
@@ -16883,6 +17540,23 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "CMoSchedularTask_Interpret_read_members_helper_k",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1005e300": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiActorHandle_GetActor_on_static_object_1005e300.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiActorHandle_GetActor_on_static_object",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -22158,6 +22832,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100745c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "ResourceIter_FindNext_100745c0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "ResourceIter_FindNext",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10074610": {
   "arg_types": [],
   "block_entries": false,
@@ -22327,6 +23020,44 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "100749d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "glow_call_helper_indirect_100749d0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "glow_call_helper_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10074a20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmTask_YmTask_call_cmdf_COM_TARGNPC_10074a20.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmTask_YmTask_call_cmdf_COM_TARGNPC",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10074aa0": {
   "arg_types": [
    "uint32_t *",
@@ -22430,6 +23161,27 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10075020": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a_10075020.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "100751b0": {
   "arg_types": [
    "uint32_t",
@@ -22452,6 +23204,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10075240": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "cmdf_COM_TARGNPC_wrapper_a_10075240.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "cmdf_COM_TARGNPC_wrapper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "100754e0": {
   "arg_types": [
@@ -22799,6 +23571,27 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1007e220": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Entry_IsActorFieldMatch_wrapper_1007e220.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Entry_IsActorFieldMatch_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1007ff30": {
   "arg_types": [
    "uint32_t",
@@ -22834,6 +23627,25 @@
   "n_stack": 1,
   "name": "showHelpText_inner_step",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10080cd0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Actor_call_helper_indirect_10080cd0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Actor_call_helper_indirect",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -23265,6 +24077,23 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "100817d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "KzCibCollect_ctor_thunk_100817d0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "KzCibCollect_ctor_thunk",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10081b30": {
   "arg_types": [
@@ -27008,6 +27837,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10084aa0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "XiActor_XiActor_get_indexed_sub_entity_10084aa0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiActor_XiActor_get_indexed_sub_entity",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10084b20": {
   "arg_types": [
    "uint32_t",
@@ -27500,6 +28349,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10087130": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "get_do_GetItemDataMenber_wrapper_a_inner_step_10087130.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "get_do_GetItemDataMenber_wrapper_a_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10087150": {
   "arg_types": [
    "uint32_t",
@@ -27589,6 +28457,63 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "Acter_IsIdMatchGlobal",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100875f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "known_spells_bits_get_100875f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "known_spells_bits_get",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10087610": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Acter_GetDwordIfIdMatch_10087610.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Acter_GetDwordIfIdMatch",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10087630": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "MenuPanels_wraps_IsIdMatchGlobal_10087630.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "MenuPanels_wraps_IsIdMatchGlobal",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -27913,6 +28838,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10087890": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CXiSkeletonActor_ComputeCameraFade_inner_step_10087890.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CXiSkeletonActor_ComputeCameraFade_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100878b0": {
   "arg_types": [
    "uint32_t"
@@ -28170,6 +29114,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10087b30": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SynthFavoriteToggleMenuSubA_make_list_inner_step_b_10087b30.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "SynthFavoriteToggleMenuSubA_make_list_inner_step_b",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10087b70": {
   "arg_types": [
    "uint32_t",
@@ -28210,6 +29174,25 @@
   "n_stack": 0,
   "name": "SynthFavoriteToggleMenuSubA_make_list_inner_step",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10087c30": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SynthFavoriteToggleMenuSubC_make_list_inner_step_b_10087c30.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "SynthFavoriteToggleMenuSubC_make_list_inner_step_b",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -30953,6 +31936,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10099430": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "recv_0x119_abil_recast_10099430.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "recv_0x119_abil_recast",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100999f0": {
   "arg_types": [
    "uint32_t",
@@ -31180,6 +32183,30 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1009afe0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "ZoneSetUp_do_npc_table_set_name_display_mode_1009afe0.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "ZoneSetUp_do_npc_table_set_name_display_mode",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1009b3f0": {
   "arg_types": [
    "uint32_t",
@@ -31215,6 +32242,27 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1009d0d0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "recv_0x051_grap_list_1009d0d0.h",
+  "n_in": 2,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "recv_0x051_grap_list",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "1009d9c0": {
   "arg_types": [
@@ -31386,6 +32434,24 @@
   "ret": "u16",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "100a0080": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkMyroom_fn_100a0080_100a0080.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkMyroom_fn_100a0080",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "100a00c0": {
@@ -31594,6 +32660,25 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "recv_0x02E_openmogmenu",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100a17f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkMyroom_set_moogle_flag_100a17f0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YkMyroom_set_moogle_flag",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -32534,6 +33619,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100a42e0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "XiAtelBuff_do_memmove_100a42e0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelBuff_do_memmove",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100a4330": {
   "arg_types": [
    "unsigned char *",
@@ -32825,6 +33930,46 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "100a4620": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CXiControlActor_AmIUserControlTarget_100a4620.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CXiControlActor_AmIUserControlTarget",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100a4640": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CXiControlActor_AmIControlActor_100a4640.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CXiControlActor_AmIControlActor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "100a4660": {
@@ -35309,6 +36454,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100ad8f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gcConfGet_inner_step_a_100ad8f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "gcConfGet_inner_step_a",
+  "ret": "u8",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100ad940": {
   "arg_types": [],
   "block_entries": false,
@@ -35323,6 +36490,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100ade80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gcConfGet_100ade80.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "gcConfGet",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100ae350": {
   "arg_types": [],
   "block_entries": false,
@@ -35332,6 +36521,24 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "XiEvent_GetGlobalDword",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100ae9b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SetViewMode_100ae9b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "SetViewMode",
   "ret": "u32",
   "self": false,
   "typed_class": false,
@@ -35430,6 +36637,26 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "100af7e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiEvent_set_work_wrapper_100af7e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiEvent_set_work_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100af800": {
   "arg_types": [
    "unsigned char *",
@@ -35453,6 +36680,25 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "100af960": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiEvent_XiEvent_get_work_wrapper_100af960.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiEvent_XiEvent_get_work_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
  },
  "100af970": {
   "arg_types": [
@@ -37065,6 +38311,25 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "100c3170": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiAtelMess_fn_100c3170_100c3170.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiAtelMess_fn_100c3170",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "100c31d0": {
   "arg_types": [],
   "block_entries": false,
@@ -37750,6 +39015,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "100d1190": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CXiSkeletonActor_ChoosePendingPartStep_100d1190.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CXiSkeletonActor_ChoosePendingPartStep",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100d1c30": {
   "arg_types": [
    "uint32_t",
@@ -38368,6 +39653,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100d9430": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "NT_SYS_BASE_dtor_100d9430.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "NT_SYS_BASE_dtor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100d9460": {
   "arg_types": [
    "uint32_t *"
@@ -38436,6 +39739,23 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "NT_SYS_BASE_End",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100d9900": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_call_atexit_stub_g_stub_forward_helper_100d9900.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "forward_to_call_atexit_stub_g_stub_forward_helper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -38523,6 +39843,25 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "ntSysConfig",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100d9ae0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "ntSysSetLastTeller_100d9ae0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "ntSysSetLastTeller",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -39159,6 +40498,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "100db7f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "NT_SYS_setChrInfo_100db7f0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "NT_SYS_setChrInfo",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100db810": {
   "arg_types": [
    "uint32_t",
@@ -39260,6 +40619,27 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "100db8d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "NT_SYS_setTownNo_100db8d0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "NT_SYS_setTownNo",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "100db8f0": {
@@ -39560,6 +40940,25 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "ntTickEnd",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100dbfd0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "ntTimeEnd_100dbfd0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "ntTimeEnd",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -42202,6 +43601,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100e6ce0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gcFriendCmpDefault_100e6ce0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "gcFriendCmpDefault",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100e6fc0": {
   "arg_types": [
    "uint32_t",
@@ -43412,6 +44833,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100e9a60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gc_call_helper_indirect_100e9a60.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "gc_call_helper_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100e9a70": {
   "arg_types": [
    "uint32_t",
@@ -43947,6 +45387,26 @@
   "n_stack": 3,
   "name": "NetCellFont_FindOrRemove",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100ec060": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "NetCellFont_RemoveRecord_100ec060.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "NetCellFont_RemoveRecord",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -45836,6 +47296,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100f7b30": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkWndFriendMenuLv_OnKeyDown_inner_step_100f7b30.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndFriendMenuLv_OnKeyDown_inner_step",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100f7b60": {
   "arg_types": [
    "uint32_t",
@@ -45884,6 +47363,28 @@
   "n_stack": 1,
   "name": "checkPostBoxCli_bit_math_routine",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100f8080": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i_100f8080.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -45964,6 +47465,70 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100f82b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_h_100f82b0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_h",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100f8320": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_g_100f8320.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_g",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100f8390": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_f_100f8390.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_f",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100f8400": {
   "arg_types": [
    "uint32_t",
@@ -45980,6 +47545,27 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_e",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100f8480": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d_100f8480.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -46007,6 +47593,48 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "100f8580": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_b_100f8580.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_b",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100f85f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "ReplyReqPost_reject_100f85f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "ReplyReqPost_reject",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "100f8660": {
   "arg_types": [
@@ -46329,6 +47957,26 @@
   "n_plain": 0,
   "n_stack": 3,
   "name": "gcSwitchVote_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100f91c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "advance_touch_globals_indirect_a_wrapper_100f91c0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "advance_touch_globals_indirect_a_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -48026,6 +49674,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100fd850": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "player_call_helper_indirect_100fd850.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "player_call_helper_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100fd860": {
   "arg_types": [
    "uint32_t",
@@ -48755,6 +50423,50 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100fe990": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "item_can_be_placed_check_100fe990.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "item_can_be_placed_check",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100fe9c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkFurniture_ctor_inner_step_100fe9c0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "YkFurniture_ctor_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100fe9f0": {
   "arg_types": [
    "uint32_t",
@@ -48858,6 +50570,28 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100feb00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c_100feb00.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -49165,6 +50899,50 @@
   "n_stack": 0,
   "name": "item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step",
   "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100fee40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "item_info_format_imbue_puzzle_line_shared_step_a_inner_step_100fee40.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "item_info_format_imbue_puzzle_line_shared_step_a_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100fee70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "item_info_format_imbue_puzzle_line_shared_step_a_100fee70.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "item_info_format_imbue_puzzle_line_shared_step_a",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -53555,6 +55333,54 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10107940": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_scmlev_OnKeyDown_shared_step_wrapper_10107940.h",
+  "n_in": 5,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "menu_scmlev_OnKeyDown_shared_step_wrapper",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10107980": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FFWCaClrQueryRank_wrapper_inner_step_shared_step_wrapper_a_10107980.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FFWCaClrQueryRank_wrapper_inner_step_shared_step_wrapper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101079a0": {
   "arg_types": [
    "uint32_t",
@@ -53586,6 +55412,52 @@
   "n_stack": 1,
   "name": "FFWCaSetQueryRank",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10107a20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FFWCaClrQueryRank_wrapper_10107a20.h",
+  "n_in": 4,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "FFWCaClrQueryRank_wrapper",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10107a60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FFWCaClrQueryRank_wrapper_inner_step_10107a60.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FFWCaClrQueryRank_wrapper_inner_step",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -53719,6 +55591,47 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10107c30": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FFWCaSetQueryHome_wrapper_10107c30.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "FFWCaSetQueryHome_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10107c70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FFWCaSetQueryHome_wrapper_inner_step_10107c70.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FFWCaSetQueryHome_wrapper_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10107c90": {
   "arg_types": [
    "uint32_t",
@@ -53847,6 +55760,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "FFWCaClrQueryRace",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10107e50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FFWCaSetQueryRace_wrapper_inner_step_10107e50.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FFWCaSetQueryRace_wrapper_inner_step",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -54524,6 +56457,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1010a6b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FDtCondition_ctor_1010a6b0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FDtCondition_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1010a780": {
   "arg_types": [
    "uint32_t *",
@@ -54691,6 +56643,24 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "FDtHist_Back",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1010d8b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "text_ctor_wrapper_1010d8b0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "text_ctor_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -55293,6 +57263,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10110110": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FDtSubSlot_read_members_wrapper_wrapper_10110110.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FDtSubSlot_read_members_wrapper_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10110140": {
   "arg_types": [
    "uint32_t",
@@ -55309,6 +57300,27 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "FDtSubSlot_read_members_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10110590": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FDtSlot_do_ctor_a_10110590.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FDtSlot_do_ctor_a",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -55396,6 +57408,26 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10110e30": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FDtSlot_ctor_10110e30.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FDtSlot_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10110ed0": {
@@ -55498,6 +57530,46 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101115e0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FDtSubSlot_set_range_wrapper_a_101115e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "FDtSubSlot_set_range_wrapper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10111620": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FDtSubSlot_set_range_wrapper_10111620.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FDtSubSlot_set_range_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10111650": {
   "arg_types": [
    "unsigned char *",
@@ -55558,6 +57630,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101117e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FDtSelectionNode_ctor_101117e0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FDtSelectionNode_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10111810": {
   "arg_types": [
    "uint32_t *"
@@ -55572,6 +57664,25 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10111b40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FDtQuestionNode_ctor_10111b40.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FDtQuestionNode_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10111b60": {
@@ -56323,6 +58434,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101172c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuCtrlData_ctor_101172c0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMenuCtrlData_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10117510": {
   "arg_types": [
    "uint32_t *",
@@ -56439,6 +58570,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101188e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot_101188e0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
  },
  "10118900": {
   "arg_types": [
@@ -56636,6 +58787,25 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101192e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuCtrlData_EnableDrawButton_101192e0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkMenuCtrlData_EnableDrawButton",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10119300": {
   "arg_types": [
@@ -56939,6 +59109,28 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1011a400": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuCtrlData_EnableDrawButtonALL_1011a400.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkMenuCtrlData_EnableDrawButtonALL",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1011a710": {
   "arg_types": [
    "unsigned char *",
@@ -57106,6 +59298,27 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1011ae50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuCtrlData_set_button_state_1011ae50.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "CTkMenuCtrlData_set_button_state",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1011aeb0": {
   "arg_types": [
@@ -57835,6 +60048,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1011dfc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_shape_sheet_add_step_ClearWords_1011dfc0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_shape_sheet_add_step_ClearWords",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1011e200": {
   "arg_types": [
    "uint32_t",
@@ -58025,6 +60257,60 @@
   "n_stack": 1,
   "name": "isMouseRButton",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10120b80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cell_TestAny38Or0B8_10120b80.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Cell_TestAny38Or0B8",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10120bb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cell_TestAny1DOr9D_10120bb0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Cell_TestAny1DOr9D",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10120be0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cell_TestAny2AOr36_10120be0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Cell_TestAny2AOr36",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -58835,6 +61121,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10122450": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cell_logic_small_10122450.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Cell_logic_small",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10122480": {
   "arg_types": [
    "uint32_t",
@@ -58869,6 +61176,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101226a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cell_logic_small_a_101226a0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Cell_logic_small_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101226d0": {
   "arg_types": [
    "uint32_t"
@@ -58897,6 +61225,126 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "Cell_switch_routine_l",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101228f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_b_101228f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_b",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10122920": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_10122920.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10122950": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_10122950.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10122980": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_e_10122980.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_e",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101229b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_d_101229b0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_d",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101229f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_c_101229f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_c",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -59031,6 +61479,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10123110": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "game_do_game_do_isInputOn_wrapper_10123110.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "game_do_game_do_isInputOn_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10123120": {
   "arg_types": [
    "unsigned char *",
@@ -59097,6 +61564,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10123350": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsKeyboard_isShiftDown_10123350.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsKeyboard_isShiftDown",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10123380": {
   "arg_types": [
    "uint32_t",
@@ -59113,6 +61601,132 @@
   "n_stack": 2,
   "name": "FsKeyboard_is_plain_key_down",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101234c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_shared_step_a_wrapper_101234c0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_shared_step_a_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101234f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_shared_step_wrapper_101234f0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap_shared_step_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10123520": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsKeyboard_do_is_plain_key_down_wrapper_10123520.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsKeyboard_do_is_plain_key_down_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10123570": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsKeyboard_is_plain_key_down_wrapper_a_10123570.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsKeyboard_is_plain_key_down_wrapper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101235b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsKeyboard_is_plain_key_down_wrapper_101235b0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsKeyboard_is_plain_key_down_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101235f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "getKeyboardDirHMap_101235f0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "getKeyboardDirHMap",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -59227,6 +61841,61 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "menu_get_global_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10123dc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cursor_TestAny1DOr9D_10123dc0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Cursor_TestAny1DOr9D",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10123df0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cursor_TestAnyB8Or38_10123df0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Cursor_TestAnyB8Or38",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10123e20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Cell_TestFlagAny2AOr36Kind4_10123e20.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Cell_TestFlagAny2AOr36Kind4",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -59787,6 +62456,26 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "10124ad0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMouse_CTkMouse_OnMButtonDown_10124ad0.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMouse_CTkMouse_OnMButtonDown",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "10124b50": {
@@ -60628,6 +63317,75 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10129b40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMsgWinData_CTkMsgWinData_line_passes_filter_10129b40.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CTkMsgWinData_CTkMsgWinData_line_passes_filter",
+  "ret": "u8",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10129b80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMsgWinData_CTkMsgWinData_line_is_target_kind_10129b80.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CTkMsgWinData_CTkMsgWinData_line_is_target_kind",
+  "ret": "u32",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10129bb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMsgWinData_fn_10129bb0_10129bb0.h",
+  "n_in": 5,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "CTkMsgWinData_fn_10129bb0",
+  "ret": "u8",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10129c20": {
   "arg_types": [
    "unsigned char *",
@@ -61278,6 +64036,24 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1012bf50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TargetMenu_ClearEntry1Flags_1012bf50.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TargetMenu_ClearEntry1Flags",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1012c210": {
   "arg_types": [
    "uint32_t",
@@ -61293,6 +64069,24 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "NetCellFont_ClearWords_wrapper_g",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1012c270": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "menu_eventtim_OnInitialUpdatePrimitive_1012c270.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "menu_eventtim_OnInitialUpdatePrimitive",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -61354,6 +64148,24 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "NetCellFont_ClearWords_wrapper_f",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1012c970": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "menu_holdtime_OnInitialUpdatePrimitive_1012c970.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "menu_holdtime_OnInitialUpdatePrimitive",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -62024,6 +64836,25 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10130390": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenu_ClearThenSetGlobal_10130390.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "TargetMenu_ClearThenSetGlobal",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101304a0": {
   "arg_types": [
    "uint32_t",
@@ -62575,6 +65406,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101339f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkInspect_CTkInspect_is_inspected_actor_valid_101339f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkInspect_CTkInspect_is_inspected_actor_valid",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10133a40": {
   "arg_types": [
    "unsigned char *",
@@ -62796,6 +65646,44 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10135850": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkInspect_reset_wrapper_10135850.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInspect_reset_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101358a0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_YkWndItemCtrlEquip_dtor_stub_101358a0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_YkWndItemCtrlEquip_dtor_stub",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101358b0": {
@@ -63184,6 +66072,29 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10138800": {
+  "arg_types": [
+   "struct CTkFullLog *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_10138800.h",
+  "n_in": 4,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101388d0": {
   "arg_types": [
    "uint32_t",
@@ -63220,6 +66131,27 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10138960": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_fulllog_ctor_10138960.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_fulllog_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101389b0": {
@@ -63588,6 +66520,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1013aa60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TkInit_inner_step_1013aa60.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "TkInit_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1013aa80": {
   "arg_types": [
    "uint32_t *"
@@ -63637,6 +66588,25 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "1013ab20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkItemInfo_Clear_1013ab20.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkItemInfo_Clear",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "1013ab50": {
@@ -63707,6 +66677,27 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1013be50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkItemInfo_do_ClearWords_1013be50.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkItemInfo_do_ClearWords",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1013bf40": {
   "arg_types": [
@@ -64272,6 +67263,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10141860": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper_10141860.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10141900": {
   "arg_types": [],
   "block_entries": false,
@@ -64438,6 +67449,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "CTkMenuWind_forward_indirect_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10141f50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SynthFavoriteToggleMenuSubA_wraps_zone_is_monstrosity_lobby_10141f50.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "SynthFavoriteToggleMenuSubA_wraps_zone_is_monstrosity_lobby",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -65029,6 +68060,28 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "menu_mp_invnt_OnDrawPrimitive",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101436c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_mp_ctor_101436c0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "menu_mp_ctor",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -65697,6 +68750,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10148ed0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndList_Construct_10148ed0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndList_Construct",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10148f40": {
   "arg_types": [],
   "block_entries": false,
@@ -65773,6 +68846,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1014a170": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkPersona_ctor_step_InitBase_c_1014a170.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkPersona_ctor_step_InitBase_c",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1014a260": {
   "arg_types": [
    "uint32_t"
@@ -65820,6 +68913,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1014a7d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkPersona_ctor_step_InitBase_b_1014a7d0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkPersona_ctor_step_InitBase_b",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1014b630": {
   "arg_types": [],
   "block_entries": false,
@@ -65848,6 +68961,46 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1014b670": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkPersona_ctor_step_InitBase_a_1014b670.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkPersona_ctor_step_InitBase_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1014ba60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkPersona_ctor_step_InitBase_1014ba60.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkPersona_ctor_step_InitBase",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -66164,6 +69317,25 @@
   "n_plain": 0,
   "n_stack": 1,
   "name": "menu_query_fn_1014de90",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1014e020": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "menu_query_fn_1014e020_1014e020.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_query_fn_1014e020",
   "ret": "void",
   "self": false,
   "typed_class": true,
@@ -67602,6 +70774,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10154070": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenu_MessageSetCtor_10154070.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "TargetMenu_MessageSetCtor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101544f0": {
   "arg_types": [
    "unsigned char *",
@@ -68049,6 +71240,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "TargetMenuSubC_get_text_kind",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101550b0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "text_is_vowel_wrapper_101550b0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "text_is_vowel_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -68590,6 +71801,56 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10155ea0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenuSubF_do_InitTextRecord_10155ea0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 7,
+  "n_stack": 0,
+  "name": "TargetMenuSubF_do_InitTextRecord",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10155f00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenuSubF_do_InitTextRecordB_10155f00.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 8,
+  "n_stack": 0,
+  "name": "TargetMenuSubF_do_InitTextRecordB",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10155f60": {
   "arg_types": [
    "uint32_t",
@@ -68923,6 +72184,28 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "XiString_compute_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10156630": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenu_ConstructStringPair_10156630.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 4,
+  "n_stack": 0,
+  "name": "TargetMenu_ConstructStringPair",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -69585,6 +72868,26 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101575e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkInputCtrl_ctor_101575e0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101576f0": {
   "arg_types": [],
   "block_entries": false,
@@ -69893,6 +73196,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101578f0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkInputCtrl_Init_101578f0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_Init",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101579b0": {
   "arg_types": [
    "uint32_t *"
@@ -69921,6 +73242,84 @@
   "ret": "u32",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "10157d60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkInputCtrl_SearchTargetedAtelWork_10157d60.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_SearchTargetedAtelWork",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10158470": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkInputCtrl_HaveTarget_10158470.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_HaveTarget",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10158550": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkInputCtrl_CheckValidTarget_10158550.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_CheckValidTarget",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10159170": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkInputCtrl_fn_10159170_10159170.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkInputCtrl_fn_10159170",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "10159370": {
@@ -70210,6 +73609,26 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10159de0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CKaTarget_CheckValidTarget_10159de0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CKaTarget_CheckValidTarget",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10159e10": {
@@ -70568,6 +73987,43 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1015d830": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkItemData_ctor_on_static_object_1015d830.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkItemData_ctor_on_static_object",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1015d890": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkItemData_ctor_1015d890.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkItemData_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1015d900": {
   "arg_types": [
    "uint32_t *",
@@ -70862,6 +74318,127 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1015ee00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_GetDrawNext_1015ee00.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkMenuMng_GetDrawNext",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1015ee20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenu_GetNodeIfNotClosed_1015ee20.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "TargetMenu_GetNodeIfNotClosed",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1015f960": {
+  "arg_types": [
+   "uint32_t",
+   "struct CTkMenuMng *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu_1015f960.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1015f980": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec_1015f980.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1015f9c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenu_MenuGetLayoutWord_1015f9c0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "TargetMenu_MenuGetLayoutWord",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1015f9e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_CTkMenuMng_call_helper_for_OnCalc_1015f9e0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkMenuMng_CTkMenuMng_call_helper_for_OnCalc",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
  },
  "10160210": {
   "arg_types": [
@@ -71716,6 +75293,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10161850": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkDrawMessageWindow_ctor_wrapper_a_10161850.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkDrawMessageWindow_ctor_wrapper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10161870": {
   "arg_types": [
    "uint32_t *",
@@ -71816,6 +75412,25 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10161900": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkDrawMessageWindow_dtor_thunk_10161900.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkDrawMessageWindow_dtor_thunk",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10161b10": {
   "arg_types": [
    "unsigned char *",
@@ -71833,6 +75448,25 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10161b80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkDrawMessageWindow_ctor_wrapper_10161b80.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkDrawMessageWindow_ctor_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10161ba0": {
   "arg_types": [
@@ -71895,6 +75529,25 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "10161c10": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_CTkDrawMessageWindow_dtor_stub_10161c10.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_CTkDrawMessageWindow_dtor_stub",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "10161e40": {
@@ -72129,6 +75782,25 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10163090": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "TargetMenu_CtorZeroed_10163090.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "TargetMenu_CtorZeroed",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10163310": {
   "arg_types": [
@@ -74924,6 +78596,24 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10187050": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Env_ApplyRecord_10187050.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Env_ApplyRecord",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10187460": {
   "arg_types": [
    "uint32_t *",
@@ -74969,6 +78659,40 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "ZoneMap_GetCurrent",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10188910": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "ZoneMap_AppendToList_10188910.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "ZoneMap_AppendToList",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10188940": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiArea_Unlink_10188940.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiArea_Unlink",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -75524,6 +79248,23 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1018bb60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Weather_wraps_SetNormalized_1018bb60.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "Weather_wraps_SetNormalized",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1018bb80": {
   "arg_types": [
    "uint32_t",
@@ -75569,6 +79310,25 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "XiDateTime_ctor_v",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1018bbc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Time_SetNormalized_1018bbc0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "Time_SetNormalized",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -75915,6 +79675,43 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1018c1e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiDateTime_SetCurrentDateTime_1018c1e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiDateTime_SetCurrentDateTime",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1018c1f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiDateTime_XiDateTime_call_helper_1018c1f0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiDateTime_XiDateTime_call_helper",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "1018c4f0": {
   "arg_types": [],
   "block_entries": false,
@@ -76215,6 +80012,25 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "CXiSchStatus_set_unpack_source",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1018ce10": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CMoSchedularTask_Interpret_step_GetResult_1018ce10.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CMoSchedularTask_Interpret_step_GetResult",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -76821,6 +80637,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1018ee40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsCandidateMenu_ctor_1018ee40.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "FsCandidateMenu_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1018f000": {
   "arg_types": [],
   "block_entries": false,
@@ -77083,6 +80921,28 @@
   "n_plain": 3,
   "n_stack": 0,
   "name": "XiTextInputContext_displayText_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1018feb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "fn_1018feb0_1018feb0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "fn_1018feb0",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -77484,6 +81344,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10191c10": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsCSKSelect_OnDestroyPrimitive_10191c10.h",
+  "n_in": 3,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsCSKSelect_OnDestroyPrimitive",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10191c40": {
   "arg_types": [
    "uint32_t *"
@@ -77533,6 +81415,28 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10192490": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsCSKButtons_OnDestroyPrimitive_10192490.h",
+  "n_in": 3,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsCSKButtons_OnDestroyPrimitive",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10192c00": {
   "arg_types": [
    "uint32_t",
@@ -77563,6 +81467,48 @@
   "n_stack": 1,
   "name": "FsCSKButtons_OnDrawPrimitive_inner_step",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10192f10": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsCSKTools_OnDestroyPrimitive_10192f10.h",
+  "n_in": 3,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsCSKTools_OnDestroyPrimitive",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10193850": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "config_get_value_10193850.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "config_get_value",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -78020,6 +81966,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10197f50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsChatFilterConfigMenu_FsChatFilterConfigMenu_loadConfig_10197f50.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsChatFilterConfigMenu_FsChatFilterConfigMenu_loadConfig",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10198080": {
   "arg_types": [
    "unsigned char *",
@@ -78063,6 +82029,25 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10198370": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsKeyboardConfigMenuInterface_HardkeyInputs_10198370.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsKeyboardConfigMenuInterface_HardkeyInputs",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10198480": {
   "arg_types": [
@@ -78270,6 +82255,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101992e0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_FsLanguageConfigEngMenu_dtor_stub_101992e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_FsLanguageConfigEngMenu_dtor_stub",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10199350": {
   "arg_types": [],
   "block_entries": false,
@@ -78336,6 +82340,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10199770": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_FsLanguageConfigEngMenu_dtor_stub_a_10199770.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_FsLanguageConfigEngMenu_dtor_stub_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10199c90": {
   "arg_types": [
    "unsigned char *",
@@ -78392,6 +82415,99 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10199f80": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_forward_to_FsLanguageConfigEngMenu_dtor_stub_a_stub_10199f80.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_forward_to_FsLanguageConfigEngMenu_dtor_stub_a_stub",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10199fd0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsWindowConfigMenuSubC_DrawCursor_10199fd0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsWindowConfigMenuSubC_DrawCursor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1019a050": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_forward_to_FsLanguageConfigEngMenu_dtor_stub_a_stub_a_1019a050.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_forward_to_FsLanguageConfigEngMenu_dtor_stub_a_stub_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1019a0a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsWindowConfigMenuSubD_DrawCursor_1019a0a0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsWindowConfigMenuSubD_DrawCursor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1019a6e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "menu_windowps_fn_1019a6e0_1019a6e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_windowps_fn_1019a6e0",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "1019a7d0": {
   "arg_types": [
    "uint32_t",
@@ -78407,6 +82523,26 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "1019a810": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "menu_windowps_fn_1019a810_1019a810.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "menu_windowps_fn_1019a810",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "1019a860": {
@@ -78524,6 +82660,48 @@
   "self": false,
   "typed_class": true,
   "untyped_self": false
+ },
+ "1019c0c0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsLanguageConfigMenuSubA_OnInitialUpdatePrimitive_1019c0c0.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsLanguageConfigMenuSubA_OnInitialUpdatePrimitive",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1019c210": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsGlobalConfigMenu_OnInitialUpdatePrimitive_1019c210.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsGlobalConfigMenu_OnInitialUpdatePrimitive",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "1019c3a0": {
   "arg_types": [
@@ -78781,6 +82959,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1019d320": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Config_do_mouse_wheel_mode_is_camera_1019d320.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "Config_do_mouse_wheel_mode_is_camera",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1019d580": {
   "arg_types": [
    "uint32_t",
@@ -78796,6 +82993,25 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "FsKeyLayoutMenu_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1019d7b0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_FsLanguageConfigEngMenu_dtor_stub_b_1019d7b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "forward_to_FsLanguageConfigEngMenu_dtor_stub_b",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -79192,6 +83408,28 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "FsHistory_dtor_reset_member_helper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101a1500": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsHistory_getString_101a1500.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "FsHistory_getString",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -79615,6 +83853,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101a25d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsMacroContainer_setMacro_101a25d0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "FsMacroContainer_setMacro",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101a2870": {
   "arg_types": [
    "uint32_t *"
@@ -79915,6 +84173,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101a4750": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsMPaletteTwoMenu_fn_101a4750_101a4750.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsMPaletteTwoMenu_fn_101a4750",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101a47d0": {
   "arg_types": [
    "uint32_t *"
@@ -79931,6 +84207,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101a4e00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsMacroEditTwo_FsMacroEditTwo_OnDestroyPrimitive_101a4e00.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsMacroEditTwo_FsMacroEditTwo_OnDestroyPrimitive",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101a4e80": {
   "arg_types": [
    "uint32_t *"
@@ -79942,6 +84236,24 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "FsMacroEditOne_OnKeyDown_reset_member_helper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101a6100": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsMacroEditor_ctor_101a6100.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsMacroEditor_ctor",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -80044,6 +84356,26 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "101a7010": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuPrimitive_OnZoneChange_101a7010.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CTkMenuPrimitive_OnZoneChange",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101a7040": {
@@ -80216,6 +84548,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101a7d70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_wrapper_101a7d70.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101a7da0": {
   "arg_types": [
    "uint32_t"
@@ -80279,6 +84631,28 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "TextInputFiles_BuildSlotLinks",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101a85d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "macro_copy_name_checked_wrapper_101a85d0.h",
+  "n_in": 5,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "macro_copy_name_checked_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -80431,6 +84805,24 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "FsTextInput_noop_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101abbd0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsPhraseConstructor_setMaxPhraseLen_101abbd0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FsPhraseConstructor_setMaxPhraseLen",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -80885,6 +85277,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101adbd0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsPreParser__isIndexed_101adbd0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsPreParser__isIndexed",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101adc30": {
   "arg_types": [
    "unsigned char *",
@@ -80971,6 +85381,44 @@
   "n_plain": 6,
   "n_stack": 0,
   "name": "TextInputFiles_ShortcutSet",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101adfe0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply_101adfe0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101ae140": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsShortcutManager_Constructor_101ae140.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsShortcutManager_Constructor",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -81313,6 +85761,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101afce0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsKeyLayoutMenu_menu_key_topu_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "101afd10": {
   "arg_types": [
@@ -81862,6 +86330,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101b5020": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_MoveForward_101b5020.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "TextInputFiles_MoveForward",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101b5360": {
   "arg_types": [
    "uint32_t *"
@@ -82362,6 +86849,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101b72e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsTextInput_isIndexed_101b72e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsTextInput_isIndexed",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101b7870": {
   "arg_types": [
    "uint32_t"
@@ -82374,6 +86879,24 @@
   "n_stack": 0,
   "name": "FsTextInput_getTextColor",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101b7890": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsTextInput_clearDecidedString_101b7890.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "FsTextInput_clearDecidedString",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -82908,6 +87431,25 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "FsWordCompletion_get_entry_list",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101baed0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsWordCompletion_Construct_101baed0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsWordCompletion_Construct",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -83729,6 +88271,24 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101c4c50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileManager_fn_101c4c50_101c4c50.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiFileManager_fn_101c4c50",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101c4c60": {
   "arg_types": [
    "uint32_t *",
@@ -84410,6 +88970,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101c8fb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkChat_OnDrawPrimitive_shared_step_c_101c8fb0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CTkChat_OnDrawPrimitive_shared_step_c",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101c9270": {
   "arg_types": [
    "uint32_t",
@@ -84574,6 +89154,27 @@
   "n_plain": 0,
   "n_stack": 2,
   "name": "CTkChat_OnDrawPrimitive_shared_step_a",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101cb8a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a_101cb8a0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a",
   "ret": "u32",
   "self": false,
   "typed_class": false,
@@ -84810,6 +89411,116 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101cbe50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "player_is_on_chocobo_101cbe50.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "player_is_on_chocobo",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101cbe60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "player_is_on_mount_101cbe60.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "player_is_on_mount",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101cbe70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "call_player_actor_status_is_stub_101cbe70.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "call_player_actor_status_is_stub",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101cbe80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkEquip_CTkEquip_call_YkGetItemNo_101cbe80.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkEquip_CTkEquip_call_YkGetItemNo",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "101cbe90": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkMyroom_fn_101cbe90_101cbe90.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkMyroom_fn_101cbe90",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "101cbec0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "player_status_blocks_action_101cbec0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "player_status_blocks_action",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101cc040": {
   "arg_types": [
    "uint32_t"
@@ -84841,6 +89552,25 @@
   "n_stack": 1,
   "name": "player_in_mog_house_or_nomad",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101cc0a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gcConfInvisGet_101cc0a0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "gcConfInvisGet",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -84994,6 +89724,29 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101cc400": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndItemCtrlPlntSubC_do_call_helper_for_DrawPet_101cc400.h",
+  "n_in": 5,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlPlntSubC_do_call_helper_for_DrawPet",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "101cc470": {
   "arg_types": [
    "uint32_t",
@@ -85044,6 +89797,24 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101cc510": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101cc520": {
   "arg_types": [
    "uint32_t",
@@ -85059,6 +89830,24 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "101cc550": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "menu_raid2_fn_101cc550_101cc550.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "menu_raid2_fn_101cc550",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "101cc560": {
@@ -85907,6 +90696,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101cece0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FurnitureLocatedInfo_ctor_101cece0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FurnitureLocatedInfo_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101cecf0": {
   "arg_types": [
    "uint32_t",
@@ -86304,6 +91112,25 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "101d0a20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "JpegScreenshot_PutWordBE_101d0a20.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "JpegScreenshot_PutWordBE",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101d0a40": {
@@ -86765,6 +91592,25 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101d3290": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkMyroom_YkMyroom_is_own_mog_house_101d3290.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkMyroom_YkMyroom_is_own_mog_house",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101d3eb0": {
   "arg_types": [
    "unsigned char *"
@@ -86927,6 +91773,45 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101d5e40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkMyroom_fn_101d5e40_101d5e40.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkMyroom_fn_101d5e40",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "101d5ea0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkMyroom_Dislocate_101d5ea0.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkMyroom_Dislocate",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101d5ec0": {
   "arg_types": [
    "struct YkMyroom *",
@@ -87072,6 +91957,27 @@
   "ret": "void",
   "self": false,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "101d6be0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkMyroom_ctor_step_ClearWords_101d6be0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkMyroom_ctor_step_ClearWords",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101d6c80": {
@@ -87383,6 +92289,26 @@
   "n_stack": 0,
   "name": "YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step",
   "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101d7c10": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndAuctionMain_ctor_step_InitBase_101d7c10.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndAuctionMain_ctor_step_InitBase",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -88677,6 +93603,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101e1dc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkWndCombine_Recv_inner_step_shared_step_inner_step_101e1dc0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkWndCombine_Recv_inner_step_shared_step_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101e1e20": {
   "arg_types": [],
   "block_entries": false,
@@ -89932,6 +94877,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101eb7e0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndFriendMenuMess_ctor_101eb7e0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndFriendMenuMess_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101ebb60": {
   "arg_types": [
    "unsigned char *",
@@ -89968,6 +94933,27 @@
   "ret": "void",
   "self": true,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "101ec0d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndList_create_step_ClearWords_101ec0d0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndList_create_step_ClearWords",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101ec130": {
@@ -90038,6 +95024,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101ed070": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndGuildSellCtrl_SearchSell_101ed070.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndGuildSellCtrl_SearchSell",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "101ed530": {
   "arg_types": [
@@ -91793,6 +96799,26 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101fb710": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndTrack_ctor_101fb710.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndTrack_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101fb790": {
   "arg_types": [
    "uint32_t",
@@ -91847,6 +96873,26 @@
   "n_plain": 0,
   "n_stack": 4,
   "name": "menu_maplist_menu_maplist_step_Set_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101fcbc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndMapMain_init_fields_101fcbc0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndMapMain_init_fields",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -92450,6 +97496,25 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10203430": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkWindows_GetSelectedActer_10203430.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "YkWindows_GetSelectedActer",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102034a0": {
   "arg_types": [
    "uint32_t",
@@ -92465,6 +97530,46 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "YkWndPartyList_fn_102034a0",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "102034e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkWndPartyList_fn_102034e0_102034e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndPartyList_fn_102034e0",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10203500": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndPartyList_fn_10203500_10203500.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "YkWndPartyList_fn_10203500",
   "ret": "void",
   "self": false,
   "typed_class": true,
@@ -92505,6 +97610,30 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10203570": {
+  "arg_types": [
+   "struct menu_raid2 *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_raid2_fn_10203570_10203570.h",
+  "n_in": 2,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "menu_raid2_fn_10203570",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "102035c0": {
   "arg_types": [
    "uint32_t",
@@ -92523,6 +97652,30 @@
   "name": "menu_raid2_fn_102035c0",
   "ret": "u32",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10203630": {
+  "arg_types": [
+   "struct menu_raid2 *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_raid2_fn_10203630_10203630.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "menu_raid2_fn_10203630",
+  "ret": "u32",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },
@@ -92732,6 +97885,63 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "YkWndPartyLeader1_YkWndPartyLeader1_empty_vslot102",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10205d40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkWndPartyLeader1_fn_10205d40_10205d40.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndPartyLeader1_fn_10205d40",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10205e70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkWndPartyLeader1_YkWndPartyLeader1_OnDestroy_10205e70.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndPartyLeader1_YkWndPartyLeader1_OnDestroy",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "102060b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkWndPartyLeader1_fn_102060b0_102060b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndPartyLeader1_fn_102060b0",
   "ret": "void",
   "self": false,
   "typed_class": true,
@@ -93478,6 +98688,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "1020c470": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndSearchMenu_ctor_1020c470.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndSearchMenu_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1020cc30": {
   "arg_types": [
    "uint32_t",
@@ -93788,6 +99018,44 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "1020ed00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndSearchMain_wraps_InitBase_1020ed00.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndSearchMain_wraps_InitBase",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1020ede0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "menu_arealist_fn_1020ede0_1020ede0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_arealist_fn_1020ede0",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "1020f230": {
@@ -94222,6 +99490,27 @@
   "n_plain": 4,
   "n_stack": 0,
   "name": "YkZip_ctor_alt_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102117e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YkZip_ctor_inner_step_102117e0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 5,
+  "n_stack": 0,
+  "name": "YkZip_ctor_inner_step",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -94882,6 +100171,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102175c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FaqWndMainW_ctor_102175c0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FaqWndMainW_ctor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10217d10": {
   "arg_types": [],
   "block_entries": false,
@@ -95237,6 +100546,25 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "FaqHelp_ReturnTrue",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1021c010": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FaqHelp_ResetEntries_1021c010.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FaqHelp_ResetEntries",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -96664,6 +101992,23 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10222df0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_OnCalc_forward_helper_10222df0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkMenuMng_OnCalc_forward_helper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10222e00": {
   "arg_types": [],
   "block_entries": false,
@@ -96673,6 +102018,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "RecvBattleCalc2_noop_helper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102231f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "MenuPanels_IsListedIdFlagged_102231f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "MenuPanels_IsListedIdFlagged",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -97135,6 +102500,45 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10225650": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "KaMenuAbilitySelSubA_OnKeyDown_shared_step_10225650.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KaMenuAbilitySelSubA_OnKeyDown_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10225680": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_abisortw_fn_10225680_10225680.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "menu_abisortw_fn_10225680",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "102256c0": {
   "arg_types": [
    "uint32_t",
@@ -97287,6 +102691,23 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "recv_0x119_abil_recast_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10226540": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_OnCalc_forward_helper_a_10226540.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkMenuMng_OnCalc_forward_helper_a",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -97514,6 +102935,24 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "KaMenuBuff_LBoxOnDrawCalc_get_member_helper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10227120": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "KaMenuBuff_LBoxOnDrawCalc_call_helper_helper_10227120.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "KaMenuBuff_LBoxOnDrawCalc_call_helper_helper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -98817,6 +104256,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10230a60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "get_do_get_job_level_wrapper_b_inner_step_inner_step_10230a60.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "get_do_get_job_level_wrapper_b_inner_step_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10230a80": {
   "arg_types": [
    "uint32_t",
@@ -99672,6 +105131,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1023df00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "IwClearCharInfo_1023df00.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "IwClearCharInfo",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1023e4c0": {
   "arg_types": [
    "uint32_t *"
@@ -99683,6 +105162,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "free_IwGetPolIrcStts_1023e4c0",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1023e850": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CIwHnList_Constructor_1023e850.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CIwHnList_Constructor",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -99839,6 +105338,24 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10240880": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "item_data_files_close_inner_step_10240880.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "item_data_files_close_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10240b20": {
   "arg_types": [
@@ -100039,6 +105556,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102445a0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileImpl_swap_header_words_102445a0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiFileImpl_swap_header_words",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102445c0": {
   "arg_types": [
    "uint32_t",
@@ -100127,6 +105664,27 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10244e10": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkZip_Construct_10244e10.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkZip_Construct",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10244e70": {
   "arg_types": [
    "uint32_t"
@@ -100186,6 +105744,27 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "LobbyThread_NoOp",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10244f50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_chswin_ctor_10244f50.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "menu_chswin_ctor",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -100447,6 +106026,47 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10246020": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqsSeStop_10246020.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "SqsSeStop",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102460c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "se_do_NextSequence_a_102460c0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "se_do_NextSequence_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10246180": {
   "arg_types": [
    "uint32_t",
@@ -100462,6 +106082,65 @@
   "n_stack": 3,
   "name": "LobbyThread_QueryChannels",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10246310": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "LobbyThread_SendCmd3_10246310.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "LobbyThread_SendCmd3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10246340": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqsSeVolumeDirect_send_command_10246340.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "SqsSeVolumeDirect_send_command",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10246370": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqsSeVolumeFadeOut_10246370.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "SqsSeVolumeFadeOut",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -100483,6 +106162,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102463e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "LobbyThread_SendCmd6_102463e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "LobbyThread_SendCmd6",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10246710": {
   "arg_types": [
    "uint32_t",
@@ -100496,6 +106194,82 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "XiEvent_CodeMusicControl_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10246790": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqsMusicVolumeTranslate_10246790.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "SqsMusicVolumeTranslate",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102467c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqsMusicVolumeFadeOut_102467c0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "SqsMusicVolumeFadeOut",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102467f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "OnMove_wraps_SqsIopCommandEntry_102467f0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "OnMove_wraps_SqsIopCommandEntry",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10246810": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "LobbyThread_SendCmd11_10246810.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "LobbyThread_SendCmd11",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -100548,6 +106322,25 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "LobbyThread_get_global_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102468d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqsIopCommandEntry_wrapper_102468d0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "SqsIopCommandEntry_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -101282,6 +107075,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102509e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "StAvatar_SetModelFlags_102509e0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "StAvatar_SetModelFlags",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10250a60": {
   "arg_types": [
    "uint32_t *",
@@ -101770,6 +107582,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10252ab0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "game_get_global_indirect_h_wrapper_10252ab0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "game_get_global_indirect_h_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10252ca0": {
   "arg_types": [
    "uint32_t"
@@ -101910,6 +107741,24 @@
   "n_stack": 1,
   "name": "XiInfo_Read",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102536c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "call_XiInfoRead_stub_a_102536c0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "call_XiInfoRead_stub_a",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -103082,6 +108931,45 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10257ba0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "DmsgText_BindSource_wrapper_10257ba0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "DmsgText_BindSource_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10257bc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "DmsgText_BindSource_10257bc0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "DmsgText_BindSource",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10257be0": {
   "arg_types": [
    "uint32_t",
@@ -103206,6 +109094,26 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "DmsgText_GetDwordEntry_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10257d60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "DmsgText_GetEntryPtr_method_10257d60.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "DmsgText_GetEntryPtr_method",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -103666,6 +109574,25 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "DmsgText_GetText14",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10258bb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiString_c_str_wrapper_10258bb0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "XiString_c_str_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -104934,6 +110861,44 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "mouse_wheel_mode_is_camera",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025e090": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "control_stick_vector_get_1025e090.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "control_stick_vector_get",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025e0b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "control_stick_vector_set_1025e0b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "control_stick_vector_set",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -106936,6 +112901,26 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1026a2a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CMediaType_operator_ne_1026a2a0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CMediaType_operator_ne",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1026a300": {
   "arg_types": [
    "unsigned char *",
@@ -108726,6 +114711,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10272650": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "StAvatar_SetEntryFlag_10272650.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "StAvatar_SetEntryFlag",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102726b0": {
   "arg_types": [
    "uint32_t",
@@ -110372,6 +116376,106 @@
   "n_stack": 3,
   "name": "sqmdModel_GetItemName",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10279b20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmdModel_GetItemName_wrapper_a_10279b20.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "sqmdModel_GetItemName_wrapper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10279b40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmdModel_GetShaderName_10279b40.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "sqmdModel_GetShaderName",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10279b60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqmdModel_GetItemNameKind3_10279b60.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "SqmdModel_GetItemNameKind3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10279b80": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmdModel_GetItemName_wrapper_b_10279b80.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "sqmdModel_GetItemName_wrapper_b",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10279ba0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmdModel_GetItemName_wrapper_10279ba0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "sqmdModel_GetItemName_wrapper",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -114644,6 +120748,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102964c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmoChannelReadSQO_forward_indirect_a_shared_step_102964c0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "sqmoChannelReadSQO_forward_indirect_a_shared_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102964e0": {
   "arg_types": [
    "uint32_t",
@@ -114839,6 +120962,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10296c40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step_wrapper_10296c40.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 4,
+  "n_stack": 0,
+  "name": "sqmoChannelReadSQO_forward_indirect_a_shared_step_shared_step_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10296c70": {
   "arg_types": [
    "uint32_t",
@@ -114856,6 +121001,28 @@
   "n_plain": 0,
   "n_stack": 4,
   "name": "SqMatrix3_float_math_small",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10296cb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmoChannelReadSQO_forward_indirect_a_shared_step_wrapper_10296cb0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 4,
+  "n_stack": 0,
+  "name": "sqmoChannelReadSQO_forward_indirect_a_shared_step_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -117109,6 +123276,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102b9310": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step_102b9310.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102b9460": {
   "arg_types": [
    "uint32_t",
@@ -117572,6 +123758,27 @@
   "n_stack": 0,
   "name": "sqshQuadMeshCalcVertexIndices_logic_small_o",
   "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102bc670": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqshQuadMeshCalcVertexIndices_logic_small_p_102bc670.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_p",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -118987,6 +125194,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102c44e4": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "png_memcpy_check_102c44e4.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 4,
+  "n_stack": 0,
+  "name": "png_memcpy_check",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102c44f9": {
   "arg_types": [
    "uint32_t",
@@ -119115,6 +125344,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102c7b06": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "png_set_bKGD_102c7b06.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "png_set_bKGD",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102c828e": {
   "arg_types": [
    "uint32_t",
@@ -119170,6 +125420,27 @@
   "n_plain": 5,
   "n_stack": 0,
   "name": "png_set_pHYs",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102c84df": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "png_set_sBIT_102c84df.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "png_set_sBIT",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -124981,6 +131252,25 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10312b13": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_allshl_fragment_10312b13_10312b13.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "free_allshl_fragment_10312b13",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10312b5c": {
   "arg_types": [

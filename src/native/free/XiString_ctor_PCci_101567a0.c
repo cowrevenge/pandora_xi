@@ -35,7 +35,7 @@ const uint32_t limit = xi_ld32(self + (20));
          push ecx   ; dest
          call _strncpy
        cdecl: caller pops, arguments are (dest, source, count). */
-    fn_10312090(dest, source, count, eax, edx, &pnx_callee_edx);
+    fn_10312090(dest, source, count, 0u, 0u, &pnx_callee_edx);
 
     /* Original after the call:
          add esp, 0xc

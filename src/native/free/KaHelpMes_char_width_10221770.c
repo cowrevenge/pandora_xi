@@ -25,7 +25,7 @@ const unsigned char *buf = pnx_sp0 - (8);
      *   first argument  = param
      *   second argument = buf
      */
-    font_char_advance(param, (uint32_t)(uintptr_t)(buf), eax, &pnx_callee_edx);
+    font_char_advance(param, (uint32_t)(uintptr_t)(buf), 0u, &pnx_callee_edx);
 
     /* Original: mov eax, dword ptr [esp + 8] after the call, which is buf. */
     return xi_ld32(pnx_sp0 + (-8));

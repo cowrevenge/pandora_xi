@@ -1,12 +1,12 @@
 {
-  "class": "untyped fields (goal step 1)",
-  "class_reason": "the miner could not see a float store through self (wrf32 and wrf64 were absent from OPS) nor an address-taken member, and threw away the vtable word it had already detected, so 435 units waited on fields nobody had asked about",
-  "native_delta": 2,
-  "gold_delta": 2,
-  "judged_delta": 2,
-  "x64_before": 1,
+  "class": "guest call bridge target not native yet (3585 units, the largest)",
+  "class_reason": "censused instead of guessing - 41 units were refused for exactly one clause (a bridge to a block-entry callee never passed the entry parameter) while the direct-call path had answered that same parameter since pass 9, and the type-deficit rule admitted only 2 of the 4 groups the machinery fills",
+  "native_delta": 297,
+  "gold_delta": 0,
+  "judged_delta": 0,
+  "x64_before": 4,
   "x64_after": 0,
-  "choices": "address-taken members get a subobject kind (uint8_t member plus an UNKNOWN row) instead of pasting int",
-  "recorded_at": "2026-12-11 08:33 JST",
-  "recorded_at_commit": "e3ee501"
+  "choices": "the bridge path answers pnx_entry with 0u exactly as fill_reg_tail does",
+  "recorded_at": "2026-12-11 09:28 JST",
+  "recorded_at_commit": "3eeddcf"
 }

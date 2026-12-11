@@ -6,7 +6,7 @@
 uint32_t Acter_GetMaskedFlagByte_wrapper(uint32_t eax)
 {
     uint32_t pnx_callee_eax = 0u;
-(Acter_GetMaskedFlagByte(eax, &pnx_callee_eax), 0u);
+(Acter_GetMaskedFlagByte(0u, &pnx_callee_eax), 0u);
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x1048080Cu));
     const uint8_t al = (uint8_t)eax;

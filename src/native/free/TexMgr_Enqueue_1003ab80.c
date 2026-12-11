@@ -1,0 +1,17 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003ab80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "TexMgr_Enqueue_1003ab80.h"
+#include "TexMgr_set_tail_link_1003ab40.h"
+
+void TexMgr_Enqueue(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(1));
+      (TexMgr_set_tail_link(in_ecx, 0u, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

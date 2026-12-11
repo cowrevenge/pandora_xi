@@ -6,7 +6,7 @@
 uint32_t TargetMenu_FindRange_wrapper(uint32_t param, uint32_t eax, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-TargetMenu_FindRange(param, edx, &pnx_callee_edx);
+TargetMenu_FindRange(param, 0u, &pnx_callee_edx);
 
 
     eax = (eax & 0xFFFFFF00u) | (uint32_t)((eax != 0u) ? 1u : 0u);

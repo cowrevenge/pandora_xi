@@ -1,0 +1,15 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10312b13.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "free_allshl_fragment_10312b13_10312b13.h"
+#include "free_isctype_mb_test_10312b5c_10312b5c.h"
+
+void free_allshl_fragment_10312b13(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    free_isctype_mb_test_10312b5c(0u, param_1, 0, 4, 0u);
+      return;
+/* COW_LIFTED END */
+}

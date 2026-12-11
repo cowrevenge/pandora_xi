@@ -14,7 +14,7 @@ uint32_t callee_result;
     uint32_t param3;
     uint32_t mask;
 
-    (module_bit_math_routine_b(arg1, arg2, eax, &pnx_callee_eax), 0u);
+    (module_bit_math_routine_b(arg1, arg2, 0u, &pnx_callee_eax), 0u);
 
     callee_result = in_eax;
     param3 = arg_0xc;

@@ -13,7 +13,7 @@ if ((uint8_t)param < 0xCu)
          * so the callee sees eax = param as well as the stack argument.
          */
         *out_eax = param;
-        return menu_mp_fn_100fd4c0(param, eax);
+        return menu_mp_fn_100fd4c0(param, 0u);
     }
 
     /*

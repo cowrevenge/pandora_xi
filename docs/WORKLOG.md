@@ -1362,3 +1362,80 @@ not native yet` 3,585 as a release order (hot callees `0x102858b0` 122, `0x10118
 977-caller chain behind `0x10311bf0`), `guest plumbing` 1,331, SIMD 152, `esp used beyond a push or a
 slot` 147, the 29 uncovered bridge types, the import and virtual-call decisions, and the DAT loader
 (step 3, still NOT STARTED) which owns the two zeros in `runtime/xi_image.c` and `types/FIXUPS.csv`.
+
+## Pass 17 - the biggest blocker, censused before it was touched
+
+**Board:** native **6,731 / 21,505 (31.3%)**, judged gold **4,554 (21.2%)**, classes 431 / 497,
+x64 errors **4 -> 0**, x86 errors **4 -> 0**, pointer-width warnings 0, DLL LINKED (7,493 objects).
+Native moved **6,434 -> 6,731 (+297)**; judged gold did not move, and that is reported rather than
+dressed up - 334 of the newly released units are queued for the judge and about 34 have been graded,
+none gold yet. `Last pass: guest call bridge target not native yet (3585 units, the largest)`.
+
+### The class was measured, not attacked
+
+`bridge target not native yet` is the largest blocker (3,585 units), so `build/price_bridge_needs.py`
+asked what the TARGETS themselves need. Of the top 60 targets: 1,693 caller-units wait on a target
+that itself refuses (a dependency order, not a cause), and **41 units are refused for exactly one
+clause** - `bridge target 0x100743d0 is a block-entry unit (needs the entry parameter)`. All 22 such
+targets are **already native**. Nothing was missing but a parameter.
+
+### Rule 1: the bridge path had never asked the question the direct path answers
+
+A block-entry unit declares the harness's entry-block address as its **first** parameter (`uint32_t
+pnx_entry`; the body dispatches `switch (pnx_entry)` and 0 matches no case, so a normal call runs the
+normal entry - lines 940-946, 2757). The direct-call path has answered that parameter since pass 9:
+`fill_reg_tail` emits `0u` and records the claim. The bridge path just refused. So it now answers it
+the same way, and counts it in `declared` so the arity arithmetic stays honest. `consent` in the
+control checks both paths still say it - the failure mode of this rule is the two halves disagreeing.
+
+### Rule 2: the deficit rule counted two of four groups
+
+Releasing rule 1 exposed the next clause, with arithmetic that explains itself:
+
+    bridge target 0x100743d0 declares 14 parameter type(s) for 2 argument(s): 6 accounted for by its
+    5 register out-parameter(s) and the object, so 8 typed parameter(s) have no type in any table
+
+That callee is `self=True, n_plain=0, n_stack=0, n_in=7, n_outs=5` and its `arg_types` is 14 long:
+1 entry + 1 object + 7 register inputs + 5 register outputs. Four groups in it are **not the
+caller's to hand**: the register outputs (admitted in pass 12), the object (pass 9), the register
+inputs (appended by the same loop that appends the outputs, typed `uint32_t` by the entry, and filled
+from the values the call helper named), and the entry parameter (this pass). The rule knew two of the
+four. Admitting all four is arithmetic; the residue is still refused with its count named, and
+anything the machinery cannot name is still refused downstream by `conv_args`.
+
+### Goal step 4: 4 x64 and 4 x86 errors, both real generator bugs
+
+`build/dbg_shape.py` (generalised from the pass-16 hook tool: it instruments every `out =` inside
+`transpile()` and names the first one that produces a shape) identified both.
+
+1. **`use of undeclared identifier 'of'`** (3 units). A callee declares `in_cf, in_of, in_pf, in_sf,
+   in_zf`; to fill a register input `fill_reg_tail` asked "does the caller have a local of that
+   name?" by searching the body **with the vendor comments in it** - and the lifted comment blocks are
+   English prose ("machine translation of the decompiler's output, including its control flow", "the
+   `rep movsd` of 11 dwords"). It matched the word **of** and emitted it as a value. `if`, `cf`,
+   `sf`, `zf`, `pf`, `df` are all English too. Now the name must be one the body DECLARES and the
+   search runs on comments removed. The control's `prose` arm insists the word is still present in
+   the units' text, so the arm cannot pass by the case disappearing.
+2. **`call to undeclared function 'pnx'`** plus five follow-on syntax errors (1 unit). The bridge
+   loop sorted its sites with `key=lambda a: a[3]` - but `find_bridge_sites` yields
+   `(tgt, values, regs, is_tail, s, e)`, so **`a[3]` is `is_tail`, a bool**, not the position. The
+   intent was "replace right to left so the earlier spans stay valid"; what the code did was put tail
+   bridges first and leave the rest ascending, so a unit with two bridges rewrote the later one and
+   then used a span measured against text that no longer existed - a bridge call landed **inside
+   another call's scratch slot**. Sort on `a[4]`.
+
+### Queue, kept durable
+
+334 units have moved bytes since the pass opened and are queued (`build/judge_priority.json`, and the
+187 from pass 16 in `notes/requeue_shim_arity.txt`). They are counted as compiled-not-judged, not as
+judged: 2,914 rows are owed a verdict and the loop is resumable. `judge_loop` at `JBATCH 6, JBUDGET
+95, JBPROVE 55` is the setting that fits this shell's cap; larger batches time out and the loop then
+retries singly, which is slow but never wrong.
+
+### Controls: 18, and two new ones
+
+`bridge_block_entry` derives its positives from the VENDOR SOURCE (units that bridge to a native
+block-entry callee) so it cannot go stale, requires a minimum number to actually ship so it cannot
+pass by finding nothing, and its negative removes both hunks in memory. `released_units` checks the
+flag-word and span rules the same way, with a `prose` arm and two negative arms that both bite. All
+18 pass against the shipped text.

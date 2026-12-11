@@ -8,7 +8,7 @@ uint32_t cmdf_COM_STATUSOFF_wrapper(uint32_t eax, uint32_t ecx, uint32_t in_eax)
 {
     uint32_t pnx_callee_eax = 0u;
 /* 10080ce0: call 0x10080d00 */
-    (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(eax, &pnx_callee_eax), 0u);
+    (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(0u, &pnx_callee_eax), 0u);
 
     /* 10080ce5: and eax, 0xffbf
        The original is a full 32-bit AND.  Apply it directly to the eax

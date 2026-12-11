@@ -6,7 +6,7 @@
 uint32_t AtelIdle_global_state_small(uint32_t eax, uint32_t edx_after_call, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-(content_touch_globals_indirect(eax, &pnx_callee_eax), 0u);
+(content_touch_globals_indirect(0u, &pnx_callee_eax), 0u);
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10480980u));
 

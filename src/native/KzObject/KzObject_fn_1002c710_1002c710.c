@@ -54,7 +54,7 @@ uint32_t p;
      * had in ecx.
      */
     arg0 = arg_0x4;
-    result = KzObject_KzObject_set_parts_flag_on(XI_CAST(struct KzObject *, ecx), arg0, edx, edx, &pnx_callee_edx);
+    result = KzObject_KzObject_set_parts_flag_on(XI_CAST(struct KzObject *, ecx), arg0, 0u, 0u, &pnx_callee_edx);
 
     /*
      * The tail callee's ret 4 has already updated in_edx to the value left by

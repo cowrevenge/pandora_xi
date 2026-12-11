@@ -24,7 +24,7 @@ const uint32_t obj = (XI_GLOBAL(uint32_t, 0x105781CCu));
      * The original does not set ecx before the call, so pass the caller's ecx through.
      * It ends in a bare ret, so the caller pops any stack arguments (none here).
      */
-    const uint32_t callee_result = (CTkMenuMng_CTkMenuMng_IsHideMode(XI_CAST(uint32_t *, in_ecx), eax, &pnx_callee_eax), 0u);
+    const uint32_t callee_result = (CTkMenuMng_CTkMenuMng_IsHideMode(XI_CAST(uint32_t *, in_ecx), 0u, &pnx_callee_eax), 0u);
 
     /*
      * test al, al / setne al:
