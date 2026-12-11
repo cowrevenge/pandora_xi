@@ -411,7 +411,56 @@ def callee_param_types(header_name, fname):
     return out
 
 
-def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None):
+def callee_param_proved_unused(callee, entry, name):
+    """Does the callee's OWN generated unit never read this parameter after declaring it?
+
+    Used for one thing: a value that comes INTO the callee (the FPU control word). If the text we
+    wrote for that callee mentions the name nowhere except its declaration and the shim that calls it,
+    the value cannot reach a branch, a store or a return, and supplying a constant is not a guess. If
+    it does read it - Mat4_PreMultiply uses pnx_fcw 28 times - we have no x87 state here and the call
+    keeps refusing, which is the honest answer until the x87 decision is made.
+
+    The unit file is named `<name>_<entry>.c` (the entry is in the file name, not in the registry
+    value), so it is found by that suffix - looking for `<name>.c` found nothing and made every callee
+    look like it read the parameter.
+    """
+    if not callee or not entry:
+        return False
+    nm = callee.get('name') or ''
+    p = _header_index().get(callee.get('header') or '')
+    dirs = [os.path.dirname(p)] if p else []
+    dirs.append(NATIVE)
+    src = None
+    for d in dirs:
+        if not d or not os.path.isdir(d):
+            continue
+        for f in os.listdir(d):
+            if f.endswith('_%s.c' % entry) and (not nm or f.startswith(nm)):
+                src = os.path.join(d, f)
+                break
+        if src:
+            break
+    if not src:
+        return False
+    try:
+        t = open(src, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return False
+    t = re.sub(r'/\*.*?\*/', ' ', t, flags=re.S)
+    t = re.sub(r'//[^\n]*', ' ', t)
+    hits = [m.start() for m in re.finditer(r'(?<![\w.])%s\b' % re.escape(name), t)]
+    if not hits:
+        return False
+    # the prototype and the shim call are where a declaration legitimately mentions the name; a read
+    # is a use somewhere else in the file
+    other = [h for h in hits
+             if not re.search(r'[\w\s\*%s]*\b%s\b\s*(?:,|\))' % (re.escape(name), re.escape(name)),
+                              t[max(0, h - 120):h + 120])]
+    return not other
+
+
+def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
+                  callee=None, callee_entry=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -419,7 +468,7 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
     the judge is there to catch, not the generator.
     """
     vals, notes = [], []
-    for pn in tail:
+    for _ti, pn in enumerate(tail):
         if pn == 'pnx_entry':
             # the block-entry address: 0 matches no case, so the callee runs its normal entry
             vals.append('0u')
@@ -488,6 +537,43 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             notes.append('drops the callee register output %s into %s (the call helper never '
                          'modelled register effects, and nobody here reads it)' % (reg, nm))
             continue
+        # The x87 state the callee shares. The header we wrote for IT is the evidence, and the three
+        # slots are not the same question: `double *pnx_st` and `unsigned *pnx_top` are pointers, so
+        # the callee WRITES them, and a scratch local answers that exactly the way the register-output
+        # path does. Only `uint32_t pnx_fcw` comes in, and for that the callees own unit has to prove it
+        # never reads it. 64 of 64 callees declare st/top by pointer (build/price_x87_slots.py); 15 of
+        # 64 never read fcw (build/price_x87_fcw_used.py). Anything else keeps refusing, naming what was
+        # checked - this rule admits the slots we can prove, not the whole class.
+        if pn in ('pnx_st', 'pnx_top', 'pnx_fcw'):
+            _ty = (ptypes[_ti] if ptypes and _ti < len(ptypes) else '') or ''
+            if not _ty and callee:
+                # the call site did not carry the declared types for this position; the header we wrote
+                # for this callee still says what they are, and that text is the evidence
+                _all = callee_param_types(callee.get('header'), callee.get('name')) or []
+                # `tail` is the callee's LAST parameters, so index from the end of the declared list
+                _ty = (_all[len(_all) - len(tail) + _ti]
+                       if _all and len(_all) >= len(tail) else '') or ''
+            if _ty.rstrip().endswith('*'):
+                # the prefix is `pnx_` (four characters); slicing five named every slot local
+                # pnx_callee_t, which is what the first version of this rule shipped
+                _reg = pn[4:]
+                _base = _ty.rstrip()[:-1].strip() or 'uint32_t'
+                _zero = '0.0' if _base.startswith(('double', 'float', 'long double')) else '0u'
+                _nm = scratch.setdefault(pn, ('pnx_callee_%s' % _reg, _base, _zero))
+                _nm = _nm[0] if isinstance(_nm, tuple) else _nm
+                vals.append('&' + _nm)
+                notes.append('gives the callee its x87 slot %s as the scratch local &%s (its header '
+                             'declares %s, so the callee writes it and this unit never reads it)'
+                             % (pn, _nm, _ty.strip()))
+                continue
+            if pn == 'pnx_fcw' and callee_param_proved_unused(callee, callee_entry, 'pnx_fcw'):
+                vals.append('0u')
+                notes.append('gives the callee 0u for pnx_fcw: its own unit never reads it outside the '
+                             'declaration, so the value cannot reach a branch, a store or a return')
+                continue
+            return None, ('callee reads x87 state we do not model (%s declared %s%s)'
+                          % (pn, _ty.strip() or 'an unknown type',
+                             '' if pn != 'pnx_fcw' else ', and it reads it'))
         return None, 'callee parameter %s is neither a register slot we model nor a call argument' % pn
     # The callee DECLARED these parameters. A value that is a pointer by our own type claim must
     # cross to the integer the callee asked for, and a pointer parameter wants the boundary form -
@@ -2094,6 +2180,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # --- real calls for the positional helpers (module docstring of find_call_sites explains the
     # safety rules). The callee's declared inputs must match the values the call site actually has.
     _callee_scratch = {}
+    # scratch locals can now carry a type: a callee that writes `double *pnx_st` needs a double, and
+    # handing it the address of a uint32_t is a type error at both arches. A plain string value keeps
+    # the old uint32_t spelling byte-for-byte, so units already judged do not move.
     # `conv_args` is where a call is decided, and the two callers only know it returned None - so the
     # REASON died there and the census filed three different failures under one label. One slot, read
     # by the caller that asks.
@@ -2176,7 +2265,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # and (because those counters do not cover them) the x87 state the callee shares
             vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch, regvals,
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
-                                        _ptr_arg_names)
+                                        _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt)
             if vals is None:
                 _conv_reason.append('the callee declares %s and %s'
                                     % (', '.join(params[len(_out):])[:70],
@@ -3190,8 +3279,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                              'guest used its address as data (through uintptr_t)' % _ptr_fixed)
 
     if _callee_scratch:
-        native_body = ''.join('    uint32_t %s = 0u;\n' % s
-                              for s in sorted(_callee_scratch.values())) + native_body
+        def _scratch_line(_v):
+            if isinstance(_v, tuple):
+                _nm, _ty, _zero = _v
+                return '    %s %s = %s;\n' % (_ty, _nm, _zero)
+            return '    uint32_t %s = 0u;\n' % _v
+        native_body = ''.join(_scratch_line(v)
+                              for _k, v in sorted(_callee_scratch.items())) + native_body
         hazards_frame.append('declares %d scratch local(s) for register values a callee writes that '
                              'this unit never reads' % len(_callee_scratch))
     # a rewrite that removes a statement can cut a vendor comment block in half (the tail-call
