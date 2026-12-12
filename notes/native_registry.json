@@ -231258,6 +231258,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1027cc40": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_a_1027cc40.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1027cc70": {
   "arg_types": [
    "uint32_t",
@@ -234128,6 +234148,26 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "SqopSystem_compute_indirect",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10289ad0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqopSystemTrackAdd_10289ad0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "sqopSystemTrackAdd",
   "ret": "void",
   "self": false,
   "typed_class": false,
