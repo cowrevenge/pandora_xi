@@ -158,37 +158,38 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 51.2% native, 22.5% judged gold
 
-x64 DLL: LINKED (11,260 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 11,117 units on disk)
+x64 DLL: LINKED (11,275 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 11,120 units on disk)
 
 ```
-native   ##########..........  51.2%  11,005 / 21,505 functions
+native   ##########..........  51.2%  11,008 / 21,505 functions
 judged   #####...............  22.5%  4,846 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 11,005 | 51.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 11,008 | 51.2% |
 | of which judged gold | 4,846 | 44.0% |
-| compiled x64, not judged yet | 6,271 | 29.2% |
-| judged, failed (vendor lift is the reference) | 5,512 | 25.6% |
-| still vendor lift, not native yet | 10,500 | 48.8% |
+| compiled x64, not judged yet | 6,274 | 29.2% |
+| judged, failed (vendor lift is the reference) | 6,057 | 28.2% |
+| still vendor lift, not native yet | 10,497 | 48.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 112 still guest-shaped and listed) | 11,117 |
-| Registry entries (what nativeize shipped) | 11,117 |
+| Units on disk (generated, incl. 112 still guest-shaped and listed) | 11,120 |
+| Registry entries (what nativeize shipped) | 11,120 |
 | Classes typed / total known | 431 / 497 |
 | Fields typed (pointer / float / int) | 546 / 453 / 2,908 |
 | Unknown fields | 2,041 |
 | Conflicts | 1,015 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 69,712 |
+| HAZARDS.csv rows | 69,778 |
 
 Biggest blockers (top 6, units each): guest plumbing left after rewrite 1,500 | guest call: bridge target not native yet 1,387 | SIMD state not modelled 152 | callee 0x102858b0 not native yet (cow_cdecl); ca 121 | callee 0x10311bfb declares 1 input(s), the call  111 | callee 0x10312031 declares 3 input(s), the call  99
 
@@ -198,9 +199,10 @@ Last pass: the wait class again (stale census + shippable callees + cascades) an
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 11,117 ok / 0 fail, x86 11,117 ok / 0 fail.
+sabotage control. Compiled is a third: x64 11,120 ok / 0 fail, x86 11,120 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
