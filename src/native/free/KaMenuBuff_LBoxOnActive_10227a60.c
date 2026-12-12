@@ -1,0 +1,74 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227a60.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaMenuBuff_LBoxOnActive_10227a60.h"
+#include "KaHelpMes_ClearHelpMes_102211b0.h"
+#include "KaListBox_DisableDrawCursor_10221cd0.h"
+#include "KaListBox_EnableDrawCursor_10221ce0.h"
+
+void KaMenuBuff_LBoxOnActive(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[80];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 40;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10227a7bu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10227a7b;
+    case 0x10227a85u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10227a85;
+    default: break;
+    }
+E_10227a60:
+    *out_eax = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0));
+    *out_edx = in_edx;
+    t1 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x106671bcu)) + (0));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))))((XI_GLOBAL(uint32_t, 0x106671bcu)), arg1);
+    t3 = machine_edx;
+    if ((uint8_t)arg1 != 1u)
+    {
+        eax = t2;
+        edx = t3;
+        goto L_10227a85;
+    }
+    eax = t2;
+    edx = t3;
+E_10227a7b:
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = (uint32_t)(uintptr_t)((KaListBox_EnableDrawCursor((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
+    t5 = machine_edx;
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    *out_edx = t5;
+    return;
+L_10227a85: ;
+E_10227a85:
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t6 = (uint32_t)(uintptr_t)((KaListBox_DisableDrawCursor((uint32_t)(uintptr_t)(self)), 0u));
+    t7 = machine_edx;
+    *out_edx = t7;
+    t8 = (KaHelpMes_ClearHelpMes((XI_GLOBAL(uint32_t, 0x105781f8u)) + 0x20u, 2u, edx), 0u);
+    t9 = machine_edx;
+    *out_edx = t9;
+    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t11 = machine_edx;
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    *out_edx = t11;
+    return;
+}

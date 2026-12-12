@@ -1,0 +1,58 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028aa90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqgxShapeIndexBufferBegin_1028aa90.h"
+
+void sqgxShapeIndexBufferBegin()
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2452)) != 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
+    }
+    else
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
+        xi_st32(XI_PTR(unsigned char *, eax) + (2452), (uint32_t)(0xc00u));
+        if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (720)) == 0u)
+        {
+            eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
+            t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (2452)) * 2u;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (96))))((XI_GLOBAL(uint32_t, 0x1066941cu)), (XI_GLOBAL(uint32_t, 0x1066941cu)), t3, 0x208u, 0x65u, 0u, eax + 0x990u);
+        }
+        else
+        {
+            eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
+            ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (720));
+            t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (2452)) * 2u;
+            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+            t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10312fd6u)(t1);
+            xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2460), (uint32_t)(t2));
+        }
+        eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
+    }
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (720)) != 0u) goto L_1028ab5e;
+    t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (2448));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (340))))((XI_GLOBAL(uint32_t, 0x1066941cu)), (XI_GLOBAL(uint32_t, 0x1066941cu)), t4, 0u);
+    t5 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x99cu;
+    t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2452)) * 2u;
+    t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2448));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2448))) + (0))) + (44))))(t7, t7, 0u, t6, t5, 0x2000u);
+    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2456), (uint32_t)(0u));
+    return;
+L_1028ab5e: ;
+    xi_st32(XI_PTR(unsigned char *, eax) + (2456), (uint32_t)(0u));
+    return;
+}

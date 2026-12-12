@@ -1,0 +1,48 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221f30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_abisortw_fn_10221f30_10221f30.h"
+
+void menu_abisortw_fn_10221f30(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[80];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 40;
+uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10221f3du: eax = machine_eax; self = XI_CAST(struct menu_abisortw *, in_ecx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10221f3d;
+    case 0x10221f42u: eax = machine_eax; self = XI_CAST(struct menu_abisortw *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_10221f42;
+    default: break;
+    }
+E_10221f30:
+    if ((uint8_t)arg1 != 1u)
+    {
+        eax = in_eax;
+    }
+    else
+    {
+E_10221f3d:
+        *out_eax = ((uint32_t)(uintptr_t)self->field_0x0);
+        t1 = ((uint32_t)(uintptr_t)self->field_0x0);
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (76))))((uint32_t)(uintptr_t)(self));
+        eax = t2;
+    }
+E_10221f42:
+    *out_eax = eax;
+    *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
+    t3 = ((uint32_t)(uintptr_t)self->field_0x0);
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (92))))((uint32_t)(uintptr_t)(self), arg1);
+    t5 = in_edx;
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    *out_edx = t5;
+    return;
+}

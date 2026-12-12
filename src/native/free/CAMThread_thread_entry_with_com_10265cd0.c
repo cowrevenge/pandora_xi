@@ -1,0 +1,50 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265cd0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CAMThread_thread_entry_with_com_10265cd0.h"
+
+uint32_t CAMThread_thread_entry_with_com(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x10265e40u)();
+    t2 = machine_edx;
+    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    *out_edx = t2;
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))))(arg1);
+    t5 = in_ecx;
+    t6 = machine_edx;
+    if ((int32_t)t1 < 0)
+    {
+        edx = t6;
+        edi = t4;
+    }
+    else
+    {
+        eax = t4;
+        ecx = t5;
+        edx = t6;
+        edi = t4;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103294b4u)))();   /* ole32.dll!CoUninitialize */
+        t7 = machine_edx;
+        edx = t7;
+    }
+    *out_edx = edx;
+    return edi;
+    return eax;
+}

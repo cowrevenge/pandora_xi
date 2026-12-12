@@ -1,0 +1,67 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102124c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkBufferSubA_deleting_dtor_102124c0.h"
+#include "YkBuffer_dtor_10211e80.h"
+
+uint32_t YkBufferSubA_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    t1 = xi_ld32(self + (36));
+    xi_st32(self + (0), (uint32_t)(0x1033bcbcu));
+    if (t1 == 0u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+    }
+    else
+    {
+        ecx = t1;
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        *out_edx = in_edx;
+        t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))))(ecx, 1u);
+        t4 = machine_edx;
+        xi_st32(self + (36), (uint32_t)(0u));
+        eax = t3;
+        edx = t4;
+    }
+    xi_st32(self + (0), (uint32_t)(0x1033bcc8u));
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t5 = (uint32_t)(uintptr_t)((YkBuffer_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, edx), 0u));
+    t6 = in_ecx;
+    t7 = machine_edx;
+    if (!(arg1 & 1u))
+    {
+        edx = t7;
+    }
+    else
+    {
+        eax = t5;
+        ecx = t6;
+        edx = t7;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+        t8 = machine_edx;
+        edx = t8;
+    }
+    *out_edx = edx;
+    return (uint32_t)(uintptr_t)(self);
+    return eax;
+}

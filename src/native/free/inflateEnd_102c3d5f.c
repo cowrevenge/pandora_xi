@@ -1,0 +1,67 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c3d5f.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "inflateEnd_102c3d5f.h"
+
+uint32_t inflateEnd(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x102c3d68u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3d68;
+    case 0x102c3d6fu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3d6f;
+    case 0x102c3d75u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3d75;
+    case 0x102c3d7cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3d7c;
+    case 0x102c3d85u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3d85;
+    case 0x102c3d98u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3d98;
+    default: break;
+    }
+E_102c3d5f:
+    if (arg1 == 0u) goto L_102c3d98;
+E_102c3d68:
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) == 0u) goto L_102c3d98;
+    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+E_102c3d6f:
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) == 0u) goto L_102c3d98;
+E_102c3d75:
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (20)) == 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
+    ecx = (uint32_t)(uintptr_t)(self);
+        edx = in_edx;
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
+E_102c3d7c:
+        *out_eax = eax;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c7952u)(eax, arg1);
+        t2 = machine_edx;
+        eax = t1;
+        ecx = arg1;
+        edx = t2;
+    }
+E_102c3d85:
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (36))))(ecx, t4, t3);
+    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
+    *out_esi = in_esi;
+    return 0u;
+L_102c3d98: ;
+E_102c3d98:
+    *out_esi = in_esi;
+    return 0xfffffffeu;
+    return eax;
+}

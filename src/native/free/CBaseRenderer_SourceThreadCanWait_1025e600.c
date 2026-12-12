@@ -1,0 +1,31 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025e600.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CBaseRenderer_SourceThreadCanWait_1025e600.h"
+
+uint32_t CBaseRenderer_SourceThreadCanWait(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    if (arg1 != 1u) goto L_1025e616;
+    t1 = xi_ld32(self + (88));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291fcu))))((uint32_t)(uintptr_t)(self), t1);
+    t2 = machine_edx;
+    *out_edx = t2;
+    return 0u;
+L_1025e616: ;
+    t3 = xi_ld32(self + (88));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))))(t3, t3);
+    t4 = machine_edx;
+    *out_edx = t4;
+    return 0u;
+    return 0u;
+}

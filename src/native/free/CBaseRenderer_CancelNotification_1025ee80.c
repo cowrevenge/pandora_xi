@@ -1,0 +1,49 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025ee80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CBaseRenderer_CancelNotification_1025ee80.h"
+#include "CBaseRenderer_SignalTimerFired_1025ee70.h"
+
+uint32_t CBaseRenderer_CancelNotification(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    if (xi_ld32(self + (104)) == 0u)
+    {
+        eax = in_eax;
+    ecx = (uint32_t)(uintptr_t)(self);
+        edi = xi_ld32(self + (104));
+    }
+    else
+    {
+        edi = xi_ld32(self + (104));
+        t1 = xi_ld32(self + (24));
+        *out_eax = t1;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (24))))(xi_ld32(XI_PTR(unsigned char *, t1) + (0)), t1, edi);
+        t3 = machine_edx;
+    t4 = (uint32_t)(uintptr_t)((CBaseRenderer_SignalTimerFired((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+        t5 = in_ecx;
+        eax = t4;
+        ecx = t5;
+    }
+    t6 = xi_ld32(self + (84));
+    *out_edx = t6;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291fcu))))(ecx, t6);
+    t7 = machine_edx;
+    *out_edx = t7;
+    return edi == 0u;
+    return eax;
+}
