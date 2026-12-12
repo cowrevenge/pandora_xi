@@ -393,7 +393,13 @@ def _header_index():
 # it is a jmp whose callee returned for us, and it has its own rules in callN_sub. cow_cdecl / cow_stdcall are
 # not here either because they already have the raw-address path (nativeize.py:3111) and this must not change
 # how they emit.
-REG_HELPER_FALLBACK = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_call_regs', 'cow_fastcall')
+# pass 50b joined cow_tailcall to this set. It was excluded because "it is a jmp whose callee returned
+# for us, and it has its own rules in callN_sub" - true, but those rules live on the INSTALLED path
+# (nativeize.py:3405), so a tail to an address this generator has not made native had NEITHER path and
+# was refused by the fallback. The return shape was written for pass 50; applying the same two statement
+# tests here is what makes the fallback safe for a jmp.
+REG_HELPER_FALLBACK = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_call_regs', 'cow_fastcall',
+                       'cow_tailcall')
 _PLUMB = re.compile(r'\brd\d+\(|\bwr\d+\(|\bg\s*->|\bsp0\b|COW_IMG|\bcow_')
 
 
@@ -669,6 +675,16 @@ def raw_helper_plan(helper, vals):
         if len(vals) < 5:
             return None
         dropped, count_txt, explicit = vals[:4], vals[4], vals[5:]
+    elif helper == 'cow_tailcall':
+        # (g, target, eax, ecx, edx): three register values and NO count, because a jmp pushes nothing.
+        # They travel as C parameters - the guest had them in registers and a raw call has no other way
+        # to hand anything over - which the caller's hazard says out loud.
+        if len(vals) != 3:
+            return None
+        for _a in vals:
+            if _PLUMB.search(_a) or not _balanced_enough(_a):
+                return None
+        return list(vals), []
     else:
         return None
     n = const_int(re.sub(r'u$', '', count_txt.strip()))
@@ -698,7 +714,12 @@ _GLOBAL_WORD = re.compile(r'^\(*\s*X I_GLOBAL\(\s*uint32_t\s*,\s*0x([0-9a-fA-F]+
                           .replace('X I_GLOBAL', 'XI_GLOBAL'))
 _BARE_NAME = re.compile(r'^[A-Za-z_]\w*$')
 VTABLE_HELPERS = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_cdecl', 'cow_stdcall',
-                  'cow_fastcall', 'cow_call_regs')
+                  'cow_fastcall', 'cow_call_regs',
+                  # pass 50: the jmp. Pass 49 left it out on purpose (a tail call is a `return`, not an
+                  # expression, and a misplaced return is not C); the statement tests below are the ones
+                  # the installed-callee path at nativeize.py:3413 already makes, so the two tail paths
+                  # cannot drift apart.
+                  'cow_tailcall')
 # find_call_sites owns a constant target; the two finders must never both take one call
 _CONST_TARGET = re.compile(r'^(?:\(\s*\)\s*)?COW_IMG\(\s*0x[0-9a-fA-F]+u?\s*\)$')
 
@@ -835,6 +856,15 @@ def indirect_helper_plan(helper, target, vals, body=None):
             return None
         args, count_txt, explicit = vals[:3], vals[4], vals[5:]
         dropped = [vals[3]]                     # who_pops: a C call cannot honour a foreign cleanup
+    elif helper == 'cow_tailcall':
+        # (g, target, eax, ecx, edx): three register VALUES and no argument count, because a jmp pushes
+        # nothing - the census shows every one of the 713 rows carrying exactly three (build/price_tailcall_50.py),
+        # so asking for three is the vendor's own layout and not a guess of mine.
+        if len(vals) != 3:
+            return None
+        if any(_PLUMB.search(v) or not _balanced_enough(v) for v in vals):
+            return None
+        return list(vals), []                   # all three travel as C parameters; nothing is invented
     else:
         return None
     n = const_int(re.sub(r'u$', '', count_txt.strip()))
@@ -875,6 +905,19 @@ def find_indirect_call_sites(text):
             if call_through_target(tgt, text) is None:
                 continue
             yield helper, tgt, [a.strip() for a in args[2:]], m.start(), j + 1
+
+
+
+def tgt_of(expr):
+    """The address a runtime-target call goes through, for a hazard sentence, or 0 when it is not a word.
+
+    A global-word target names an address (`XI_GLOBAL(uint32_t, 0x1032922cu)`), which is worth printing;
+    a vtable slot or a variable does not name one, and the hazard then says 0x0 rather than inventing a
+    number that looks like it came from somewhere.
+    """
+    m = re.match(r'^\(*\s*XI_GLOBAL\(\s*uint32_t\s*,\s*0x([0-9a-fA-F]+)u?\s*\)*\s*$',
+                 (expr or '').strip())
+    return int(m.group(1), 16) if m else 0
 
 
 def callee_params(header_name, fname):
@@ -3355,8 +3398,41 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     % (tgt, helper, ', '.join(_dropped)[:120],
                        ('%d argument(s) crossed to integers.' % _ncross) if _ncross else
                        'no argument needed a crossing'))
-                return '((uint32_t (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
+                _rcall = '((uint32_t (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
                     _proto, tgt, ', '.join(_xargs))
+                if helper == 'cow_tailcall':
+                    # a jmp, not a call: the callee ran on the caller's return address and returned for
+                    # us, so the native form is a return - and only where a return is legal C. The two
+                    # tests are the ones the installed path makes (nativeize.py:3413, :3494).
+                    if not tail_semi:
+                        problems.append('a tail call to 0x%x is not a statement of its own (the return '
+                                        'would land inside an expression)' % tgt)
+                        return None
+                    if in_return:
+                        # same type rule as the runtime path: the return is the lift's, so the call
+                        # being returned must be void when the unit returns nothing
+                        _rin = _rcall
+                        if ret_kind == 'void':
+                            _rin = '((void (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
+                                _proto, tgt, ', '.join(_xargs))
+                        hazards.append('0x%x: tail call to an address this generator has not made '
+                                       'native, already the operand of the unit\'s own return, so the '
+                                       'native form is just the raw call%s'
+                                       % (tgt, ' (declared void, because this unit returns nothing)'
+                                          if ret_kind == 'void' else ''))
+                        return _rin
+                    if ret_kind == 'void':
+                        hazards.append('0x%x: tail call to a non-native address in a unit that returns '
+                                       'nothing: the native form is the raw call followed by a bare '
+                                       'return' % tgt)
+                        return '%s; return' % _rcall
+                    hazards.append('0x%x: tail call to a non-native address; the callee produced the '
+                                   'value this unit returns, so the native form returns it. The three '
+                                   'register values travel as C parameters and the address has no '
+                                   'recorded signature, so the judge and not this rule decides the row'
+                                   % tgt)
+                    return 'return %s' % _rcall
+                return _rcall
             problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
             return None
         vals = [v.strip() for v in tail]
@@ -3862,6 +3938,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                              in_return=_inside_return(out, s))
             if repl is None or repl == out[s:e]:
                 continue
+            if helper == 'cow_tailcall' and repl.lstrip().startswith('return ') \
+                    and (_inside_return(out, s) or re.search(r'\breturn\s*$', out[:s])):
+                # same guard as the runtime-target path: the `return` belongs to the lift
+                hazards.append('0x%x: the tail rule dropped its own return because the site already '
+                               'sits after one (checked against the live text at splice time)' % tgt)
+                repl = repl.lstrip()[len('return '):]
             out = out[:s] + repl + out[e:]
             changed = True
         if not changed:
@@ -4126,8 +4208,52 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     'and were dropped rather than invented' % ', '.join(_vdropped)[:120])
                    if _vdropped else 'Every value the helper named is passed',
                    ', %d argument(s) crossed to integers' % _vncross if _vncross else ''))
-            _vrepl = '((uint32_t (*)(%s))(uintptr_t)(%s))(%s)' % (
+            _vcall = '((uint32_t (*)(%s))(uintptr_t)(%s))(%s)' % (
                 _vproto, _tgt, ', '.join(_vx))
+            if _helper == 'cow_tailcall':
+                # A jmp, not a call: the callee ran on the caller's return address and returned for us,
+                # so the native form is a return. The two questions are the ones the installed-callee
+                # path asks (nativeize.py:3413 and :3494), and the same answers must hold here or the
+                # line is not C.
+                if out[_e:].lstrip()[:1] != ';':
+                    # not a statement of its own: a `return` would land inside an expression
+                    continue
+                if _inside_return(out, _s):
+                    # the lift's own `return` stays, so the call must be void-typed when this unit
+                    # returns nothing: `return f();` in a void function requires f to be void
+                    # (the installed path insists on exactly this at nativeize.py:3494).
+                    _vin = _vcall
+                    if ret_kind == 'void':
+                        _vin = '((void (*)(%s))(uintptr_t)(%s))(%s)' % (
+                            _vproto, _tgt, ', '.join(_vx))
+                    hazards.append('0x%x: the tail call is already the operand of the unit\'s own '
+                                   'return, so the native form is just the call%s and the guest return '
+                                   'supplies the rest' % (tgt_of(_tgt),
+                                                          ' (declared void, because this unit returns '
+                                                          'nothing)' if ret_kind == 'void' else ''))
+                    _vrepl = _vin
+                elif ret_kind == 'void':
+                    hazards.append('0x%x: tail call through a runtime target in a unit that returns '
+                                   'nothing: the native form is the call followed by a bare return'
+                                   % tgt_of(_tgt))
+                    _vrepl = '%s; return' % _vcall
+                else:
+                    hazards.append('0x%x: tail call through a runtime target; the callee produced the '
+                                   'value this unit returns, so the native form returns it. The target '
+                                   'is a runtime address with no recorded signature, so the UNIT\'s '
+                                   'return kind decided the shape - the judge decides the row'
+                                   % tgt_of(_tgt))
+                    _vrepl = 'return %s' % _vcall
+            else:
+                _vrepl = _vcall
+            if _helper == 'cow_tailcall' and _vrepl.lstrip().startswith('return ') \
+                    and (_inside_return(out, _s) or re.search(r'\breturn\s*$', out[:_s])):
+                # the lift's own return is still there; a second one is not C. Read the TEXT at splice
+                # time rather than trusting a flag computed earlier against a text since rewritten.
+                hazards.append('0x%x: the tail rule dropped its own return because the site already '
+                               'sits after one (the lift wrote `return cow_tailcall(...)`) - the '
+                               'invariant is checked against the live text, not a flag' % tgt_of(_tgt))
+                _vrepl = _vrepl.lstrip()[len('return '):]
             out = out[:_s] + _vrepl + out[_e:]
             _vt_changed = True
         if not _vt_changed:
