@@ -1,0 +1,110 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084210.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiActor_EnableUserControlCamera_10084210.h"
+#include "XiActorHandle_GetActor_10081550.h"
+#include "config_get_value_10193850.h"
+
+void XiActor_EnableUserControlCamera(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[100];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 60;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+;
+    XI_GLOBAL(uint32_t, 0x10351220u) = (uint8_t)(1u);
+;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if (t1 == 0u)
+    {
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+    }
+    else
+    {
+        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)((XI_GLOBAL(uint32_t, 0x103581dcu))));
+        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x103581e0u))));
+        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x103581e4u))));
+        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-4), (uint32_t)((XI_GLOBAL(uint32_t, 0x103581e8u))));
+        *out_eax = (XI_GLOBAL(uint32_t, 0x103581e8u));
+        *out_edx = (XI_GLOBAL(uint32_t, 0x103581e4u));
+        t4 = (XI_GLOBAL(uint32_t, 0x103581e8u));
+        t5 = (XI_GLOBAL(uint32_t, 0x103581e4u));
+        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+        t6 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
+        t7 = machine_edx;
+        xi_st32(pnx_sp0 + (-24), (uint32_t)(t6));
+        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+        *out_edx = t7;
+        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
+        t8 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t9 = machine_edx;
+        *out_edx = t9;
+        xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
+        t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10021680u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), xi_ld32(pnx_sp0 + (-24)));
+        t11 = in_ecx;
+        t12 = machine_edx;
+        *out_ecx = t11;
+        *out_edx = t12;
+        t13 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t14 = in_ecx;
+        t15 = machine_edx;
+        xi_st32(XI_PTR(unsigned char *, t13) + (164), (uint32_t)(0u));
+        xi_st8(XI_PTR(unsigned char *, t13) + (138), (uint8_t)(1u));
+        eax = t13;
+        ecx = t14;
+        edx = t15;
+    }
+    if ((XI_GLOBAL(uint32_t, 0x10487f80u)) == 0u)
+    {
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+        goto L_1008429f;
+    }
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f80u));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0x438c0000u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(0x438c0000u));
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015290u)(0x438c0000u);
+    return;
+L_1008429f: ;
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(0x49u));
+    *out_ecx = ecx;
+    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    t17 = (config_get_value(0x49u, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
+    t18 = in_ecx;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(t17));
+    xi_stf32(pnx_sp0 + (-20), (float)((float)(double)(float)(double)(int32_t)t17));
+    t19 = cow_f2bits((double)(float)(double)(int32_t)t17);
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(t19));
+    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015290u)(t19);
+    return;
+}

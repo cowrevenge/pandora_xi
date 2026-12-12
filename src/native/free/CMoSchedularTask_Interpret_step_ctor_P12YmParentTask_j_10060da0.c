@@ -1,0 +1,39 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060da0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_j_10060da0.h"
+#include "CMoAttachments_Construct_1003b540.h"
+
+uint32_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_j(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10074790u)(arg1);
+    t1 = machine_edx;
+    *out_edx = t1;
+    t2 = (uint32_t)(uintptr_t)((CMoAttachments_Construct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_eax), 0u));
+    t3 = machine_edx;
+    xi_st32(self + (0), (uint32_t)(0x1032bc10u));
+    xi_stf32(self + (116), (float)((float)(double)(int32_t)arg4));
+    xi_st32(self + (52), (uint32_t)(0x1032bbf4u));
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(arg2);
+    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(arg3);
+    t6 = in_ecx;
+    xi_st16(self + (120), (uint16_t)((uint16_t)arg5));
+    xi_st16(self + (122), (uint16_t)((uint16_t)arg6));
+    xi_st32(self + (128), (uint32_t)(arg8));
+    xi_st32(self + (124), (uint32_t)(arg7));
+    xi_st32(self + (140), (uint32_t)(arg11));
+    xi_st32(self + (132), (uint32_t)(arg9));
+    xi_st32(self + (136), (uint32_t)(arg10));
+    return (uint32_t)(uintptr_t)(self);
+    return 0u;
+}

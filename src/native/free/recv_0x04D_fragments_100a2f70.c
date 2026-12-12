@@ -1,0 +1,65 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2f70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "recv_0x04D_fragments_100a2f70.h"
+
+uint32_t recv_0x04D_fragments(uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    if (xi_ld8(XI_PTR(unsigned char *, arg3) + (4)) - 1u > 0xcu)
+    {
+        eax = xi_ld8(XI_PTR(unsigned char *, arg3) + (4)) - 1u;
+        edx = arg3;
+        goto L_100a2fb1;
+    }
+    eax = xi_ld8(XI_PTR(unsigned char *, arg3) + (4)) - 1u;
+    t1 = xi_ld32(XI_PTR(unsigned char *, 0x100a2fb4u + xi_ld8(XI_PTR(unsigned char *, 0x100a2fc0u + eax)) * 4u));
+    switch (t1 - XI_RD)
+    {
+    case 0x100a2f8eu: goto L_100a2f8e;
+    case 0x100a2fa1u: goto L_100a2fa1;
+    case 0x100a2fb1u: edx = arg3; goto L_100a2fb1;
+    default: XI_TRAP(0x100a2f87u, "switch");
+    }
+    return 0;
+L_100a2f8e: ;
+    if ((XI_GLOBAL(uint32_t, 0x10487f08u)) == 0u)
+    {
+        edx = arg3;
+        goto L_100a2fb1;
+    }
+    ecx = (XI_GLOBAL(uint32_t, 0x10487f08u));
+    *out_edx = arg3;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a2dd0u)(arg3);
+    t5 = in_edx;
+    *out_edx = t5;
+    return (t4 & 0xffffff00u) | 1u;
+L_100a2fa1: ;
+    if ((XI_GLOBAL(uint32_t, 0x10487f08u)) == 0u)
+    {
+        edx = arg3;
+    }
+    else
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x10487f08u));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a2d20u)(arg3);
+        t3 = in_edx;
+        eax = t2;
+        edx = t3;
+    }
+L_100a2fb1: ;
+    *out_edx = edx;
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
+}

@@ -1,0 +1,27 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060590.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "free_dt__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv_10060590_10060590.h"
+#include "CMoTask_Destructor_100747c0.h"
+
+void free_dt__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppFv_10060590(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032b890u));
+      if ((XI_GLOBAL(uint32_t, 0x1047bf24u)) == param_1) {
+        XI_GLOBAL(uint32_t, 0x1047bf24u) = (uint32_t)((uint32_t)0x0);
+;
+      }
+      if (xi_ld8(XI_PTR(unsigned char *, param_1) + (92)) != '\0') {
+        XI_GLOBAL(uint32_t, 0x1047bf18u) = (uint32_t)(0);
+;
+      }
+      (CMoTask_Destructor(in_ecx, 0u, 0u), 0u);
+      if ((param_2 & 1) != 0) {
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(param_1);
+      }
+      *out_eax = (uint32_t)(param_1); return;
+/* COW_LIFTED END */
+}

@@ -1,0 +1,69 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100871a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MenuPanelsSubD_OnInitialUpdatePrimitive_step_send_0x117_unity_quest_100871a0.h"
+
+uint32_t MenuPanelsSubD_OnInitialUpdatePrimitive_step_send_0x117_unity_quest(uint32_t arg1, uint32_t in_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    if (arg1 == 0u) goto L_100871f5;
+    if (arg1 == 1u) goto L_100871d3;
+    if (arg1 != 2u)
+    {
+        eax = in_eax & 0xffffff00u;
+        goto L_10087216;
+    }
+    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 4u) != 0u) goto L_100871bd;
+    return in_eax & 0xffffff00u;
+L_100871bd: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fd650u)(2u);
+    if ((uint8_t)t1 == 0u)
+    {
+        eax = t1;
+        goto L_10087216;
+    }
+    eax = t1;
+    XI_GLOBAL(uint32_t, 0x104807ecu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x104807ecu)) & 0xfffffffbu);
+;
+    return eax;
+L_100871d3: ;
+    if (((XI_GLOBAL(uint32_t, 0x104807ecu)) & 2u) != 0u) goto L_100871df;
+    return in_eax & 0xffffff00u;
+L_100871df: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fd650u)(1u);
+    if ((uint8_t)t2 == 0u)
+    {
+        eax = t2;
+        goto L_10087216;
+    }
+    eax = t2;
+    XI_GLOBAL(uint32_t, 0x104807ecu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x104807ecu)) & 0xfffffffdu);
+;
+    return eax;
+L_100871f5: ;
+    if ((XI_GLOBAL(uint32_t, 0x104807ecu)) & 1u) goto L_10087201;
+    return in_eax & 0xffffff00u;
+L_10087201: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fd650u)(0u);
+    if ((uint8_t)t3 == 0u)
+    {
+        eax = t3;
+    }
+    else
+    {
+        eax = t3;
+        XI_GLOBAL(uint32_t, 0x104807ecu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x104807ecu)) & 0xfffffffeu);
+;
+    }
+L_10087216: ;
+    return eax;
+    return eax;
+}

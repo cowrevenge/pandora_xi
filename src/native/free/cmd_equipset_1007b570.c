@@ -1,0 +1,131 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007b570.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "cmd_equipset_1007b570.h"
+
+uint32_t cmd_equipset(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+unsigned af;
+    unsigned cf;
+    uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t loc_4;
+    unsigned of;
+    unsigned pf;
+    unsigned sf;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    unsigned zf;
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4)) != 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x103551e0u));
+        ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
+        goto L_1007b58c;
+    }
+    return -arg3;
+L_1007b58c: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x46u, 0u);
+    t2 = machine_edx;
+    if ((uint8_t)t1 == 0u)
+    {
+        edx = t2;
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) & 0xffffff00u);
+        goto L_1007b617;
+    }
+    eax = t1;
+    t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
+    *out_eax = eax;
+    *out_ecx = (XI_GLOBAL(uint32_t, 0x103551e0u));
+    *out_edx = t3;
+    t4 = (XI_GLOBAL(uint32_t, 0x103551e0u));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313979u)(t3, 0u, 0xau);
+    t6 = in_ecx;
+    t7 = machine_edx;
+    *out_edx = t7;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a7ad0u)(t5);
+    t9 = machine_edx;
+    if ((uint8_t)t8 != 0u)
+    {
+        edx = t9;
+        ebx = t5;
+        goto L_1007b5c7;
+    }
+    edx = t9;
+    *out_edx = edx;
+    return -arg3;
+L_1007b5c7: ;
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (8)) == 0u)
+    {
+        ebx = (ebx & 0xffffff00u) | (uint8_t)((uint8_t)ebx - 1u);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) & 0xffffff00u);
+    }
+    else
+    {
+        ebx = (ebx & 0xffffff00u) | (uint8_t)((uint8_t)ebx - 1u);
+        esi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (8));
+        edi = 0x103580c0u;
+        ecx = 5u;
+        cf = 0u;
+        pf = PARITY(0u);
+        af = 0u;
+        zf = 1u;
+        sf = 0u;
+        of = 0u;
+        while (ecx) { { uint8_t a = xi_ld8(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (!zf) break; }
+        if (zf)
+        {
+            eax = 0u;
+        }
+        else
+        {
+            eax = -cf + 1u - cf;
+        }
+        if (eax != 0u)
+        {
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) & 0xffffff00u);
+        }
+        else
+        {
+    loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | 1u);
+        }
+    }
+    t10 = (edx & 0xffff0000u) | (uint8_t)ebx;
+    *out_ebx = ebx;
+    *out_edx = t10;
+    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
+    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101a7af0u)(t10, loc_4);
+    t12 = machine_edx;
+    if ((uint8_t)t11 != 0u)
+    {
+        edx = t12;
+        goto L_1007b617;
+    }
+    edx = t12;
+    *out_ebx = in_ebx;
+    *out_edx = edx;
+    return -arg3;
+L_1007b617: ;
+    *out_ebx = in_ebx;
+    *out_edx = edx;
+    return arg3;
+    return eax;
+}

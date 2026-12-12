@@ -1,0 +1,59 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063040.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "OnDeleteCasterSubE_vector_deleting_dtor_10063040.h"
+
+uint32_t OnDeleteCasterSubE_vector_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t arg_0x4)
+{
+    uint32_t esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
+    const uint32_t bl = arg_0x4;
+
+    if (bl & 2)
+    {
+        uint32_t eax = xi_ld32(XI_PTR(unsigned char *, esi) + (-4));
+        const uint32_t ebp = esi - 4u;
+        
+        // Calculate count: ecx = eax * 15, then esi += ecx * 8 => esi += eax * 120 (0x78)
+        uint32_t ecx = eax + eax * 2u;
+        ecx = ecx + ecx * 4u;
+        uint32_t cur_esi = esi + ecx * 8u;
+        
+        eax--; // dec eax
+        
+        if ((int32_t)eax >= 0) // js checks sign of eax after dec (SF=1 means negative, jump if SF=1. So we proceed if SF=0, i.e., non-negative)
+        {
+            uint32_t edi = eax + 1u;
+            cur_esi -= 0x78u;
+            
+            do
+            {
+                ((uint32_t (*)(void))(uintptr_t)0x10062460u)();
+                edi--;
+                if (edi == 0) break;
+                cur_esi -= 0x78u;
+            } while (1);
+        }
+        
+        if (bl & 1)
+        {
+            ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8e0u)(ebp);
+        }
+        
+        return ebp;
+    }
+    else
+    {
+        ((uint32_t (*)(void))(uintptr_t)0x10062460u)();
+        
+        if (bl & 1)
+        {
+            ((uint32_t (*)(uint32_t))(uintptr_t)0x10028710u)(esi);
+        }
+        
+        return esi;
+    }
+    return eax;
+}
