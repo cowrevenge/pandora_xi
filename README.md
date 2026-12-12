@@ -169,6 +169,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 60.3% native, 22.5% judged gold
@@ -205,13 +206,14 @@ Biggest blockers (top 6, units each): guest plumbing left after rewrite 2,130 | 
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: the pointer-to-integer crossing: every width and pointer parameters, +1150 native, +0 gold, x64 errors 0 -> 0
+Last pass: the pointer-to-integer crossing: every width and pointer parameters, +1967 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 13,100 ok / 0 fail, x86 13,100 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

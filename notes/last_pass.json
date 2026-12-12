@@ -28,7 +28,7 @@
     "rows": 7221,
     "trusted": 4742
   },
-  "native_delta": "+1150",
+  "native_delta": "+1967",
   "next": "Next, in order. (1) Judge the 368 installed units (they are in the todo queue now; native and compiled are already counted, judged is not). (2) The remaining callee chains: 0x102858b0 (106 solo rows) needs the guest-call helper / bare-g / sp0 frame plumbing, which is the same bottom as the 712-row `guest call helper` sub-shape of `guest plumbing left after rewrite` - price that sub-shape per concrete shape before writing a rule. (3) Make an x86 gold bookable (poison control on the 32-bit path). (4) Type the classes absent from fields.csv (POL, KzMotionQueList, CEnv, YmDistProgElem, menu_conf12wi) to release the member-reading rows. (5) x87 family.",
   "risks": "What this pass could have gotten wrong, and what now pins it. The balance guard is the new risk: a guard that counts parentheses in a vendor comment - which quotes the guest disassembly and may contain any paren at all - would refuse good units for reasons that are not defects, and the census would silently grow. So the balance is computed on the body with comments and string literals blanked by a MODULE-LEVEL scanner, and build/control_balance_guard_33.py tests that same function on 9 shapes (a comment with an unbalanced paren, a `/*` and a `)` inside a string literal, quotes inside a comment, an apostrophe in a line comment, and the two cases where the code really is unbalanced and must still be seen), then shows the broken unit refused and 25 installed gold units still shipping. Three of my nine expectations were wrong arithmetic rather than the scanner failing, which is why the counts are stated as numbers now, not as prose. The CRT widening is pinned by build/crt_collide_33.py: it scans every installed unit for a C-runtime name, prints each with its gold status, and refuses the widening for any name a gold unit carries - measured result: 1 collision (atexit), 0 gold, 0 duplicate names among our own units. Residual risk: the 368 installed units are not judged yet (they are todo), so they count as native and compiled, NOT as judged gold, and the judged-gold figure did not move because of them.",
   "undefined_symbols": [],
@@ -37,6 +37,6 @@
   ],
   "x64_after": 0,
   "x64_before": 0,
-  "recorded_at": "2026-12-13 05:34 JST",
-  "recorded_at_commit": "fc0bbee5"
+  "recorded_at": "2026-12-13 05:39 JST",
+  "recorded_at_commit": "7440dd74"
 }

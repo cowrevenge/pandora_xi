@@ -59,7 +59,9 @@ pass-44 mistake again - measuring a unit under a rule that does not own it.
 
 def main():
     text = open(WORKLOG, encoding='utf-8').read() if os.path.exists(WORKLOG) else ''
-    section = SECTION.format(b=BEGIN, e=END)
+    # the section text contains literal regex braces (u?int{8,16,32,64}_t), so .format() is the wrong tool:
+    # it raised KeyError: '8,16,32,64' on the first run and silently skipped the worklog entry.
+    section = SECTION.replace('{b}', BEGIN).replace('{e}', END)
     if BEGIN in text and END in text:
         text = re.sub(re.escape(BEGIN) + r'.*?' + re.escape(END), section, text, flags=re.S)
     else:
