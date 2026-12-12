@@ -1,0 +1,36 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018df70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsReadingPages_close_1018df70.h"
+
+uint32_t FsReadingPages_close(unsigned char *self, uint32_t arg1, uint32_t arg2)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    if ((int32_t)arg1 < 0) goto L_1018dfba;
+    if (xi_ld32(self + (4)) == 0u) goto L_1018dfba;
+    eax = xi_ld32(self + (4));
+    if ((int32_t)arg1 >= 64) goto L_1018dfba;
+    if ((int32_t)arg1 < (int32_t)eax)
+    {
+        esi = arg1;
+    }
+    else
+    {
+        esi = eax - 1u;
+    }
+    if ((uint8_t)arg2 == 0u) goto L_1018dfae;
+    t1 = xi_ld32(XI_PTRP(unsigned char *, esi * 0x14u + (uint32_t)(uintptr_t)(self) + 0x18u));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103a30u)(t1);
+    if (t2 > 0x278d00u) goto L_1018dfba;
+L_1018dfae: ;
+    return (uint32_t)(uintptr_t)(esi * 0x14u + (uint32_t)(uintptr_t)(self) + 8u);
+L_1018dfba: ;
+    return 0u;
+    return eax;
+}

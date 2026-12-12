@@ -488,6 +488,31 @@ def bridge_raw_plan(values, regs, is_tail):
     return vals, slots
 
 
+def star_declared_names(text):
+    """Names this file DECLARES with a star - `const unsigned char *saved_esp = ...` or `uint8_t *iVar2;`.
+
+    Module level so the control and every caller share one definition (the pass-31 lesson). Two gaps this
+    version closes, both of which cost a unit:
+
+      * the type may be SEVERAL words - `const unsigned char *` is one declaration - which is the gap that
+        made an earlier pass miss these names at the forwarded-argument site;
+      * the declaration may have NO initializer. The decompiler emits `uint8_t *iVar2;` and declares it
+        bare, and a regex that insisted on `=` classified it as an ordinary integer, which is how
+        `*out_eax = (uint32_t)(iVar2);` reached x64 as a cast to a smaller integer type.
+
+    A line only counts if it ends in ';' and the star-name is followed by nothing or by `= ...`, so an
+    expression like `a = *b;` or a comparison cannot be mistaken for a declaration.
+    """
+    out = set()
+    for m in re.finditer(
+            r'(?m)^\s*(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
+            r'[A-Za-z_]\w*(?:\s+(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)?[A-Za-z_]\w*)*'
+            r'\s*(?:(?:const|volatile)\s+)*\*+\s*([A-Za-z_]\w*)\s*(?:=[^;]*)?;\s*$',
+            text or ''):
+        out.add(m.group(1))
+    return out
+
+
 def raw_helper_plan(helper, vals):
     """Split a register-helper call to a non-native constant address into (stack args, dropped values).
 
@@ -4235,9 +4260,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _pre += '    uint32_t %s = 0u;\n' % _n
             hazards_frame.append('declares the local %s the lift used without declaring' % _n)
         native_body = _pre + native_body
-    # a host pointer cast straight to uint32_t truncates on x64; go through uintptr_t
+    # a host pointer cast straight to uint32_t truncates on x64; go through uintptr_t.
+    # pass 43: the set must include every name THIS body declares with a star, not only the ones the caller
+    # handed me. `const unsigned char *saved_esp = pnx_sp0 + (0);` is the frame walks own frame pointer, and
+    # `(uint32_t)(saved_esp - 4u)` (an emulated push) was reaching x64 as a cast to a smaller integer type -
+    # three units hit it before it was named (10221cb0 plus the two listed rows 10289ad0, 102d2840). The
+    # return path already learned this in pass 36; this is the same gap on the cast path.
     for _nm in sorted(set([self_var] if self_var else []) | set(ptr_locals or {})
-                      | {'pnx_sp0', 'pnx_sp1', 'pnx_frame'}, key=lambda s: -len(s)):
+                      | {'pnx_sp0', 'pnx_sp1', 'pnx_frame'} | star_declared_names(native_body),
+                      key=lambda s: -len(s)):
         if not _nm:
             continue
         native_body = re.sub(r'\(\s*uint32_t\s*\)\s*\(?%s\b' % re.escape(_nm),

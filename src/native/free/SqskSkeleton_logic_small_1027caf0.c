@@ -1,0 +1,15 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027caf0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "SqskSkeleton_logic_small_1027caf0.h"
+#include "SqskSkeleton_logic_small_a_1027cb10.h"
+
+void SqskSkeleton_logic_small(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (SqskSkeleton_logic_small_a(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28))), 0x103b4548u, 0x10291a40u, 0u, 0u, 0u, 0u), 0u);
+      return;
+/* COW_LIFTED END */
+}

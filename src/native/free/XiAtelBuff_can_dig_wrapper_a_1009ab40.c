@@ -1,0 +1,19 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009ab40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiAtelBuff_can_dig_wrapper_a_1009ab40.h"
+#include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
+#include "XiAtelBuff_call_helper_for_SetStatusMotion_shared_step_1009ab60.h"
+
+void XiAtelBuff_can_dig_wrapper_a(unsigned char *self, uint32_t arg0, uint32_t in_eax, uint32_t in_ecx)
+{
+    uint32_t pnx_callee_eax = 0u;
+(void)self;
+
+    (XiAtelBuff_XiAtelBuff_can_dig(in_ecx, 0u, in_ecx, 0u, &pnx_callee_eax), 0u);
+
+    if ((uint8_t)in_eax == 1u)
+    {
+        const uint32_t adjusted_self = in_ecx + 0x250u;
+        (XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(XI_CAST(unsigned char *, adjusted_self), arg0, 0u, 0u, 0u, 0u), 0u);
+    }
+}

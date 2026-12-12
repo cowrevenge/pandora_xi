@@ -1,0 +1,62 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019da60.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsShortcutConfigMenu_OnDrawCalc_1019da60.h"
+#include "FsConfig_setConfigValue_10193830.h"
+
+void FsShortcutConfigMenu_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = xi_ld32(self + (8));
+    xi_st32(self + (32), (uint32_t)(1u));
+    xi_st8(XI_PTR(unsigned char *, t1) + (93), (uint8_t)(1u));
+    t2 = xi_ld32(self + (40));
+    *out_ecx = t1;
+    *out_edx = t2;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    (FsConfig_setConfigValue(0xa8u, t2, 1u, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t3 = in_ecx;
+    t4 = in_edx;
+    t5 = xi_ld32(self + (48));
+    *out_edx = t4;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    t6 = (FsConfig_setConfigValue(0xabu, t5, t5, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t7 = in_edx;
+    t8 = xi_ld32(self + (52));
+    *out_ecx = t8;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
+    t9 = (FsConfig_setConfigValue(0xacu, t8, t6, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t10 = in_ecx;
+    t11 = xi_ld32(self + (56));
+    *out_ecx = t10;
+    *out_edx = t11;
+    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
+    (FsConfig_setConfigValue(0xadu, t11, t9, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t12 = in_ecx;
+    t13 = in_edx;
+    t14 = xi_ld32(self + (60));
+    *out_edx = t13;
+    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
+    t15 = (FsConfig_setConfigValue(0xafu, t14, t14, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t16 = in_edx;
+    *out_edx = t16;
+    return;
+}
