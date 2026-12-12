@@ -1,0 +1,35 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024d420.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "StAvatar_Reset_1024d420.h"
+#include "StChannel_ClearFlags_10251180.h"
+
+void StAvatar_Reset(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    int iVar2;
+    ((uint32_t (*)(void))(uintptr_t)0x1026ece0u)();
+      ((uint32_t (*)(void))(uintptr_t)0x1026f1d0u)();
+      iVar1 = 4;
+      xi_st32(XI_PTR(unsigned char *, param_1) + (176), (uint32_t)(0xffffffff));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (212), (uint32_t)(0xffffffff));
+      iVar2 = param_1 + 0xf0;
+      do {
+        (StChannel_ClearFlags(XI_CAST(uint32_t *, iVar2), &pnx_callee_eax), 0u);
+        iVar2 = iVar2 + 0x1c;
+        iVar1 = iVar1 + -1;
+      } while (iVar1 != 0);
+      iVar2 = param_1 + 0x1d0;
+      iVar1 = 4;
+      do {
+        (StChannel_ClearFlags(XI_CAST(uint32_t *, iVar2 + -0x70), &pnx_callee_eax), 0u);
+        (StChannel_ClearFlags(XI_CAST(uint32_t *, iVar2), &pnx_callee_eax), 0u);
+        iVar2 = iVar2 + 0x1c;
+        iVar1 = iVar1 + -1;
+      } while (iVar1 != 0);
+      return;
+/* COW_LIFTED END */
+}

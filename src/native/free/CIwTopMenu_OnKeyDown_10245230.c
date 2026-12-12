@@ -1,0 +1,124 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10245230.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CIwTopMenu_OnKeyDown_10245230.h"
+#include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#include "CTkMouse_RequestJumpWindow_10124b70.h"
+#include "CTkMouse_fn_10037b30_10037b30.h"
+#include "YmSePlayBeep_10037c50.h"
+
+void CIwTopMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if (xi_ld32(self + (24)) == 1u)
+    {
+        eax = xi_ld32(self + (24));
+        edx = 1u;
+        goto L_102452e1;
+    }
+    if ((uint32_t)(int16_t)arg1 - 1u > 8u)
+    {
+        eax = (uint32_t)(int16_t)arg1 - 1u;
+        edx = 1u;
+        goto L_102452e1;
+    }
+    t1 = xi_ld32(XI_PTR(unsigned char *, 0x102452e8u + xi_ld8(XI_PTR(unsigned char *, 0x102452f8u + (uint32_t)(int16_t)arg1 - 1u)) * 4u));
+    switch (t1 - XI_RD)
+    {
+    case 0x1024525fu: goto L_1024525f;
+    case 0x1024527du: goto L_1024527d;
+    case 0x102452a3u: goto L_102452a3;
+    case 0x102452e1u: eax = (uint32_t)(int16_t)arg1 - 1u; edx = 1u; goto L_102452e1;
+    default: XI_TRAP(0x10245258u, "switch");
+    }
+    return;
+L_1024525f: ;
+    t18 = (uint32_t)(int16_t)arg2 - 1u;
+    xi_st32(self + (20), (uint32_t)(t18));
+    t19 = (XI_GLOBAL(uint32_t, 0x10669078u));
+    xi_st32(XI_PTR(unsigned char *, t19) + (44), (uint32_t)(t18 + 7u));
+    *out_eax = t18 + 7u;
+    *out_edx = 1u;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t20 = (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, t19), t19, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t21 = in_edx;
+    *out_edx = t21;
+    return;
+L_1024527d: ;
+    if (xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) * 4u + 0x1cu)) == 0u)
+    {
+        eax = xi_ld32(self + (20));
+        goto L_1024529a;
+    }
+    eax = xi_ld32(self + (20));
+    xi_st32(self + (24), (uint32_t)(1u));
+    t13 = xi_ld32(self + (8));
+    xi_st8(XI_PTR(unsigned char *, t13) + (93), (uint8_t)(1u));
+    *out_eax = eax;
+    *out_edx = 1u;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t14 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t13), t13, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t15 = in_edx;
+    *out_edx = t15;
+    return;
+L_1024529a: ;
+    *out_eax = eax;
+    *out_edx = 1u;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t16 = (uint32_t)(uintptr_t)((YmSePlayBeep((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
+    t17 = in_edx;
+    *out_edx = t17;
+    return;
+L_102452a3: ;
+    xi_st32(self + (20), (uint32_t)(2u));
+    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669078u))) + (44), (uint32_t)(9u));
+    t2 = xi_ld16(self + (20));
+    t3 = xi_ld32(self + (8));
+    xi_st16(XI_PTR(unsigned char *, t3) + (76), (uint16_t)((uint16_t)(t2 + 1u)));
+    t4 = ((uint32_t)(int16_t)arg1 - 1u & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76));
+    *out_eax = t4;
+    *out_edx = t3;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118170u)(t4);
+    t6 = in_edx;
+    *out_edx = t6;
+    t7 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
+    t8 = (CTkMouse_RequestJumpWindow(XI_CAST(unsigned char *, t7), edx, 0u, edx, &pnx_callee_edx), 0u);
+    t9 = in_ecx;
+    t10 = in_edx;
+    *out_edx = t10;
+    t11 = (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, t9), t9, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t12 = in_edx;
+    eax = t11;
+    edx = t12;
+L_102452e1: ;
+    *out_edx = edx;
+    return;
+}

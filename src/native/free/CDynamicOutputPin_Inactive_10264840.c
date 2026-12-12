@@ -1,0 +1,26 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10264840.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CDynamicOutputPin_Inactive_10264840.h"
+
+uint32_t CDynamicOutputPin_Inactive(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t entry_esi, uint32_t esi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+{
+/* 10264843: mov eax, dword ptr [esi + 0xd0] */
+    const uint32_t handle = xi_ld32(self + (208));
+
+    /* 1026484a: call dword ptr [0x103291c4]  (SetEvent, stdcall) */
+    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c4u)))(handle);
+
+    /* 10264850: mov ecx, esi */
+    /* 10264852: pop esi  -> restore the caller's esi before the tail call */
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_esi = entry_esi;
+
+    /* 10264853: jmp 0x10263260  (tail call; target uses ecx and has no stack args) */
+    const uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10263260u)();
+
+    /* Preserve the final edx exactly as the original leaves it after the tail call. */
+    *out_edx = in_edx;
+
+    return result;
+    return 0u;
+}

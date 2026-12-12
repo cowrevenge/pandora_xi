@@ -1,0 +1,91 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023d5b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CIwVerUpMenu_do_C_1023d5b0.h"
+#include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#include "CTkMouse_fn_10037b30_10037b30.h"
+
+void CIwVerUpMenu_do_C(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    if (xi_ld32(self + (20)) == 1u)
+    {
+        eax = xi_ld32(self + (20));
+        edx = 1u;
+        goto L_1023d607;
+    }
+    if ((uint32_t)(int16_t)arg1 - 1u > 8u)
+    {
+        eax = (uint32_t)(int16_t)arg1 - 1u;
+        edx = 1u;
+        goto L_1023d607;
+    }
+    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1023d60cu + (uint32_t)(int16_t)arg1 * 4u - 4u));
+    switch (t1 - XI_RD)
+    {
+    case 0x1023d5ceu: goto L_1023d5ce;
+    case 0x1023d5dcu: goto L_1023d5dc;
+    case 0x1023d5f1u: goto L_1023d5f1;
+    case 0x1023d5f9u: goto L_1023d5f9;
+    case 0x1023d607u: eax = (uint32_t)(int16_t)arg1 - 1u; edx = 1u; goto L_1023d607;
+    default: XI_TRAP(0x1023d5c7u, "switch");
+    }
+    return;
+L_1023d5ce: ;
+    if (xi_ld32(self + (24)) == 0u)
+    {
+        eax = xi_ld32(self + (24));
+        edx = 1u;
+        goto L_1023d607;
+    }
+    eax = xi_ld32(self + (24));
+    xi_st32(self + (24), (uint32_t)(eax - 1u));
+    *out_edx = 1u;
+    return;
+L_1023d5dc: ;
+    if (xi_ld32(self + (24)) == xi_ld32(self + (42428)) - 1u)
+    {
+        eax = xi_ld32(self + (24));
+        edx = xi_ld32(self + (42428)) - 1u;
+        goto L_1023d607;
+    }
+    eax = xi_ld32(self + (24));
+    edx = xi_ld32(self + (42428)) - 1u;
+    xi_st32(self + (24), (uint32_t)(eax + 1u));
+    *out_edx = edx;
+    return;
+L_1023d5f1: ;
+    *out_eax = (uint32_t)(int16_t)arg1 - 1u;
+    *out_edx = 1u;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t5 = (uint32_t)(uintptr_t)((CTkMouse_fn_10037b30((struct CTkMouse *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
+    t6 = in_edx;
+    *out_edx = t6;
+    return;
+L_1023d5f9: ;
+    t2 = xi_ld32(self + (8));
+    xi_st32(self + (20), (uint32_t)(1u));
+    xi_st8(XI_PTR(unsigned char *, t2) + (93), (uint8_t)(1u));
+    *out_eax = t2;
+    *out_edx = 1u;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t3 = (uint32_t)(uintptr_t)((CTkMoneyCtrl_fn_10037b90((struct CTkMoneyCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
+    t4 = in_edx;
+    eax = t3;
+    edx = t4;
+L_1023d607: ;
+    *out_edx = edx;
+    return;
+}

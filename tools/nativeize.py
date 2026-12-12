@@ -4260,19 +4260,30 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _pre += '    uint32_t %s = 0u;\n' % _n
             hazards_frame.append('declares the local %s the lift used without declaring' % _n)
         native_body = _pre + native_body
-    # a host pointer cast straight to uint32_t truncates on x64; go through uintptr_t.
-    # pass 43: the set must include every name THIS body declares with a star, not only the ones the caller
-    # handed me. `const unsigned char *saved_esp = pnx_sp0 + (0);` is the frame walks own frame pointer, and
-    # `(uint32_t)(saved_esp - 4u)` (an emulated push) was reaching x64 as a cast to a smaller integer type -
-    # three units hit it before it was named (10221cb0 plus the two listed rows 10289ad0, 102d2840). The
-    # return path already learned this in pass 36; this is the same gap on the cast path.
-    for _nm in sorted(set([self_var] if self_var else []) | set(ptr_locals or {})
+    # a host pointer cast straight to a fixed-width integer truncates on x64; go through uintptr_t.
+    # pass 43 added the star-declared names; pass 47 adds what that first version still missed, both of which
+    # cost a unit in the census re-ask:
+    #   * EVERY width. The loop used to match the literal `(uint32_t)`, so `(uint16_t)` on a `struct CTkTitle *`
+    #     (1025bea0) and `(uint8_t)` on any pointer walked past it untouched.
+    #   * POINTER PARAMETERS. star_declared_names reads declarations in the BODY; the names that failed are
+    #     `self` and other pointer parameters, declared in the signature, so the set was empty for them
+    #     (1019a470, `ecx = self;`). ptr_params is the caller-supplied set for exactly those names.
+    # The compiler referees the result: a missed wrap or a wrong wrap both fail x64 and the gate sees them.
+    for _nm in sorted(set([self_var] if self_var else []) | set(ptr_locals or {}) | set(ptr_params or {})
                       | {'pnx_sp0', 'pnx_sp1', 'pnx_frame'} | star_declared_names(native_body),
                       key=lambda s: -len(s)):
         if not _nm:
             continue
-        native_body = re.sub(r'\(\s*uint32_t\s*\)\s*\(?%s\b' % re.escape(_nm),
-                             '(uint32_t)(uintptr_t)(%s' % _nm, native_body)
+        def _cross47(m, _nm=_nm):
+            # (TY)(uintptr_t) then ONLY the opening paren the source actually had. The old code always emitted
+            # one, which balanced for `(uint32_t)(x - 4u)` but would have corrupted a bare `(uint32_t)x` by
+            # opening a paren nothing closes.
+            return '(%s)(uintptr_t)%s%s' % (m.group(1), m.group(2) or '', _nm)
+
+        native_body = re.sub(
+            r'\(\s*((?:u?int(?:8|16|32|64)_t|unsigned\s+(?:char|short|int|long)'
+            r'|signed\s+(?:char|short|int|long)|size_t|ptrdiff_t))\s*\)\s*(\()?%s\b' % re.escape(_nm),
+            _cross47, native_body)
     # a typed pointer in a numeric context is the pointer-width hazard itself: the guest held the
     # address in a register, so the native body needs its VALUE, taken through uintptr_t
     native_body, _ptr_fixed = _ptr_arith_to_int(
