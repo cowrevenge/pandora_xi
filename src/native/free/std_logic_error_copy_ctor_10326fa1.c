@@ -1,0 +1,50 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10326fa1.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "std_logic_error_copy_ctor_10326fa1.h"
+#include "std_string_Tidy_10255380.h"
+
+uint32_t std_logic_error_copy_ctor(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[116];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 76;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+;
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(0x103285e8u));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
+    t1 = xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0));
+    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10326fabu));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(uintptr_t)(self));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_ebx));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)(in_edi));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(uintptr_t)(self));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-32)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103274a8u)(arg1);
+    t3 = machine_edx;
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
+    t4 = xi_ld8(XI_PTR(unsigned char *, arg1) + (12));
+    xi_st8(self + (12), (uint8_t)((uint8_t)t4));
+    (std_string_Tidy((unsigned char *)(uintptr_t)(uintptr_t)(self + 0xcu), 0u, (t2 & 0xffffff00u) | t4, t3), 0u);
+    t5 = machine_edx;
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-36), (uint32_t)((XI_GLOBAL(uint32_t, 0x1034b498u))));
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1 + 0xcu));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1032717cu)(arg1 + 0xcu, 0u, (XI_GLOBAL(uint32_t, 0x1034b498u)));
+    t6 = xi_ld32(pnx_sp0 + (-16));
+    xi_st32(self + (0), (uint32_t)(0x1034b48cu));
+    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t6));
+    return (uint32_t)(uintptr_t)(self);
+    return 0u;
+}

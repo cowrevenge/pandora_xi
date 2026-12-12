@@ -1,0 +1,126 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10315141.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "free_endthread_10315141_10315141.h"
+#include "free_freeptd_1031a0b4_1031a0b4.h"
+
+void free_endthread_10315141(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[80];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 40;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+;
+    switch (pnx_entry)
+    {
+    case 0x1031514au: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = machine_esi; goto E_1031514a;
+    case 0x1031514cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = machine_esi; goto E_1031514c;
+    case 0x10315152u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315152;
+    case 0x10315158u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315158;
+    case 0x10315160u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315160;
+    case 0x10315168u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315168;
+    case 0x1031516fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1031516f;
+    case 0x10315175u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_10315175;
+    default: break;
+    }
+E_10315141:
+    if ((XI_GLOBAL(uint32_t, 0x103cffb4u)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x103cffb4u));
+    ecx = (uint32_t)(uintptr_t)(self);
+        edx = in_edx;
+    }
+    else
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x103cffb4u));
+E_1031514a:
+        *out_eax = eax;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (0)));
+    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(eax))((uint32_t)(uintptr_t)(self)));
+        t2 = in_ecx;
+        t3 = machine_edx;
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+    }
+E_1031514c:
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+
+    t4 = ((uint32_t (*)(void))(uintptr_t)0x1031a04du)();
+    t5 = in_ecx;
+    t6 = machine_edx;
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+E_10315152:
+    if (eax != 0u)
+    {
+        esi = eax;
+        goto L_10315160;
+    }
+E_10315158:
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10u));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031680cu)(0x10u);
+    XI_TRAP(0x1031515au, "no way on");
+L_10315160: ;
+E_10315160:
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0xffffffffu)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+E_10315168:
+        xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
+        *out_eax = eax;
+        *out_ecx = ecx;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+
+        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)))(eax);   /* kernel32.dll!CloseHandle */
+        t8 = in_ecx;
+        t9 = machine_edx;
+        eax = t7;
+        ecx = t8;
+        edx = t9;
+    }
+E_1031516f:
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(esi));
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+
+    t10 = (free_freeptd_1031a0b4(XI_CAST(unsigned char *, ecx), esi, in_eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t11 = machine_edx;
+    eax = t10;
+    edx = t11;
+E_10315175:
+    t12 = xi_ld32(pnx_sp0 + (-8));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+
+    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)))(0u);   /* kernel32.dll!ExitThread */
+    XI_TRAP(0x10315178u, "no way on");
+}

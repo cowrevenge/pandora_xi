@@ -1,0 +1,67 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10323570.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "free_RoundMan_10323570_10323570.h"
+
+uint32_t free_RoundMan_10323570(uint32_t sp0, uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t arg_0x8)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+const int32_t a2 = (int32_t)param_2;
+
+    const int32_t q = a2 / 32;
+    const int32_t r = a2 % 32;
+
+    const uint32_t edi = param_2 - 1u;
+    uint32_t ebx = param_2;
+
+    const uint32_t ptr = param_1 + (uint32_t)q * 4u;
+
+    /* Store the computed pointer where the original stored it: [ebp + 0xc] == [(uint32_t)(uintptr_t)(pnx_sp0 + (8))]. */
+    arg_0x8 = (uint32_t)(ptr);
+
+    const uint32_t shift = (uint32_t)(0x1fu - r) & 0x1fu;
+
+    uint32_t mask = 1u;
+    mask <<= shift;
+
+    uint32_t local_8 = 0u;
+
+    if ((xi_ld32(XI_PTR(unsigned char *, ptr) + (0)) & mask) != 0u)
+    {
+        ebx = ebx + 1u;
+
+        const uint32_t first = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103234d1u)(param_1, ebx);
+
+        if (first == 0u)
+        {
+            local_8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1032351au)(param_1, edi);
+        }
+    }
+
+    /* Reload exactly as the original did: mov eax, dword ptr [ebp + 0xc]. */
+    const uint32_t ptr2 = arg_0x8;
+
+    uint32_t clear_mask = 0xFFFFFFFFu;
+    clear_mask <<= shift;
+
+    xi_st32(XI_PTR(unsigned char *, ptr2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ptr2) + (0)) & clear_mask));
+
+    const int32_t q_plus_1 = q + 1;
+
+    if (q_plus_1 < 3)
+    {
+        uint32_t count = (uint32_t)(3 - q_plus_1);
+        uint32_t dst = param_1 + (uint32_t)q_plus_1 * 4u;
+
+        while (count != 0u)
+        {
+            xi_st32(XI_PTR(unsigned char *, dst) + (0), (uint32_t)(0u));
+            dst += 4u;
+            --count;
+        }
+    }
+
+    return local_8;
+    return 0u;
+}

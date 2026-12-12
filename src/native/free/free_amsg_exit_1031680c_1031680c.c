@@ -1,0 +1,85 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031680c.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "free_amsg_exit_1031680c_1031680c.h"
+
+uint32_t free_amsg_exit_1031680c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10316816u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_10316816;
+    case 0x1031681au: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_1031681a;
+    case 0x10316823u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_10316823;
+    case 0x10316828u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10316828;
+    case 0x10316831u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10316831;
+    default: break;
+    }
+E_1031680c:
+    if ((XI_GLOBAL(uint32_t, 0x109b2714u)) == 1u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x109b2714u));
+        goto L_10316823;
+    }
+    eax = (XI_GLOBAL(uint32_t, 0x109b2714u));
+E_10316816:
+    if (eax != 0u)
+    {
+    ecx = (uint32_t)(uintptr_t)(self);
+        edx = in_edx;
+        goto L_10316828;
+    }
+E_1031681a:
+    t1 = (XI_GLOBAL(uint32_t, 0x109b2718u));
+    if (t1 != 1u)
+    {
+    ecx = (uint32_t)(uintptr_t)(self);
+        edx = in_edx;
+        goto L_10316828;
+    }
+L_10316823: ;
+E_10316823:
+    *out_eax = eax;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+
+    t2 = ((uint32_t (*)(void))(uintptr_t)0x10321d23u)();
+    t3 = in_ecx;
+    t4 = machine_edx;
+    eax = t2;
+    ecx = t3;
+    edx = t4;
+L_10316828: ;
+E_10316828:
+    *out_eax = eax;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+
+    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10321d5cu)(arg1);
+    t6 = in_ecx;
+    t7 = machine_edx;
+    eax = t5;
+    ecx = t6;
+    edx = t7;
+E_10316831:
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103d0380u))))(ecx, 0xffu);
+    XI_TRAP(0x10316836u, "no way on");
+    return 0;
+    return eax;
+}

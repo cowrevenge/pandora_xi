@@ -131,6 +131,11 @@ CRT_NAMES = frozenset((
     # It is not judged gold, so the rename moves no verdict. rand and srand also occur as unit names and
     # COMPILED CLEAN, so they are not here - a name joins only when a real unit fails because of it.
     'swscanf',
+    # EVIDENCE (build/crt_evidence_48.py, 15,127 units compiled against a list of C library names):
+    # exactly one generated unit collides on this name - src/native/free/fputc_10317079.c, 'conflicting
+    # types for fputc' at x64 and x86 - and it is not judged gold, so the rename moves no verdict. The
+    # stdio block above already named fputs, putc and getchar but had never been asked about fputc.
+    'fputc',
     'fgets', 'fputs', 'fread', 'fwrite', 'fopen', 'fclose', 'freopen', 'fflush', 'ungetc', 'getc',
     'putc', 'getchar', 'putchar', 'gets', 'scanf', 'vscanf', 'fscanf', 'vfprintf', 'vfscanf',
     'tmpfile', 'tmpnam', 'setvbuf', 'setbuf', 'remove', 'rename', 'perror', 'fgetpos', 'fsetpos',
