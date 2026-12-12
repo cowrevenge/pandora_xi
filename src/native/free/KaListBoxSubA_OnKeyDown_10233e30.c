@@ -1,0 +1,69 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233e30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaListBoxSubA_OnKeyDown_10233e30.h"
+#include "KaListBoxSubA_do_ClearHelpMes_wrapper_10234080.h"
+#include "KaListBox_DisableDraw_10221c30.h"
+
+void KaListBoxSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((uint32_t)(int16_t)arg1 == 5u) goto L_10233e5e;
+    if ((uint32_t)(int16_t)arg1 == 6u) goto L_10233e53;
+    *out_eax = arg2;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10222150u)(arg1, arg2);
+    t2 = machine_edx;
+    *out_edx = t2;
+    return;
+L_10233e53: ;
+    *out_eax = (uint32_t)(int16_t)arg1 - 6u;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t3 = (uint32_t)(uintptr_t)((KaListBoxSubA_do_ClearHelpMes_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t4 = machine_edx;
+    *out_edx = t4;
+    return;
+L_10233e5e: ;
+    if (xi_ld8(self + (136)) != 0u)
+    {
+        eax = ((uint32_t)(int16_t)arg1 - 5u & 0xffffff00u) | xi_ld8(self + (136));
+        edx = in_edx;
+    }
+    else
+    {
+        eax = ((uint32_t)(int16_t)arg1 - 5u & 0xffffff00u) | xi_ld8(self + (136));
+        *out_eax = eax;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t5 = (uint32_t)(uintptr_t)((KaListBox_DisableDraw((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+        t6 = machine_edx;
+        *out_edx = t6;
+        t7 = ((uint32_t (*)(void))(uintptr_t)0x10221c50u)();
+        t8 = machine_edx;
+        *out_edx = t8;
+        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10233ba0u)(arg2 - 1u);
+        t10 = machine_edx;
+        eax = t9;
+        edx = t10;
+    }
+    *out_edx = edx;
+    return;
+}

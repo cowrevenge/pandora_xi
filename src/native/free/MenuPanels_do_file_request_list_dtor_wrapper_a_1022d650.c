@@ -1,0 +1,37 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022d650.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MenuPanels_do_file_request_list_dtor_wrapper_a_1022d650.h"
+
+void MenuPanels_do_file_request_list_dtor_wrapper_a(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    eax = in_eax;
+    edx = in_edx;
+    esi = 0x1066833cu;
+    edi = 0xfu;
+L_1022d65c: ;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x1022ee10u)();
+    t2 = machine_edx;
+    if (edi != 1u)
+    {
+        eax = t1;
+        edx = t2;
+        esi = esi - 0x94u;
+        edi = edi - 1u;
+        goto L_1022d65c;
+    }
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    return;
+}

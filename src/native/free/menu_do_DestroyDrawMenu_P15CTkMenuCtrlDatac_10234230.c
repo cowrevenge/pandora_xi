@@ -1,0 +1,40 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10234230.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_do_DestroyDrawMenu_P15CTkMenuCtrlDatac_10234230.h"
+#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+
+void menu_do_DestroyDrawMenu_P15CTkMenuCtrlDatac(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    t1 = xi_ld32(self + (8));
+    *out_edx = in_edx;
+    t2 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 0u, t1, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t3 = machine_edx;
+    if ((uint8_t)arg1 != 0u)
+    {
+        eax = (t2 & 0xffffff00u) | (uint8_t)arg1;
+        edx = t3;
+        if ((XI_GLOBAL(uint32_t, 0x10668ed4u)) != 0u)
+        {
+            ecx = (XI_GLOBAL(uint32_t, 0x10668ed4u));
+            *out_eax = eax;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+            t4 = ((uint32_t (*)(void))(uintptr_t)0x10221c70u)();
+            t5 = machine_edx;
+            ((uint32_t (*)(void))(uintptr_t)0x10221c60u)();
+        }
+    }
+    return;
+}

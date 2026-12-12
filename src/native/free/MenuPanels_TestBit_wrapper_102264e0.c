@@ -1,0 +1,20 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102264e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MenuPanels_TestBit_wrapper_102264e0.h"
+
+uint32_t MenuPanels_TestBit_wrapper(uint32_t arg, uint32_t eax)
+{
+uint32_t r1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e61d0u)(arg);
+    uint32_t r2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10223390u)(r1, arg);
+
+    /*
+       neg eax
+       sbb eax, eax
+       neg eax
+
+       This is exactly:
+         eax = (eax != 0) ? 1 : 0
+    */
+    return (r2 != 0u) ? 1u : 0u;
+    return eax;
+}

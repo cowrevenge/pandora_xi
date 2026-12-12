@@ -1,0 +1,85 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022a090.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaMenuEvitem_global_state_routine_b_1022a090.h"
+#include "KaMenuMagicSel_fn_10221900_10221900.h"
+
+void KaMenuEvitem_global_state_routine_b(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    if (arg1 == 0u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+    }
+    else
+    {
+        if ((XI_GLOBAL(uint32_t, 0x106671d4u)) == 0u)
+        {
+            eax = in_eax;
+            edx = in_edx;
+        }
+        else
+        {
+            ecx = (XI_GLOBAL(uint32_t, 0x106671d4u));
+            *out_eax = in_eax;
+            *out_edx = in_edx;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+            t1 = (KaMenuMagicSel_fn_10221900(0u, 0x61u, 0u, 8u, ecx, edx), 0u);
+            t2 = machine_edx;
+            *out_edx = t2;
+            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)(0x61u, 0u);
+            t3 = machine_edx;
+            t4 = (XI_GLOBAL(uint32_t, 0x106671d4u));
+            xi_st32(XI_PTR(unsigned char *, t4) + (28), (uint32_t)(0x1022a110u));
+            eax = t4;
+            ecx = (XI_GLOBAL(uint32_t, 0x106671d4u));
+            edx = t3;
+            esi = 0u;
+L_1022a0d4: ;
+            if ((int32_t)esi >= 0)
+            {
+                if ((int32_t)esi < (int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (68)))
+                {
+                    if (esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx) + (32)) == 0u)
+                    {
+                        eax = esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
+                        edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
+                    }
+                    else
+                    {
+                        eax = esi * 8u + xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
+                        edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
+                        *out_eax = eax;
+                        *out_edx = edx;
+                        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+                        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10229ca0u)(esi, eax, arg1);
+                        t6 = machine_edx;
+                        eax = t5;
+                        ecx = (XI_GLOBAL(uint32_t, 0x106671d4u));
+                        edx = t6;
+                    }
+                }
+            }
+            if ((int32_t)(esi + 1u) < 97)
+            {
+                esi = esi + 1u;
+                goto L_1022a0d4;
+            }
+            xi_st8(XI_PTR(unsigned char *, ecx) + (138), (uint8_t)(1u));
+        }
+    }
+    *out_edx = edx;
+    return;
+}

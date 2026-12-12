@@ -1,0 +1,143 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10214980.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_step_C_10214980.h"
+#include "CTkMouse_fn_10037b30_10037b30.h"
+#include "game_call_helper_indirect_h_shared_step_step_C_shared_step_10215010.h"
+
+uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_step_C(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[104];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 64;
+uint32_t eax;
+    uint32_t ebp;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t loc_8;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    uint32_t zf;
+;
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebp));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
+    t1 = arg_0x4;
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) < (int16_t)xi_ld16(self + (380)))
+    {
+        eax = (uint32_t)(int16_t)xi_ld16(self + (380));
+        ebp = t1;
+        goto L_10214b21;
+    }
+    eax = (uint32_t)(int16_t)xi_ld16(self + (380));
+    edx = t1;
+    ebp = t1;
+    edi = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
+    loc_8 = t1;
+    if ((int32_t)edi > (int32_t)(eax + xi_ld16(self + (388)))) goto L_10214b21;
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) < (int16_t)xi_ld16(self + (382)))
+    {
+        eax = (uint32_t)(int16_t)xi_ld16(self + (382));
+        goto L_10214b21;
+    }
+    eax = (uint32_t)(int16_t)xi_ld16(self + (382));
+    ebx = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
+    if ((int32_t)ebx > (int32_t)(eax + xi_ld16(self + (390)))) goto L_10214b21;
+    if ((uint16_t)edx != 0u) goto L_10214b21;
+    if ((XI_GLOBAL(uint32_t, 0x104e1d4cu)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
+        goto L_10214b21;
+    }
+    if (xi_ld32(self + (268)) != 0u)
+    {
+        eax = xi_ld32(self + (268));
+        goto L_10214b21;
+    }
+    eax = xi_ld32(self + (268));
+    t2 = (eax & 0xffffff00u) | (uint8_t)xi_ld16(self + (376)) >> 4u;
+    t3 = xi_ld16(self + (376));
+    arg_0x4 = (uint32_t)(t2 & 0xfu);
+    if ((t2 & 0xfu) != 0u)
+    {
+        zf = (t2 & 0xfu) == 0u;
+        goto L_10214ac0;
+    }
+    ecx = t2 & 0xfu;
+    edx = (edx & 0xffff0000u) | t3;
+    if ((edx & 0xfu) == 0u) goto L_10214abd;
+    if ((int32_t)edi < (int16_t)xi_ld16(XI_PTR(unsigned char *, arg3) + (0))) goto L_10214a5e;
+    ebp = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg3) + (0));
+    if ((int32_t)edi > (int32_t)(ebp + xi_ld16(XI_PTR(unsigned char *, arg3) + (8)))) goto L_10214a5a;
+    if ((int32_t)ebx < (int16_t)xi_ld16(XI_PTR(unsigned char *, arg3) + (2))) goto L_10214a5a;
+    ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg3) + (2));
+    if ((int32_t)ebx <= (int32_t)(ecx + xi_ld16(XI_PTR(unsigned char *, arg3) + (10))))
+    {
+        edx = arg3;
+        goto L_10214a85;
+    }
+L_10214a5a: ;
+    ecx = arg_0x4;
+L_10214a5e: ;
+    if ((int32_t)edi < (int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (0))) goto L_10214abd;
+    edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (0));
+    if ((int32_t)edi > (int32_t)(edx + xi_ld16(XI_PTR(unsigned char *, arg4) + (8)))) goto L_10214abd;
+    if ((int32_t)ebx < (int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (2))) goto L_10214abd;
+    edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (2));
+    if ((int32_t)ebx > (int32_t)(edx + xi_ld16(XI_PTR(unsigned char *, arg4) + (10)))) goto L_10214abd;
+L_10214a85: ;
+    if (xi_ld32(self + (296)) == (uint32_t)(int16_t)arg5)
+    {
+        eax = arg4;
+    }
+    else
+    {
+        *out_eax = arg4;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
+        t4 = (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        t5 = in_edx;
+        eax = t4;
+        edx = t5;
+    }
+    xi_st8(self + (376), (uint8_t)(xi_ld8(self + (376)) & 0xf0u));
+    xi_st32(self + (296), (uint32_t)((uint32_t)(int16_t)arg5));
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    t6 = (uint32_t)(uintptr_t)((game_call_helper_indirect_h_shared_step_step_C_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+    return (t6 & 0xffff0000u) | 1u;
+L_10214abd: ;
+    zf = (uint16_t)ecx == 0u;
+L_10214ac0: ;
+    if (zf) goto L_10214b1d;
+    if (xi_ld32(self + (296)) != (uint32_t)(int16_t)arg5) goto L_10214b1d;
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
+    t7 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (0)) + (xi_ld16(XI_PTR(unsigned char *, arg4) + (8)) >> 1u);
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(t7));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    t8 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (2)) + (xi_ld16(XI_PTR(unsigned char *, arg4) + (10)) >> 1u);
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(t8));
+    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10124700u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u);
+    xi_st8(self + (376), (uint8_t)(0u));
+    return (t9 & 0xffff0000u) | 1u;
+L_10214b1d: ;
+    eax = arg4;
+    ebp = loc_8;
+L_10214b21: ;
+    return (eax & 0xffff0000u) | (uint16_t)ebp;
+    return eax;
+}

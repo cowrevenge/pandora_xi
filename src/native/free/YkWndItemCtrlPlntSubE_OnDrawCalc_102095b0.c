@@ -1,0 +1,102 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102095b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndItemCtrlPlntSubE_OnDrawCalc_102095b0.h"
+#include "gcItemStackSet_100ec080.h"
+
+void YkWndItemCtrlPlntSubE_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    int64_t q6;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x10014d60u)();
+    t2 = in_ecx;
+    t3 = machine_edx;
+    xi_st32(self + (36), (uint32_t)(xi_ld32(self + (36)) - t1));
+    *out_edx = t3;
+    t4 = ((uint32_t (*)(void))(uintptr_t)0x10014d60u)();
+    t5 = machine_edx;
+    xi_st16(self + (30), (uint16_t)((uint16_t)(xi_ld16(self + (30)) - (uint16_t)t4)));
+    if ((int16_t)xi_ld16(self + (30)) >= 0)
+    {
+        edx = t5;
+    }
+    else
+    {
+        edx = t5;
+        q6 = (int64_t)cow_muls(0x88888889u, xi_ld32(self + (36)));
+        t7 = (uint32_t)((int32_t)(cow_qhi(q6) + xi_ld32(self + (36))) >> 5u);
+        if ((int32_t)(t7 + (t7 >> 0x1fu)) >= 0)
+        {
+            ecx = xi_ld32(self + (36));
+            edx = t7 + (t7 >> 0x1fu);
+            if ((int32_t)edx >= 60)
+            {
+                xi_st16(self + (30), (uint16_t)((uint16_t)((((int32_t)edx >= 180) - 1u & 0xfffffc7cu) + 0x708u)));
+                ecx = (((int32_t)edx >= 180) - 1u & 0xfffffc7cu) + 0x708u;
+            }
+            else
+            {
+                xi_st16(self + (30), (uint16_t)(0x258u));
+            }
+        }
+        else
+        {
+            ecx = xi_ld32(self + (36));
+            xi_st16(self + (30), (uint16_t)(0x8700u));
+        }
+        t8 = (uint32_t)(int8_t)xi_ld8(self + (28));
+        *out_edx = t8;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        gcItemStackSet(t8, 0x10209520u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+        t9 = machine_edx;
+        edx = t9;
+    }
+    if (xi_ld32(self + (128)) != 0u)
+    {
+        eax = xi_ld32(self + (128));
+    }
+    else
+    {
+        eax = xi_ld32(self + (128));
+        if (xi_ld32(self + (132)) != 0u)
+        {
+            ecx = xi_ld32(self + (132));
+            if ((int32_t)xi_ld32(self + (40)) < 0)
+            {
+                eax = xi_ld32(self + (40));
+            }
+            else
+            {
+                eax = xi_ld32(self + (40));
+                *out_edx = edx;
+                xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+                t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(eax);
+                t11 = machine_edx;
+                xi_st32(self + (128), (uint32_t)(t10));
+                eax = t10;
+                edx = t11;
+            }
+        }
+    }
+    *out_edx = edx;
+    return;
+}

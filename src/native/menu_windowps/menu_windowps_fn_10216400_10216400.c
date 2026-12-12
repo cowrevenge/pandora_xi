@@ -1,0 +1,30 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10216400.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_windowps_fn_10216400_10216400.h"
+#include "operator_delete_10311bf0.h"
+
+void menu_windowps_fn_10216400(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    ((uint32_t (*)(void))(uintptr_t)0x103109ceu)();
+      if ((XI_GLOBAL(uint32_t, 0x1066454cu)) != 0) {
+        operator_delete((XI_GLOBAL(uint32_t, 0x1066454cu)), 0u);
+        XI_GLOBAL(uint32_t, 0x1066454cu) = (uint32_t)(0);
+;
+      }
+      if ((XI_GLOBAL(uint32_t, 0x10664548u)) != 0) {
+        operator_delete((XI_GLOBAL(uint32_t, 0x10664548u)), 0u);
+        XI_GLOBAL(uint32_t, 0x10664548u) = (uint32_t)(0);
+;
+      }
+      if ((XI_GLOBAL(uint32_t, 0x10664540u)) != 0) {
+        operator_delete((XI_GLOBAL(uint32_t, 0x10664540u)), 0u);
+        XI_GLOBAL(uint32_t, 0x10664540u) = (uint32_t)(0);
+;
+      }
+      return;
+/* COW_LIFTED END */
+}

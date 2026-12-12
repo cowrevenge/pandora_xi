@@ -1,0 +1,64 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102022b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkPartyListBase_do_GetActor_102022b0.h"
+#include "CTkTarget_get_name_color_101505a0.h"
+#include "XiActorHandle_GetActor_10081550.h"
+
+void YkPartyListBase_do_GetActor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    t1 = (XI_GLOBAL(uint32_t, 0x103852acu));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+    t2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = machine_edx;
+    *out_edx = t3;
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102034c0u)(0u, 0u);
+    t5 = machine_edx;
+    *out_edx = t5;
+    t6 = CTkTarget_get_name_color(t2, t4, t1, 0xe0d04040u, 0xe0d0d040u, eax, (XI_GLOBAL(uint32_t, 0x10578478u)), 0u, 0u, &pnx_callee_edx);
+    t7 = machine_edx;
+    *out_eax = arg2;
+    *out_edx = t7;
+    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10202350u)(arg1, arg2, t6);
+    t9 = in_ecx;
+    t10 = machine_edx;
+    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10193890u)(7u);
+    if ((uint8_t)t11 == 0u)
+    {
+        eax = t11;
+        ebx = t6;
+        edi = t4;
+        if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (89)) != 0u)
+        {
+            if (ebx != 0xe0d04040u)
+            {
+                if (edi != 0u)
+                {
+                    t12 = ((xi_ld32(XI_PTR(unsigned char *, edi) + (136)) & 0xffff00ffu) | (xi_ld32(XI_PTR(unsigned char *, edi) + (136)) >> 8u & 0xf9u) << 8u) ^ 0x600u;
+                    xi_st32(XI_PTR(unsigned char *, edi) + (136), (uint32_t)(t12));
+                }
+            }
+        }
+    }
+    return;
+}

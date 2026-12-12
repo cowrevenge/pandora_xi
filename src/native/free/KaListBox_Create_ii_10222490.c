@@ -1,0 +1,18 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10222490.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaListBox_Create_ii_10222490.h"
+#include "KaLBoxItem_Draw_10222470.h"
+
+void KaListBox_Create_ii(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    if (((-1 < param_5) && (((int32_t)(param_5) < (int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 68u)))))) &&
+         ((int32_t)(*(uint32_t *)((char *)(param_1) + 32u)) + param_5 * 8 != 0)) {
+        (KaLBoxItem_Draw(XI_CAST(uint32_t *, in_ecx), param_3, param_4, param_6, 0u, 0u), 0u);
+      }
+      return;
+/* COW_LIFTED END */
+}

@@ -1,0 +1,52 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205ab0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndPartySolo1_fn_10205ab0_10205ab0.h"
+
+void YkWndPartySolo1_fn_10205ab0(uint32_t pnx_entry, struct YkWndPartySolo1 *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10205ab8u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndPartySolo1 *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205ab8;
+    case 0x10205abfu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YkWndPartySolo1 *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205abf;
+    default: break;
+    }
+E_10205ab0:
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x10205570u)();
+    t2 = in_ecx;
+    t3 = machine_edx;
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+E_10205ab8:
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t5 = machine_edx;
+    eax = t4;
+    edx = t5;
+E_10205abf:
+    t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (1724));
+    t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+    self->field_0x34 = (uint32_t)(t6);
+;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    return;
+}

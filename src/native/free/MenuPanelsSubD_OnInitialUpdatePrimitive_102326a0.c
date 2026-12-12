@@ -1,0 +1,45 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102326a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MenuPanelsSubD_OnInitialUpdatePrimitive_102326a0.h"
+
+void MenuPanelsSubD_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x102326a5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102326a5;
+    case 0x102326acu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102326ac;
+    default: break;
+    }
+E_102326a0:
+
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x10221ef0u)();
+    t2 = in_ecx;
+    t3 = machine_edx;
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+E_102326a5:
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100871a0u)(0u);
+    t5 = machine_edx;
+    eax = t4;
+    edx = t5;
+E_102326ac:
+    *out_edx = edx;
+    return;
+}
