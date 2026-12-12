@@ -42,6 +42,12 @@ REGISTRY = os.path.join(ROOT, 'notes', 'native_registry.json')
 NATIVE = os.path.join(ROOT, 'src', 'native')
 FAILS = []
 
+# Declared budget. run_controls honours this (max(PER, CTRL_SECONDS)); before it was declared this
+# control was reported FAIL TIMEOUT at the 110s default while passing in 3-6 minutes standalone,
+# which is a false red that trains you to ignore the suite. It regenerates a sample through the full
+# generator on both arms, so it is genuinely a multi-minute control, not a flaky one.
+CTRL_SECONDS = 420
+
 
 def say(tag, ok, detail=''):
     print('%-14s %s %s' % (tag, 'ok' if ok else 'FAIL', detail))

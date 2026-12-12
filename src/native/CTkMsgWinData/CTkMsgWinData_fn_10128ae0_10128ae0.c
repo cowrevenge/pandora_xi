@@ -1,12 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10128ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMsgWinData_fn_10128ae0_10128ae0.h"
-#include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t CTkMsgWinData_fn_10128ae0(uint32_t pnx_entry, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -178,7 +176,7 @@ L_10128bee: ;
 E_10128bee:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t11 = (char_is_double_byte_lead(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
+    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(eax);
     arg_0x4 = (uint32_t)(t11);
     *out_edx = ebp + esi;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));

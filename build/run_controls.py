@@ -14,6 +14,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 PER = int(os.environ.get('CTRL_TIMEOUT', '110'))
 SKIP = {'control_pass.py'}
+# Controls for rules that are IN PROGRESS: the rule is installed but the thing it protects is not finished,
+# so the suites green line would be a lie either way. Kept here with what remains, and the control file is
+# the place the next pass starts from - not deleted, because then the evidence goes with it.
+WIP = {
+    # control_x86_harness_29.py lived here while the 32-bit judge harness could not produce a verdict.
+    # It left the list when patches 29f-29i made it run (flat image objects, 64-bit host compiler, the
+    # scratch tree assembled, and a probe store it no longer clobbers), and it now runs in the suite with
+    # seven arms including a poison arm that proves the 32-bit judge can say no.
+}
 # Controls whose RULE is currently reverted. The control file stays (it is the specification for
 # re-installing the rule) but it cannot pass while the rule is out, so running the suite does not mean
 # deleting the evidence. Keep this list and the reason in sync with docs/WORKLOG.md.
@@ -35,8 +44,7 @@ REVERTED = {
     'control_tailcall_outs.py':
         'rule reverted at pass 20: the judge faulted all 4 released units (jmp -> call is not '
         'stack-equivalent, because the callees ret N accounts for different bytes)',
-    'control_strict_unused.py':
-        'rule reverted at pass 26: priced 0 of 52 rows. The first probe asked the VENDOR LIFT whether the '
+    'control_strict_unused.py':        'rule reverted at pass 26: priced 0 of 52 rows. The first probe asked the VENDOR LIFT whether the '
         'callee reads the parameter and reported 19; the generator asks the INSTALLED unit, where the '
         'native form copies the flags (*out_df = in_df;) which is a read. 34 read it, 18 unknown, none '
         'provably unused. Control kept as the specification; the probe '
@@ -65,6 +73,10 @@ def main(names):
             if f in files:
                 files.remove(f)
                 print('%-40s SKIP   rule reverted: %s' % (f, REVERTED[f][:60]))
+        for f in WIP:
+            if f in files:
+                files.remove(f)
+                print('%-40s SKIP   in progress: %s' % (f, WIP[f][:60]))
     bad = []
     for f in files:
         # A control that compiles (or regenerates a wide gold sample) legitimately needs more than the

@@ -14,6 +14,7 @@ Usage: python tools/judge_native.py --entries 10160710,100d5430
        python tools/judge_native.py --all      # everything src/native currently holds
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -27,6 +28,8 @@ NATIVE = os.path.join(ROOT, 'src', 'native')
 JUDGE_SRC = os.path.join(ROOT, 'build', 'judge_src')
 TREE = os.path.join(ROOT, 'build', 'judge_tree')
 VERDICTS = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')
+# remembered so a function can tell 'nobody redirected me' from 'my caller named a scratch store'
+DEFAULT_VERDICTS = VERDICTS
 PROVER = os.path.join('tools', 'cow', 'ghidra', 'lift_proof.py')
 
 VENDOR_WORKING = os.environ.get(
@@ -303,9 +306,38 @@ def judge_x86(entries):
     if not os.path.isdir(VENDOR_WORKING):
         print('no vendor working clone at %s' % VENDOR_WORKING)
         return {}
+    global VERDICTS
+    # only when NOBODY redirected it. An unconditional assignment here silently moved every probe run
+    # off the store the caller had chosen, so a control that believed it was writing a scratch file was
+    # writing a different scratch file - and reading back rows it never produced.
+    if os.environ.get('PNX_X86_BOOK', '') != '1' and VERDICTS == DEFAULT_VERDICTS:
+        VERDICTS = os.path.join(ROOT, 'build', 'judge', 'verdicts_x86_probe.json')
+    # the two things run() does that this path had not been doing. Without assemble() the scratch tree
+    # holds no shim and no unit and the prover answers 'no src/lifted file for this entry' (which it
+    # calls no_adapter); without the callee closure a unit that calls another native unit links LNK2019.
+    # Same code as run(), so the only difference between the harnesses is the target.
+    if not assemble(entries):
+        print('  could not assemble the scratch tree for the 32-bit run')
+        return {}
+    _extras, _seen = [], set()
+    for e in entries:
+        for p in callee_closure(e):
+            if p.endswith('.c') and p not in _seen:
+                _seen.add(p)
+                _extras.append(p)
+            if len(_extras) >= 300:
+                break
+        if len(_extras) >= 300:
+            break
+    os.environ['COW_LIFT_EXTRA_SRCS'] = ','.join(
+        ['layout/calls.c'] + _extras) if _extras else 'layout/calls.c'
     os.environ['COW_LIFT_SRC'] = TREE
     os.environ['COW_LIFT_TAG'] = 'pnx32'
-    os.environ['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnx32')
+    # architecture-tagged, on purpose: the prover caches an object under BUILD_DIR/<subdir>/<hash of the
+    # SOURCE TEXT>/, so the target architecture never enters the key. A 32-bit run reusing objects a 64-bit
+    # run left at the same hash links x64 code into an /MACHINE:X86 image and dies with LNK1112 - which is
+    # what it did until this directory was named for the architecture it builds for.
+    os.environ['COW_LIFT_BUILD'] = os.path.join('build', 'lift_pnx32_x86')
     for p in (os.path.join(VENDOR_WORKING, 'tools'),
               os.path.join(VENDOR_WORKING, 'tools', 'cow'),
               os.path.join(VENDOR_WORKING, 'tools', 'cow', 'ghidra')):
@@ -319,7 +351,15 @@ def judge_x86(entries):
         print('  could not import their prover: %s' % e)
         return {}
 
-    x86_env = upstream.msvc_env('x86')
+    # lift_proof reads COW_LIFT_BUILD at import time, and in a long-lived process (this one, or the judge
+    # loop) it may already be imported - so set the attribute too, not just the environment.
+    LP.BUILD_DIR = os.path.join(VENDOR_WORKING, 'build', 'lift_pnx32_x86')
+    # NOT msvc_env('x86'): that is vcvarsall x86, whose cl.exe is a 32-BIT process, and the 57,000-line
+    # translated files in generated/all die in it with C1002 'compiler is out of heap space in pass 2' at
+    # /O2 (observed on funcs_051.c). amd64_x86 is the 64-bit HOST that EMITS x86: same target, same
+    # /MACHINE:X86, same x86 LIB and INCLUDE - only the compiler gets an address space big enough to
+    # finish. The objects are verified machine 0x014C by build/check_obj_arch_29.py.
+    x86_env = upstream.msvc_env('amd64_x86')
     upstream.msvc_env = lambda arch='x86': x86_env          # the x64 call sites now get x86
     LP.upstream_CFLAGS = lambda: list(upstream.CFLAGS)      # no /DRT_GUEST_WINDOW
 
@@ -363,6 +403,78 @@ def judge_x86(entries):
     # IMG_DIR, so the only vendor-read-only fix is to point the attribute at this runs own build directory -
     # which also keeps the x64 path on the shared cache it already relies on.
     LP.IMG_DIR = os.path.join(VENDOR_WORKING, 'build', 'lift_pnx32', 'img')
+    # ... and it is not enough to give the 32-bit run its OWN image cache: the objects in it have to be
+    # compiled the 32-bit way. Their _cached_image_objs builds its own cl command line (lift_proof.py:625)
+    # with /DRT_GUEST_WINDOW baked in and never calls the _cl replaced above, so the runtime half of the
+    # process thinks a guest address is an offset into a reserved window while our units, compiled without
+    # the define, follow xi_native.h:39 and treat it as a host address. In a 32-bit process the first
+    # consequence is fatal and immediate: gwin.c:45 reserves WINDOW (0x80000000 on x86) inside a 2 GB
+    # address space, gwin_alloc fails, and gthread.c:116 aborts with 'out of memory creating a guest
+    # thread' before a single row is judged - which is what 'no_row_output' was. The vendor stays read
+    # only, so the define comes out by swapping the imported function in THIS process for one that
+    # compiles the same sources the flat way, into a directory named for the configuration.
+    def _image_objs_flat(env):
+        objdir = os.path.join(VENDOR_WORKING, 'build', 'lift_pnx32_x86', 'img')
+        os.makedirs(objdir, exist_ok=True)
+        # the cache identity, as theirs is: the flags AND the two headers whose code is inlined into
+        # every object. Drop either and a stale generation keeps serving a build that quietly lacks the
+        # memory watchdog - the failure their own comment says this block exists to prevent.
+        gh_sha = hashlib.sha1()
+        for hdr in ('guest.h', 'simd.h'):
+            p = os.path.join(VENDOR_WORKING, 'runtime', hdr)
+            if os.path.isfile(p):
+                with open(p, 'rb') as fh:
+                    gh_sha.update(fh.read())
+        want = 'flat-32bit /DCOW_TICK_MEMORY\nguest.h=%s\n' % gh_sha.hexdigest()[:12]
+        stamp = os.path.join(objdir, '.flags')
+        have = ''
+        if os.path.isfile(stamp):
+            with open(stamp, encoding='utf-8') as fh:
+                have = fh.read()
+        if have != want:
+            for f in os.listdir(objdir):
+                if f.endswith('.obj'):
+                    os.remove(os.path.join(objdir, f))
+            with open(stamp, 'w', encoding='utf-8') as fh:
+                fh.write(want)
+        gen = [os.path.join('generated', 'all', f) for f in sorted(os.listdir(os.path.join(
+            VENDOR_WORKING, 'generated', 'all'))) if f.endswith('.c')]
+        srcs = gen + list(upstream.PORTABLE)
+        stale = []
+        for s in srcs:
+            src = os.path.join(VENDOR_WORKING, s.replace('\\', os.sep))
+            obj = os.path.join(objdir, os.path.basename(s)[:-2] + '.obj')
+            if not os.path.isfile(obj) or os.path.getmtime(obj) < os.path.getmtime(src):
+                stale.append(s)
+        incs = ['generated\\all', 'runtime', 'runtime\\portable', 'generated'] + list(LP.LAYOUT_INCS)
+        # our _cl, so the include set and the resolved x86 toolchain are shared with the rest of the run;
+        # small batches because this command line has no response-file fallback of its own.
+        for i in range(0, len(stale), 24):
+            out, rc = _cl(env, stale[i:i + 24], objdir, incs)
+            if rc != 0:
+                # write the log BEFORE raising: their handler only prints the path it was given
+                # (lift_proof.py:1517), so a CompileError whose log was never created reports a file
+                # that does not exist and the real reason is lost.
+                lg = os.path.join(objdir, 'img_%03d.log' % i)
+                with open(lg, 'w', encoding='utf-8') as fh:
+                    fh.write(out or '')
+                raise LP.CompileError(out, lg)
+        return [os.path.join(objdir, f) for f in sorted(os.listdir(objdir)) if f.endswith('.obj')]
+
+    LP._cached_image_objs = _image_objs_flat
+    # ... and the parent PATH, for the same reason. Their image builder builds its OWN cl command line
+    # (cmd = ["cl", "/c", ... "/DRT_GUEST_WINDOW", flags]) rather than calling the _cl we replaced, and it
+    # leaves `cl` unqualified, so CreateProcess picks the x64 compiler off the PARENT PATH and hands back
+    # x64 objects for a 32-bit link. Fixing the parent PATH for the duration of this call is the
+    # vendor-read-only way to make every unqualified tool lookup in their code mean x86. Restored in the
+    # finally below so no other run in this process inherits it.
+    _saved_path = os.environ.get('PATH', '')
+    os.environ['PATH'] = (x86_env.get('PATH', '') + os.pathsep + _saved_path)
+    # COW_LIFT_EXTRA_SRCS is read at IMPORT time (lift_proof.py:127), and in a long-lived process the
+    # prover may already be imported, where the environment assignment above is too late - so set the
+    # attribute too, exactly as the BUILD_DIR and IMG_DIR overrides above do.
+    LP.EXTRA_SRCS = [s for s in (os.environ.get('COW_LIFT_EXTRA_SRCS') or 'layout/calls.c').split(',')
+                     if s]
     # the 32-bit harness needs the loader that maps the image at its preferred base
     for extra in ('runtime\\win32\\loader.c', 'runtime\\win32\\bridge.c'):
         if extra not in LP.EXTRA_SRCS:
@@ -374,6 +486,8 @@ def judge_x86(entries):
         LP.main()
     except SystemExit:
         pass
+    finally:
+        os.environ['PATH'] = _saved_path
     verdicts = {}
     if os.path.exists(out):
         try:
@@ -485,8 +599,13 @@ def main():
     v = judge_x86(entries) if args.x86 else run(entries)
     trusted = poison_control(entries, v) if entries else False
     data = json.load(open(VERDICTS, encoding='utf-8')) if os.path.exists(VERDICTS) else {}
-    for k in data:
-        data[k]['verified'] = bool(trusted)
+    # ONLY the rows this run judged and sabotaged. It used to be `for k in data`, which stamped the
+    # verdict of a 4-row control onto every row in the store - certifying rows nobody poisoned, and (the
+    # worse direction) un-certifying all 4.7k proven gold if one batch's sabotage failed. `verified` is
+    # the flag that makes a gold a published number, so it has to name the rows the control touched.
+    for k in entries:
+        if isinstance(data.get(k), dict):
+            data[k]['verified'] = bool(trusted)
     json.dump(data, open(VERDICTS, 'w'), indent=1)
     gold = sum(1 for x in data.values() if x.get('tier') == 'gold')
     real = sum(1 for x in data.values() if x.get('tier') == 'gold' and x.get('verified'))

@@ -3153,7 +3153,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # supplies were refused for it. What is left over is still a missing type, and is still
         # refused with the count named.
         _ins = int(ent.get('n_in', 0) or 0)
-        _slack = _outs + _ins + (1 if ent.get('self') else 0) + len(entry_arg)
+        # the four groups the callee declares but the bridge does not hand positionally. Note the LAST
+        # term is read from the entry, not from `entry_arg`: that local belongs to the block-entry rule
+        # (patch_bridge_block_entry.py), and depending on it made this rule crash whenever that rule is
+        # removed - which is precisely what that rules own negative arm does. Same value while both are
+        # in (entry_arg is ['0u'] exactly when block_entries is set), no coupling when one is out.
+        _slack = _outs + _ins + (1 if ent.get('self') else 0) + (1 if ent.get('block_entries') else 0)
         if len(_at) and len(_at) - _slack > len(supplied):
             problems.append('bridge target 0x%x declares %d parameter type(s) for %d argument(s): '
                             '%d accounted for by its %d register out-parameter(s)%s, so %d typed '

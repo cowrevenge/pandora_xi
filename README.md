@@ -122,6 +122,10 @@
 
 
 
+
+
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 32.7% native, 21.7% judged gold
@@ -130,16 +134,16 @@ x64 DLL: LINKED (8,132 objects) | x64 errors 0 | pointer-width warnings 0 (the f
 
 ```
 native   #######.............  32.7%  7,040 / 21,505 functions
-judged   ####................  21.7%  4,659 / 21,505
+judged   ####................  21.7%  4,670 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 7,040 | 32.7% |
-| of which judged gold | 4,659 | 66.2% |
-| compiled x64, not judged yet | 3,392 | 15.8% |
-| judged, failed (vendor lift is the reference) | 2,212 | 10.3% |
+| of which judged gold | 4,670 | 66.3% |
+| compiled x64, not judged yet | 3,381 | 15.7% |
+| judged, failed (vendor lift is the reference) | 2,319 | 10.8% |
 | still vendor lift, not native yet | 14,465 | 67.3% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -152,19 +156,23 @@ typed    #################...  86.7%  431 / 497 classes
 | Unknown fields | 2,043 |
 | Conflicts | 1,190 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 39,672 |
+| HAZARDS.csv rows | 39,665 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 3,180 | guest plumbing left after rewrite 1,264 | SIMD state not modelled 152 | callee 0x102858b0 not native yet (cow_cdecl); ca 121 | callee 0x10118f70 not native yet (cow_call_regs) 117 | callee 0x10014cf0 not native yet (cow_call_regs) 103
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: the stale bridge dependency: rows the census refuses for a callee that HAS since become native, plus the CRT-name guard that did not know the stdio family, +94 native, +2 gold, x64 errors 2 -> 0
+Last pass: the 32-bit judge harness (the brief names it as a prerequisite: a harness where a game address is a real pointer) - and it did not exist in working form, +0 native, +11 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 8,051 ok / 0 fail, x86 8,051 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
+
+
+
 
 
 
