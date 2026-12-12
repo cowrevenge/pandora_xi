@@ -164,6 +164,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 57.0% native, 22.5% judged gold
@@ -181,7 +182,7 @@ typed    #################...  86.7%  431 / 497 classes
 | Native typed C (no Guest*, rd32/wr32, sp0) | 12,257 | 57.0% |
 | of which judged gold | 4,846 | 39.5% |
 | compiled x64, not judged yet | 7,532 | 35.0% |
-| judged, failed (vendor lift is the reference) | 6,425 | 29.9% |
+| judged, failed (vendor lift is the reference) | 6,688 | 31.1% |
 | still vendor lift, not native yet | 9,248 | 43.0% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -200,13 +201,14 @@ Biggest blockers (top 6, units each): guest plumbing left after rewrite 1,937 | 
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: the stale census re-ask (arity rows that ship once their callees land), +94 native, +0 gold, x64 errors 0 -> 0
+Last pass: the census re-ask (rows refused by classes later rules were written for), +1150 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 12,378 ok / 0 fail, x86 12,378 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

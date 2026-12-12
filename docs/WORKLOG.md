@@ -2715,3 +2715,47 @@ one unit - so they are queued as rules with controls rather than fixed blind):**
 patch_proto_arity_44.py (the split predicate, kept for the register-mapping pass), control_proto_arity_44.py and
 its two fixes, harvest_45.py, rebuild_list_45.py.
 <!-- PASS-44B-45:END -->
+
+<!-- PASS-46:BEGIN -->
+## Pass 46 - the census is a record of the last refusal, so re-asking it is a producer
+
+Pass 45 showed that 41 of 60 rows the census blamed on arity shipped as soon as they were asked again, because
+later passes had installed their callees underneath them. This turn makes that the pass: re-ask every census row
+whose clauses belong to classes later rules were written for (`not native yet`, the arity comparison, `guest
+plumbing left after rewrite`, `machine registers`, guest frame, block-entry, tail call) - **no new rule, so no new
+control**; the gates that matter are the same ones as any install: nothing already judged moves, every new unit
+compiles at both widths, and the judge decides what it decides.
+
+**Five waves, 4,500 rows re-asked, 1,163 units installed.** native 12,257 of 21,505 (57.0%). Each
+wave is gated at x64 and x86 with the pointer-width family as -Werror before the next one starts, and committed
+and pushed on its own so a kill or a compaction loses nothing.
+
+**Two design fixes carried over from the pass that taught them:**
+- the release list is **appended and de-duplicated**, never overwritten, so a later wave cannot erase an earlier
+  one out of the record (pass 45 nearly gated a 101-unit pass as 2 units);
+- "what shipped" is measured as a delta of the registry and the files on disk, not by re-reading the census -
+  a row that ships **leaves** the census, so filtering on it deletes exactly the successes (that bug reported 0
+  units for a wave that had produced 101).
+
+**x64 errors from this class, fixed-or-listed before the next pass (step 4).** The board caught **1** failing
+unit, `menu_windowps_OnKeyDown_1019a470`:
+
+    ecx = self;                      /* error: incompatible pointer to integer conversion assigning to 'uint32_t' */
+
+That is the **assignment-side twin of pass 43**: the cast path crosses `(uint32_t)<pointer-name>` through
+uintptr_t, but a plain assignment of a typed pointer to a `uint32_t` local is not covered - and the reason it
+slips past is specific and worth recording: `star_declared_names` sees declarations **in the body**, while `self`
+is a **parameter** declared in the signature, so it returns `[]` for this unit and the rule never sees the name.
+One unit, one attempt (the fail rule), so it is withdrawn and LISTED with its vendor lift as the reference, and
+the class is named: extend the assignment path to typed pointer PARAMETERS, reusing `prototype_arity_ok`s
+companion predicate the same way pass 43 reused it, with its own control. The board is back to 0 errors / 0
+pointer-width.
+
+**Judge verdicts on the rows judged so far:** {"fail": 341, "error": 4, "weak": 1, "not judged": 817}, none gold. That is the same wall the earlier raw-call
+classes hit and the reason the two numbers are published separately - this pass moved native, and the judged
+number will move on the behaviour-gap and register-mapping classes, not here. The queue is being worked
+(many rows still unjudged across the whole tree).
+
+**Tools:** build/harvest_46.py (chunked, resumable via build/asked_46.json, durable release list),
+compile_gate_35.py (now parameterised per list for both its record and its progress file).
+<!-- PASS-46:END -->
