@@ -1,0 +1,27 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10228c50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MenuPanelsSubB_wraps_GetBlock2CFD8_10228c50.h"
+
+void MenuPanelsSubB_wraps_GetBlock2CFD8(unsigned char *self, uint32_t sp0, uint32_t in_eax)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+const unsigned char *local = pnx_sp0 - (4);
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47a0u)((uint32_t)(uintptr_t)(local));
+
+    const uint32_t edx = xi_ld32(pnx_sp0 + (-4));
+    const uint32_t ecx = xi_ld32(self + (100));
+    xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(ecx));
+
+    ((uint32_t (*)(void))(uintptr_t)0x100e4610u)();
+
+    if ((in_eax & 0xFFu) == 0u)
+    {
+        const uint32_t ecx2 = xi_ld32(pnx_sp0 + (-4));
+        const uint32_t eax2 = xi_ld32(self + (104));
+        xi_st32(XI_PTR(unsigned char *, ecx2) + (4), (uint32_t)(eax2));
+    }
+}

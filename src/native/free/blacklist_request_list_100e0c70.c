@@ -1,0 +1,44 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0c70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "blacklist_request_list_100e0c70.h"
+
+uint32_t blacklist_request_list(uint32_t arg1, uint32_t in_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        goto L_100e0c80;
+    }
+    return 2u;
+L_100e0c80: ;
+    if (xi_ld8(XI_PTR(unsigned char *, ecx) + (108184)) == 1u) goto L_100e0c94;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    ((uint32_t (*)(void))(uintptr_t)0x100e0aa0u)();
+    return 2u;
+L_100e0c94: ;
+    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (108192)) != 0xffffu)
+    {
+        eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ecx) + (108192));
+        goto L_100e0ca7;
+    }
+    return 1u;
+L_100e0ca7: ;
+    if (xi_ld16(XI_PTR(unsigned char *, ecx + (uint32_t)(int16_t)eax * 0x1cu + 0x1a6a8u)) != 0xffffu)
+    {
+        eax = ecx + (uint32_t)(int16_t)eax * 0x1cu + 0x1a6a4u;
+        goto L_100e0ccb;
+    }
+    return 1u;
+L_100e0ccb: ;
+    xi_st8(XI_PTR(unsigned char *, ecx) + (108184), (uint8_t)(2u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(eax + 8u));
+    xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108188), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (0))));
+    return 0u;
+    return eax;
+}

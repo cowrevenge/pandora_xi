@@ -1,0 +1,69 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012fa10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkDelivery_PhaseSendRequest_1012fa10.h"
+
+void CTkDelivery_PhaseSendRequest(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d8u;
+    esi = 0u;
+L_1012fa22: ;
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 1u)
+    {
+        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) - 1u;
+        goto L_1012fa32;
+    }
+    if ((int32_t)(esi + 1u) < 8)
+    {
+        eax = eax + 0x48u;
+        esi = esi + 1u;
+        goto L_1012fa22;
+    }
+    eax = eax + 0x48u;
+    edx = in_edx & 0xffffff00u;
+L_1012fa6c: ;
+    t3 = xi_ld32(self + (8));
+    xi_st32(self + (448), (uint32_t)(0xffffffffu));
+    xi_st8(XI_PTR(unsigned char *, t3) + (93), (uint8_t)(0u));
+    xi_st32(self + (444), (uint32_t)(0xffffffffu));
+    if ((uint8_t)edx == 0u) goto L_1012fa92;
+    xi_st16(self + (436), (uint16_t)(0x1au));
+    return;
+L_1012fa32: ;
+    *out_edx = in_edx & 0xffffff00u;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100f7d10u)(2u, esi);
+    t2 = machine_edx;
+    if ((uint8_t)t1 == 0u)
+    {
+        eax = t1;
+        edx = (t2 & 0xffffff00u) | 1u;
+        eax = eax & 0xffffff00u;
+    }
+    else
+    {
+        eax = t1;
+        edx = (t2 & 0xffffff00u) | 1u;
+        xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (93), (uint8_t)((uint8_t)edx));
+        xi_st32(self + (444), (uint32_t)(esi));
+        xi_st32(self + (448), (uint32_t)(0x12cu));
+        xi_st16(self + (436), (uint16_t)(0xeu));
+        eax = (eax & 0xffffff00u) | (uint8_t)edx;
+    }
+    if ((uint8_t)eax != 0u) goto L_1012fa9b;
+    goto L_1012fa6c;
+L_1012fa92: ;
+    xi_st16(self + (436), (uint16_t)(5u));
+L_1012fa9b: ;
+    return;
+}

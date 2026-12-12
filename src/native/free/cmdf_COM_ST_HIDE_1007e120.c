@@ -1,0 +1,59 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007e120.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "cmdf_COM_ST_HIDE_1007e120.h"
+
+uint32_t cmdf_COM_ST_HIDE(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[168];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 128;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+;
+    xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)(1u));
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-84)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(1u, 0u);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if ((uint8_t)t1 == 0u)
+    {
+        edx = t3;
+        goto L_1007e165;
+    }
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    xi_st32(pnx_sp0 + (-88), (uint32_t)(in_edi));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)(4u));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x100f7a90u)(4u);
+    t4 = machine_edx;
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
+    eax = 0u;
+    ecx = 0x15u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    xi_st16(pnx_sp0 + (-76), (uint16_t)(0x79u));
+    xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84))));
+    *out_edx = t4;
+    xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-92)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-84)));
+    t5 = machine_edx;
+    *out_edx = t5;
+    return arg3;
+L_1007e165: ;
+    *out_edx = edx;
+    return -arg3;
+    return eax;
+}
