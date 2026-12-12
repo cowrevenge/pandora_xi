@@ -1,0 +1,10 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025d220.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "inner_object_forward_add_ref_1025d220.h"
+
+void inner_object_forward_add_ref(unsigned char *self, uint32_t in_edx)
+{
+;
+
+    return;
+}

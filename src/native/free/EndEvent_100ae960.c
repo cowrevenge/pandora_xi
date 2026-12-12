@@ -1,0 +1,89 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ae960.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "EndEvent_100ae960.h"
+#include "XiActor_fn_100852d0_100852d0.h"
+
+void EndEvent(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((XI_GLOBAL(uint32_t, 0x10487e48u)) == 0u) goto L_100ae9ab;
+    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487e48u));
+    *out_eax = eax;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x100a0660u)();
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if ((uint8_t)t1 != 1u)
+    {
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+    }
+    else
+    {
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+        *out_eax = eax;
+        *out_ecx = ecx;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+        t4 = ((uint32_t (*)(void))(uintptr_t)0x100ae3f0u)();
+        t5 = in_ecx;
+        t6 = machine_edx;
+        eax = t4;
+        ecx = t5;
+        edx = t6;
+    }
+    t7 = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1035cfa0u));
+    *out_eax = t7;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ae9b0u)(t7);
+    t9 = machine_edx;
+    t10 = (XI_GLOBAL(uint32_t, 0x106671b8u));
+    t11 = ((uint32_t (*)(void))(uintptr_t)0x10221c70u)();
+    t12 = in_ecx;
+    t13 = machine_edx;
+    t14 = (XiActor_fn_100852d0(0u, machine_eax, t13, 0u, machine_eax, t13, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t15 = machine_edx;
+    t16 = (XI_GLOBAL(uint32_t, 0x10621944u));
+    XI_GLOBAL(uint32_t, 0x1065cb20u) = (uint8_t)(0u);
+;
+    if (t16 == 0u) goto L_100ae9ab;
+    eax = t14;
+    ecx = t16;
+    edx = t15;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101632a0u)(eax, ecx, edx); return;
+    return;
+L_100ae9ab: ;
+    return;
+}

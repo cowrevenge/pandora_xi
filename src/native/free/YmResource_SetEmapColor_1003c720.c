@@ -1,0 +1,13 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003c720.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmResource_SetEmapColor_1003c720.h"
+
+void YmResource_SetEmapColor(unsigned char *self, uint32_t *out_edx)
+{
+uint32_t t1;
+    ;
+
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    *out_edx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
+    return;
+}

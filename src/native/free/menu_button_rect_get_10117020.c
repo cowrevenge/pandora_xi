@@ -1,0 +1,43 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10117020.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_button_rect_get_10117020.h"
+#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+
+void menu_button_rect_get(unsigned char *self, uint32_t arg_0x4, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    if (arg_0x4 == 0u) goto L_10117049;
+    eax = arg_0x4;
+    if (xi_ld32(self + (0)) == 0u)
+    {
+        edx = xi_ld32(self + (0));
+        goto L_10117064;
+    }
+    edx = xi_ld32(self + (0));
+    if (edx == 1u) goto L_1011704c;
+    xi_st16(XI_PTR(unsigned char *, eax) + (0), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (2), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (6), (uint16_t)(0u));
+L_10117049: ;
+    return;
+L_1011704c: ;
+    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (58));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), eax, t1, 1u, 0u, 0u, 0u, edx, edx, &pnx_callee_edx), 0u);
+    return;
+L_10117064: ;
+    t2 = xi_ld32(self + (4));
+    arg_0x4 = (uint32_t)(eax);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10118f70u)(eax, t2, edx); return;
+    return;
+}

@@ -1,0 +1,32 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225b00.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaMenuAbilitySelSubA_OnKeyDown_inner_step_10225b00.h"
+
+void KaMenuAbilitySelSubA_OnKeyDown_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    t1 = (in_eax & 0xffffff00u) | xi_ld8(self + (48));
+    *out_eax = t1;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10225370u)(t1);
+    t3 = machine_edx;
+    if ((XI_GLOBAL(uint32_t, 0x1066716eu)) == 0u) goto L_10225b27;
+    eax = (t2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1066716eu));
+    edx = t3;
+    XI_GLOBAL(uint32_t, 0x1066716eu) = (uint8_t)((uint8_t)((uint8_t)eax - 1u));
+;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102258b0u)((eax & 0xffffff00u) | (uint8_t)((uint8_t)eax - 1u), (uint32_t)(uintptr_t)(self), edx); return;
+    return;
+L_10225b27: ;
+    return;
+}

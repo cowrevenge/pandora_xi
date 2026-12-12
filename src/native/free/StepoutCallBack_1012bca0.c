@@ -1,0 +1,23 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012bca0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "StepoutCallBack_1012bca0.h"
+
+void StepoutCallBack(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    if (arg_0x8 == 0u)
+    {
+        eax = (in_eax & 0xffffff00u) | arg_0x8;
+        goto L_1012bcbd;
+    }
+    eax = (in_eax & 0xffffff00u) | arg_0x8;
+    arg_0x8 = (uint32_t)(0u);
+    arg_0x4 = (uint32_t)(0x1036f5f4u);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    return;
+L_1012bcbd: ;
+    return;
+}

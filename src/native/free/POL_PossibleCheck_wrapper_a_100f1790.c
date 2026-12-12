@@ -1,0 +1,36 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f1790.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "POL_PossibleCheck_wrapper_a_100f1790.h"
+
+uint32_t POL_PossibleCheck_wrapper_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1410u)(1u);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if ((uint8_t)t1 != 0u)
+    {
+        ecx = t2;
+        edx = t3;
+        goto L_100f17a2;
+    }
+    eax = t1;
+    edx = t3;
+    *out_edx = edx;
+    return 0xffffffffu;
+L_100f17a2: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a2cu))) + (752))))((XI_GLOBAL(uint32_t, 0x10456a2cu)), ecx, edx);
+    return eax;
+}

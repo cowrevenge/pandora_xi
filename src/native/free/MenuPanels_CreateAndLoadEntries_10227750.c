@@ -1,0 +1,146 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227750.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MenuPanels_CreateAndLoadEntries_10227750.h"
+#include "Allocator_Generic_10311bfb.h"
+#include "MenuPanels_ConstructAllocEntries_102271b0.h"
+#include "MenuPanels_ConstructBuffersAt8_10228200.h"
+#include "MenuPanels_wraps_ctor_c_102278b0.h"
+
+void MenuPanels_CreateAndLoadEntries(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x1022775au: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1022775a;
+    case 0x10227761u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10227761;
+    case 0x10227768u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10227768;
+    case 0x1022776fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1022776f;
+    case 0x10227779u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10227779;
+    case 0x10227783u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10227783;
+    case 0x1022778au: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1022778a;
+    case 0x10227791u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10227791;
+    case 0x10227798u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10227798;
+    case 0x102277a2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102277a2;
+    case 0x102277a9u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102277a9;
+    case 0x102277b0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102277b0;
+    case 0x102277b7u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102277b7;
+    case 0x102277c3u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_102277c3;
+    default: break;
+    }
+E_10227750:
+    t1 = Allocator_Generic(0x378u, in_eax, in_edx, &pnx_callee_edx);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+E_1022775a:
+    if (eax == 0u)
+    {
+E_1022776f:
+        XI_GLOBAL(uint32_t, 0x106671b8u) = (uint32_t)(0u);
+;
+    }
+    else
+    {
+E_10227761:
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+        t4 = (MenuPanels_wraps_ctor_c(eax, eax, edx, &pnx_callee_eax), 0u);
+        t5 = in_ecx;
+        t6 = machine_edx;
+        eax = t4;
+        ecx = t5;
+        edx = t6;
+E_10227768:
+        XI_GLOBAL(uint32_t, 0x106671b8u) = (uint32_t)(eax);
+;
+    }
+E_10227779:
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t7 = Allocator_Generic(0x27cu, in_eax, edx, &pnx_callee_edx);
+    t8 = in_ecx;
+    t9 = machine_edx;
+    eax = t7;
+    ecx = t8;
+    edx = t9;
+E_10227783:
+    if (eax == 0u)
+    {
+E_10227798:
+        XI_GLOBAL(uint32_t, 0x106671bcu) = (uint32_t)(0u);
+;
+    }
+    else
+    {
+E_1022778a:
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+        t10 = MenuPanels_ConstructBuffersAt8(XI_CAST(unsigned char *, eax), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+        t11 = in_ecx;
+        t12 = machine_edx;
+        eax = t10;
+        ecx = t11;
+        edx = t12;
+E_10227791:
+        XI_GLOBAL(uint32_t, 0x106671bcu) = (uint32_t)(eax);
+;
+    }
+E_102277a2:
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t13 = Allocator_Generic(0x20u, in_eax, edx, &pnx_callee_edx);
+    t14 = machine_edx;
+    eax = t13;
+    edx = t14;
+E_102277a9:
+    if (eax == 0u) goto L_102277c3;
+E_102277b0:
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t15 = (MenuPanels_ConstructAllocEntries(eax, eax, edx, 0u, &pnx_callee_eax), 0u);
+    t16 = machine_edx;
+    eax = t15;
+    edx = t16;
+E_102277b7:
+    XI_GLOBAL(uint32_t, 0x106671b4u) = (uint32_t)(eax);
+;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    return;
+L_102277c3: ;
+E_102277c3:
+    XI_GLOBAL(uint32_t, 0x106671b4u) = (uint32_t)(0u);
+;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    return;
+}

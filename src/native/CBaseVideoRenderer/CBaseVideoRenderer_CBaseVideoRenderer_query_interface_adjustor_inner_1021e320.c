@@ -1,0 +1,12 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021e320.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner_1021e320.h"
+
+void CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner(struct CBaseVideoRenderer *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+arg_0x4 = (uint32_t)(arg_0x4 - 4u);
+    return;
+}

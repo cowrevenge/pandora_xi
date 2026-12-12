@@ -1,0 +1,66 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e4570.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndClinkItem_CloseClinkItem_101e4570.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWndList_SetItem_101f7020.h"
+
+void YkWndClinkItem_CloseClinkItem(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f344u, 0u, 0u, &pnx_callee_edx), 0u);
+    t2 = machine_edx;
+    *out_edx = t2;
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3bcu, 0u, 0u, &pnx_callee_edx), 0u);
+    t4 = machine_edx;
+    *out_edx = t4;
+    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3a8u, 0u, 0u, &pnx_callee_edx), 0u);
+    t6 = machine_edx;
+    *out_edx = t6;
+    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f394u, 0u, 0u, &pnx_callee_edx), 0u);
+    t8 = machine_edx;
+    *out_edx = t8;
+    t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f380u, 0u, 0u, &pnx_callee_edx), 0u);
+    t10 = machine_edx;
+    *out_edx = t10;
+    t11 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f36cu, 0u, 0u, &pnx_callee_edx), 0u);
+    t12 = machine_edx;
+    *out_edx = t12;
+    t13 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f358u, 0u, 0u, &pnx_callee_edx), 0u);
+    t14 = machine_edx;
+    xi_st32(self + (52), (uint32_t)(0u));
+    xi_st8(self + (73), (uint8_t)(1u));
+    *out_esi = (uint32_t)(uintptr_t)(self);
+    *out_edx = t14;
+    t15 = (uint32_t)(uintptr_t)((YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t16 = machine_edx;
+    xi_st32(self + (60), (uint32_t)(0u));
+    xi_st8(self + (68), (uint8_t)(0x20u));
+    xi_st8(self + (69), (uint8_t)(0x18u));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    *out_esi = in_esi;
+    *out_edx = t16;
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101e35b0u)(t15, (uint32_t)(uintptr_t)(self), t16); return;
+    return;
+}

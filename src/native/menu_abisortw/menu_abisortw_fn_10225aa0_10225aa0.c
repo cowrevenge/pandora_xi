@@ -1,0 +1,43 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225aa0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_abisortw_fn_10225aa0_10225aa0.h"
+
+void menu_abisortw_fn_10225aa0(struct menu_abisortw *self, uint32_t in_ecx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    t1 = (self->field_0x30);
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10225370u)(t1);
+    t2 = in_ecx;
+    if ((int32_t)t1 < 0) goto L_10225af5;
+    ecx = t2;
+    edi = t1;
+    if ((int32_t)edi >= (int32_t)(uintptr_t)(self->field_0x44)) goto L_10225af5;
+    if (edi * 8u + (self->field_0x20) == 0u) goto L_10225af5;
+    eax = edi * 8u + (self->field_0x20);
+    t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+    t4 = (XI_GLOBAL(uint32_t, 0x1066716eu));
+    t5 = (self->field_0x64);
+    XI_GLOBAL(uint32_t, 0x1066716eu) = (uint8_t)((uint8_t)(t4 + 1u));
+;
+    t6 = xi_ld16(XI_PTR(unsigned char *, t3 * 0x20u + t5 + 4u));
+    xi_st16(XI_PTR(unsigned char *, 0x10666eacu + (uint8_t)(t4 + 1u) * 2u), (uint16_t)((uint16_t)t6));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = (uint8_t)(t4 + 1u);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102258b0u)((t3 << 5u & 0xffff0000u) | t6, (uint32_t)(uintptr_t)(self), (uint8_t)(t4 + 1u)); return;
+    return;
+L_10225af5: ;
+    return;
+}

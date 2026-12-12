@@ -1,0 +1,10 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10200150.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_mes2frnd_fn_10200150_10200150.h"
+
+void menu_mes2frnd_fn_10200150(struct menu_mes2frnd *self, uint32_t in_edx)
+{
+;
+
+    return;
+}
