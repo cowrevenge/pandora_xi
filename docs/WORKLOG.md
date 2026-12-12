@@ -2273,3 +2273,57 @@ non-constant target still refuses / predicate on synthetic sites / no-drift over
 compile both widths / judge with its poison control), then the group install for the one cycle, then judge the
 released rows. Nothing is booked that has not been sabotaged.
 
+<!-- PASS-35:BEGIN -->
+## Pass 34 + 35 - the register-helper raw call, and the dead sp0 alias
+
+**Pass 34 - the class:** the four register call helpers (`cow_thiscall`, `cow_thiscall_cdecl`, `cow_call_regs`,
+`cow_fastcall`) refused the whole unit when their callee was not native, while the cdecl family already emitted a
+raw-address call to the guest target with a hazard naming what did not travel. Priced from the census: 1,462 rows
+whose ONLY blocker is one non-native register-helper target, against 631 behind the cdecl family - the same
+situation, charged differently.
+
+`raw_helper_plan` is the gate: only those four helpers, the stated argument count must equal the number of values
+the site actually writes, no value may still carry guest plumbing (`rd32(`, `wr32(`, `g->`, `sp0`, `COW_IMG`,
+`cow_`), and the register values the helper filled are dropped and named in the hazard, so the judge - not this
+rule - decides the row. `cow_tailcall` was left alone deliberately: it is a return, it has its own rules.
+Control `build/control_reg_helper_34.py`, seven arms, all PASS (attributable 36/40 with 17 shipping outright; the
+25 cdecl-only rows emit identical text with and without the rule; 40 installed gold units regenerate
+byte-identical). Installed 353 units (215 direct + 138 waiting on them).
+
+**Pass 35 - the class:** 1,362 installed units were blocked from native by exactly one guest-shape tell, `sp0
+slot` - and the gold control says the tell is a real discriminator, not a normal shape (only 23 of 4,742 gold
+units carry it at all). Reading the units, 1,269 of them carry a dead local the frame pass itself leaves behind:
+
+    const unsigned char *sp0 = pnx_sp0 + (0);
+
+nothing in the body reads it. The other 93 name `sp0` as a real PARAMETER and are left to a different rule.
+
+**Choice and why (vendor stays read only, numbers stay honest):** delete the alias in the generator, after the
+frame pass has already refused any unit that uses `sp0`/`sp1` outside declarations - and re-check before writing:
+if any bare `sp0` reference survives the removal, the line goes back and the unit is refused exactly as it was.
+So the only text this rule can produce is a unit with no reader. It is fail-closed for a reason - the control's
+predicate arm caught my first version, which stripped every declaration line while looking for a reader and so
+would have deleted the base out from under `const unsigned char *q = sp0 + (4);`, leaving `q` undeclared.
+Control `build/control_sp0_alias_35.py`, seven arms, all PASS: 60/60 regenerate clean with the alias gone, the
+frame model (`pnx_frame`/`pnx_sp0` accesses) survives in all of them, the 20 reader cases all still see the
+guard, the 20 parameter-form units emit identical text, 40 gold units do not move, 24/24 compilations ok.
+
+**Two numbers, kept apart.** The generator shipped 1,268 units that the board now counts native (7,527 -> 8,795,
+40.9%); the judge re-proved 12 of the 15 gold rows whose bytes this moved. Two of those fifteen came back gold but
+survived sabotage, so they are listed, not trusted; one (10270080) is a genuine `fault` fail. Listing rather than
+quietly re-flagging is the pass-29 rule: membership of the trusted set has to be earned by sabotage now, not
+inherited from a run before the bytes changed.
+
+**Judge verdicts on the released rows.** The register-helper rows judge `fail` almost without exception - the raw
+guest address is not mapped in the 64-bit harness, which is exactly what the hazard said would happen and why the
+judge, not the rule, decides them. They stay listed with the vendor lift as the reference. x86 (where a game
+address IS a real pointer) is the harness that should pass them, and it cannot yet set `verified` - that is the
+open item, not a reason to hold the class back.
+
+**x64:** 0 errors, 0 pointer-width, DLL linked. Gate: every unit this pass installed compiled at x64 and x86 with
+the pointer-width family as -Werror (1,268 + 353 units, 0 failures, 0 unmeasured).
+
+**Tools added:** build/patch_reg_helper_34.py, control_reg_helper_34.py (+fix, +fix2), regrow_34.py,
+classify_34.py, tells_34.py, sp0_census_34.py, sp0_odd_35.py, patch_sp0_alias_35.py, control_sp0_alias_35.py,
+regrow_35.py, compile_gate_35.py, withdraw_35.py, valid_gold_35.py, rejudge_35.py, record_pass_35.py.
+<!-- PASS-35:END -->
