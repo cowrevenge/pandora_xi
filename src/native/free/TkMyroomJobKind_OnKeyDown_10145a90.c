@@ -1,0 +1,142 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10145a90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "TkMyroomJobKind_OnKeyDown_10145a90.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YmSePlayBeep_10037c50.h"
+
+void TkMyroomJobKind_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t loc_8;
+    uint32_t loc_c;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((uint16_t)arg1 != 5u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+        goto L_10145b3c;
+    }
+    if ((int16_t)arg2 < 1)
+    {
+        eax = arg2;
+        edx = in_edx;
+        goto L_10145b3c;
+    }
+    if ((int16_t)arg2 >= 24)
+    {
+        eax = arg2;
+        edx = in_edx;
+        goto L_10145b3c;
+    }
+    if ((uint32_t)(int16_t)arg2 == xi_ld8(self + (52)))
+    {
+        ecx = xi_ld8(self + (52));
+        goto L_10145b37;
+    }
+    if ((uint32_t)(int16_t)arg2 == xi_ld8(self + (53)))
+    {
+        ecx = xi_ld8(self + (53));
+        goto L_10145b37;
+    }
+    if ((XI_GLOBAL(uint32_t, 0x106631d4u)) == 0u)
+    {
+        if ((XI_GLOBAL(uint32_t, 0x106631d8u)) == 0u)
+        {
+            ecx = (XI_GLOBAL(uint32_t, 0x106631d8u));
+            edx = (uint32_t)(int16_t)arg2;
+        }
+        else
+        {
+            ecx = (XI_GLOBAL(uint32_t, 0x106631d8u));
+            if (xi_ld32(self + (20)) != 1u)
+            {
+                loc_8 = arg2;
+                loc_c = 0u;
+            }
+            else
+            {
+                loc_8 = 0u;
+                loc_c = arg2;
+            }
+            *out_edx = (uint32_t)(int16_t)arg2;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d52d0u)(loc_c, loc_8);
+            t5 = in_ecx;
+            t6 = machine_edx;
+            ecx = t5;
+            edx = t6;
+        }
+    }
+    else
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x106631d4u));
+        if (xi_ld32(self + (20)) != 1u)
+        {
+            *out_edx = (uint32_t)(int16_t)arg2;
+            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d32c0u)(0u, arg2);
+            t3 = in_ecx;
+            t4 = machine_edx;
+            ecx = t3;
+            edx = t4;
+        }
+        else
+        {
+            *out_edx = (uint32_t)(int16_t)arg2;
+            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d32c0u)(arg2, 0u);
+            t1 = in_ecx;
+            t2 = machine_edx;
+            ecx = t1;
+            edx = t2;
+        }
+    }
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(6u);
+    t8 = machine_edx;
+    *out_edx = t8;
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), t7, edx, 0u, &pnx_callee_edx), 0u);
+    t9 = in_ecx;
+    t10 = machine_edx;
+    *out_edx = t10;
+    t11 = (XI_GLOBAL(uint32_t, 0x105782b4u));
+    t12 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t13 = machine_edx;
+    xi_st32(XI_PTR(unsigned char *, t11) + (24), (uint32_t)(t12 + 3u));
+    *out_edx = t13;
+    return;
+L_10145b37: ;
+    *out_eax = arg2;
+    *out_edx = (uint32_t)(int16_t)arg2;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t14 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t15 = machine_edx;
+    eax = t14;
+    edx = t15;
+L_10145b3c: ;
+    *out_edx = edx;
+    return;
+}

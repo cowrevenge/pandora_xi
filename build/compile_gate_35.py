@@ -33,8 +33,11 @@ def find_unit(e):
 def main():
     entries = json.load(open(REL, encoding='utf-8'))
     # resumable: a gate that dies at the shell timeout must not restart from zero, and a re-run must not
-    # silently skip a unit it never actually measured (progress only records BOTH widths passing)
-    PROG = os.path.join(ROOT, 'build', 'gate35_progress.json')
+    # silently skip a unit it never actually measured (progress only records BOTH widths passing). The
+    # filename carries the lists name: with one shared progress file, pass 35s 1,708 recorded passes made
+    # the pass-36 run "skip" every unit it had never gated (a missing measurement read as a pass).
+    stem = os.path.splitext(os.path.basename(REL))[0]
+    PROG = os.path.join(ROOT, 'build', 'gate_%s_progress.json' % stem)
     done = set()
     if os.path.exists(PROG):
         try:
@@ -81,8 +84,12 @@ def main():
         for e, state, out in bad[arch][:10]:
             print('  %s %s [%s]: %s' % (arch, e, state, (out or '')[:190]))
     print('pointer-width flavored failures: x64 %d, x86 %d' % (ptrw['x64'], ptrw['x86']))
+    # name the record after the list it gated: two passes sharing one hardcoded filename overwrote each
+    # other, and a control then read an empty file as "0 failures" (a missing measurement is not a pass)
+    rec = os.path.splitext(os.path.basename(REL))[0] + '_fails.json'
     json.dump({'x64_fail': [e for e, _s, _o in bad['x64']], 'x86_fail': [e for e, _s, _o in bad['x86']],
-               'missing': missing}, open(os.path.join(ROOT, 'build', 'gate35_fails.json'), 'w'), indent=1)
+               'missing': missing}, open(os.path.join(ROOT, 'build', rec), 'w'), indent=1)
+    print('wrote build/%s' % rec)
     return 1 if (bad['x64'] or missing) else 0
 
 

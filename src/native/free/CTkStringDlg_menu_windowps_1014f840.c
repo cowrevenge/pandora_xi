@@ -1,0 +1,56 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014f840.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkStringDlg_menu_windowps_1014f840.h"
+#include "NetCellFont_ClearWords_10126320.h"
+#include "ShapeMng_FindShape_10120450.h"
+
+void CTkStringDlg_menu_windowps(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    short sVar1;
+    uint32_t piVar2;
+    uint32_t psVar3;
+    uint32_t puVar4;
+    uint32_t puVar5;
+    uint32_t puVar6;
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, in_ecx)), 0u);
+      xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
+      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
+      xi_st16(XI_PTR(unsigned char *, param_1) + (20), (uint16_t)(0));
+      xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(0));
+      xi_st16(XI_PTR(unsigned char *, param_1) + (24), (uint16_t)(0));
+      xi_st16(XI_PTR(unsigned char *, param_1) + (26), (uint16_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10334eb8u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
+      piVar2 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039860u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      if (piVar2 != (uint32_t)0x0) {
+        psVar3 = 0x10371b6cu;
+        puVar6 = (uint32_t)((int)param_1 + 0x38);
+        do {
+          sVar1 = xi_ld16(XI_PTR(unsigned char *, psVar3) + (0));
+          psVar3 = psVar3 + 2u * (uint32_t)(1);
+          xi_st32(XI_PTR(unsigned char *, puVar6) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) + sVar1 * 4))));
+          puVar6 = puVar6 + 4u * (uint32_t)(1);
+        } while ((int)psVar3 < 0x10371b7e);
+        puVar4 = 0x10371b82u;
+        puVar6 = (uint32_t)((int)param_1 + 0x80);
+        do {
+          puVar5 = puVar4 + 2u * (uint32_t)(2);
+          xi_st32(XI_PTR(unsigned char *, puVar6) + (-36), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) + (uint32_t)xi_ld16(XI_PTR(unsigned char *, puVar4) + (-2)) * 4))));
+          xi_st32(XI_PTR(unsigned char *, puVar6) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) + (uint32_t)xi_ld16(XI_PTR(unsigned char *, puVar4) + (0)) * 4))));
+          puVar4 = puVar5;
+          puVar6 = puVar6 + 4u * (uint32_t)(1);
+        } while ((int)puVar5 < 0x10371ba6);
+        xi_st32(XI_PTR(unsigned char *, param_1) + (164), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar2) + (0))) + (2960))));
+      }
+      *out_eax = (uint32_t)(param_1); return;
+/* COW_LIFTED END */
+}

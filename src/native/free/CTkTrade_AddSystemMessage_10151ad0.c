@@ -1,0 +1,82 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10151ad0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkTrade_AddSystemMessage_10151ad0.h"
+#include "CTkMsgWinData_AddSystemString_10129e80.h"
+
+void CTkTrade_AddSystemMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[300];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 260;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    ;
+;
+    switch (pnx_entry)
+    {
+    case 0x10151ae4u: eax = machine_eax; ecx = in_ecx; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-216)); *out_esi = xi_ld32(pnx_sp0 + (-216)); goto E_10151ae4;
+    case 0x10151afeu: ecx = in_ecx; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-216)); *out_esi = xi_ld32(pnx_sp0 + (-216)); goto E_10151afe;
+    case 0x10151b0bu: eax = machine_eax; ecx = in_ecx; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-216)); *out_esi = xi_ld32(pnx_sp0 + (-216)); goto E_10151b0b;
+    case 0x10151b13u: eax = machine_eax; ecx = in_ecx; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-216)); *out_esi = xi_ld32(pnx_sp0 + (-216)); goto E_10151b13;
+    case 0x10151b2du: in_eax = machine_eax; ecx = in_ecx; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-216)); *out_esi = xi_ld32(pnx_sp0 + (-216)); goto E_10151b2d;
+    default: break;
+    }
+E_10151ad0:
+    xi_st32(pnx_sp0 + (-216), (uint32_t)(in_esi));
+    if (arg1 == 0u) goto L_10151b2d;
+E_10151ae4:
+    xi_st32(pnx_sp0 + (-220), (uint32_t)(in_edi));
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-212));
+    eax = 0u;
+    ecx = 0x15u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    if (arg2 == 0u)
+    {
+E_10151b0b:
+        xi_st32(pnx_sp0 + (-212), (uint32_t)(0u));
+        xi_st32(pnx_sp0 + (-208), (uint32_t)(0u));
+    }
+    else
+    {
+E_10151afe:
+        t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
+        xi_st32(pnx_sp0 + (-212), (uint32_t)(t1));
+        xi_st32(pnx_sp0 + (-208), (uint32_t)(t1));
+    }
+E_10151b13:
+    xi_st16(pnx_sp0 + (-204), (uint16_t)((uint16_t)arg1));
+    xi_st32(pnx_sp0 + (-220), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-212))));
+    xi_st32(pnx_sp0 + (-232), xi_ld32(pnx_sp0 + (-216)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-212)));
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_10151b2d: ;
+E_10151b2d:
+    xi_st32(pnx_sp0 + (-220), (uint32_t)(arg3));
+    xi_st32(pnx_sp0 + (-224), (uint32_t)(0x14u));
+    xi_st32(pnx_sp0 + (-228), (uint32_t)(0xau));
+    *out_eax = in_eax;
+    *out_ecx = arg3;
+    xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-220)));
+    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xau, 0x14u);
+    t3 = in_ecx;
+    xi_st32(pnx_sp0 + (-224), (uint32_t)(t2));
+    xi_st32(pnx_sp0 + (-228), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
+    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+    xi_st32(pnx_sp0 + (220), xi_ld32(pnx_sp0 + (-208)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), t2, arg3, in_esi, xi_ld32(pnx_sp0 + (-212)));
+    t4 = in_edx;
+    xi_st32(pnx_sp0 + (-220), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
+    xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-216)));
+    (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), &pnx_callee_eax), 0u);
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+}

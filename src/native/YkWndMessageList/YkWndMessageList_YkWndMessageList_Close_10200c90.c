@@ -1,0 +1,93 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10200c90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndMessageList_YkWndMessageList_Close_10200c90.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "KaHelpMes_ResetLoadMes_10221300.h"
+#include "YkWndList_SetItem_101f7020.h"
+
+void YkWndMessageList_YkWndMessageList_Close(struct YkWndMessageList *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((XI_GLOBAL(uint32_t, 0x10578480u)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x10578480u));
+        edx = in_edx;
+    }
+    else
+    {
+        if ((XI_GLOBAL(uint32_t, 0x10663684u)) == 0u)
+        {
+            eax = (XI_GLOBAL(uint32_t, 0x10663684u));
+            goto L_10200cac;
+        }
+        eax = (XI_GLOBAL(uint32_t, 0x10663684u));
+        if (xi_ld32(XI_PTR(unsigned char *, eax) + (8)) != 0u)
+        {
+            edx = in_edx;
+            goto L_10200cbb;
+        }
+L_10200cac: ;
+        *out_eax = eax;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fecu, edx, 0u, &pnx_callee_edx), 0u);
+        t2 = machine_edx;
+        eax = t1;
+        edx = t2;
+    }
+L_10200cbb: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038522cu, edx, 0u, &pnx_callee_edx), 0u);
+    t4 = machine_edx;
+    *out_edx = t4;
+    t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851e8u, edx, 0u, &pnx_callee_edx), 0u);
+    t6 = machine_edx;
+    *out_edx = t6;
+    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851fcu, edx, 0u, &pnx_callee_edx), 0u);
+    t8 = machine_edx;
+    self->field_0x34 = (uint32_t)(0u);
+;
+    self->field_0x49 = (uint8_t)(1u);
+;
+    *out_esi = (uint32_t)(uintptr_t)(self);
+    *out_edx = t8;
+    t9 = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t10 = machine_edx;
+    self->field_0x3c = (uint32_t)(0u);
+;
+    self->field_0x44 = (uint8_t)(0x20u);
+;
+    self->field_0x45 = (uint8_t)(0x18u);
+;
+    *out_edx = t10;
+    ((uint32_t (*)(void))(uintptr_t)0x10200780u)();
+    t11 = machine_edx;
+    if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        edx = t11;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+        (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x10u), 0u);
+    }
+    *out_esi = in_esi;
+    return;
+}

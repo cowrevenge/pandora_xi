@@ -1,0 +1,9 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10142270.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "game_forward_indirect_s_10142270.h"
+#include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
+
+void game_forward_indirect_s(uint32_t in_eax, uint32_t in_edx)
+{
+return; return;
+}

@@ -1,0 +1,107 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dcd10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "RecvBazarClose_101dcd10.h"
+#include "CTkMsgWinData_AddSystemString_10129e80.h"
+#include "YkWndShop_Close_10210840.h"
+
+uint32_t RecvBazarClose(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[340];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 300;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+;
+    switch (pnx_entry)
+    {
+    case 0x101dcd29u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd29;
+    case 0x101dcd2eu: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd2e;
+    case 0x101dcd42u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd42;
+    case 0x101dcd77u: eax = in_eax; ecx = in_ecx; edx = in_edx; goto E_101dcd77;
+    default: break;
+    }
+E_101dcd10:
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664508u))) + (84)) != (XI_GLOBAL(uint32_t, 0x10663488u)))
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664508u))) + (84));
+        edx = (XI_GLOBAL(uint32_t, 0x10663488u));
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664508u))) + (84));
+        ecx = (XI_GLOBAL(uint32_t, 0x10664508u));
+        edx = (XI_GLOBAL(uint32_t, 0x10663488u));
+E_101dcd29:
+        *out_eax = eax;
+        xi_st32(pnx_sp0 + (-272), xi_ld32(pnx_sp0 + (-256)));
+        t1 = (YkWndShop_Close(ecx, eax, edx), 0u);
+        t2 = in_edx;
+        eax = t1;
+        edx = t2;
+    }
+E_101dcd2e:
+    *out_eax = eax;
+    *out_ecx = (XI_GLOBAL(uint32_t, 0x105781b8u));
+    *out_edx = edx;
+    t3 = (XI_GLOBAL(uint32_t, 0x105781b8u));
+    xi_st32(pnx_sp0 + (256), xi_ld32(pnx_sp0 + (-256)));
+    t4 = ((uint32_t (*)(void))(uintptr_t)0x101338e0u)();
+    t5 = in_ecx;
+    t6 = in_edx;
+    *out_edx = t6;
+    t7 = ((uint32_t (*)(void))(uintptr_t)0x100e48d0u)();
+    t8 = in_edx;
+    if ((uint8_t)t7 >= 2u)
+    {
+        eax = t7;
+        edx = t8;
+    }
+    else
+    {
+        eax = t7;
+        edx = t8;
+E_101dcd42:
+        xi_st32(pnx_sp0 + (-260), (uint32_t)(arg3 + 4u));
+        xi_st32(pnx_sp0 + (-264), (uint32_t)(0x29u));
+        xi_st32(pnx_sp0 + (-268), (uint32_t)(9u));
+        *out_eax = eax;
+        *out_ecx = arg3 + 4u;
+        xi_st32(pnx_sp0 + (256), xi_ld32(pnx_sp0 + (-260)));
+        t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(9u, 0x29u);
+        t10 = in_ecx;
+        xi_st32(pnx_sp0 + (-264), (uint32_t)(t9));
+        xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+        xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-248)));
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), t9, arg3 + 4u, xi_ld32(pnx_sp0 + (-256)), xi_ld32(pnx_sp0 + (-252)));
+        t11 = in_edx;
+        xi_st32(pnx_sp0 + (-260), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+        *out_edx = t11;
+        xi_st32(pnx_sp0 + (248), xi_ld32(pnx_sp0 + (-256)));
+        t12 = (CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), &pnx_callee_eax), 0u);
+        t13 = in_edx;
+        eax = t12;
+        edx = t13;
+    }
+E_101dcd77:
+    *out_edx = edx;
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
+}

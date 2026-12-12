@@ -119,6 +119,11 @@ CRT_NAMES = frozenset((
     # 'conflicting types for fgets' plus a caller that passes seven arguments to what the header says takes
     # three. Measured with build/crt_collide_27.py before widening: one shipped unit collides, and it is not
     # gold, so this renames nothing that is already proven.
+    # EVIDENCE (build/crt_evidence_36.py, compiled at x64): src/native/free/fprintf_10314d95.c fails with
+    # "conflicting types for 'fprintf'" because xi_native.h includes <stdio.h>. One unit, not gold, so the
+    # rename costs no verdict. `time`, `rand`, `clock` and `memmove` were tried for the same treatment and
+    # COMPILED CLEAN - my stem-splitter read `compass_set_time` as `time` - so they are deliberately NOT here.
+    'fprintf',
     'fgets', 'fputs', 'fread', 'fwrite', 'fopen', 'fclose', 'freopen', 'fflush', 'ungetc', 'getc',
     'putc', 'getchar', 'putchar', 'gets', 'scanf', 'vscanf', 'fscanf', 'vfprintf', 'vfscanf',
     'tmpfile', 'tmpnam', 'setvbuf', 'setbuf', 'remove', 'rename', 'perror', 'fgetpos', 'fsetpos',
@@ -383,6 +388,84 @@ def _header_index():
 # how they emit.
 REG_HELPER_FALLBACK = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_call_regs', 'cow_fastcall')
 _PLUMB = re.compile(r'\brd\d+\(|\bwr\d+\(|\bg\s*->|\bsp0\b|COW_IMG|\bcow_')
+
+
+def _strip_outer_parens(e):
+    """Remove a parenthesised shell that wraps the WHOLE expression, `((x))` -> `x`, one pair at a time."""
+    t = (e or '').strip()
+    while t.startswith('(') and t.endswith(')'):
+        depth = 0
+        for i, ch in enumerate(t):
+            if ch == '(':
+                depth += 1
+            elif ch == ')':
+                depth -= 1
+                if depth == 0:
+                    break
+        if i != len(t) - 1:            # the first ')' closes early: the parens are not a shell
+            break
+        t = t[1:-1].strip()
+    return t
+
+
+def _has_top_level_operator(e):
+    """Is there an operator outside any parentheses? `a | b` yes, `f(a | b)` no.
+
+    Used to keep the return rule narrow. An expression with top-level arithmetic produces an INTEGER, so
+    wrapping it in a pointer crossing is churn; the gold unit build/controls no-drift arm caught is exactly
+    `(p & 0xFFFFFF00u) | (uint32_t)xi_ld8(...)`, which is an integer and was being wrapped.
+    """
+    depth = 0
+    i = 0
+    while i < len(e):
+        ch = e[i]
+        if ch in '([':
+            depth += 1
+        elif ch in ')]':
+            depth -= 1
+        elif depth == 0:
+            if ch in '|&?:,' or (ch in '+-*' and not (i and e[i - 1] in '(,')):
+                # a leading unary is not a top-level operator; a binary one is
+                prev = e[:i].rstrip()
+                if not prev.endswith(('(', ',', '=')) and ch in '+-*':
+                    return True
+                if ch in '|&?:,':
+                    return True
+        i += 1
+    return False
+
+
+def _ret_crosses(expr, ptr_names, host_ptr=None):
+    """Does this RETURN expression need to cross from a host pointer to the integer the contract says?
+
+    Module level on purpose: this is the whole decision the pass-36 rule makes, and the control must ask the
+    SAME function rather than re-implement it - a probe that re-codes the predicate agrees with the rule by
+    construction instead of by measurement (the pass-31 lesson, paid for twice since).
+
+    NARROW on purpose, and asymmetrically: a MISSED wrap is a compile error the gate sees, an over-wrap silently
+    rewrites bytes the judge already proved. So only (a) a name this generator typed as a pointer, (b) our own
+    frame buffer or the boundary macros, or (c) a host-pointer expression with no top-level arithmetic count.
+    An expression that already crosses is left alone.
+    """
+    e = (expr or '').strip()
+    if not e or '(uintptr_t)' in e:
+        return False
+    inner = _strip_outer_parens(e)
+    if not inner:
+        return False
+    if inner in ptr_names:
+        return True
+    root = re.match(r'([A-Za-z_]\w*)', inner)
+    if root and root.group(1) in ptr_names:
+        return True
+    if re.match(r'^(?:XI_(?:PTR|PTRP|CAST|GLOBAL)\b|pnx_sp)', inner):
+        return True
+    if host_ptr is not None and not _has_top_level_operator(inner):
+        try:
+            return bool(host_ptr(inner))
+        except Exception:                                       # noqa: BLE001
+            return False
+    return False
 
 
 def raw_helper_plan(helper, vals):
@@ -4121,6 +4204,32 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if _ptr_fixed:
         hazards_frame.append('converts a typed pointer to an integer value %d time(s) where the '
                              'guest used its address as data (through uintptr_t)' % _ptr_fixed)
+    # pass 36: the RETURN register can hold an address too. Six units from the callee install failed x64
+    # with `incompatible pointer to integer conversion returning 'struct YmScheduler *'` because the lift
+    # ends `return self;` in a function whose contract returns uint32_t - the guest genuinely put the
+    # pointer in eax, so the value is wanted and it goes through uintptr_t the way every other
+    # pointer-to-int crossing in this file does. FAIL CLOSED: only a name this generator typed as a
+    # pointer, or one _host_ptr_expr recognises; a return that already crosses is left alone.
+    if rtype == 'uint32_t':
+        _ptr_ret_names = set([self_var] if self_var else []) | set(ptr_locals or {}) | set(ptr_params or [])
+        for _nm in {m.group(1) for m in re.finditer(
+                r'(?m)^\s*(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
+                r'[A-Za-z_]\w*\s*(?:(?:const|volatile)\s+)*\*\s*([A-Za-z_]\w*)\s*=', native_body)}:
+            _ptr_ret_names.add(_nm)
+        _ret_fixed = [0]
+
+        def _ret_wrap(_m):
+            _e = _m.group(1).strip()
+            if _ret_crosses(_e, _ptr_ret_names, _host_ptr_expr):
+                _ret_fixed[0] += 1
+                return 'return (uint32_t)(uintptr_t)(%s);' % _e
+            return _m.group(0)
+
+        native_body = re.sub(r'(?m)^\s*return\s+([^;]+);$', _ret_wrap, native_body)
+        if _ret_fixed[0]:
+            hazards_frame.append('returns %d pointer value(s) through uintptr_t where the guest held an '
+                                 'address in the return register (x64 refuses the bare conversion)'
+                                 % _ret_fixed[0])
 
     if _callee_scratch:
         def _scratch_line(_v):

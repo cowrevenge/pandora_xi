@@ -1,0 +1,16 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10136f50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkEventMsg_fn_10136f50_10136f50.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+
+void CTkEventMsg_fn_10136f50(uint32_t in_eax, uint32_t in_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272038164u, 0u, 0u, &pnx_callee_edx), 0u);
+      return;
+/* COW_LIFTED END */
+}

@@ -1,0 +1,30 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10197050.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsLanguageConfigEngMenu_OnInitialUpdatePrimitive_10197050.h"
+#include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
+#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "ShapeMng_FindShape_10120450.h"
+
+void FsLanguageConfigEngMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx)
+{
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t piVar1;
+    int iVar2;
+    piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039860u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (1952))));
+      (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), (int)param_1 + 0x3c, 2, 1, 1, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+      iVar2 = 1;
+      do {
+        (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, in_ecx), iVar2, 1, 0u, 0u, &pnx_callee_edx), 0u);
+        iVar2 = iVar2 + 1;
+      } while (iVar2 < 6);
+      return;
+/* COW_LIFTED END */
+}

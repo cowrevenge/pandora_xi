@@ -1,0 +1,27 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f0650.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndItemCtrlList_get_item_menu_name_101f0650.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+
+void YkWndItemCtrlList_get_item_menu_name(uint32_t in_edx, uint32_t arg_0x4)
+{
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    t1 = (XI_GLOBAL(uint32_t, 0x10663740u));
+    arg_0x4 = (uint32_t)(0x103820d0u);
+    if (xi_ld8(XI_PTR(unsigned char *, t1) + (144)) != 0u)
+    {
+        eax = t1;
+    }
+    else
+    {
+        eax = t1;
+        arg_0x4 = (uint32_t)(0x1037f018u);
+    }
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    return;
+}

@@ -1,0 +1,36 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102268c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaMenuAbilitySel_fn_102268c0_102268c0.h"
+#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+
+void KaMenuAbilitySel_fn_102268c0(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+
+    *out_eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+    *out_edx = in_edx;
+    t1 = (XI_GLOBAL(uint32_t, 0x105781f8u));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102211b0u)(2u);
+    t3 = machine_edx;
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10150d40u)(2u);
+    t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578474u))) + (8));
+    *out_edx = t5;
+    t6 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t5, 1u, t4, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t7 = machine_edx;
+    *out_edx = t7;
+    t8 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103861d0u, 0u, 0u, &pnx_callee_edx), 0u);
+    t9 = machine_edx;
+    *out_edx = t9;
+    return;
+}

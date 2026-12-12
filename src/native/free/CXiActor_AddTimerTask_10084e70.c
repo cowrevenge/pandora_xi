@@ -1,0 +1,82 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084e70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CXiActor_AddTimerTask_10084e70.h"
+#include "CMoAttachments_Construct_1003b540.h"
+#include "CMoTask_Constructor_10074740.h"
+
+uint32_t CXiActor_AddTimerTask(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[84];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 44;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10084e96u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10084e96;
+    case 0x10084ee7u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_edi = machine_edi; in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10084ee7;
+    default: break;
+    }
+E_10084e70:
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x7cu, 4u);
+    t2 = machine_edx;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+    t3 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t4 = machine_edx;
+    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+;
+    if (t1 == 0u)
+    {
+        eax = t3;
+        edx = t4;
+    }
+    else
+    {
+        eax = t3;
+        edx = t4;
+        esi = t1;
+E_10084e96:
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+        t5 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+        t6 = machine_edx;
+        *out_edx = t6;
+        (CMoAttachments_Construct(esi + 0x34u, eax, esi + 0x34u, edx, esi, &pnx_callee_eax), 0u);
+        t7 = machine_edx;
+        xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032d400u));
+        xi_st32(XI_PTR(unsigned char *, esi) + (120), (uint32_t)(arg2));
+        xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(0x1032d3e4u));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (116), (uint32_t)((float)(double)(int64_t)cow_i64(arg1, 0u)));
+        *out_eax = arg1;
+        *out_edx = t7;
+        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(arg3);
+        t9 = machine_edx;
+        *out_edx = t9;
+        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(arg3);
+        t11 = machine_edx;
+        eax = t10;
+        edx = t11;
+    }
+E_10084ee7:
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    *out_edx = edx;
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
+}

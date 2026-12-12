@@ -1,0 +1,21 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060f10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "OnDeleteTarget_do_Constructor_10060f10.h"
+#include "CMoAttachments_Construct_1003b540.h"
+#include "CMoTask_Constructor_10074740.h"
+
+void OnDeleteTarget_do_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    CMoTask_Constructor(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x34), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x1032bc68u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032bc3cu));
+      *out_eax = (uint32_t)(param_1); return;
+/* COW_LIFTED END */
+}

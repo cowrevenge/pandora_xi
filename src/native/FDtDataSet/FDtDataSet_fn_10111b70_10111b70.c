@@ -1,0 +1,41 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10111b70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FDtDataSet_fn_10111b70_10111b70.h"
+#include "GNString_fn_10109110_10109110.h"
+#include "NetCellFont_Release_101090a0.h"
+
+uint32_t FDtDataSet_fn_10111b70(struct FDtDataSet *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[92];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 52;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+;
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
+    self->field_0x20 = (void *)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x20) + 1u);
+;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
+    t1 = (GNString_fn_10109110((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, &pnx_callee_eax), 0u);
+    t2 = machine_edx;
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
+    t3 = ((uint32_t)(uintptr_t)self->field_0x20);
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
+    *out_edx = t2;
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101114d0u)(t3, t1);
+    t5 = machine_edx;
+    *out_edx = t5;
+    (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t6 = machine_edx;
+    *out_edx = t6;
+    return t4;
+    return 0u;
+}

@@ -1,0 +1,67 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020d670.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndSearchMenuJob_OnKeyDown_1020d670.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+
+void YkWndSearchMenuJob_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((XI_GLOBAL(uint32_t, 0x10664494u)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x10664494u));
+        edx = in_edx;
+    }
+    else
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x10664494u));
+        if ((uint16_t)arg1 != 5u)
+        {
+            edx = in_edx;
+        }
+        else
+        {
+            *out_ecx = (uint32_t)(uintptr_t)(self);
+            *out_edx = in_edx;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+            t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10107cc0u)(eax + 0x5cu);
+            t2 = in_ecx;
+            t3 = machine_edx;
+            t4 = (t1 & 0xffff0000u) | (uint8_t)arg2;
+            *out_edx = t3;
+            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+            t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10107c90u)(eax + 0x5cu, t4);
+            t6 = machine_edx;
+            *out_edx = t6;
+            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+            t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, eax + 0x5cu, 1u, 0u, 0u, 0u);
+            t8 = machine_edx;
+            *out_edx = t8;
+            t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385adcu, edx, 0u, &pnx_callee_edx), 0u);
+            t10 = machine_edx;
+            *out_edx = t10;
+            t11 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385a64u, edx, 0u, &pnx_callee_edx), 0u);
+            t12 = machine_edx;
+            eax = t11;
+            edx = t12;
+        }
+    }
+    *out_edx = edx;
+    return;
+}

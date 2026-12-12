@@ -1,0 +1,139 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fe930.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndTrackMenu_reset_list_101fe930.h"
+#include "YkWndList_SetCurPos_101f7080.h"
+#include "YkWndList_SetItem_101f7020.h"
+
+void YkWndTrackMenu_reset_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[84];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 44;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x101fe948u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe948;
+    case 0x101fe94bu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe94b;
+    case 0x101fe94eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe94e;
+    case 0x101fe955u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe955;
+    case 0x101fe95eu: eax = in_eax; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe95e;
+    case 0x101fe967u: eax = in_eax; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe967;
+    case 0x101fe984u: eax = in_eax; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe984;
+    case 0x101fe988u: eax = in_eax; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe988;
+    case 0x101fe98au: eax = in_eax; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe98a;
+    case 0x101fe998u: eax = in_eax; edx = machine_edx; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_101fe998;
+    default: break;
+    }
+E_101fe930:
+    t1 = xi_ld8(self + (16));
+    xi_st32(self + (4), (uint32_t)(0u));
+    if ((uint32_t)(int8_t)t1 == 0u)
+    {
+        eax = (uint32_t)(int8_t)t1;
+E_101fe95e:
+        *out_eax = eax;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+        t6 = ((uint32_t (*)(void))(uintptr_t)0x101fe650u)();
+        t7 = machine_edx;
+        eax = t6;
+        edx = t7;
+        edi = t6;
+    }
+    else
+    {
+        eax = (uint32_t)(int8_t)t1;
+E_101fe948:
+        if (eax == 1u)
+        {
+            eax = eax - 1u;
+E_101fe955:
+            *out_eax = eax;
+            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+            t4 = ((uint32_t (*)(void))(uintptr_t)0x101fe760u)();
+            t5 = machine_edx;
+            eax = t4;
+            edx = t5;
+            edi = 0xffffffffu;
+        }
+        else
+        {
+            eax = eax - 1u;
+E_101fe94b:
+            if (eax != 1u)
+            {
+                eax = eax - 1u;
+                edx = in_edx;
+                edi = 0xffffffffu;
+            }
+            else
+            {
+                eax = eax - 1u;
+E_101fe94e:
+                *out_eax = eax;
+                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+                t2 = ((uint32_t (*)(void))(uintptr_t)0x101fe890u)();
+                t3 = machine_edx;
+                eax = t2;
+                edx = t3;
+                edi = 0xffffffffu;
+            }
+        }
+    }
+E_101fe967:
+    t8 = (eax & 0xffff0000u) | xi_ld16(self + (4));
+    t9 = xi_ld32(self + (12));
+    *out_esi = (uint32_t)(uintptr_t)(self);
+    *out_edi = edi;
+    *out_eax = t8;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t10 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t9, t8, 1u, arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t11 = machine_edx;
+    if (xi_ld8(self + (18)) == 0u)
+    {
+        eax = (t10 & 0xffffff00u) | xi_ld8(self + (18));
+        edx = t11;
+    }
+    else
+    {
+        eax = (t10 & 0xffffff00u) | xi_ld8(self + (18));
+        edx = t11;
+E_101fe984:
+        if ((int32_t)edi < 0)
+        {
+E_101fe988:
+            edi = 0u;
+        }
+E_101fe98a:
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        t12 = (YkWndList_SetCurPos(XI_CAST(unsigned char *, arg1), edi, 0u, eax, arg1, edi, edx, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        t13 = machine_edx;
+        xi_st8(self + (18), (uint8_t)(0u));
+        eax = t12;
+        edx = t13;
+    }
+E_101fe998:
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    *out_ebp = in_ebp;
+    *out_edx = edx;
+    return;
+}

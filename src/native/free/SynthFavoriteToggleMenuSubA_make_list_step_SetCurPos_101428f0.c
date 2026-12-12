@@ -1,0 +1,63 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101428f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos_101428f0.h"
+#include "YkWndList_SetCurPos_101f7080.h"
+
+void SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x10141e70u)();
+    t2 = machine_edx;
+    if ((int32_t)t1 <= 0)
+    {
+        eax = t1;
+        ecx = (XI_GLOBAL(uint32_t, 0x10578280u));
+        edx = t2;
+        goto L_10142924;
+    }
+    eax = t1;
+    ecx = (XI_GLOBAL(uint32_t, 0x10578280u));
+    edx = t2;
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (56)) == 0u) goto L_10142924;
+    esi = xi_ld32(XI_PTR(unsigned char *, ecx) + (56));
+    edi = (in_edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ecx) + (32));
+    if ((int16_t)edi <= 0)
+    {
+        edx = 0u;
+        goto L_10142924;
+    }
+    edi = (uint32_t)(int16_t)edi;
+    edx = 0u;
+    esi = esi + 0x48u;
+L_10142918: ;
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == eax) goto L_10142930;
+    if ((int32_t)(edx + 1u) < (int32_t)edi)
+    {
+        edx = edx + 1u;
+        esi = esi + 0x54u;
+        goto L_10142918;
+    }
+    edx = edx + 1u;
+L_10142924: ;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, eax, ecx, edi, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    return;
+L_10142930: ;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, eax, ecx, edi, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    return;
+}
