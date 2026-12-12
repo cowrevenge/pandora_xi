@@ -1,0 +1,82 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fe4c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper_100fe4c0.h"
+
+uint32_t item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper(uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    if ((uint16_t)arg2 == 0xffffu)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x200u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x201u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x202u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x203u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x108cu)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x108du)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x1525u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if ((uint16_t)arg2 == 0x1526u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if (arg3 != 0x12u)
+    {
+        eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
+        goto L_100fe53c;
+    }
+    if (arg1 == 0u) goto L_100fe52d;
+    if (arg1 != 1u)
+    {
+        eax = arg1 - 1u;
+        goto L_100fe53c;
+    }
+    *out_eax = arg7;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fe540u)(arg4, 0x12u, arg6, arg7);
+    return t1;
+L_100fe52d: ;
+    return xi_ld8(XI_PTR(unsigned char *, arg4) + (12)) != 0u;
+L_100fe53c: ;
+    return eax & 0xffffff00u;
+    return eax;
+}

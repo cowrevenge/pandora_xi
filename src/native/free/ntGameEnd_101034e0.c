@@ -1,0 +1,97 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101034e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ntGameEnd_101034e0.h"
+#include "call_WSACleanup_100d93d0.h"
+#include "gcMainEnd_100f0450.h"
+#include "ntTimeEnd_100dbfd0.h"
+
+uint32_t ntGameEnd(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((XI_GLOBAL(uint32_t, 0x104e0af4u)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104e0af4u));
+        goto L_10103512;
+    }
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    gcMainEnd((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    t1 = in_ecx;
+    t2 = machine_edx;
+    *out_ecx = t1;
+    t3 = ((uint32_t (*)(void))(uintptr_t)0x100dc2d0u)();
+    t4 = in_ecx;
+    t5 = machine_edx;
+    if ((uint8_t)t3 != 1u)
+    {
+        eax = t3;
+        goto L_10103512;
+    }
+    ecx = t4;
+    edx = t5;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t6 = ((uint32_t (*)(void))(uintptr_t)0x100dbcb0u)();
+    t7 = in_ecx;
+    t8 = machine_edx;
+    if ((uint8_t)t6 != 1u)
+    {
+        eax = t6;
+        goto L_10103512;
+    }
+    eax = t6;
+    ecx = t7;
+    edx = t8;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t9 = (ntTimeEnd(eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
+    t10 = in_ecx;
+    t11 = machine_edx;
+    if ((uint8_t)t9 != 1u)
+    {
+        eax = t9;
+        goto L_10103512;
+    }
+    ecx = t10;
+    edx = t11;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t12 = call_WSACleanup(0u);
+    t13 = in_ecx;
+    t14 = machine_edx;
+    if (t12 == 0u)
+    {
+        ecx = t13;
+        edx = t14;
+        goto L_10103515;
+    }
+    eax = t12;
+L_10103512: ;
+    return eax & 0xffffff00u;
+L_10103515: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t15 = ((uint32_t (*)(void))(uintptr_t)0x100ed710u)();
+    return (t15 & 0xffffff00u) | 1u;
+    return eax;
+}

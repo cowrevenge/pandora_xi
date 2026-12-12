@@ -1,0 +1,104 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100cfb40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CXiSkeletonActor_GetTableEntryByModelKind_100cfb40.h"
+#include "Skel_GetTableAfterBones_10035250.h"
+#include "XiActor_GetGameStatus_10084390.h"
+#include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
+
+uint32_t CXiSkeletonActor_GetTableEntryByModelKind(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t2 = machine_edx;
+    if (t1 > 0x3eu)
+    {
+        edx = t2;
+        goto L_100cfb6a;
+    }
+    eax = t1;
+    edx = t2;
+    t3 = xi_ld32(XI_PTR(unsigned char *, 0x100cfbc0u + xi_ld8(XI_PTR(unsigned char *, 0x100cfbd0u + eax)) * 4u));
+    switch (t3 - XI_RD)
+    {
+    case 0x100cfb5fu: goto L_100cfb5f;
+    case 0x100cfb63u: goto L_100cfb63;
+    case 0x100cfb6au: goto L_100cfb6a;
+    case 0x100cfb90u: goto L_100cfb90;
+    default: XI_TRAP(0x100cfb58u, "switch");
+    }
+    return 0;
+L_100cfb5f: ;
+    edi = 0u;
+L_100cfb95: ;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t12 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), 0u));
+    t13 = machine_edx;
+    if (xi_ld32(XI_PTR(unsigned char *, t12) + (0)) == 0u) goto L_100cfbbb;
+    eax = xi_ld32(XI_PTR(unsigned char *, t12) + (0));
+    edx = t13;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t14 = Skel_GetTableAfterBones(XI_CAST(unsigned char *, eax + 8u));
+    if (t14 == 0u) goto L_100cfbbb;
+    eax = t14;
+    return eax + edi * 0x18u;
+L_100cfb63: ;
+    edi = 2u;
+    goto L_100cfb95;
+L_100cfb6a: ;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t5 = machine_edx;
+    *out_edx = t5;
+    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t4);
+    t7 = machine_edx;
+    if ((uint8_t)t6 != 0u)
+    {
+        edx = t7;
+        goto L_100cfb90;
+    }
+    edx = t7;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t8 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t9 = machine_edx;
+    *out_edx = t9;
+    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t8);
+    t11 = machine_edx;
+    if ((uint8_t)t10 == 0u)
+    {
+        edx = t11;
+        edi = 0u;
+        goto L_100cfb95;
+    }
+    edx = t11;
+L_100cfb90: ;
+    edi = 1u;
+    goto L_100cfb95;
+L_100cfbbb: ;
+    return 0u;
+    return eax;
+}

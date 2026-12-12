@@ -1,0 +1,130 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100cee40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiSkeletonActor_CXiSkeletonActor_SetAction_100cee40.h"
+#include "Scheduler_Execute_10056c70.h"
+#include "YmResourceFile_FindResourceUnder_100724c0.h"
+#include "operator_delete_10311bf0.h"
+
+uint32_t XiSkeletonActor_CXiSkeletonActor_SetAction(struct XiSkeletonActor *self, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[108];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 68;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(0xffffffffu));
+    t1 = arg_0x4;
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)(7u));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-12)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ce480u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 7u, t1, 0xffffffffu, 0u, 0u);
+    t2 = machine_edx;
+    if (arg_0x4 == 0u)
+    {
+        edx = t2;
+        edi = t1;
+        goto L_100cee8c;
+    }
+    eax = arg_0x4;
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)(self));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
+    *out_eax = eax;
+    *out_edx = arg2;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
+    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+    t4 = machine_edx;
+    *out_edx = t4;
+    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
+    t5 = Scheduler_Execute(XI_CAST(unsigned char *, t3), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t3, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
+    t6 = machine_edx;
+    *out_edx = t6;
+    return (t5 & 0xffffff00u) | 1u;
+L_100cee8c: ;
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(edi));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(7u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+    t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))) + (262152))) + (0));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t8 = (YmResourceFile_FindResourceUnder(t7, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), 7u, edi), 0u);
+    t9 = machine_edx;
+    t10 = xi_ld32(XI_PTR(unsigned char *, t8) + (0));
+    arg_0x4 = (uint32_t)(t10);
+    if (t10 == 0u)
+    {
+        eax = t10;
+        edx = t9;
+        goto L_100ceeda;
+    }
+    eax = t10;
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)(self));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
+    *out_eax = eax;
+    *out_edx = arg3;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
+    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+    t12 = machine_edx;
+    *out_edx = t12;
+    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
+    t13 = Scheduler_Execute(XI_CAST(unsigned char *, t11), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t11, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
+    t14 = machine_edx;
+    *out_esi = xi_ld32(pnx_sp0 + (-8));
+    *out_edi = xi_ld32(pnx_sp0 + (-12));
+    *out_edx = t14;
+    return (t13 & 0xffffff00u) | 1u;
+L_100ceeda: ;
+    if (arg3 != 0u)
+    {
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        t15 = ((uint32_t (*)(void))(uintptr_t)0x1018c620u)();
+        t16 = in_ecx;
+        t17 = machine_edx;
+        xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));
+        t18 = operator_delete(arg3, in_eax);
+        t19 = machine_edx;
+        eax = t18;
+        edx = t19;
+    }
+    *out_esi = xi_ld32(pnx_sp0 + (-8));
+    *out_edi = xi_ld32(pnx_sp0 + (-12));
+    *out_edx = edx;
+    return eax & 0xffffff00u;
+    return eax;
+}

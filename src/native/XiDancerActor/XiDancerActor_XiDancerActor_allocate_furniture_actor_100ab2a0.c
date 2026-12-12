@@ -1,0 +1,43 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ab2a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiDancerActor_XiDancerActor_allocate_furniture_actor_100ab2a0.h"
+
+uint32_t XiDancerActor_XiDancerActor_allocate_furniture_actor(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x100ab2c6u: esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100ab2c6;
+    case 0x100ab2e3u: esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100ab2e3;
+    default: break;
+    }
+E_100ab2a0:
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xcbcu, 4u);
+    t2 = machine_edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+;
+    if (t1 == 0u) goto L_100ab2e3;
+    esi = t1;
+E_100ab2c6:
+    *out_eax = arg1;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ab360u)(arg1, arg2, arg3, arg4);
+    *out_esi = in_esi;
+    return t3;
+L_100ab2e3: ;
+E_100ab2e3:
+    *out_esi = in_esi;
+    return 0u;
+    return 0u;
+}

@@ -1,0 +1,58 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e1b90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ntCacheDeleteObject_100e1b90.h"
+
+uint32_t ntCacheDeleteObject(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t loc_10;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104df770u));
+        goto L_100e1bf1;
+    }
+    eax = (XI_GLOBAL(uint32_t, 0x104df770u));
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (79516)) == 0u) goto L_100e1bf1;
+    esi = xi_ld32(XI_PTR(unsigned char *, eax) + (79516));
+    *out_ecx = arg2;
+    *out_edx = arg4;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e1c30u)(esi, arg1, 0u, 0u, 0u, 0u, 0u, arg2, arg3, arg4, arg5, arg6);
+    t2 = in_ecx;
+    t3 = in_edx;
+    if (t1 == 0u)
+    {
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+        loc_10 = esi;
+        goto L_100e1be9;
+    }
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    loc_10 = esi;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e1c00u)(loc_10, arg1);
+    return (t4 & 0xffffff00u) | 1u;
+L_100e1be9: ;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e1c00u)(loc_10, arg1);
+    eax = t5;
+L_100e1bf1: ;
+    return eax & 0xffffff00u;
+    return eax;
+}

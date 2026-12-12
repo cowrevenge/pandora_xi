@@ -1,0 +1,21 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e62c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "gcFriendWorldNoSet_100e62c0.h"
+
+void gcFriendWorldNoSet(uint32_t pnx_entry, uint32_t arg1)
+{
+uint32_t t1;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x100e62d6u:  goto E_100e62d6;
+    default: break;
+    }
+E_100e62c0:
+    t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
+    xi_st16(XI_PTR(unsigned char *, t1) + (304), (uint16_t)((uint16_t)arg1));
+    ((uint32_t (*)(void))(uintptr_t)0x100e6b20u)();
+E_100e62d6:
+    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (308), (uint8_t)(0u));
+    return;
+}

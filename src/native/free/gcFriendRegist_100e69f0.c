@@ -1,0 +1,32 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e69f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "gcFriendRegist_100e69f0.h"
+
+uint32_t gcFriendRegist(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e7b60u)(arg1, arg2, arg3, arg4, arg5, arg6);
+    if ((int32_t)t1 < 0)
+    {
+        eax = t1;
+        goto L_100e6a56;
+    }
+    eax = t1;
+    t2 = eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xa90u;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e7b20u)(eax, t2);
+    xi_st8(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb88u), (uint8_t)((uint8_t)arg1));
+    t3 = (XI_GLOBAL(uint32_t, 0x104df770u));
+    xi_st16(XI_PTR(unsigned char *, t3) + (306), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, t3) + (306)) + 1u)));
+    return (t3 & 0xffffff00u) | 1u;
+L_100e6a56: ;
+    return eax & 0xffffff00u;
+    return eax;
+}

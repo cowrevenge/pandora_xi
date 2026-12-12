@@ -1,0 +1,65 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c0440.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetItemDataMenber_100c0440.h"
+#include "TargetMenu_GetObjectPtr_1015b270.h"
+
+uint32_t XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetItemDataMenber(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    if (arg2 != 0u)
+    {
+        ebx = (in_ebx & 0xffffff00u) | 1u;
+    }
+    else
+    {
+        ebx = in_ebx & 0xffffff00u;
+    }
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1015b9e0u)(arg2);
+    t2 = machine_edx;
+    if (t1 == 0u)
+    {
+        eax = t1;
+        goto L_100c0487;
+    }
+    eax = t1;
+    edx = t2;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t3 = (TargetMenu_GetObjectPtr(XI_CAST(uint32_t *, eax), &pnx_callee_eax), 0u);
+    t4 = in_ecx;
+    t5 = machine_edx;
+    if (t3 != 0u)
+    {
+        eax = t3;
+        edx = t5;
+        goto L_100c047a;
+    }
+    eax = t3;
+    ecx = t4;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(eax));
+    *out_edx = arg1;
+    return eax & 0xffffff00u;
+L_100c047a: ;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(eax));
+    *out_edx = edx;
+    return (eax & 0xffffff00u) | (uint8_t)ebx;
+L_100c0487: ;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
+    *out_edx = arg1;
+    return (eax & 0xffffff00u) | (uint8_t)ebx;
+    return eax;
+}
