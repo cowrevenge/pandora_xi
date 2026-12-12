@@ -1,0 +1,41 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d646b.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "init_D3DXVec2Transform_102d646b.h"
+
+uint32_t init_D3DXVec2Transform(uint32_t sp0, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+(void)(uint32_t)(uintptr_t)(pnx_sp0 + (0));
+
+    /*
+       102d646b: push 1
+       102d646d: call 0x102e7670
+
+       FUN_102e7670 is stdcall and ends in ret 4, so it pops its own one
+       stack argument.  The original returns to esp == (uint32_t)(uintptr_t)(pnx_sp0 + (0)) after this call.
+    */
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x102e7670u)(1u);
+
+    /*
+       102d6472: jmp dword ptr [0x103cc410]
+
+       This is a tail jump.  The imported target sees the original caller's
+       stack: [esp] is the return address to our caller, and the following
+       words are the target's stack arguments.
+
+       The judge's observed final esp is (uint32_t)(uintptr_t)(pnx_sp0 + (16)).  Since rt_return pops the
+       return address plus the target's own argument cleanup, the target is
+       stdcall with 12 bytes of stack arguments (3 words).
+    */
+    const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc410u));
+
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)target)(arg_0x4, arg_0x8, arg_0xc);
+
+    /* eax and edx are both observable.  The tail target leaves them; copy edx
+       back into the guest context and return eax. */
+    *out_edx = in_edx;
+    return in_eax;
+    return 0u;
+}

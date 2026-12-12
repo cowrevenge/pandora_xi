@@ -1,0 +1,72 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e5c3a.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CD3DXCodecYUV_Encode_102e5c3a.h"
+#include "CD3DXCodec_Convert_102e17b2.h"
+
+void CD3DXCodecYUV_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edx, uint32_t arg_0xc, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if (xi_ld32(self + (4168)) != 0u)
+    {
+        t1 = arg_0xc;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    t2 = (uint32_t)(uintptr_t)(CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, eax, (uint32_t)(uintptr_t)(self), edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+        arg_0xc = (uint32_t)(t2);
+    }
+    t3 = xi_ld32(self + (4232)) != xi_ld32(self + (4184));
+    t4 = arg2 + xi_ld32(self + (4160));
+    t5 = arg1 + xi_ld32(self + (4148));
+    *out_edx = t3;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102e5838u)(t5, t4, t3);
+    t7 = in_edx;
+    if ((int32_t)t6 < 0)
+    {
+        eax = t6;
+        edx = t7;
+    }
+    else
+    {
+        edx = t7;
+        t8 = xi_ld32(self + (4184)) << 4u;
+        t9 = arg_0xc;
+        t10 = xi_ld32(self + (4144));
+        t11 = xi_ld32(self + (4204));
+        t12 = xi_ld32(self + (4208));
+        esi = t9;
+        edi = t10 * 0x10u + t11 - t12 * 0x10u;
+        ecx = t8 >> 2u;
+        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        ecx = t8 & 3u;
+        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+        xi_st32(self + (4236), (uint32_t)(1u));
+        eax = t8;
+    }
+    *out_edx = edx;
+    return;
+}

@@ -124,6 +124,13 @@ CRT_NAMES = frozenset((
     # rename costs no verdict. `time`, `rand`, `clock` and `memmove` were tried for the same treatment and
     # COMPILED CLEAN - my stem-splitter read `compass_set_time` as `time` - so they are deliberately NOT here.
     'fprintf',
+    # EVIDENCE (build/crt_evidence_48.py): of 13,462 generated units, exactly one collides with a
+    # standard C library name that the list lacked - src/native/free/swscanf_10312c57.c fails on both
+    # arches with "swscanf_10312c57.h:5:6: error: conflicting types for 'swscanf'" because
+    # xi_native.h includes <stdio.h>, which on this toolchain declares the wide-character scanf family.
+    # It is not judged gold, so the rename moves no verdict. rand and srand also occur as unit names and
+    # COMPILED CLEAN, so they are not here - a name joins only when a real unit fails because of it.
+    'swscanf',
     'fgets', 'fputs', 'fread', 'fwrite', 'fopen', 'fclose', 'freopen', 'fflush', 'ungetc', 'getc',
     'putc', 'getchar', 'putchar', 'gets', 'scanf', 'vscanf', 'fscanf', 'vfprintf', 'vfscanf',
     'tmpfile', 'tmpnam', 'setvbuf', 'setbuf', 'remove', 'rename', 'perror', 'fgetpos', 'fsetpos',

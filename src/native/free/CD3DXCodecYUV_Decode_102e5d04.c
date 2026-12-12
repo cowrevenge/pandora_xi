@@ -1,0 +1,68 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e5d04.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CD3DXCodecYUV_Decode_102e5d04.h"
+
+void CD3DXCodecYUV_Decode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = arg2 + xi_ld32(self + (4160));
+    t2 = arg1 + xi_ld32(self + (4148));
+    *out_eax = t2;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102e5838u)(t2, t1, 1u);
+    t4 = machine_edx;
+    if ((int32_t)t3 < 0)
+    {
+        eax = t3;
+        edx = t4;
+    }
+    else
+    {
+        edx = t4;
+        t5 = xi_ld32(self + (4184)) << 4u;
+        t6 = xi_ld32(self + (4144));
+        t7 = xi_ld32(self + (4204));
+        t8 = xi_ld32(self + (4208));
+        esi = t6 * 0x10u + t7 - t8 * 0x10u;
+        edi = arg3;
+        ecx = t5 >> 2u;
+        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        ecx = t5 & 3u;
+        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+        if (xi_ld32(self + (16)) == 0u)
+        {
+            eax = t5;
+        }
+        else
+        {
+            eax = t5;
+            *out_eax = eax;
+            *out_edx = edx;
+            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+            t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102e23f6u)(arg3);
+            t10 = machine_edx;
+            eax = t9;
+            edx = t10;
+        }
+    }
+    *out_edx = edx;
+    return;
+}

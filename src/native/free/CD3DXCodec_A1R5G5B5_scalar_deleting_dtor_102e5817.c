@@ -1,0 +1,57 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e5817.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CD3DXCodec_A1R5G5B5_scalar_deleting_dtor_102e5817.h"
+
+uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(uint32_t sp0, unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t in_esi, uint32_t saved_esi, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* 102e5817: push esi */
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+
+    /* 102e5818: mov esi, ecx */
+    /* esi is represented by self; do not disturb in_esi until the original pop restores it. */
+
+    /* 102e581a: call 0x102e5833 */
+    /*
+     * At this point ecx still contains self.  The callee is a thunk with no stack
+     * arguments at the call site; use thiscall so ecx is the object/first argument.
+     */
+    ((uint32_t (*)(void))(uintptr_t)0x102e5833u)();
+
+    /*
+     * The original leaves esp at (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) after the call (the pushed esi is still
+     * there).  cow_thiscall should return with the callee's stack cleanup done.
+     */
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+
+    /* 102e581f: test byte ptr [esp + 8], 1 */
+    /* 102e5824: je 0x102e582d */
+    if ((flag & 1u) != 0u)
+    {
+        /* 102e5826: push esi */
+        /* 102e5827: call 0x10311bf0 */
+        /* 102e582c: pop ecx */
+        /*
+         * FUN_10311bf0 is cdecl with one stack argument: the saved esi/(uint32_t)(uintptr_t)(self).
+         * cow_cdecl pushes the argument and performs the caller-side pop.
+         */
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+
+        /* Restore the caller stack position after the original pop ecx. */
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    }
+
+    /* 102e582d: mov eax, esi */
+    /* 102e582f: pop esi */
+    *out_esi = saved_esi;
+
+    /*
+     * edx is whatever the last executed call left in it.  The helpers above have
+     * already updated in_edx accordingly.  If the branch was not taken, it is the
+     * value left by the first call; if taken, by the second call.
+     */
+    return (uint32_t)(uintptr_t)(self);
+    return 0u;
+}

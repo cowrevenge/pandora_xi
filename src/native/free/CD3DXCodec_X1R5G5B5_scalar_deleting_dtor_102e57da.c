@@ -1,0 +1,47 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e57da.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CD3DXCodec_X1R5G5B5_scalar_deleting_dtor_102e57da.h"
+
+uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t *sp0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t saved_edx, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* 102e57db: mov esi, ecx */
+    /* The original keeps ecx unchanged here, and the first call is a fastcall-style
+       thunk with the object pointer in ecx.  edx is whatever the caller left there. */
+    ((uint32_t (*)(void))(uintptr_t)0x102e57f6u)();
+
+    /* 102e57e2: test byte ptr [esp + 8], 1
+       After the initial push esi, [esp + 8] is the first stack argument. */
+    if ((arg_0x4 & 1u) != 0u)
+    {
+        /* 102e57e9: push esi
+           102e57ea: call 0x10311bf0
+           102e57ef: pop ecx
+           Caller pops the one 4-byte argument. */
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+
+        /* The original restores ecx from the pushed value.  ecx is not compared,
+           but this keeps the visible register state faithful. */
+        *out_ecx = (uint32_t)(uintptr_t)(self);
+    }
+
+    /* 102e57f0: mov eax, esi */
+    /* 102e57f2: pop esi */
+    *out_esi = saved_esi;
+
+    /* edx is whatever the last executed call left there.  If no second call was
+       taken, that is the result of the first thunk; otherwise it is the result of
+       FUN_10311bf0.  If neither call modified edx, preserve the entry value. */
+    if (in_edx == saved_edx && in_edx == 0u)
+    {
+        /* No reliable way to distinguish "callee wrote zero" from "callee did not
+           write edx" without callee semantics.  The helpers update in_edx when the
+           callee writes it, so this branch is only a conservative fallback for the
+           case where the guest model left in_edx untouched. */
+        *out_edx = saved_edx;
+    }
+    return (uint32_t)(uintptr_t)(self);
+    return 0u;
+}

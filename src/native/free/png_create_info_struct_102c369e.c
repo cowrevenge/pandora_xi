@@ -1,0 +1,50 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c369e.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "png_create_info_struct_102c369e.h"
+
+uint32_t png_create_info_struct(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ebp)
+{
+    unsigned char pnx_frame[88];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 48;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
+    if (arg_0x4 != 0u)
+    {
+        eax = arg_0x4;
+        goto L_102c36aa;
+    }
+    eax = arg_0x4;
+    return eax;
+L_102c36aa: ;
+    t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (580));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
+    t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (584));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(t2));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(2u));
+    xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-4)));
+    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c4359u)(2u, t2, t1);
+    t4 = in_ecx;
+    t5 = machine_edx;
+    arg_0x4 = (uint32_t)(t3);
+    if (t3 != 0u)
+    {
+        ecx = t4;
+        edx = t5;
+        xi_st32(pnx_sp0 + (-8), (uint32_t)(0x120u));
+        xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c3723u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0x120u);
+    }
+    *out_ebp = xi_ld32(pnx_sp0 + (-4));
+    return arg_0x4;
+    return eax;
+}

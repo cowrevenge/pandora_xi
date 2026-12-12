@@ -1,0 +1,70 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e4c18.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CD3DXCodec_A4L4_Decode_102e4c18.h"
+
+void CD3DXCodec_A4L4_Decode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d2;
+    double d4;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t3;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    double x0;
+    if (xi_ld32(self + (24)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2 >= xi_ld32(self + (24)) + xi_ld32(self + (4184)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2)
+    {
+        eax = xi_ld32(self + (24)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
+        edx = arg_0xc;
+    }
+    else
+    {
+        eax = xi_ld32(self + (24)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
+        ecx = xi_ld32(self + (4180)) * arg2;
+        edx = arg_0xc;
+        edi = xi_ld32(self + (24)) + xi_ld32(self + (4184)) + xi_ld32(self + (4176)) * arg1 + xi_ld32(self + (4180)) * arg2;
+        x0 = (double)(XI_GLOBAL(uint32_t, 0x1033976cu));
+L_102e4c4d: ;
+        t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0xfu;
+        arg_0xc = (uint32_t)(t1);
+        d2 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
+        xi_stf32(XI_PTR(unsigned char *, edx) + (8), (uint32_t)((float)d2));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)((float)d2));
+        xi_stf32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)((float)d2));
+        t3 = xi_ld8(XI_PTR(unsigned char *, eax) + (0)) >> 4u;
+        arg_0xc = (uint32_t)(t3);
+        d4 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * x0);
+        xi_stf32(XI_PTR(unsigned char *, edx) + (12), (uint32_t)((float)d4));
+        if (eax + 1u < edi)
+        {
+            eax = eax + 1u;
+            ecx = t3;
+            edx = edx + 0x10u;
+            goto L_102e4c4d;
+        }
+        eax = eax + 1u;
+        edx = edx + 0x10u;
+    }
+    if (xi_ld32(self + (16)) != 0u)
+    {
+        t5 = edx - (xi_ld32(self + (4184)) << 4u);
+        *out_eax = xi_ld32(self + (4184)) << 4u;
+        *out_edx = t5;
+        t6 = xi_ld32(self + (4184));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102e23f6u)(t5);
+        t8 = in_edx;
+        eax = t7;
+        edx = t8;
+    }
+    *out_edx = edx;
+    return;
+}

@@ -1,0 +1,57 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e5b62.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CD3DXCodec_R3G3B2_scalar_deleting_dtor_102e5b62.h"
+
+uint32_t CD3DXCodec_R3G3B2_scalar_deleting_dtor(unsigned char *self, uint32_t sp0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* Original:
+       push esi
+       mov  esi, ecx
+       call 0x102e5b7e
+       test byte ptr [esp + 8], 1
+       je   0x102e5b78
+       push esi
+       call 0x10311bf0
+       pop  ecx
+       mov  eax, esi
+       pop  esi
+       ret  4
+
+       At the test, esp == (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), so [esp + 8] == [(uint32_t)(uintptr_t)(pnx_sp0 + (4))], the stack argument.
+       Read it after the first call, because the first call may modify it.
+    */
+
+    /* Emulate the stack position after "push esi" for the first call.
+       The callee sees esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)) before its call pushes the return address. */
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+
+    /* call 0x102e5b7e
+       No stack arguments.  The call site uses ecx as the object pointer. */
+    ((uint32_t (*)(void))(uintptr_t)0x102e5b7eu)();
+
+    /* After the callee returns, esp is back to (uint32_t)(uintptr_t)(pnx_sp0 + (-4)). */
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+
+    if ((arg_0x4 & 1u) != 0u)
+    {
+        /* push esi / call 0x10311bf0 / pop ecx
+           The callee is cdecl with one stack argument.  cow_cdecl pushes the
+           argument, calls, and pops it, leaving esp at (uint32_t)(uintptr_t)(pnx_sp0 + (-4)). */
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+
+        /* Original "pop ecx" sets ecx to the pushed esi value.  ecx is not
+           compared by the judge, but keep it faithful. */
+        *out_ecx = (uint32_t)(uintptr_t)(self);
+    }
+
+    /* mov eax, esi */
+    /* pop esi */
+    /* ret 4 */
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = in_edx;   /* edx is whatever the last executed call left there */
+    return (uint32_t)(uintptr_t)(self);
+    return 0u;
+}
