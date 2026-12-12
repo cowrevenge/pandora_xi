@@ -1,0 +1,106 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015e8a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkMenuMng_DeleteDrawMenu_1015e8a0.h"
+#include "CTkMenuCtrlData_RemoveResourceData_101180f0.h"
+#include "CTkMenuCtrlData_dtor_10117460.h"
+#include "CTkMenuMng_CTkMenuMng_RemoveFromDrawList_1015dbd0.h"
+#include "CTkMenuMng_fn_10126510_10126510.h"
+#include "CTkMenuMng_fn_10126550_10126550.h"
+
+void CTkMenuMng_DeleteDrawMenu(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[84];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 44;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
+    if (arg_0x4 == 0u) goto L_1015e908;
+    edi = arg_0x4;
+    *out_eax = in_eax;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
+    t1 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t2 = machine_edx;
+    arg_0x4 = (uint32_t)(t1);
+    if (t1 == 0u)
+    {
+        eax = t1;
+        edx = t2;
+        goto L_1015e8d6;
+    }
+    edx = t2;
+L_1015e8b9: ;
+    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t3 = CTkMenuMng_fn_10126550((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), edx);
+    t4 = machine_edx;
+    if (edi == t3)
+    {
+        eax = t3;
+        edx = t4;
+        goto L_1015e8d6;
+    }
+    edx = t4;
+    if (arg_0x4 != 0u) goto L_1015e8b9;
+    *out_esi = xi_ld32(pnx_sp0 + (-4));
+    *out_edi = xi_ld32(pnx_sp0 + (-8));
+    return;
+L_1015e8d6: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t5 = (CTkMenuCtrlData_RemoveResourceData(XI_CAST(unsigned char *, edi), eax, 0u, 0u, edi, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t6 = machine_edx;
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(edi));
+    *out_edx = t6;
+    t7 = (uint32_t)(uintptr_t)((CTkMenuMng_CTkMenuMng_RemoveFromDrawList((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u));
+    t8 = machine_edx;
+    t9 = ((uint32_t (*)(void))(uintptr_t)0x10118f40u)();
+    t10 = machine_edx;
+    if (xi_ld32(self + (88)) != edi)
+    {
+        eax = t9;
+        edx = t10;
+    }
+    else
+    {
+        eax = t9;
+        edx = t10;
+        xi_st32(self + (88), (uint32_t)(0u));
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t11 = (CTkMenuCtrlData_dtor(XI_CAST(unsigned char *, edi), eax, 0u, 0u, edi, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t12 = in_ecx;
+    t13 = machine_edx;
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(edi));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+L_1015e908: ;
+    return;
+}

@@ -1,0 +1,45 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101898e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "Env_LerpKeyValues_101898e0.h"
+
+void Env_LerpKeyValues(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    *out_ebx = arg2;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189750u)((uint32_t)(uintptr_t)(self), arg1, arg2, arg3);
+    *out_ebx = arg2;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189750u)((uint32_t)(uintptr_t)(self + 4u), arg1 + 4u, arg2 + 4u, arg3, (uint32_t)(uintptr_t)(self), arg1, arg2, arg3, in_edi, in_esi, in_ebp, in_ebx);
+    *out_ebx = arg2;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189750u)((uint32_t)(uintptr_t)(self + 8u), arg1 + 8u, arg2 + 8u, arg3, (uint32_t)(uintptr_t)(self + 4u), arg1 + 4u, arg2 + 4u, arg3, (uint32_t)(uintptr_t)(self), arg1, arg2, arg3);
+    *out_ebx = arg2;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189750u)((uint32_t)(uintptr_t)(self + 0xcu), arg1 + 0xcu, arg2 + 0xcu, arg3, (uint32_t)(uintptr_t)(self + 8u), arg1 + 8u, arg2 + 8u, arg3, (uint32_t)(uintptr_t)(self + 4u), arg1 + 4u, arg2 + 4u, arg3);
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (16));
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
+    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189810u)((uint32_t)(uintptr_t)(self + 0x10u), t2, t1, arg3);
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg2) + (20));
+    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
+    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u);
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189810u)((uint32_t)(uintptr_t)(self + 0x14u), t4, t3, arg3);
+    t5 = in_edx;
+    t6 = xi_ld32(XI_PTR(unsigned char *, arg2) + (24));
+    t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
+    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-48)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189810u)((uint32_t)(uintptr_t)(self + 0x18u), t7, t6, arg3);
+    *out_ebx = in_ebx;
+    return;
+}

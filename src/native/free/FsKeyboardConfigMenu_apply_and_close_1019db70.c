@@ -1,0 +1,90 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019db70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsKeyboardConfigMenu_apply_and_close_1019db70.h"
+#include "FsConfig_setConfigValue_10193830.h"
+#include "SetMusicTrackVolume_B_10037bf0.h"
+
+void FsKeyboardConfigMenu_apply_and_close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((uint16_t)arg1 != 5u) goto L_1019dc1c;
+    if ((uint32_t)(int16_t)arg2 - 1u > 0xcu) goto L_1019dc2e;
+    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1019dc34u + xi_ld8(XI_PTR(unsigned char *, 0x1019dc4cu + (uint32_t)(int16_t)arg2 - 1u)) * 4u));
+    switch (t1 - XI_RD)
+    {
+    case 0x1019dba0u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019dc4cu + (uint32_t)(int16_t)arg2 - 1u)); goto L_1019dba0;
+    case 0x1019dbc6u: goto L_1019dbc6;
+    case 0x1019dbd2u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019dc4cu + (uint32_t)(int16_t)arg2 - 1u)); goto L_1019dbd2;
+    case 0x1019dbe5u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019dc4cu + (uint32_t)(int16_t)arg2 - 1u)); goto L_1019dbe5;
+    case 0x1019dbf8u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019dc4cu + (uint32_t)(int16_t)arg2 - 1u)); goto L_1019dbf8;
+    case 0x1019dc13u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019dc4cu + (uint32_t)(int16_t)arg2 - 1u)); goto L_1019dc13;
+    default: XI_TRAP(0x1019db99u, "switch");
+    }
+    return;
+L_1019dba0: ;
+    t7 = xi_ld32(self + (40));
+    xi_st8(self + (36), (uint8_t)(1u));
+    xi_st32(self + (64), (uint32_t)(t7));
+L_1019dbaa: ;
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(0u));
+    t8 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76));
+    t9 = xi_ld32(self + (8));
+    xi_st32(self + (68), (uint32_t)(t8));
+    xi_st8(XI_PTR(unsigned char *, t9) + (133), (uint8_t)(0u));
+    return;
+L_1019dbc6: ;
+    t6 = xi_ld32(self + (48));
+    xi_st8(self + (44), (uint8_t)(1u));
+    xi_st32(self + (64), (uint32_t)(t6));
+    edx = t6;
+    goto L_1019dbaa;
+L_1019dbd2: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    (FsConfig_setConfigValue(0xacu, 0u, (uint32_t)(int16_t)arg2, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    return;
+L_1019dbe5: ;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    (FsConfig_setConfigValue(0xacu, 1u, (uint32_t)(int16_t)arg2, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    return;
+L_1019dbf8: ;
+    t2 = (uint32_t)(int16_t)arg2 - 5u;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t3 = (FsConfig_setConfigValue(0xafu, t2, (uint32_t)(int16_t)arg2, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    t4 = in_ecx;
+    t5 = in_edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10245570u)(t2);
+    return;
+L_1019dc13: ;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(void))(uintptr_t)0x101bcb60u)();
+    return;
+L_1019dc1c: ;
+    if ((uint16_t)arg1 == 6u)
+    {
+        xi_st32(self + (32), (uint32_t)(1u));
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        (SetMusicTrackVolume_B((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    }
+L_1019dc2e: ;
+    return;
+}

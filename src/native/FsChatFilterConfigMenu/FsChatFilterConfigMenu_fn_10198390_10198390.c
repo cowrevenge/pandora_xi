@@ -1,0 +1,16 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10198390.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsChatFilterConfigMenu_fn_10198390_10198390.h"
+#include "FsConfig_setConfigValue_10193830.h"
+
+void FsChatFilterConfigMenu_fn_10198390(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (FsConfig_setConfigValue(146u, in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      return;
+/* COW_LIFTED END */
+}

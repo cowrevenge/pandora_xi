@@ -1,0 +1,65 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015c860.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkItemData_do_do_GetEntryPtr_a_e_1015c860.h"
+
+void CTkItemData_do_do_GetEntryPtr_a_e(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t2;
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5304), (uint32_t)(arg1 + 0xb0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5308), (uint32_t)(arg1 + 0xb4u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5312), (uint32_t)(arg1 + 0xb8u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5300), (uint32_t)(arg1 + 0xbau));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5364), (uint32_t)(arg1 + 0xbcu));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5316), (uint32_t)(arg1 + 0xbeu));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5384), (uint32_t)(arg1 + 0xc0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5328), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5332), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5336), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5340), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5344), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5348), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5504), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5432), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5436), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5440), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5444), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5448), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5420), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5452), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5508), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5456), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5460), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5464), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5468), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5472), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5476), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5480), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5484), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5488), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5492), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5496), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5500), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5512), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5516), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5520), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5524), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5528), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5532), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5536), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5540), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5428), (uint32_t)(arg1 + 0xc2u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5356), (uint32_t)(arg1 + 0x330u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5352), (uint32_t)(arg1 + 0x334u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5424), (uint32_t)(arg1 + 0xc4u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (5360), (uint32_t)(arg1 + 0x14afu));
+    *out_eax = arg1;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015be00u)(arg1, arg1 + 0x104u, 1u);
+    t2 = in_edx;
+    *out_edx = t2;
+    return;
+}

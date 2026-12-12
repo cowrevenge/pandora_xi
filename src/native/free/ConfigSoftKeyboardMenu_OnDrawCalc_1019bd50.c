@@ -1,0 +1,66 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019bd50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ConfigSoftKeyboardMenu_OnDrawCalc_1019bd50.h"
+#include "ConfigSoftKeyboardMenu_do_GetButtonStatus_1019bf40.h"
+
+void ConfigSoftKeyboardMenu_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x1019bfb0u)();
+    t2 = machine_edx;
+    if ((uint8_t)t1 == 0u)
+    {
+        eax = t1;
+        edx = t2;
+        goto L_1019bd7b;
+    }
+    eax = t1;
+    edx = t2;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019bf70u)(4u);
+    t4 = machine_edx;
+    *out_edx = t4;
+    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019bf70u)(5u);
+    t6 = machine_edx;
+    *out_edx = t6;
+    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019bf70u)(6u);
+    t8 = machine_edx;
+    *out_edx = t8;
+    return;
+L_1019bd7b: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t9 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_do_GetButtonStatus((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 4u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
+    t10 = machine_edx;
+    *out_edx = t10;
+    t11 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_do_GetButtonStatus((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 5u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
+    t12 = machine_edx;
+    *out_edx = t12;
+    t13 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_do_GetButtonStatus((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 6u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
+    t14 = machine_edx;
+    *out_edx = t14;
+    return;
+}

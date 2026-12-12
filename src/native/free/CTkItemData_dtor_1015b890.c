@@ -1,0 +1,26 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015b890.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkItemData_dtor_1015b890.h"
+#include "CTkObList_dtor_10126370.h"
+
+void CTkItemData_dtor(unsigned char *self, uint32_t sp0, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t *out_ecx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* 1015b891: mov esi, ecx */
+    *out_esi = (uint32_t)(uintptr_t)(self);
+
+    /* 1015b893: call 0x1015b8a0 */
+    ((uint32_t (*)(void))(uintptr_t)0x1015b8a0u)();
+
+    /* 1015b898: mov ecx, esi */
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+
+    /* 1015b89a: pop esi */
+    *out_esi = saved_esi;
+
+    /* 1015b89b: jmp 0x10126370 */
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    (CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u), 0u);
+}

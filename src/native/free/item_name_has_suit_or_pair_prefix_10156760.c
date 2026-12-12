@@ -1,0 +1,53 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10156760.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "item_name_has_suit_or_pair_prefix_10156760.h"
+#include "TextInputFiles_Append_1018d440.h"
+#include "XiString_Assign_cstr_1018d430.h"
+
+void item_name_has_suit_or_pair_prefix(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t loc_c;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(void))(uintptr_t)0x1018d3d0u)();
+    t1 = machine_edx;
+    if (xi_ld32(self + (4)) == 2u)
+    {
+        eax = xi_ld32(self + (4)) - 2u;
+        edx = t1;
+        goto L_10156781;
+    }
+    eax = xi_ld32(self + (4)) - 2u;
+    edx = t1;
+    if (eax != 1u) goto L_1015678d;
+    eax = eax - 1u;
+    loc_c = 0x10371eb0u;
+L_10156786: ;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    (XiString_Assign_cstr(loc_c, arg1, edx), 0u);
+    t2 = machine_edx;
+    edx = t2;
+L_1015678d: ;
+    t3 = xi_ld32(self + (8));
+    *out_eax = t3;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = (TextInputFiles_Append(t3, arg1, edx), 0u);
+    t5 = machine_edx;
+    *out_edx = t5;
+    return;
+L_10156781: ;
+    loc_c = 0x10371ea4u;
+    goto L_10156786;
+}
