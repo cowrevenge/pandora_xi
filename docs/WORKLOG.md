@@ -2327,3 +2327,61 @@ the pointer-width family as -Werror (1,268 + 353 units, 0 failures, 0 unmeasured
 classify_34.py, tells_34.py, sp0_census_34.py, sp0_odd_35.py, patch_sp0_alias_35.py, control_sp0_alias_35.py,
 regrow_35.py, compile_gate_35.py, withdraw_35.py, valid_gold_35.py, rejudge_35.py, record_pass_35.py.
 <!-- PASS-35:END -->
+
+<!-- PASS-36:BEGIN -->
+## Pass 36 - the callees that already ship, and the pointer-valued return
+**The class:** `callee 0xX not native yet`. It is one class with 5,189 instances, and the cheap half of it is
+targets the generator can ALREADY transpile clean - nobody had ever asked, so the callee was never installed and
+every caller above it stayed refused. build/price_targets_36.py priced it by target: 22 targets gate 20+ rows
+apiece and ship today, led by 0x1015e910 (205 rows, 54 of them waiting ONLY on it), 0x10312031 (181/49),
+0x1015e790 (147/45) and 0x10316337 (114 rows, ALL 114 of them waiting only on it).
+
+**Choice and why (vendor read only, numbers honest):** install them, then cascade the rows that were waiting -
+waves repeat until nothing new ships, because installing a callee releases its callers, whose headers release
+their callers. The two cycle nodes (0x10312eed and 0x1031d016, which wait only on each other since pass 33) went
+into the SAME run on purpose: pass 30 proved that releasing a cycle as a group buys nothing when a member waits
+outside it, and pass 34 re-asked and found this pair has no outside wait any more. One run gives each a header
+before the other needs it.
+
+No rule change was needed to install, so there was nothing new to control here - the gates that matter are that
+nothing already judged moves, that every new unit compiles at both widths, and that the judge decides what it
+decides. It did not decide kindly: of the first 100 rows judged, 98 are `fail` and 2 `error`, dominated by
+`fault` at blocks=0/N clean=0 (173 of them) - the unit calls a guest address that is not mapped in the 64-bit
+harness and faults on the first state. That is the price the pass-34 hazard named in advance, and it is why the
+x86 harness (where a game address IS a real pointer) is the next class, not a reason to hold the install back.
+
+**x64 errors from this class, fixed before the next pass (the goal asks for this explicitly).** The gate found 7,
+two causes, each fixed with its own evidence:
+
+1. **six units** failed `incompatible pointer to integer conversion returning 'struct YmScheduler *'` because the
+   lift ends `return self;` in a unit whose contract returns `uint32_t` - the guest left a pointer in the return
+   register. The file already crosses every OTHER pointer-to-int through `uintptr_t`; the return was the same
+   hazard left unhandled. The decision lives in a module-level `_ret_crosses` so the control asks the SAME
+   function instead of re-implementing it (the pass-31 lesson), and it is deliberately NARROW and asymmetric: a
+   missed wrap is a compile error the gate sees, an over-wrap silently rewrites bytes the judge already proved.
+   The no-drift arm caught that first draft in the act - it was wrapping
+   `return (p & 0xFFFFFF00u) | (uint32_t)xi_ld8(...)` on a GOLD unit, an integer expression that merely mentions
+   `XI_PTR`, which is value-identical but moves proven gold for nothing. So an expression with a top-level
+   operator is no longer wrapped. 7/7 attributable at the compiler, 5/5 predicate shapes, 40 gold units
+   byte-identical.
+2. **one unit** failed `conflicting types for 'fprintf'` (xi_native.h includes <stdio.h>). build/crt_evidence_36.py
+   compiled every candidate name and only `fprintf` was rejected by the compiler - `time`, `rand`, `clock` and
+   `memmove` compile clean, because my stem-splitter had read `compass_set_time` as `time`. Only the names the
+   COMPILER confirms join CRT_NAMES, and the one it renames is not gold. Then pass 33s other lesson applied: a
+   rename without a delete leaves two files for one entry, so build/prune_stems_33.py removed the stale
+   `fprintf_10314d95.c/.h`.
+
+**Two instruments corrected on the way** (both were lying in the quiet direction): build/compile_gate_35.py
+hardcoded its own record and progress filenames, so pass 36 inherited pass 35s 1,708 recorded passes and "skipped"
+every unit it had never gated - a missing measurement read as a pass - and the control then reported "gate
+recorded only 0 failing units". Both names now derive from the list being gated, and build/recover_gate_36.py
+rebuilds a lost record from the gate log by parsing it rather than retyping it.
+
+**Numbers (measured, not typed).** native 8,795 -> 9,238 (+443 units installed: 22 callees +
+5 cascade waves); judged gold on the boards definition 4,734 -> 4,742. x64: 0 errors, 0 pointer-width,
+DLL linked. This class is the one the 64-bit harness cannot pass (see the x86 item), which is why the gold line
+barely moves while the native line jumps.
+
+**Tools added:** build/price_targets_36.py, install_targets_36.py, regrow_36.py, patch_ptr_return_36.py,
+control_ptr_return_36.py, crt_collide_36.py, crt_evidence_36.py, recover_gate_36.py, record_pass_36.py.
+<!-- PASS-36:END -->
