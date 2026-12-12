@@ -1,0 +1,19 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011e2d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_shape_sheet_create_step_ClearWords_1011e2d0.h"
+#include "CTkObList_RemoveAll_101265d0.h"
+#include "CTkObList_ctor_10126350.h"
+#include "NetCellFont_ClearWords_10126320.h"
+
+void menu_shape_sheet_create_step_ClearWords(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (NetCellFont_ClearWords(XI_CAST(uint32_t *, param_1)), 0u);
+      (CTkObList_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 4))), 0u);
+      (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 4)), 0u, 0u, 0u), 0u);
+      *out_eax = (uint32_t)(param_1); return;
+/* COW_LIFTED END */
+}

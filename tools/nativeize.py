@@ -541,6 +541,51 @@ def header_arity_fix(helper, ent, supplied, declared, tgt=None):
     return declared, None, False, False
 
 
+def _strip_c_and_strings(text):
+    """The body with comments and string/char literals blanked, for balance checks only.
+
+    A vendor lift is covered in comments that quote the guest disassembly, and this generator writes more of
+    its own. Those may contain any parenthesis at all, so a balance test that counts them refuses good units
+    for reasons that are not defects. The scanner tracks the string/comment state, so a `/*` inside a string
+    literal and a quote inside a comment both stay inside the region that owns them. If the scanner itself is
+    wrong it can only refuse too much, and every refusal names the unit, so an over-eager guard is visible
+    rather than silent.
+    """
+    out = []
+    i = 0
+    n = len(text)
+    while i < n:
+        c = text[i]
+        nxt = text[i + 1] if i + 1 < n else ''
+        if c == '/' and nxt == '*':
+            j = text.find('*/', i + 2)
+            j = n if j < 0 else j + 2
+            out.append(' ' * (j - i))
+            i = j
+        elif c == '/' and nxt == '/':
+            j = text.find('\n', i)
+            j = n if j < 0 else j
+            out.append(' ' * (j - i))
+            i = j
+        elif c == '"' or c == "'":
+            q = c
+            j = i + 1
+            while j < n:
+                if text[j] == '\\':
+                    j += 2
+                    continue
+                if text[j] == q:
+                    j += 1
+                    break
+                j += 1
+            out.append(' ' * (j - i))
+            i = j
+        else:
+            out.append(c)
+            i += 1
+    return ''.join(out)
+
+
 def callee_param_types(header_name, fname):
     """The declared parameter types of a generated unit, from the header we wrote for it.
 
@@ -4080,6 +4125,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             'comment) */\n')
         hazards_frame.append('closed %d unterminated vendor block comment(s) left by a rewrite'
                              % _unbal)
+    _code = _strip_c_and_strings(native_body)
+    if _code.count('(') != _code.count(')'):
+        problems.append('parentheses do not balance after the rewrite (open %d, close %d) - a call rewrite '
+                        'consumed the wrong span, so the unit is refused rather than shipped as an x64 '
+                        'error; the vendor lift stays as the reference'
+                        % (_code.count('('), _code.count(')')))
+        return None, None, None, problems[-1]
+    if _code.count('{') != _code.count('}'):
+        problems.append('braces do not balance after the rewrite (open %d, close %d) - same reason, same '
+                        'refusal' % (_code.count('{'), _code.count('}')))
+        return None, None, None, problems[-1]
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
               '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'

@@ -1,0 +1,35 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028a80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmMcb_YmMcb_forward_to_YmMcb_call_helper_10028a80.h"
+
+uint32_t YmMcb_YmMcb_forward_to_YmMcb_call_helper(uint32_t param_1, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+
+    /* 10028a80: mov eax, dword ptr [esp + 4] */
+    eax = param_1;
+
+    /* 10028a84: push eax
+       10028a85: call 0x10028730
+       10028a8a: add esp, 4
+       The callee is cdecl with a bare ret, so the caller pops the 4-byte argument. */
+    eax = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028730u)(eax);
+
+    /* After the call and add esp, 4, esp is back at the original (uint32_t)(uintptr_t)(pnx_sp0 + (0)).
+       10028a8d: mov dword ptr [esp + 4], eax */
+    arg_0x4 = (uint32_t)(eax);
+
+    /* 10028a91: jmp 0x10028a50
+       Tail call: FUN_10028a50 is entered with esp pointing at the original return address,
+       and its sole stack argument is the value just stored at [esp + 4]. */
+    eax = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028a50u)(eax);
+
+    /* Preserve the final edx left by the tail-called function. */
+    *out_edx = in_edx;
+
+    return eax;
+    return eax;
+}
