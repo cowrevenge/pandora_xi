@@ -445,6 +445,38 @@ def _sourced_from_stack(rhs):
     return bool(re.search(r'\bsp0\b|\b(esp|ss)\b', rhs or '')) and 'ecx' not in (rhs or '')
 
 
+_ECX_SEEN = {}
+
+
+def callee_reads_ecx(entry_key):
+    """Does the callee touch the ecx register anywhere in its OWN unit?
+
+    The drop branch asks this before it removes the value the thiscall helper put in ecx. A callee that names
+    g->ecx at all needs that register, and if its generated header has no slot for it (no in_ecx / machine_ecx
+    and no positional parameter sourced from ecx) then dropping the object is not a marshalling detail, it is
+    taking the object away from the callee. A unit that cannot be read returns True, because the safe answer to
+    a callee nobody could ask is 'it might want the object'.
+    """
+    if entry_key in _ECX_SEEN:
+        return _ECX_SEEN[entry_key]
+    txt = ''
+    for _k in (entry_key, entry_key.lstrip('0') or '0'):
+        try:
+            with open(os.path.join(LIFTED, 'cow_%s.c' % _k), encoding='utf-8',
+                      errors='replace') as _fh:
+                txt = _fh.read()
+            if txt:
+                break
+        except OSError:
+            continue
+    if not txt:
+        _ECX_SEEN[entry_key] = True
+        return True
+    hit = bool(re.search(r'g\s*->\s*ecx', txt))
+    _ECX_SEEN[entry_key] = hit
+    return hit
+
+
 def header_arity_fix(helper, ent, supplied, declared, tgt=None):
     """Reconcile the registry count, the callees header, and what the call site writes.
 
@@ -462,10 +494,16 @@ def header_arity_fix(helper, ent, supplied, declared, tgt=None):
                   and not p.startswith('machine_')]
     if helper.startswith('cow_thiscall') and not ent.get('self') and len(supplied) == declared + 1:
         src = callee_param_sources('%08x' % tgt)
+        # The DROP is allowed only if the callee cannot miss the register: build/ecx_audit_32.py found four
+        # callees that read g->ecx with no parameter able to carry it, so an unmet ecx want declines the drop.
+        # It does NOT decline the COUNT branch below - there the object has a declared home (the parameter is
+        # assigned from ecx), which is exactly the case the audit found clean.
+        _ecx_slot = any(p in ('in_ecx', 'machine_ecx') for p in prm)
+        _wants_ecx = callee_reads_ecx('%08x' % tgt) and not _ecx_slot
         if src:
             from_ecx = [p for p in positional if re.search(r'\becx\b', src.get(p) or '')]
             unknown = [p for p in positional if p not in src]
-            if (not from_ecx and not unknown
+            if (not from_ecx and not unknown and not _wants_ecx
                     and len(supplied) - 1 == len(positional)
                     and all(_sourced_from_stack(src.get(p)) for p in positional)):
                 # Every parameter this callee declares is a word the caller PUSHED, and none of them is the
@@ -3974,6 +4012,62 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         new, n = pat.subn(sub, body)
         return new, n
 
+    def _cross_raw_addr_args(body, decl=''):
+        """Cross pointer-typed arguments of the raw-address calls THIS generator wrote.
+
+        Those calls carry a prototype of all-uint32_t because nothing declares the target (it is original
+        code at a constant address), so every argument must be an integer. An argument that is a pointer -
+        or arithmetic on one - has to cross. This runs late on purpose: the pointer type is only in the text
+        after the typing passes, and asking the earlier rules to see a type that does not exist yet is what
+        made the first two attempts change nothing.
+        """
+        ptr_names = set()
+        for m in re.finditer(r'\bstruct\s+\w+\s*\*\s*([A-Za-z_]\w*)', body):
+            ptr_names.add(m.group(1))
+        for m in re.finditer(r'\*\s*([A-Za-z_]\w*)\s*(?:=|,|\)|;|\[)', body):
+            ptr_names.add(m.group(1))
+        # the pointer TYPES usually live in the SIGNATURE, which is assembled after this point
+        # (`void f(struct XiAtelBuff *self, uint32_t arg1, uint32_t *out_eax)`), so the caller hands
+        # the declared parameter list in as `decl` and it is scanned together with the body.
+        for m in re.finditer(r'\bstruct\s+\w+\s*\*\s*([A-Za-z_]\w*)', decl or ''):
+            ptr_names.add(m.group(1))
+        for m in re.finditer(r'\*\s*([A-Za-z_]\w*)\s*(?:=|,|\)|;|\[)', decl or ''):
+            ptr_names.add(m.group(1))
+        ptr_names.discard('sp0')
+        if not ptr_names:
+            return body, 0
+        count = [0]
+
+        def _fix(m):
+            proto, addr, argtxt = m.group(1), m.group(2), m.group(3)
+            if not re.fullmatch(r'\s*uint32_t(?:\s*,\s*uint32_t)*\s*', proto or ''):
+                return m.group(0)            # someone else decided this prototype; it is not ours to fix
+            args = [a.strip() for a in split_args(argtxt)]
+            out = []
+            changed = False
+            for a in args:
+                one = re.match(r'^([A-Za-z_]\w*)$', a) \
+                    or re.match(r'^([A-Za-z_]\w*)\s*(?:\+|-)\s*(?:0x[0-9a-fA-F]+|\d+)[uU]?$', a)
+                if one and one.group(1) in ptr_names and '(uintptr_t)' not in a:
+                    out.append('(uint32_t)(uintptr_t)(%s)' % a)
+                    changed = True
+                    count[0] += 1
+                else:
+                    out.append(a)
+            if not changed:
+                return m.group(0)
+            return '((uint32_t (*)(%s))(uintptr_t)%s)(%s);' % (proto, addr, ', '.join(out))
+
+        new = re.sub(r'\(\(uint32_t \(\*\)\(([^)]*)\)\)\(uintptr_t\)(0x[0-9a-fA-F]+u)\)'
+                     r'\(([^;]*)\);', _fix, body)
+        return new, count[0]
+
+    native_body, _n_cross = _cross_raw_addr_args(native_body, ', '.join(args))
+    if _n_cross:
+        hazards_frame.append('crosses %d argument(s) of a raw-address call to an integer (the callee is '
+                             'original code and the prototype this generator wrote for it is all-uint32_t, '
+                             'but the value is arithmetic on a pointer in our own typed C - the guest '
+                             'computed the same byte address)' % _n_cross)
     native_body, _n_castbase = _repair_cast_base(native_body)
     if _n_castbase:
         hazards_frame.append('moves %d cast(s) from the base of a member access onto its value '

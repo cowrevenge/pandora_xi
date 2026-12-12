@@ -45,6 +45,7 @@ sys.path.insert(0, os.path.join(ROOT, 'build'))
 import nativeize as NZ                                          # noqa: E402
 import build as BD                                              # noqa: E402
 import patch_arity_header_32 as PF                              # noqa: E402
+import patch_arity_ecx_32 as PE                                   # noqa: E402
 
 CTRL_SECONDS = 480
 LIFTED = os.path.join(NZ.VENDOR, 'src', 'lifted')
@@ -70,18 +71,23 @@ def sabotaged():
     others (the pass-31 free-class rule, the block-entry rule) would leave the module incoherent and would
     attribute their effect to this one."""
     src = open(os.path.join(ROOT, 'tools', 'nativeize.py'), encoding='utf-8').read()
+    # the pass landed as two patch scripts; a negative arm has to remove BOTH or it is measuring a rule
+    # with its safety guard still on. The ecx hunks sit INSIDE the text the first script inserted, so they go
+    # first - reversing the outer hunk first would leave the inner one unfindable and the module incoherent.
+    hunks = list(PE.HUNKS) + list(PF.HUNKS)
     removed = 0
-    for before, after, _n in PF.HUNKS:
+    for before, after, _n in hunks:
         if after in src:
             src = src.replace(after, before)
             removed += 1
-    if removed != len(PF.HUNKS):
+    if removed != len(hunks):
         print('   sabotaged() could only reverse %d of %d hunks - the negatives would be meaningless'
-              % (removed, len(PF.HUNKS)))
+              % (removed, len(hunks)))
         return None
-    if 'header_arity_fix(helper' in src or 'selector_present=_selector_present' in src:
-        print('   the rule is still present after reversal')
-        return None
+    for gone in ('header_arity_fix(helper', 'selector_present=_selector_present', 'callee_reads_ecx('):
+        if gone in src:
+            print('   the rule is still present after reversal (%s)' % gone)
+            return None
     ns = {'__name__': 'nativeize_no_arityheader', '__file__': os.path.join(ROOT, 'tools', 'nativeize.py')}
     try:
         exec(compile(src, 'nativeize.py(sabotaged)', 'exec'), ns)
@@ -362,50 +368,59 @@ def main():
     # evidence; every other line of the decision is the shipped one.
     real_params = NZ.callee_params
     real_src = NZ.callee_param_sources
+    real_ecx = NZ.callee_reads_ecx
     cases = [
-        # (helper, ent, supplied, declared, header params, adapter sources, want_delta, want_selector,
-        #  want_drop, label)
+        # (helper, ent, supplied, declared, header params, adapter sources, ecx?, want_delta,
+        #  want_selector, want_drop, label)
         ('cow_thiscall', {'self': False}, ['obj', 'a'], 1, ['param1', 'param2'],
-         {'param1': 'rd32(sp0 + 4u)', 'param2': 'rd8(sp0 + 8u)'}, 0, False, False,
+         {'param1': 'rd32(sp0 + 4u)', 'param2': 'rd8(sp0 + 8u)'}, False, 0, False, False,
          'two stack parameters and the object: supplied-1 does not match, so nothing is assumed'),
         ('cow_thiscall', {'self': False}, ['obj', 'a'], 1, ['param_1'],
-         {'param_1': 'rd32((uint32_t)(sp0 + 4u + 0x0u))'}, 0, False, True,
+         {'param_1': 'rd32((uint32_t)(sp0 + 4u + 0x0u))'}, False, 0, False, True,
          'the callee reads its only parameter from the callers stack: the object is not its argument'),
+        ('cow_thiscall', {'self': False}, ['obj', 'a'], 1, ['param_1'],
+         {'param_1': 'rd32((uint32_t)(sp0 + 4u + 0x0u))'}, True, 0, False, False,
+         'the same callee BUT it reads g->ecx with no slot: the guard declines the drop'),
+        ('cow_thiscall', {'self': False}, ['obj', 'a'], 1, ['param_1', 'in_ecx'],
+         {'param_1': 'rd32(sp0 + 4u)'}, True, 0, False, True,
+         'it reads g->ecx but declares in_ecx, so the object still has a home and the drop stands'),
         ('cow_thiscall', {'self': False}, ['obj', 'a'], 1, ['param_1', 'in_eax', 'in_ecx', 'out_eax'],
-         {'param_1': 'rd32(sp0 + 4u)'}, 0, False, True,
+         {'param_1': 'rd32(sp0 + 4u)'}, False, 0, False, True,
          'a stack parameter plus a fillable register tail: still drop the object'),
         ('cow_thiscall', {'self': False}, ['obj'], 0, ['param_1'],
-         {'param_1': 'g->ecx'}, 1, False, False,
+         {'param_1': 'g->ecx'}, False, 1, False, False,
          'the callee takes its first parameter from ecx: that value IS the object, count it'),
         ('cow_thiscall', {'self': False}, ['obj'], 0, ['in_eax', 'out_eax'],
-         {'in_eax': 'g->eax'}, 0, False, True,
+         {'in_eax': 'g->eax'}, False, 0, False, True,
          'no positional parameter at all: the object is not an argument, drop it'),
         ('cow_thiscall', {'self': True}, ['obj', 'a'], 2, ['param_1', 'param_2'],
-         {'param_1': 'rd32(sp0 + 4u)', 'param_2': 'rd32(sp0 + 8u)'}, 0, False, False,
+         {'param_1': 'rd32(sp0 + 4u)', 'param_2': 'rd32(sp0 + 8u)'}, False, 0, False, False,
          'a method already counted its object'),
         ('cow_cdecl', {'block_entries': True}, ['sel', 'a'], 1, ['pnx_entry', 'arg1'],
-         {'arg1': 'rd32(sp0 + 4u)'}, 1, True, False,
+         {'arg1': 'rd32(sp0 + 4u)'}, False, 1, True, False,
          'the site named the selector: count it and do not prepend'),
         ('cow_cdecl', {'block_entries': True}, ['a'], 1, ['pnx_entry', 'arg1'],
-         {'arg1': 'rd32(sp0 + 4u)'}, 0, False, False,
+         {'arg1': 'rd32(sp0 + 4u)'}, False, 0, False, False,
          'the site omitted it: leave today alone (prepend 0u)'),
         ('cow_cdecl', {'block_entries': False}, ['a'], 1, ['arg1'], {'arg1': 'rd32(sp0 + 4u)'},
-         0, False, False, 'nothing to reconcile'),
-        ('cow_thiscall', {'self': False}, ['obj'], 0, [], {}, 0, False, False,
+         False, 0, False, False, 'nothing to reconcile'),
+        ('cow_thiscall', {'self': False}, ['obj'], 0, [], {}, False, 0, False, False,
          'no header: no evidence, no adjustment'),
         ('cow_thiscall', {'self': False}, ['obj', 'a'], 1, ['param_1'],
-         {}, 0, False, False,
+         {}, False, 0, False, False,
          'header but no adapter: the callee cannot be asked, so nothing is dropped'),
     ]
     bad_pred = []
-    for (helper, ent, supplied, declared, prm, srcs, dd, sel, drop, label) in cases:
+    for (helper, ent, supplied, declared, prm, srcs, ecx, dd, sel, drop, label) in cases:
         NZ.callee_params = lambda _h, _f, _p=prm: list(_p)
         NZ.callee_param_sources = lambda _k, _s=srcs: dict(_s)
+        NZ.callee_reads_ecx = lambda _k, _e=ecx: bool(_e)
         try:
             got_d, _haz, got_s, got_drop = NZ.header_arity_fix(helper, ent, supplied, declared, 0x1000)
         finally:
             NZ.callee_params = real_params
             NZ.callee_param_sources = real_src
+            NZ.callee_reads_ecx = real_ecx
         if got_d != declared + dd or bool(got_s) != sel or bool(got_drop) != drop:
             bad_pred.append('%s (got +%d sel=%s drop=%s, wanted +%d/%s/%s)'
                             % (label, got_d - declared, got_s, got_drop, dd, sel, drop))
