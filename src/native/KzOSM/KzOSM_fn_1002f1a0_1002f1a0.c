@@ -1,0 +1,23 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002f1a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KzOSM_fn_1002f1a0_1002f1a0.h"
+
+uint32_t KzOSM_fn_1002f1a0(uint32_t *out_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+    if ((XI_GLOBAL(uint32_t, 0x1045b6a0u)) == 0u) goto L_1002f1bd;
+    ecx = (XI_GLOBAL(uint32_t, 0x1045b6a0u));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
+    *out_eax = t1;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (304))))(ecx, t1, ecx);
+    return t2;
+L_1002f1bd: ;
+    return 0u;
+    return 0u;
+}

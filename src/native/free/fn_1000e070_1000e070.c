@@ -1,0 +1,42 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000e070.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "fn_1000e070_1000e070.h"
+
+uint32_t fn_1000e070(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u) goto L_1000e096;
+    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0)));
+    eax = arg1;
+    edx = in_edx;
+    esi = (XI_GLOBAL(uint32_t, 0x10329370u));
+L_1000e089: ;
+    if ((uint8_t)ecx == (uint8_t)arg2) goto L_1000e098;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(esi))(ecx, eax);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if (xi_ld8(XI_PTR(unsigned char *, t1) + (0)) != 0u)
+    {
+        eax = t1;
+        ecx = (t2 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, t1) + (0));
+        edx = t3;
+        goto L_1000e089;
+    }
+L_1000e096: ;
+    eax = 0u;
+L_1000e098: ;
+    return eax;
+    return eax;
+}

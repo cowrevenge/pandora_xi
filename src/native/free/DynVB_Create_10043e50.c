@@ -1,0 +1,82 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043e50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "DynVB_Create_10043e50.h"
+#include "VBPool_FindMatch_1006b1d0.h"
+
+void DynVB_Create(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t loc_8;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
+    ((uint32_t (*)(void))(uintptr_t)0x10043f00u)();
+    t1 = in_ecx;
+    t2 = machine_edx;
+    xi_st8(self + (68), (uint8_t)(1u));
+    ecx = t1;
+    edx = t2;
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
+    loc_8 = 0u;
+L_10043e75: ;
+    xi_st32(XI_PTR(unsigned char *, ebx) + (4), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, ebx) + (20), (uint32_t)(arg2));
+    xi_st32(XI_PTR(unsigned char *, ebx) + (24), (uint32_t)(arg1));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006a560u)(arg2);
+    t4 = machine_edx;
+    xi_st32(XI_PTR(unsigned char *, ebx) + (28), (uint32_t)(t3));
+    *out_ebx = ebx;
+    *out_esi = arg1;
+    *out_edx = t4;
+    t5 = (VBPool_FindMatch((XI_GLOBAL(uint32_t, 0x1047bff8u)), XI_CAST(uint32_t *, ebx), &pnx_callee_eax), 0u);
+    t6 = machine_edx;
+    if (t5 == 0u)
+    {
+        t7 = xi_ld32(XI_PTR(unsigned char *, ebx) + (28)) * arg1;
+        t8 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
+        *out_edx = t7;
+        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0))) + (92))))(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0)), t8, t7, 0x208u, arg2, 0u, ebx);
+        t9 = machine_edx;
+        edx = t9;
+    }
+    else
+    {
+        eax = t5;
+        edx = t6;
+        esi = eax;
+        edi = ebx;
+        ecx = 8u;
+        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    }
+    if ((int32_t)(loc_8 + 1u) < (int8_t)xi_ld8(self + (68)))
+    {
+        ecx = (uint32_t)(int8_t)xi_ld8(self + (68));
+        ebx = ebx + 0x20u;
+        loc_8 = loc_8 + 1u;
+        goto L_10043e75;
+    }
+    eax = loc_8 + 1u;
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    return;
+}
