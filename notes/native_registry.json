@@ -241623,6 +241623,23 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1025d230": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "inner_object_forward_release_1025d230.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "inner_object_forward_release",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1025d240": {
   "arg_types": [
    "unsigned char *",
@@ -241834,6 +241851,38 @@
   "n_stack": 0,
   "name": "font_cache_global_destroy",
   "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025db10": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "font_cache_setup_render_states_1025db10.h",
+  "n_in": 10,
+  "n_outs": 6,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "font_cache_setup_render_states",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -243123,6 +243172,23 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1025f920": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CBasePin_QueryInternalConnections_1025f920.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBasePin_QueryInternalConnections",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1025f930": {
   "arg_types": [
    "uint32_t",
@@ -243140,6 +243206,40 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "CBaseInputPin_QueryInterface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025f950": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CBaseInputPin_AddRef_1025f950.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBaseInputPin_AddRef",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025f970": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CRendererInputPin_dtor_1025f970.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CRendererInputPin_dtor",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -243248,6 +243348,57 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1025fc70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CRendererInputPin_inner_query_interface_1025fc70.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CRendererInputPin_inner_query_interface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025fcb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CRendererInputPin_inner_add_ref_1025fcb0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CRendererInputPin_inner_add_ref",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1025fcc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CRendererInputPin_inner_release_1025fcc0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CRendererInputPin_inner_release",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1025fcd0": {
   "arg_types": [
    "uint32_t",
@@ -243272,6 +243423,57 @@
   "n_stack": 1,
   "name": "CRendererInputPin_QueryId",
   "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1025fd10": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CRendererInputPin_CheckMediaType_1025fd10.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CRendererInputPin_CheckMediaType",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1025fd20": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CRendererInputPin_Active_1025fd20.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CRendererInputPin_Active",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1025fd30": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CRendererInputPin_Inactive_1025fd30.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CRendererInputPin_Inactive",
+  "ret": "void",
   "self": true,
   "typed_class": false,
   "untyped_self": true
@@ -244791,6 +244993,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10261d80": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CEnumPins_AddRef_10261d80.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CEnumPins_AddRef",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10261da0": {
   "arg_types": [
    "unsigned char *",
@@ -244987,6 +245207,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10262120": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CEnumMediaTypes_AddRef_10262120.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CEnumMediaTypes_AddRef",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10262140": {
   "arg_types": [
    "uint32_t",
@@ -245139,6 +245377,40 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10262640": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CBasePin_NonDelegatingAddRef_10262640.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBasePin_NonDelegatingAddRef",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10262660": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CBasePin_NonDelegatingRelease_10262660.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBasePin_NonDelegatingRelease",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10262680": {
   "arg_types": [
@@ -246030,6 +246302,29 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "102633f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CBaseInputPin_NonDelegatingQueryInterface_102633f0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "CBaseInputPin_NonDelegatingQueryInterface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10263440": {
   "arg_types": [
    "uint32_t",
@@ -246889,6 +247184,29 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102642b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CDynamicOutputPin_NonDelegatingQueryInterface_102642b0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "CDynamicOutputPin_NonDelegatingQueryInterface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10264300": {
   "arg_types": [
    "unsigned char *",
@@ -247617,6 +247935,57 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10265390": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CDynamicOutputPin_inner_query_interface_10265390.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CDynamicOutputPin_inner_query_interface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102653a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CDynamicOutputPin_inner_add_ref_102653a0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CDynamicOutputPin_inner_add_ref",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102653b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CDynamicOutputPin_inner_release_102653b0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CDynamicOutputPin_inner_release",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102653c0": {
   "arg_types": [
    "uint32_t",
@@ -247755,6 +248124,63 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10265930": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "CBaseOutputPin_inner_query_interface_10265930.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBaseOutputPin_inner_query_interface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10265940": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "CBaseOutputPin_inner_add_ref_10265940.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBaseOutputPin_inner_add_ref",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10265950": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "CBaseOutputPin_inner_release_10265950.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBaseOutputPin_inner_release",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10265960": {
   "arg_types": [
@@ -248138,6 +248564,26 @@
   "n_stack": 1,
   "name": "CAMThread_CheckRequest",
   "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10265e10": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CAMThread_Reply_10265e10.h",
+  "n_in": 1,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CAMThread_Reply",
+  "ret": "void",
   "self": true,
   "typed_class": false,
   "untyped_self": true
@@ -250147,6 +250593,57 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10268dc0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CDeferredCommand_inner_query_interface_10268dc0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CDeferredCommand_inner_query_interface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10268dd0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CDeferredCommand_inner_add_ref_10268dd0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CDeferredCommand_inner_add_ref",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10268de0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CDeferredCommand_inner_release_10268de0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CDeferredCommand_inner_release",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10268df0": {
   "arg_types": [
    "uint32_t",
@@ -250335,6 +250832,135 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10269a10": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "IMediaSeeking_call_GetCurrentPosition_10269a10.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "IMediaSeeking_call_GetCurrentPosition",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10269a20": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "IMediaSeeking_call_GetStopPosition_10269a20.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "IMediaSeeking_call_GetStopPosition",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10269a30": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "IMediaSeeking_call_GetDuration_10269a30.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "IMediaSeeking_call_GetDuration",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10269a40": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "IMediaSeeking_call_GetPreroll_10269a40.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "IMediaSeeking_call_GetPreroll",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10269a50": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "CRendererPosPassThru_inner_query_interface_10269a50.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CRendererPosPassThru_inner_query_interface",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10269a60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "CBaseList_Next_10269a60.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBaseList_Next",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10269a70": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "CBaseList_Prev_10269a70.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CBaseList_Prev",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10269a80": {
   "arg_types": [
@@ -254504,6 +255130,37 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "StAvatar_DrawScene",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10271820": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "StAvatar_do_SetIdentity_10271820.h",
+  "n_in": 6,
+  "n_outs": 5,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "StAvatar_do_SetIdentity",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -258877,6 +259534,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1027dba0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Chn_ReleaseRefs_1027dba0.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "Chn_ReleaseRefs",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1027dc00": {
   "arg_types": [
    "uint32_t *",
@@ -261208,6 +261884,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10284fb0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqgxVertexShaderRelease_forward_indirect_10284fb0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqgxVertexShaderRelease_forward_indirect",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10284fc0": {
   "arg_types": [
    "uint32_t",
@@ -261312,6 +262006,69 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10285830": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step_10285830.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10285850": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "SqDebug_bit_math_small_10285850.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqDebug_bit_math_small",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10285890": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "SqDebug_logic_small_10285890.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqDebug_logic_small",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "102858b0": {
   "arg_types": [
@@ -262599,6 +263356,61 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1028d910": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "game_in_file_sqmoMixerMotion_b_shared_step_1028d910.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "game_in_file_sqmoMixerMotion_b_shared_step",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1028d990": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqConnector_forward_indirect_1028d990.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqConnector_forward_indirect",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1028d9a0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "chnBlendBuild_forward_helper_1028d9a0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "chnBlendBuild_forward_helper",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1028d9b0": {
   "arg_types": [
    "uint32_t",
@@ -263503,6 +264315,33 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1028ffa0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "SqsnScene_DrawFadeSprite_1028ffa0.h",
+  "n_in": 6,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqsnScene_DrawFadeSprite",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10290010": {
   "arg_types": [
    "uint32_t",
@@ -263719,6 +264558,86 @@
   "n_plain": 0,
   "n_stack": 1,
   "name": "SqBounds_ComputeBounds_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102912b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "SqIOHooks_CallHook2C_102912b0.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqIOHooks_CallHook2C",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102912d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "SqIOHooks_logic_small_102912d0.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqIOHooks_logic_small",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102912f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "SqIOHooks_CallHook3C_102912f0.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqIOHooks_CallHook3C",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10291310": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "SqIOHooks_CallHook40_10291310.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "SqIOHooks_CallHook40",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -264107,6 +265026,23 @@
   "n_plain": 0,
   "n_stack": 2,
   "name": "sqskBone_do_SetIdentity",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10291a40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqskBone_logic_small_10291a40.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "sqskBone_logic_small",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -265281,6 +266217,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10296010": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqmoChannelGetValue_wrapper_10296010.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "sqmoChannelGetValue_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102960b0": {
   "arg_types": [
    "uint32_t",
@@ -266209,6 +267166,30 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10298c70": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Texture_BindFromObject_10298c70.h",
+  "n_in": 4,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "Texture_BindFromObject",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10298dc0": {
   "arg_types": [
    "unsigned char *",
@@ -266475,6 +267456,23 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10299390": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqrdTextureDestroy_wrapper_10299390.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "sqrdTextureDestroy_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102993b0": {
   "arg_types": [
    "uint32_t",
@@ -266604,6 +267602,35 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "sqsdCartoon_in_file_sqsdCartoon",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102997c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "SqsdCartoon_Draw_102997c0.h",
+  "n_in": 6,
+  "n_outs": 5,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "SqsdCartoon_Draw",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -267187,6 +268214,29 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1029b9f0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqgxDlistDraw_1029b9f0.h",
+  "n_in": 3,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "sqgxDlistDraw",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "1029bb70": {
   "arg_types": [],
@@ -269362,6 +270412,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102aa620": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SqshTriStrip_global_state_routine_102aa620.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 4,
+  "name": "SqshTriStrip_global_state_routine",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102ab870": {
   "arg_types": [],
   "block_entries": false,
@@ -270460,6 +271530,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "102b29a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqinIOLoadInfluenceFile_wrapper_102b29a0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "sqinIOLoadInfluenceFile_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102b29c0": {
   "arg_types": [
    "uint32_t",
@@ -270548,6 +271637,43 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102b2b40": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "SqsnScene_DrawPassByKind_step_ApplyLighting_102b2b40.h",
+  "n_in": 11,
+  "n_outs": 7,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "SqsnScene_DrawPassByKind_step_ApplyLighting",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102b2c10": {
   "arg_types": [
@@ -276717,6 +277843,30 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d0da0": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "atrac3_enc_trim_bands_102d0da0.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "atrac3_enc_trim_bands",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d0e50": {
   "arg_types": [
    "uint32_t",
@@ -278578,6 +279728,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d6250": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "D3DXVec2Normalize_102d6250.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "D3DXVec2Normalize",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d6286": {
   "arg_types": [
    "uint32_t",
@@ -278652,6 +279820,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d647e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXVec2TransformCoord_102d647e.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXVec2TransformCoord",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d6491": {
   "arg_types": [
    "uint32_t *",
@@ -278670,6 +279859,27 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102d64a4": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXVec3Normalize_102d64a4.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXVec3Normalize",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102d64f1": {
   "arg_types": [
@@ -278872,6 +280082,69 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d6888": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXVec3Project_102d6888.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXVec3Project",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102d68d3": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXVec3Unproject_102d68d3.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXVec3Unproject",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102d68ea": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXVec4Cross_102d68ea.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXVec4Cross",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d691c": {
   "arg_types": [
    "uint32_t",
@@ -279014,6 +280287,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d6d87": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXVec4Transform_102d6d87.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXVec4Transform",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d6d9a": {
   "arg_types": [
    "uint32_t",
@@ -279039,6 +280333,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d6e39": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXMatrixfDeterminant_102d6e39.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXMatrixfDeterminant",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d6e4c": {
   "arg_types": [
    "uint32_t",
@@ -279057,6 +280372,27 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102d6f16": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXMatrixMultiply_102d6f16.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXMatrixMultiply",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102d6f29": {
   "arg_types": [
@@ -279107,6 +280443,27 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102d71df": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXMatrixMultiplyTranspose_102d71df.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXMatrixMultiplyTranspose",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102d71f2": {
   "arg_types": [
@@ -279297,6 +280654,27 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102d7e72": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXMatrixTransformation_102d7e72.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXMatrixTransformation",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102d82a9": {
   "arg_types": [
@@ -279632,6 +281010,69 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d89a6": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXMatrixShadow_102d89a6.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXMatrixShadow",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102d89b9": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXMatrixReflect_102d89b9.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXMatrixReflect",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102d89cc": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXQuaternionToAxisAngle_102d89cc.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXQuaternionToAxisAngle",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d8c79": {
   "arg_types": [
    "uint32_t",
@@ -279715,6 +281156,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d9261": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXQuaternionSquadSetup_102d9261.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXQuaternionSquadSetup",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102d9338": {
   "arg_types": [
    "uint32_t *",
@@ -279753,6 +281215,27 @@
   "n_stack": 4,
   "name": "init_D3DXPlaneIntersectLine",
   "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102d94a4": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_D3DXPlaneFromPointNormal_102d94a4.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_D3DXPlaneFromPointNormal",
+  "ret": "void",
   "self": true,
   "typed_class": false,
   "untyped_self": true
@@ -280203,6 +281686,44 @@
   "n_stack": 3,
   "name": "D3DXCreateFont",
   "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102daf63": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "D3DXDebugMute_102daf63.h",
+  "n_in": 13,
+  "n_outs": 7,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "D3DXDebugMute",
+  "ret": "void",
   "self": true,
   "typed_class": false,
   "untyped_self": true
@@ -280658,6 +282179,46 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102de2db": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_BoxFilter2D_A8R8G8B8_102de2db.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_BoxFilter2D_A8R8G8B8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102de33f": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "init_BoxFilter2D_X8R8G8B8_102de33f.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "init_BoxFilter2D_X8R8G8B8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102de36e": {
   "arg_types": [
@@ -292256,6 +293817,2439 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1030ff10": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetDirectoryName_1030ff10.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetDirectoryName",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ff1b": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_1fc_1030ff1b.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_1fc",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ff5d": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_294_1030ff5d.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_294",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ff68": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_298_1030ff68.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_298",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ff73": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetFriendInfo_1030ff73.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetFriendInfo",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ff89": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetBlackInfo_1030ff89.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetBlackInfo",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ffb5": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetHandleNameInfo_1030ffb5.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetHandleNameInfo",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ffc0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineSetHandleNameInfo_1030ffc0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineSetHandleNameInfo",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ffcb": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_2bc_1030ffcb.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_2bc",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ffd6": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineLoadCharacterListCheck_1030ffd6.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineLoadCharacterListCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030ffe1": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetCharacterInfo_1030ffe1.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetCharacterInfo",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1030fff7": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineStoreCharacterList_1030fff7.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineStoreCharacterList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310002": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineStoreCharacterListCheck_10310002.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineStoreCharacterListCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031000d": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineStoreHandleNameList_1031000d.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineStoreHandleNameList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310018": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineStoreHandleNameListCheck_10310018.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineStoreHandleNameListCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310023": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineAttachCharacter_10310023.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineAttachCharacter",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031002e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineDetachCharacter_1031002e.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineDetachCharacter",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310039": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineAddBlackList_10310039.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineAddBlackList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031004f": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineAddFriendList_1031004f.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineAddFriendList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310065": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_2f4_10310065.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_2f4",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310070": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetActiveHandleNameNumber_10310070.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetActiveHandleNameNumber",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103100a7": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_30c_103100a7.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_30c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103100b2": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_310_103100b2.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_310",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103100bd": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_314_103100bd.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_314",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103100d3": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineAbortSession_103100d3.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineAbortSession",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031010a": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_330_1031010a.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_330",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310120": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_338_10310120.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_338",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031012b": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetCurrentContentsClass_1031012b.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetCurrentContentsClass",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310136": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineSearchPolId_10310136.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineSearchPolId",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310141": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineSearchPolIdCheck_10310141.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineSearchPolIdCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103101a4": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqGetHostByName_103101a4.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqGetHostByName",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103101af": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqGetHostByNameCheck_103101af.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqGetHostByNameCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031033b": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_408_1031033b.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_408",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310388": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageCreateHeader_10310388.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageCreateHeader",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310393": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageGetBodyInfo_10310393.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageGetBodyInfo",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031039e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageCreateBody_1031039e.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageCreateBody",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103a9": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageSend_103103a9.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageSend",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103b4": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageSendCheck_103103b4.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageSendCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103bf": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageRecv_103103bf.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageRecv",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103ca": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageRecvCheck_103103ca.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageRecvCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103d5": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageAbort_103103d5.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageAbort",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103e0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageList_103103e0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103eb": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageListCheck_103103eb.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageListCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103103f6": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageDelete_103103f6.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageDelete",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310401": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageDeleteCheck_10310401.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageDeleteCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031040c": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineMessageIsValid_1031040c.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineMessageIsValid",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310417": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetMyPolId_10310417.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetMyPolId",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310422": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetMessageFileNameBeforeRead_10310422.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetMessageFileNameBeforeRead",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031042d": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetMessageFileNameAfterRead_1031042d.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetMessageFileNameAfterRead",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310438": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetMessageFileNameBeforeSend_10310438.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetMessageFileNameBeforeSend",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310443": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetMessageFileNameAfterSend_10310443.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetMessageFileNameAfterSend",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031044e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_480_1031044e.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_480",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031046f": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetMessageHeaderByFileName_1031046f.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetMessageHeaderByFileName",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031047a": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineSwapSenderAndReceiver_1031047a.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineSwapSenderAndReceiver",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310485": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_494_10310485.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_494",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310490": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_498_10310490.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_498",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103104a6": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_4a0_103104a6.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_4a0",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103104b1": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_4a4_103104b1.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_4a4",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103104c7": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_4ac_103104c7.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_4ac",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103104dd": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_4b4_103104dd.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_4b4",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103104e8": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_4b8_103104e8.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_4b8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031056c": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_5a8_1031056c.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_5a8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310577": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineVulgarReplaceOffensiveWord_10310577.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineVulgarReplaceOffensiveWord",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103107be": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_694_103107be.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_694",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103107c9": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_698_103107c9.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_698",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031091e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_73c_1031091e.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_73c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310929": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_740_10310929.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_740",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310934": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_744_10310934.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_744",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310981": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetFriendId2Ascii_10310981.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetFriendId2Ascii",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310997": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetIconFileNameEx_10310997.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetIconFileNameEx",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103109ad": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_9f8_103109ad.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_9f8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103109c3": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchSetWork_103109c3.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchSetWork",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103109ce": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchUnInit_103109ce.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchUnInit",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103109d9": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_a08_103109d9.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_a08",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103109e4": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchSetCategoryFromList_103109e4.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchSetCategoryFromList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103109ef": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchGetCategoryList_103109ef.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchGetCategoryList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103109fa": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_a14_103109fa.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_a14",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310a10": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchGetSubCategoryList_10310a10.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchGetSubCategoryList",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310a26": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchSetKeyWordCheck_10310a26.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchSetKeyWordCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310a31": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_a28_10310a31.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_a28",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310a3c": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchGetRecordCheck_10310a3c.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchGetRecordCheck",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310aec": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchInit2_10310aec.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchInit2",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310b02": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqKBSearchGetElement2_10310b02.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqKBSearchGetElement2",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310b0d": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqGetLocalTime_10310b0d.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqGetLocalTime",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310b18": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqGetCalendarTime_10310b18.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqGetCalendarTime",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310b70": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_ae4_10310b70.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_ae4",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310b7b": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_ae8_10310b7b.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_ae8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310bbd": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_b04_10310bbd.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_b04",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310d12": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPolconCheckMessageService_10310d12.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPolconCheckMessageService",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310dc2": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPolconGetMessageServiceStat_10310dc2.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPolconGetMessageServiceStat",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310dd8": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_d18_10310dd8.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_d18",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310e30": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e2c_10310e30.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e2c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310e3b": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e30_10310e3b.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e30",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310e46": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e34_10310e46.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e34",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310e51": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e38_10310e51.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e38",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310e5c": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e3c_10310e5c.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e3c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310e67": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e40_10310e67.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e40",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310e72": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e44_10310e72.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e44",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310ebf": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e64_10310ebf.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e64",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310eca": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e68_10310eca.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e68",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310ed5": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e6c_10310ed5.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e6c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310ee0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e70_10310ee0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e70",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310ef6": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e78_10310ef6.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e78",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f01": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e7c_10310f01.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e7c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f0c": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e80_10310f0c.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e80",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f17": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e84_10310f17.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e84",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f22": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e88_10310f22.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e88",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f2d": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e8c_10310f2d.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e8c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f38": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_e90_10310f38.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_e90",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f4e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_ea0_10310f4e.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_ea0",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f85": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPolSetReturnValue_10310f85.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPolSetReturnValue",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10310f90": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_f28_10310f90.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_f28",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311082": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetPolproRandomValue_10311082.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetPolproRandomValue",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031108d": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_fb0_1031108d.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_fb0",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311098": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_fb4_10311098.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_fb4",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103110a3": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_fb8_103110a3.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_fb8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031115e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPolSetReturnValue2_1031115e.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPolSetReturnValue2",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031120e": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_10bc_1031120e.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_10bc",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311245": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqInetGetSafeUdpPort_10311245.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqInetGetSafeUdpPort",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311250": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_10ec_10311250.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_10ec",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031132c": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineVulgarMapCharaEntryDictionary_1031132c.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineVulgarMapCharaEntryDictionary",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311337": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineVulgarCharaEntryTest_10311337.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineVulgarCharaEntryTest",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311384": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqFepKatakanaToFullshape_10311384.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqFepKatakanaToFullshape",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031139a": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_11b8_1031139a.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_11b8",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103113a5": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_11bc_103113a5.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_11bc",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103113b0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_11c0_103113b0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_11c0",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103113c6": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPolconSetNonOperationTimeEnable_103113c6.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPolconSetNonOperationTimeEnable",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103113d1": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_11d4_103113d1.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_11d4",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311408": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_11f0_10311408.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_11f0",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311413": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPolconSetNonOperationFunc_10311413.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPolconSetNonOperationFunc",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311434": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPolbesGetLeftMessage_10311434.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPolbesGetLeftMessage",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103114a2": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_124c_103114a2.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_124c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311570": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_stub_table_tail_10311570.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_stub_table_tail",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311875": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_1438_10311875.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_1438",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311880": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_143c_10311880.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_143c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031188b": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_1440_1031188b.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_1440",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311896": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_1444_10311896.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_1444",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103118a1": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_1448_103118a1.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_1448",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103118ac": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_144c_103118ac.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_144c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103118b7": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqPlayOnlineGetFixedFormResourceString_103118b7.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "sqPlayOnlineGetFixedFormResourceString",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311ab1": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_172c_10311ab1.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_172c",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311bda": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_17fc_10311bda.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_17fc",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10311be5": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_17fc_fragment_10311be5.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_17fc_fragment",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10311bf0": {
   "arg_types": [
    "uint32_t",
@@ -292502,6 +296496,35 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "fn_10311ecf",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10311ef0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "fn_10311ef0_10311ef0.h",
+  "n_in": 7,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "fn_10311ef0",
   "ret": "u32",
   "self": false,
   "typed_class": false,
@@ -293543,6 +297566,35 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10315210": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "fn_10315210_10315210.h",
+  "n_in": 6,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "fn_10315210",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "103152d0": {
   "arg_types": [
    "unsigned char *",
@@ -293557,6 +297609,24 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "free_aullshr_103152d0",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031549c": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "getSystemCP_1031549c.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "getSystemCP",
   "ret": "u32",
   "self": true,
   "typed_class": false,
@@ -294160,6 +298230,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10317500": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "fn_10317500_10317500.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "fn_10317500",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10317510": {
   "arg_types": [
    "uint32_t",
@@ -294242,6 +298333,28 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1031782d": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "free_EH_prolog_fragment_c_1031782d_1031782d.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "free_EH_prolog_fragment_c_1031782d",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10317e22": {
   "arg_types": [
@@ -294696,6 +298809,35 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1031ad40": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "fn_1031ad40_1031ad40.h",
+  "n_in": 7,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_1031ad40",
+  "ret": "f64",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1031b054": {
   "arg_types": [
    "uint32_t",
@@ -294733,6 +298875,27 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1031b08d": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_nosnan2_1031b08d_1031b08d.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_nosnan2_1031b08d",
+  "ret": "f64",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "1031b120": {
   "arg_types": [
@@ -295425,6 +299588,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1031de33": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_cintrindisp1_fragment_1031de33_1031de33.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_cintrindisp1_fragment_1031de33",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1031e10a": {
   "arg_types": [],
   "block_entries": false,
@@ -296045,6 +300227,67 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10321308": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "free_FrameUnwindToState_10321308_10321308.h",
+  "n_in": 13,
+  "n_outs": 6,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "free_FrameUnwindToState_10321308",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "103213a6": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "FrameUnwindFilter_103213a6.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "FrameUnwindFilter",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "103214dc": {
   "arg_types": [
    "uint32_t",
@@ -296127,6 +300370,38 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1032181c": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "terminate_1032181c.h",
+  "n_in": 11,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "terminate",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10321864": {
   "arg_types": [
    "uint32_t"
@@ -296142,6 +300417,38 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "10321895": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "free_inconsistency_10321895_10321895.h",
+  "n_in": 12,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_inconsistency_10321895",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "103218d2": {
   "arg_types": [],
@@ -296791,6 +301098,33 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10324742": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "fn_10324742_10324742.h",
+  "n_in": 9,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_10324742",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10324be5": {
   "arg_types": [
    "uint32_t *"
@@ -297396,6 +301730,29 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1032727f": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "static_init_register_exit_handlers_1032727f.h",
+  "n_in": 4,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "static_init_register_exit_handlers",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10327350": {
   "arg_types": [
@@ -299061,6 +303418,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10327f76": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CCmdQueue_ctor_eh_unwind_2_10327f76.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CCmdQueue_ctor_eh_unwind_2",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10327f90": {
   "arg_types": [
    "uint32_t",
@@ -299398,6 +303773,24 @@
   "n_stack": 0,
   "name": "CreateTextureFromFileInMemoryEx_eh_unwind",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1032816b": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CD3DXFile_dtor_thunk_1032816b.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CD3DXFile_dtor_thunk",
+  "ret": "u32",
   "self": false,
   "typed_class": false,
   "untyped_self": false

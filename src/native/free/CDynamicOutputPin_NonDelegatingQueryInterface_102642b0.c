@@ -1,0 +1,59 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102642b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CDynamicOutputPin_NonDelegatingQueryInterface_102642b0.h"
+#include "GetInterface_10265b00.h"
+
+void CDynamicOutputPin_NonDelegatingQueryInterface(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+unsigned af;
+    unsigned cf;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t esi;
+    unsigned of;
+    unsigned pf;
+    unsigned sf;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    unsigned zf;
+    t1 = arg_0x8;
+    esi = t1;
+    edi = 0x1033e2a8u;
+    ecx = 4u;
+    cf = 0u;
+    pf = PARITY(0u);
+    af = 0u;
+    zf = 1u;
+    sf = 0u;
+    of = 0u;
+    while (ecx) { { uint32_t a = xi_ld32(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld32(XI_PTR(unsigned char *, edi) + (0)), r = (uint32_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 31 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 31) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; if (!zf) break; }
+    if (!zf)
+    {
+        eax = t1;
+        goto L_102642f5;
+    }
+    if (arg1 == 0u) goto L_102642e5;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t2 = GetInterface(arg1 + 0xa0u, arg3);
+    t3 = in_edx;
+    *out_edx = t3;
+    return;
+L_102642e5: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t4 = GetInterface(0u, arg3);
+    t5 = in_edx;
+    *out_edx = t5;
+    return;
+L_102642f5: ;
+    arg_0x8 = (uint32_t)(eax);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = 0u;
+    return;
+}

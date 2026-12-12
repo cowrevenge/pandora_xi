@@ -1,0 +1,22 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10299390.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqrdTextureDestroy_wrapper_10299390.h"
+
+void sqrdTextureDestroy_wrapper(uint32_t in_edx, uint32_t arg_0x4)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (100)) == 0u) goto L_102993ad;
+    eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (100));
+    ecx = arg_0x4 + 0x64u;
+    if ((xi_ld8(XI_PTR(unsigned char *, eax) + (32)) & 4u) == 0u) goto L_102993ad;
+    arg_0x4 = (uint32_t)(ecx);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10298b80u)(eax, ecx, in_edx); return;
+    return;
+L_102993ad: ;
+    return;
+}
