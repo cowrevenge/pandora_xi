@@ -1,0 +1,33 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10193b40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsConfig__findConfigSubject_10193b40.h"
+
+void FsConfig__findConfigSubject(uint32_t pnx_entry, unsigned char *self, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t ecx;
+    uint32_t t1;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10193b50u: ecx = in_ecx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b50;
+    case 0x10193b5du: ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b5d;
+    default: break;
+    }
+E_10193b40:
+    t1 = xi_ld32(self + (4));
+    xi_st32(self + (0), (uint32_t)(0x10336a00u));
+    if (t1 != 0u)
+    {
+        ecx = t1;
+E_10193b50:
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))))(ecx, 1u);
+        xi_st32(self + (4), (uint32_t)(0u));
+    }
+E_10193b5d:
+    *out_esi = in_esi;
+    return;
+}

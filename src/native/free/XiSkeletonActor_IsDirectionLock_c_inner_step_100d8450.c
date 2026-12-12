@@ -1,0 +1,39 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d8450.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiSkeletonActor_IsDirectionLock_c_inner_step_100d8450.h"
+#include "operator_delete_10311bf0.h"
+
+void XiSkeletonActor_IsDirectionLock_c_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1132));
+    *out_eax = t1;
+    *out_edx = in_edx;
+    t2 = (XI_GLOBAL(uint32_t, 0x10329104u));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t2))((uint32_t)(uintptr_t)(self), t1));
+    t4 = machine_edx;
+    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1128));
+    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t2))(t5, t5);
+    t7 = in_ecx;
+    t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1136));
+    *out_edx = t8;
+    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(t2))(t7, t8);
+    t10 = in_ecx;
+    t11 = machine_edx;
+    operator_delete(arg1, in_eax);
+    return;
+}

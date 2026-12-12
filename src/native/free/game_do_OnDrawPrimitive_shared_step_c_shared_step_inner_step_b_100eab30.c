@@ -1,0 +1,39 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eab30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b_100eab30.h"
+
+uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    if ((uint8_t)arg1 != 7u) goto L_100eab4f;
+    *out_eax = in_eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3f8u))))(arg1, 7u, 0u, 0u, 0u, 0u);
+    return (t1 & 0xffffff00u) | 1u;
+L_100eab4f: ;
+    if (arg5 == 0u)
+    {
+        eax = arg5;
+    }
+    else
+    {
+        if (xi_ld8(XI_PTR(unsigned char *, arg5) + (0)) == 0u)
+        {
+            eax = arg5;
+        }
+        else
+        {
+            *out_eax = arg2;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+            t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x104ca3f8u))))(arg1, arg1, arg2, arg3, arg4, arg5);
+            eax = t2;
+        }
+    }
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
+}

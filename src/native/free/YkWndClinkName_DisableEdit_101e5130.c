@@ -1,0 +1,92 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5130.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndClinkName_DisableEdit_101e5130.h"
+#include "XiTextInputContext_getString_101c5e50.h"
+#include "XiTextInputManager_textInputManagerOn_101c6870.h"
+
+void YkWndClinkName_DisableEdit(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t of;
+    uint32_t sf;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t zf;
+    if (xi_ld32(self + (20)) == 1u)
+    {
+        eax = xi_ld32(self + (20));
+        t1 = xi_ld32(self + (44));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+        t3 = in_ecx;
+        eax = t2;
+        ecx = t3;
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u);
+L_101e5160: ;
+        t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
+        xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)((uint8_t)t4));
+        if ((uint8_t)t4 != 0u)
+        {
+            eax = eax + 1u;
+            ecx = (ecx & 0xffffff00u) | t4;
+            edx = edx + 1u;
+            goto L_101e5160;
+        }
+        eax = eax + 1u;
+        edx = edx + 1u;
+        if (xi_ld32(self + (44)) != 0u)
+        {
+            ecx = xi_ld32(self + (44));
+            *out_eax = eax;
+            *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+            t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+            t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (12))))(ecx, 1u);
+            t7 = in_edx;
+            xi_st32(self + (44), (uint32_t)(0u));
+            eax = t6;
+            edx = t7;
+        }
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
+    }
+    else
+    {
+        eax = xi_ld32(self + (20));
+        zf = xi_ld32(self + (20)) == 1u;
+        sf = (int32_t)(xi_ld32(self + (20)) - 1u) < 0;
+        of = ((xi_ld32(self + (20)) ^ 1u) & (xi_ld32(self + (20)) ^ xi_ld32(self + (20)) - 1u)) >> 0x1fu;
+        if (!(zf || sf != of))
+        {
+            if ((int32_t)eax <= 4)
+            {
+                if ((uint8_t)arg1 == 0u)
+                {
+                    xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0x2eu), (uint8_t)(xi_ld8(self + (51))));
+                }
+            }
+        }
+    }
+    t8 = xi_ld32(self + (8));
+    xi_st32(self + (20), (uint32_t)(0u));
+    if (t8 != 0u)
+    {
+        eax = t8;
+        xi_st8(XI_PTR(unsigned char *, eax) + (97), (uint8_t)(1u));
+        xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(1u));
+    }
+    return;
+}

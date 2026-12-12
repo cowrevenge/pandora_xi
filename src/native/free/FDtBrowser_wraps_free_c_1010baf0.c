@@ -1,0 +1,63 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010baf0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FDtBrowser_wraps_free_c_1010baf0.h"
+
+void FDtBrowser_wraps_free_c(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x1010baf9u: eax = machine_eax; ecx = in_ecx; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1010baf9;
+    case 0x1010baffu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1010baff;
+    case 0x1010bb0cu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1010bb0c;
+    case 0x1010bb1cu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1010bb1c;
+    default: break;
+    }
+E_1010baf0:
+    if (xi_ld32(self + (0)) == 0u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+    }
+    else
+    {
+        ecx = xi_ld32(self + (0));
+E_1010baf9:
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        *out_edx = in_edx;
+        t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))))(ecx, 1u);
+        t3 = machine_edx;
+        eax = t2;
+        edx = t3;
+    }
+E_1010baff:
+    xi_st32(self + (0), (uint32_t)(0xefefefefu));
+    if (xi_ld32(self + (8)) != 0u)
+    {
+        esi = xi_ld32(self + (8));
+E_1010bb0c:
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        t4 = ((uint32_t (*)(void))(uintptr_t)0x1010baf0u)();
+        t5 = in_ecx;
+        t6 = machine_edx;
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x101086b0u)(esi);
+    }
+E_1010bb1c:
+    *out_esi = in_esi;
+    return;
+}

@@ -1,0 +1,30 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e13c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "Entry_ResetFields_100e13c0.h"
+
+void Entry_ResetFields(unsigned char *self)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    if (xi_ld32(self + (20)) != 0u)
+    {
+        eax = xi_ld32(self + (20));
+        t1 = xi_ld32(self + (24));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(t1, t1, 0u);
+    }
+    xi_st8(self + (4), (uint8_t)(0u));
+    xi_st32(self + (0), (uint32_t)(0u));
+    xi_st32(self + (20), (uint32_t)(0u));
+    xi_st32(self + (24), (uint32_t)(0u));
+    xi_st16(self + (28), (uint16_t)(0u));
+    xi_st8(self + (5), (uint8_t)(0u));
+    xi_st16(self + (6), (uint16_t)(0u));
+    xi_st16(self + (1968), (uint16_t)(0u));
+    xi_st16(self + (1970), (uint16_t)(2u));
+    xi_st32(self + (1972), (uint32_t)(0u));
+    return;
+}
