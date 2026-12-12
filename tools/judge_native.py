@@ -272,6 +272,20 @@ def run(entries):
     return verdicts
 
 
+def _resolve(cmd, env):
+    """Pin a tool command to the environment we are about to hand it.
+
+    subprocess does not look up an executable in the `env` argument; the OS searches the parent PATH. The
+    parent of this process has the x64 MSVC toolchain on PATH, so a command that says 'cl' runs the x64
+    compiler even when env came from vcvarsall x86 - which is how the 32-bit judge harness managed to judge
+    every row as nocompile while looking like it was building for x86. Their own build.run resolves against
+    env['PATH'] for exactly this reason; this is the same trick for our two call sites.
+    """
+    path = (env or {}).get('PATH') or None
+    exe = shutil.which(cmd[0], path=path)
+    return [exe] + cmd[1:] if exe else cmd
+
+
 def judge_x86(entries):
     """THE 32-BIT HARNESS. PLAN open item 1, done from our side so the vendor stays read only.
 
@@ -315,7 +329,15 @@ def judge_x86(entries):
                 '/DCOW_TICK_MEMORY', '/DCOW_BLOCK_ENTRY']
                + list(upstream.CFLAGS)
                + ['/I', 'runtime\\win32']
+               # layout/calls.c includes a header that lives in runtime/portable (gthread.h). The x64 path
+               # gets it because their own build passes it; this command line is OURS, so it has to name it
+               # too or the whole 32-bit chunk dies as compile_blocked on one missing include.
+               + ['/I', 'runtime\\portable']
                + sum([['/I', d] for d in includes], []) + srcs + ['/Fo%s\\' % objdir])
+        # CreateProcess searches the PARENT PATH, not env['PATH'] - their build.py says so in run() and
+        # resolves the tool there. Without this we asked for x86 and got the x64 cl, which shows up as the
+        # compiler refusing __asm and CONTEXT.Eip on the vendors own win32 sources.
+        cmd = _resolve(cmd, env)
         p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
                            encoding='utf-8', errors='replace', env=env)
         return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
@@ -328,11 +350,19 @@ def judge_x86(entries):
         with open(rsp, 'w', encoding='utf-8') as fh:
             for x in args:
                 fh.write(('"%s"' % x if ' ' in x else x) + '\n')
-        p = subprocess.run(['link', '@%s' % rsp], cwd=VENDOR_WORKING, capture_output=True,
-                           text=True, encoding='utf-8', errors='replace', env=env)
+        p = subprocess.run(_resolve(['link', '@%s' % rsp], env), cwd=VENDOR_WORKING,
+                           capture_output=True, text=True, encoding='utf-8', errors='replace',
+                           env=env)
         return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
 
     LP._cl, LP._link = _cl, _link
+    # Their translated-image object cache is a module-level constant (IMG_DIR = build/lift/img) and is
+    # documented as shared "because the image is the same for everybody". The SOURCE is; the OBJECTS are not.
+    # Those objects were built for x64, so a 32-bit link died with LNK1112 'module machine type x64 conflicts
+    # with target machine type x86' before a single row could be judged. COW_LIFT_BUILD moves BUILD_DIR, not
+    # IMG_DIR, so the only vendor-read-only fix is to point the attribute at this runs own build directory -
+    # which also keeps the x64 path on the shared cache it already relies on.
+    LP.IMG_DIR = os.path.join(VENDOR_WORKING, 'build', 'lift_pnx32', 'img')
     # the 32-bit harness needs the loader that maps the image at its preferred base
     for extra in ('runtime\\win32\\loader.c', 'runtime\\win32\\bridge.c'):
         if extra not in LP.EXTRA_SRCS:
