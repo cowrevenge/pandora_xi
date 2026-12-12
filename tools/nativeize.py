@@ -2157,9 +2157,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             off = const_int(m.group(3) or '0')
             if off is None:
                 return None, 'pointer parameter offset is not a constant: %s' % expr[:44]
-            if off < 0:
-                return None, 'negative offset on a pointer parameter'
             t = OPC.get(op, 'uint32_t')
+            if off < 0:
+                # The old code refused here. The arithmetic is valid C - the cast to char * already made
+                # the displacement BYTES, and subtracting below the base is what the guest did - so what a
+                # negative offset really claims is that the unit reads BELOW the object this parameter
+                # points at. That may be a field of an enclosing structure or may be out of bounds, and the
+                # judge is the thing that decides; recording it is what this tree does with a claim it
+                # cannot prove. Emitted as a subtraction of the positive magnitude, never as `+ -8u`, so the
+                # text says what it means and no unsigned wrap can hide in it.
+                hazards_frame.append('reads %d bytes BELOW the pointer parameter %s (a negative offset on '
+                                     'a typed parameter): the site may be a field of an enclosing structure '
+                                     'or out of bounds, and the judge decides' % (-off, m.group(1)))
+                return '*(%s *)((char *)(%s) - %du)' % (t, m.group(1), -off), ''
             return '*(%s *)((char *)(%s) + %du)' % (t, m.group(1), off), ''
         m = re.fullmatch(r'(\w+)\s*([-+])\s*%s' % OFF, expr)
         if m and m.group(1) in types and types[m.group(1)].startswith('struct '):

@@ -1,27 +1,27 @@
 {
  "board": {
-  "judged_gold": 4651,
-  "native": 7036,
+  "judged_gold": 4659,
+  "native": 7040,
   "ptrw_warnings": 0,
-  "units_on_disk": 8047,
+  "units_on_disk": 8051,
   "universe": 21505,
   "x64_errors": 0,
-  "x64_objects": 8128,
+  "x64_objects": 8132,
   "x86_errors": 0
  },
- "choices": "A second defect surfaced while the build was being brought back to zero: a free function was generated as `fgets`, and xi_native.h includes <stdio.h>, so the TU declared char *fgets(char *, int, FILE *) and then defined uint32_t fgets(...) - conflicting types on both arches, plus a caller passing seven arguments to what the header says takes three. The tree already namespaces such names (CRT_NAMES) but the list had printf/sprintf/sscanf and none of the stdio read/write family. Measured before widening (build/crt_collide_27.py): exactly one shipped unit collides and it is not gold, so the widening renames NOTHING already proven - which is the only price worth paying for a name-list change, since renaming a gold unit makes its verdict stale.\nTwo probe bugs found on the way, both recorded because they are the kind that produce a confident wrong answer. (1) The controls compile arm wrote the generated pair under the filename the GENERATOR chose, which for the with-rule side is the real shipped path - so it compiled, then deleted the shipped .c and .h in its own finally. A probe that writes into the tree must use a name no shipped file can have. (2) The attributable arm regenerated the row through the registry, and the registry is a MEMO of the name the generator chose, so both sides produced the renamed unit and the arm measured the memo instead of the rule; worse, this row no longer carries the colliding name anywhere the generator reads, so no regeneration of it can exercise a rule about names. The arm now takes the installed naming block itself and runs it against each modules own CRT_NAMES, so the only difference between the two runs is the list under test - and separately proves the collision is real by compiling a minimal pair spelled fgets.\nRenamed units must be regenerated callee-before-caller: the caller kept including the deleted header until it was re-run.",
- "class": "the stale bridge dependency: rows the census refuses for a callee that HAS since become native, plus the CRT-name guard that did not know the stdio family",
- "class_reason": "The boards biggest blocker is not a rewriter clause, it is a graph: 3,174 census rows name a callee they cannot call. build/price_bridge_deps_27.py ranks those targets by dependents and separates three things the census conflates - a target genuinely not native yet, a target that is ALREADY native (so the row is refused for a reason that is no longer true), and a target the vendor never lifted (which this tree cannot fix at all, vendor being read only). 419 rows were in the second bucket. Re-running the INSTALLED rules over them released 94 to native typed C, native 6,942 to 7,036 and units on disk 7,769 to 8,047, with no new rule written and therefore no new control needed: the claim is the one the controlled rules already make, the graph had just moved under the census and nobody had asked it again.\nThe top of the graph is then named for the next pass: 0x10311bf0 alone gates 620 rows, and it refuses because of 0x10312eed, so that is a chain to a bottom, not a wall.",
- "gold_delta": 2,
- "gold_delta_note": "A re-generated unit is not proved by a verdict recorded against its OLD text, so the judged-gold figure can move DOWN when a harvest regenerates rows; that is the point of keeping native and judged-gold as two numbers. Verdict store now: 6848 rows, 4678 gold, 4674 trusted by the poison control. The drain is resumable (build/judge_loop.py) and any row left unproved is unjudged, not inherited.",
- "head": "4757bb6",
+ "choices": "Refuse or record, never silently accept. The controls guard arm originally asserted that a COMPUTED (non-constant) offset must still be refused. It was not - it goes through the path that bases a pointer at its definition - and the honest question was whether that path is allowed. It is, but only because it logs the claim, so the arm now requires refuse OR record, and reads the hazards this very transpile call appended (the delta of UNIT_HAZARDS across the call) rather than trusting a CSV written by an earlier run. Three smaller lessons, each of which had produced a confident wrong answer first: the population snapshot is kept at ANY size (requiring 10 rows threw away a four-row class and the control then reported a working rule as having no population); the lift spells the site as `wr32((uint32_t)(param_1 + -0x38), x)`, so a candidate pattern demanding `rd32(name + 0x..)` matched nothing and the arm ran on an empty set; and a decimal offset must be matched with a left boundary, because `168\\b` matched inside the identifier t168.\nAlso named, for whoever takes the queue: the judge loop books a batch and prints TIERS, but two of these rows produced no store row at all, so \"judged\" must be read from the store per entry, not from a batch line.",
+ "class": "a negative constant offset on a pointer parameter (the gate refused the site outright; the arithmetic is valid C and the claim is a hazard to record, not a reason to refuse)",
+ "class_reason": "build/bridge_bottoms_28.py walked the census dependency graph to its BOTTOMS and priced the class by what the chains actually stop on, because asking row-by-row is how you end up fixing a leaf that gates nothing. Two facts came out of it. The largest rewriter-reachable bottom is 1,073 targets (4,030 rows above them) whose leftover is a guest call whose target is neither a traceable local nor a constant-addressed word - the open \"how does a native unit make a COMPUTED guest call\" question, and the right target for a later pass. The second is that 941 bottoms (3,799 rows) have NO vendor lift at all, which this tree cannot fix because vendor is read only: that is a fact to report, not a queue to work. One of the narrower bottoms was taken here: the deref gate returned None for `negative offset on a pointer parameter`, even though the cast to char * had already put the displacement in bytes and `(char *)p - 8` is precisely what the guest did. What a negative offset really asserts is that the unit reads BELOW the object the parameter points at - possibly a field of an enclosing structure, possibly out of bounds - and that is a claim to record and let the judge reject, not to suppress.",
+ "gold_delta": 8,
+ "gold_delta_note": "Of the 4 rows this rule released, 2 are judged gold and TRUSTED (1002c920 4/4 clean 100, 1002c930 8/8 clean 100) and 2 are shipped but still unjudged, which is why native and judged-gold stay two separate numbers. Verdict store: 6898 rows, 4686 gold, 4682 trusted.",
+ "head": "715c26b",
  "judge_store": {
-  "gold": 4678,
-  "rows": 6848,
-  "trusted": 4674
+  "gold": 4686,
+  "rows": 6898,
+  "trusted": 4682
  },
- "judged_delta": 118,
- "native_delta": 94,
+ "judged_delta": 50,
+ "native_delta": 4,
  "x64_after": 0,
- "x64_before": 2
+ "x64_before": 0
 }

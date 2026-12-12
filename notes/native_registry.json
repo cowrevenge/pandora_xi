@@ -10856,6 +10856,40 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1002c920": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CYyObject_fn_1002c920_1002c920.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CYyObject_fn_1002c920",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1002c930": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "KzElemRef_operator_delete_array_1002c930.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "KzElemRef_operator_delete_array",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1002c950": {
   "arg_types": [
    "uint32_t *"
@@ -120208,6 +120242,24 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "102601b0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CBaseVideoRenderer_SetSink_102601b0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "CBaseVideoRenderer_SetSink",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102601c0": {
   "arg_types": [
    "uint32_t",
@@ -126280,6 +126332,23 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "SqMem_noop_indirect_a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10275310": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SqMem_ClassifyBlock_10275310.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "SqMem_ClassifyBlock",
   "ret": "void",
   "self": false,
   "typed_class": false,
