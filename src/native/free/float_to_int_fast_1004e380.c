@@ -8,7 +8,6 @@ uint32_t float_to_int_fast(uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, 
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) + cow_bits2f(0x4b000000u));
     arg_0x4 = xi_as_u32((float)((float)d1));
     return arg_0x4 - 0x4b000000u;

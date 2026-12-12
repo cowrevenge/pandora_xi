@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10073e50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_SubTexture_10073e50.h"
-#include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
 uint32_t YmResourceFile_SubTexture(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
@@ -11,10 +10,9 @@ uint32_t YmResourceFile_SubTexture(uint32_t arg4, uint32_t arg1, uint32_t arg2, 
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg4 != 0xffffffffu) goto L_10073e76;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (YmResourceFile_YmResourceFile_AddTexture(0u, arg1, arg2, arg3, eax, ecx), 0u);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10073ba0u)(arg1, arg2, arg3);
     return arg1;
 L_10073e76: ;
     if (arg2 != 0u) goto L_10073eb3;

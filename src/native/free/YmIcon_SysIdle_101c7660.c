@@ -1,11 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c7660.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmIcon_SysIdle_101c7660.h"
-#include "YmIcon_DisableDraw_101c75e0.h"
 
 uint32_t YmIcon_SysIdle(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,7 +16,6 @@ uint32_t eax;
     uint32_t loc_8;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)(xi_ld32(self + (8)) * xi_ld32(self + (4))) <= 0)
     {
         edx = in_edx;
@@ -46,7 +43,7 @@ L_101c7687: ;
         }
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-        t1 = (YmIcon_DisableDraw(edx, eax, &pnx_callee_eax), 0u);
+        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101c75e0u)(edx, eax);
         t2 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, edi + loc_8), (uint32_t)(t1));
         if ((int32_t)(esi + 1u) < (int32_t)ebp)

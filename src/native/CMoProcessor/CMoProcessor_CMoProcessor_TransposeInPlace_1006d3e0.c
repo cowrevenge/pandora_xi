@@ -21,7 +21,6 @@ double d5;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (12));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (24));
     t3 = arg_0x4;

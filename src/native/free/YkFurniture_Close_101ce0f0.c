@@ -18,7 +18,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st8(self + (45), (uint8_t)(1u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));

@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiMainToCalc_dtor_1018c570.h"
-#include "CXiMainToCalc_SetResult_1018c550.h"
 
 uint32_t CXiMainToCalc_dtor(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -19,7 +18,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 <= 0)
     {
         ebp = 0u;
@@ -53,7 +51,7 @@ L_1018c580: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t4 = (CXiMainToCalc_SetResult(), 0u);
+            t4 = ((uint32_t (*)(void))(uintptr_t)0x1018c550u)();
             t5 = in_edx;
             eax = t4;
             edx = t5;

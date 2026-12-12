@@ -8,7 +8,6 @@ uint32_t sqmoMixerMotion_Sample_inner_step(uint32_t arg1, uint32_t arg_0x8, doub
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 > 0) goto L_1027d10f;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)));
     return eax;

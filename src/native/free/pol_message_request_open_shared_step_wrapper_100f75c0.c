@@ -12,7 +12,6 @@ uint32_t pol_message_request_open_shared_step_wrapper(uint32_t arg4, uint32_t ar
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0u)
     {

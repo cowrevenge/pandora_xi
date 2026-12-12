@@ -14,7 +14,6 @@ uint32_t CMediaType_ctor_from_major_type(unsigned char *self, uint32_t arg1, uin
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (CMediaType_InitMediaType((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));

@@ -10,7 +10,6 @@ uint32_t Yk_InitBase(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);

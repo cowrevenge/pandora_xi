@@ -25,7 +25,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) < 0x900u)
     {
         edx = (in_edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (8));

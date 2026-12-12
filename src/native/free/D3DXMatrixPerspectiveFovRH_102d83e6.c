@@ -13,7 +13,6 @@ double d1;
     double d4;
     double d5;
     double d6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = (double)(float)xi_fr(pnx_fcw, (double)arg_0x8 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     arg_0x8 = (float)((float)xi_fr(pnx_fcw, cos(d1)));
     d2 = (double)(float)xi_fr(pnx_fcw, sin(d1));

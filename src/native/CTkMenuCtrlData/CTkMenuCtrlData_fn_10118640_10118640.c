@@ -23,7 +23,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
@@ -57,7 +56,7 @@ L_10118660: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), edx, &pnx_callee_edx);
+    t5 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, &pnx_callee_edx);
     t6 = machine_edx;
     if (xi_ld16(XI_PTR(unsigned char *, t5) + (0)) != 0u)
     {

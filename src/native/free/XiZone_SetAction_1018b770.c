@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     if (xi_ld32(self + (428)) == 0u)
     {
@@ -32,7 +31,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (0)));
-        SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (4))), 7u, arg1, edx, &pnx_callee_edx);
+        SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 7u, arg1, edx, &pnx_callee_edx);
         t1 = machine_edx;
         if (arg1 == 0u)
         {

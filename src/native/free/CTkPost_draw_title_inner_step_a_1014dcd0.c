@@ -9,8 +9,7 @@ void CTkPost_draw_title_inner_step_a(unsigned char *self, uint32_t arg1, uint32_
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    if (arg1 == 0u) goto L_1014dcea;
+if (arg1 == 0u) goto L_1014dcea;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     fn_10312090((uint32_t)(uintptr_t)(self + 0x24u), arg1, 0x1fu, arg1, in_edx, &pnx_callee_edx);
     return;

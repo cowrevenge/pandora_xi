@@ -13,7 +13,6 @@ uint32_t t1;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(self + (32));
     *out_eax = t1;
     *out_edx = in_edx;

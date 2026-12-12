@@ -28,7 +28,6 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 == 0u) goto L_101c5fd8;
     t1 = xi_ld32(self + (920)) + 1u;
     edi = arg1;

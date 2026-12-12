@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld16(XI_PTR(unsigned char *, arg1) + (10)) == 0u)
     {
         eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (10));

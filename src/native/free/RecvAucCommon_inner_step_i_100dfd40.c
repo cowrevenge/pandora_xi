@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dfd40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvAucCommon_inner_step_i_100dfd40.h"
-#include "RecvAucCommon_inner_step_a_shared_step_a_100dfda0.h"
 
 uint32_t RecvAucCommon_inner_step_i(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -15,7 +14,6 @@ uint32_t edx;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (6)) != 1u)
     {
         edx = in_edx;
@@ -36,7 +34,7 @@ uint32_t edx;
     }
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = (RecvAucCommon_inner_step_a_shared_step_a(arg1 + 0x2cc64u, arg2), 0u);
+    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100dfda0u)(arg1 + 0x2cc64u, arg2);
     return (t6 & 0xffffff00u) | 1u;
     return 0u;
 }

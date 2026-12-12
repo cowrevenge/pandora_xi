@@ -9,7 +9,6 @@ uint32_t StAvatar_compare_small(uint32_t arg2, uint32_t in_eax, uint32_t arg_0x4
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 == 0u)
     {
         eax = in_eax;

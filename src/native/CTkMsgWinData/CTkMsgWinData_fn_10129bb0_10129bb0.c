@@ -2,9 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMsgWinData_fn_10129bb0_10129bb0.h"
 #include "CTkMsgWinData_fn_10129cd0_10129cd0.h"
-#include "GetTextColorNo_1012a120.h"
 #include "config_get_value_10193850.h"
-#include "menu_windowps_fn_10193a10_10193a10.h"
 
 uint32_t CTkMsgWinData_fn_10129bb0(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -30,7 +28,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
@@ -50,7 +47,7 @@ uint32_t eax;
     *out_ecx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (GetTextColorNo(t3, &pnx_callee_eax), 0u);
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1012a120u)(t3);
     t5 = in_ecx;
     t6 = machine_edx;
     if ((int32_t)t4 >= 0)
@@ -84,7 +81,7 @@ L_10129be9: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
     *out_edx = t11;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t12 = menu_windowps_fn_10193a10(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_edx);
+    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193a10u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
     t13 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t13;

@@ -12,7 +12,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld16(self + (598)) + xi_ld32(self + (32)) + 1u));
     if (t1 == 0u) goto L_100bbac6;
     eax = t1;

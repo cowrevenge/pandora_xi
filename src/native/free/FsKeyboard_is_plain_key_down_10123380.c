@@ -36,7 +36,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10662d40u))), &pnx_callee_eax), 0u);

@@ -18,7 +18,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) < 0x900u)
     {
         edi = (in_edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (8));

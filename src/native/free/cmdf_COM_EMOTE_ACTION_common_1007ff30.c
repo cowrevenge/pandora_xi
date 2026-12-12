@@ -18,7 +18,6 @@ unsigned af;
     unsigned pf;
     unsigned sf;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 == 0u) goto L_1007ff9b;
     edx = arg_0x4;
     esi = edx;

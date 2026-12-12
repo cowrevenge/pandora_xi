@@ -10,7 +10,6 @@ void FsMacroContainer_runMacro(unsigned char *self, uint32_t arg1, uint32_t arg2
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg1 != 1u) goto L_101a3324;
     *out_ebx = (in_ebx & 0xffffff00u) | (uint8_t)arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));

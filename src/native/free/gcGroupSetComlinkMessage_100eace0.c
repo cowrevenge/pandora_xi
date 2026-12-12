@@ -21,7 +21,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg1 != 1u)
     {
         eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;

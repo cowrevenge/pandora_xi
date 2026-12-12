@@ -11,7 +11,6 @@ void FDtXiInit_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = Allocator_Generic(0x64u, in_eax, in_edx, &pnx_callee_edx);
     if (t1 == 0u) goto L_1010f8fa;

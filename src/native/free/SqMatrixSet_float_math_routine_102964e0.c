@@ -21,7 +21,6 @@ double d1;
     double d7;
     double d8;
     double d9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = (double)(float)xi_fr(pnx_fcw, cos((double)arg_0xc));
     d2 = (double)(float)xi_fr(pnx_fcw, sin((double)arg_0xc));
     d3 = xi_fr(pnx_fcw, cos((double)arg_0x8));

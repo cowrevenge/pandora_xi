@@ -12,7 +12,6 @@ uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));

@@ -9,7 +9,6 @@ void XiControlActor_XiControlActor_forward_to_ActorHandle_Destructor(struct XiCo
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x10487f18u)) & 1u) goto L_100a569e;
     ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10487f18u));
     XI_GLOBAL(uint32_t, 0x10487f18u) = (uint8_t)((uint8_t)(ecx | 1u));

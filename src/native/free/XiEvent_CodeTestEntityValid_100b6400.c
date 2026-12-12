@@ -16,7 +16,6 @@ uint32_t edx;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(1u);

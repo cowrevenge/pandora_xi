@@ -12,7 +12,6 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t esi;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b();
     if (t1 == 0u)

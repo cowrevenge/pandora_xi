@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = in_eax;
     edx = in_edx;
     esi = 0x10480af0u;

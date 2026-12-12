@@ -15,7 +15,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0xc == 0u) goto L_100f4f4d;
     edx = arg_0xc;
     if (xi_ld8(XI_PTR(unsigned char *, edx) + (0)) == 0u) goto L_100f4f4d;

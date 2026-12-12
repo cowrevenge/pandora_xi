@@ -10,7 +10,6 @@ void d3d_state_cache_get_transform_wrapper_wrapper(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (3744)) != 8u)
     {
         eax = xi_ld32(self + (3744));

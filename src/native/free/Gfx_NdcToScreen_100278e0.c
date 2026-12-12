@@ -14,7 +14,6 @@ double d4;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (CAcc_fn_10009e00((XI_GLOBAL(uint32_t, 0x1045666cu)), &pnx_callee_eax), 0u);
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (8)) >> 1u;

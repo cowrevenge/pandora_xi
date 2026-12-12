@@ -31,7 +31,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebp));
@@ -53,7 +52,7 @@ L_101a6e21: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-24)));
-    t1 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), edi + 1u, 1u, 1u, ebx, edi, edx, edx, &pnx_callee_edx), 0u);
+    t1 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi + 1u, 1u, 1u, ebx, edi, edx, edx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     if (xi_ld32(self + (28)) == 0u)
     {

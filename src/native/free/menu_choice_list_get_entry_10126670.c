@@ -12,7 +12,6 @@ uint32_t menu_choice_list_get_entry(unsigned char *self, uint32_t in_eax, uint32
 uint32_t eax;
     uint32_t edi;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     if ((int32_t)arg_0x4 >= (int32_t)xi_ld32(self + (16))) goto L_101266a3;
@@ -31,7 +30,7 @@ uint32_t eax;
 L_1012668b: ;
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
-        CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), &pnx_callee_edx);
+        CTkObList_GetNext((uint32_t)(uintptr_t)(pnx_sp0 + (4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), &pnx_callee_edx);
         if (edi != 1u)
         {
             edi = edi - 1u;

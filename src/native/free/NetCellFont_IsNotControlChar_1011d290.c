@@ -9,7 +9,6 @@ uint32_t NetCellFont_IsNotControlChar(uint32_t arg1, uint32_t in_eax)
     unsigned char *const pnx_sp0 = pnx_frame + 64;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st8(pnx_sp0 + (-32), (uint8_t)(1u));
     xi_st8(pnx_sp0 + (-31), (uint8_t)(2u));

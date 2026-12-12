@@ -3,7 +3,6 @@
 #include "Mat4_InvertOrthonormal_100283c0.h"
 #include "KzObject_fn_10028140_10028140.h"
 #include "Matrix_Copy_100279f0.h"
-#include "fn_10026e90_10026e90.h"
 
 void Mat4_InvertOrthonormal(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax)
 {
@@ -22,7 +21,6 @@ double d2;
     uint32_t edx;
     uint32_t t1;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(in_ebp));
@@ -31,7 +29,7 @@ double d2;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
     xi_st32(pnx_sp0 + (-108), xi_ld32(pnx_sp0 + (-96)));
-    (fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(self + 0x30u), &pnx_callee_edx), 0u);
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)(self + 0x30u));
     xi_st32(self + (60), (uint32_t)(0u));
     xi_st32(self + (56), (uint32_t)(0u));
     xi_st32(self + (52), (uint32_t)(0u));
@@ -62,7 +60,7 @@ L_100283f9: ;
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-    t1 = (KzObject_fn_10028140(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t1 = (KzObject_fn_10028140(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     d2 = (double)(float)-(double)xi_ldf32(pnx_sp0 + (-80));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d2));
     d3 = (double)(float)-(double)xi_ldf32(pnx_sp0 + (-76));
@@ -71,6 +69,6 @@ L_100283f9: ;
     xi_stf32(pnx_sp0 + (-8), (float)((float)d4));
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
-    t5 = (uint32_t)(uintptr_t)((Matrix_Copy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), &pnx_callee_edx), 0u));
+    t5 = (uint32_t)(uintptr_t)((Matrix_Copy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_edx), 0u));
     return;
 }

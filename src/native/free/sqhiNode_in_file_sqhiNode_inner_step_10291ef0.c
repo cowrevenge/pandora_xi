@@ -10,7 +10,6 @@ void sqhiNode_in_file_sqhiNode_inner_step(uint32_t in_edx, uint32_t arg_0x4, uin
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 == 0u) goto L_10291f13;
     ecx = arg_0x4;
     if (arg_0x8 == 0u) goto L_10291f13;

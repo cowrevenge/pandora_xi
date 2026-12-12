@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(XI_PTR(unsigned char *, arg3) + (4)) != 2u) goto L_101fb7c9;
     if ((XI_GLOBAL(uint32_t, 0x105781f8u)) == 0u)
     {

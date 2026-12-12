@@ -22,7 +22,6 @@ uint32_t ebx;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_divs(arg_0x8, 0x20u);
     t2 = xi_mods(arg_0x8, 0x20u);
     t3 = xi_divs(arg_0x8, 0x20u);

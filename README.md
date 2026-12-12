@@ -140,37 +140,38 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 35.0% native, 21.9% judged gold
+## Pandora XI: 40.9% native, 22.0% judged gold
 
 x64 DLL: LINKED (9,001 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 8,889 units on disk)
 
 ```
-native   #######.............  35.0%  7,527 / 21,505 functions
-judged   ####................  21.9%  4,719 / 21,505
+native   ########............  40.9%  8,795 / 21,505 functions
+judged   ####................  22.0%  4,734 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 7,527 | 35.0% |
-| of which judged gold | 4,719 | 62.7% |
-| compiled x64, not judged yet | 4,170 | 19.4% |
-| judged, failed (vendor lift is the reference) | 2,670 | 12.4% |
-| still vendor lift, not native yet | 13,978 | 65.0% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 8,795 | 40.9% |
+| of which judged gold | 4,734 | 53.8% |
+| compiled x64, not judged yet | 4,155 | 19.3% |
+| judged, failed (vendor lift is the reference) | 2,778 | 12.9% |
+| still vendor lift, not native yet | 12,710 | 59.1% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 1,362 still guest-shaped and listed) | 8,889 |
+| Units on disk (generated, incl. 94 still guest-shaped and listed) | 8,889 |
 | Registry entries (what nativeize shipped) | 8,889 |
 | Classes typed / total known | 431 / 497 |
 | Fields typed (pointer / float / int) | 546 / 453 / 2,908 |
 | Unknown fields | 2,041 |
 | Conflicts | 1,015 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 48,095 |
+| HAZARDS.csv rows | 47,821 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 2,903 | guest plumbing left after rewrite 1,303 | SIMD state not modelled 152 | callee 0x102858b0 not native yet (cow_cdecl); ca 121 | callee 0x10118f70 not native yet (cow_call_regs) 103 | callee 0x10014cf0 not native yet (cow_call_regs) 96
 
@@ -183,6 +184,7 @@ Two numbers on purpose: **native** is what the tree proves about itself (classif
 sabotage control. Compiled is a third: x64 8,889 ok / 0 fail, x86 8,889 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

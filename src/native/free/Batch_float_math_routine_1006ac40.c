@@ -9,7 +9,6 @@ void Batch_float_math_routine(uint32_t arg1, float arg_0x8, double *pnx_st, unsi
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d1;
     double d2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x8));
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0x3f800000u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));

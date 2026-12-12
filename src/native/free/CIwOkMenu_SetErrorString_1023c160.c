@@ -11,7 +11,6 @@ void CIwOkMenu_SetErrorString(unsigned char *self, uint32_t arg1, uint32_t in_ec
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t edx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (20)) != 0u)
     {
         edx = in_edx;

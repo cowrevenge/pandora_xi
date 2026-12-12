@@ -12,7 +12,6 @@ void XiEvent_CodeCall(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uin
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (in_eax & 0xffff0000u) | (uint16_t)(xi_ld16(self + (598)) + 3u);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));

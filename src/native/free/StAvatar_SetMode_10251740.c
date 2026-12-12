@@ -11,7 +11,6 @@ void StAvatar_SetMode(unsigned char *self, uint32_t arg1, uint32_t in_edx)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t edx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 >= 0)
     {
         if ((int32_t)arg1 < 3)

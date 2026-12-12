@@ -21,7 +21,6 @@ unsigned af;
     uint32_t t1;
     uint32_t t2;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg2 > arg5 * 4u - arg4)
     {
         esi = arg5 * 4u - arg4;

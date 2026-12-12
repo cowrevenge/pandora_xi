@@ -18,7 +18,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((self->field_0x89c) == 2u) goto L_101d8942;
     return in_eax & 0xffffff00u;
 L_101d8942: ;

@@ -9,7 +9,6 @@ void YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string_b
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (((XI_GLOBAL(uint32_t, 0x1047bcb8u)) & 8u) != 0u) goto L_100571de;
     ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bcb8u));
     XI_GLOBAL(uint32_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 8u));

@@ -30,7 +30,6 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x106643a8u));

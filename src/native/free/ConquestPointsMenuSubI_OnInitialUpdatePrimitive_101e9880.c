@@ -39,7 +39,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));

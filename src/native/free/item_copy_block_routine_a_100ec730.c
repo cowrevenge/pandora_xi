@@ -14,7 +14,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 != 0u)
     {
         edx = arg_0x4;

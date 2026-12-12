@@ -10,7 +10,6 @@ uint32_t FDtCondition_Eval_shared_step(unsigned char *self, uint32_t in_edx, uin
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint32_t)(uintptr_t)(self) == arg_0x4) goto L_101095f6;
     eax = arg_0x4;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) == 0u) goto L_101095eb;

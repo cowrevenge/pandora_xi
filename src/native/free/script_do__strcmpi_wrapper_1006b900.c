@@ -20,7 +20,6 @@ unsigned af;
     uint32_t t2;
     uint32_t t3;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1006b940u)(arg1, 0u);
     t2 = in_ecx;

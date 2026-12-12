@@ -9,7 +9,6 @@ void XiEvent_CodeGetLanguageId(unsigned char *self, uint32_t in_edx)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t edx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));

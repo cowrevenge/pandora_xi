@@ -24,7 +24,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     esi = 0u;
     loc_1c = xi_ld32(pnx_sp0 + (-28)) & 0xffffff00u;
     loc_4 = xi_ld32(pnx_sp0 + (-4)) & 0xffffff00u;

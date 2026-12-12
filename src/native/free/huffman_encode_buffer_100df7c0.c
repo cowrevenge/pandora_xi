@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100df7c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "huffman_encode_buffer_100df7c0.h"
-#include "huffman_encode_buffer_inner_step_100df6e0.h"
 
 uint32_t huffman_encode_buffer(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df)
 {
@@ -17,7 +16,6 @@ uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg4 * 8u - 8u;
     if (arg2 == 0u)
     {
@@ -35,7 +33,7 @@ L_100df7e5: ;
     ebx = eax + xi_ld32(XI_PTR(unsigned char *, arg5 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi)) * 4u + 0x600u));
     t2 = arg5 + ecx * 4u + 0x200u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    huffman_encode_buffer_inner_step(arg3 + 1u, arg4 - 1u, eax, t2, 4u, 0u, edx);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100df6e0u)(arg3 + 1u, arg4 - 1u, eax, t2, 4u, 0u, edx);
     if (edi + 1u < arg2)
     {
         eax = ebx;

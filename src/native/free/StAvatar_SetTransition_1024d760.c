@@ -9,7 +9,6 @@ uint32_t StAvatar_SetTransition(uint32_t arg1, uint32_t arg2, uint32_t arg3, flo
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d1;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg3 > 1)
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));

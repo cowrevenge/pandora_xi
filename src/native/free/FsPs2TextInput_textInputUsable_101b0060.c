@@ -21,7 +21,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, 0x10621838u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
     t2 = machine_edx;
     if ((uint8_t)t1 != 0u)

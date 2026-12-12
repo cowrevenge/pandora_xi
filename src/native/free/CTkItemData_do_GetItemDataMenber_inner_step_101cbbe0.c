@@ -10,7 +10,6 @@ uint32_t CTkItemData_do_GetItemDataMenber_inner_step(uint32_t arg2, uint32_t in_
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 == 0u) goto L_101cbc07;
     ecx = arg_0x4;
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) < 513) goto L_101cbc07;

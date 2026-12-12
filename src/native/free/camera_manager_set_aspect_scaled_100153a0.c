@@ -9,7 +9,6 @@ void camera_manager_set_aspect_scaled(float arg_0x4, float arg_0x8, double *pnx_
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d1;
     uint32_t eax;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x104568fcu)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x104568fcu));

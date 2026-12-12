@@ -10,7 +10,6 @@ void CTkMenuWind_CTkMenuWind_send_trade_reply(uint32_t in_eax, uint32_t arg_0x4,
     unsigned char *const pnx_sp0 = pnx_frame + 40;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     if ((int32_t)arg_0x4 < 0)
     {

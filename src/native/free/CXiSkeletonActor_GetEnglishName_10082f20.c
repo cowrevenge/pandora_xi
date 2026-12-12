@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     XI_GLOBAL(uint32_t, 0x1047d580u) = (uint8_t)(0u);
 ;
     if (xi_ld32(self + (112)) == 0u) goto L_10082f58;

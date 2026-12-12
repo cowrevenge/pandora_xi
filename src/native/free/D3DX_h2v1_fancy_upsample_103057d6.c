@@ -20,7 +20,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x10;
     arg_0x10 = (uint32_t)(0u);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (272)) <= 0)

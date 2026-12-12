@@ -11,7 +11,6 @@ uint32_t TextInputFiles_CandidatesCtor(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
     uint32_t edx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st8(self + (1), (uint8_t)(0u));
     xi_st8(self + (2), (uint8_t)(0u));
     xi_st8(self + (3), (uint8_t)(0u));

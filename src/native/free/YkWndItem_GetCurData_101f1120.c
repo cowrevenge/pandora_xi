@@ -12,7 +12,6 @@ uint32_t YkWndItem_GetCurData(unsigned char *self)
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
     if (xi_ld32(self + (88)) == 0u) goto L_101f114d;

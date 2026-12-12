@@ -18,7 +18,6 @@ double d1;
     double d7;
     double d8;
     double d9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = (double)arg_0x18;
     d2 = xi_fr(pnx_fcw, (double)arg_0x18 * xi_fr(pnx_fcw, d1 * d1));
     d3 = xi_fr(pnx_fcw, d1 * d1);

@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((YmSoundElem_find_previous_in_list((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     if (t1 == 0u) goto L_100369ba;

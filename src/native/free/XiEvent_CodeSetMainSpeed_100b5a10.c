@@ -9,7 +9,6 @@ void XiEvent_CodeSetMainSpeed(unsigned char *self, double *pnx_st, unsigned *pnx
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d2;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(1u);
     d2 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x1032a378u)));

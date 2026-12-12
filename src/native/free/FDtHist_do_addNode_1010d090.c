@@ -8,7 +8,6 @@ uint32_t FDtHist_do_addNode(unsigned char *self, uint32_t arg1, uint32_t arg2, u
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(self + (12), (uint32_t)(0u));
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st32(self + (16), (uint32_t)(0u));

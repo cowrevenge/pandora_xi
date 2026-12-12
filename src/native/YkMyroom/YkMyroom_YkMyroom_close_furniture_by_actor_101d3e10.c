@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg2 >= 0) goto L_101d3e3c;
     *out_eax = arg1;
     *out_edx = arg3;

@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (368)) == 0x1cu)
     {
         eax = xi_ld32(self + (368));

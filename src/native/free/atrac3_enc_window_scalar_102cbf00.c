@@ -22,7 +22,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = arg_0x4;
     loc_4 = 0x20u;
 L_102cbf13: ;

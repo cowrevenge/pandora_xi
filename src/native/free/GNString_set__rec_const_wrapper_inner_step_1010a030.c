@@ -12,7 +12,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t esi;
     int64_t q1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 < 0x64u) goto L_1010a070;
     q1 = (uint64_t)cow_mulu(0x51eb851fu, arg1);
     if (cow_qhi(q1) >> 5u < 1u)

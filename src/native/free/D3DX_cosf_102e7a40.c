@@ -7,8 +7,7 @@ uint32_t D3DX_cosf(uint32_t in_eax, float arg_0x4, double *pnx_st, unsigned *pnx
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, cos((double)arg_0x4)));
+xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, cos((double)arg_0x4)));
     return in_eax;
     return 0u;
 }

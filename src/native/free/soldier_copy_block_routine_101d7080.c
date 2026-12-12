@@ -17,7 +17,6 @@ uint32_t ecx;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((YkSoldier_bit_math_small((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));

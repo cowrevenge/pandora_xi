@@ -22,7 +22,6 @@ unsigned af;
     uint32_t t1;
     uint32_t t2;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-1028), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-1032), (uint32_t)(in_edi));
@@ -53,7 +52,7 @@ L_10067da3: ;
     t2 = (XI_GLOBAL(uint32_t, 0x1034f2b8u));
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t2));
     xi_st32(pnx_sp0 + (-1040), xi_ld32(pnx_sp0 + (-1032)));
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-1024))), 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return (uint32_t)(uintptr_t)(self);
     return eax;
 }

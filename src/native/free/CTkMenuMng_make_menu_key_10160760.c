@@ -28,7 +28,6 @@ unsigned af;
     uint32_t t4;
     uint32_t t5;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) != 0x20u)
     {
         edx = arg2;

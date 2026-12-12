@@ -11,7 +11,6 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t edi;
     uint32_t esi;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (4)) != 0u)
     {
         eax = xi_ld32(self + (4));

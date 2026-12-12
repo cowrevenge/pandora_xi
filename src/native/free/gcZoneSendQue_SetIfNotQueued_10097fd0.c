@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     XI_GLOBAL(uint32_t, 0x10487ea4u) = (uint32_t)(arg1);
 ;
     *out_ecx = (uint32_t)(uintptr_t)(self);

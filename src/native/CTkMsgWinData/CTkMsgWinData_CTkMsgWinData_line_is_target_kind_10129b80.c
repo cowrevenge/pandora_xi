@@ -13,7 +13,6 @@ uint32_t CTkMsgWinData_CTkMsgWinData_line_is_target_kind(uint32_t arg1, uint32_t
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int8_t)(arg1 >> 8u) >= 0) goto L_10129b8d;
     return arg1 & 0xffffff00u;
 L_10129b8d: ;

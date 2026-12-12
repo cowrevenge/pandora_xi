@@ -24,7 +24,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg_0x4 >= (int32_t)arg2)
     {
     loc_4 = (uint32_t)(uintptr_t)(self);

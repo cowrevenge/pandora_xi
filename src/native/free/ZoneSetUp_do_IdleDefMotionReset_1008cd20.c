@@ -12,7 +12,6 @@ uint32_t ecx;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(self + (292));
     xi_st16(self + (352), (uint16_t)((uint16_t)arg1));
     t2 = (t1 & 0xffff00ffu) | (t1 >> 8u & 0x7fu) << 8u;

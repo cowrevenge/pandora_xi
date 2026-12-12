@@ -15,7 +15,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) != 1u) goto L_100df64d;
     edx = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
     t1 = arg_0x8 - 8u;

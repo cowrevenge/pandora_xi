@@ -11,7 +11,6 @@ uint32_t KzObject_fn_1002a9b0(struct KzObject *self, uint32_t arg1)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (Skel_GetRecordAt(arg1, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), 0u, &pnx_callee_eax), 0u);
     if (t1 != 0u)

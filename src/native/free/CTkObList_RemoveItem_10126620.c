@@ -18,7 +18,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
@@ -29,7 +28,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     t1 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
-    t2 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), in_edx, &pnx_callee_edx);
+    t2 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), in_edx, &pnx_callee_edx);
     t3 = machine_edx;
     if (t2 == 0u) goto L_10126656;
     eax = t2;
@@ -41,7 +40,7 @@ L_1012663e: ;
     *out_eax = eax;
     t4 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), edx, &pnx_callee_edx);
+    t5 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edx, &pnx_callee_edx);
     t6 = machine_edx;
     if (t5 != 0u)
     {

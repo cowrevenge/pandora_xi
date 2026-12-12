@@ -9,7 +9,6 @@ uint32_t free_sptype_1031f64b(uint32_t arg1, uint32_t arg2, uint32_t arg_0xa, ui
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
     uint32_t loc_8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg2 != 0x7ff00000u) goto L_1031f662;
     if (arg1 != 0u) goto L_1031f674;
     loc_8 = 1u;

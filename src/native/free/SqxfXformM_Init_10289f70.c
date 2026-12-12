@@ -9,7 +9,6 @@ void SqxfXformM_Init(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4)
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x4;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0xc0001u));
     xi_st32(XI_PTR(unsigned char *, t1) + (8), (uint32_t)(0x10289fc0u));

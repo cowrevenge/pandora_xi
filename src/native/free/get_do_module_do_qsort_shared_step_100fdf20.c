@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg2 == 0u)
     {
         eax = in_eax;

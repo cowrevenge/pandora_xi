@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) == 1u)
     {
         ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) - 1u;

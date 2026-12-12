@@ -20,7 +20,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebp));
     if ((uint16_t)arg_0xc == 0u) goto L_100fd80d;

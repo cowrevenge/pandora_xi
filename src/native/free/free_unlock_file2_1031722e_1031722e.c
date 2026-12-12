@@ -12,7 +12,6 @@ void free_unlock_file2_1031722e(unsigned char *self, uint32_t arg1, uint32_t arg
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 >= 20) goto L_10317242;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     free_unlock_1031d077(arg1 + 0x1cu, in_eax, in_edx, &pnx_callee_eax, &pnx_callee_edx);

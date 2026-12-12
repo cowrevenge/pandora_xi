@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (92)) & 1u << ((XI_GLOBAL(uint32_t, 0x10485640u)) & 0x1fu)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x10485640u));

@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10023010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyModelDt_PrepareRenderState_inner_step_a_10023010.h"
-#include "CYyModelDt_PrepareRenderState_inner_step_shared_step_10022fd0.h"
 
 uint32_t CYyModelDt_PrepareRenderState_inner_step_a(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -31,7 +30,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(self + (52)) & 1u)
     {
         eax = 0u;
@@ -57,7 +55,7 @@ L_10023043: ;
             *out_edx = edx;
             t1 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t2 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi - 0x1cu, t1);
+            t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10022fd0u)(esi - 0x1cu, t1);
             t3 = machine_edx;
             if ((uint8_t)t2 == 0u)
             {
@@ -73,7 +71,7 @@ L_10023043: ;
                 *out_eax = t6;
                 *out_edx = t4;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t7 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi + 4u, t6);
+                t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10022fd0u)(esi + 4u, t6);
                 t8 = machine_edx;
                 if ((uint8_t)t7 == 0u)
                 {
@@ -89,7 +87,7 @@ L_10023043: ;
                     *out_eax = t11;
                     *out_edx = t9;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t12 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi + 0x24u, t11);
+                    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10022fd0u)(esi + 0x24u, t11);
                     t13 = machine_edx;
                     if ((uint8_t)t12 == 0u)
                     {

@@ -29,7 +29,6 @@ uint32_t cf;
     uint32_t t7;
     uint32_t t8;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld8(XI_PTR(unsigned char *, arg_0x8) + (2)) & 3u;
     t2 = arg_0x8;
     t3 = arg_0x4;

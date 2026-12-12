@@ -31,7 +31,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     if (xi_ld32(self + (8)) != 0u)
@@ -120,7 +119,7 @@ L_101a70f1: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t15 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 4u, 0xfu, (uint32_t)(uintptr_t)(self), 0x101a7090u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0x14au, 0xfu, 0x114u, 0u, eax, &pnx_callee_eax));
+    t15 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 4u, 0xfu, (uint32_t)(uintptr_t)(self), 0x101a7090u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0x14au, 0xfu, 0x114u, 0u, eax, &pnx_callee_eax));
                 t16 = machine_edx;
                 eax = t15;
                 edx = t16;

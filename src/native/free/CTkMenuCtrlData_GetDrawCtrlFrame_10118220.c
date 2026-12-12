@@ -13,8 +13,7 @@ uint32_t CTkMenuCtrlData_GetDrawCtrlFrame(unsigned char *self, uint32_t eax, uin
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
+esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
     const uint32_t local = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));   /* original [esp + 4] after push ecx / push esi */
 
 

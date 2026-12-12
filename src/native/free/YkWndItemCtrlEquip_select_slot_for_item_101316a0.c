@@ -23,7 +23,6 @@ uint32_t cf;
     uint32_t t4;
     uint32_t t5;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st16(self + (32), (uint16_t)(0u));
     if (arg1 == 0u) goto L_10131766;
     if (arg2 == 0u) goto L_10131766;

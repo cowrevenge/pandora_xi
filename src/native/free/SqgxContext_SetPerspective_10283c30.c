@@ -23,7 +23,6 @@ double d1;
     double d7;
     double d8;
     double d9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = (double)arg_0x4;
     xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (684), (uint32_t)((float)d1));
     d2 = xi_fr(pnx_fcw, tan(xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10340b70u)))));

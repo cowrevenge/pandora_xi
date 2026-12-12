@@ -14,7 +14,6 @@ uint32_t eax;
     uint32_t edi;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     fn_10312090((uint32_t)(uintptr_t)(self), arg1, 0xfu, arg1, in_edx, &pnx_callee_edx);

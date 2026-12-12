@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100037d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "debug_report_error_100037d0.h"
-#include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "fn_10312090_10312090.h"
 
 void debug_report_error(unsigned char *self, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14)
@@ -20,7 +19,6 @@ double d1;
     uint32_t t5;
     uint32_t t6;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (12)) == 0u) goto L_10003889;
     ecx = xi_ld32(self + (12));
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) <= 0x900u)
@@ -30,7 +28,7 @@ double d1;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    (ErrorReport_NoOpVarargsA(), 0u);
+    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
     return;
 L_10003809: ;
     d1 = (double)arg_0x8;

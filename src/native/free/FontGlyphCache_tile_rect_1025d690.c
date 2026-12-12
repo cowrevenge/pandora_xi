@@ -21,7 +21,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(self + (60));
     t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3) + (2));
     t3 = xi_ld32(self + (72));

@@ -8,7 +8,6 @@ void free_load_CW_1031b195(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x6, 
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x4;
     arg_0x6 = (uint32_t)((t1 & 0x300u) | 0x7fu);
     *out_fcw = arg_0x6;

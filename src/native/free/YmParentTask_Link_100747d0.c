@@ -9,7 +9,6 @@ void YmParentTask_Link(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4)
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 == 0u) goto L_100747e6;
     ecx = arg_0x4;
     xi_st32(self + (16), (uint32_t)(ecx));

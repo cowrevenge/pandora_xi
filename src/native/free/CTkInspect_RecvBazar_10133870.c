@@ -2,7 +2,6 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_RecvBazar_10133870.h"
 #include "YkWndBazarMessage_SetMessage_101ddae0.h"
-#include "menu_itemctrl_fn_100e5700_100e5700.h"
 
 uint32_t CTkInspect_RecvBazar(uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -20,9 +19,8 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
-    t1 = (menu_itemctrl_fn_100e5700(&pnx_callee_eax), 0u);
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x100e5700u)();
     t2 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t1 * 4u)) == 0u)
     {

@@ -10,7 +10,6 @@ uint32_t FDtXi_fn_10114b40(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x104e1b6cu)) == 0u) goto L_10114b5a;
     ecx = (XI_GLOBAL(uint32_t, 0x104e1b6cu));
     *out_eax = arg2;

@@ -20,7 +20,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((arg1 & 2u) == 0u) goto L_101b4892;
     t1 = xi_ld32(self + (-4));
     if ((int32_t)(t1 - 1u) < 0)

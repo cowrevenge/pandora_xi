@@ -24,7 +24,6 @@ unsigned af;
     uint32_t t4;
     uint32_t t5;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(XI_PTR(unsigned char *, arg3) + (4)) <= (XI_GLOBAL(uint32_t, 0x104e1710u)))
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));

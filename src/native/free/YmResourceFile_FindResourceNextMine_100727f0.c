@@ -14,7 +14,6 @@ uint32_t YmResourceFile_FindResourceNextMine(uint32_t arg4, uint32_t arg5, uint3
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg5 != 0xffffffffu) goto L_10072819;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));

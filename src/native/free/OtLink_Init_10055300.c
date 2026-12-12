@@ -24,7 +24,6 @@ double d11;
     uint32_t t6;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x4;
     t2 = arg_0x8;
     t3 = arg_0xc;

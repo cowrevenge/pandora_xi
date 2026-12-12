@@ -19,7 +19,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
     ecx = 8u;
     edx = (in_edx & 0xffffff00u) | 1u;

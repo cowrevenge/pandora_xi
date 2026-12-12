@@ -3,7 +3,6 @@
 #include "FsTextInput_copyDecidedString_101b5bc0.h"
 #include "FsPhraseConstructor_getIndexedStringLen_101ac200.h"
 #include "FsTextInput_GetActiveBuffer_101ac1b0.h"
-#include "TextInputFiles_Nop_101908d0.h"
 
 uint32_t FsTextInput_copyDecidedString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -20,7 +19,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (61704)) == 1u) goto L_101b5c14;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
@@ -47,7 +45,7 @@ L_101b5c14: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (TextInputFiles_Nop(), 0u);
+    t4 = ((uint32_t (*)(void))(uintptr_t)0x101908d0u)();
     t5 = machine_edx;
     *out_edx = t5;
     return 0xffffffffu;

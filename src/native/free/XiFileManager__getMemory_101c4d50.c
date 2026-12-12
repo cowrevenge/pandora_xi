@@ -13,7 +13,6 @@ uint32_t XiFileManager__getMemory(uint32_t arg1, uint32_t arg2, uint32_t in_eax,
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0u) goto L_101c4d6c;
     if (arg2 == 0u) goto L_101c4d6c;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

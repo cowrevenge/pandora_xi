@@ -15,7 +15,6 @@ uint32_t cf;
     uint32_t edi;
     uint32_t t1;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 == 0u)
     {
         eax = in_eax;

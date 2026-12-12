@@ -12,8 +12,7 @@ uint32_t CTkMenuCtrlData_GetCursolShape(unsigned char *self, uint32_t ecx, uint3
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    /* Original stack layout:
+/* Original stack layout:
        [(uint32_t)(uintptr_t)(pnx_sp0 + (0))]      return address
        [(uint32_t)(uintptr_t)(pnx_sp0 + (-4))]    saved ecx / local node pointer
        [(uint32_t)(uintptr_t)(pnx_sp0 + (-8))]    saved esi

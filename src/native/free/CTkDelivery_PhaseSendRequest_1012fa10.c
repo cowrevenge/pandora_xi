@@ -14,7 +14,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d8u;
     esi = 0u;
 L_1012fa22: ;

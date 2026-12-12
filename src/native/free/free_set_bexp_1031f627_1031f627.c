@@ -9,7 +9,6 @@ uint32_t free_set_bexp_1031f627(unsigned char *self, uint32_t arg3, uint32_t in_
     unsigned char *const pnx_sp0 = pnx_frame + 44;
 double d1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(uintptr_t)(self));

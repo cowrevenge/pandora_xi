@@ -11,7 +11,6 @@ uint32_t get_do_get_job_level_wrapper_b_inner_step_a(unsigned char *self, uint32
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0u) goto L_10230edb;
     return arg1 & 0xffffff00u;
 L_10230edb: ;

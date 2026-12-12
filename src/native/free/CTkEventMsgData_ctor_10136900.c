@@ -12,7 +12,6 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);

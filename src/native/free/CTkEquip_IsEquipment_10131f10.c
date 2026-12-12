@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld16(self + (26)) == 0u) goto L_10131f53;
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x22u);
     ecx = (uint32_t)(uintptr_t)(self);

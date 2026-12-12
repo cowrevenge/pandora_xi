@@ -9,7 +9,6 @@ void XiZone_XiZone_GetFog(struct XiZone *self, uint32_t arg4, uint32_t arg5, uin
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg5 == 0u)
     {
         eax = (uint32_t)(uintptr_t)(self);

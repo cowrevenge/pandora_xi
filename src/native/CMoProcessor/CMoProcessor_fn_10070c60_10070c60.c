@@ -12,7 +12,6 @@ double d1;
     uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x8));
     self->field_0x8b8 = (float)((float)d1);
 ;

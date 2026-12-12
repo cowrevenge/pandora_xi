@@ -19,7 +19,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)((YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((uint32_t)(uintptr_t)(self)), 0u));

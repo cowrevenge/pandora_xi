@@ -155,7 +155,6 @@ uint32_t ecx;
     uint32_t t97;
     uint32_t t98;
     uint32_t t99;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_ebp));

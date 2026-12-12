@@ -12,7 +12,6 @@ uint32_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uint32_t in_e
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
     {
         eax = in_eax;

@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (0)) + 1u) >> 1u;
     if ((t1 & 1u) != 1u)
     {

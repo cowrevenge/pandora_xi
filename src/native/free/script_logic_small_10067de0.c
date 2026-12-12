@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
     {
         edx = in_edx;

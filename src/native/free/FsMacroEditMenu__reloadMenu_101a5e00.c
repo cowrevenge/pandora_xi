@@ -27,7 +27,6 @@ uint32_t ebp;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = -((uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (12)) - 1u) != 0u) & 0xau;
     t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));

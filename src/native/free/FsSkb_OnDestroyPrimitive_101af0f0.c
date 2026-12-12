@@ -32,7 +32,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (8)) == 0u)
     {
         eax = xi_ld32(self + (8));

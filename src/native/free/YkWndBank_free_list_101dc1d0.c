@@ -10,7 +10,6 @@ void YkWndBank_free_list(unsigned char *self, uint32_t in_eax, uint32_t in_edx, 
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (84)) == 0u)
     {
         eax = xi_ld32(self + (84));

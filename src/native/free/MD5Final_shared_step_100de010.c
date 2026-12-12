@@ -162,7 +162,6 @@ uint32_t t1;
     uint32_t t97;
     uint32_t t98;
     uint32_t t99;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (0));
     t2 = arg_0x8;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (12));

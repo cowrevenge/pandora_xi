@@ -10,7 +10,6 @@ uint32_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k(unsigned char *s
 double d2;
     double d3;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10074790u)(arg1);
     xi_st32(self + (64), (uint32_t)(arg4));

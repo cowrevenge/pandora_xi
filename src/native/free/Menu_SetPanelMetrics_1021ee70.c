@@ -10,7 +10,6 @@ void Menu_SetPanelMetrics(uint32_t arg1, uint32_t arg3, float arg_0x4, float arg
 double d1;
     double d2;
     uint32_t eax;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x10666e84u)) != 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x10666e84u));

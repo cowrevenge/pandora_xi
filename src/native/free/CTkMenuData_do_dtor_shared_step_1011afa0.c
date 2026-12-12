@@ -21,7 +21,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((arg1 & 2u) == 0u) goto L_1011afe5;
     if ((int32_t)(xi_ld32(self + (-4)) - 1u) < 0)
     {

@@ -12,7 +12,6 @@ void YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1)
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x10663520u)) == 0u) goto L_101e49c6;
     eax = (XI_GLOBAL(uint32_t, 0x10663520u));
     if ((uint32_t)(int16_t)arg1 - 1u > 3u) goto L_101e49af;

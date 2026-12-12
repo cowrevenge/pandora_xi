@@ -11,7 +11,6 @@ uint32_t StDancer_GetClosestJob(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 44;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     if ((xi_ld8(self + (4)) & 2u) == 0u) goto L_102519b8;

@@ -20,7 +20,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int16_t)xi_ld16(self + (88)) <= 0) goto L_10118a19;
     edx = in_edx;
     edi = 0u;

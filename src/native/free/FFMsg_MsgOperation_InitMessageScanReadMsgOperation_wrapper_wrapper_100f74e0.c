@@ -11,7 +11,6 @@ uint32_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uint
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0u)
     {

@@ -21,7 +21,6 @@ uint32_t t1;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_eax = (XI_GLOBAL(uint32_t, 0x104e2150u));
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x104e2150u));

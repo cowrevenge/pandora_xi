@@ -20,7 +20,6 @@ double d3;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(self + (736));
     t2 = xi_ld32(self + (732));
     d3 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / xi_fr(pnx_fcw, (double)xi_ldf32(self + (752)) * (double)xi_ldf32(self + (744))));

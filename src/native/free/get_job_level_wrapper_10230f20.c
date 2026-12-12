@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230f20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "get_job_level_wrapper_10230f20.h"
-#include "get_job_level_100f0fb0.h"
 
 uint32_t get_job_level_wrapper(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -17,7 +16,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 == 0u)
     {
         eax = arg_0x4;
@@ -41,7 +39,7 @@ L_10230f35: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = get_job_level(t2, eax);
+    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f0fb0u)(t2);
     t4 = in_ecx;
     t5 = machine_edx;
     if (arg_0x4 >= (uint8_t)t3)

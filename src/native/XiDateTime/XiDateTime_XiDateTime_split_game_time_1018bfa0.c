@@ -14,7 +14,6 @@ int64_t q1;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     q1 = (int64_t)cow_muls(0x1b9de7afu, (self->tick_count));
     t2 = (uint32_t)((int32_t)cow_qhi(q1) >> 0x18u);
     t3 = xi_divs((self->tick_count), 0x4f1a00u);

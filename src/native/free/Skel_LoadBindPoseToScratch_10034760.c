@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10034760.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Skel_LoadBindPoseToScratch_10034760.h"
-#include "KzFQuat_fn_10032a70_10032a70.h"
 #include "Quat_SetIdentityChained_10032a40.h"
 
 void Skel_LoadBindPoseToScratch(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -22,12 +21,11 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-20)));
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-16))), eax, edx, &pnx_callee_eax), 0u);
+    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, edx, &pnx_callee_eax), 0u);
     t1 = machine_edx;
     if (xi_ld32(self + (4)) == 0u)
     {
@@ -75,7 +73,7 @@ L_1003478d: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t8 = (KzFQuat_fn_10032a70(), 0u);
+    t8 = ((uint32_t (*)(void))(uintptr_t)0x10032a70u)();
     t9 = machine_edx;
     *out_edx = t9;
     return;

@@ -1,12 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10198240.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsChatFilterConfigMenu__getIcon_10198240.h"
-#include "bitset_test_offset_30_101939a0.h"
-#include "config_bit_test_10193960.h"
 
 uint32_t FsChatFilterConfigMenu__getIcon(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,7 +16,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, 0x10379a28u + arg1 * 4u)) != 0x33u)
     {
         eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x10379a28u + arg1 * 4u));
@@ -47,7 +43,7 @@ L_10198278: ;
     }
     t1 = xi_ld32(self + (56));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = config_bit_test(2u, t1);
+    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193960u)(2u, t1);
     return ((uint8_t)t2 != 0u) + 3u;
 L_1019829f: ;
     if ((uint8_t)eax == 0xbu) goto L_10198312;
@@ -55,7 +51,7 @@ L_1019829f: ;
 L_101982dc: ;
     t5 = xi_ld32(self + (56));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = config_bit_test(eax, t5);
+    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193960u)(eax, t5);
     if ((uint8_t)t6 == 0u) goto L_10198312;
     return 2u;
 L_101982a8: ;
@@ -68,7 +64,7 @@ L_101982a8: ;
     eax = (uint8_t)eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101939a0u)(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u)));
     t4 = in_ecx;
     if ((uint8_t)t3 == 0u)
     {
@@ -81,7 +77,7 @@ L_101982d4: ;
     goto L_101982dc;
 L_101982f7: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax), 0u));
+    t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101939a0u)(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u)));
     if ((uint8_t)t7 == 0u) goto L_10198312;
     return 1u;
 L_10198312: ;

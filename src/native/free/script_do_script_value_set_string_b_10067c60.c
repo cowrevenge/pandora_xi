@@ -10,8 +10,7 @@ uint32_t script_do_script_value_set_string_b(unsigned char *self, uint32_t arg, 
     unsigned char pnx_frame[1112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1072;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    const unsigned char *frame = pnx_sp0 - (1040);
+const unsigned char *frame = pnx_sp0 - (1040);
     const uint32_t buf = (uint32_t)(uintptr_t)(frame) + 0x10u;   /* original buffer is at (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)) */
 
     uint32_t eax;

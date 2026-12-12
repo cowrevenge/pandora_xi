@@ -12,7 +12,6 @@ void YkWndItemSubI_wraps_assign_next_row_index(unsigned char *self, uint32_t in_
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (20)) != xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (96))) goto L_101f375e;
     eax = (XI_GLOBAL(uint32_t, 0x10663740u));
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));

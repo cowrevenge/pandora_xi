@@ -12,7 +12,6 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg1 < 0x14u) goto L_101a861e;
     *out_edx = arg1;
     return in_eax & 0xffffff00u;

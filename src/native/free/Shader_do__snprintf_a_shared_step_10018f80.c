@@ -9,7 +9,6 @@ uint32_t Shader_do__snprintf_a_shared_step(unsigned char *self, uint32_t arg1, u
     unsigned char *const pnx_sp0 = pnx_frame + 64;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));

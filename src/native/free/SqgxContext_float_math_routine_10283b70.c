@@ -18,7 +18,6 @@ double d1;
     double d9;
     uint32_t t10;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10329990u)) / xi_fr(pnx_fcw, (double)arg_0x8 - (double)arg_0x4));
     d2 = xi_fr(pnx_fcw, (double)arg_0x8 - (double)arg_0x4);
     xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (748), (uint32_t)((float)d1));

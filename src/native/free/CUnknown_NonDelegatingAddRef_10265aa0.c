@@ -10,7 +10,6 @@ uint32_t CUnknown_NonDelegatingAddRef(uint32_t arg1, uint32_t in_edx, uint32_t m
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329198u)))(arg1 + 8u);   /* kernel32.dll!InterlockedIncrement */

@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100231f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SkinVerticesSimple_100231f0.h"
-#include "vec3_add_inplace_10026f20.h"
 
 void SkinVerticesSimple(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -22,7 +21,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (XI_GLOBAL(uint32_t, 0x10456e40u)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)) * 0x3cu;
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)) <= 0)
     {
@@ -41,11 +39,11 @@ L_10023222: ;
         *out_ecx = edi - 0xcu;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t2 = (vec3_add_inplace(XI_CAST(uint32_t *, edi - 0xcu), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
+        t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(edi - 0xcu, arg1 + 0x34u);
         t3 = in_ecx;
         t4 = in_edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        (vec3_add_inplace(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(edi, arg1 + 0x34u);
         if ((int32_t)(ebx + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)))
         {
             eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0));
@@ -66,11 +64,11 @@ L_1002325f: ;
         *out_ecx = edi - 0xcu;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        t5 = (vec3_add_inplace(XI_CAST(uint32_t *, edi - 0xcu), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
+        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(edi - 0xcu, arg1 + 0x34u);
         t6 = in_ecx;
         t7 = in_edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        (vec3_add_inplace(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(edi, arg1 + 0x34u);
         if ((int32_t)(ebp + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (2)))
         {
             eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (2));

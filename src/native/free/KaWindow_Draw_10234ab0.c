@@ -67,7 +67,6 @@ double d2;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(self + (0)) >> 1u;
     *out_edx = in_edx;
     d2 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, 0u) * xi_fr(pnx_fcw, (double)arg_0xc - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))));

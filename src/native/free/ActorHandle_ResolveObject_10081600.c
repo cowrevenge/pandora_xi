@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(self + (4)) * 4u)) == 0u) goto L_10081682;

@@ -15,7 +15,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x14;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0xffffffffu));
     xi_st32(XI_PTR(unsigned char *, t1) + (4), (uint32_t)(0xffffffffu));

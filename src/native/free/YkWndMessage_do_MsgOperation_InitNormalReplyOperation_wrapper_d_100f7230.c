@@ -10,7 +10,6 @@ uint32_t YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_d(uint32_
     unsigned char *const pnx_sp0 = pnx_frame + 72;
 uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0u)
     {

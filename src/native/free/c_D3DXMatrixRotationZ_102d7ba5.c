@@ -9,7 +9,6 @@ void c_D3DXMatrixRotationZ(uint32_t arg1, uint32_t in_ebp, float arg_0x8, double
     unsigned char *const pnx_sp0 = pnx_frame + 52;
 double d1;
     double d2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));

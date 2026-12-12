@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = Allocator_Generic(1u, in_eax, in_edx, &pnx_callee_edx);
     t2 = machine_edx;
     if (t1 == 0u)

@@ -35,7 +35,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (in_eax & 0xffffff00u) | xi_ld8(self + (335));
     t2 = xi_ld32(self + (336));
     *out_ecx = t2;

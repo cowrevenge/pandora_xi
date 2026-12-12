@@ -10,7 +10,6 @@ uint32_t FsMacroContainer_setBook(unsigned char *self, uint32_t arg1)
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (7616)) != arg1) goto L_101a2937;
     ecx = xi_ld32(self + (7616));
     return ecx;

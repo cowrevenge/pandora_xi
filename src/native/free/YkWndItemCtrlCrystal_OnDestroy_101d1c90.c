@@ -13,7 +13,6 @@ void YkWndItemCtrlCrystal_OnDestroy(unsigned char *self, uint32_t in_edx, uint32
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     KmItem_SortSet(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e30u))), 0u, 1u);

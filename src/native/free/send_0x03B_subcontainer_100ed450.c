@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (uint8_t)arg4 << 8u | (uint8_t)arg2;
     *out_eax = t1;
     *out_ecx = (uint8_t)arg2;

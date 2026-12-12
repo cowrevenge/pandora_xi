@@ -10,7 +10,6 @@ void CTkPost_syncFocusPostwork(unsigned char *self, uint32_t in_ecx, uint32_t in
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(self + (24)) >= 0)
     {
         eax = xi_ld32(self + (24));

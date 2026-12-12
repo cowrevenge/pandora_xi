@@ -9,7 +9,6 @@ void png_set_sCAL(uint32_t arg1, uint32_t arg2, uint32_t arg3, double arg_0x10, 
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d1;
     double d2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0u)
     {
         if (arg2 != 0u)

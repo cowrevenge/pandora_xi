@@ -10,7 +10,6 @@ void CTkDelivery_PhaseConfirmation(unsigned char *self, uint32_t *out_eax)
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182808)) <= 0) goto L_1012f4eb;
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182808));

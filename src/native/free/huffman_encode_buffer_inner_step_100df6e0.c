@@ -14,7 +14,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((arg_0xc + arg_0x1c + 7u) >> 3u > arg_0x8)
     {
         eax = arg_0xc;

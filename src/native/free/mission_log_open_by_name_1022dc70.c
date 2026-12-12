@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022dc70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "mission_log_open_by_name_1022dc70.h"
-#include "menu_miss00_fn_1022dad0_1022dad0.h"
 
 void mission_log_open_by_name(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -20,7 +19,6 @@ uint32_t cf;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     ecx = (uint32_t)(uintptr_t)(self);
     edx = (uint32_t)(uintptr_t)(self);
     ebx = in_ebx;
@@ -30,7 +28,7 @@ L_1022dc7c: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = menu_miss00_fn_1022dad0(t1);
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1022dad0u)(t1);
     t3 = in_ecx;
     t4 = in_edx;
     if ((uint8_t)t2 == 0u)

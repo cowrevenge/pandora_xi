@@ -19,7 +19,6 @@ unsigned af;
     uint32_t t1;
     uint32_t t2;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(self + (16), (uint32_t)(4u));
     edi = arg1;
     eax = 0u;

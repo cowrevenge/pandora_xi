@@ -9,8 +9,7 @@ void CTkStringDlg_SetCaptionString(unsigned char *self, uint32_t arg1, uint32_t 
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    if (arg1 == 0u) goto L_1014f7f8;
+if (arg1 == 0u) goto L_1014f7f8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     fn_10312090((uint32_t)(uintptr_t)(self + 0x118u), arg1, 0x3fu, (uint32_t)(uintptr_t)(self + 0x118u), in_edx, &pnx_callee_edx);
     xi_st8(self + (343), (uint8_t)(0u));

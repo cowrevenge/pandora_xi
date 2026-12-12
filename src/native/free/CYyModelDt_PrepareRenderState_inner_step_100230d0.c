@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100230d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyModelDt_PrepareRenderState_inner_step_100230d0.h"
-#include "CYyModelDt_PrepareRenderState_inner_step_shared_step_10022fd0.h"
 
 uint32_t CYyModelDt_PrepareRenderState_inner_step(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
@@ -37,14 +36,13 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0xc;
     t2 = xi_ld16(XI_PTR(unsigned char *, arg_0x8) + (0));
     t3 = arg_0x8;
     arg_0xc = (uint32_t)(0u);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = CYyModelDt_PrepareRenderState_inner_step_shared_step(t1, t2);
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10022fd0u)(t1, t2);
     t5 = machine_edx;
     if ((uint8_t)t4 == 0u)
     {
@@ -64,7 +62,7 @@ uint32_t eax;
         t8 = xi_ld16(XI_PTR(unsigned char *, edi) + (2));
         *out_edx = esi + 0x20u;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t9 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi + 0x20u, t8);
+        t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10022fd0u)(esi + 0x20u, t8);
         t10 = machine_edx;
         if ((uint8_t)t9 == 0u)
         {
@@ -79,7 +77,7 @@ uint32_t eax;
             t13 = xi_ld16(XI_PTR(unsigned char *, edi) + (4));
             *out_edx = esi + 0x40u;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t14 = CYyModelDt_PrepareRenderState_inner_step_shared_step(esi + 0x40u, t13);
+            t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10022fd0u)(esi + 0x40u, t13);
             t15 = machine_edx;
             if ((uint8_t)t14 == 0u)
             {
@@ -110,7 +108,7 @@ L_10023171: ;
         t18 = xi_ld16(XI_PTR(unsigned char *, esi) + (-6));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t19 = CYyModelDt_PrepareRenderState_inner_step_shared_step(ebx, t18);
+        t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10022fd0u)(ebx, t18);
         t20 = machine_edx;
         if ((uint8_t)t19 == 0u)
         {

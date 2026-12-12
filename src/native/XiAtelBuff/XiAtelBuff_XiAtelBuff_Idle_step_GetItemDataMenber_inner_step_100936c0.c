@@ -13,7 +13,6 @@ uint32_t t1;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (in_eax & 0xffffff00u) | (self->field_0x213);
     t2 = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (self->field_0x212);
     *out_eax = t1;

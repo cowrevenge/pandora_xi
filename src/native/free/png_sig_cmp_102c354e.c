@@ -12,7 +12,6 @@ uint32_t png_sig_cmp(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(uintptr_t)(self));

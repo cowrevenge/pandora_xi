@@ -11,7 +11,6 @@ void XiEvent_CodeShowHud(unsigned char *self, uint32_t in_edx, uint32_t machine_
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x104e2150u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));

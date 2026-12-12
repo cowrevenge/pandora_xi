@@ -10,7 +10,6 @@ void XiZone_XiZone_GetDirLight(struct XiZone *self, uint32_t arg1, uint32_t arg2
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg3 == 0u)
     {
         eax = (uint32_t)(uintptr_t)(self);

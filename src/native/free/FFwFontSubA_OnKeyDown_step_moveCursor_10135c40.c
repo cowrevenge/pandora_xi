@@ -28,7 +28,6 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (28)) != 2u)
     {
         eax = xi_ld32(self + (28));

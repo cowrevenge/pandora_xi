@@ -18,7 +18,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg6 == 0u)
     {
         edx = (XI_GLOBAL(uint32_t, 0x1047d130u));

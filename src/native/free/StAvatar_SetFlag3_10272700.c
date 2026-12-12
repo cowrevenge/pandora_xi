@@ -10,7 +10,6 @@ void StAvatar_SetFlag3(unsigned char *self, uint32_t arg1)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0xffffffffu) goto L_1027272a;
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099b184u))) + (156)) != 0u)
     {

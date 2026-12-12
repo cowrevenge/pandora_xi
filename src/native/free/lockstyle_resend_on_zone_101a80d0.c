@@ -14,7 +14,6 @@ uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (config_get_value(0xbfu, in_eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);

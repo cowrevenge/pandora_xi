@@ -25,7 +25,6 @@ double d1;
     uint32_t t6;
     double x0;
     double x1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     d1 = (double)arg_0x4;
     if (d1 == (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))

@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bb1a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCompletion_PackEntries_101bb1a0.h"
-#include "FsWordCompletion_IsEntryValid_101bb100.h"
 
 void FsWordCompletion_PackEntries(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -32,7 +31,6 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     ecx = 0u;
     edx = 0u;
     ebx = in_ebx;
@@ -55,7 +53,7 @@ L_101bb1cc: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-        t3 = FsWordCompletion_IsEntryValid(edi);
+        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101bb100u)(edi);
         t4 = in_ecx;
         t5 = in_edx;
         if ((uint8_t)t3 == 0u)

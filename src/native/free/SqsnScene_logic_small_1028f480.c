@@ -8,7 +8,6 @@ void SqsnScene_logic_small(uint32_t arg1, uint32_t arg2, float arg_0xc, uint32_t
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = (double)arg_0xc;
     xi_stf32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72))), (uint32_t)((float)d1));
     *out_edx = arg2 * 0xbu;

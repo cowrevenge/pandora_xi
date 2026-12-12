@@ -15,7 +15,6 @@ uint32_t edi;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     (XiFileBase_ctor_wrapper_a((uint32_t)(uintptr_t)(self + 0x18u), 0u, (uint32_t)(uintptr_t)(self + 0x18u), edx, &pnx_callee_eax), 0u);

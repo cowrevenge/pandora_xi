@@ -24,7 +24,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = in_eax;
     edx = in_edx;
     ebp = 0u;

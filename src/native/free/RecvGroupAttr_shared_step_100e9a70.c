@@ -19,7 +19,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-112), (uint32_t)(in_ebx));
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_100e9c42;

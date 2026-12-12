@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 != 0u)
     {
         eax = arg_0x4;

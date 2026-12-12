@@ -15,7 +15,6 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x1047bcb8u)) & 1u) goto L_100570ee;
     ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bcb8u));
     XI_GLOBAL(uint32_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 1u));

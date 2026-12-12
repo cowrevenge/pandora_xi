@@ -27,7 +27,6 @@ unsigned af;
     uint32_t t6;
     uint32_t t7;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));

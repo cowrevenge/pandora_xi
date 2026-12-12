@@ -12,7 +12,6 @@ uint32_t XiEvent_XiEvent_push_frame(struct XiEvent *self, uint32_t arg1)
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 >= 0) goto L_100b3842;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (XiEvent_XiEvent_reset_frame_stack((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);

@@ -10,7 +10,6 @@ void YmSoundElem_init_globals_inner_step(unsigned char *self, uint32_t arg1, uin
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
     uint32_t edx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg2 != 1u)
     {
         ecx = xi_ld32(self + (4)) & ~(1u << (arg1 & 0x1fu));

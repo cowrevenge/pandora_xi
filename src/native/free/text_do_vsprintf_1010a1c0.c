@@ -13,7 +13,6 @@ void text_do_vsprintf(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *o
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-2052), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
     xi_st32(pnx_sp0 + (-2056), (uint32_t)(arg2));

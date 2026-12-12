@@ -10,7 +10,6 @@ void YmCameraTask_wraps_EvalCubicSegment_wrapper_f(unsigned char *self, uint32_t
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_eax = arg2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));

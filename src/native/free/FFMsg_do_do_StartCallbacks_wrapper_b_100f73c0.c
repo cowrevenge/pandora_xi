@@ -11,7 +11,6 @@ uint32_t FFMsg_do_do_StartCallbacks_wrapper_b(uint32_t arg4, uint32_t arg3, uint
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0u)
     {

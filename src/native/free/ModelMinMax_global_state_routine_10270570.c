@@ -14,7 +14,6 @@ uint32_t ecx;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0xffffffffu)
     {
         ecx = arg1;

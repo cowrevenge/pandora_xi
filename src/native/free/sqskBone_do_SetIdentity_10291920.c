@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10291920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqskBone_do_SetIdentity_10291920.h"
-#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 
 void sqskBone_do_SetIdentity(uint32_t arg1, uint32_t arg2)
 {
@@ -23,7 +22,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (144)) != 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (144));
@@ -48,7 +46,7 @@ uint32_t eax;
     return;
 L_1029197a: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (SqMatrixConnect_SetIdentity(arg1 + 0x1cu, eax, 0u, 0u), 0u);
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x1027ebf0u)(arg1 + 0x1cu);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (132)) != 0u)
     {
         xi_st32(XI_PTR(unsigned char *, arg1) + (92), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (0))));

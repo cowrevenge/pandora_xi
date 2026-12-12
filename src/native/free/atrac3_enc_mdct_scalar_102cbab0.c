@@ -59,7 +59,6 @@ double d1;
     uint32_t t40;
     uint32_t t41;
     double x0;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-4140), (uint32_t)(in_esi));

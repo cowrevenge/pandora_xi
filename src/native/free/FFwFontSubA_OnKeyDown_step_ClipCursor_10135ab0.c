@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135ab0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwFontSubA_OnKeyDown_step_ClipCursor_10135ab0.h"
+#include "CTkInspect_do_ntTimeNowGet_wrapper_b_10135f00.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YkWndItemCtrlEquip_select_slot_for_item_101316a0.h"
 #include "YmSePlayBeep_10037c50.h"
@@ -8,9 +9,12 @@
 void FFwFontSubA_OnKeyDown_step_ClipCursor(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -44,7 +48,6 @@ uint32_t cf;
     uint32_t t8;
     uint32_t t9;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (28)) != 2u)
     {
         eax = xi_ld32(self + (28));
@@ -117,7 +120,7 @@ L_10135b13: ;
 L_10135b50: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10135f00u)(loc_c, loc_8);
+    t13 = (uint32_t)(uintptr_t)(CTkInspect_do_ntTimeNowGet_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_c, loc_8, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t14 = in_ecx;
     t15 = machine_edx;
     if ((uint8_t)t13 != 0u)

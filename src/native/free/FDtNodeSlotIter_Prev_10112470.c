@@ -12,7 +12,6 @@ uint32_t FDtNodeSlotIter_Prev(unsigned char *self, uint32_t in_eax, uint32_t in_
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(self + (5)) == 0u)
     {
         eax = (in_eax & 0xffffff00u) | xi_ld8(self + (5));

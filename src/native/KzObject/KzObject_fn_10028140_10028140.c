@@ -13,7 +13,6 @@ void KzObject_fn_10028140(struct KzObject *self, uint32_t arg1, uint32_t in_edi,
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
@@ -26,6 +25,6 @@ uint32_t t1;
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
-    t3 = (KzObject_GetTargetableElemPos(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t3 = (KzObject_GetTargetableElemPos(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return;
 }

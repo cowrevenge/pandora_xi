@@ -15,7 +15,6 @@ double d3;
     uint32_t t4;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x4;
     t2 = (uint8_t)(t1 >> 0x10u);
     d3 = (double)(XI_GLOBAL(uint32_t, 0x10329e94u));

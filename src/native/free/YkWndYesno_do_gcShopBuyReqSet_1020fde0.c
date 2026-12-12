@@ -14,7 +14,6 @@ uint32_t t1;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg2 != 0u)
     {
         t1 = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664518u))) + (17));

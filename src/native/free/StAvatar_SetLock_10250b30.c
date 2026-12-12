@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10250b30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_SetLock_10250b30.h"
-#include "Mdl_SetSlotLock_102701d0.h"
 
 uint32_t StAvatar_SetLock(uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
@@ -18,7 +17,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -54,7 +52,7 @@ L_10250b91: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, 0x103890f8u + xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) * 0x24u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    (Mdl_SetSlotLock(ecx, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0x3f91361eu, 1u), 0u);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102701d0u)(ecx, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0x3f91361eu, 1u);
     return 0u;
 L_10250b6f: ;
     if (arg3 == 0u) goto L_10250b87;
@@ -83,7 +81,7 @@ L_10250be4: ;
         xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (Mdl_SetSlotLock(eax, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, 0u), 0u);
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102701d0u)(eax, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, 0u);
     }
 L_10250c1a: ;
     return 0u;

@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(self + (85)) == 0u) goto L_1019ea1e;
     eax = 0u;
 L_1019ea0d: ;

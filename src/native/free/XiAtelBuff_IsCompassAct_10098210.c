@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(self + (238)) == 0u)
     {
         eax = (in_eax & 0xffffff00u) | xi_ld8(self + (238));

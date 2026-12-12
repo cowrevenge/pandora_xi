@@ -1,11 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020be90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMain_fn_1020be90_1020be90.h"
-#include "get_font_by_index_101c8c30.h"
 
 void YkWndSearchMain_fn_1020be90(struct YkWndSearchMain *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,15 +24,14 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t4 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
     eax = t4;
     ecx = 0x103859bcu;
     edx = (uint32_t)(uintptr_t)(self) + 0x898u;
@@ -51,7 +48,7 @@ L_1020beb4: ;
     edx = edx + 4u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    t6 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
     eax = t6;
     ecx = 0x103859d4u;
     edx = (uint32_t)(uintptr_t)(self) + 0x8c8u;
@@ -68,7 +65,7 @@ L_1020bee3: ;
     edx = edx + 4u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = (get_font_by_index(3u, &pnx_callee_eax), 0u);
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(3u);
     eax = t8;
     ecx = 0x103859e8u;
     edx = (uint32_t)(uintptr_t)(self) + 0x8f0u;
@@ -87,7 +84,7 @@ L_1020bf12: ;
 ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
     eax = t10;
     ecx = 0x103859f0u;
     edx = (uint32_t)(uintptr_t)(self) + 0x900u;
@@ -104,7 +101,7 @@ L_1020bf44: ;
     edx = edx + 4u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t12 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
     t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t12) + (0))) + (300));
     self->field_0x54 = (uint32_t)(t13);
 ;

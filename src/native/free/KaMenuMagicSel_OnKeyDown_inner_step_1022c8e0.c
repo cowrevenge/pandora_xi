@@ -22,7 +22,6 @@ uint32_t cf;
     uint32_t t4;
     uint32_t t5;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(self + (48)) < 0)
     {
         edx = xi_ld32(self + (112));

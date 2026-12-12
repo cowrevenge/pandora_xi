@@ -1,11 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100352a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Skel_ClearMarks_100352a0.h"
-#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
 uint32_t Skel_ClearMarks(unsigned char *self)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -13,7 +11,6 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (4)) == 0u)
     {
         eax = xi_ld32(self + (4));
@@ -26,7 +23,7 @@ L_100352b1: ;
 L_100352b5: ;
     t1 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), 0u);
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(t1);
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, t2) + (50)) <= 0)
     {
         eax = 0u;

@@ -12,7 +12,6 @@ uint32_t t1;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg2 != 0u) goto L_10268552;
     return 0x80004003u;
 L_10268552: ;

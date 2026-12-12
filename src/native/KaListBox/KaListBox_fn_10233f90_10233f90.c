@@ -9,7 +9,6 @@ void KaListBox_fn_10233f90(struct KaListBox *self, uint32_t in_eax, uint32_t arg
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t edx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = (in_eax & 0xffffff00u) | arg_0x4;
     edx = 0u;
 L_10233f98: ;

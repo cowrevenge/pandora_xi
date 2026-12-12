@@ -1,11 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141e00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step_10141e00.h"
-#include "menu_mp_fn_10141c20_10141c20.h"
 
 void YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,7 +14,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     ecx = (uint32_t)(uintptr_t)(self);
     edx = in_edx;
     esi = 0u;
@@ -24,7 +21,7 @@ L_10141e03: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = menu_mp_fn_10141c20(esi, eax, &pnx_callee_eax);
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10141c20u)(esi);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint16_t)t1 != 0u)

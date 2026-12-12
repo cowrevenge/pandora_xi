@@ -2,7 +2,6 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkPartyListBase_GetStateColor_102023b0.h"
 #include "NetCellFont_GetNthEntryBytePair_1011fb00.h"
-#include "get_font_by_index_101c8c30.h"
 
 void YkPartyListBase_GetStateColor(uint32_t arg1)
 {
@@ -14,8 +13,7 @@ void YkPartyListBase_GetStateColor(uint32_t arg1)
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
-    t1 = (get_font_by_index(0xdu, &pnx_callee_eax), 0u);
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(0xdu);
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (48)) >= 0x19u)
     {
         eax = t1;

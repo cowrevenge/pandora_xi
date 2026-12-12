@@ -22,7 +22,6 @@ uint32_t edi;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x8 + arg_0x10 * (uint32_t)(uintptr_t)(arg5);
     if (arg_0x8 >= arg_0x8 + arg_0x10 * arg5)
     {

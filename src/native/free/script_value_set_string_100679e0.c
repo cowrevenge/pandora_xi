@@ -21,7 +21,6 @@ unsigned af;
     uint32_t t3;
     uint32_t t4;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (4)) == 0u)
     {
     ecx = (uint32_t)(uintptr_t)(self);

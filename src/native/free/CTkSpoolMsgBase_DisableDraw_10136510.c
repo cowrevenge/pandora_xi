@@ -11,7 +11,6 @@ void CTkSpoolMsgBase_DisableDraw(unsigned char *self, uint32_t in_eax)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (106)) == 0u) goto L_10136553;
     ecx = xi_ld32(self + (8));
     if (xi_ld8(self + (72)) == 0u)

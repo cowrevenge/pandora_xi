@@ -1,12 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018fc40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "chat_text_count_display_chars_1018fc40.h"
-#include "FsPhraseConstructor_fn_1018fa80_1018fa80.h"
-#include "Text_ClassifyChar_1018fa20.h"
 
 uint32_t chat_text_count_display_chars(uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,7 +35,6 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x4;
     edi = t1;
     eax = 0u;
@@ -69,14 +65,14 @@ L_1018fc63: ;
     *out_ecx = t3;
     t4 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, edx, &pnx_callee_edx);
+    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018fa80u)(t3, 0u);
     t6 = in_ecx;
     t7 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + arg_0x4 + 1u));
     t8 = (t6 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + t4));
     *out_edx = arg_0x4;
     t9 = arg_0x4;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t10 = Text_ClassifyChar(t8, t7, edx, edx, &pnx_callee_edx);
+    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018fa20u)(t8, t7);
     t11 = machine_edx;
     if (t10 == 3u) goto L_1018fcb9;
     eax = t10;

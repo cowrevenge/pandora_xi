@@ -12,7 +12,6 @@ uint32_t FsBufferedLog_pager_get_line(unsigned char *self, uint32_t arg1, uint32
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(XI_PTRP(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 4u)) == 0u) goto L_1018e7e9;
     ecx = xi_ld32(XI_PTRP(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 4u));
     *out_edx = arg2;

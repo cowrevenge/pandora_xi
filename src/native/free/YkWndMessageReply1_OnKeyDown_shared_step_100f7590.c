@@ -10,7 +10,6 @@ uint32_t YkWndMessageReply1_OnKeyDown_shared_step(uint32_t arg4, uint32_t arg5, 
     unsigned char *const pnx_sp0 = pnx_frame + 52;
 uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0u)
     {

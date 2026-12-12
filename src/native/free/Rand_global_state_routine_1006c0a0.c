@@ -9,7 +9,6 @@ uint32_t Rand_global_state_routine(uint32_t arg_0x4, double *pnx_st, unsigned *p
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 != 4u)
     {
         eax = arg_0x4;

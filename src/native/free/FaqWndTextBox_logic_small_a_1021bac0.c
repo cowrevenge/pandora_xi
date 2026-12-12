@@ -13,7 +13,6 @@ uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)((FaqWndTextBox_logic_small((uint32_t)(uintptr_t)(self), arg1, in_edx, &pnx_callee_eax), 0u));
     t2 = in_ecx;

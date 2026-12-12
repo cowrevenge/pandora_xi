@@ -11,7 +11,6 @@ uint32_t FsSkb__GetKeyboardType(unsigned char *self, uint32_t arg1, uint32_t arg
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (uint32_t)(uintptr_t)(FsSkb__GetCurrentKeyTableData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     if (arg1 == 1u) goto L_101af59e;

@@ -7,8 +7,7 @@ void YmSchedulerTask_YmSchedulerTask_compute_for_CMoSchedularTask_Interpret(stru
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    if (arg1 != 4u)
+if (arg1 != 4u)
     {
         if ((int32_t)arg1 >= 17)
         {

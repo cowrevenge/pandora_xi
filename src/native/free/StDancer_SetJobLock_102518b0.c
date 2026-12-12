@@ -11,7 +11,6 @@ void StDancer_SetJobLock(unsigned char *self, uint32_t arg1, uint32_t in_edx)
 uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 >= 0)
     {
         if ((int32_t)arg1 < 24)

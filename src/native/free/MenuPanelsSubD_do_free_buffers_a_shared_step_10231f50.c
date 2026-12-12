@@ -2,15 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_do_free_buffers_a_shared_step_10231f50.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_a_shared_step_1022f0f0.h"
-#include "MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step_102333f0.h"
 
 uint32_t MenuPanelsSubD_do_free_buffers_a_shared_step(unsigned char *self, uint32_t arg1, uint32_t eax, uint32_t ecx, uint32_t edx)
 {
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    /*
+/*
      * Stack layout at entry:
      *   [(uint32_t)(uintptr_t)(pnx_sp0 + (0))]     return address
      *   [(uint32_t)(uintptr_t)(pnx_sp0 + (4))]   arg1
@@ -85,7 +83,7 @@ const unsigned char *sp0 = pnx_sp0 + (0);
      * The self word at [(uint32_t)(uintptr_t)(pnx_sp0 + (-4))] is leftover from the initial push ecx and is
      * popped by the final add esp, 0x18.
      */
-    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(r1, v6c, 0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (4))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-4)))), 0u);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102333f0u)((uint32_t)(uintptr_t)(r1), v6c, 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)));
 
     /*
      * After the second callee returns, esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)).

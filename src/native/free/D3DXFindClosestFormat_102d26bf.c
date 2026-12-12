@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d26bf.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXFindClosestFormat_102d26bf.h"
-#include "D3DXGetFormatInfo_102d2626.h"
 #include "D3DXScoreFormat_102d264a.h"
 
 uint32_t D3DXFindClosestFormat(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
@@ -23,7 +22,6 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)(t1);
     eax = t1;
@@ -43,7 +41,7 @@ L_102d2724: ;
 L_102d26d5: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = D3DXGetFormatInfo(eax, edx, &pnx_callee_edx);
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102d2626u)(eax);
     t3 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
     {

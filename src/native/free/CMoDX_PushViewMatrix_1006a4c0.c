@@ -10,7 +10,6 @@ void CMoDX_PushViewMatrix(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (3748)) != 8u)
     {
         eax = xi_ld32(self + (3748));

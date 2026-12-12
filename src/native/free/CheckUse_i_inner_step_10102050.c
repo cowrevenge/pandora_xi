@@ -27,7 +27,6 @@ uint32_t cf;
     uint32_t t8;
     uint32_t t9;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) & 0xffffff00u);
     edx = 0u;
     esi = arg_0x20;

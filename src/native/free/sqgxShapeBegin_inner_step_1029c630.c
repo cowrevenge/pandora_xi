@@ -23,7 +23,6 @@ double d1;
     uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 != 0u)
     {
         edi = arg_0x4;

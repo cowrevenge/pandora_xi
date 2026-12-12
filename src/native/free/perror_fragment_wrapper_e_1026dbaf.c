@@ -11,7 +11,6 @@ void perror_fragment_wrapper_e(unsigned char *self, uint32_t arg1, uint32_t in_e
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1 + 0xc044u));

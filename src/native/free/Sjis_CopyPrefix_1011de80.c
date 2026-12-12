@@ -1,12 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011de80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sjis_CopyPrefix_1011de80.h"
-#include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t Sjis_CopyPrefix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -20,7 +18,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg2 > 0) goto L_1011de8e;
     return 0xffffffffu;
 L_1011de8e: ;
@@ -40,7 +37,7 @@ L_1011de8e: ;
 L_1011de9f: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = (char_is_double_byte_lead(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
+        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(eax);
         t2 = in_edx;
         if ((int32_t)(esi + t1) >= (int32_t)arg2)
         {

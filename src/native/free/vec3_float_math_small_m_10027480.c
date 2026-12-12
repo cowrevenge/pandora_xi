@@ -11,7 +11,6 @@ double d1;
     double d2;
     double d3;
     double d4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)arg_0xc);
     d2 = xi_fr(pnx_fcw, d1 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)((float)d2));

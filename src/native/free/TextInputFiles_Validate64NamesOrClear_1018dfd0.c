@@ -26,7 +26,6 @@ unsigned af;
     uint32_t t5;
     uint32_t t6;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg_0x4 != 0u)
     {
         edx = in_edx;

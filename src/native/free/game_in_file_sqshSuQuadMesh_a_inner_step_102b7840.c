@@ -15,7 +15,6 @@ uint32_t ebp;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) <= 0)
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (76));

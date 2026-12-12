@@ -9,7 +9,6 @@ uint32_t SendReqPost_check(uint32_t arg1)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 < -1) goto L_100f7d7e;
     if ((int32_t)arg1 <= 2)
     {

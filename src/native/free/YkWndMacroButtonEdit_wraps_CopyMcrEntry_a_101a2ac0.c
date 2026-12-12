@@ -9,7 +9,6 @@ uint32_t YkWndMacroButtonEdit_wraps_CopyMcrEntry_a(unsigned char *self, uint32_t
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 < 0) goto L_101a2aea;
     if ((int32_t)arg1 >= 20) goto L_101a2aea;
     *out_eax = arg1;

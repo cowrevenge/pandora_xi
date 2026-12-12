@@ -20,7 +20,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (38912)) == 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));

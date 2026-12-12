@@ -10,7 +10,6 @@ void sqgxPixelSize(float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_t
 double d1;
     double d2;
     double d3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (732)) * (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1868)));
     xi_stf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1868), (uint32_t)((float)d1));
     d2 = xi_fr(pnx_fcw, (double)arg_0x4 / (double)arg_0x8);

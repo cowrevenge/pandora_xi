@@ -9,7 +9,6 @@ uint32_t CTkTrade_TradeCancel(unsigned char *self, uint32_t in_eax, uint32_t *ou
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(self + (112)) != 0u) goto L_10151350;
     if (xi_ld32(self + (120)) == 0u)
     {

@@ -21,7 +21,6 @@ uint32_t t1;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(self + (8));
     xi_st8(self + (20), (uint8_t)(0u));
     xi_st8(self + (21), (uint8_t)(0u));

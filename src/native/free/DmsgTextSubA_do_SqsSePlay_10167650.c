@@ -27,7 +27,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebp));
@@ -59,7 +58,7 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-16)));
-                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (8))), 1u, 0x74616577u, edx, &pnx_callee_edx);
+                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, 0x74616577u, edx, &pnx_callee_edx);
                 t2 = machine_edx;
                 if (arg2 == 0u)
                 {
@@ -78,7 +77,7 @@ uint32_t eax;
                         xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
                         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        SqsSePlay(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (8))), 1u, arg1, edx, &pnx_callee_edx);
+                        SqsSePlay(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, arg1, edx, &pnx_callee_edx);
                         t3 = machine_edx;
                         if (arg2 == 0u)
                         {
@@ -122,7 +121,7 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
                 xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (8))), 1u, 0x65646f6du, edx, &pnx_callee_edx);
+                SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (428))), (uint32_t)(uintptr_t)(pnx_sp0 + (8)), 1u, 0x65646f6du, edx, &pnx_callee_edx);
                 if (arg2 == 0u)
                 {
                     eax = arg2;

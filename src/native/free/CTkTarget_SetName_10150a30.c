@@ -10,7 +10,6 @@ void CTkTarget_SetName(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0u) goto L_10150a45;
     xi_st8(self + (20), (uint8_t)((uint8_t)arg1));
     xi_st32(self + (72), (uint32_t)(arg1));

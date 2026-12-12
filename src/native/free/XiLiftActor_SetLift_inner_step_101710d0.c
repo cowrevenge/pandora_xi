@@ -11,7 +11,6 @@ double d2;
     double d3;
     uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 >= (int32_t)xi_ld8(self + (425)))
     {
         eax = arg1;

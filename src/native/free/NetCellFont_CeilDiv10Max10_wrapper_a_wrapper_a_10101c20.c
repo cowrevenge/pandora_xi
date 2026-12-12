@@ -11,7 +11,6 @@ uint32_t NetCellFont_CeilDiv10Max10_wrapper_a_wrapper_a(uint32_t arg1, uint32_t 
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x10;
     *out_edx = arg2;
     t2 = (NetCellFont_CeilDiv10Max10_wrapper_a(XI_CAST(unsigned char *, arg3), arg1, arg2, arg3, t1), 0u);

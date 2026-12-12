@@ -10,7 +10,6 @@ void YkIsDebug(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint3
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));

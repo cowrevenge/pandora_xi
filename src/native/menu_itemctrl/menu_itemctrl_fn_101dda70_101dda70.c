@@ -8,8 +8,7 @@ void menu_itemctrl_fn_101dda70(struct menu_itemctrl *self, uint32_t edi, uint32_
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    /* Mimic the two pushes so the callee sees the same stack pointer as the original. */
+/* Mimic the two pushes so the callee sees the same stack pointer as the original. */
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
     *out_edi = (uint32_t)(uintptr_t)(self);

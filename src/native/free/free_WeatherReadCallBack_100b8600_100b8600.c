@@ -10,7 +10,6 @@ void free_WeatherReadCallBack_100b8600(unsigned char *self, uint32_t arg1, uint3
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg2 >= 0) goto L_100b861d;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

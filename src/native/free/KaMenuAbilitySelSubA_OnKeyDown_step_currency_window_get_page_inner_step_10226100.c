@@ -22,7 +22,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (uint32_t)(uintptr_t)(KaMenuAbilitySelSubA_OnKeyDown_step_currency_window_get_page_inner_step_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1));
     t2 = machine_edx;

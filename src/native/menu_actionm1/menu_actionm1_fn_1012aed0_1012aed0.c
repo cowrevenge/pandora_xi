@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0u) goto L_1012aedd;
     return arg1 & 0xffffff00u;
 L_1012aedd: ;

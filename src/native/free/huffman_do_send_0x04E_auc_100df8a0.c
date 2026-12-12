@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100df8e0u)(1u);
     t2 = machine_edx;

@@ -20,7 +20,6 @@ unsigned af;
     uint32_t t2;
     uint32_t t3;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-268), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(in_ebp));

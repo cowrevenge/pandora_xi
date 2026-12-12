@@ -12,7 +12,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (gcPMsgDbg_SearchLoopCB((uint32_t)(uintptr_t)(self + 8u), arg1, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), arg2), 0u);
     t1 = arg2 + xi_ld32(self + (0));

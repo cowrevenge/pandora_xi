@@ -11,7 +11,6 @@ uint32_t album_photo_make_filenames_inner_step_a(unsigned char *self, uint32_t a
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(self + (0), (uint32_t)(0x10337d0cu));
     xi_st32(self + (4), (uint32_t)(arg1));
     xi_st32(self + (8), (uint32_t)(arg2));

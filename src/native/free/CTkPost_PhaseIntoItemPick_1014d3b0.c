@@ -19,7 +19,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x10578458u)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x10578458u));

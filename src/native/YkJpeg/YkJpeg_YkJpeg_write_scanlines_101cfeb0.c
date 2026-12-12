@@ -1,11 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cfeb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkJpeg_YkJpeg_write_scanlines_101cfeb0.h"
-#include "YkJpeg_CutBlock_101cfe20.h"
 
 void YkJpeg_YkJpeg_write_scanlines(uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x14)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,7 +19,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x14;
     arg_0x14 = (uint32_t)((uint32_t)(uintptr_t)(t1));
     ecx = 0u;
@@ -40,7 +37,7 @@ L_101cfedc: ;
         eax = xi_ld32(XI_PTR(unsigned char *, arg3 + (uint32_t)((int32_t)(edi + esi - (uint32_t)((int32_t)(edi + esi) >> 0x1fu)) >> 1u) * 4u));
         loc_18 = ecx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t3 = (YkJpeg_CutBlock(eax, ebp, 0u, loc_18, &pnx_callee_eax), 0u);
+        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cfe20u)(eax, ebp, 0u, loc_18);
         ecx = t3;
     }
     else
@@ -48,7 +45,7 @@ L_101cfedc: ;
         eax = xi_ld32(XI_PTR(unsigned char *, arg3 + (uint32_t)((int32_t)(edi + esi - (uint32_t)((int32_t)(edi + esi) >> 0x1fu)) >> 1u) * 4u));
         loc_18 = ecx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t2 = (YkJpeg_CutBlock(eax, 0u, ebp, loc_18, &pnx_callee_eax), 0u);
+        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cfe20u)(eax, 0u, ebp, loc_18);
         ecx = t2;
     }
 L_101cff26: ;

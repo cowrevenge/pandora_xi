@@ -9,7 +9,6 @@ uint32_t diary_do_diary_entry_delete(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(self + (924)) >= 100) goto L_101cc6c1;
     eax = xi_ld32(self + (924));
     ecx = (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 8u);

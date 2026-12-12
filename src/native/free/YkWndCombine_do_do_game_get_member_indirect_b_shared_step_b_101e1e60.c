@@ -11,7 +11,6 @@ void YkWndCombine_do_do_game_get_member_indirect_b_shared_step_b(unsigned char *
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (YkWndCombine_do_game_get_member_indirect_b_shared_step_b(XI_CAST(unsigned char *, arg1), arg2), 0u);

@@ -11,7 +11,6 @@ uint32_t YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_b(unsigned char *self,
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg1 >= 4u) goto L_100fcef4;
     *out_ebx = arg1;
     *out_eax = in_eax;

@@ -28,7 +28,6 @@ unsigned af;
     uint32_t t8;
     uint32_t t9;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(self + (4), (uint32_t)(0x10337a84u));
     xi_st32(self + (8), (uint32_t)(arg1));
     xi_st32(self + (0), (uint32_t)(0x10337c90u));

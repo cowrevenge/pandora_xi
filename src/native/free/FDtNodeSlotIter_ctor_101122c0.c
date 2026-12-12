@@ -11,7 +11,6 @@ uint32_t FDtNodeSlotIter_ctor(unsigned char *self, uint32_t arg4, uint32_t arg1,
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(self + (0), (uint32_t)(arg2));
     xi_st8(self + (4), (uint8_t)((uint8_t)arg4));
     xi_st8(self + (5), (uint8_t)((uint8_t)arg3));

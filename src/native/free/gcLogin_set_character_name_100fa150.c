@@ -10,7 +10,6 @@ void gcLogin_set_character_name(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, u
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = fn_10312090(arg1 + 0x3c3a4u, arg2, 0x10u, arg2, in_edx, &pnx_callee_edx);
     xi_st8(XI_PTR(unsigned char *, arg1) + (246841), (uint8_t)(1u));

@@ -11,7 +11,6 @@ uint32_t TkInit_step_ClearWords(unsigned char *self, uint32_t in_df)
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
     xi_st16(self + (14), (uint16_t)(0xffffu));

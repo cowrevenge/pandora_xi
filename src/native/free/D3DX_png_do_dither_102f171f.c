@@ -26,7 +26,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
     if (xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (8)) != 2u)
     {

@@ -11,7 +11,6 @@ uint32_t edi;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 != 0u)
     {
         if (arg2 != 0u)

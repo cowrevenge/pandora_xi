@@ -12,7 +12,6 @@ uint32_t user_dir_name(unsigned char *self, uint32_t arg1, uint32_t in_df, uint3
 uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     esi = arg1;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x4f4u);
     ecx = 0x40u;

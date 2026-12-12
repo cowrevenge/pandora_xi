@@ -9,7 +9,6 @@ uint32_t blacklist_request_list(uint32_t arg1, uint32_t in_eax)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));

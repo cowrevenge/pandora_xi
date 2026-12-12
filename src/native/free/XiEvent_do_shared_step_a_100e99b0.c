@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e99b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_do_shared_step_a_100e99b0.h"
-#include "RecvGroupAttr_shared_step_100e9a70.h"
 
 uint32_t XiEvent_do_shared_step_a(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t *out_eax)
 {
@@ -25,7 +24,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 == 0u)
     {
         eax = arg1;
@@ -105,7 +103,7 @@ L_100e9a19: ;
     xi_st32(XI_PTR(unsigned char *, eax * 4u + ecx + 0x14u), (uint32_t)(ebp));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t7 = RecvGroupAttr_shared_step(0u, eax, ebp, ebx, edi, esi);
+    t7 = ((uint32_t (*)(void))(uintptr_t)0x100e9a70u)();
     return (t7 & 0xffffff00u) | 1u;
 L_100e9a5a: ;
     return eax & 0xffffff00u;

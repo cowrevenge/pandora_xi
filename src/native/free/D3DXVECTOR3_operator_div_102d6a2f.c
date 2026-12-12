@@ -11,7 +11,6 @@ double d1;
     double d2;
     double d3;
     double d4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     d1 = xi_fr(pnx_fcw, 1.0 / (double)arg_0x8);
     arg_0x8 = (float)((float)d1);
     d2 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (0)));

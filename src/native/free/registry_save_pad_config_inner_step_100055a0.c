@@ -16,7 +16,6 @@ unsigned af;
     unsigned pf;
     unsigned sf;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));

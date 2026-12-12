@@ -8,7 +8,6 @@ uint32_t EquipSetMenuSubA_do_player_can_use_item_gate_inner_step(uint32_t arg1)
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
 uint32_t eax;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st8(pnx_sp0 + (-12), (uint8_t)(0u));
     xi_st8(pnx_sp0 + (-11), (uint8_t)(1u));

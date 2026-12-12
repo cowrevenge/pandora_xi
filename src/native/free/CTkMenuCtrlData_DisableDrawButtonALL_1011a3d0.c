@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int16_t)xi_ld16(self + (88)) < 1) goto L_1011a3f2;
     eax = in_eax;
     edx = in_edx;

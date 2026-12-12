@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019cdc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GetEmuKeydata_inner_step_1019cdc0.h"
-#include "FsShortcutConfigMenu_keyboardStoreToMenu_shared_step_10123670.h"
 
 uint32_t GetEmuKeydata_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -16,7 +15,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x1037a290u)) == 0u)
     {
         eax = in_eax;
@@ -31,7 +29,7 @@ L_1019cdd7: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = FsShortcutConfigMenu_keyboardStoreToMenu_shared_step(t1);
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10123670u)(t1);
     t3 = in_ecx;
     t4 = machine_edx;
     if ((uint8_t)t2 == (uint8_t)arg1)

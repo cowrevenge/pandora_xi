@@ -3,7 +3,6 @@
 #include "CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_10138800.h"
 #include "CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_inner_step_10138700.h"
 #include "config_get_value_10193850.h"
-#include "get_font_by_index_101c8c30.h"
 
 void CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step(struct CTkFullLog *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -35,7 +34,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
     t1 = (config_get_value(0xb4u, in_eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
@@ -110,7 +108,7 @@ L_10138869: ;
     xi_st8(XI_PTR(unsigned char *, ebx * 2u + (uint32_t)(uintptr_t)(self) + 0x69u), (uint8_t)(0xbu));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t15 = (get_font_by_index(0xfu, &pnx_callee_eax), 0u);
+    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(0xfu);
     edx = (uint32_t)(uintptr_t)(self) + 0x80u;
     ebp = t15;
     edi = 0x10333b4cu;

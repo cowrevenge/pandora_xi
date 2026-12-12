@@ -58,7 +58,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (968), (uint16_t)(0u));
     ecx = (uint32_t)(uintptr_t)(self);
     edx = in_edx;

@@ -1,11 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102cf940.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_band_energy_second_pass_102cf940.h"
-#include "atrac3_enc_sum_doubled_second_pass_102cfaa0.h"
 
 void atrac3_enc_band_energy_second_pass(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,7 +31,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     ecx = (uint32_t)(uintptr_t)(self);
     edx = in_edx;
     edi = arg_0x8;
@@ -42,19 +39,19 @@ L_102cf953: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t1 = (atrac3_enc_sum_doubled_second_pass(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102cfaa0u)(edi);
     t2 = in_ecx;
     t3 = machine_edx;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t4 = (atrac3_enc_sum_doubled_second_pass(XI_CAST(uint32_t *, edi + 0x10u), &pnx_callee_eax), 0u);
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102cfaa0u)(edi + 0x10u);
     t5 = machine_edx;
     *out_ecx = edi + 0x20u;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-    t6 = (atrac3_enc_sum_doubled_second_pass(XI_CAST(uint32_t *, edi + 0x20u), &pnx_callee_eax), 0u);
+    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102cfaa0u)(edi + 0x20u);
     t7 = in_ecx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
-    t8 = (atrac3_enc_sum_doubled_second_pass(XI_CAST(uint32_t *, edi + 0x30u), &pnx_callee_eax), 0u);
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102cfaa0u)(edi + 0x30u);
     t9 = (t1 >> 0x18u) * 3u - 0x16cu;
     arg_0x8 = (uint32_t)(t9);
     t10 = (t4 >> 0x18u) * 3u - 0x16cu;

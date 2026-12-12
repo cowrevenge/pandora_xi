@@ -20,7 +20,6 @@ uint32_t cf;
     uint32_t t2;
     uint32_t t3;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(self + (48)) < 0) goto L_10224338;
     eax = xi_ld32(self + (48));
     if ((int32_t)eax >= (int32_t)xi_ld32(self + (68))) goto L_10224338;

@@ -24,7 +24,6 @@ unsigned af;
     uint32_t t4;
     uint32_t t5;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 == 0u)
     {
         eax = in_eax;

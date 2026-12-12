@@ -1,11 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018fd30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "chat_do_ClassifyChar_1018fd30.h"
-#include "Text_ClassifyChar_1018fa20.h"
 
 uint32_t chat_do_ClassifyChar(uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +26,6 @@ unsigned af;
     uint32_t t6;
     uint32_t t7;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     edi = arg1;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -56,7 +53,7 @@ L_1018fd4e: ;
     *out_ecx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = Text_ClassifyChar(t3, t2, edx, edx, &pnx_callee_edx);
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018fa20u)(t3, t2);
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 == 3u)

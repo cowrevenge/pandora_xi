@@ -12,7 +12,6 @@ uint32_t player_actor_get_ground_flags(uint32_t in_eax, uint32_t in_edx)
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x10485f7au)) == 0u)
     {
         eax = (in_eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));

@@ -20,7 +20,6 @@ double d4;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (52)) != 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (52));

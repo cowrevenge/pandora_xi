@@ -1,13 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020c1c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuMain_OnActive_1020c1c0.h"
-#include "FFWCaSetQueryDefaultZone_101070f0.h"
 #include "YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id_1020a680.h"
-#include "search_menu_get_string_id_1020a3e0.h"
 
 uint32_t YkWndSearchMenuMain_OnActive(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -32,7 +29,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (uint32_t)(int16_t)arg_0x4;
     arg_0x4 = (uint32_t)(t1);
     edx = t1;
@@ -50,7 +46,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (search_menu_get_string_id(eax, &pnx_callee_eax), 0u);
+    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020a3e0u)(eax);
     t7 = in_ecx;
     t8 = in_edx;
     if (t6 == 0u) goto L_1020c22d;
@@ -67,7 +63,7 @@ L_1020c202: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t10 = FFWCaSetQueryDefaultZone(t9);
+    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101070f0u)(t9);
     t11 = in_ecx;
     t12 = in_edx;
     if ((t10 & 2u) == 0u)

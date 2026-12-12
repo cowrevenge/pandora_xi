@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg1 == 0u) goto L_1009902f;
     if (arg1 == 1u) goto L_10098ffd;
     if (arg1 == 2u) goto L_10098ff2;

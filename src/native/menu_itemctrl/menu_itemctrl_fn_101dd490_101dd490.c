@@ -20,7 +20,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((uint8_t)arg1 == 0u) goto L_101dd4bc;
     *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
     *out_edx = in_edx;

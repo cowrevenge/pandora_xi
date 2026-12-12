@@ -7,7 +7,6 @@ uint32_t FsShortcutConfigMenu_OnInitialUpdatePrimitive_shared_step(uint32_t arg1
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
-const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st8(pnx_sp0 + (-10), (uint8_t)(2u));
     xi_st8(pnx_sp0 + (-9), (uint8_t)(2u));

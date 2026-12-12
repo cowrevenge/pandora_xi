@@ -15,7 +15,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x10662db4u)) != 0u) goto L_101b9e8c;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = Allocator_Generic(0xcu, in_eax, in_edx, &pnx_callee_edx);

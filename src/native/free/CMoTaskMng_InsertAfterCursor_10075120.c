@@ -19,7 +19,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     (cmdf_COM_TARGNPC(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_edx, &pnx_callee_esi), 0u);

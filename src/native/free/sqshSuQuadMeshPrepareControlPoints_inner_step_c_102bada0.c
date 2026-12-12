@@ -25,7 +25,6 @@ double d2;
     uint32_t loc_e4;
     uint32_t t1;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-232), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-236), (uint32_t)(in_ebp));

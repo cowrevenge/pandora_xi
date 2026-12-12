@@ -21,7 +21,6 @@ double d1;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_70;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-116), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(in_ebp));

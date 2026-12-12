@@ -20,7 +20,6 @@ unsigned af;
     uint32_t t2;
     uint32_t t3;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     edi = arg1;
     eax = 0u;
     ecx = 0xffffffffu;

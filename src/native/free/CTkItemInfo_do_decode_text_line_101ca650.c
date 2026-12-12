@@ -22,7 +22,6 @@ unsigned af;
     uint32_t t2;
     uint32_t t3;
     unsigned zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0xc;
     edi = t1;
     eax = 0u;

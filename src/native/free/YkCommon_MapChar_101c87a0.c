@@ -10,7 +10,6 @@ uint32_t YkCommon_MapChar(uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, arg_0x8) + (0)) < 0x41u)
     {
         eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg_0x8) + (0));

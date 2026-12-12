@@ -11,7 +11,6 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x8;
     if ((int32_t)(t1 & 0x80000001u) >= 0)
     {

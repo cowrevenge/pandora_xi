@@ -11,7 +11,6 @@ double d1;
     double d2;
     uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = arg1 + 0xcu;
     ecx = 2u;
 L_10296cec: ;

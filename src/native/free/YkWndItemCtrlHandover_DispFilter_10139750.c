@@ -23,7 +23,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) < 513)
     {
         eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));

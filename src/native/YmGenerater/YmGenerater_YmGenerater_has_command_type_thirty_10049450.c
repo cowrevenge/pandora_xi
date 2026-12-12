@@ -19,7 +19,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = CMoGeneratorClone_FindCmdByType(XI_PTRP(unsigned char *, self), 0x30u, edx, &pnx_callee_edx);

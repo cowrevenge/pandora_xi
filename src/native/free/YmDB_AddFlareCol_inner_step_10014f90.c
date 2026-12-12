@@ -15,7 +15,6 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_ld8(self + (805));
     t2 = xi_ld8(self + (807));
     if ((int32_t)(xi_ld8(self + (806)) + (uint8_t)arg_0x6) <= 255)

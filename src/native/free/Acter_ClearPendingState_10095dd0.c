@@ -14,7 +14,6 @@ uint32_t edx;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = Acter_CanClearPendingState(XI_CAST(unsigned char *, arg1), in_eax);

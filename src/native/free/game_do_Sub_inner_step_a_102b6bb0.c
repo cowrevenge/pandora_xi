@@ -11,7 +11,6 @@ double d2;
     double d3;
     double d4;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = (uint32_t)((int32_t)(arg3 - arg_0x8 - (uint32_t)((int32_t)(arg3 - arg_0x8) >> 0x1fu)) >> 1u);
     d2 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 / (double)(int32_t)arg4);
     arg_0x8 = (uint32_t)(t1);

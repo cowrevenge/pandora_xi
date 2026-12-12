@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009f7c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x031_recipe_1009f7c0.h"
-#include "RecvDebufPrint_1009f960.h"
 #include "recv_0x031_recipe_inner_step_1009f8e0.h"
 
 uint32_t recv_0x031_recipe(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -30,7 +29,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld16(XI_PTR(unsigned char *, arg3) + (48)) - 1u > 3u)
     {
         eax = xi_ld16(XI_PTR(unsigned char *, arg3) + (48)) - 1u;
@@ -65,7 +63,7 @@ L_1009f7dc: ;
 ;
     *out_eax = t15;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t17 = (RecvDebufPrint(arg3), 0u);
+    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1009f960u)(arg3);
     t18 = xi_ld16(XI_PTR(unsigned char *, arg3) + (14));
     XI_GLOBAL(uint32_t, 0x10480a90u) = (uint8_t)(0u);
 ;

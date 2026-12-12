@@ -13,7 +13,6 @@ uint32_t eax;
     uint32_t edx;
     uint32_t sf;
     uint32_t zf;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (0)) != 0x22u)
     {
         eax = arg_0x4;

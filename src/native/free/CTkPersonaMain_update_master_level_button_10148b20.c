@@ -13,7 +13,6 @@ void CTkPersonaMain_update_master_level_button(unsigned char *self, uint32_t in_
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((XI_GLOBAL(uint32_t, 0x10485641u)) >= 0x63u)
     {
         eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485641u));

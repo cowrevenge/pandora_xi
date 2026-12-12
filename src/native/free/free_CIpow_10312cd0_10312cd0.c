@@ -7,8 +7,7 @@ uint32_t free_CIpow_10312cd0(uint32_t in_eax, double *pnx_st, unsigned *pnx_top,
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
-const unsigned char *sp0 = pnx_sp0 + (0);
-    const unsigned char *esp1 = pnx_sp0 + (-16);
+const unsigned char *esp1 = pnx_sp0 + (-16);
     double s0 = xi_fpop(pnx_st, pnx_top);
     double s1 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, s0);

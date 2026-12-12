@@ -10,7 +10,6 @@ void FontGlyphCache_flush_and_count(unsigned char *self, uint32_t in_edx, uint32
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     (FontGlyphCache_reset_dirty_count((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);

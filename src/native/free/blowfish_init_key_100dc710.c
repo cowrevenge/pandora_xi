@@ -30,7 +30,6 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     eax = 0x10360388u;
     ecx = arg_0x4;
     edx = arg_0x4 + 0x48u;

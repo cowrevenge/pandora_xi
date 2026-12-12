@@ -14,7 +14,6 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(self + (4)) <= 0) goto L_101674e0;
     ecx = xi_ld32(self + (4));
     eax = 0u;

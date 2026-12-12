@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020a680.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id_1020a680.h"
-#include "search_menu_get_string_id_1020a3e0.h"
 #include "search_return_constant_indirect_1020a400.h"
 
 uint32_t YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(struct YkWndSearchMain *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -20,7 +19,6 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
@@ -39,7 +37,7 @@ L_1020a697: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (search_menu_get_string_id(edx, &pnx_callee_eax), 0u);
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020a3e0u)(edx);
     t5 = in_ecx;
     t6 = in_edx;
     if (t4 == 0u)

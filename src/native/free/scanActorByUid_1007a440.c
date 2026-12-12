@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 < 0) goto L_1007a4b1;
     if ((int32_t)arg1 >= 2304) goto L_1007a4b1;
     if ((int32_t)arg2 < 0) goto L_1007a4b1;

@@ -16,7 +16,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(self + (12), (uint32_t)(0u));
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st32(self + (16), (uint32_t)(0u));

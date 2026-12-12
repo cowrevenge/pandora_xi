@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10073f20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_DeleteAllChild_10073f20.h"
-#include "YmResourceFile_YmResourceFile_unlink_child_10073c30.h"
 
 uint32_t YmResourceFile_DeleteAllChild(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
@@ -11,11 +10,10 @@ uint32_t YmResourceFile_DeleteAllChild(uint32_t arg4, uint32_t arg5, uint32_t ar
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if (arg5 != 0xffffffffu) goto L_10073f4d;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    (YmResourceFile_YmResourceFile_unlink_child(arg1, arg2, arg3, arg4), 0u);
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10073c30u)(arg1, arg2, arg3, arg4);
     t1 = in_edx;
     *out_edx = t1;
     return arg1;

@@ -20,7 +20,6 @@ uint32_t ebp;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     t1 = xi_ld16(self + (12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));

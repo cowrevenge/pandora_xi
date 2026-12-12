@@ -10,7 +10,6 @@ uint32_t free_ctrlfp_1031ff40(unsigned char *self, uint32_t arg1, uint32_t in_fc
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = arg_0x8;
     t2 = (uint32_t)(uintptr_t)((~t1 & (((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (uint16_t)in_fcw)) | (t1 & arg1));
     arg_0x8 = (uint32_t)(t2);

@@ -21,7 +21,6 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = (uint32_t)(uintptr_t)(self);
     t1 = (XI_GLOBAL(uint32_t, 0x10578214u));
     t2 = (CTkLoot_GetCurLootSlotNo(t1, in_eax, &pnx_callee_eax), 0u);

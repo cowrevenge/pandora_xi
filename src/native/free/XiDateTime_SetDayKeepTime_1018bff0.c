@@ -14,7 +14,6 @@ uint32_t t1;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     t1 = xi_divs(xi_ld32(self + (0)), 0x4f1a00u);
     t2 = xi_mods(xi_ld32(self + (0)), 0x4f1a00u);
     t3 = t2 + (arg1 * 0x278du << 0xcu);

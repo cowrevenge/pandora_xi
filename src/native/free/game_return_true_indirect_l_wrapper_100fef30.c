@@ -12,7 +12,6 @@ uint32_t game_return_true_indirect_l_wrapper(uint32_t arg4, uint32_t arg2, uint3
 uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
     t1 = (game_return_true_indirect_l(arg2, &pnx_callee_eax), 0u);

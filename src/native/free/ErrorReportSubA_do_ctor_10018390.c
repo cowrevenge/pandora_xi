@@ -17,7 +17,6 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
     (XiFileBase_ctor((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
     t1 = in_ecx;

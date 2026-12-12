@@ -7,7 +7,6 @@ uint32_t YkWndSearchMenuLv_GetLevelCallBack(unsigned char *self, uint32_t arg1, 
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
-const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(0x13u));

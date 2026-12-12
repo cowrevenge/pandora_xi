@@ -10,7 +10,6 @@ uint32_t YkWndMogOut_OnInitialUpdatePrimitive(uint32_t arg1, uint32_t *out_edx)
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
 ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0xau));

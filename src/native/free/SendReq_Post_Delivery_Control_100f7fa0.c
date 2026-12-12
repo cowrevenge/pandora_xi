@@ -9,7 +9,6 @@ uint32_t SendReq_Post_Delivery_Control(uint32_t arg1, uint32_t *out_eax)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)arg1 < 13)
     {
         eax = arg1;

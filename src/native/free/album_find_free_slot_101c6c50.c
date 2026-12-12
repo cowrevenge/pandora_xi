@@ -9,7 +9,6 @@ uint32_t album_find_free_slot(unsigned char *self)
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((int32_t)xi_ld32(self + (4)) >= 100) goto L_101c6c6e;
     eax = xi_ld32(self + (4));
     ecx = (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 0xcu);

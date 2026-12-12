@@ -16,7 +16,6 @@ uint32_t ebx;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    const unsigned char *sp0 = pnx_sp0 + (0);
     if ((arg_0x4 & 0xffff0000u) == 0xffff0000u)
     {
         t1 = xi_ld8(XI_PTR(unsigned char *, 0x10376de8u + (uint8_t)arg3));
