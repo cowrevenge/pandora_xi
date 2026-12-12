@@ -1,8 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102578d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_GetCell_102578d0.h"
-#include "DmsgText_GetDataOrDefault_102577e0.h"
-#include "DmsgText_GetEntryPtr_10257510.h"
 #include "DmsgText_GetRowBase_10257890.h"
 
 uint32_t DmsgText_GetCell(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -56,7 +54,7 @@ E_102578ec:
     *out_eax = arg2;
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = DmsgText_GetDataOrDefault(t3, arg1, arg2, t2, &pnx_callee_edx);
+    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102577e0u)(t3, arg1, arg2, t2);
     t5 = in_edx;
     eax = t4;
     edx = t5;
@@ -79,7 +77,7 @@ E_10257911:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t9 = DmsgText_GetEntryPtr(0u, eax, arg2, eax, edx, &pnx_callee_edx);
+    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(eax, arg2);
     t10 = in_edx;
     eax = t9;
     edx = t10;

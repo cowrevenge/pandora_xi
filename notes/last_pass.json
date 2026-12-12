@@ -1,21 +1,26 @@
 {
-  "class": "the esp walk (g->esp used beyond a push or a slot), after landing the prototype hoist that pass 24 named as the prerequisite for the self-call class",
-  "class_reason": "Two classes were taken. First the hoist: the parameter list a unit is DEFINED with was built BELOW the call rounds, so a unit calling itself could never complete its own recursive call (the tail filler reads the callees header file, and for a self call that file is the thing being written). Wrapped in a pure build_signature() called twice, its control shows 60 of 60 shipped gold units byte-identical with and without it, 14053 definition sites with zero stale snapshots, a mutation arm that fires on a forced stale snapshot, and a standing check that no name the block reads is written in the window. Then the self-call rule was re-applied on top of it and MEASURED: of 68 self-calling rows not one refuses because of the self call any more, and with stand-in entries for every callee they wait on the rule is attributable for exactly ONE row. So pass 24s premise - that the hoist was the only thing between that population and a release - was wrong: the class is gated on the lift station (17 rows on 0x101086b0, which the vendor never lifted). The rule is reverted and kept with its control as the specification; the hoist stays, because it is verified output-neutral on its own and is the prerequisite whoever revisits that class needs.\nThen the esp class: 147 rows, and build/esp_only_25.py showed every one of them is gated on that clause ALONE (the gate returns early, so it had been hiding nothing). The gold control came first, as it must: build/esp_shapes_25.py measured the signature (a plain g->esp write) in 0 of 300 installed gold lifts, so unlike the two rules pass 25 also measured and rejected, this signature genuinely separates the failing rows from the passing population. The walk binds names to a constant offset from the entry esp, invalidates a name the moment it is re-assigned to something it cannot place (the stale-esp case the old fold invites, because it substitutes sp0 and g->esp both as zero), reads g->esp through that table, treats AND/NOT as exact uint32 arithmetic on a KNOWN offset and as UNKNOWN on an unknown one, and refuses an esp write or binding under a branch because the walk has one path. It installs only as a FALLBACK, so every unit the old loop accepted takes the same path.",
-  "native_delta": 6,
-  "gold_delta": 3,
-  "judged_delta": -19,
-  "x64_before": 0,
-  "x64_after": 0,
-  "choices": "Kept the hoist, reverted the self-call rule (third attempt on that class, measured to 1 attributable row), kept the esp walk. The walk released 6 units; x64 then found two defects of its own in them, which is pass rule 4 (new errors from this class get fixed before the next pass) operating: RT_DIVIDE named from a native body, fixed by expanding it to the rt_fatal that vendor/runtime/guest.h:192 says it IS, so the existing controlled trap rule turns it into XI_TRAP rather than a new idea arriving; and the pass-22 forwarded call passing a typed pointer into a parameter that rule itself declares uint32_t, fixed by doing the crossing where the prototype is stated, through uintptr_t. Both are proven attributable by an arm that compiles the sabotaged text and gets the identical error back. Judging: 2 gold (102f58dd 12/12 clean 100, 10255d50 17/17 clean 100) and 4 fail (101b9480, 101b4f20, 10321864, 1000ec90, all why=fault). Per the standing decision the judged-FAIL units stay SHIPPED - native is form, judged gold is behaviour, and the vendor lift is the reference for those four. 74 rows still carry the walks own refusal sentence, and they are the alloca family (the frame size is a runtime value: sp2 = sp0 - 0x228u - ((eax * 2u + 5u & 0xffffff00u) | ...)), which no constant walk can place; that family wants esp modelled as a host pointer into the frame buffer, which is the same machinery the 226 cow_tailcall rows want, listed not forced. Two instruments were fixed on the way and both were silently blind: patch_iat_forwards recorded hunk had drifted (my esp patch edited INSIDE it, so its control could not remove the rule and reported a working rule as dead - re-recorded from the shipped span, and the two patch scripts now overlap by design); and run_controls timed out a control that passes on its own, so a control may now declare CTRL_SECONDS. 30 controls run, 0 failing.",
-  "recorded_at_commit": "f62b56b",
-  "judge_store_rows": 6518,
-  "judge_store_gold": 4651,
-  "judge_store_trusted_gold": 4650,
-  "board": {
-    "native": 6868,
-    "universe": 21505,
-    "judged_gold": 4627,
-    "x64_objects": 7747,
-    "units_on_disk": 7670
-  }
+ "board": {
+  "judged_gold": 4649,
+  "native": 6942,
+  "ptrw_warnings": 0,
+  "units_on_disk": 7769,
+  "universe": 21505,
+  "x64_errors": 0,
+  "x64_objects": 7846,
+  "x86_errors": 0
+ },
+ "choices": "Shipped the widening ungated (the gate was written for a hypothesis the probe refuted). Marked build/control_iat_forward.py SUBSUMED in run_controls rather than deleting it: the pass-22 local path still installs but is no longer load-bearing (measured over its own frozen 47-row population, 41 release and none of the released units contains a forwarded call, and removing its hunks changes no verdict), so leaving it in the suite would have been a false red; it stays as the specification and as a canary. control_strict_unused.py moved to the reverted list with its measurement (0 of 52 rows, because the native form copies flags which IS a read). Two controls failed under run_controls and pass standalone - order-dependent census churn - recorded rather than papered over.\nPass rule 4 was exercised outside its own class: the x64 build was at 1 failing unit, SqVtx_ClearEntries_102a9f10.c, which fails on BOTH arches with `use of undeclared identifier edi_slot` because a pass consumed a block comment terminator and the declaration after it. The first guard (count /* and */) fired on 3 of 7,770 units while only 1 fails to compile - a guard with false positives silently deletes working units, which is worse than the bug it catches. The shipped guard asks what the compiler fails on: a name whose ONLY declaration is inside a comment region and which the code then USES, which is exactly 1 unit tree-wide before the fix and 0 after. The offender had no verdict (it never compiled), so removing it cost nothing, and the build now reports x64 7,769 ok / 0 fail and x86 7,769 ok / 0 fail with the DLL LINKED at 7,846 objects.",
+ "class": "the forwarded call: cow_stdcall(g, <constant-addressed word>, Nu, a1..aN) became a real native call through a stated function-pointer type, widened from local-only to the target stated at the site",
+ "class_reason": "The pass-22 rule accepted only a target it could trace to a local declaration, so 202 rows calling through rd32(COW_IMG(0xX)) and 139 calling a compile-time address directly never reached it. The widening keeps every pass-22 guard (stated count must equal the written expressions, no argument may carry guest plumbing, helper set stays stdcall|cdecl because a thiscall puts the object in ecx which a native call cannot carry) and accepts the three forms that are all the same claim: one load, two loads, or the address itself.\nIt released 92 rows (73 classify native; 19 keep a guest sp0 parameter, which the board counts against them and is the honest answer). The control found a real defect in the rule before it shipped: the classifier had been written with one pattern for the address AND the load (XI_GLOBAL is `*(volatile type *)(XI_BASE + a)`, src/native/include/xi_native.h:64, so it is already a load), which made a no-load site claim one load and a one-load site claim two loads - every hazard the judge reads to know what to test was labelled one rung too deep. An arm over real rows could not have caught it: `two loads` has ZERO sightings across the 21,505 vendor lifts, so that branch is only exercisable by handing the installed classifier its own shapes.\nThe 92 then judged 0 gold, all with blocks=0/N: side B faults at entry. The attributable probe (neutralise the forwarded call, re-judge) moved NO verdict on the non-import rows AND on the import rows, so the forward is not the cause - which is why a gate I had written to refuse unbound IAT words was taken back out. Its reason was refuted by its own control, and a guard justified by a killed hypothesis is worse than no guard. The entry fault is named for pass 27 and deliberately left UNPRICED: the three candidate shapes (host pointer into a uint32_t word, XI_PTR on a plain local, double base) all appear in installed GOLD units at 12-22%, so none of them is the discriminator, and the rule this effort has been burned by twice says a shape census cannot name a class.",
+ "gold_delta": 22,
+ "head": "2cf6bb1",
+ "judge_store": {
+  "gold": 4672,
+  "rows": 6730,
+  "trusted": 4672
+ },
+ "judged_delta": 212,
+ "native_delta": 74,
+ "x64_after": 0,
+ "x64_before": 1
 }

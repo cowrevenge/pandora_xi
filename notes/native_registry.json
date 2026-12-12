@@ -1982,6 +1982,30 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1000df80": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "fn_1000df80_1000df80.h",
+  "n_in": 6,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "fn_1000df80",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1000ec90": {
   "arg_types": [
    "unsigned char *",
@@ -9792,6 +9816,29 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "10028fd0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Mem_AllocFromArea_10028fd0.h",
+  "n_in": 2,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "Mem_AllocFromArea",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10029150": {
   "arg_types": [
@@ -50103,6 +50150,31 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "100fc3c0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gcZoneSendQueSearch_100fc3c0.h",
+  "n_in": 3,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "gcZoneSendQueSearch",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "100fc4e0": {
   "arg_types": [
@@ -126829,6 +126901,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102acc30": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqObjectDestroy_wrapper_102acc30.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 1,
+  "name": "sqObjectDestroy_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102acf60": {
   "arg_types": [
    "uint32_t",
@@ -128204,6 +128294,32 @@
   "n_stack": 0,
   "name": "sqshQuadMeshCalcVertexIndices_logic_small_u",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102bc740": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqshQuadMeshCalcVertexIndices_logic_small_v_102bc740.h",
+  "n_in": 6,
+  "n_outs": 2,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_v",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -135827,6 +135943,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10312cd0": {
+  "arg_types": [
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "free_CIpow_10312cd0_10312cd0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_CIpow_10312cd0",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10312f57": {
   "arg_types": [
    "uint32_t",
@@ -136846,6 +136982,32 @@
   "n_stack": 0,
   "name": "free_trandisp2_fragment_b_1031b05d",
   "ret": "f64",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1031b120": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "free_startTwoArgErrorHandling_1031b120_1031b120.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 1,
+  "n_stack": 4,
+  "name": "free_startTwoArgErrorHandling_1031b120",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false

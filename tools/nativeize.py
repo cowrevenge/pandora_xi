@@ -3891,6 +3891,41 @@ def transpile(entry, txt, layout, names, cls, registry=None):
            'n_plain': len([p for p in param_names if not (self_var and p == self_var)]),
            'n_stack': len(stack_args_vars) + len(frame_args),
            'n_in': len(in_regs), 'n_outs': len(outs), 'ret': ret_kind}
+    # LAST LINE OF DEFENCE. Refuse a body whose name is declared ONLY inside a comment and then used by
+    # the code - the exact thing the compiler fails on - rather than counting comment markers, which fires
+    # on legal nested /* inside a comment and would delete working units (measured: 3 units trip a marker
+    # count, 1 of them is the real defect, and only 1 fails to compile). See build/patch_comment_guard.py
+    # for the unit that made this necessary: a pass consumed a comment terminator and the declaration that
+    # followed it, and the build lost the row to 'use of undeclared identifier'.
+    def _swallowed_declarations(text):
+        regions = []
+        i, n = 0, len(text)
+        while i < n - 1:
+            if text[i] == '/' and text[i + 1] == '*':
+                j = text.find('*/', i + 2)
+                regions.append((i + 2, n if j < 0 else j))
+                i = (j + 2) if j >= 0 else n
+            else:
+                i += 1
+        code = text
+        for a, b in regions:
+            code = code[:a] + ' ' * (b - a) + code[b:]
+        bad = []
+        for a, b in regions:
+            for m in re.finditer(r'(?m)^\s{2,}(?:const\s+)?[A-Za-z_][\w\s\*]*\b(\w+)\s*=\s*[^;]*;\s*$',
+                                 text[a:b]):
+                if re.search(r'(?<![\w.])%s\b' % re.escape(m.group(1)), code):
+                    bad.append(m.group(1))
+        return sorted(set(bad))
+
+    _swallowed = _swallowed_declarations(native)
+    if _swallowed:
+        hazards_frame.append('declares %s only inside a comment but uses it in code: a pass consumed a '
+                             'comment terminator and the declaration that followed it, so the unit would '
+                             'not compile' % ', '.join(_swallowed))
+        return None, None, None, ('the rewritten body declares %s only inside a comment and uses it in '
+                                  'code (a pass consumed a comment marker and the text after it)'
+                                  % ', '.join(_swallowed))
     return native, header, shim, '', sig
 
 

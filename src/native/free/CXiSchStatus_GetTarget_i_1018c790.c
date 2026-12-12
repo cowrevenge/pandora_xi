@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c790.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSchStatus_GetTarget_i_1018c790.h"
-#include "CXiMainToCalc_ctor_1018c760.h"
 
 uint32_t CXiSchStatus_GetTarget_i(unsigned char *self, uint32_t arg1)
 {
@@ -50,7 +49,7 @@ L_1018c79e: ;
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (112));
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = CXiMainToCalc_ctor(0u, t1, eax, ecx);
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018c760u)(t1);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t2));
     xi_st8(self + (3), (uint8_t)((uint8_t)(xi_ld8(self + (3)) + 1u)));
     return esi + 8u;

@@ -1,13 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b6d00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshSuQuadMesh_d_step_Reset_102b6d00.h"
-#include "SqBounds_Reset_1028d9c0.h"
-#include "game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step_102bacf0.h"
 
 void game_in_file_sqshSuQuadMesh_d_step_Reset(uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,7 +26,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (SqBounds_Reset(XI_CAST(uint32_t *, arg1 + 0x14u)), 0u);
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d9c0u)(arg1 + 0x14u);
     t1 = in_ecx;
     t2 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(0u));
@@ -39,7 +35,7 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, arg1) + (64), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (80), (uint32_t)(0x102b3840u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (304), (uint32_t)(1u));
-    (game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step(0u, ecx, 0u, &pnx_callee_ebx, &pnx_callee_esi), 0u);
+    ((uint32_t (*)(void))(uintptr_t)0x102bacf0u)();
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0x7f7fffffu));
     xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0x7f7fffffu));
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0x7f7fffffu));

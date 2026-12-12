@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VCalibrate2_fn_1017ac40_1017ac40.h"
 #include "XiDoorActor_apply_door_state_read_members_helper_10178780.h"
-#include "zone_map_find_object_by_id_101747f0.h"
 
 uint32_t VCalibrate2_fn_1017ac40(struct VCalibrate2 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -20,7 +18,7 @@ uint32_t eax;
     uint32_t t4;
     const unsigned char *sp0 = pnx_sp0 + (0);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (zone_map_find_object_by_id(arg1, &pnx_callee_eax), 0u);
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101747f0u)(arg1);
     if (t1 != 0u)
     {
         eax = t1;

@@ -1,7 +1,6 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b0060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPs2TextInput_textInputUsable_101b0060.h"
-#include "CTkInputCtrl_fn_10087010_10087010.h"
 #include "CTkMenuMng_CTkMenuMng_IsNoWindow_1015dce0.h"
 #include "TargetMenu_GetByteAE_10160c80.h"
 
@@ -47,7 +46,7 @@ uint32_t eax;
     if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0)) != 0x60u) goto L_101b008f;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = CTkInputCtrl_fn_10087010();
+    t6 = ((uint32_t (*)(void))(uintptr_t)0x10087010u)();
     t7 = machine_edx;
     if ((uint8_t)t6 != 0u)
     {
