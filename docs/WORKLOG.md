@@ -2235,3 +2235,41 @@ Also named, for whoever takes the queue: the judge loop books a batch and prints
 **Controls.** Two new controls, both PASS. build/control_balance_guard_33.py - scanner (9/9 shapes with exact open/close/brace counts), refuses-broken (the unit the compiler rejected is refused before it can ship), keeps-healthy (25 installed gold units still ship, 0 refused for balance). build/crt_collide_33.py is the measured gate for widening CRT_NAMES (1 collision, 0 gold, 0 duplicate names). Plus build/compile_gate_33.py (368/368 ok at x64 and x86, 0 pointer-width, 0 unmeasured) and build/prune_stems_33.py enforcing one unit per entry.
 
 **Next.** Next, in order. (1) Judge the 368 installed units (they are in the todo queue now; native and compiled are already counted, judged is not). (2) The remaining callee chains: 0x102858b0 (106 solo rows) needs the guest-call helper / bare-g / sp0 frame plumbing, which is the same bottom as the 712-row `guest call helper` sub-shape of `guest plumbing left after rewrite` - price that sub-shape per concrete shape before writing a rule. (3) Make an x86 gold bookable (poison control on the 32-bit path). (4) Type the classes absent from fields.csv (POL, KzMotionQueList, CEnv, YmDistProgElem, menu_conf12wi) to release the member-reading rows. (5) x87 family.
+
+## Pass 34 (2026-12-12 17:42, commit 98fe710) - IN PROGRESS: the call whose callee is not native should be a raw call, not a refusal
+
+**Measured class.** build/price_helper_34.py counted census rows whose ONLY blocker is a single non-native callee,
+by the helper that makes the call:
+
+    solo rows gated by a REGISTER-helper target (cow_thiscall / cow_call_regs / cow_fastcall / thiscall_cdecl): 1462
+    solo rows gated by a CDECL-helper target (cow_cdecl / cow_stdcall)                                        : 631
+    top targets: 0x10316337 114, 0x102858b0 106, 0x10311c6c 75, 0x1015e350 62, 0x102e7670 54
+
+**Why this is the next rule and not another callee install.** pass 33 installed the callees that already shipped
+and found the funnel under them by measurement (build/fault_where_33.py): 210 of the 262 `fault` failures it
+released trace to ONE callee, 0x10311bf0 (operator delete), which forwards to a fragment nobody made native, so
+its emitted unit calls a GAME ADDRESS as a host function pointer - the 64-bit harness cannot map it, so the unit
+faults on the first state and every row above it inherits the fault. The tree ALREADY accepts that compromise for
+the cdecl family: nativeize.py:3141 emits a function-pointer call over the constant address and records that
+"what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule
+decides the row". The register-passing helpers have no such fallback, so they REFUSE the whole unit instead -
+which is the asymmetry the 1462 solo rows are paying for.
+
+**Choice, written rather than asked.** Extend the raw-address fallback to the register helpers, keeping the same
+documented compromise and the same guard that the target must be a constant address (an indirect target is still
+the next pass, and a tail call still has its own rules). Vendor stays read only; the units that ship this way are
+counted as native and compiled, and NOT as judged gold until the judge says so - which is the whole point of the
+hazard text.
+
+**Second finding, reversing a pass-30 verdict with current data.** build/cycle34.py re-asked the cycle that pass 30
+proved was not releasable as a group, and it has since become releasable: 0x10312eed and 0x1031d016 now wait ONLY
+on each other because pass 33 installed 0x10312fd6, which was the outside wait pass 30 saw. build/price_cycles_34.py
+prices the group-install feature on today's graph (189 nodes examined, 1 group-releasable cycle, gating 25 SOLO
+rows) instead of inheriting the old number - and notes that the pass-30 answer was right THEN.
+
+**Next.** write the register-helper fallback as build/patch_reg_helper_34.py with build/control_reg_helper_34.py
+(attributable / shape: the emitted call is well-formed and its prototype arity matches the site / can-fail: a
+non-constant target still refuses / predicate on synthetic sites / no-drift over 40 installed gold units /
+compile both widths / judge with its poison control), then the group install for the one cycle, then judge the
+released rows. Nothing is booked that has not been sabotaged.
+
