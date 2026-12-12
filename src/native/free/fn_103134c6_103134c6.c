@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103134c6.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "atexit_103134c6.h"
+#include "fn_103134c6_103134c6.h"
 
-uint32_t atexit(uint32_t param, uint32_t callee_eax, uint32_t callee_edx, uint32_t eax, uint32_t ecx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fn_103134c6(uint32_t param, uint32_t callee_eax, uint32_t callee_edx, uint32_t eax, uint32_t ecx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 ((uint32_t (*)(uint32_t))(uintptr_t)0x10313448u)(param);
 

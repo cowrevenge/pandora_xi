@@ -125,6 +125,13 @@ CRT_NAMES = frozenset((
     'feof', 'ferror', 'clearerr', 'fmemopen',
     # string.h / math.h names the list was also missing
     'memchr', 'strdup', 'strerror', 'strlwr', 'strupr', 'atoi64', 'itoa', '_itoa', 'ltoa',
+    # the process-exit family. EVIDENCE, measured before widening by build/crt_collide_33.py over every
+    # installed unit: exactly one unit carries a C-runtime name and it is NOT gold -
+    # src/native/free/atexit_103134c6.c, the game function the vendor name table calls atexit - and it broke
+    # the x64 LINK (not the compile) with 'lld-link: error: duplicate symbol: atexit', because the CRT startup
+    # already defines it. The list had 'exit' and missed its sibling. 0 names were defined by more than one of
+    # our units, so this is the whole collision set, and renaming nothing proven is what makes it safe.
+    'atexit', 'onexit', '_onexit',
 ))
 
 
