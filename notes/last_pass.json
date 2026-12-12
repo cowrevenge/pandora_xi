@@ -1,52 +1,54 @@
 {
  "board": {
-  "judged_gold": 4670,
-  "native": 7040,
+  "judged_gold": 4671,
+  "native": 7042,
   "ptrw_warnings": 0,
-  "units_on_disk": 8051,
+  "units_on_disk": 8053,
   "universe": 21505,
   "x64_errors": 0,
-  "x64_objects": 8132,
+  "x64_objects": 8134,
   "x86_errors": 0
  },
- "choices": "Choices taken and why, all of them keeping the vendor read only. (a) Nothing in the vendor tree was edited; every fix replaces an imported attribute or a function IN OUR PROCESS (LP._cl, LP._link, LP.IMG_DIR, LP.BUILD_DIR, LP.EXTRA_SRCS, LP._cached_image_objs, upstream.msvc_env). (b) The flat image build is OUR copy of their builder rather than a flag flip, because their /DRT_GUEST_WINDOW is baked into a cl command line at lift_proof.py:625 that never calls the _cl we replaced - a define we cannot remove from outside without becoming the one who compiles the image. (c) amd64_x86 rather than /O1 for C1002: the failure is the compiler PROCESS running out of heap, so taking the 64-bit host fixes the cause, while /O1 would have hidden it and slowed every judged row. The objects are then verified COFF 0x014C, so \"64-bit host\" cannot quietly mean \"64-bit target\". (d) judge_x86 defaults to a SCRATCH verdict store (build/judge/verdicts_x86_probe.json) unless PNX_X86_BOOK=1, because an earlier manual probe wrote 12 rows into the booked store and replaced real verdicts with nocompile; the store was repaired (those rows re-proved on the x64 path) and the default now protects it. (e) An x86 gold is LISTED, not booked, until the poison control runs on the x86 path too - the `verified` flag is what makes a gold publishable, and poison_control drives the 64-bit prover. The new control arm poison-x86 sabotages a row and requires the 32-bit judge to say no, which it does (gold -> fail, store=extra A:0 B:1); what it does not yet do is set `verified`. (f) The suite runs through a resumable driver (build/suite_29.py) that appends each verdict to a file the moment a control finishes, because a shell call here dies at about 290s whatever you ask and run_controls lost the whole run with it; it honours each control's declared CTRL_SECONDS and its skip lists, and reports what was never asked rather than hiding it. (g) control_entry_align's false red was real but not in the rule: it regenerates a sample through the full generator, needed 3-6 minutes, and had never declared a budget, so the suite timed it out at 110s. Declared, it passes - and the same control then found a genuine defect (below).",
- "class": "the 32-bit judge harness (the brief names it as a prerequisite: a harness where a game address is a real pointer) - and it did not exist in working form",
- "class_reason": "Two classes were in front of it and both were measured first rather than taken. (1) The leftover guest-call bucket: 664 rows, split by how the target is spelled - 168 thiscall through a bare local, 137 through a constant-addressed word, 75 through two import slots (0x10329188, 0x1032918c), the rest vtable or double-indirect. Priced to ZERO forwardable cases (build/price_thiscall_29.py): 153 of the targets are runtime temps with no local declaration to trace and about 30 read a vtable slot, so the class is gated on the computed-guest-call decision, not on a forwarding rule. That closes pass 20's mistake by measurement instead of by note. (2) The x86 harness was the brief's own priority - \"if the native judge harness doesn't exist yet, build it first\" - and every booked verdict in the store came from the 64-bit path, where a guest address is an offset into a reserved window while our units follow xi_native.h:39 and use it as a host pointer. So the judge that produced 4.7k gold was not the judge the brief asked for, and that is the bigger blocker than any single rewrite class.",
- "controls": "34 controls PASS, 6 recorded SKIP with reasons (control_pass is run separately; self_call, plain_arg_local, tailcall_outs, strict_unused are rules reverted; iat_forward is marked SUBSUMED at pass 26). x86_harness_29 left the WIP list.",
- "findings": "Findings worth carrying forward. (1) The four failures of the 32-bit path were each invisible to the one before it, and all of them were \"our command line, not theirs\": cl and link resolved off the PARENT PATH (so env= was ignored, and the vendor's own build.py documents that CreateProcess does this), a missing /I runtime\\portable, an image object cache shared across architectures because _cached_obj keys on source content only, and finally a /DRT_GUEST_WINDOW we inherited from a build we do not control. (2) The single most useful move was running the linked exe ourselves (build/run_x86_exe_29.py) instead of reading the prover's word for it: no_row_output became \"[recomp] out of memory creating a guest thread\" in one line, which is gthread.c:116, which is a reserve that cannot fit in 2 GB. (3) A control that removes one rule found a coupling between two rules that no installed-tree test could see: the four-groups arity rule read `entry_arg`, a local belonging to the block-entry rule, so sabotaging the block-entry rule made the generator crash rather than refuse. Fixed by reading the same fact from the entry (build/patch_slack_decouple_29.py; no-drift 40/40 byte-identical with the file hash proved to differ between arms, and the control is green again). (4) Judge stores lie if you merge into a file you did not write: the prover keeps whatever is already in its --out and only re-grades the rows you named, so both the control and the confirmation tool must delete their own proof file or they report rows they never ran. (5) THE WORST BUG OF THE PASS, and it was in the number we publish. tools/judge_native.py stamped one batch's poison verdict onto EVERY row in the store (`for k in data: data[k][verified] = trusted`) while the control had sabotaged only the rows it was given. `verified` is what makes a gold a published figure, so a batch whose sabotage failed un-certified the entire proven population, and a batch whose worked certified rows nobody tested. It was found by asking a question rather than by a failure: do the stores flags agree with the per-row authority build/judge/verified.json? 4,697 gold, 4,693 trusted by that file, only 4,569 marked in the store - 124 rows the judge had proved were missing from the number. Fixed (build/patch_verified_scope_29.py), and the 124 flags were RE-EARNED rather than copied: build/repair_verified_29.py measures the exposure and was left a dry run on purpose, while build/repoison_29.py sabotages those exact rows again in gold-only batches (a row that was already fail would flip vacuously and let its neighbours through, so only proven-gold rows share a batch) and writes a flag only for rows whose control ran here. 124 of 124 stopped being gold, so the flags are true of their current text, not of an older one; it also scrubs a leftover sabotage on startup, because a killed call never runs the finally that restores the shims. Note the asymmetry that made this survivable: the copy would have been defensible, but a flag that came from a set instead of from a control run is a flag you have to explain to yourself later. (6) Four units on disk (10128830, 10128950, 10128ae0, 10057c00) had shipped text older than the pass-26 forwarding rule, and a control regenerating them exposed the drift: the generator now forwards `0x1011da80` and `0x10056ac0` as constant calls instead of calling the named helper. The current generator output was KEPT (the tree should be reproducible from tools/), and all four were judged through the booking path: fail 4, none of them had been gold (three had no verdict, one was nocompile C1083 from the include it no longer needs), so nothing was lost - but the forwarding drops the callees register out-parameter, which is why they fail, and that is the class to look at before trusting a forwarded call in a row that reads a callee output.",
- "gold_delta": 11,
- "gold_delta_note": "this pass shipped no units - it built the instrument the brief asked for, so both board numbers are unchanged by design; the x86 harness found 2 rows the x64 judge fails (10004e90, 10009620) and they are LISTED pending a poison control on their own path",
- "head": "29f9e75",
+ "choices": "Choices, and why. (a) The tie breaks only in the direction the evidence supports, and the operators are RECORDED and printed in kinds_seen (arith(+-) vs arith(*+-~)), so a claim can be argued per field instead of believed per rule; an empty operator set does NOT qualify, because a rule that types on absence types on missing evidence. (b) The comparison against zero stays excluded from value-use (the miners own earlier fix: rd32(self+K)==0 is a null test, which is how a pointer is used). (c) Fields are typed in types/fields.csv by the MINER, and classes.h/check32.c/layout_index.json stay generated - no hand edits, so the struct is reproducible from evidence. (d) The released units were judged through the booking path with its poison control; 101ee5f0 and 10218560 were the two units this rule shipped, and the store row for each is what the board counts. (e) Nothing was committed on the strength of a fan-out number: see the correction below, which is the real output of this pass.",
+ "class": "typing (brief step 1): the field miner conflated pointer arithmetic with integer arithmetic, so a field that is dereferenced and only ever added to was listed as a conflict and blocked every unit that touched it",
+ "class_reason": "Chosen by measurement, not by taste, and the measurement changed the answer twice. build/bridge_bottoms_28.py puts untyped-offset clauses at the head of what this tree can fix itself (876 dependent rows for XiAtelBuff 0x170, 643 for CTkMenuCtrlData 0x8, 402 for CTkMenuMng 0x82), and the refusal shape is one string repeated: kind=conflict, kinds_seen=addr|arith|load:rd32|wr32. build/price_conflicts_30.py then looked INSIDE that boolean: of 204 conflict offsets with both kinds of evidence, 59 had only + and - (which is what you do to a pointer you also read through) and 145 had a bitwise or multiplicative operator or a non-zero comparison (which is what you do to an integer, and exactly what burned this tree before - mine_fields own docstring names field_0x840, which shipped as void* and then got XORed). So there was a narrow, evidence-backed rule available in the largest class we can fix alone. Separately, build/cycle_class_30.py proved the biggest fan-out (0x10311bf0, 982 dependents) sits on a five-node dependency CYCLE whose members also wait outside it, so the obvious fix - release the cycle as a group - was priced at ZERO rows before anyone spent a pass on it.",
+ "controls": "35 controls accounted for, all PASS except control_tailcall_outs (its rule is reverted at pass 20 and it was force-run by name, which bypasses the skip list by design). New control build/control_arith_pointer_30.py, 7 arms green: no-downgrade, superset, predicate, can-fail, attributable (12/12), no-drift (40 gold units), compile.",
+ "findings": "THE FINDING THAT MATTERS MORE THAN THE RULE: we have been ranking classes by how often a clause APPEARS, and that number is not what a fix ships. build/only_clause_30.py counted the 13,398 census rows by how many things each is refused for: only 6,168 are refused for exactly ONE thing, and the two families we have been treating as the big classes are 15,427 mentions of \"callee 0xX not native yet\" but only 2,552 SOLO rows, and 3,957 mentions of \"bridge target 0xX not native yet\" with 2,300 solo. A row refused for four things is counted by all four rules, so fixing one of them ships nothing - the row sits there refused by the other three. That is exactly what this pass demonstrated on itself: 29 census rows named one of the 168 newly typed offsets, and the rule released 2. Ranking must be done on the solo column, and build/solo_queue_30.py now does it one level deeper (for each awaited target that is some rows SOLE blocker, what blocks that target, and whether it has a vendor lift at all), which is the queue to run next: 1,325 rows sit above 99 targets that are each blocked by a single callee-not-native clause, and 179 rows sit above 13 targets with no lift, which is a report and not a queue. Other things learned the hard way: a probe must print WHY it dropped each candidate, because price_conflicts_30 first reported a zero population from a regex that missed the u in 0x124u (a silent filter reads as an empty class); and an arm that cannot fail must say so - control_arith_pointer_30 needed three splices before its attributable arm was real, and every broken version printed a verdict anyway. Its three bugs were: reading candidates from build/native_refusals.csv, which the generator rewrites on every run; calling transpile without the class, which is its fifth positional argument, so the layout was never consulted and an offset refusal was impossible; and passing the raw layout JSON where the generator wants load_layout()s normalised shape, which made the no-drift arm compare two identical wrong inputs and report 0 changed.",
+ "gold_delta": 1,
+ "gold_delta_note": "2 units released by the rule (101ee5f0, 10218560); judged through the booking path with the poison control. The modest yield is the point of this pass: see the solo-vs-appears correction in FINDINGS.",
+ "head": "dcec6c3",
  "judge_store": {
-  "gold": 4697,
-  "rows": 7016,
-  "trusted": 4693
+  "gold": 4698,
+  "rows": 7018,
+  "trusted": 4694
  },
- "native_delta": 0,
- "next": "Next, in order. (1) Make an x86 gold bookable: run the poison control through the 32-bit path and set `verified` there, then re-judge the 2,199 x64-fail rows - 2 of the first 60 were x86 gold, so the yield is worth measuring before it is worth believing. (2) The computed guest call: 1,073 targets and 4,030 rows above them, now the largest rewriter-reachable class by measurement. (3) Judge drain: 1,164 todo. (4) The entry-fault class (blocks=0/N, clean=0), which the x86 harness is the right instrument for after (1). (5) alloca family 74 rows + cow_tailcall 226 (want esp as a host pointer into pnx_frame). (6) Typing classes: XiAtelBuff 29 untyped offsets (18 direct rows), XiActor 28, XiFileManager 22, XiSkeletonActor 20. (7) x87 family.",
- "risks": "What this pass could have gotten wrong, and what is now pinned against it. The 32-bit harness could be vacuously passing - an x86 \"gold\" that never executes our body would inflate the number, which is exactly the failure poison_control exists for on the other path. Two guards: the poison-x86 arm (sabotage flips gold to fail), and the confirmation run, which asked the 32-bit judge about 60 rows the 64-bit judge had ALREADY condemned and got fail 55, error 2, noisy 1, gold 2. A judge that says no 92 percent of the time on a population the other judge rejected is not saying yes by default. Residual risk, recorded honestly: the two agreeing rows (10004e90, 10009620) are listed as x64-window-suspect, not booked - they need the poison control on their own path before they count. The x86 path also still shares their image OBJECTS for side A beyond the ones we recompiled flat, and it has never been run at the full 2,000-state depth of a booked batch (the probe used the prover's own defaults with --rerun on small chunks).",
+ "native_delta": 2,
+ "next": "Next, in order. (1) Run build/solo_queue_30.py as the queue: the 99 targets that are the SOLE blocker for 1,325 rows, each blocked by one clause - take the top target, fix that clause, ship its dependents. Then the 52 targets gated by one bridge-target clause (297 rows). (2) The dependency cycle - the five-node CRT family gates 5,846 rows above it and needs 13 rewriter fixes plus 1 lift; with the solo correction, price it as \"rows whose ONLY remaining blocker is this cycle\", not as fan-out. (3) Make an x86 gold bookable: the poison control on the 32-bit path (the 2 rows listed in build/x86_confirm_29.json are waiting on exactly that). (4) Judge drain: ~1,160 todo. (5) computed guest call, 1,073 targets (4,030 rows by the old counting, fewer by the solo one). (6) x87 family.",
+ "pricing": {
+  "census_rows": 13398,
+  "conflicts_examined": 204,
+  "multi_blocker_rows": 7230,
+  "solo_rows": 6168,
+  "stay_conflict": 145,
+  "type_as_pointer": 59
+ },
+ "risks": "What could have been wrong, and what pins it. The typing change alters generated text, so it can invalidate a verdict proved against older text. Two guards: no-downgrade (5,346 field rows before and after, none lost, and the ONLY kind transition is conflict->pointer - 175 of them) and no-drift (40 installed GOLD units regenerated under the old and the new layout, 0 changed). The gate the tree already trusts was re-run after regeneration: types/check32.c compiles at -m32 with every offsetof/sizeof assertion and at -m64 for the pointer-width claim. Residual risk stated plainly: this rule shipped only TWO units, because the rows its offsets appear in are almost all refused for other reasons too - which is not a failure of the rule but of how this loop has been pricing rules, and is the next section.",
+ "typing": {
+  "conflicts": 1015,
+  "float_fields": 453,
+  "int_fields": 2908,
+  "kind_transitions": "175 conflict -> pointer, 0 disallowed",
+  "pointer_fields": 546,
+  "typed_offsets": "3674 -> 3842 (+168)",
+  "unknown_fields": 2041
+ },
  "verified_repair": {
-  "flipped_under_sabotage": "124 of 124",
-  "gold_rows": 4697,
-  "in_per_row_trusted_set": 4693,
-  "note": "the 124 flags were re-earned by sabotaging those rows again (build/repoison_29.py), not copied from build/judge/verified.json; the board counts native AND gold AND verified, so the headline moved only where the row is also classifier-clean",
-  "rows_re_earned_by_sabotage": 124,
-  "store_marked_after": 4693,
+  "gold_rows": 4698,
+  "in_per_row_trusted_set": 4694,
+  "note": "the 124 flags re-earned by build/repoison_29.py (124/124 stopped being gold under sabotage); this pass also caught the store being bulk-cleared again, which is why patch 29j scopes the stamp to the rows just judged",
+  "store_marked_after": 4694,
   "store_marked_before": 4569
  },
  "x64_after": 0,
- "x64_before": 0,
- "x86_confirm": {
-  "asked": 60,
-  "tiers": {
-   "error": 2,
-   "fail": 55,
-   "gold": 2,
-   "noisy": 1
-  },
-  "x86_gold_despite_x64_fail": [
-   "10004e90",
-   "10009620"
-  ]
- }
+ "x64_before": 0
 }

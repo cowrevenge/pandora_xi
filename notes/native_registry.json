@@ -103646,6 +103646,25 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101ee5f0": {
+  "arg_types": [
+   "struct menu_cnqframe *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_cnqframe_fn_101ee5f0_101ee5f0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "menu_cnqframe_fn_101ee5f0",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101ee620": {
   "arg_types": [
    "unsigned char *",
@@ -109221,6 +109240,23 @@
   "name": "FaqWndMainW_FaqWndMainW_touch_globals_for_drawNormalPage",
   "ret": "void",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10218560": {
+  "arg_types": [
+   "struct FaqWndMainW *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FaqWndMainW_FaqWndMainW_mouseMoveCheck_10218560.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "FaqWndMainW_FaqWndMainW_mouseMoveCheck",
+  "ret": "u32",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },
