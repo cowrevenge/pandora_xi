@@ -1,0 +1,115 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029f70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KzObject_ConnectOSM_10029f70.h"
+#include "KzOSM_fn_10025010_10025010.h"
+#include "KzOSM_fn_10029c90_10029c90.h"
+#include "KzOSM_fn_10029f00_10029f00.h"
+
+uint32_t KzObject_ConnectOSM(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = (XI_GLOBAL(uint32_t, 0x1047d128u));
+    *out_edx = in_edx;
+    t1 = (XI_GLOBAL(uint32_t, 0x1047d128u));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(arg1);
+    t3 = in_ecx;
+    t4 = machine_edx;
+    if ((xi_ld8(XI_PTR(unsigned char *, t2) + (50)) & 0x7fu) == 0u)
+    {
+        eax = xi_ld8(XI_PTR(unsigned char *, t2) + (50)) & 0x7fu;
+        ecx = t3;
+        edx = t4;
+        goto L_10029fd8;
+    }
+    eax = xi_ld8(XI_PTR(unsigned char *, t2) + (50)) & 0x7fu;
+    ecx = t3;
+    edx = t4;
+    edi = t2;
+    if (eax != 1u)
+    {
+        eax = eax - 1u;
+        esi = 0u;
+        goto L_10029fbd;
+    }
+    eax = eax - 1u;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x1c8u);
+    t6 = machine_edx;
+    if (t5 == 0u) goto L_10029ff7;
+    eax = t5;
+    edx = t6;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t7 = (KzOSM_fn_10025010(eax, eax, edx, &pnx_callee_eax), 0u);
+    t8 = machine_edx;
+    if (t7 == 0u) goto L_10029ff7;
+    eax = t7;
+    edx = t8;
+    esi = t7;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100250f0u)(edi);
+    t10 = machine_edx;
+    eax = t9;
+    edx = t10;
+L_10029fbd: ;
+    xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(arg1));
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t15 = (uint32_t)(uintptr_t)((KzOSM_fn_10029f00(esi, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
+    t16 = machine_edx;
+    ((uint32_t (*)(void))(uintptr_t)0x1002a0c0u)();
+    return esi;
+L_10029fd8: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x3cu);
+    t12 = machine_edx;
+    if (t11 == 0u) goto L_10029ff7;
+    eax = t11;
+    edx = t12;
+    esi = t11;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t13 = (KzOSM_fn_10029c90(eax, esi, edx, &pnx_callee_eax), 0u);
+    t14 = machine_edx;
+    xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032a72cu));
+    eax = t13;
+    edx = t14;
+    goto L_10029fbd;
+L_10029ff7: ;
+    return 0u;
+    return eax;
+}

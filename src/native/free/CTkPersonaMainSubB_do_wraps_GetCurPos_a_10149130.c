@@ -1,0 +1,74 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149130.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkPersonaMainSubB_do_wraps_GetCurPos_a_10149130.h"
+#include "CTkPersonaMainSubB_wraps_GetCurPos_a_10149070.h"
+#include "YkWndItem_get_row_color_101f4b60.h"
+#include "YkWndList_GetCurPos_101f7100.h"
+
+uint32_t CTkPersonaMainSubB_do_wraps_GetCurPos_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = CTkPersonaMainSubB_wraps_GetCurPos_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578408u))));
+    t2 = machine_edx;
+    *out_ecx = (XI_GLOBAL(uint32_t, 0x106218fcu));
+    *out_edx = t2;
+    t3 = (XI_GLOBAL(uint32_t, 0x106218fcu));
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10160fb0u)(t1);
+    t5 = in_ecx;
+    t6 = machine_edx;
+    if (t4 == 0u)
+    {
+        eax = t4;
+        goto L_10149190;
+    }
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+    if (xi_ld8(XI_PTR(unsigned char *, eax) + (3)) == 0u) goto L_10149190;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t7 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
+    if (xi_ld32(self + (56)) == 0u)
+    {
+        eax = t7;
+        goto L_1014918c;
+    }
+    eax = t7;
+    edx = xi_ld32(self + (56));
+    if ((int32_t)eax >= (int16_t)xi_ld16(self + (32))) goto L_1014918c;
+    if (eax * 0x54u + edx == 0u)
+    {
+        eax = eax * 0x15u;
+        goto L_1014918c;
+    }
+    ecx = eax * 0x54u + edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t8 = (YkWndItem_get_row_color(ecx, 1u, &pnx_callee_eax), 0u);
+    if (t8 == 0x80404040u)
+    {
+        eax = t8;
+        goto L_10149190;
+    }
+    eax = t8;
+L_1014918c: ;
+    return (eax & 0xffffff00u) | 1u;
+L_10149190: ;
+    return eax & 0xffffff00u;
+    return eax;
+}

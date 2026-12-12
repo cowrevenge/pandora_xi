@@ -1,0 +1,82 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101561a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "TargetMenuSubF_get_first_form_by_index_101561a0.h"
+#include "TargetMenuSubF_do_PickFormString_10155970.h"
+
+void TargetMenuSubF_get_first_form_by_index(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if (arg2 < xi_ld32(self + (28)))
+    {
+        eax = in_eax;
+        edx = in_edx;
+        goto L_10156240;
+    }
+    if (xi_ld32(self + (4)) != 0u) goto L_101561e9;
+    t1 = xi_ld32(self + (8));
+    t2 = xi_ld32(self + (12));
+    t3 = xi_ld32(self + (24));
+    t4 = xi_ld32(self + (20));
+    t5 = xi_ld32(self + (16));
+    *out_eax = t4;
+    *out_edx = t3;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10155610u)(t5, t4, t3, arg1, arg2, arg3, arg4, t2, t1, in_edi);
+    t7 = machine_edx;
+    *out_edx = t7;
+    return;
+L_101561e9: ;
+    t8 = xi_ld32(self + (8));
+    t9 = xi_ld32(self + (12));
+    t10 = xi_ld32(self + (24));
+    t11 = xi_ld32(self + (20));
+    t12 = xi_ld32(self + (16));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
+    t13 = TargetMenuSubF_do_PickFormString(in_ecx, XI_CAST(unsigned char *, t12), t11, t10, 0u, arg1, arg2, arg3, arg4, t9, t8, 0u, 0u, 0u, t11, 0u, 0u, in_ecx, 0u, machine_edx, 0u, 0u, 0u, 0u, 0u, t11, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t14 = xi_ld32(self + (32));
+    t15 = xi_ld32(self + (36));
+    t16 = xi_ld32(self + (48));
+    t17 = xi_ld32(self + (44));
+    t18 = xi_ld32(self + (40));
+    *out_eax = t16;
+    *out_edx = t18;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-52)));
+    t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101557c0u)(t18, t17, t16, arg1 + t13, arg2 - t13, arg3, arg4, t15, t14, t12);
+    t20 = machine_edx;
+    eax = t19;
+    edx = t20;
+L_10156240: ;
+    *out_edx = edx;
+    return;
+}

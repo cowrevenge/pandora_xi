@@ -1,0 +1,60 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012c2d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds_1012c2d0.h"
+
+void menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d1;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    d1 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (24)) * (double)(XI_GLOBAL(uint32_t, 0x1032b160u)));
+    xi_fpush(pnx_st, pnx_top, d1);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t2 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t3 = in_ecx;
+    t4 = machine_edx;
+    *out_ecx = t3;
+    *out_edx = t4;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c93c0u)(t2, in_edi, in_esi);
+    t6 = in_ecx;
+    t7 = machine_edx;
+    if ((uint8_t)arg3 != 1u)
+    {
+        ecx = t6;
+        edi = t5;
+        eax = arg1 + 0x69u;
+    }
+    else
+    {
+        ecx = t6;
+        edx = t7;
+        edi = t5;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9550u)(edi, in_edi, in_esi);
+        t9 = machine_edx;
+        t10 = (uint32_t)(int16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (62)) - xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (58))) - t8 - (uint32_t)((int32_t)((uint32_t)(int16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (62)) - xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (58))) - t8) >> 0x1fu);
+        eax = arg1 + (uint32_t)((int32_t)t10 >> 1u);
+        ecx = (uint32_t)((int32_t)t10 >> 1u);
+    }
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9780u)(eax, arg2 + 9u, edi, 0x80808080u);
+    return;
+}

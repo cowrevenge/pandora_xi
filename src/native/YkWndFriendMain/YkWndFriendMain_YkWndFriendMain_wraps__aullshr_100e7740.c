@@ -1,0 +1,24 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e7740.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndFriendMain_YkWndFriendMain_wraps__aullshr_100e7740.h"
+
+uint32_t YkWndFriendMain_YkWndFriendMain_wraps__aullshr(uint32_t *ptr, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t low = 0u;
+    uint32_t high = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+low = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ptr) + 8u))));
+    high = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ptr) + 12u))));
+    const uint32_t ecx = (arg_0x4 & 0xFFFFFF00u) | 0x21u;
+
+    *out_eax = low;
+    *out_edx = high;
+    *out_ecx = ecx;
+
+    ((uint32_t (*)(void))(uintptr_t)0x103152d0u)();
+
+    return in_eax & 0x3FFu;
+    return 0u;
+}

@@ -1,27 +1,29 @@
-"""Pass 44: when the site matches the callees C PROTOTYPE, let the compiler be the referee.
+"""Pass 44 (second attempt): accept a call site when the callees PROTOTYPE can place every argument.
 
-`callee 0xX declares N input(s), the call site supplies M` is the second largest class in the census (2,670
-clauses; 847 rows in shapes with readable evidence, 596 of them fitting the register in/out slots). Pass 32 fixed
-two shapes and deliberately refused the rest, because widening an arithmetic comparison until it accepts something
-is how a generator starts inventing arity.
+The first attempt required the site to write EXACTLY as many arguments as the header prototype declares, and the
+control proved it dead: 0 of 45 rows shipped because of it. The reason, read off three real cases in
+build/why_arity_44.py, is that the two quantities are not the same thing:
 
-The way to accept without inventing anything: the callee is an INSTALLED native unit, so its generated header
-states a real C prototype. If the number of arguments the site writes equals the number of parameters that
-prototype declares, the site is not "more than the registry counts" - it is exactly what the callee accepts, and
-the registry's `declared` simply counts a narrower thing (inputs, not the register in/out slots the C function
-also takes). And the claim is then checked by the COMPILER, not by me: if the prototype and the call disagree,
-x64 fails the unit instead of it silently shipping a wrong call.
+  * at the refusal site, `supplied` is the list of STACK arguments after the helper stripped its register values;
+  * `callee_params` returns the callees FULL prototype, which in this generator includes its own spellings for
+    machine state: `in_*` / `machine_*` register inputs, `out_*` register outputs, and the `pnx_entry` selector.
 
-Guards, each load-bearing:
+So the rule is a SPLIT of the prototype, not an equality with it:
 
-  * the callee must be installed AND its header must yield a non-empty parameter list through `callee_params` -
-    the same reader pass 32 uses. No header, no evidence, no acceptance: it refuses exactly as today.
-  * the counts must be EQUAL, not merely compatible. No ranges, no clamping, no "close enough".
-  * the difference must be explicable by what the registry says the callee also takes - register in/out slots,
-    the object, or a block-entry selector - so a surplus that nothing accounts for still refuses (the price
-    census measured 283 rows of `NOTHING READABLE`, which stay refused).
+    positional = parameters that are not the selector and not in_/machine_/out_   (what `declared` counts)
+    reg_ins    = the in_/machine_ parameters                                      (register inputs the site MAY
+                                                                                   hand values to)
+    accept  <=>  len(supplied) >= len(positional) and len(supplied) - len(positional) <= len(reg_ins)
 
-`prototype_arity_ok` is module level so the control asks the SAME decision the shipped code makes.
+A site may fill the callees declared register INPUT slots - that is what a register-passing call means - and never
+the outputs or the selector, which conv_args fills from scratch slots. Nothing readable, nothing accepted: no
+header, no acceptance; a surplus with no declared register-input parameter to land in, refuse (the 283 census
+rows the price called `NOTHING READABLE`).
+
+The claims are still handed to the compiler: the emitted call is checked against the installed prototype, so a
+wrong arity is an x64 error rather than a silent mis-compilation, and the controls compile arm is where that is
+paid for. `prototype_arity_ok` stays module level so the control measures the same function the shipped code
+calls.
 """
 import os
 import re
@@ -31,36 +33,39 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGET = os.path.join(ROOT, 'tools', 'nativeize.py')
-BACKUP = TARGET + '.bak44proto'
+BACKUP = TARGET + '.bak44b'
 
 BEFORE_C = """def header_arity_fix(helper, ent, supplied, declared, tgt=None):"""
 
 AFTER_C = '''def prototype_arity_ok(ent, supplied):
-    """Does the call site write exactly as many arguments as the callees C prototype declares?
+    """Can every argument the site writes be placed in a parameter the callee DECLARES?
 
     Module level so the control measures the same decision the shipped code makes (the pass-31 lesson: a probe
     that re-implements the predicate agrees by construction, not by measurement).
 
-    The registry `declared` counts INPUTS. A generated native unit ALSO takes parameters for the register
-    in/out slots it reads and writes, so a site that supplies more than `declared` is not automatically wrong -
-    but the only thing that may account for the surplus is what the registry itself says the callee takes:
-    n_in, n_outs, the object, the block-entry selector. Equality with the header prototype is necessary, and
-    that surplus test is what keeps a surplus nothing explains (283 census rows) refused.
+    The callee is an installed native unit, so its generated header states a real C prototype. That prototype has
+    two kinds of parameter: POSITIONAL ones (the inputs the registry counts as self + n_plain + n_stack) and this
+    generators own spellings for machine state - `in_*` / `machine_*` register inputs, `out_*` register outputs,
+    and the `pnx_entry` block selector. The site may legitimately hand values to the register INPUTS (that is
+    what a register-passing call means), but never to the outputs or the selector, which conv_args fills from
+    scratch slots.
+
+    Accept exactly when the arguments cover the positional parameters and the surplus fits inside the declared
+    register-input count. Equality with the whole prototype is NOT the test - that was the first attempt, and it
+    matched nothing (attributable 0 of 45) because `supplied` here is the stack list after the helper stripped
+    its register values.
     """
-    if not ent or supplied is None:
+    if not ent or not supplied:
         return False
     prm = callee_params(ent.get('header'), ent.get('name'))
     if not prm:
         return False                                   # no header, no evidence, no acceptance
-    if len(prm) != len(supplied):
-        return False                                   # EQUAL or nothing
-    surplus = len(supplied) - ((1 if ent.get('self') else 0)
-                               + int(ent.get('n_plain') or 0) + int(ent.get('n_stack') or 0))
-    if surplus < 0:
+    positional = [p for p in prm
+                  if p != 'pnx_entry' and not p.startswith(('in_', 'machine_', 'out_'))]
+    reg_ins = [p for p in prm if p.startswith(('in_', 'machine_'))]
+    if len(supplied) < len(positional):
         return False
-    accounted = int(ent.get('n_in') or 0) + int(ent.get('n_outs') or 0) \\
-        + (1 if ent.get('block_entries') else 0) + (1 if ent.get('self') else 0)
-    return surplus <= accounted
+    return (len(supplied) - len(positional)) <= len(reg_ins)
 
 
 def header_arity_fix(helper, ent, supplied, declared, tgt=None):'''
@@ -71,18 +76,22 @@ BEFORE_A = """        if declared != len(supplied):
             return None
 """
 AFTER_A = """        if declared != len(supplied):
-            # pass 44: the registry counts INPUTS, while the callee is an installed native unit whose generated
-            # header declares a C prototype that also carries the register in/out slots. If the site writes
-            # exactly that many arguments, the call is checked by the compiler against the real prototype, which
-            # is a stronger referee than an arithmetic agreement I wrote. Everything else still refuses.
+            # pass 44: the registry counts INPUTS; the callee is an installed native unit whose generated header
+            # also declares parameters for the machine state it reads. If every argument the site writes can be
+            # placed in a parameter the callee declares - positional first, then its declared register INPUT
+            # slots - the call is legitimate and the compiler checks it against that prototype. A surplus with
+            # nowhere to land still refuses, exactly as it does today.
+            _prm44 = callee_params(ent.get('header'), ent.get('name')) or []
             if prototype_arity_ok(ent, supplied):
+                _pos44 = [p for p in _prm44
+                          if p != 'pnx_entry' and not p.startswith(('in_', 'machine_', 'out_'))]
+                _rin44 = [p for p in _prm44 if p.startswith(('in_', 'machine_'))]
                 hazards.append(
-                    'arity taken from the callees C prototype (%d parameter(s) in %s) rather than the registry '
-                    'input count (%d): the extra argument(s) are the register in/out slots the message does not '
-                    'count (n_in %s, n_outs %s%s), and the compiler checks the call against that prototype'
-                    % (len(callee_params(ent.get('header'), ent.get('name'))), ent.get('header'), declared,
-                       ent.get('n_in'), ent.get('n_outs'),
-                       ', block-entry selector' if ent.get('block_entries') else ''))
+                    'arity taken from the callees C prototype (%s): %d positional parameter(s) plus %d of its %d '
+                    'declared register-input slot(s) %s carry the %d argument(s) the site writes, which the '
+                    'registry input count (%d) does not cover; the compiler checks the call against that '
+                    'prototype' % (ent.get('header'), len(_pos44), len(supplied) - len(_pos44), len(_rin44),
+                                   _rin44, len(supplied), declared))
             else:
                 problems.append('callee 0x%x declares %d input(s), the call site supplies %d (%s)'
                                 % (tgt, declared, len(supplied), helper))
@@ -91,7 +100,7 @@ AFTER_A = """        if declared != len(supplied):
 
 HUNKS = [(BEFORE_C, AFTER_C, 1), (BEFORE_A, AFTER_A, 1)]
 MARKERS = ('def prototype_arity_ok(ent, supplied):', 'if prototype_arity_ok(ent, supplied):',
-           'arity taken from the callees C prototype')
+           'declared register-input slot(s)', "positional = [p for p in prm")
 
 
 def apply_patch():
