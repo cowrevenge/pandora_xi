@@ -56443,6 +56443,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "100fc180": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gcZoneFlgOrSet_100fc180.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "gcZoneFlgOrSet",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100fc2e0": {
   "arg_types": [
    "uint32_t *"
@@ -151982,6 +152002,22 @@
   "n_stack": 0,
   "name": "fn_10312faf",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10312fd6": {
+  "arg_types": [
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fn_10312fd6_10312fd6.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "fn_10312fd6",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
