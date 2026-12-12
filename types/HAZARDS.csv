@@ -37796,6 +37796,169 @@ entry,class,hazard,why_it_matters
 10218560,FaqWndMainW,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
 10218560,FaqWndMainW,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +77",pointer width: 32-bit guest code moved addresses in ints
 10218560,FaqWndMainW,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +78",pointer width: 32-bit guest code moved addresses in ints
+10015690,CEnv,image global COW_ADDR_LIFT_104568FC,pointer width: 32-bit guest code moved addresses in ints
+10015690,CEnv,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+10015690,CEnv,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +26",pointer width: 32-bit guest code moved addresses in ints
+10017bb0,XiCapture,COW_IMG used as a value became the guest address 0x10329f34u,pointer width: 32-bit guest code moved addresses in ints
+10017bb0,XiCapture,inlined 1 generated address name(s) as literals (['10329F34']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1001a650,KzMotionMan,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+1001a650,KzMotionMan,"real call to the bridge target 0x10032a70 (KzFQuat_fn_10032a70), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+1001b1c0,KzMotionQueList,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,"0x10019600: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,"0x10019600: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,"0x10019600: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,COW_IMG used as a value became the guest address 0x1032a240u,pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,"bridge target 0x10019600: 1 parameter(s) taken from the forwarded register slots (param_1), because the callee declares them and the bridge pushed only 0 word(s)",pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,"inlined 2 generated address name(s) as literals (['1001B3B8', '1032A240']); a native unit may not depend on lifted_addresses.h",pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,"real call to the bridge target 0x10019600 (CYyBlendQue_ctor), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+1001b3b0,CYyMoveBlendQue,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10028a40,CYyExMemory,COW_IMG used as a value became the guest address 0x1032a588u,pointer width: 32-bit guest code moved addresses in ints
+10028a40,CYyExMemory,inlined 1 generated address name(s) as literals (['1032A588']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10028a40,CYyExMemory,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+10037340,YmMusicServer,image global COW_ADDR_LIFT_10463944,pointer width: 32-bit guest code moved addresses in ints
+1003d950,CMoCelestial,COW_IMG used as a value became the guest address 0x1032abacu,pointer width: 32-bit guest code moved addresses in ints
+1003d950,CMoCelestial,inlined 1 generated address name(s) as literals (['1032ABAC']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+100430b0,YmDistProgElem,COW_IMG used as a value became the guest address 0x1032aeecu,pointer width: 32-bit guest code moved addresses in ints
+100430b0,YmDistProgElem,inlined 1 generated address name(s) as literals (['1032AEEC']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+100430b0,YmDistProgElem,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+10097b40,ChangeMode,"0x10097b50: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10097b40,ChangeMode,inlined 1 generated address name(s) as literals (['10097B45']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10097b40,ChangeMode,"real call to the bridge target 0x10097b50 (gm_debug_prefix), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100dc3a0,POL,image global 0x1032946cu,pointer width: 32-bit guest code moved addresses in ints
+100dc3a0,POL,"one load: the callee is the word stored at 0x1032946c: calls through (XI_GLOBAL(uint32_t, 0x1032946cu)) as a function of 1 argument(s) (the target is stated at the site, not through a local). one load: the callee is the word stored at 0x1032946c The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
+100e6350,POL,image global 0x104df770u,pointer width: 32-bit guest code moved addresses in ints
+100e6350,POL,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100e6350,POL,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100e6370,POL,image global 0x104df770u,pointer width: 32-bit guest code moved addresses in ints
+100e6370,POL,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100e6370,POL,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100edeb0,POL,image global 0x104ca648u,pointer width: 32-bit guest code moved addresses in ints
+100f0fa0,JkJobChangeKind,image global COW_ADDR_LIFT_104DFD98,pointer width: 32-bit guest code moved addresses in ints
+100f0fa0,JkJobChangeKind,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+100f7a00,POL,"0x100f1340: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+100f7a00,POL,COW_IMG used as a value became the guest address 0x100f79c0u,pointer width: 32-bit guest code moved addresses in ints
+100f7a00,POL,image global COW_ADDR_LIFT_104DF90C,pointer width: 32-bit guest code moved addresses in ints
+100f7a00,POL,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+100f7a00,POL,"inlined 2 generated address name(s) as literals (['100F7A16', '100F79C0']); a native unit may not depend on lifted_addresses.h",pointer width: 32-bit guest code moved addresses in ints
+100f7a00,POL,"real call to the bridge target 0x100f1340 (NetCellFont_InitEntry), 4 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100f7a00,POL,"treats (XI_GLOBAL(uint32_t, 0x104df90cu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+10107300,FFWCa,"0x101072d0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10107300,FFWCa,inlined 1 generated address name(s) as literals (['10107311']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10107300,FFWCa,"real call to the bridge target 0x101072d0 (NetCellFont_LookupMaskedTable), 3 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+101163f0,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +2584",pointer width: 32-bit guest code moved addresses in ints
+101163f0,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +2588",pointer width: 32-bit guest code moved addresses in ints
+10116420,POL,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +324012",pointer width: 32-bit guest code moved addresses in ints
+10116420,POL,"treats xi_ld32(XI_PTR(unsigned char *, param_1) as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +6684",pointer width: 32-bit guest code moved addresses in ints
+10116480,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +6696",pointer width: 32-bit guest code moved addresses in ints
+10116480,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +6696",pointer width: 32-bit guest code moved addresses in ints
+10116480,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +6700",pointer width: 32-bit guest code moved addresses in ints
+10116480,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +6704",pointer width: 32-bit guest code moved addresses in ints
+101164b0,POL,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +324012",pointer width: 32-bit guest code moved addresses in ints
+101164b0,POL,"treats xi_ld32(XI_PTR(unsigned char *, param_1) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +316",pointer width: 32-bit guest code moved addresses in ints
+101164d0,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+101164d0,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+101164d0,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+101164d0,POL,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+10116500,POL,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +324012",pointer width: 32-bit guest code moved addresses in ints
+10116500,POL,"treats xi_ld32(XI_PTR(unsigned char *, param_1) as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +6680",pointer width: 32-bit guest code moved addresses in ints
+10124010,FsKeyboard,"treats pbVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10124010,FsKeyboard,"treats pbVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101461d0,menu_ok,COW_IMG used as a value became the guest address 0x10333360u,pointer width: 32-bit guest code moved addresses in ints
+101461d0,menu_ok,inlined 1 generated address name(s) as literals (['10333360']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+101461d0,menu_ok,"real call to the bridge target 0x10126330 (CTkObject_dtor), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+101a7d00,menu_conf12wi,COW_IMG used as a value became the guest address 0x100dc120u,pointer width: 32-bit guest code moved addresses in ints
+101a7d00,menu_conf12wi,image global 0x106627e4u,pointer width: 32-bit guest code moved addresses in ints
+101a7d00,menu_conf12wi,"no load: the callee IS the address 0x100dc120, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build: calls through COW_IMG(0x100dc120u) as a function of 0 argument(s) (the target is stated at the site, not through a local). no load: the callee IS the address 0x100dc120, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
+101f4680,menu_rmlo1,image global COW_ADDR_LIFT_106631D4,pointer width: 32-bit guest code moved addresses in ints
+101f4680,menu_rmlo1,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+101f4680,menu_rmlo1,"treats (XI_GLOBAL(uint32_t, 0x106631d4u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +2020",pointer width: 32-bit guest code moved addresses in ints
+101f4690,menu_rmlo2,image global COW_ADDR_LIFT_106631D4,pointer width: 32-bit guest code moved addresses in ints
+101f4690,menu_rmlo2,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+101f4690,menu_rmlo2,"treats (XI_GLOBAL(uint32_t, 0x106631d4u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +2020",pointer width: 32-bit guest code moved addresses in ints
+101f46a0,menu_rmlo4,image global COW_ADDR_LIFT_106631D4,pointer width: 32-bit guest code moved addresses in ints
+101f46a0,menu_rmlo4,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+101f46a0,menu_rmlo4,"treats (XI_GLOBAL(uint32_t, 0x106631d4u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +2020",pointer width: 32-bit guest code moved addresses in ints
+10204710,menu_raid1,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10204710,menu_raid1,declares the bare register edx as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10206b10,menu_plnt1,inlined 1 generated address name(s) as literals (['10206B1A']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10206b10,menu_plnt1,"real call to the bridge target 0x10206b20 (plant_menu_set_active_flag), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10206b40,menu_plnt2,inlined 1 generated address name(s) as literals (['10206B4A']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10206b40,menu_plnt2,"real call to the bridge target 0x10206b20 (plant_menu_set_active_flag), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10206b50,menu_plnt3,inlined 1 generated address name(s) as literals (['10206B5A']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10206b50,menu_plnt3,"real call to the bridge target 0x10206b20 (plant_menu_set_active_flag), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10206b60,menu_plnt4,inlined 1 generated address name(s) as literals (['10206B6A']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10206b60,menu_plnt4,"real call to the bridge target 0x10206b20 (plant_menu_set_active_flag), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10206b70,menu_plnt5,inlined 1 generated address name(s) as literals (['10206B7A']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10206b70,menu_plnt5,"real call to the bridge target 0x10206b20 (plant_menu_set_active_flag), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10206b80,menu_plnt6,inlined 1 generated address name(s) as literals (['10206B8A']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10206b80,menu_plnt6,"real call to the bridge target 0x10206b20 (plant_menu_set_active_flag), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+1024c9a0,JkJobChangeKind,COW_IMG used as a value became the guest address 0x10333360u,pointer width: 32-bit guest code moved addresses in ints
+1024c9a0,JkJobChangeKind,inlined 1 generated address name(s) as literals (['10333360']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1024c9a0,JkJobChangeKind,"real call to the bridge target 0x10126330 (CTkObject_dtor), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+1000d3d0,,COW_IMG used as a value became the guest address 0x10329a9cu,pointer width: 32-bit guest code moved addresses in ints
+1000d3d0,,inlined 1 generated address name(s) as literals (['10329A9C']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1000d3d0,,"real call to the bridge target 0x1000d620 (CEnv_Nop), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+100552a0,CMoOT,COW_IMG used as a value became the guest address 0x1032b6f4u,pointer width: 32-bit guest code moved addresses in ints
+100552a0,CMoOT,"bridge target 0x100552f0: 1 parameter(s) taken from the forwarded register slots (param_1), because the callee declares them and the bridge pushed only 0 word(s)",pointer width: 32-bit guest code moved addresses in ints
+100552a0,CMoOT,"inlined 2 generated address name(s) as literals (['1032B6F4', '100552AE']); a native unit may not depend on lifted_addresses.h",pointer width: 32-bit guest code moved addresses in ints
+100552a0,CMoOT,passes param_1 to 0x100552f0 as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+100552a0,CMoOT,"real call to the bridge target 0x100552f0 (OtLink_ClearLink), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100552a0,CMoOT,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,"0x101163a0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,image global COW_ADDR_LIFT_104CA430,pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,image global COW_ADDR_LIFT_104DF770,pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,inlined 1 generated address name(s) as literals (['100ED7C8']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,passes (int32_t)xi_ld32(XI_PTR(unsigned to 0x101163a0 as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,"real call to the bridge target 0x101163a0 (ntTcpDLLCheckError), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,"treats (XI_GLOBAL(uint32_t, 0x104df770u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +79504",pointer width: 32-bit guest code moved addresses in ints
+100ed7a0,,"treats (XI_GLOBAL(uint32_t, 0x104df770u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +79532",pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,COW_IMG used as a value became the guest address 0x101164b0u,pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,image global 0x104df770u,pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,"no load: the callee IS the address 0x101164b0, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build: calls through COW_IMG(0x101164b0u) as a function of 2 argument(s) (the target is stated at the site, not through a local). no load: the callee IS the address 0x101164b0, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,"treats (XI_GLOBAL(uint32_t, 0x104df770u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +79504",pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,a block-entry case re-points self; converted with XI_CAST(unsigned char *),pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,"dropped the guest stack probe cow_frame(g, sp0, 16): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+100ef8f0,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+100ef9f0,,COW_IMG used as a value became the guest address 0x101164b0u,pointer width: 32-bit guest code moved addresses in ints
+100ef9f0,,image global 0x104df770u,pointer width: 32-bit guest code moved addresses in ints
+100ef9f0,,"no load: the callee IS the address 0x101164b0, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build: calls through COW_IMG(0x101164b0u) as a function of 2 argument(s) (the target is stated at the site, not through a local). no load: the callee IS the address 0x101164b0, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
+100ef9f0,,"treats (XI_GLOBAL(uint32_t, 0x104df770u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +79504",pointer width: 32-bit guest code moved addresses in ints
+100ef9f0,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+100ef9f0,,"dropped the guest stack probe cow_frame(g, sp0, 268): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+100ef9f0,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+100efaa0,,"0x10116500: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+100efaa0,,image global COW_ADDR_LIFT_104DF770,pointer width: 32-bit guest code moved addresses in ints
+100efaa0,,inlined 1 generated address name(s) as literals (['100EFAB7']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+100efaa0,,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+100efaa0,,"real call to the bridge target 0x10116500 (ntTcpDLLSetGMWorld), 2 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100efaa0,,"treats (XI_GLOBAL(uint32_t, 0x104df770u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +79504",pointer width: 32-bit guest code moved addresses in ints
+100f0030,,"0x101163a0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+100f0030,,image global COW_ADDR_LIFT_104DF770,pointer width: 32-bit guest code moved addresses in ints
+100f0030,,inlined 1 generated address name(s) as literals (['100F0045']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+100f0030,,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+100f0030,,passes in_eax to 0x101163a0 as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+100f0030,,"real call to the bridge target 0x101163a0 (ntTcpDLLCheckError), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+100f0030,,"treats (XI_GLOBAL(uint32_t, 0x104df770u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +79504",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"0x100f7a00: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"0x100f7a00: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,image global COW_ADDR_LIFT_104DF90C,pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"real call to the bridge target 0x100f7a00 (sqKbdUninitAPI), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"treats (XI_GLOBAL(uint32_t, 0x104df90cu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"treats (XI_GLOBAL(uint32_t, 0x104df90cu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"treats (XI_GLOBAL(uint32_t, 0x104df90cu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"treats (XI_GLOBAL(uint32_t, 0x104df90cu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+100f7a90,,"treats xi_ld32(XI_PTR(unsigned char *, (XI_GLOB as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +1",pointer width: 32-bit guest code moved addresses in ints
+10124050,,real cow_thiscall to 0x10124010 (Cell_ClearFlag01And08) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10124050,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +256",pointer width: 32-bit guest code moved addresses in ints
+10124050,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10124050,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+10200a80,,"0x10200aa0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10200a80,,COW_IMG used as a value became the guest address 0x10385180u,pointer width: 32-bit guest code moved addresses in ints
+10200a80,,"inlined 2 generated address name(s) as literals (['10200A8A', '10385180']); a native unit may not depend on lifted_addresses.h",pointer width: 32-bit guest code moved addresses in ints
+10200a80,,"real call to the bridge target 0x10200aa0 (YkListCallBack_inner_step_shared_step), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
 101e1bd0,,"0x101e1eb0: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 101e1bd0,,0x101e1eb0: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
 101e1bd0,,0x101e1eb0: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
@@ -39152,6 +39315,148 @@ entry,class,hazard,why_it_matters
 10324ca2,,"one load: the callee is the word stored at 0x103290b8: calls through (XI_GLOBAL(uint32_t, 0x103290b8u)) as a function of 2 argument(s) (the target is stated at the site, not through a local). one load: the callee is the word stored at 0x103290b8 The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
 10324ca2,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 10324ca2,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1002c920,CYyObject,"reads 8 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
+1002c930,,"reads 8 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
+102601b0,,"reads 56 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
+10275310,,"reads 16 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
+1001b7b0,,"0x10071e90: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1001b7b0,,"0x10071e90: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1001b7b0,,"0x10071e90: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1001b7b0,,"0x10071e90: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1001b7b0,,0x10071e90: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1001b7b0,,real cow_thiscall_cdecl to 0x10071e90 (YmResource_AddRef) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1001b7b0,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"0x10071e90: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"0x10071e90: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"0x10071e90: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"0x10071e90: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"0x10071e90: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"bridge target 0x10071e90: 1 parameter(s) taken from the forwarded register slots (in_ecx), because the callee declares them and the bridge pushed only 0 word(s)",pointer width: 32-bit guest code moved addresses in ints
+10048100,,inlined 1 generated address name(s) as literals (['10048135']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10048100,,"real call to the bridge target 0x10071e90 (YmResource_AddRef), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +176",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +176",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +332",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +336",pointer width: 32-bit guest code moved addresses in ints
+10048100,,"treats xi_ld32(XI_PTR(unsigned char *, param_1) as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +332",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"0x10071e90: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"0x10071e90: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"0x10071e90: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"0x10071e90: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"0x10071e90: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"bridge target 0x10071e90: 1 parameter(s) taken from the forwarded register slots (in_ecx), because the callee declares them and the bridge pushed only 0 word(s)",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,inlined 1 generated address name(s) as literals (['100481C5']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"real call to the bridge target 0x10071e90 (YmResource_AddRef), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +172",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +172",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +340",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +344",pointer width: 32-bit guest code moved addresses in ints
+10048190,YmGenerater,"treats xi_ld32(XI_PTR(unsigned char *, param_1) as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +340",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"0x10313fa8: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"0x10313fa8: gives the callee 0u for its register input ebp (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"0x10313fa8: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"bridge target 0x10313fa8: 1 parameter(s) taken from the forwarded register slots (in_ecx), because the callee declares them and the bridge pushed only 3 word(s)",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,inlined 1 generated address name(s) as literals (['1006B864']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"real call to the bridge target 0x10313fa8 (fn_10313fa8), 3 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"treats pcVar3 + 1u * (uint32_t)(iVar2 + 1) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"treats pcVar3 + 1u * (uint32_t)(iVar2) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"treats pcVar3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006b850,,"treats pcVar4 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10080350,,"0x100e8b40: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10080350,,"0x100e8b40: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10080350,,inlined 1 generated address name(s) as literals (['10080364']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10080350,,"real call to the bridge target 0x100e8b40 (ZoneSetUp_inner_step_a_inner_step), 3 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10097e80,,"0x10097e50: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10097e80,,"0x10097e50: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10097e80,,inlined 1 generated address name(s) as literals (['10097EA4']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10097e80,,"real call to the bridge target 0x10097e50 (Acter_TestFlagTable), 2 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10149040,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10149040,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10149040,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10149040,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10149040,,inlined 1 generated address name(s) as literals (['10149061']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+10149040,,passes in_ecx to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+10149040,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+10149070,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10149070,,0x101f7100: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+10149070,,0x101f7100: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+10149070,,0x101f7100: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10149070,,0x101f7100: passes the address self to the integer parameter out_ecx,pointer width: 32-bit guest code moved addresses in ints
+10149070,,real cow_thiscall to 0x101f7100 (YkWndList_GetCurPos) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10149070,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
+10149070,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10149070,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,inlined 1 generated address name(s) as literals (['1014A3A8']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +86",pointer width: 32-bit guest code moved addresses in ints
+1014a3a0,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,inlined 1 generated address name(s) as literals (['1014B538']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1014b530,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +92",pointer width: 32-bit guest code moved addresses in ints
+1014b530,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,inlined 1 generated address name(s) as literals (['1014B908']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1014b900,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +84",pointer width: 32-bit guest code moved addresses in ints
+1014b900,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,inlined 1 generated address name(s) as literals (['1014BD68']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +88",pointer width: 32-bit guest code moved addresses in ints
+1014bd60,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+1018ba60,,"0x10178780: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1018ba60,,"0x10178780: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1018ba60,,image global COW_ADDR_LIFT_10631F24,pointer width: 32-bit guest code moved addresses in ints
+1018ba60,,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
+1018ba60,,"passes (XI_GLOBAL(uint32_t, 0x10631f24u to 0x10178780 as unsigned char * (the callee proved it is an address)",pointer width: 32-bit guest code moved addresses in ints
+1018ba60,,"real call to the bridge target 0x10178780 (XiDoorActor_apply_door_state_read_members_helper), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+101a0910,,"0x101b9610: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101a0910,,"0x101b9610: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101a0910,,"0x101b9610: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101a0910,,inlined 1 generated address name(s) as literals (['101A0918']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+101a0910,,passes in_ecx to 0x101b9610 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+101a0910,,"real call to the bridge target 0x101b9610 (FsSleeper_alarm), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+101a0970,,"0x101b9530: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101a0970,,inlined 1 generated address name(s) as literals (['101A0978']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+101a0970,,passes in_ecx to 0x101b9530 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+101a0970,,"real call to the bridge target 0x101b9530 (TextInputFiles_ReleaseSemaphoreAt4), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+101a09b0,,"0x101b9610: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101a09b0,,"0x101b9610: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101a09b0,,"0x101b9610: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101a09b0,,inlined 1 generated address name(s) as literals (['101A09B8']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+101a09b0,,passes in_ecx to 0x101b9610 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+101a09b0,,"real call to the bridge target 0x101b9610 (FsSleeper_alarm), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
+101a0a20,,"0x101b9530: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101a0a20,,inlined 1 generated address name(s) as literals (['101A0A28']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
+101a0a20,,passes in_ecx to 0x101b9530 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+101a0a20,,"real call to the bridge target 0x101b9530 (TextInputFiles_ReleaseSemaphoreAt4), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
 102cdc30,,COW_IMG used as a value became the guest address 0x103444e8u,pointer width: 32-bit guest code moved addresses in ints
 102cdc30,,COW_IMG used as a value became the guest address 0x10344528u,pointer width: 32-bit guest code moved addresses in ints
 102cdc30,,COW_IMG used as a value became the guest address 0x103cb6d0u,pointer width: 32-bit guest code moved addresses in ints
@@ -39320,148 +39625,6 @@ entry,class,hazard,why_it_matters
 10305638,,"writes its own argument word sp0+0x10; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
 10305638,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
 10305638,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
-1002c920,CYyObject,"reads 8 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
-1002c930,,"reads 8 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
-102601b0,,"reads 56 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
-10275310,,"reads 16 bytes BELOW the pointer parameter param_1 (a negative offset on a typed parameter): the site may be a field of an enclosing structure or out of bounds, and the judge decides",pointer width: 32-bit guest code moved addresses in ints
-1001b7b0,,"0x10071e90: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-1001b7b0,,"0x10071e90: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-1001b7b0,,"0x10071e90: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1001b7b0,,"0x10071e90: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1001b7b0,,0x10071e90: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
-1001b7b0,,real cow_thiscall_cdecl to 0x10071e90 (YmResource_AddRef) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
-1001b7b0,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"0x10071e90: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"0x10071e90: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"0x10071e90: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"0x10071e90: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"0x10071e90: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"bridge target 0x10071e90: 1 parameter(s) taken from the forwarded register slots (in_ecx), because the callee declares them and the bridge pushed only 0 word(s)",pointer width: 32-bit guest code moved addresses in ints
-10048100,,inlined 1 generated address name(s) as literals (['10048135']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-10048100,,"real call to the bridge target 0x10071e90 (YmResource_AddRef), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +176",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +176",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +332",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +336",pointer width: 32-bit guest code moved addresses in ints
-10048100,,"treats xi_ld32(XI_PTR(unsigned char *, param_1) as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +332",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"0x10071e90: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"0x10071e90: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"0x10071e90: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"0x10071e90: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"0x10071e90: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"bridge target 0x10071e90: 1 parameter(s) taken from the forwarded register slots (in_ecx), because the callee declares them and the bridge pushed only 0 word(s)",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,inlined 1 generated address name(s) as literals (['100481C5']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"real call to the bridge target 0x10071e90 (YmResource_AddRef), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +172",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +172",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +340",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +344",pointer width: 32-bit guest code moved addresses in ints
-10048190,YmGenerater,"treats xi_ld32(XI_PTR(unsigned char *, param_1) as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +340",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"0x10313fa8: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"0x10313fa8: gives the callee 0u for its register input ebp (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"0x10313fa8: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"bridge target 0x10313fa8: 1 parameter(s) taken from the forwarded register slots (in_ecx), because the callee declares them and the bridge pushed only 3 word(s)",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,inlined 1 generated address name(s) as literals (['1006B864']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"real call to the bridge target 0x10313fa8 (fn_10313fa8), 3 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"treats param_2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"treats pcVar3 + 1u * (uint32_t)(iVar2 + 1) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"treats pcVar3 + 1u * (uint32_t)(iVar2) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"treats pcVar3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-1006b850,,"treats pcVar4 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10080350,,"0x100e8b40: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10080350,,"0x100e8b40: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10080350,,inlined 1 generated address name(s) as literals (['10080364']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-10080350,,"real call to the bridge target 0x100e8b40 (ZoneSetUp_inner_step_a_inner_step), 3 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-10097e80,,"0x10097e50: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10097e80,,"0x10097e50: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10097e80,,inlined 1 generated address name(s) as literals (['10097EA4']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-10097e80,,"real call to the bridge target 0x10097e50 (Acter_TestFlagTable), 2 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-10149040,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10149040,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10149040,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10149040,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10149040,,inlined 1 generated address name(s) as literals (['10149061']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-10149040,,passes in_ecx to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-10149040,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-10149070,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10149070,,0x101f7100: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
-10149070,,0x101f7100: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
-10149070,,0x101f7100: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
-10149070,,0x101f7100: passes the address self to the integer parameter out_ecx,pointer width: 32-bit guest code moved addresses in ints
-10149070,,real cow_thiscall to 0x101f7100 (YkWndList_GetCurPos) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
-10149070,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
-10149070,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
-10149070,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,inlined 1 generated address name(s) as literals (['1014A3A8']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +86",pointer width: 32-bit guest code moved addresses in ints
-1014a3a0,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,inlined 1 generated address name(s) as literals (['1014B538']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-1014b530,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +92",pointer width: 32-bit guest code moved addresses in ints
-1014b530,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,inlined 1 generated address name(s) as literals (['1014B908']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-1014b900,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +84",pointer width: 32-bit guest code moved addresses in ints
-1014b900,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"0x101f7100: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"0x101f7100: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"0x101f7100: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"0x101f7100: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,inlined 1 generated address name(s) as literals (['1014BD68']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,passes param_1 to 0x101f7100 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"real call to the bridge target 0x101f7100 (YkWndList_GetCurPos), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"treats iVar1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +32",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +88",pointer width: 32-bit guest code moved addresses in ints
-1014bd60,,"treats param_1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
-1018ba60,,"0x10178780: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1018ba60,,"0x10178780: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-1018ba60,,image global COW_ADDR_LIFT_10631F24,pointer width: 32-bit guest code moved addresses in ints
-1018ba60,,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
-1018ba60,,"passes (XI_GLOBAL(uint32_t, 0x10631f24u to 0x10178780 as unsigned char * (the callee proved it is an address)",pointer width: 32-bit guest code moved addresses in ints
-1018ba60,,"real call to the bridge target 0x10178780 (XiDoorActor_apply_door_state_read_members_helper), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
-101a0910,,"0x101b9610: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-101a0910,,"0x101b9610: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-101a0910,,"0x101b9610: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-101a0910,,inlined 1 generated address name(s) as literals (['101A0918']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-101a0910,,passes in_ecx to 0x101b9610 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-101a0910,,"real call to the bridge target 0x101b9610 (FsSleeper_alarm), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-101a0970,,"0x101b9530: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-101a0970,,inlined 1 generated address name(s) as literals (['101A0978']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-101a0970,,passes in_ecx to 0x101b9530 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-101a0970,,"real call to the bridge target 0x101b9530 (TextInputFiles_ReleaseSemaphoreAt4), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-101a09b0,,"0x101b9610: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-101a09b0,,"0x101b9610: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-101a09b0,,"0x101b9610: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-101a09b0,,inlined 1 generated address name(s) as literals (['101A09B8']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-101a09b0,,passes in_ecx to 0x101b9610 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-101a09b0,,"real call to the bridge target 0x101b9610 (FsSleeper_alarm), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-101a0a20,,"0x101b9530: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-101a0a20,,inlined 1 generated address name(s) as literals (['101A0A28']); a native unit may not depend on lifted_addresses.h,pointer width: 32-bit guest code moved addresses in ints
-101a0a20,,passes in_ecx to 0x101b9530 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-101a0a20,,"real call to the bridge target 0x101b9530 (TextInputFiles_ReleaseSemaphoreAt4), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
 1000d320,,"0x1000d180: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 1000d320,,"0x1000d180: gives the callee 0u for its register input cf (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 1000d320,,"0x1000d180: gives the callee 0u for its register input of (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints

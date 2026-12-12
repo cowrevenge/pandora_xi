@@ -26,6 +26,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 NATIVE = os.path.join(ROOT, 'src', 'native')
 JUDGE_SRC = os.path.join(ROOT, 'build', 'judge_src')
+# the provers --out files, as named constants so a control can point them at a fixture rather than share
+# the real file (and so this module says plainly which files it reads back)
+PROOF = os.path.join(ROOT, 'build', 'judge', 'proof.json')
+PROOF_X86 = os.path.join(ROOT, 'build', 'judge', 'proof_x86.json')
 TREE = os.path.join(ROOT, 'build', 'judge_tree')
 VERDICTS = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')
 # remembered so a function can tell 'nobody redirected me' from 'my caller named a scratch store'
@@ -212,7 +216,7 @@ def run(entries):
     if not assemble(entries):
         return {}
     os.makedirs(os.path.dirname(VERDICTS), exist_ok=True)
-    out = os.path.join(ROOT, 'build', 'judge', 'proof.json')
+    out = PROOF
     env = dict(os.environ)
     env['COW_LIFT_SRC'] = TREE
     env['COW_LIFT_TAG'] = 'pnx'
@@ -248,6 +252,12 @@ def run(entries):
         if re.search(r'TIERS|LIFT PROOF|error C|LNK\d+|no lifted_bridges', line):
             print('   ' + line.strip()[:160])
     verdicts = {}
+    # ONLY the rows this run asked for. The prover keeps its --out file between invocations and re-grades
+    # just the named rows, so the file also contains rows from earlier runs; merging those in overwrote
+    # store entries with dicts that carry no 'verified' key and quietly un-certified proven gold (the
+    # trusted count fell from 4,694 to 4,595 on a healthy-looking 40-row run). A row this invocation did
+    # not judge is not its business.
+    wanted = set(str(x).lower() for x in entries)
     if os.path.exists(out):
         try:
             data = json.load(open(out, encoding='utf-8'))
@@ -256,6 +266,8 @@ def run(entries):
         for k, v in data.items():
             m = re.search(r'([0-9a-f]{8})', str(k))
             if not m or not isinstance(v, dict):
+                continue
+            if m.group(1) not in wanted:
                 continue
             verdicts[m.group(1)] = {'tier': v.get('tier'), 'why': v.get('why'),
                                     'blocks': v.get('blocks'), 'clean': v.get('clean'),
@@ -480,7 +492,7 @@ def judge_x86(entries):
         if extra not in LP.EXTRA_SRCS:
             LP.EXTRA_SRCS.append(extra)
 
-    out = os.path.join(ROOT, 'build', 'judge', 'proof_x86.json')
+    out = PROOF_X86
     sys.argv = ['lift_proof.py', '--entries', ','.join(entries), '--out', out, '--rerun']
     try:
         LP.main()
@@ -489,11 +501,13 @@ def judge_x86(entries):
     finally:
         os.environ['PATH'] = _saved_path
     verdicts = {}
+    # same scoping as run(): the --out file is cumulative, so take only the rows we named
+    wanted86 = set(str(x).lower() for x in entries)
     if os.path.exists(out):
         try:
             for k, v in json.load(open(out, encoding='utf-8')).items():
                 m = re.search(r'([0-9a-f]{8})', str(k))
-                if m and isinstance(v, dict):
+                if m and isinstance(v, dict) and m.group(1) in wanted86:
                     verdicts[m.group(1)] = {'tier': v.get('tier'), 'why': v.get('why'),
                                             'blocks': v.get('blocks'), 'clean': v.get('clean'),
                                             'src': 'native-x86'}
