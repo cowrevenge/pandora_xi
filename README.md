@@ -151,6 +151,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 45.4% native, 22.5% judged gold
@@ -168,7 +169,7 @@ typed    #################...  86.7%  431 / 497 classes
 | Native typed C (no Guest*, rd32/wr32, sp0) | 9,769 | 45.4% |
 | of which judged gold | 4,846 | 49.6% |
 | compiled x64, not judged yet | 5,029 | 23.4% |
-| judged, failed (vendor lift is the reference) | 4,462 | 20.7% |
+| judged, failed (vendor lift is the reference) | 4,768 | 22.2% |
 | still vendor lift, not native yet | 11,736 | 54.6% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -187,13 +188,14 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 2
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: the callees that already ship (install them, cascade the callers) + the pointer-valued return, +443 native, +8 gold, x64 errors 0 -> 0
+Last pass: the bridge/callee wait class (re-ask the stale census, install the callees that ship, cascade), +531 native, +104 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 9,875 ok / 0 fail, x86 9,875 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

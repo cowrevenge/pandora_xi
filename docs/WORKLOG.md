@@ -2461,3 +2461,45 @@ machinery not answering rather than by the judge saying no, so they are re-ask c
 **Tool:** build/prune_check_39.py (dry run by default, `--apply` to prune, tier breakdown and the trusted-gold
 guard printed first), build/c1083_39.py (the include/dangling-header probe, with its own lookup fixed).
 <!-- PASS-39:END -->
+
+<!-- PASS-40:BEGIN -->
+## Pass 40 - the wait class again: stale census, shippable callees, cascades
+
+**The class:** after the queue drained, the biggest single-cause refusal was `bridge target 0xX not native yet` -
+1,833 rows whose ONLY blocker is one bridge target (2.6x the next class), and 3,961 rows counting the callee form.
+
+**No new rule was needed, and that is the point of taking this class before a rule change.** The census records
+the LAST refusal, and passes 33/34/36 had installed callees since then: **570 of those rows name a target that is
+already native**. Re-asking them (wave A) shipped **365 units** for free. Wave B installed 15 more blocking
+targets the generator can already transpile clean, and three cascade waves released 160 more. Total **540 units,
+532 of them classifier-clean native typed C**; native 9,238 -> 9,769 (45.4%), judged gold unchanged at 4,846.
+
+**x64 errors from this class, fixed before the next pass.** 539 of 540 compile at both widths. The one that did
+not is a generator bug rather than a hard unit:
+
+    const unsigned char *(uint32_t)(uintptr_t)(frame) = (uint32_t)(uintptr_t)(pnx_sp0) - (40);
+
+a pointer-to-integer rewrite reached into the LEFT-hand side and wrapped the name being declared. The frame pass
+already documents this exact hazard for a different pass (nativeize.py:2109, "THE BINDING ITSELF, not a use of
+it"), so the fix is a known shape - a skip-the-declaration guard - with a blast radius of every unit in the tree,
+which means it needs its own control and not a rush. **Choice, keeping the vendor read only and the numbers
+honest:** withdraw the unit (delete our files and its registry row, vendor untouched), LIST it in
+notes/PASS40_LISTED.csv with the vendor lift as the reference, leave x64 at zero errors, and leave the guard for a
+measured pass. One unit is not worth an uncontrolled rule change.
+
+**How many units are in that class? exactly 1 - and only after the probe was fixed twice.** My first two counts
+came back 0, including one that returned 0 while failing to find the known-bad file it was written to find. Both
+were `python -c` one-liners under PowerShell. build/decl_cross_40.py is a file, and it asserts the control BEFORE
+reporting the count ("if the known-bad line does not match, the count is meaningless"). Third time this session
+that a probe with no known-answer control produced a confident wrong answer; it goes in the worklog because the
+rule is general: put the control IN the tool, not in the report.
+
+**Judge verdicts so far:** of the rows judged, every one is `fail` or `error` and none is gold; among the fails
+where nothing at all ran, 47 contain a raw-address call (the compromise the hazards name) and 37 do not, which is
+the same split as pass 37 and keeps pointing at the 64-bit harness plus unmodelled callees rather than at these
+units. The queue continues.
+
+**Tools:** build/bridges_40.py (waves A/B/cascades, deltas measured from files on disk),
+build/decl_cross_40.py (declaration-crossing census, control-first), build/withdraw_unit_40.py (withdraw + list
++ prove the classifier count).
+<!-- PASS-40:END -->
