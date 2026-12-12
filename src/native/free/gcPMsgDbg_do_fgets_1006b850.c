@@ -1,7 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006b850.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPMsgDbg_do_fgets_1006b850.h"
-#include "fgets_10313fa8.h"
+#include "fn_10313fa8_10313fa8.h"
 
 void gcPMsgDbg_do_fgets(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -12,7 +12,7 @@ void gcPMsgDbg_do_fgets(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, ui
     int iVar2;
     uint32_t pcVar3;
     uint32_t pcVar4;
-    iVar2 = fgets(in_ecx, in_edx, in_ecx, in_eax, 0u, 0u, 0u);
+    iVar2 = fn_10313fa8(in_ecx, in_edx, in_ecx, in_eax, 0u, 0u, 0u);
       if (iVar2 == 0) {
         *out_eax = (uint32_t)((uint32_t)0x0); return;
       }

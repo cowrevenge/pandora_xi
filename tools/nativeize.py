@@ -113,6 +113,18 @@ CRT_NAMES = frozenset((
     'getenv', 'atof', 'atoi', 'strtod', 'strtol', 'strtoul', 'bsearch', 'qsort',
     'pow', 'fabs', 'floor', 'ceil', 'sqrt', 'sin', 'cos', 'tan', 'exp', 'log', 'log10', 'fmod',
     'printf', 'sprintf', 'snprintf', 'sscanf', 'vprintf',
+    # the stdio family, which the list lacked. EVIDENCE that these collide: src/native/include/
+    # xi_native.h includes <stdio.h>, so the TU has seen char *fgets(char *, int, FILE *) before our own
+    # definition, and one free function generated as `fgets` broke the build on both arches with
+    # 'conflicting types for fgets' plus a caller that passes seven arguments to what the header says takes
+    # three. Measured with build/crt_collide_27.py before widening: one shipped unit collides, and it is not
+    # gold, so this renames nothing that is already proven.
+    'fgets', 'fputs', 'fread', 'fwrite', 'fopen', 'fclose', 'freopen', 'fflush', 'ungetc', 'getc',
+    'putc', 'getchar', 'putchar', 'gets', 'scanf', 'vscanf', 'fscanf', 'vfprintf', 'vfscanf',
+    'tmpfile', 'tmpnam', 'setvbuf', 'setbuf', 'remove', 'rename', 'perror', 'fgetpos', 'fsetpos',
+    'feof', 'ferror', 'clearerr', 'fmemopen',
+    # string.h / math.h names the list was also missing
+    'memchr', 'strdup', 'strerror', 'strlwr', 'strupr', 'atoi64', 'itoa', '_itoa', 'ltoa',
 ))
 
 

@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10313fa8.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "fgets_10313fa8.h"
+#include "fn_10313fa8_10313fa8.h"
 
-uint32_t fgets(uint32_t sp0, uint32_t param1, uint32_t param2, uint32_t param3, uint32_t eax, uint32_t ebp, uint32_t ecx)
+uint32_t fn_10313fa8(uint32_t sp0, uint32_t param1, uint32_t param2, uint32_t param3, uint32_t eax, uint32_t ebp, uint32_t ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

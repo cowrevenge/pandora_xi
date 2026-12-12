@@ -1,26 +1,27 @@
 {
  "board": {
-  "judged_gold": 4649,
-  "native": 6942,
+  "judged_gold": 4651,
+  "native": 7036,
   "ptrw_warnings": 0,
-  "units_on_disk": 7769,
+  "units_on_disk": 8047,
   "universe": 21505,
   "x64_errors": 0,
-  "x64_objects": 7846,
+  "x64_objects": 8128,
   "x86_errors": 0
  },
- "choices": "Shipped the widening ungated (the gate was written for a hypothesis the probe refuted). Marked build/control_iat_forward.py SUBSUMED in run_controls rather than deleting it: the pass-22 local path still installs but is no longer load-bearing (measured over its own frozen 47-row population, 41 release and none of the released units contains a forwarded call, and removing its hunks changes no verdict), so leaving it in the suite would have been a false red; it stays as the specification and as a canary. control_strict_unused.py moved to the reverted list with its measurement (0 of 52 rows, because the native form copies flags which IS a read). Two controls failed under run_controls and pass standalone - order-dependent census churn - recorded rather than papered over.\nPass rule 4 was exercised outside its own class: the x64 build was at 1 failing unit, SqVtx_ClearEntries_102a9f10.c, which fails on BOTH arches with `use of undeclared identifier edi_slot` because a pass consumed a block comment terminator and the declaration after it. The first guard (count /* and */) fired on 3 of 7,770 units while only 1 fails to compile - a guard with false positives silently deletes working units, which is worse than the bug it catches. The shipped guard asks what the compiler fails on: a name whose ONLY declaration is inside a comment region and which the code then USES, which is exactly 1 unit tree-wide before the fix and 0 after. The offender had no verdict (it never compiled), so removing it cost nothing, and the build now reports x64 7,769 ok / 0 fail and x86 7,769 ok / 0 fail with the DLL LINKED at 7,846 objects.",
- "class": "the forwarded call: cow_stdcall(g, <constant-addressed word>, Nu, a1..aN) became a real native call through a stated function-pointer type, widened from local-only to the target stated at the site",
- "class_reason": "The pass-22 rule accepted only a target it could trace to a local declaration, so 202 rows calling through rd32(COW_IMG(0xX)) and 139 calling a compile-time address directly never reached it. The widening keeps every pass-22 guard (stated count must equal the written expressions, no argument may carry guest plumbing, helper set stays stdcall|cdecl because a thiscall puts the object in ecx which a native call cannot carry) and accepts the three forms that are all the same claim: one load, two loads, or the address itself.\nIt released 92 rows (73 classify native; 19 keep a guest sp0 parameter, which the board counts against them and is the honest answer). The control found a real defect in the rule before it shipped: the classifier had been written with one pattern for the address AND the load (XI_GLOBAL is `*(volatile type *)(XI_BASE + a)`, src/native/include/xi_native.h:64, so it is already a load), which made a no-load site claim one load and a one-load site claim two loads - every hazard the judge reads to know what to test was labelled one rung too deep. An arm over real rows could not have caught it: `two loads` has ZERO sightings across the 21,505 vendor lifts, so that branch is only exercisable by handing the installed classifier its own shapes.\nThe 92 then judged 0 gold, all with blocks=0/N: side B faults at entry. The attributable probe (neutralise the forwarded call, re-judge) moved NO verdict on the non-import rows AND on the import rows, so the forward is not the cause - which is why a gate I had written to refuse unbound IAT words was taken back out. Its reason was refuted by its own control, and a guard justified by a killed hypothesis is worse than no guard. The entry fault is named for pass 27 and deliberately left UNPRICED: the three candidate shapes (host pointer into a uint32_t word, XI_PTR on a plain local, double base) all appear in installed GOLD units at 12-22%, so none of them is the discriminator, and the rule this effort has been burned by twice says a shape census cannot name a class.",
- "gold_delta": 22,
- "head": "2cf6bb1",
+ "choices": "A second defect surfaced while the build was being brought back to zero: a free function was generated as `fgets`, and xi_native.h includes <stdio.h>, so the TU declared char *fgets(char *, int, FILE *) and then defined uint32_t fgets(...) - conflicting types on both arches, plus a caller passing seven arguments to what the header says takes three. The tree already namespaces such names (CRT_NAMES) but the list had printf/sprintf/sscanf and none of the stdio read/write family. Measured before widening (build/crt_collide_27.py): exactly one shipped unit collides and it is not gold, so the widening renames NOTHING already proven - which is the only price worth paying for a name-list change, since renaming a gold unit makes its verdict stale.\nTwo probe bugs found on the way, both recorded because they are the kind that produce a confident wrong answer. (1) The controls compile arm wrote the generated pair under the filename the GENERATOR chose, which for the with-rule side is the real shipped path - so it compiled, then deleted the shipped .c and .h in its own finally. A probe that writes into the tree must use a name no shipped file can have. (2) The attributable arm regenerated the row through the registry, and the registry is a MEMO of the name the generator chose, so both sides produced the renamed unit and the arm measured the memo instead of the rule; worse, this row no longer carries the colliding name anywhere the generator reads, so no regeneration of it can exercise a rule about names. The arm now takes the installed naming block itself and runs it against each modules own CRT_NAMES, so the only difference between the two runs is the list under test - and separately proves the collision is real by compiling a minimal pair spelled fgets.\nRenamed units must be regenerated callee-before-caller: the caller kept including the deleted header until it was re-run.",
+ "class": "the stale bridge dependency: rows the census refuses for a callee that HAS since become native, plus the CRT-name guard that did not know the stdio family",
+ "class_reason": "The boards biggest blocker is not a rewriter clause, it is a graph: 3,174 census rows name a callee they cannot call. build/price_bridge_deps_27.py ranks those targets by dependents and separates three things the census conflates - a target genuinely not native yet, a target that is ALREADY native (so the row is refused for a reason that is no longer true), and a target the vendor never lifted (which this tree cannot fix at all, vendor being read only). 419 rows were in the second bucket. Re-running the INSTALLED rules over them released 94 to native typed C, native 6,942 to 7,036 and units on disk 7,769 to 8,047, with no new rule written and therefore no new control needed: the claim is the one the controlled rules already make, the graph had just moved under the census and nobody had asked it again.\nThe top of the graph is then named for the next pass: 0x10311bf0 alone gates 620 rows, and it refuses because of 0x10312eed, so that is a chain to a bottom, not a wall.",
+ "gold_delta": 2,
+ "gold_delta_note": "A re-generated unit is not proved by a verdict recorded against its OLD text, so the judged-gold figure can move DOWN when a harvest regenerates rows; that is the point of keeping native and judged-gold as two numbers. Verdict store now: 6848 rows, 4678 gold, 4674 trusted by the poison control. The drain is resumable (build/judge_loop.py) and any row left unproved is unjudged, not inherited.",
+ "head": "4757bb6",
  "judge_store": {
-  "gold": 4672,
-  "rows": 6730,
-  "trusted": 4672
+  "gold": 4678,
+  "rows": 6848,
+  "trusted": 4674
  },
- "judged_delta": 212,
- "native_delta": 74,
+ "judged_delta": 118,
+ "native_delta": 94,
  "x64_after": 0,
- "x64_before": 1
+ "x64_before": 2
 }
