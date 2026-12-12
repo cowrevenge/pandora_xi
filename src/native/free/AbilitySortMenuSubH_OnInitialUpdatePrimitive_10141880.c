@@ -1,0 +1,77 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141880.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "AbilitySortMenuSubH_OnInitialUpdatePrimitive_10141880.h"
+#include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
+
+void AbilitySortMenuSubH_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    xi_st32(self + (36), (uint32_t)(0u));
+    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x10456a28u));
+        ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
+        edx = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24));
+        goto L_101418a3;
+    }
+    eax = (XI_GLOBAL(uint32_t, 0x10456a28u));
+    ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
+    edx = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24));
+    if (ecx == 2u) goto L_101418a7;
+    if (ecx == 3u) goto L_101418a7;
+L_101418a3: ;
+    if (ecx == 0u) goto L_101418af;
+L_101418a7: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    t1 = xi_ld32(self + (8));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t2 = ((uint32_t (*)(void))(uintptr_t)0x1011ad50u)();
+    t3 = in_ecx;
+    t4 = machine_edx;
+    eax = t2;
+    ecx = t3;
+    edx = t4;
+L_101418af: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2b7u);
+    t6 = machine_edx;
+    *out_edx = t6;
+    t7 = xi_ld32(self + (8));
+    t8 = (CTkMenuCtrlData_SetButtonHelpString(t7, 1u, t5, eax, edx), 0u);
+    t9 = in_ecx;
+    t10 = machine_edx;
+    *out_edx = t10;
+    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xeu, 0x2b6u);
+    t12 = machine_edx;
+    *out_edx = t12;
+    (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 2u, t11, eax, edx), 0u);
+    t13 = machine_edx;
+    *out_edx = t13;
+    t14 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u)));
+    t15 = machine_edx;
+    *out_edx = t15;
+    return;
+}

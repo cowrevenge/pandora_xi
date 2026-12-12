@@ -1,0 +1,42 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014b060.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "mojishadow_do_mojishadow_wrapper_e_1014b060.h"
+
+uint32_t mojishadow_do_mojishadow_wrapper_e(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    if ((XI_GLOBAL(uint32_t, 0x1057842cu)) != 0u)
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x1057842cu));
+        goto L_1014b070;
+    }
+    return 1u;
+L_1014b070: ;
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (88)) == 0u) goto L_1014b0a0;
+    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (88));
+    if (eax == 1u) goto L_1014b081;
+    return 1u;
+L_1014b081: ;
+    *out_edx = arg2;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1014b020u)(arg1, arg2, arg3, arg4, arg5);
+    t2 = in_edx;
+    *out_edx = t2;
+    return t1;
+L_1014b0a0: ;
+    *out_edx = arg1;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1014afd0u)(arg1, arg2, arg3, arg4, arg5);
+    t4 = in_edx;
+    *out_edx = t4;
+    return t3;
+    return eax;
+}

@@ -1,0 +1,48 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014b440.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MeritConfirmMenuSubA_do_reset_thunk_b_a_1014b440.h"
+
+uint32_t MeritConfirmMenuSubA_do_reset_thunk_b_a(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161290u)(arg1);
+    t2 = machine_edx;
+    if (t1 != 0u)
+    {
+        edx = t2;
+        esi = t1;
+        goto L_1014b45f;
+    }
+    eax = t1;
+    return eax & 0xffffff00u;
+L_1014b45f: ;
+    *out_ecx = (XI_GLOBAL(uint32_t, 0x10578428u));
+    t3 = (XI_GLOBAL(uint32_t, 0x10578428u));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101612d0u)(arg1);
+    t5 = in_ecx;
+    if (t4 != 0u)
+    {
+        eax = t4;
+        ecx = t5;
+        goto L_1014b476;
+    }
+    eax = t4;
+    return eax & 0xffffff00u;
+L_1014b476: ;
+    return (eax & 0xffff0000u) | (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0x3fu) >= xi_ld8(XI_PTR(unsigned char *, esi) + (3));
+    return eax;
+}

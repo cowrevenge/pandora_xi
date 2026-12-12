@@ -1,0 +1,93 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014b490.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MeritConfirmMenuSubA_do_reset_thunk_b_1014b490.h"
+#include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
+
+uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = arg_0x4;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161290u)(t1);
+    t3 = machine_edx;
+    if (t2 == 0u)
+    {
+        eax = t2;
+        goto L_1014b51a;
+    }
+    edx = t3;
+    ebx = t2;
+    edi = t1;
+    *out_ecx = (XI_GLOBAL(uint32_t, 0x10578428u));
+    t4 = (XI_GLOBAL(uint32_t, 0x10578428u));
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101612d0u)(edi);
+    t6 = in_ecx;
+    if (t5 == 0u)
+    {
+        eax = t5;
+        goto L_1014b51a;
+    }
+    eax = t5;
+    ecx = t6;
+    esi = t5;
+    if ((xi_ld8(XI_PTR(unsigned char *, esi) + (0)) & 0x3fu) >= xi_ld8(XI_PTR(unsigned char *, ebx) + (3)))
+    {
+        eax = (eax & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, ebx) + (3));
+        goto L_1014b51a;
+    }
+    ecx = xi_ld8(XI_PTR(unsigned char *, esi) + (0)) & 0x3fu;
+    arg_0x4 = (uint32_t)((uint8_t)(uint32_t)((int32_t)(edi + ((uint32_t)((int32_t)edi >> 0x1fu) & 0x1fu)) >> 5u));
+    if ((uint8_t)(uint32_t)((int32_t)(edi + ((uint32_t)((int32_t)edi >> 0x1fu) & 0x1fu)) >> 5u) == 0u)
+    {
+        eax = (uint32_t)((int32_t)(edi + ((uint32_t)((int32_t)edi >> 0x1fu) & 0x1fu)) >> 5u);
+        goto L_1014b51a;
+    }
+    eax = (uint32_t)((int32_t)(edi + ((uint32_t)((int32_t)edi >> 0x1fu) & 0x1fu)) >> 5u);
+    edx = (uint32_t)((int32_t)edi >> 0x1fu) & 0x1fu;
+    if ((uint8_t)eax >= 0x20u) goto L_1014b51a;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t7 = CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step();
+    t8 = machine_edx;
+    if (t7 == 0u)
+    {
+        eax = t7;
+        goto L_1014b51a;
+    }
+    ecx = t7;
+    edx = t8;
+    *out_ecx = ecx;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014a260u)(esi);
+    t10 = in_ecx;
+    if ((uint8_t)t9 == 0u)
+    {
+        eax = t9;
+        goto L_1014b51a;
+    }
+    ecx = t10;
+    return ((((uint8_t)arg_0x4 + 1u & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (0)) >> 6u) & 0xffffff00u) | xi_ld16(XI_PTR(unsigned char *, ecx + (uint8_t)arg_0x4 * 6u + 6u)) >= xi_ld16(XI_PTR(unsigned char *, esi) + (0)) >> 6u;
+L_1014b51a: ;
+    return eax & 0xffffff00u;
+    return eax;
+}

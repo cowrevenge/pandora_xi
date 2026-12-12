@@ -1,0 +1,13 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152860.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "fs_free_owned_pointer_thunk_on_static_object_b_10152860.h"
+
+uint32_t fs_free_owned_pointer_thunk_on_static_object_b(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
+{
+const uint32_t ecx_val = 0x10578688u;
+    /* Save edx in case the callee modifies it; for a true tail call, callee's edx is what returns. */
+    /* The original is a jmp, so callee's eax and edx are directly returned to our caller. */
+    ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    return in_eax;
+    return 0u;
+}
