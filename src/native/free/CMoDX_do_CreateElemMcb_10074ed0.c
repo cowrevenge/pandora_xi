@@ -1,0 +1,50 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10074ed0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CMoDX_do_CreateElemMcb_10074ed0.h"
+
+uint32_t CMoDX_do_CreateElemMcb(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (3416))) + (12));
+    t2 = xi_ld32(self + (3416));
+    xi_st32(self + (3416), (uint32_t)(t1));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t3 = in_ecx;
+    xi_st32(XI_PTR(unsigned char *, t3) + (12), (uint32_t)(arg1));
+    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+    xi_st32(XI_PTR(unsigned char *, t3) + (8), (uint32_t)(t4));
+    if (t5 != 0u)
+    {
+        ecx = t3;
+        t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+        xi_st32(XI_PTR(unsigned char *, t6) + (12), (uint32_t)(ecx));
+        edx = t6;
+    }
+    else
+    {
+        ecx = t3;
+        edx = t4;
+        xi_st32(self + (3408), (uint32_t)(ecx));
+    }
+    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(ecx));
+    xi_st32(XI_PTR(unsigned char *, ecx) + (4), (uint32_t)(arg2));
+    t7 = xi_ld32(self + (3396)) + 1u;
+    xi_st32(self + (3396), (uint32_t)(t7));
+    *out_edx = edx;
+    return ecx;
+    return 0u;
+}

@@ -1,0 +1,19 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b9b70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiEvent_CodeSetMainSpeedBase_100b9b70.h"
+
+void XiEvent_CodeSetMainSpeedBase(unsigned char *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d2;
+    uint32_t t1;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(1u);
+    d2 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x10329cecu)));
+    xi_stf32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (364), (uint32_t)((float)d2));
+    xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
+    return;
+}

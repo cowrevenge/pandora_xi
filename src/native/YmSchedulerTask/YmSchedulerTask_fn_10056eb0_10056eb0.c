@@ -1,0 +1,70 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10056eb0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmSchedulerTask_fn_10056eb0_10056eb0.h"
+
+void YmSchedulerTask_fn_10056eb0(uint32_t pnx_entry, struct YmSchedulerTask *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[80];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 40;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10056eb9u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056eb9;
+    case 0x10056ec4u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056ec4;
+    case 0x10056ec8u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056ec8;
+    case 0x10056ecdu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056ecd;
+    case 0x10056ed7u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056ed7;
+    case 0x10056edbu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056edb;
+    case 0x10056eddu: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056edd;
+    case 0x10056ee1u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056ee1;
+    case 0x10056ee6u: eax = in_eax; ecx = in_ecx; edx = machine_edx; self = XI_CAST(struct YmSchedulerTask *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056ee6;
+    case 0x10056eedu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10056eed;
+    default: break;
+    }
+E_10056eb0:
+    edx = in_edx;
+L_10056eb9: ;
+E_10056eb9:
+    eax = (XI_GLOBAL(uint32_t, 0x1047d140u));
+    ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d140u))) + (3408));
+L_10056ec4: ;
+E_10056ec4:
+    if (ecx == 0u) goto L_10056eed;
+E_10056ec8:
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (28)) != 0x4d730000u) goto L_10056ee1;
+E_10056ecd:
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (128)) == 0u)
+    {
+E_10056edb:
+        eax = 0u;
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (128));
+E_10056ed7:
+        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+    }
+E_10056edd:
+    if (eax == self) goto L_10056ee6;
+L_10056ee1: ;
+E_10056ee1:
+    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (12));
+    goto L_10056ec4;
+L_10056ee6: ;
+E_10056ee6:
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(void))(uintptr_t)0x10074ab0u)();
+    t1 = machine_edx;
+    edx = t1;
+    goto L_10056eb9;
+L_10056eed: ;
+E_10056eed:
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+}

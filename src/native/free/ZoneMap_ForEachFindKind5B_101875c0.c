@@ -1,0 +1,16 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101875c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ZoneMap_ForEachFindKind5B_101875c0.h"
+
+void ZoneMap_ForEachFindKind5B(unsigned char *self, uint32_t in_esi, uint32_t node, uint32_t saved_esi, uint32_t *out_esi)
+{
+*out_esi = xi_ld32(self + (16));
+
+    while (in_esi != 0u)
+    {
+        ((uint32_t (*)(void))(uintptr_t)0x1018ab40u)();
+        *out_esi = xi_ld32(XI_PTR(unsigned char *, in_esi) + (8));
+    }
+
+    *out_esi = saved_esi;
+}

@@ -1,0 +1,34 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f28b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FFPMsg_Ctrl__PolMsgRecvHandler_100f28b0.h"
+
+uint32_t FFPMsg_Ctrl__PolMsgRecvHandler(uint32_t global, uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax)
+{
+if (global == 0u)
+    {
+        /* Original did not write eax or edx on this path. */
+        return in_eax;
+    }
+
+    if (arg0 != 0u)
+    {
+        /* Original did not write edx on this path. */
+        return arg0;
+    }
+
+    /*
+     * Original:
+     *   mov eax, [esp + 8]
+     *   push eax
+     *   call 0x100f27e0
+     *   ret
+     *
+     * ecx has already been loaded with the global value by the original, and the
+     * callee is described as __thiscall with one stack argument popped by the callee.
+     */
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x100f27e0u)(arg1);
+
+    /* eax and edx are whatever the callee left behind. */
+    return in_eax;
+    return 0u;
+}

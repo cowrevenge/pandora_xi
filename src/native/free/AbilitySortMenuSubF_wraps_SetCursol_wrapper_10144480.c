@@ -1,0 +1,61 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10144480.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "AbilitySortMenuSubF_wraps_SetCursol_wrapper_10144480.h"
+#include "AbilitySortMenuSubF_OnKeyDown_shared_step_101443a0.h"
+
+void AbilitySortMenuSubF_wraps_SetCursol_wrapper(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    if (xi_ld32(self + (24)) == 1u)
+    {
+        eax = xi_ld32(self + (24)) - 1u;
+        goto L_10144496;
+    }
+    eax = xi_ld32(self + (24)) - 1u;
+    if (eax != 1u)
+    {
+        eax = eax - 1u;
+        edx = in_edx;
+        goto L_101444a2;
+    }
+    eax = eax - 1u;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_shared_step((uint32_t)(uintptr_t)(self)), 0u));
+    t2 = in_ecx;
+    t3 = machine_edx;
+    *out_edx = t3;
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10144370u)(1u);
+    t5 = machine_edx;
+    *out_edx = t5;
+    return;
+L_10144496: ;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t6 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_shared_step((uint32_t)(uintptr_t)(self)), 0u));
+    t7 = in_ecx;
+    t8 = machine_edx;
+    *out_edx = t8;
+    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10144370u)(2u);
+    t10 = machine_edx;
+    eax = t9;
+    edx = t10;
+L_101444a2: ;
+    *out_edx = edx;
+    return;
+}

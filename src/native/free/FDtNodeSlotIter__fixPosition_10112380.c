@@ -1,0 +1,91 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10112380.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FDtNodeSlotIter__fixPosition_10112380.h"
+
+uint32_t FDtNodeSlotIter__fixPosition(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t *out_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    if (xi_ld8(self + (5)) == 0u)
+    {
+        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (5));
+        goto L_1011240e;
+    }
+L_1011238e: ;
+    if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (4)) == 0u)
+    {
+        eax = xi_ld32(self + (16));
+        goto L_1011240e;
+    }
+    eax = xi_ld32(self + (16));
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (8)) == 0u) goto L_1011240e;
+    if (xi_ld32(self + (0)) == 0u)
+    {
+        eax = xi_ld32(self + (0));
+        goto L_10112408;
+    }
+    eax = xi_ld32(self + (0));
+    if (eax != 2u) goto L_101123b6;
+    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0))) + (8)) != 0u)
+    {
+        eax = (xi_ld32(self + (16)) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0))) + (8));
+        goto L_10112408;
+    }
+    eax = (xi_ld32(self + (16)) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0))) + (8));
+L_101123b6: ;
+    *out_eax = eax;
+    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t2 = ((uint32_t (*)(void))(uintptr_t)0x10110b20u)();
+    t3 = in_ecx;
+    if ((uint8_t)t2 == 0u)
+    {
+        eax = t2;
+        goto L_101123e2;
+    }
+    ecx = t3;
+    if (xi_ld32(self + (0)) == 1u)
+    {
+        eax = xi_ld32(self + (0));
+        goto L_10112408;
+    }
+    eax = xi_ld32(self + (0));
+    if (eax != 2u) goto L_101123e2;
+    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0))) + (8)) != 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0));
+        goto L_10112408;
+    }
+    eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0));
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (80)) == 1u) goto L_10112408;
+L_101123e2: ;
+    if ((uint8_t)arg1 == 0u)
+    {
+        if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8)) != 0u)
+        {
+            eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8));
+            xi_st32(self + (16), (uint32_t)(eax));
+        }
+    }
+    else
+    {
+        if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (4)) != 0u)
+        {
+            eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (4));
+            xi_st32(self + (16), (uint32_t)(eax));
+        }
+    }
+    goto L_1011238e;
+L_10112408: ;
+    return (eax & 0xffffff00u) | 1u;
+L_1011240e: ;
+    return eax & 0xffffff00u;
+    return eax;
+}

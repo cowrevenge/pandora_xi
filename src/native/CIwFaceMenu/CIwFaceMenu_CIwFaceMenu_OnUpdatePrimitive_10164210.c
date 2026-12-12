@@ -1,0 +1,39 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10164210.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CIwFaceMenu_CIwFaceMenu_OnUpdatePrimitive_10164210.h"
+
+uint32_t CIwFaceMenu_CIwFaceMenu_OnUpdatePrimitive(struct CIwFaceMenu *self, uint32_t eax, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+uint32_t ecx = (uint32_t)(uintptr_t)(self);
+    uint32_t edx;
+
+    /* 10164210: mov ax, word ptr [ecx + 0x14] */
+    eax = (eax & 0xFFFF0000u) | (uint32_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (20));
+
+    /* 10164214: mov edx, dword ptr [ecx + 8] */
+    edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
+
+    /* 10164217: inc ax */
+    eax = (eax & 0xFFFF0000u) | (uint32_t)((uint16_t)eax + 1u);
+
+    /* 10164219: mov word ptr [edx + 0x4c], ax */
+    xi_st16(XI_PTR(unsigned char *, edx) + (76), (uint16_t)((uint16_t)eax));
+
+    /* 1016421d: mov ecx, dword ptr [ecx + 8] */
+    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
+
+    /* 10164220: mov ax, word ptr [ecx + 0x4c] */
+    eax = (eax & 0xFFFF0000u) | (uint32_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (76));
+
+    /* 10164224: push eax */
+    /* 10164225: call 0x10118170 */
+    *out_eax = eax;
+    *out_edx = edx;
+    *out_ecx = ecx;
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118170u)(eax);
+
+    /* 1016422a: ret */
+    *out_edx = in_edx;
+    return in_eax;
+    return eax;
+}

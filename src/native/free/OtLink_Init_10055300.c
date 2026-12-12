@@ -1,0 +1,75 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055300.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "OtLink_Init_10055300.h"
+#include "OtLink_RelinkEntries_100554b0.h"
+
+void OtLink_Init(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d11;
+    double d14;
+    double d4;
+    double d7;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t8;
+    uint32_t t9;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    t1 = arg_0x4;
+    t2 = arg_0x8;
+    t3 = arg_0xc;
+    d4 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0xc) - (double)xi_as_f32(arg_0x8));
+    xi_st32(self + (8), (uint32_t)(t1));
+    arg_0xc = xi_as_u32((float)((float)d4));
+    arg_0x4 = (uint32_t)(t1 + 1u);
+    xi_st32(self + (12), (uint32_t)(t2));
+    t5 = t1 * 0x20u + 0x20u;
+    t6 = arg_0x4;
+    xi_st32(self + (16), (uint32_t)(t3));
+    d7 = xi_fr(pnx_fcw, (double)(int32_t)t6 / (double)xi_as_f32(arg_0xc));
+    xi_stf32(self + (20), (float)((float)d7));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t5, 4u);
+    t9 = in_edx;
+    xi_st32(self + (4), (uint32_t)(t8));
+    (OtLink_RelinkEntries((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);
+    t10 = xi_ld32(self + (8));
+    arg_0x8 = (uint32_t)(t10);
+    d11 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0xc) / (double)(int32_t)arg_0x8);
+    arg_0xc = (uint32_t)(0u);
+    arg_0x8 = (float)((float)d11);
+    if ((int32_t)t10 < 0)
+    {
+        eax = t10;
+    }
+    else
+    {
+        eax = 0u;
+        ecx = 0u;
+L_10055371: ;
+        t12 = xi_ld32(self + (4));
+        t13 = arg_0xc;
+        arg_0xc = (uint32_t)(ecx + 1u);
+        d14 = xi_fr(pnx_fcw, (double)(int32_t)t13 * (double)arg_0x8);
+        xi_stf32(XI_PTR(unsigned char *, eax + t12), (uint32_t)((float)d14));
+        xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(self + (4)) + 8u), (uint32_t)(0x100554a0u));
+        if ((int32_t)(ecx + 1u) <= (int32_t)xi_ld32(self + (8)))
+        {
+            eax = eax + 0x20u;
+            ecx = ecx + 1u;
+            goto L_10055371;
+        }
+        eax = eax + 0x20u;
+    }
+    return;
+}

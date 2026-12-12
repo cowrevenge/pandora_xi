@@ -1,0 +1,44 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10130000.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkDelivery_PhaseSetbackCheck_10130000.h"
+
+void CTkDelivery_PhaseSetbackCheck(unsigned char *self, uint32_t in_ecx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t t1;
+    uint32_t t2;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182224)) & 0x4000000u) == 0u) goto L_1013002c;
+    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182224));
+    ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (182216)) != 0xau) goto L_10130072;
+    xi_st32(XI_PTR(unsigned char *, ecx) + (182224), (uint32_t)(eax & 0xfbffffffu));
+L_1013004a: ;
+    t2 = xi_ld32(self + (8));
+    xi_st32(self + (448), (uint32_t)(0xffffffffu));
+    xi_st8(XI_PTR(unsigned char *, t2) + (93), (uint8_t)(0u));
+    xi_st16(self + (436), (uint16_t)(xi_ld16(self + (438))));
+    xi_st16(self + (438), (uint16_t)(0x18u));
+L_10130072: ;
+    return;
+L_1013002c: ;
+    if ((int32_t)xi_ld32(self + (448)) > 0) goto L_10130072;
+    eax = xi_ld32(self + (448));
+    if ((XI_GLOBAL(uint32_t, 0x10578158u)) == 0u)
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
+    }
+    else
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x10129e30u)(0x85u);
+        t1 = in_ecx;
+        ecx = t1;
+    }
+    goto L_1013004a;
+}

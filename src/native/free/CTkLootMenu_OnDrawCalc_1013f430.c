@@ -1,0 +1,62 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f430.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkLootMenu_OnDrawCalc_1013f430.h"
+#include "CTkLootMenu_get_selected_item_id_1013f030.h"
+#include "CTkLoot_GetCurLootSlotNo_1013f000.h"
+
+void CTkLootMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    *out_edx = (uint32_t)(uintptr_t)(self);
+    t1 = (XI_GLOBAL(uint32_t, 0x10578214u));
+    t2 = (CTkLoot_GetCurLootSlotNo(t1, in_eax, &pnx_callee_eax), 0u);
+    t3 = in_ecx;
+    t4 = in_edx;
+    if (xi_ld16(XI_PTR(unsigned char *, t4) + (34)) != (uint16_t)t2)
+    {
+        eax = t2;
+        edx = t4;
+        goto L_1013f44e;
+    }
+    eax = t2;
+    ecx = t3;
+    edx = t4;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t5 = CTkLootMenu_get_selected_item_id(XI_CAST(unsigned char *, ecx), eax);
+    t6 = in_edx;
+    if (xi_ld16(XI_PTR(unsigned char *, t6) + (28)) == (uint16_t)t5)
+    {
+        eax = t5;
+        edx = t6;
+        goto L_1013f455;
+    }
+    eax = t5;
+    edx = t6;
+L_1013f44e: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t7 = ((uint32_t (*)(void))(uintptr_t)0x1013f3a0u)();
+    t8 = in_edx;
+    eax = t7;
+    edx = t8;
+L_1013f455: ;
+    *out_edx = edx;
+    return;
+}

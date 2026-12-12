@@ -1,0 +1,158 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10202960.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "party_list_draw_pet_line_10202960.h"
+#include "Acter_GetDwordIfIdMatch_10087610.h"
+#include "CTkMenuMng_fn_10087070_10087070.h"
+#include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "actor_model_is_mount_range_10098320.h"
+
+uint32_t party_list_draw_pet_line(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    const unsigned char *sp0 = pnx_sp0 + (0);
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = (CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(in_eax, in_ecx, machine_edx), 0u);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if (t1 != 0u)
+    {
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+        esi = t1;
+        goto L_10202976;
+    }
+    eax = t1;
+    return eax & 0xffffff00u;
+L_10202976: ;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, in_ecx), 3u, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    t5 = machine_edx;
+    if ((uint8_t)t4 == 0u)
+    {
+        edx = t5;
+        goto L_1020298b;
+    }
+    eax = t4;
+    return eax & 0xffffff00u;
+L_1020298b: ;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t6 = ((uint32_t (*)(void))(uintptr_t)0x10202c20u)();
+    t7 = in_ecx;
+    if ((uint8_t)t6 == 0u)
+    {
+        ecx = t7;
+        goto L_1020299d;
+    }
+    eax = t6;
+    return eax & 0xffffff00u;
+L_1020299d: ;
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (160)) == 0u)
+    {
+        ebx = arg_0x4;
+    }
+    else
+    {
+        ebx = arg_0x4;
+        t8 = xi_ld8(XI_PTR(unsigned char *, esi) + (236));
+        arg_0x4 = (uint32_t)((uint8_t)t8);
+        xi_st8(self + (56), (uint8_t)((uint8_t)t8));
+        t9 = arg_0x4;
+        *out_ebx = ebx;
+        *out_eax = t9;
+        *out_edx = ebx + 0x1au;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+    t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb090u)(ebx + 0x1au, arg2 + 7u, t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u)));
+        t11 = machine_edx;
+        *out_edx = t11;
+        t12 = (actor_model_is_mount_range(XI_CAST(uint32_t *, esi), t10, &pnx_callee_eax), 0u);
+        t13 = in_ecx;
+        t14 = machine_edx;
+        if ((uint8_t)t12 != 0u)
+        {
+            ecx = t13;
+        }
+        else
+        {
+            eax = t12;
+            ecx = t13;
+            edx = t14;
+            *out_eax = eax;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+            t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101938b0u)(0xaeu);
+            t16 = in_ecx;
+            t17 = machine_edx;
+            if ((uint8_t)t15 == 0u)
+            {
+                ecx = t16;
+            }
+            else
+            {
+                eax = t15;
+                ecx = t16;
+                edx = t17;
+                *out_edx = edx;
+                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+                t18 = (Acter_GetDwordIfIdMatch(eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
+                t19 = machine_edx;
+                *out_ebx = ebx;
+                *out_ecx = (uint32_t)(uintptr_t)(self);
+                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10202900u)(ebx + 0x30u, arg2 + 0xau, t18);
+                t20 = in_ecx;
+                ecx = t20;
+            }
+        }
+    }
+    if (xi_ld16(XI_PTR(unsigned char *, esi) + (528)) == 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104e1b9cu));
+        esi = esi + 0x7cu;
+    }
+    else
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104e1b9cu));
+        esi = esi + 0x214u;
+    }
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9d50u)(0x66u, ebx, arg2, esi, eax);
+    *out_ebx = in_ebx;
+    return (t21 & 0xffffff00u) | 1u;
+    return eax;
+}
