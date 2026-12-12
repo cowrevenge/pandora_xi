@@ -1,0 +1,51 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001e410.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmCameraManager_YmCameraManager_apply_to_current_camera_1001e410.h"
+#include "Camera_SetPosition_1001e760.h"
+
+void YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[92];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 52;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+;
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t2 = machine_edx;
+    if (t1 == 0u)
+    {
+        eax = t1;
+        edx = t2;
+    }
+    else
+    {
+        esi = t1;
+        xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
+        xi_st32(pnx_sp0 + (-8), (uint32_t)(arg2));
+        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+        xi_st32(pnx_sp0 + (-4), (uint32_t)(arg3));
+        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        (Camera_SetPosition(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, esi, edx), 0u);
+        xi_st32(pnx_sp0 + (-12), (uint32_t)(arg4));
+        xi_st32(pnx_sp0 + (-8), (uint32_t)(arg5));
+        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+        xi_st32(pnx_sp0 + (-4), (uint32_t)(arg6));
+        *out_eax = arg6;
+        *out_edx = arg5;
+        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001e780u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+        t4 = machine_edx;
+        eax = t3;
+        edx = t4;
+    }
+    *out_edx = edx;
+    return;
+}

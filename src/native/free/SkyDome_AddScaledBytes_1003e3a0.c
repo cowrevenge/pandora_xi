@@ -1,0 +1,84 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003e3a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "SkyDome_AddScaledBytes_1003e3a0.h"
+
+void SkyDome_AddScaledBytes(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d13;
+    double d19;
+    double d24;
+    double d5;
+    double d7;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t25;
+    uint32_t t26;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t6;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (0));
+    t2 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
+    t3 = xi_ld8(self + (2));
+    t4 = arg_0x4;
+    d5 = (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3756));
+    arg_0x4 = (uint32_t)(t1);
+    t6 = arg_0x4;
+    arg_0x4 = (uint32_t)(t3);
+    *out_edx = t3;
+    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t6 * d5) + (double)(int32_t)arg_0x4);
+    xi_fpush(pnx_st, pnx_top, d7);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t9 = in_edx;
+    xi_st8(self + (2), (uint8_t)((uint8_t)t8));
+    t10 = xi_ld8(XI_PTR(unsigned char *, t4) + (1));
+    t11 = xi_ld8(self + (1));
+    arg_0x4 = (uint32_t)(t10);
+    t12 = arg_0x4;
+    arg_0x4 = (uint32_t)(t11);
+    *out_ecx = t11;
+    d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t12 * d5) + (double)(int32_t)arg_0x4);
+    xi_fpush(pnx_st, pnx_top, d13);
+    t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = in_ecx;
+    xi_st8(self + (1), (uint8_t)((uint8_t)t14));
+    t16 = xi_ld8(XI_PTR(unsigned char *, t4) + (2));
+    t17 = xi_ld8(self + (0));
+    arg_0x4 = (uint32_t)(t16);
+    t18 = arg_0x4;
+    arg_0x4 = (uint32_t)(t17);
+    d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t18 * d5) + (double)(int32_t)arg_0x4);
+    xi_fpush(pnx_st, pnx_top, d19);
+    t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    xi_st8(self + (0), (uint8_t)((uint8_t)t20));
+    t21 = xi_ld8(XI_PTR(unsigned char *, t4) + (3));
+    t22 = xi_ld8(self + (3));
+    arg_0x4 = (uint32_t)(t21);
+    t23 = arg_0x4;
+    arg_0x4 = (uint32_t)(t22);
+    *out_edx = t22;
+    d24 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t23 * d5) + (double)(int32_t)arg_0x4);
+    xi_fpush(pnx_st, pnx_top, d24);
+    t25 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t26 = in_edx;
+    xi_st8(self + (3), (uint8_t)((uint8_t)t25));
+    *out_edx = t26;
+    return;
+}
