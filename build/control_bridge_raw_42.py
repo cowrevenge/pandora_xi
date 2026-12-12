@@ -351,7 +351,7 @@ def main():
         if missing and not head_txt:
             unmeasured.append(e)
             continue
-        _dir = os.path.join(NATIVE, '_ctrl42')
+        _dir = os.path.join(ROOT, 'build', 'ctrl42')
         if not os.path.isdir(_dir):
             os.makedirs(_dir)
         for h in missing:
@@ -361,7 +361,7 @@ def main():
         io.open(p, 'w', encoding='utf-8').write(body)
         for arch in ('x64', 'x86'):
             try:
-                state, errs, _w = BD.compile_unit(p, arch)
+                state, errs, _w = BD.compile_unit(p, arch, extra=['-I', _dir])
             except Exception as exc:                            # noqa: BLE001
                 state, errs = 'raised', [str(exc)[:120]]
             if state == 'ok':

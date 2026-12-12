@@ -2503,3 +2503,51 @@ units. The queue continues.
 build/decl_cross_40.py (declaration-crossing census, control-first), build/withdraw_unit_40.py (withdraw + list
 + prove the classifier count).
 <!-- PASS-40:END -->
+
+<!-- PASS-42:BEGIN -->
+## Pass 42 - the third call path gets the raw-address fallback
+
+**The class.** After the wait-class playbook was exhausted (pass 41 shipped 16 and wave A found zero stale rows),
+the largest single-cause refusal left was `bridge target 0xX not native yet`: **1,455 rows whose ONLY blocker is
+that one line**. The asymmetry was the same one pass 34 removed for the register helpers - `cow_cdecl`/`cow_stdcall`
+and the four register helpers already emit a raw call to a non-native constant address and record what did not
+travel, while a generated **bridge** died with `return None` and took the unit with it.
+
+**The rule.** `bridge_raw_plan(values, regs, is_tail)` decides, and it is module level so the control asks the
+same function instead of re-implementing it. Guards, each load-bearing: a **tail** bridge refuses (a tail jump
+returns for the caller; pass 34 left `cow_tailcall` alone for the same reason), and no pushed word or forwarded
+register slot may still carry guest plumbing, because then the emitted call would depend on state the unit no
+longer has. Anything unexpected returns `None`, which is exactly today's refusal - so the rule can only add units,
+never ship worse ones. The emitted prototype is written from the values actually passed, so arity cannot disagree
+by construction, and the hazard names the target and the dropped forwarded slots: *the callee sees fewer inputs
+than the guest gave it, which is why the judge and not this rule decides the row*.
+
+**Control** `build/control_bridge_raw_42.py`, seven arms, all PASS: population 1,455; attributable 12/40 lose the
+clause and **of the 12 released rows the sabotaged generator refuses 12** (so they ship because of this change);
+shape 12 emitted raw calls, 0 with prototype arity disagreeing with what they pass, 0 missing the dropped-slot
+hazard; can-fail plan guards 0 and 25 cdecl-only rows with no bridge site emit **identical** text with and without
+the rule; predicate 5/5; no-drift 40 installed gold units byte-identical; compile 24/24 at both widths, 0
+unmeasured.
+
+**Three control bugs, all mine, all worth the record** - the arms failed and the rule did not, and each fix
+changed what was being measured rather than what was claimed:
+1. `attributable` first demanded the clause vanish on 50% of sampled rows. That was my guess, not the claim. When
+   it read 12/40 I nearly called the rule weak - but the plan had been re-run on the **lift** text while the
+   bridge pass sees the **post-rewrite** text, so every row looked "declined as designed" while 12 rows were
+   demonstrably shipping. The arm now attributes through the sabotaged generator, which is the only version that
+   knows the real input.
+2. `compile` reported `0 ok / 0 fail` because it looked for files on disk for units the control had only ever
+   generated in memory; then `24 fail` because the generated text includes **its own** header, which a never-
+   installed unit does not have. `tools/build.py` BASE already passes `-I` for every class directory, so callee
+   headers resolve - the one that cannot is the units own. Write it with the text the transpile tuple carries.
+3. `fix2_control_42.py` moved the control to a backup and **then** checked its markers, so one marker I typed from
+   memory (`"'%d unmeasured"`, where the literal actually starts `'%d ok / %d fail`) aborted the write and left
+   the control existing only as its backup. Markers are now proved against the text that will be written, before
+   the filesystem is touched - the same rule as pass 34s, learned a second time the expensive way.
+
+**Result (measured).** 622 units installed, **all 622 classifier-clean native typed C**; the compile gate passed
+622/622 at x64 and x86 with the pointer-width family as -Werror and **0 pointer-width failures**. native 9,769 ->
+10,407 (48.4%); judged gold 4,846. x64: 0 errors, DLL linked.
+
+**Tool:** build/install_42.py (queue from the census, ship with the generator, count from files on disk).
+<!-- PASS-42:END -->
