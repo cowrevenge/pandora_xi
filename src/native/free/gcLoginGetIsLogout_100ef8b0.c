@@ -1,0 +1,27 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef8b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "gcLoginGetIsLogout_100ef8b0.h"
+#include "KmItem_fn_100fc160_100fc160.h"
+#include "gcZoneFlgOrSet_100fc180.h"
+
+void gcLoginGetIsLogout(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    char cVar1;
+    uint8_t bVar2;
+    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
+        cVar1 = KmItem_fn_100fc160();
+        if (-1 < cVar1) {
+          bVar2 = KmItem_fn_100fc160();
+          if ((bVar2 & 0x44) == 4) {
+            gcZoneFlgOrSet(128u, 0u, 0u, 0u, &pnx_callee_edx);
+            *out_eax = (uint32_t)(1); return;
+          }
+        }
+      }
+      *out_eax = (uint32_t)(0); return;
+/* COW_LIFTED END */
+}

@@ -1,0 +1,89 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024bd10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sound_do_forward_indirect_a_a_1024bd10.h"
+#include "LobbyThread_forward_indirect_a_102469b0.h"
+#include "operator_delete_10311bf0.h"
+
+uint32_t sound_do_forward_indirect_a_a(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    if ((arg1 & 2u) == 0u) goto L_1024bd64;
+    if ((int32_t)(xi_ld32(self + (-4)) - 1u) < 0)
+    {
+        eax = xi_ld32(self + (-4)) - 1u;
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (-4)) * 0xf4u);
+        edx = xi_ld32(self + (-4)) * 0x3du;
+    }
+    else
+    {
+        eax = xi_ld32(self + (-4)) - 1u;
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (-4)) * 0xf4u);
+        edx = xi_ld32(self + (-4)) * 0x3du;
+        esi = ecx + 0x88u;
+        edi = eax + 1u;
+L_1024bd3d: ;
+        *out_eax = eax;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+        t1 = (LobbyThread_forward_indirect_a(XI_CAST(uint32_t *, esi - 0xf4u), eax, esi - 0xf4u, edx), 0u);
+        t2 = in_ecx;
+        t3 = machine_edx;
+        if (edi != 1u)
+        {
+            eax = t1;
+            edx = t3;
+            esi = esi - 0xf4u;
+            edi = edi - 1u;
+            goto L_1024bd3d;
+        }
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+    }
+    if (arg1 & 1u)
+    {
+        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+        operator_delete((uint32_t)(uintptr_t)(self - 4u), machine_eax);
+        t4 = machine_edx;
+        edx = t4;
+    }
+    *out_edx = edx;
+    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 4u);
+L_1024bd64: ;
+    *out_eax = in_eax;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+    t5 = (uint32_t)(uintptr_t)((LobbyThread_forward_indirect_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88u), in_edx), 0u));
+    t6 = in_ecx;
+    t7 = machine_edx;
+    if (!(arg1 & 1u))
+    {
+        edx = t7;
+    }
+    else
+    {
+        eax = t5;
+        ecx = t6;
+        edx = t7;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        operator_delete((uint32_t)(uintptr_t)(self), machine_eax);
+        t8 = machine_edx;
+        edx = t8;
+    }
+    *out_edx = edx;
+    return (uint32_t)(uintptr_t)(self);
+    return eax;
+}

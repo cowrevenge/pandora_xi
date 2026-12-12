@@ -1,0 +1,30 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb040.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkCommon_DrawFractionItem1A_101cb040.h"
+
+void YkCommon_DrawFractionItem1A(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t *out_ecx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
+    t2 = in_ecx;
+    if ((uint8_t)arg4 == 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (388));
+        edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (152));
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (388));
+        edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (152));
+    }
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101caec0u)(arg1, arg2, eax, edx);
+    return;
+}

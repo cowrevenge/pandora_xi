@@ -1,0 +1,23 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205440.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a_10205440.h"
+#include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
+#include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+
+void YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    iVar1 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, in_ecx), in_edi, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      if (iVar1 == 5) {
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, in_ecx), 11u, in_edi, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      }
+      return;
+/* COW_LIFTED END */
+}

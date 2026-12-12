@@ -1,0 +1,60 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233b20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "quest_do_ctor_10233b20.h"
+#include "KaBuffEntry_dtor_10233240.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a_10231e90.h"
+
+void quest_do_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[116];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 76;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+;
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
+    *out_eax = arg2;
+    xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-28)));
+    t1 = (uint32_t)(uintptr_t)((MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, &pnx_callee_eax), 0u));
+    if ((int32_t)t1 >= 0)
+    {
+        eax = t1;
+        edi = t1;
+        xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
+        xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
+        *out_edx = arg1;
+        xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10233250u)(arg1, arg3);
+        t2 = in_ecx;
+        t3 = in_edx;
+        xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
+        t4 = xi_ld32(self + (108));
+        xi_st32(pnx_sp0 + (-36), (uint32_t)(t4));
+        *out_eax = t4;
+        *out_edx = t3;
+        xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
+        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022f330u)(t4, edi, in_edi);
+        t6 = in_edx;
+        xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
+        xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
+        xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
+        xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
+        *out_edx = t6;
+        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
+        t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10233280u)(0u, 0u, 0u, t5);
+        t8 = in_edx;
+        (KaBuffEntry_dtor(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u), 0u);
+    }
+    return;
+}

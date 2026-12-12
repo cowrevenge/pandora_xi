@@ -1,0 +1,17 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102176b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FaqWndMainW_OnInitialUpdatePrimitive_102176b0.h"
+#include "NetCellFont_PlaceCursorObject_10118530.h"
+
+void FaqWndMainW_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+uint32_t t1;
+    uint32_t t2;
+
+    xi_st8(self + (704), (uint8_t)(1u));
+    t1 = (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x64u, 0xffffffffu, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edx, in_edx, &pnx_callee_eax), 0u);
+    t2 = machine_edx;
+    *out_edx = t2;
+    return;
+}

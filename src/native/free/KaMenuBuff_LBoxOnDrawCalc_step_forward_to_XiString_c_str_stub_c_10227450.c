@@ -1,0 +1,151 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227450.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaMenuBuff_LBoxOnDrawCalc_step_forward_to_XiString_c_str_stub_c_10227450.h"
+#include "DmsgTextSubC_wraps_dtor_10258650.h"
+#include "DmsgTextSubE_wraps_dtor_10258860.h"
+#include "DmsgTextSubG_wraps_dtor_10258a20.h"
+#include "DmsgTextSubI_wraps_dtor_10258be0.h"
+#include "DmsgText_GetText14_10258af0.h"
+#include "forward_to_XiString_c_str_stub_a_10258910.h"
+#include "forward_to_XiString_c_str_stub_c_10258c50.h"
+
+void KaMenuBuff_LBoxOnDrawCalc_step_forward_to_XiString_c_str_stub_c(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[120];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 80;
+uint32_t cf;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    uint32_t zf;
+;
+    xi_st32(pnx_sp0 + (-36), (uint32_t)(in_esi));
+    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
+        edx = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24));
+        goto L_10227477;
+    }
+    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
+    edx = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24));
+    if (eax == 2u) goto L_10227470;
+    if (eax != 3u)
+    {
+        cf = eax < 3u;
+        zf = eax == 3u;
+        goto L_1022747a;
+    }
+L_10227470: ;
+    eax = 1u;
+L_10227480: ;
+    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1022757cu + eax * 4u));
+    switch (t1 - XI_RD)
+    {
+    case 0x10227487u: goto L_10227487;
+    case 0x102274c4u: goto L_102274c4;
+    case 0x10227501u: goto L_10227501;
+    case 0x1022753du: goto L_1022753d;
+    default: XI_TRAP(0x10227480u, "switch");
+    }
+    return;
+L_10227477: ;
+    cf = eax < 3u;
+    zf = eax == 3u;
+L_1022747a: ;
+    if (!cf && !zf) goto L_10227573;
+    goto L_10227480;
+L_10227487: ;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-36)));
+    ((uint32_t (*)(void))(uintptr_t)0x10258c20u)();
+    t19 = machine_edx;
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    *out_eax = arg2;
+    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10227590u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), arg2);
+    t21 = machine_edx;
+    *out_edx = t21;
+    t22 = (forward_to_XiString_c_str_stub_c(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), edx), 0u);
+    t23 = machine_edx;
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(t22));
+    *out_edx = t23;
+    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018d430u)(t22);
+    t25 = machine_edx;
+    (DmsgTextSubI_wraps_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edx), 0u);
+    return;
+L_102274c4: ;
+    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+    ((uint32_t (*)(void))(uintptr_t)0x102588a0u)();
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
+    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10227590u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), arg2);
+    t14 = machine_edx;
+    *out_edx = t14;
+    t15 = (forward_to_XiString_c_str_stub_a(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), edx), 0u);
+    t16 = machine_edx;
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(t15));
+    *out_edx = t16;
+    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018d430u)(t15);
+    t18 = machine_edx;
+    (DmsgTextSubE_wraps_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edx), 0u);
+    return;
+L_10227501: ;
+    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+    t9 = ((uint32_t (*)(void))(uintptr_t)0x102586b0u)();
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10227590u)((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), arg2);
+    t10 = machine_edx;
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)(0xffffffffu));
+    xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
+    *out_eax = arg1;
+    *out_edx = t10;
+    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258760u)(arg1, 0xffffffffu, 0u);
+    t12 = machine_edx;
+    (DmsgTextSubC_wraps_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edx), 0u);
+    return;
+L_1022753d: ;
+    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+    t2 = ((uint32_t (*)(void))(uintptr_t)0x10258a60u)();
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10227590u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), arg2);
+    t4 = machine_edx;
+    *out_edx = t4;
+    t5 = (DmsgText_GetText14(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), edx), 0u);
+    t6 = machine_edx;
+    xi_st32(pnx_sp0 + (-40), (uint32_t)(t5));
+    *out_edx = t6;
+    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018d430u)(t5);
+    t8 = machine_edx;
+    (DmsgTextSubG_wraps_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edx), 0u);
+L_10227573: ;
+    return;
+}

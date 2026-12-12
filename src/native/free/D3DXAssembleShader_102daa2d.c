@@ -1,0 +1,30 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102daa2d.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "D3DXAssembleShader_102daa2d.h"
+#include "CD3DXAssembler_ctor_102ea7f9.h"
+#include "CD3DXAssembler_dtor_102ea8a2.h"
+
+uint32_t D3DXAssembleShader(uint32_t sp0, uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[1076];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 1036;
+const unsigned char *buf = pnx_sp0 - (1004);
+    CD3DXAssembler_ctor(XI_PTRP(unsigned char *, buf), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+
+    if (a3 != 0u) xi_st32(XI_PTR(unsigned char *, a3) + (0), (uint32_t)(0u));
+    if (a4 != 0u) xi_st32(XI_PTR(unsigned char *, a4) + (0), (uint32_t)(0u));
+    if (a5 != 0u) xi_st32(XI_PTR(unsigned char *, a5) + (0), (uint32_t)(0u));
+
+    const uint32_t r = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ecc67u)(a0, a1, 0u, 1u, a2, a3, a4, a5);
+
+    (CD3DXAssembler_dtor(XI_PTRP(unsigned char *, buf), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+
+    if ((int32_t)r < 0)
+        return r;
+
+    return 0u;
+    return 0u;
+}

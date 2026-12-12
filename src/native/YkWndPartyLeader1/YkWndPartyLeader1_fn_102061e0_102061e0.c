@@ -1,0 +1,138 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102061e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndPartyLeader1_fn_102061e0_102061e0.h"
+#include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a_10205440.h"
+
+void YkWndPartyLeader1_fn_102061e0(struct YkWndPartyLeader1 *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t loc_8;
+    uint32_t loc_c;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x102053d0u)();
+    t2 = machine_edx;
+    if ((uint8_t)t1 == 0u)
+    {
+        eax = t1;
+        edx = t2;
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(7u);
+        t8 = machine_edx;
+        *out_edx = t8;
+        t9 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 6u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
+        t10 = machine_edx;
+        eax = t9;
+        edx = t10;
+    }
+    else
+    {
+        eax = t1;
+        edx = t2;
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        t3 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 7u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
+        t4 = machine_edx;
+        *out_edx = t4;
+        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(6u);
+        t6 = machine_edx;
+        eax = t5;
+        edx = t6;
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t11 = ((uint32_t (*)(void))(uintptr_t)0x102053a0u)();
+    t12 = machine_edx;
+    if ((uint8_t)t11 == 0u)
+    {
+        eax = t11;
+        edx = t12;
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        t17 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 4u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
+        t18 = machine_edx;
+        *out_edx = t18;
+        t19 = (YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uint32_t)(uintptr_t)(self), 5u, (uint32_t)(uintptr_t)(self), 0u, edx), 0u);
+        t20 = machine_edx;
+        eax = t19;
+        edx = t20;
+    }
+    else
+    {
+        eax = t11;
+        edx = t12;
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(4u);
+        t14 = machine_edx;
+        *out_edx = t14;
+        t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10205470u)(5u);
+        t16 = machine_edx;
+        eax = t15;
+        edx = t16;
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t21 = ((uint32_t (*)(void))(uintptr_t)0x10205420u)();
+    t22 = machine_edx;
+    if ((uint8_t)t21 == 0u)
+    {
+        eax = t21;
+        edx = t22;
+        loc_8 = 0xffffffffu;
+        loc_c = 0xffffffffu;
+    }
+    else
+    {
+        eax = t21;
+        edx = t22;
+        loc_8 = 0x2a3u;
+        loc_c = 0x265u;
+    }
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102054a0u)(8u, loc_c, loc_8);
+    t23 = machine_edx;
+    *out_eax = arg1;
+    *out_edx = t23;
+    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102056c0u)(arg1);
+    t25 = machine_edx;
+    *out_edx = t25;
+    return;
+}

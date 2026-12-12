@@ -1,0 +1,57 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec550.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "item_do_gcZoneFlgClear_a_100ec550.h"
+
+uint32_t item_do_gcZoneFlgClear_a(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if (xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + xi_ld8(XI_PTR(unsigned char *, arg3) + (10)) * 0xdecu + xi_ld8(XI_PTR(unsigned char *, arg3) + (11)) * 0x2cu + 0x9868u)) == xi_ld16(XI_PTR(unsigned char *, arg3) + (8)))
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        edx = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + xi_ld8(XI_PTR(unsigned char *, arg3) + (10)) * 0xdecu + xi_ld8(XI_PTR(unsigned char *, arg3) + (11)) * 0x2cu + 0x9868u;
+    }
+    else
+    {
+        edx = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + xi_ld8(XI_PTR(unsigned char *, arg3) + (10)) * 0xdecu + xi_ld8(XI_PTR(unsigned char *, arg3) + (11)) * 0x2cu + 0x9868u;
+        edi = edx;
+        eax = 0u;
+        ecx = 0xbu;
+        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    }
+    t1 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
+    xi_st16(XI_PTR(unsigned char *, edx) + (0), (uint16_t)((uint16_t)t1));
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
+    xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(t2));
+    t3 = xi_ld8(XI_PTR(unsigned char *, arg3) + (12));
+    xi_st8(XI_PTR(unsigned char *, edx) + (8), (uint8_t)((uint8_t)t3));
+    t4 = xi_ld8(XI_PTR(unsigned char *, arg3) + (11));
+    xi_st8(XI_PTR(unsigned char *, edx) + (2), (uint8_t)((uint8_t)t4));
+    *out_eax = (t2 & 0xffffff00u) | t4;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc2b0u)(0x800u);
+    t6 = in_edx;
+    t7 = xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
+    *out_edx = t6;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ec5d0u)(t7);
+    t9 = in_edx;
+    *out_edx = t9;
+    return (t8 & 0xffffff00u) | 1u;
+    return eax;
+}

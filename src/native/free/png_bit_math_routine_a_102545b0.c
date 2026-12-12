@@ -1,0 +1,125 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102545b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "png_bit_math_routine_a_102545b0.h"
+
+void png_bit_math_routine_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebp;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = xi_ld32(self + (36));
+    *out_eax = t1;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t1);
+    t3 = machine_edx;
+    xi_st32(self + (36), (uint32_t)(0u));
+    xi_st32(self + (40), (uint32_t)(0u));
+    xi_st32(self + (44), (uint32_t)(0u));
+    t4 = xi_ld32(self + (20));
+    *out_ecx = t4;
+    *out_edx = t3;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t4);
+    t5 = in_ecx;
+    t6 = machine_edx;
+    xi_st32(self + (20), (uint32_t)(0u));
+    xi_st32(self + (24), (uint32_t)(0u));
+    xi_st32(self + (28), (uint32_t)(0u));
+    if (xi_ld32(self + (4)) == xi_ld32(self + (8)))
+    {
+        ecx = t5;
+        edx = t6;
+        goto L_1025463e;
+    }
+    ecx = t5;
+    edx = t6;
+    ebp = xi_ld32(self + (8));
+    esi = xi_ld32(self + (4));
+L_102545e9: ;
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
+        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102555c0u)(eax);
+        if (xi_ld8(XI_PTR(unsigned char *, t7) + (0)) == 0u)
+        {
+            eax = t7;
+            goto L_1025461b;
+        }
+        t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+        *out_edx = t8;
+        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102555c0u)(t8);
+        t10 = machine_edx;
+        if (xi_ld8(XI_PTR(unsigned char *, t9) + (0)) == 0xffu)
+        {
+            eax = t9;
+            goto L_1025461b;
+        }
+        edx = t10;
+        t11 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+        *out_ecx = esi;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102555c0u)(t11);
+        t13 = in_ecx;
+        t14 = machine_edx;
+        xi_st8(XI_PTR(unsigned char *, t12) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, t12) + (0)) - 1u)));
+        ecx = t13;
+        edx = t14;
+    }
+L_1025462e: ;
+    xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(0u));
+    if (esi + 0x1cu != ebp)
+    {
+        esi = esi + 0x1cu;
+        goto L_102545e9;
+    }
+L_1025463e: ;
+    t19 = xi_ld32(self + (4));
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t19);
+    xi_st32(self + (4), (uint32_t)(0u));
+    xi_st32(self + (8), (uint32_t)(0u));
+    xi_st32(self + (12), (uint32_t)(0u));
+    return;
+L_1025461b: ;
+    t15 = xi_ld32(XI_PTR(unsigned char *, esi) + (12)) + 2u;
+    t16 = xi_ld32(XI_PTR(unsigned char *, esi) + (4)) - 1u;
+    *out_ecx = esi;
+    *out_edx = t16;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102555d0u)(t16, t15);
+    t17 = in_ecx;
+    t18 = machine_edx;
+    ecx = t17;
+    edx = t18;
+    goto L_1025462e;
+}
