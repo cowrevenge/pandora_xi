@@ -306,3 +306,5 @@ entry,reason,evidence,vendor_lift_reference
 10258c00,judge tier=fail why=fault,blocks=0/12 clean=,vendor/cow_ffxi_disassembly/src/lifted/cow_10258c00.c
 10258c60,judge tier=fail why=fault,blocks=9/9 clean=10,vendor/cow_ffxi_disassembly/src/lifted/cow_10258c60.c
 10258c80,judge tier=fail why=fault,blocks=0/12 clean=,vendor/cow_ffxi_disassembly/src/lifted/cow_10258c80.c
+10289ad0,generator emitted a pointer crossing into a declaration line (non-C),compile_gate_35.py x64+x86: a parameter list without types is only allowed in a function definition,vendor/cow_ffxi_disassembly/src/lifted/cow_10289ad0.c
+102d2840,generator emitted a pointer crossing into a declaration line (non-C),compile_gate_35.py x64+x86: a parameter list without types is only allowed in a function definition,vendor/cow_ffxi_disassembly/src/lifted/cow_102d2840.c

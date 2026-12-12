@@ -181545,26 +181545,6 @@
   "typed_class": false,
   "untyped_self": false
  },
- "10289ad0": {
-  "arg_types": [
-   "uint32_t *",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t *"
-  ],
-  "block_entries": false,
-  "header": "sqopSystemTrackAdd_10289ad0.h",
-  "n_in": 3,
-  "n_outs": 1,
-  "n_plain": 1,
-  "n_stack": 0,
-  "name": "sqopSystemTrackAdd",
-  "ret": "void",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
  "10289b40": {
   "arg_types": [
    "uint32_t",
@@ -191841,28 +191821,6 @@
   "n_stack": 1,
   "name": "D3DXFindClosestExternalFormat",
   "ret": "u32",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
- "102d2840": {
-  "arg_types": [
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t *"
-  ],
-  "block_entries": false,
-  "header": "D3DXGetImageInfoFromFileInMemory_102d2840.h",
-  "n_in": 3,
-  "n_outs": 1,
-  "n_plain": 3,
-  "n_stack": 0,
-  "name": "D3DXGetImageInfoFromFileInMemory",
-  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
