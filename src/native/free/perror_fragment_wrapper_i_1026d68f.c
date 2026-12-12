@@ -1,0 +1,88 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d68f.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "perror_fragment_wrapper_i_1026d68f.h"
+
+void perror_fragment_wrapper_i(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+{
+    unsigned char pnx_frame[80];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 40;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    ;
+;
+    switch (pnx_entry)
+    {
+    case 0x1026d69bu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026d69b;
+    case 0x1026d6a2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1026d6a2;
+    case 0x1026d6a9u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1026d6a9;
+    case 0x1026d6b0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1026d6b0;
+    case 0x1026d6b2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1026d6b2;
+    case 0x1026d6bau: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; goto E_1026d6ba;
+    default: break;
+    }
+E_1026d68f:
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-8)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329450u)))();   /* ws2_32.dll!WSAGetLastError */
+    t2 = in_ecx;
+    t3 = machine_edx;
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+E_1026d69b:
+    *out_cf = 0u;
+    *out_pf = PARITY(0u);
+    *out_af = 0u;
+    *out_zf = 1u;
+    *out_sf = 0u;
+    *out_of = 0u;
+    *out_eax = eax;
+    *out_ecx = ecx;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    t5 = in_ecx;
+    t6 = machine_edx;
+    eax = t4;
+    ecx = t5;
+    edx = t6;
+E_1026d6a2:
+    if (eax != 0x2733u)
+    {
+E_1026d6b0:
+        eax = 0u;
+    }
+    else
+    {
+E_1026d6a9:
+        eax = 1u;
+    }
+E_1026d6b2:
+    *out_cf = 0u;
+    *out_pf = PARITY(0u);
+    *out_af = 0u;
+    *out_zf = 1u;
+    *out_sf = 0u;
+    *out_of = 0u;
+    t7 = xi_ld32(pnx_sp0 + (-8));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    esi = t7;
+E_1026d6ba:
+    *out_esi = esi;
+    *out_ebp = xi_ld32(pnx_sp0 + (-4));
+    return;
+}

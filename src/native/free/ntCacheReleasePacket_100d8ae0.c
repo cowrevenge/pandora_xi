@@ -1,0 +1,55 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d8ae0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ntCacheReleasePacket_100d8ae0.h"
+
+void ntCacheReleasePacket(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x100d8ae9u: eax = in_eax; in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100d8ae9;
+    case 0x100d8afcu: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100d8afc;
+    case 0x100d8b01u: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100d8b01;
+    case 0x100d8b07u: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100d8b07;
+    case 0x100d8b14u: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100d8b14;
+    default: break;
+    }
+E_100d8ae0:
+    if (arg1 != 0u)
+    {
+E_100d8ae9:
+        t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1132));
+        *out_eax = t1;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291c8u)))(t1, 0x32u);   /* kernel32.dll!WaitForSingleObject */
+        t3 = machine_edx;
+        if (t2 == 0u)
+        {
+            eax = t2;
+            edx = t3;
+E_100d8afc:
+            if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) != 0u)
+            {
+E_100d8b01:
+                xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
+            }
+E_100d8b07:
+            t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1132));
+            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+            ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291ccu)))(t4);   /* kernel32.dll!ReleaseMutex */
+        }
+    }
+E_100d8b14:
+    *out_esi = in_esi;
+    return;
+}

@@ -1,0 +1,62 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b9440.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsTextInput_hasWorkingString_101b9440.h"
+
+uint32_t FsTextInput_hasWorkingString(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x101b9462u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101b9462;
+    case 0x101b9474u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101b9474;
+    default: break;
+    }
+E_101b9440:
+    t1 = xi_ld32(self + (16));
+    t2 = xi_ld32(self + (12));
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
+    *out_ecx = t1;
+    *out_edx = t2;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329100u)))(0u, 0u, t2, t1, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u));   /* kernel32.dll!CreateThread */
+    t4 = in_ecx;
+    t5 = in_edx;
+    xi_st32(self + (4), (uint32_t)(t3));
+    if (t3 == 0u)
+    {
+        eax = t3;
+        edx = t5;
+        goto L_101b9474;
+    }
+    eax = t3;
+    ecx = t4;
+    edx = t5;
+E_101b9462:
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290fcu)))(eax);   /* kernel32.dll!ResumeThread */
+    t6 = in_edx;
+    xi_st8(self + (20), (uint8_t)(0u));
+    *out_esi = in_esi;
+    *out_edx = t6;
+    return 1u;
+L_101b9474: ;
+E_101b9474:
+    xi_st8(self + (20), (uint8_t)(1u));
+    *out_esi = in_esi;
+    *out_edx = edx;
+    return 0xffffffffu;
+    return eax;
+}

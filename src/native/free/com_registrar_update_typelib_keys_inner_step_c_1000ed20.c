@@ -1,0 +1,35 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000ed20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "com_registrar_update_typelib_keys_inner_step_c_1000ed20.h"
+
+void com_registrar_update_typelib_keys_inner_step_c(uint32_t sp0, unsigned char *self, uint32_t hKey, uint32_t lpSubKey, uint32_t samDesired, uint32_t ecx, uint32_t *out_ecx)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+const unsigned char *phKey = pnx_sp0 - (4);
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
+
+    const uint32_t status = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032901cu)))(hKey, lpSubKey, 0u, samDesired, (uint32_t)(uintptr_t)(phKey));
+
+    if (status == 0u)
+    {
+        const uint32_t oldKey = xi_ld32(self + (0));
+        if (oldKey != 0u)
+        {
+            ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329024u)))(oldKey);
+            xi_st32(self + (0), (uint32_t)(0u));
+        }
+
+        const uint32_t newKey = xi_ld32(pnx_sp0 + (-4));
+        xi_st32(self + (0), (uint32_t)(newKey));
+
+        /* The original pops ecx from the same stack slot used for phKey. */
+        *out_ecx = newKey;
+    }
+    else
+    {
+        /* On failure the original still pops ecx from the phKey slot. */
+        *out_ecx = xi_ld32(pnx_sp0 + (-4));
+    }
+}
