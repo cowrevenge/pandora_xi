@@ -1,0 +1,57 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c5950.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "file_request_list_cancel_and_free_101c5950.h"
+#include "operator_delete_10311bf0.h"
+
+void file_request_list_cancel_and_free(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    if (xi_ld32(self + (8)) == 0u)
+    {
+        eax = xi_ld32(self + (8));
+        edx = in_edx;
+    }
+    else
+    {
+        edx = in_edx;
+        ebx = 0u;
+        edi = 0u;
+L_101c5960: ;
+        if (xi_ld32(XI_PTR(unsigned char *, edi + xi_ld32(self + (0)))) != 0u)
+        {
+            eax = edi + xi_ld32(self + (0));
+            t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
+            t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+            t3 = xi_ld32(self + (4));
+            *out_edx = t2;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c4a20u)(t3, t2, t1);
+            t4 = machine_edx;
+            edx = t4;
+        }
+        if (ebx + 1u < xi_ld32(self + (8)))
+        {
+            ebx = ebx + 1u;
+            edi = edi + 0x10u;
+            goto L_101c5960;
+        }
+        eax = xi_ld32(self + (8));
+    }
+    t5 = xi_ld32(self + (0));
+    xi_st32(self + (8), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+    operator_delete(t5, in_eax);
+    xi_st32(self + (0), (uint32_t)(0u));
+    return;
+}

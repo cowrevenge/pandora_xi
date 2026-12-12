@@ -1,0 +1,19 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101be690.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiFileBase_exists_101be690.h"
+#include "free_open_10315ebf_10315ebf.h"
+
+void XiFileBase_exists(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    iVar1 = (free_open_10315ebf(in_ecx, in_eax, 0u, 0u, 0u, 0u), 0u);
+      if (iVar1 < 0) {
+        *out_eax = (uint32_t)(0xffffffff); return;
+      }
+      ((uint32_t (*)(uint32_t))(uintptr_t)0x10315ddfu)(iVar1);
+      *out_eax = (uint32_t)(1); return;
+/* COW_LIFTED END */
+}

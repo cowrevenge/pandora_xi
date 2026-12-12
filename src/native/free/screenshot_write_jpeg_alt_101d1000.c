@@ -1,0 +1,34 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d1000.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "screenshot_write_jpeg_alt_101d1000.h"
+#include "Mem_AllocDefault_1002c890.h"
+#include "YkJpeg_YkJpeg_ctor_101d08c0.h"
+
+void screenshot_write_jpeg_alt(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    char cVar1;
+    uint8_t uVar2;
+    uint32_t this;
+    int iVar3;
+    uVar2 = 0;
+      this = (uint32_t)(Mem_AllocDefault(3324u, 0u, 0u, &pnx_callee_edx), 0u);
+      if (this != (uint32_t)0x0) {
+        iVar3 = (YkJpeg_YkJpeg_ctor(this, 0u, 0u, &pnx_callee_eax), 0u);
+        if (iVar3 != 0) {
+          cVar1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101d1060u)(iVar3, 0x200, 0x17e);
+          uVar2 = 0;
+          if (cVar1 != '\0') {
+            uVar2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d10c0u)(iVar3, param_1);
+          }
+          ((uint32_t (*)(void))(uintptr_t)0x101d08d0u)();
+          ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(iVar3);
+        }
+      }
+      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar2) & 0xffu)); return;
+/* COW_LIFTED END */
+}

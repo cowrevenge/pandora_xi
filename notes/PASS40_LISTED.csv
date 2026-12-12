@@ -311,3 +311,4 @@ entry,reason,evidence,vendor_lift_reference
 10139b00,generator emitted a pointer crossing into a declaration line (non-C),compile_gate_35.py x64+x86: a parameter list without types is only allowed in a function definition,vendor/cow_ffxi_disassembly/src/lifted/cow_10139b00.c
 101a1580,generator emitted a pointer crossing into a declaration line (non-C),compile_gate_35.py x64+x86: a parameter list without types is only allowed in a function definition,vendor/cow_ffxi_disassembly/src/lifted/cow_101a1580.c
 1019a470,generator emitted a pointer crossing into a declaration line (non-C),compile_gate_35.py x64+x86: a parameter list without types is only allowed in a function definition,vendor/cow_ffxi_disassembly/src/lifted/cow_1019a470.c
+101c4a60,generator emitted a pointer crossing into a declaration line (non-C),compile_gate_35.py x64+x86: a parameter list without types is only allowed in a function definition,vendor/cow_ffxi_disassembly/src/lifted/cow_101c4a60.c
