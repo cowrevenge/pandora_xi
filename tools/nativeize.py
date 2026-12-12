@@ -2305,6 +2305,26 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if _bad:
         return None, None, None, ('assignment to a cast (a frame rewrite went too far): %s'
                                   % _bad.group(0).strip()[:160])
+    # pass 35: the frame pass re-declares the name it just emptied, so a unit can carry
+    # `const unsigned char *sp0 = pnx_sp0 + (0);` with nothing reading it - 1,269 installed units are blocked
+    # from native on that one dead line (build/sp0_census_34.py; 0 of them use it, 93 name sp0 as a real
+    # parameter and are left to a different rule). Deleting an unused local is behaviour-preserving BY
+    # CONSTRUCTION, and it is checked again here: after the line is removed, if ANY bare sp0 reference still
+    # exists the line goes back and the unit is refused exactly as before. It can only fire on text that has no
+    # reader. This runs after the check below, which already refuses a unit that uses sp0 outside declarations.
+    _sp0_alias = re.compile(r'^[ \t]*const unsigned char \*sp0 = pnx_sp0 \+ \(0\);[ \t]*\n', re.M)
+    _aliases = _sp0_alias.findall(rest)
+    if _aliases:
+        _trial = _sp0_alias.sub('', rest)
+        # do NOT blank the declaration lines while looking for a reader: `const unsigned char *q = sp0 + (4);`
+        # IS a reader of the alias, and a guard that strips it deletes the base and leaves q undeclared - the
+        # controls predicate arm caught exactly that. pnx_sp0 is safe from this search because `_` is a word
+        # character, so the lookbehind keeps our own buffer base from reading as the guest name.
+        if not re.search(r'(?<![\w.])sp0\b', _trial):
+            rest = _trial
+            # a stray ';' left on its own line is the trace the rewrite left where the binding was; it is
+            # only ours to remove once the frame it belonged to is gone
+            rest = re.sub(r'\n([ \t]*;[ \t]*\n)(?:[ \t]*;[ \t]*\n)+', lambda m: '\n' + m.group(1), rest)
     # pnx_sp0 is our own buffer base and a `const unsigned char *sp1 = ...` is a frame pointer we
     # defined; anything ELSE still naming sp0/sp1 is a guest-frame use this pass did not model
     if re.search(r'\bsp0\b|\bsp1\b',
