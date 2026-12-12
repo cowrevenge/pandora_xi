@@ -1,0 +1,20 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10288b90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqmdDMBTextureLink_10288b90.h"
+
+void sqmdDMBTextureLink(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    if (param_2 != 0xefbeddba) {
+        if (param_2 < xi_ld32(XI_PTR(unsigned char *, param_1) + (36))) {
+          *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) + param_2 * 4))); return;
+        }
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x102858b0u)(272339176u);
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102858b0u)(272339156u, in_esi);
+      }
+      *out_eax = (uint32_t)(0); return;
+/* COW_LIFTED END */
+}

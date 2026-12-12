@@ -1,0 +1,26 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10220d40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "DrawAbilityList_do_config_flag_get_10220d40.h"
+#include "KaMenuBuff_fn_10193890_10193890.h"
+#include "Menu_GetTableEntry_10220cf0.h"
+
+void DrawAbilityList_do_config_flag_get(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    char cVar1;
+    cVar1 = (KaMenuBuff_fn_10193890(2, 0u, 0u, 0u), 0u);
+      if ((cVar1 == '\0') && (param_2 != 0xffff)) {
+        if (999 < param_2) {
+          Menu_GetTableEntry(6, param_2 + -1000);
+          return;
+        }
+      }
+      else {
+        param_2 = param_1;
+      }
+      Menu_GetTableEntry(5, param_2);
+      return;
+/* COW_LIFTED END */
+}

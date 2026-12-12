@@ -1,0 +1,24 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205ad0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndPartySolo1_fn_10205ad0_10205ad0.h"
+#include "FsConfig_setConfigValue_10193830.h"
+#include "YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language_100e4910.h"
+#include "config_get_value_10193850.h"
+
+void YkWndPartySolo1_fn_10205ad0(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    int iVar2;
+    iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (44));
+      iVar2 = (config_get_value(152u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      if (iVar2 != iVar1) {
+        (FsConfig_setConfigValue(0x98, iVar1, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+        (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (44)), 0u, 0u, 0u), 0u);
+      }
+      return;
+/* COW_LIFTED END */
+}

@@ -1,0 +1,22 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10267150.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CPosPassThru_ctor_inner_10267150.h"
+
+void CPosPassThru_ctor_inner(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t param_5, uint32_t in_edx, uint32_t *out_eax)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10266fd0u)(param_2, param_3);
+      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103409c0u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(param_5));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0x10340978u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x10340964u));
+      if (param_5 == 0) {
+        *(uint32_t *)((char *)(param_4) + 0u) = (uint32_t)(0x80004003);
+;
+      }
+      *out_eax = (uint32_t)(param_1); return;
+/* COW_LIFTED END */
+}
