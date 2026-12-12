@@ -160,6 +160,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 51.6% native, 22.5% judged gold
@@ -196,13 +197,14 @@ Biggest blockers (top 6, units each): guest plumbing left after rewrite 1,513 | 
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: the wait class again (stale census + shippable callees + cascades) and the star-declared-name cast crossing, +598 native, +0 gold, x64 errors 0 -> 0
+Last pass: the stale census re-ask (arity rows that ship once their callees land), +94 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 11,216 ok / 0 fail, x86 11,216 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
