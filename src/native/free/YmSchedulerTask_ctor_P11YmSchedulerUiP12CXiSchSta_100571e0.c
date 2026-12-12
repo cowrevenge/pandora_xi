@@ -1,0 +1,34 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100571e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmSchedulerTask_ctor_P11YmSchedulerUiP12CXiSchSta_100571e0.h"
+#include "CMoAttachments_Construct_1003b540.h"
+#include "CMoOtTask_Clear_10055640.h"
+#include "CMoTask_Constructor_10074740.h"
+#include "YmSchedulerTask_fn_100573b0_100573b0.h"
+
+void YmSchedulerTask_ctor_P11YmSchedulerUiP12CXiSchSta(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t puVar1;
+    int iVar2;
+    CMoTask_Constructor(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+      (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x34), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (CMoOtTask_Clear(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0xb4))), 0u);
+      puVar1 = (uint32_t)((int)param_1 + 0xc0);
+      iVar2 = 0x10;
+      do {
+        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
+        puVar1 = puVar1 + 4u * (uint32_t)(2);
+        iVar2 = iVar2 + -1;
+      } while (iVar2 != 0);
+      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032b860u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x1032b844u));
+      (YmSchedulerTask_fn_100573b0(XI_CAST(uint32_t *, param_1)), 0u);
+      ((uint32_t (*)(void))(uintptr_t)0x10074a00u)();
+      *out_eax = (uint32_t)(param_1); return;
+/* COW_LIFTED END */
+}

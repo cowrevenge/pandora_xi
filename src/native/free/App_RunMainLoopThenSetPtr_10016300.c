@@ -1,0 +1,21 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10016300.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "App_RunMainLoopThenSetPtr_10016300.h"
+#include "CApp_get_instance_10016410.h"
+
+void App_RunMainLoopThenSetPtr(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    ((uint32_t (*)(void))(uintptr_t)0x10001520u)();
+      iVar1 = (CApp_get_instance(&pnx_callee_eax), 0u);
+      if (iVar1 != 0) {
+        XI_GLOBAL(uint32_t, 0x104569ccu) = (uint32_t)(0x10016580u);
+;
+      }
+      return;
+/* COW_LIFTED END */
+}

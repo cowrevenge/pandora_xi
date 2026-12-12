@@ -1,0 +1,29 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c4290.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiModelActor_SetModel_100c4290.h"
+#include "XiActor_SetModel_10085010.h"
+#include "XiActor_fn_10085000_10085000.h"
+#include "YmResource_AddRef_10071e90.h"
+
+void XiModelActor_SetModel(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    xi_st8(XI_PTR(unsigned char *, param_1) + (1912), (uint8_t)(0));
+      xi_st8(XI_PTR(unsigned char *, param_1) + (1913), (uint8_t)(0));
+      xi_st8(XI_PTR(unsigned char *, param_1) + (1914), (uint8_t)(0));
+      (XiActor_SetModel(XI_CAST(uint32_t *, param_1), in_edi), 0u);
+      if ((param_2 != (uint32_t)0x0) && (xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) != 0)) {
+        if (((uint8_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (0))) + (36)) & 0x7f) == 1) {
+          ((uint32_t (*)(uint32_t))(uintptr_t)0x10085060u)(in_edi);
+        }
+        (YmResource_AddRef((uint32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (0)), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      }
+      (XiActor_fn_10085000(XI_CAST(uint32_t *, param_1), 1065353216u), 0u);
+      return;
+/* COW_LIFTED END */
+}

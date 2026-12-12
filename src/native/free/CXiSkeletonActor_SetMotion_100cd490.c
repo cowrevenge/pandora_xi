@@ -1,0 +1,20 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100cd490.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CXiSkeletonActor_SetMotion_100cd490.h"
+#include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
+
+void CXiSkeletonActor_SetMotion(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t piVar1;
+    piVar1 = (uint32_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(in_ecx, &pnx_callee_eax), 0u);
+      if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) != 0) {
+        (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(in_edi, &pnx_callee_eax), 0u);
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001a660u)(param_1, param_2, 0x3f800000, 0x3f800000, 1, param_3, 0x3f800000, 0, 0, 0);
+      }
+      return;
+/* COW_LIFTED END */
+}
