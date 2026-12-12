@@ -1088,6 +1088,19 @@ def member(layout, cls_key, off):
     return (cname, f), ''
 
 
+# Does this body touch an OBJECT? A guest load or store whose address is `base +/- displacement` is a
+# member access: something is being treated as a struct, so its layout is needed. Used by the class check
+# below, which must not demand a layout from a unit that never does this.
+#
+# The frame bases are NOT objects. sp0/sp1/pnx_sp are this generators own stack model (a stack argument is
+# `rd32(sp0 + 0x4u)`, which is a read of the callers frame, not of a struct), and excluding them is what
+# makes the predicate mean what it says - without the exclusion, seven units whose only displacement reads
+# were stack arguments were counted as needing a layout they never touch. `self` deliberately still matches:
+# it is the object.
+_NOT_AN_OBJECT = r'(?!sp0\b|sp1\b|pnx_sp)'
+_READS_A_MEMBER = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(\s*'
+                             + _NOT_AN_OBJECT + r'[A-Za-z_]\w*\s*[-+]')
+
 _DECL_TYPE_ALT = (r'_Bool|bool|u?int(?:8|16|32|64)_t|long|unsigned(?:\s+long)?'
                   r'|unsigned(?:\s+int)?|size_t|short|int|char|float|double')
 _DECL_TYPE_MULTI = r'(?:const\s+)?(?:(?:' + _DECL_TYPE_ALT + r')\s+)+'
@@ -2054,7 +2067,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     cls_key = norm(cls)
     hit = layout.get(cls_key)
     if not hit:
-        if cls:
+        # The class is NAMED (the oracle says who owns this entry) but not TYPED. That is only a problem
+        # when this unit uses the object: 98 of the 143 rows refused for this one clause bind no this and
+        # read no member, so there is no struct to name and the refusal charged them to a layout none of
+        # them touches (build/object_use_31.py). The binding decision above already calls this shape a
+        # plain function of the class; the class check must not contradict it. Where the object IS in play
+        # - a this pointer, or a load/store through a base with a displacement - the layout really is the
+        # requirement and we still refuse, naming the class, which is what 37 of those rows do.
+        if cls and (self_var or _READS_A_MEMBER.search(body or '')):
             return None, None, None, 'class %s not typed' % cls
         # Class-less and PURE (the caller checked: no field accesses it cannot express), so there
         # is no struct to name. Such a function is a plain computation, and it is exactly what a
