@@ -133,24 +133,27 @@
 
 
 
+
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 33.2% native, 21.9% judged gold
 
-x64 DLL: not linked | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 8,166 units on disk)
+x64 DLL: LINKED (8,267 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 8,166 units on disk)
 
 ```
 native   #######.............  33.2%  7,130 / 21,505 functions
-judged   ####................  21.9%  4,714 / 21,505
+judged   ####................  21.9%  4,719 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 7,130 | 33.2% |
-| of which judged gold | 4,714 | 66.1% |
-| compiled x64, not judged yet | 3,452 | 16.1% |
-| judged, failed (vendor lift is the reference) | 2,385 | 11.1% |
+| of which judged gold | 4,719 | 66.2% |
+| compiled x64, not judged yet | 3,447 | 16.0% |
+| judged, failed (vendor lift is the reference) | 2,397 | 11.1% |
 | still vendor lift, not native yet | 14,375 | 66.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -169,13 +172,16 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 3
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: units refused for want of a struct they never touch: the oracle names a class, the class is not typed, and the generator demanded the layout BEFORE asking whether the body uses the object, +77 native, +50 gold, x64 errors 0 -> 0
+Last pass: the arity comparison in callN_sub: it compared the registrys input count against what the call site wrote, and the two were not measuring the same list - 166 census rows whose ONLY blocker was that one comparison, +11 native, -2 gold, x64 errors 1 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 8,166 ok / 0 fail, x86 8,166 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
+
+
 
 
 

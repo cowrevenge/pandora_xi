@@ -406,9 +406,16 @@ def render(m):
        % (it['judge'], it['float'], it['loaders'], it['platform'], it['renderer']))
     ap('')
     if m['last']:
-        ap('Last pass: %s, +%s native, +%s gold, x64 errors %s -> %s'
-           % (m['last'].get('class', '?'), n(m['last'].get('native_delta', 0)),
-              n(m['last'].get('gold_delta', 0)), m['last'].get('x64_before', '?'),
+        # the deltas are signed already; a literal '+' in front of them printed '+-2 gold'
+        def _signed(k):
+            v = m['last'].get(k)
+            try:
+                return '%+d' % int(v)
+            except (TypeError, ValueError):
+                return n(v if v is not None else 0)
+        ap('Last pass: %s, %s native, %s gold, x64 errors %s -> %s'
+           % (m['last'].get('class', '?'), _signed('native_delta'), _signed('gold_delta'),
+              m['last'].get('x64_before', '?'),
               m['last'].get('x64_after', '?')))
     else:
         ap('Last pass: not recorded yet (run tools/status.py --record-pass "class=...")')
