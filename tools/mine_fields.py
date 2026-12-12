@@ -269,7 +269,10 @@ def mine_unit(txt):
             continue
         op = m.group(1)
         rec = acc.setdefault(off, {'widths': set(), 'addr': False, 'float': False,
-                                   'arith': False, 'ops': set()})
+                                   'arith': False, 'ops': set(),
+                                   # WHICH operators made it arithmetic, kept so the decision is auditable
+                                   # and so the pointer rule can tell + from ^ (see kind_of)
+                                   'arith_ops': set(), 'arith_cmp': False})
         rec['widths'].add(OPS[op])
         rec['ops'].add(op)
         # rd32 is a LOAD WIDTH, not a kind. The kind comes from how the value is USED.
@@ -291,7 +294,10 @@ def mine_unit(txt):
         if off is None or off < 0 or off > 0x20000:
             continue
         rec = acc.setdefault(off, {'widths': set(), 'addr': False, 'float': False,
-                                   'arith': False, 'ops': set()})
+                                   'arith': False, 'ops': set(),
+                                   # WHICH operators made it arithmetic, kept so the decision is auditable
+                                   # and so the pointer rule can tell + from ^ (see kind_of)
+                                   'arith_ops': set(), 'arith_cmp': False})
         rec['subobj'] = True
 
     if not acc:
@@ -300,6 +306,21 @@ def mine_unit(txt):
     def note(off, key):
         if off in acc:
             acc[off][key] = True
+
+    def note_use(off, text, cmp_=False):
+        """Record which operators the arithmetic evidence actually consisted of.
+
+        The boolean is kept (nothing that read `arith` changes behaviour), and this adds the detail the
+        pointer rule needs. A comparison against a non-zero value is marked separately: adding to a
+        pointer is ordinary, comparing one to 7 is not.
+        """
+        if off not in acc:
+            return
+        if cmp_:
+            acc[off]['arith_cmp'] = True
+        for ch in text:
+            if ch in '^&|*/+-':
+                acc[off]['arith_ops'].add(ch)
 
     # Arithmetic / non-null comparison use of the VALUE at that offset. A comparison against ZERO
     # is deliberately NOT counted: `if (rd32(self + K) == 0u)` is a null test, which is exactly how
@@ -311,10 +332,14 @@ def mine_unit(txt):
     for m in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
                          r'\s*(?:%s|%s%s)' % (OP_ALTS, ARITH_OPS, CMP_OPS, NEG_ZERO), body):
         note(offset_of(m.group(1)), 'arith')
+        note_use(offset_of(m.group(1)), m.group(0),
+                 bool(re.search(r'(?:<=|>=|==|!=|<|>)', m.group(0))))
     for m in re.finditer(r'(?:%s|%s%s)\s*(?:\(+\s*(?:uint8_t|uint16_t|uint32_t|int)\s*\)+\s*)?'
                          r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
                          % (ARITH_OPS, CMP_OPS, NEG_ZERO, OP_ALTS), body):
         note(offset_of(m.group(1)), 'arith')
+        note_use(offset_of(m.group(1)), m.group(0),
+                 bool(re.search(r'(?:<=|>=|==|!=|<|>)', m.group(0))))
     # address use
     # which locals hold a value read from self, and are any of them used as an address?
     holders = {}
@@ -372,6 +397,15 @@ def kind_of(rec):
         # break the tie that would otherwise be a conflict.
         return 'pointer'
     if addr and arith:
+        # Additive use of a word that is ALSO dereferenced is pointer arithmetic, which is why the two
+        # pieces of evidence coexist at all: you walk an array you also read through. A bitwise or
+        # multiplicative operator, or a comparison against a non-zero value, is what you do to an INTEGER,
+        # and that is the case that burned this tree before (field_0x840 shipped as void* and got XORed).
+        # So the tie breaks only in the narrow direction the evidence supports - and the operators are
+        # recorded and printed, so the claim can be checked per field instead of believed per rule.
+        ops = rec.get('arith_ops') or set()
+        if ops and not rec.get('arith_cmp') and not (ops - set('+-')):
+            return 'pointer'
         return 'conflict'
     if addr:
         return 'pointer'
@@ -389,7 +423,8 @@ def kinds_seen(rec):
     if rec.get('vtable'):
         seen.append('vtable0')
     if rec.get('arith'):
-        seen.append('arith')
+        ops = ''.join(sorted(rec.get('arith_ops') or ()))
+        seen.append('arith(%s%s)' % (ops, '~' if rec.get('arith_cmp') else ''))
     if rec.get('subobj'):
         seen.append('subobj')
     if rec.get('ops'):
@@ -492,12 +527,17 @@ def main():
             tgt = mined.setdefault(key, {
                 'class': cls, 'offset': off, 'widths': set(), 'ops': set(),
                 'addr': False, 'float': False, 'arith': False, 'vtable': False,
+                'arith_ops': set(), 'arith_cmp': False,
                 'fns': set(), 'multi_self': 0, 'csrc': set()})
             tgt['widths'] |= rec['widths']
             tgt['ops'] |= rec['ops']
-            for k in ('addr', 'float', 'arith', 'vtable'):
+            for k in ('addr', 'float', 'arith', 'vtable', 'arith_cmp'):
                 if rec.get(k):
                     tgt[k] = True
+            # the operators union rather than overwrite: one unit may only ever add to the field and
+            # another may XOR it, and the merged record has to show the XOR or the pointer rule would
+            # type a field that some caller uses as an integer.
+            tgt['arith_ops'] = set(tgt.get('arith_ops') or ()) | set(rec.get('arith_ops') or ())
             tgt['fns'].add(m.group(1))
             tgt['csrc'].add(csrc)
             if nbinds > 1:
