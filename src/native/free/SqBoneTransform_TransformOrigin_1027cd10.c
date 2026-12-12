@@ -1,0 +1,36 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027cd10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "SqBoneTransform_TransformOrigin_1027cd10.h"
+
+void SqBoneTransform_TransformOrigin(uint32_t pnx_entry, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
+{
+    unsigned char pnx_frame[100];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 60;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    ;
+;
+    switch (pnx_entry)
+    {
+    case 0x1027cd44u:  goto E_1027cd44;
+    default: break;
+    }
+E_1027cd10:
+    t1 = arg_0xc;
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    t2 = arg_0x8;
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
+    t3 = arg_0x4;
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(t3));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (0)));
+
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027cff0u)(t3, t2, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), t1, 0u, 0u, 0u);
+E_1027cd44:
+    return;
+}

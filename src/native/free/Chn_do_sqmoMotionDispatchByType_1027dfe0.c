@@ -1,0 +1,82 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027dfe0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "Chn_do_sqmoMotionDispatchByType_1027dfe0.h"
+
+void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d10;
+    double d11;
+    double d12;
+    double d7;
+    double d8;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t9;
+    if (!(xi_ld32(XI_PTR(unsigned char *, arg3) + (0)) >> 8u & 1u))
+    {
+        t4 = xi_ld32(XI_PTR(unsigned char *, arg3) + (172));
+        *out_eax = arg2;
+        *out_edx = t4;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028d910u)(arg2, t4);
+        t6 = machine_edx;
+        eax = t5;
+        edx = t6;
+    }
+    else
+    {
+        t1 = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (152)) >> 1u);
+        *out_eax = t1;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028d930u)(arg2, t1, in_edi);
+        t3 = machine_edx;
+        eax = t2;
+        edx = t3;
+    }
+    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (156)) == 0x3f800000u)
+    {
+        esi = eax;
+        eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (156));
+    }
+    else
+    {
+        esi = eax;
+        eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (156));
+        d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156)));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d7));
+        d8 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156)) * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (8)));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)((float)d8));
+    }
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027ca10u)(arg1, esi);
+    t9 = machine_edx;
+    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (156)) == 0x3f800000u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (156));
+        edx = t9;
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (156));
+        edx = t9;
+        d10 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (156)));
+        d11 = xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)((float)d11));
+        d12 = xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (8)));
+        xi_stf32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)((float)d12));
+    }
+    *out_edx = edx;
+    return;
+}

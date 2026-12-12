@@ -1,0 +1,34 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a6330.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqimTM2LoadFile_step_ReturnZero_a_102a6330.h"
+#include "SqScriptRead_ReturnZero_1028a100.h"
+
+void sqimTM2LoadFile_step_ReturnZero_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t uVar1;
+    int iVar2;
+    uint32_t uVar3;
+    uVar3 = param_2 * 4 + 0x18;
+      uVar1 = uVar3 & 0x8000000f;
+      if ((int)uVar1 < 0) {
+        uVar1 = (uVar1 - 1 | 0xfffffff0) + 1;
+      }
+      if (uVar1 != 0) {
+        uVar3 = uVar3 + (0x10 - uVar1);
+      }
+      uVar1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10298a60u)(param_1, 1, uVar3, param_3);
+      if (uVar1 != uVar3) {
+        *out_eax = (uint32_t)(0); return;
+      }
+      iVar2 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
+      if (iVar2 != 0) {
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292150u)(param_1, 8, 2);
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292150u)(param_1 + 0x10, 4, param_2);
+      }
+      *out_eax = (uint32_t)(uVar3); return;
+/* COW_LIFTED END */
+}

@@ -1,0 +1,67 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10298dc0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqmdParseTextureTag_step_sqimImageNew_10298dc0.h"
+
+uint32_t sqmdParseTextureTag_step_sqimImageNew(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    t1 = ((uint32_t (*)(void))(uintptr_t)0x102984d0u)();
+    t2 = in_ecx;
+    t3 = machine_edx;
+    *out_ecx = t2;
+    *out_edx = t3;
+    t4 = ((uint32_t (*)(void))(uintptr_t)0x10298b50u)();
+    t5 = in_ecx;
+    t6 = machine_edx;
+    *out_eax = arg2;
+    *out_edx = t6;
+    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1029c710u)(arg1, arg2);
+    t8 = machine_edx;
+    xi_st32(XI_PTR(unsigned char *, t1) + (40), (uint32_t)(t7));
+    xi_st32(XI_PTR(unsigned char *, t1) + (28), (uint32_t)(arg1));
+    xi_st32(XI_PTR(unsigned char *, t1) + (32), (uint32_t)(arg1));
+    xi_st32(XI_PTR(unsigned char *, t1) + (36), (uint32_t)(1u));
+    xi_st32(XI_PTR(unsigned char *, t4) + (28), (uint32_t)(t1));
+    if ((XI_GLOBAL(uint32_t, 0x103bbde0u)) == 0u)
+    {
+        ebx = t4;
+    }
+    else
+    {
+        eax = (t7 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x103bbde0u));
+        edx = t8;
+        ebx = t4;
+        esi = t1;
+        t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (40));
+        *out_esi = esi;
+        *out_eax = eax;
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10281850u)(arg1, arg1, 1u, t9, 0u);
+        xi_st32(XI_PTR(unsigned char *, ebx) + (20), (uint32_t)(t10));
+    }
+    t11 = (xi_ld32(XI_PTR(unsigned char *, ebx) + (32)) & 0xffffff00u) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (32)) | 2u);
+    xi_st32(XI_PTR(unsigned char *, ebx) + (32), (uint32_t)(t11));
+    *out_esi = in_esi;
+    return ebx;
+    return eax;
+}

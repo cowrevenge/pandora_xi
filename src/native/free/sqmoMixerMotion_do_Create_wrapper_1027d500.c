@@ -1,0 +1,64 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027d500.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqmoMixerMotion_do_Create_wrapper_1027d500.h"
+
+uint32_t sqmoMixerMotion_do_Create_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44));
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
+    *out_ecx = t2;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292ba0u)(t4, t3, t2, t1);
+    t6 = in_ecx;
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) == 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
+        ecx = t6;
+        edi = t5;
+    }
+    else
+    {
+        edi = t5;
+        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) <= 0)
+        {
+            eax = 0u;
+            ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+            goto L_1027d544;
+        }
+        eax = 0u;
+L_1027d530: ;
+        t7 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (52))));
+        xi_st32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (76))), (uint32_t)(t7));
+        if ((int32_t)(eax + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)))
+        {
+            eax = eax + 1u;
+            goto L_1027d530;
+        }
+        eax = eax + 1u;
+        ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+    }
+L_1027d544: ;
+    *out_edx = arg2;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102930c0u)(edi, arg2);
+    t8 = in_edx;
+    *out_edx = t8;
+    return edi;
+    return eax;
+}
