@@ -179173,37 +179173,6 @@
   "typed_class": false,
   "untyped_self": false
  },
- "10314d45": {
-  "arg_types": [
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t",
-   "uint32_t *",
-   "uint32_t *",
-   "uint32_t *"
-  ],
-  "block_entries": false,
-  "header": "free_vsnprintf_10314d45_10314d45.h",
-  "n_in": 9,
-  "n_outs": 3,
-  "n_plain": 4,
-  "n_stack": 0,
-  "name": "free_vsnprintf_10314d45",
-  "ret": "strict",
-  "self": false,
-  "typed_class": false,
-  "untyped_self": false
- },
  "10314d95": {
   "arg_types": [
    "unsigned char *",

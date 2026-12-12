@@ -1,0 +1,2 @@
+entry,reason,evidence,vendor_lift_reference
+10314d45,generator emitted a pointer crossing into a declaration line (non-C),compile_gate_35.py x64+x86: a parameter list without types is only allowed in a function definition,vendor/cow_ffxi_disassembly/src/lifted/cow_10314d45.c
