@@ -377,6 +377,57 @@ def _header_index():
     return _NATIVE_HEADERS
 
 
+# The four helpers that place values in registers before the call. cow_tailcall is deliberately NOT here:
+# it is a jmp whose callee returned for us, and it has its own rules in callN_sub. cow_cdecl / cow_stdcall are
+# not here either because they already have the raw-address path (nativeize.py:3111) and this must not change
+# how they emit.
+REG_HELPER_FALLBACK = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_call_regs', 'cow_fastcall')
+_PLUMB = re.compile(r'\brd\d+\(|\bwr\d+\(|\bg\s*->|\bsp0\b|COW_IMG|\bcow_')
+
+
+def raw_helper_plan(helper, vals):
+    """Split a register-helper call to a non-native constant address into (stack args, dropped values).
+
+    Returns None when the shape is not the one the raw-address fallback was written for - and None means the
+    caller refuses with `callee 0x... not native yet` exactly as it does today, so an unexpected shape can
+    never ship a worse unit than it does now.
+
+    The three things this checks, and why each one is load-bearing:
+      * the helper is one of REG_HELPER_FALLBACK, and the value layout is read off the vendor header
+        (layout/cow_call.h): cow_thiscall (g, T, self, N, a...), cow_fastcall (g, T, ecx, edx, N, a...),
+        cow_call_regs (g, T, eax, ecx, edx, who_pops, N, a...);
+      * the stated argument COUNT equals the number of values written - a mismatch means the site is not the
+        shape this rule was written for (the same check the positional branch makes);
+      * no value carries guest plumbing, because the emitted line has to be native C, not a half-rewritten call.
+    The values the helper put in registers (including the thiscall object) are RETURNED AS DROPPED so the caller
+    can say so in the hazard: they cannot travel through a C call, and that is a claim the judge tests.
+    """
+    if helper not in REG_HELPER_FALLBACK:
+        return None
+    vals = [v.strip() for v in vals]
+    if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
+        if len(vals) < 2:
+            return None
+        dropped, count_txt, explicit = [vals[0]], vals[1], vals[2:]
+    elif helper == 'cow_fastcall':
+        if len(vals) < 3:
+            return None
+        dropped, count_txt, explicit = vals[:2], vals[2], vals[3:]
+    elif helper == 'cow_call_regs':
+        if len(vals) < 5:
+            return None
+        dropped, count_txt, explicit = vals[:4], vals[4], vals[5:]
+    else:
+        return None
+    n = const_int(re.sub(r'u$', '', count_txt.strip()))
+    if n is None or n != len(explicit):
+        return None
+    for _a in list(explicit) + list(dropped):
+        if _PLUMB.search(_a):
+            return None
+    return explicit, dropped
+
+
 def callee_params(header_name, fname):
     """The declared parameter names of a generated unit, read from the header we wrote for it.
 
@@ -2794,6 +2845,34 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # ';' follows the call, which is what makes a `return` we write here a legal statement.
         ent = registry.get('%08x' % tgt)
         if not ent:
+            # Pass 34: the cdecl family already answers this with a raw-address call over the constant and a
+            # hazard saying the register values do not travel (nativeize.py:3111/:3141). The register helpers
+            # refused the whole unit for the same situation - 1,462 census rows whose ONLY blocker is one
+            # non-native target. Same compromise, same evidence, so the refusal becomes a fallback and the
+            # judge decides the row. raw_helper_plan returns None for any shape this was not written for, and
+            # then the unit is refused exactly as it is today.
+            _plan = raw_helper_plan(helper, tail)
+            if _plan is not None:
+                _explicit, _dropped = _plan
+                _xargs, _ncross = [], 0
+                for _a in _explicit:
+                    if forward_is_ptr(_a, out) and '(uintptr_t)' not in _a:
+                        _xargs.append('(uint32_t)(uintptr_t)(%s)' % _a)
+                        _ncross += 1
+                    else:
+                        _xargs.append(_a)
+                _proto = ', '.join(['uint32_t'] * len(_xargs)) or 'void'
+                hazards.append(
+                    '0x%x: %s to a fragment this generator has not made native became a RAW call (the form '
+                    'the cdecl family already uses). The callee is original code at that address, so in the '
+                    '32-bit judge build the value is a real pointer; what the guest also put in the registers '
+                    'this helper fills - %s - does NOT travel through a C call and was dropped rather than '
+                    'invented, which is why the judge and not this rule decides the row. %s'
+                    % (tgt, helper, ', '.join(_dropped)[:120],
+                       ('%d argument(s) crossed to integers.' % _ncross) if _ncross else
+                       'no argument needed a crossing'))
+                return '((uint32_t (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
+                    _proto, tgt, ', '.join(_xargs))
             problems.append('callee 0x%x not native yet (%s)' % (tgt, helper))
             return None
         vals = [v.strip() for v in tail]
