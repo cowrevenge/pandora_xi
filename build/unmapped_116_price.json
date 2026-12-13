@@ -1,0 +1,51 @@
+{
+ "by_param": {
+  "argN": 8,
+  "spN": 21,
+  "node": 2,
+  "eax_in": 1,
+  "old_esi": 1,
+  "eaxN": 1,
+  "edx_after_call": 2,
+  "call_eax": 1,
+  "target_byte": 1,
+  "param_N": 2,
+  "edx_in": 1,
+  "r": 2,
+  "aN": 1,
+  "edx_tail": 3,
+  "esi_after_call": 2,
+  "old_ebx": 1
+ },
+ "by_helper": {
+  "(unknown)": 46,
+  "cow_cdecl": 1,
+  "cow_thiscall": 2,
+  "cow_stdcall": 1
+ },
+ "by_both": {
+  "(unknown) | argN | site has push words: True": 6,
+  "(unknown) | spN | site has push words: True": 14,
+  "(unknown) | node | site has push words: False": 2,
+  "(unknown) | spN | site has push words: False": 3,
+  "cow_cdecl | spN | site has push words: True": 1,
+  "(unknown) | eax_in | site has push words: True": 1,
+  "cow_thiscall | spN | site has push words: True": 2,
+  "(unknown) | old_esi | site has push words: True": 1,
+  "(unknown) | eaxN | site has push words: False": 1,
+  "(unknown) | argN | site has push words: False": 2,
+  "(unknown) | edx_after_call | site has push words: True": 2,
+  "cow_stdcall | spN | site has push words: True": 1,
+  "(unknown) | call_eax | site has push words: True": 1,
+  "(unknown) | target_byte | site has push words: True": 1,
+  "(unknown) | param_N | site has push words: True": 1,
+  "(unknown) | edx_in | site has push words: True": 1,
+  "(unknown) | r | site has push words: True": 1,
+  "(unknown) | aN | site has push words: True": 1,
+  "(unknown) | param_N | site has push words: False": 1,
+  "(unknown) | r | site has push words: False": 1,
+  "(unknown) | edx_tail | site has push words: True": 3,
+  "(unknown) | esi_after_call | site has push words: True": 2,
+  "(unknown) | old_ebx | site has push words: True": 1
+ }
+}

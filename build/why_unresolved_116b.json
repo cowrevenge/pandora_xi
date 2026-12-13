@@ -1,0 +1,13 @@
+{
+ "kinds": {
+  "helper=cow_thiscall form=None plan=None": 214,
+  "helper=cow_thiscall_cdecl form=None plan=None": 2,
+  "helper=cow_stdcall form=None plan=None": 14,
+  "helper=cow_tailcall form=None plan=None": 1,
+  "helper=cow_cdecl form=None plan=None": 9,
+  "helper=cow_call_regs form=None plan=None": 1,
+  "helper=cow_cdecl form=local plan=yes": 2,
+  "helper=cow_thiscall form=local plan=yes": 14,
+  "helper=cow_thiscall form=local plan=None": 7
+ }
+}
