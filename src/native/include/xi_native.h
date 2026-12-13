@@ -335,6 +335,34 @@ static inline void xi_st80(unsigned char *p, double v)
     memcpy(p, &m, 8);
     memcpy(p + 8, &se, 2);
 }
+
+/* PASS 90: the popping x87 add, transcribed line-for-line from the vendor's layout/x87.h
+ * (RT_INLINE double cow_faddp(double dest, double src), the `faddp st(i), st(0)` form) so a native unit can
+ * raise the same rule the original did without reaching a header the native include path cannot see.
+ * It is PURE - two doubles in, one double out, no Guest, no memory - which is why it belongs here and
+ * why admitting it cannot change any other unit.
+ *
+ * The vendor records that this form takes the OPPOSITE NaN choice to the non-popping ones (cow_fadd_m,
+ * cow_fadd_r answer with the operand that was NOT in st(0); faddp answers with the DESTINATION), measured
+ * at 0x1006d270 state 69: a dot product whose products read two NaNs, where the original left the
+ * accumulator's payload (0xffff25ff) and the plain expression left the product's (0xffe80722). It is a
+ * measured distinction between the forms, not one rule transcribed twice - so do not "unify" these. */
+static inline double xi_x87_quiet(double v)
+{
+    union { double d; uint64_t u; } bits;
+    bits.d = v;
+    bits.u |= 0x0008000000000000ull; /* the quiet bit of an IEEE-754 double NaN */
+    return bits.d;
+}
+
+static inline double xi_faddp(double dest, double src)    /* faddp st(i), st(0) */
+{
+    if (dest != dest && src != src)
+    {
+        return xi_x87_quiet(dest);
+    }
+    return dest + src;
+}
 #endif /* XI_NATIVE_X87_MODEL */
 
 #ifndef XI_NATIVE_TRAP
