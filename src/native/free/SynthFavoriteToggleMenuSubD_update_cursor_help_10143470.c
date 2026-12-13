@@ -17,5 +17,5 @@ uint32_t t1;
     arg_0x8 = (uint32_t)(1u);
     arg_0x4 = (uint32_t)(t1);
     *out_edx = t2;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t1, t3, t2); return;
 }

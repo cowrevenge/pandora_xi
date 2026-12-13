@@ -29,5 +29,5 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = t5;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020e530u)(t4, (uint32_t)(uintptr_t)(self), t5); return;
 }

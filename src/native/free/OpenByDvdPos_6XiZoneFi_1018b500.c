@@ -201,5 +201,5 @@ E_1018b5d0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1018b110u)(eax, ecx, edx); return;
 }

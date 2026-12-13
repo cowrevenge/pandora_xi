@@ -86,5 +86,5 @@ uint32_t t1;
     t17 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t17;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ba220u)(t15, t16, t17); return;
 }

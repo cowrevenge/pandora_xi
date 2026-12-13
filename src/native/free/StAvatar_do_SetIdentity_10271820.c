@@ -4,11 +4,12 @@
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 #include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
+#include "sqgxContext_BatchIndices_1028a820.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxMatrixShape_10283e20.h"
 #include "sqgxShapeBegin_1028b000.h"
 
-void StAvatar_do_SetIdentity(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatar_do_SetIdentity(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -418,7 +419,7 @@ E_10271b0c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-76)));
-    t66 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10284b40u)(1u, 0u);
+    t66 = (sqgxContext_SelectShaderMode(1u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t67 = in_edx;
     eax = t66;
     edx = t67;
@@ -489,7 +490,7 @@ E_10271b3f:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-100)));
-    t83 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(2u, 0x18u, 0u);
+    t83 = (sqgxContext_BatchIndices(0u, 2u, 0x18u, 0u, in_ebp, in_ebx, ecx, in_edi, edx, esi, in_zf, in_ebp, in_ebx, in_edi, edx, esi, 0x18u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t84 = in_ecx;
     t85 = in_edx;
     eax = t83;
@@ -500,5 +501,5 @@ E_10271b4a:
     *out_esi = xi_ld32(pnx_sp0 + (-68));
     *out_edi = xi_ld32(pnx_sp0 + (-72));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
 }

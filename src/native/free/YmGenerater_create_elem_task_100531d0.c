@@ -2,12 +2,29 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmGenerater_create_elem_task_100531d0.h"
 #include "CMoTask_Constructor_10074740.h"
+#include "Generator_StopGenerators_10053a00.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
+#include "YmGenerater_AttachCalc_10053e60.h"
 #include "YmGenerater_IsNever_100539e0.h"
+#include "YmGenerater_Stop_100538e0.h"
 
-void YmGenerater_create_elem_task(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmGenerater_create_elem_task(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -118,7 +135,7 @@ E_100531f6:
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100538e0u)(0u);
+    t4 = (uint32_t)(uintptr_t)(YmGenerater_Stop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), in_ebp, edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         t5 = machine_edx;
         if ((xi_ld32(self + (52)) & 0xfu) + (xi_ld8(self + (54)) & 1u) * 0x10u == 0x14u)
         {
@@ -145,17 +162,17 @@ E_1005322a:
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1003b700u)(0u, 0u);
+    t6 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetTarget((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), edx, edx, &pnx_callee_edx));
             t7 = machine_edx;
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t6));
             *out_edx = t7;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b6d0u)(t6);
+    t8 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), edx, edx, &pnx_callee_edx));
             t9 = machine_edx;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t8));
             *out_ebx = 0u;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-            t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10053a00u)(t8, xi_ld32(pnx_sp0 + (-24)), 0u, 0u);
+    t10 = (uint32_t)(uintptr_t)(Generator_StopGenerators((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t8, xi_ld32(pnx_sp0 + (-24)), 0u, 0u, 0u, 0u, 0u, 0u, edi, t9, 0u, 0u, 0u, 0u, 0u, 0u, t9, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
             t11 = machine_edx;
             eax = t10;
             edx = t11;
@@ -260,7 +277,7 @@ E_100532eb:
     xi_st32(XI_PTR(unsigned char *, edi) + (24), (uint32_t)(t25));
     xi_st32(XI_PTR(unsigned char *, edi) + (28), (uint32_t)(0x4d670000u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x10053e60u)();
+    t26 = (uint32_t)(uintptr_t)(YmGenerater_AttachCalc(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t25, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_fswx, in_ebp, edi, edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t27 = machine_edx;
     if ((xi_ld32(self + (52)) & 0xfu) + (xi_ld8(self + (54)) & 1u) * 0x10u == 0x14u)
     {
@@ -297,5 +314,5 @@ E_10053343:
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10074a00u)(eax, edi, edx); return;
 }

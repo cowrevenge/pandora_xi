@@ -33,5 +33,5 @@ uint32_t eax;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100720b0u)(eax, (uint32_t)(uintptr_t)(self), edx); return;
 }

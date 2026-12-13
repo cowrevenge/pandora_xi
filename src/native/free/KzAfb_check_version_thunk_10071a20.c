@@ -4,5 +4,5 @@
 
 void KzAfb_check_version_thunk(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
 {
-return; return;
+((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001cfa0u)(in_eax, (uint32_t)(uintptr_t)(self + 0x30u), in_edx); return; return;
 }

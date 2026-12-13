@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020f640.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShopCtrl_OnCalc_1020f640.h"
+#include "CTkItemInfo_OpenInfo_1013e410.h"
 
 void YkWndShopCtrl_OnCalc(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +29,7 @@ uint32_t eax;
     if (xi_ld32(self + (8)) == 0u)
     {
         eax = 0u;
-    edi = (uint32_t)(uintptr_t)(self);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -53,7 +56,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(eax, ecx, edx); return;
 L_1020f693: ;
     if (eax != 0u)
     {
@@ -62,7 +65,7 @@ L_1020f693: ;
         *out_edi = edi;
         *out_edx = t1;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e410u)(1u, t2, t1, 0u, 0u, 0u, 0u);
+        t3 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t2, t1, 0u, 0u, 0u, 0u, 0u, edi, machine_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t4 = machine_edx;
         eax = t3;
         edx = t4;

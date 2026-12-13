@@ -47,7 +47,7 @@ uint32_t eax;
 L_100a5e01: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a5ec0u)(eax, eax, edx); return;
 L_100a5e08: ;
     return;
 }

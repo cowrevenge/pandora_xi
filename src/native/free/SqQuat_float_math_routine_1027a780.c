@@ -125,5 +125,5 @@ E_1027a86a:
     *out_ebp = edx * 3u + esi;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027a880u)(arg1, ecx, edx); return;
 }

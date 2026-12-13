@@ -31,7 +31,7 @@ double d1;
     }
     eax = xi_fsw(d1, (double)(XI_GLOBAL(uint32_t, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x100u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100cbde0u)(eax, arg1, in_edx); return;
 L_100cbdbc: ;
     t2 = xi_ld8(XI_PTR(unsigned char *, arg1) + (178));
     xi_st8(XI_PTR(unsigned char *, arg1) + (176), (uint8_t)(1u));

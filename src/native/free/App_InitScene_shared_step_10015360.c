@@ -27,7 +27,7 @@ double d1;
     d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / x0);
     xi_stf32(XI_PTR(unsigned char *, eax) + (740), (uint32_t)((float)d1));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100153d0u)(eax, (XI_GLOBAL(uint32_t, 0x104568fcu)), in_edx); return;
 L_1001539a: ;
     return;
 }

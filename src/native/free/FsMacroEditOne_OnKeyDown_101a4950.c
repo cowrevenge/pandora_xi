@@ -8,7 +8,9 @@
 #include "FsMacroEditOne_refresh_lines_101a47e0.h"
 #include "FsMacroEditOne_set_active_modifier_key_101a4480.h"
 #include "FsMacroEditTwo_SetAnime_101a2a70.h"
+#include "FsMacroEdit_OpenSubMenu_101a4540.h"
 #include "FsMacroEdit_close_edit_menus_101a4590.h"
+#include "FsMacroEdit_switch_menu_101a45c0.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
 void FsMacroEditOne_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
@@ -94,7 +96,7 @@ L_101a4977: ;
 E_101a4977:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a45c0u)(loc_4);
+    t24 = (FsMacroEdit_switch_menu(XI_CAST(unsigned char *, xi_ld32(self + (36))), loc_4, eax, ebx, 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     *out_edx = (uint32_t)(int8_t)ebx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
     t25 = FsMacroContainer_getName(XI_CAST(unsigned char *, xi_ld32(self + (32))), (uint32_t)(int8_t)ebx, 0u, 0u, &pnx_callee_edx);
@@ -121,7 +123,7 @@ E_101a49a4:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t22;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t21, t23, t22); return;
 L_101a49cc: ;
 E_101a49cc:
     *out_eax = eax;
@@ -140,7 +142,7 @@ E_101a49cc:
     t18 = machine_edx;
     *out_ebx = ebx;
     *out_edx = t18;
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a4540u)(loc_4);
+    t19 = (FsMacroEdit_OpenSubMenu(XI_CAST(unsigned char *, xi_ld32(self + (36))), loc_4, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (36))), 0u, machine_edx, 0u, 0u, &pnx_callee_edx), 0u);
     t20 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -151,7 +153,7 @@ E_101a4a06:
     *out_ebx = ebx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a4540u)(loc_4);
+    t10 = (FsMacroEdit_OpenSubMenu(XI_CAST(unsigned char *, xi_ld32(self + (36))), loc_4, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (36))), 0u, machine_edx, 0u, 0u, &pnx_callee_edx), 0u);
     t11 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

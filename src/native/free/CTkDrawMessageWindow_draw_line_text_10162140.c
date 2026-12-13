@@ -314,7 +314,7 @@ E_10162294:
     *out_edi = edi;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101620d0u)(eax, ecx, edx); return;
 L_10162212: ;
 E_10162212:
     if ((int16_t)eax > -256) goto L_10162244;

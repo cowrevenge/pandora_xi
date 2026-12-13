@@ -19,7 +19,7 @@ uint32_t eax;
     uint32_t t2;
     if (arg1 != 0u) goto L_101a2421;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a2a10u)(arg1, arg2, in_edx); return;
 L_101a2421: ;
     eax = arg1;
     edx = in_edx;

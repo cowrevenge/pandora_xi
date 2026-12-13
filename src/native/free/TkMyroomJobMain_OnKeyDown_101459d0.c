@@ -65,7 +65,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t3);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t3;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101d32c0u)(t1, ecx, t3); return;
 L_10145a1c: ;
     if ((XI_GLOBAL(uint32_t, 0x105782c0u)) == 0u)
     {

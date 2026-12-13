@@ -6,10 +6,11 @@
 #include "game_in_file_sqshDraw_a_shared_step_c_1028a770.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqgxContext_BatchIndices_1028a820.h"
 #include "sqgxShapeBegin_1028b000.h"
 #include "sqshDraw_Submit_shared_step_1028a7f0.h"
 
-void sqshDraw_Submit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqshDraw_Submit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -198,7 +199,7 @@ E_102b2e85:
     *out_ecx = t23;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(5u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
+    t24 = (sqgxContext_BatchIndices(0u, 5u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), in_ebp, ebx, ecx, edi, edx, esi, in_zf, in_ebp, ebx, edi, edx, esi, 4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t25 = in_ecx;
     t26 = machine_edx;
     if (ebx != 1u)
@@ -216,7 +217,7 @@ E_102b2ebd:
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
 L_102b2ec8: ;
 E_102b2ec8:
     if (ebx == 0u)
@@ -241,7 +242,7 @@ E_102b2ecc:
     *out_ecx = t28;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(3u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
+    t30 = (sqgxContext_BatchIndices(0u, 3u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), in_ebp, ebx, ecx, edi, edx, esi, in_zf, in_ebp, ebx, edi, edx, esi, 5u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t31 = in_ecx;
     t32 = machine_edx;
     if (ebx != 1u)
@@ -259,7 +260,7 @@ E_102b2f08:
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
 L_102b2f13: ;
 E_102b2f13:
     if (ebx == 0u)
@@ -277,7 +278,7 @@ E_102b2f17:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a820u)(1u, 4u, esi);
+    t33 = (sqgxContext_BatchIndices(0u, 1u, 4u, esi, in_ebp, ebx, ecx, edi, edx, esi, in_zf, in_ebp, ebx, edi, edx, esi, 4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t34 = in_ecx;
     t35 = machine_edx;
     if (ebx != 1u)
@@ -299,7 +300,7 @@ E_102b2f2a:
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
 L_102b2f35: ;
 E_102b2f35:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x4fu));

@@ -83,5 +83,5 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f3230u)(eax, ecx, edx); return;
 }

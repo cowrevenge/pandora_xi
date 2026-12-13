@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ecb10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndGuildBuyCtrl_OnCalc_101ecb10.h"
+#include "CTkItemInfo_Open_1013e3b0.h"
 
 void YkWndGuildBuyCtrl_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,20 +21,20 @@ uint32_t eax;
     uint32_t t5;
     if (arg_0x4 == 0u)
     {
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         goto L_101ecb7b;
     }
     if ((XI_GLOBAL(uint32_t, 0x10578204u)) == 0u)
     {
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         goto L_101ecb7b;
     }
     ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
     if (xi_ld32(self + (8)) == 0u)
     {
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         goto L_101ecb7b;
     }
@@ -55,7 +58,7 @@ uint32_t eax;
         esi = xi_ld32(XI_PTR(unsigned char *, edx * 0x54u + esi + 0x48u));
         edx = edx * 0x15u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e3b0u)(1u, 1u, 0u, 0u);
+        t1 = (CTkItemInfo_Open(XI_CAST(unsigned char *, ecx), 1u, 1u, 0u, 0u, 0u, 0u, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t2 = machine_edx;
         eax = t1;
         ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
@@ -77,5 +80,5 @@ L_101ecb7f: ;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(eax, ecx, edx); return;
 }

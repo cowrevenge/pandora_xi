@@ -55,5 +55,5 @@ L_102642f5: ;
     arg_0x8 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = 0u;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102625c0u)(eax, ecx, 0u); return;
 }

@@ -141,7 +141,7 @@ E_10205a10:
     arg_0x4 = (uint32_t)(t6);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t6;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10204ee0u)(eax, (uint32_t)(uintptr_t)(self), t6); return;
 L_10205a21: ;
 E_10205a21:
     *out_eax = eax;

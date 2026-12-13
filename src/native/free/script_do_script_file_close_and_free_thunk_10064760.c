@@ -62,5 +62,5 @@ L_10064771: ;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
     *out_edi = in_edi;
     *out_edx = t9;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1006ba30u)(t8, (uint32_t)(uintptr_t)(self + 0x100u), t9); return;
 }

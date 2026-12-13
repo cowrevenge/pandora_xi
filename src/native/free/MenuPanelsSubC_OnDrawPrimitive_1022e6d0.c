@@ -215,7 +215,7 @@ E_1022e6e7:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t16;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10221f50u)(t15, (uint32_t)(uintptr_t)(self), t16); return;
 L_1022e6f6: ;
 E_1022e6f6:
     t17 = xi_ld32(self + (8)) + 0xc4u;

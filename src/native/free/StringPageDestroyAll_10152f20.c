@@ -27,7 +27,7 @@ L_10152f28: ;
         esi = esi + 1u;
         goto L_10152f28;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
 L_10152f37: ;
     if (xi_ld32(XI_PTR(unsigned char *, 0x10578548u + edi * 4u)) != 0u)
@@ -69,5 +69,5 @@ L_10152f6d: ;
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101530c0u)(eax, ecx, edx); return;
 }

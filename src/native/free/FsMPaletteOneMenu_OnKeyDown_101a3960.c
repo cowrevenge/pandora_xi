@@ -99,7 +99,7 @@ E_101a3996:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = t16;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t15, t17, t16); return;
 L_101a39c3: ;
 E_101a39c3:
     if (xi_ld8(self + (40)) == 0u)

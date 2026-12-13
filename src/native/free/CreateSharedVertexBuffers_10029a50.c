@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CreateSharedVertexBuffers_10029a50.h"
 #include "CreateSharedVertexBuffers_noop_helper_10025bd0.h"
+#include "Post_CreateScreenEffectTargets_10038930.h"
 #include "matrix44_set_identity_100279b0.h"
 
 void CreateSharedVertexBuffers(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -117,7 +120,7 @@ L_10029b3e: ;
     t20 = machine_edx;
     *out_ecx = t19;
     *out_edx = t20;
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10038930u)();
+    t21 = (Post_CreateScreenEffectTargets(0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     *out_ecx = t22;
@@ -126,7 +129,7 @@ L_10029b3e: ;
     t25 = in_ecx;
     t26 = machine_edx;
     *out_edx = t26;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10025200u)(t24, t25, t26); return;
 L_10029b57: ;
     return;
 }
