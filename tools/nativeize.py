@@ -1548,6 +1548,110 @@ def _sp0_bound_to_esp(entry):
     return out
 
 
+_FIELDS_CSV = os.path.join(ROOT, 'types', 'fields.csv')
+_FIELD_KINDS = {}
+
+
+def class_field_kinds(cls):
+    """{offset int: (kind, points_to)} for one class, read from types/fields.csv.
+
+    That CSV is the evidence table goal step 1 maintains - class, offset, width, kind, points_to, evidence -
+    and types/classes.h is GENERATED from it, so asking it directly reads the claim rather than a rendering
+    of it. Cached; one file read for the whole run.
+    """
+    if not cls:
+        return {}
+    if cls in _FIELD_KINDS:
+        return _FIELD_KINDS[cls]
+    out = {}
+    try:
+        import csv as _csv
+        with open(_FIELDS_CSV, encoding='utf-8', newline='') as fh:
+            for row in _csv.DictReader(fh):
+                if (row.get('class') or '') != cls:
+                    continue
+                off = row.get('offset') or ''
+                try:
+                    off = int(off, 16) if off.lower().startswith('0x') else int(off)
+                except ValueError:
+                    continue
+                out[off] = ((row.get('kind') or '').strip().lower(),
+                            (row.get('points_to') or '').strip())
+    except Exception:                                            # noqa: BLE001
+        out = {}
+    _FIELD_KINDS[cls] = out
+    return out
+
+
+def fix_cast_lvalue(native_body, cls):
+    """Move a `(uint32_t)(uintptr_t)` off an assignment TARGET and onto its VALUE.
+
+    Only a line whose target is `X->field_0xNNN` (or `X.field_0xNNN`) is touched, and only when fields.csv
+    states the kind. A pointer field crosses its VALUE; an integer field needs no crossing at all; anything
+    else is left exactly as it is and reported, so the row stays listed instead of shipping a cast that
+    nobody proved.
+    """
+    kinds = class_field_kinds(cls)
+    if not kinds:
+        return native_body, 0, ['no fields.csv rows for %s: a cast still sits on an assignment target'
+                                % (cls or '?')]
+    fixed = [0]
+    left_overs = []
+    pat = re.compile(r'^([ \t]*)\(uint32_t\)\(uintptr_t\)([A-Za-z_]\w*(?:->|\.)'
+                     r'field_0x([0-9a-fA-F]+)(?:\s*\+\s*\w+)?)(\s*=\s*)(.+?;)$', re.M)
+
+    def _sub(m):
+        indent, lhs, off, eq, rhs = m.group(1), m.group(2), int(m.group(3), 16), m.group(4), m.group(5)
+        ent = kinds.get(off)
+        if ent is None:
+            left_overs.append('0x%x' % off)
+            return m.group(0)                                  # fail closed: leave the line
+        kind = ent[0]
+        if kind == 'pointer':
+            fixed[0] += 1
+            # void* converts to any object pointer in C, so this is valid whatever the declared type is
+            return '%s%s = (void *)(uintptr_t)%s' % (indent, lhs, rhs)
+        if kind in ('int', 'uint', 'signed', 'enum', 'bits'):
+            fixed[0] += 1
+            return '%s%s = %s' % (indent, lhs, rhs)            # never needed a crossing on the target
+        left_overs.append('0x%x:%s' % (off, kind or '?'))
+        return m.group(0)
+
+    out = pat.sub(_sub, native_body)
+    return out, fixed[0], (['assignment target still cast: %s' % ', '.join(sorted(set(left_overs))[:4])]
+                           if left_overs else [])
+
+
+_ADVANCE105 = re.compile(r'\(uint32_t\)\(uintptr_t\)\(pnx_sp0 \+ \(-?\d+\)\)\s*(?:\+=|=)\s*'
+                         r'(?:0x[0-9a-fA-F]+|\d+)u?\s*;')
+_FRAMEVALUE105 = re.compile(r'\(uint32_t\)\(uintptr_t\)\(pnx_sp0')
+
+
+def drop_dead_esp_advance(native_body):
+    """Delete an esp advance that no other line can observe, or leave it and say so.
+
+    The statement is our own rendering of the lift's `g->esp += 4u` from a pop: the frame name used as a value
+    and then assigned to, which is not C. It is safe to remove only when it is the SOLE use of the frame
+    address as a value anywhere in the body - every other frame access carries a static offset the esp walk
+    already folded, so an advance at runtime has nothing left to move. If any other line does read the frame
+    address as a value, the drop is unproven: the line stays, the row keeps failing to compile, and the
+    harvest withdraws and lists it.
+    """
+    advs = _ADVANCE105.findall(native_body)
+    if not advs:
+        return native_body, 0, []
+    rest = _ADVANCE105.sub('', native_body)
+    others = _FRAMEVALUE105.findall(rest)
+    if others:
+        return native_body, 0, ['%d esp advance(s) left in place: %d other line(s) still read the frame '
+                                'address as a value, so the advance is not provably dead'
+                                % (len(advs), len(others))]
+    out = _ADVANCE105.sub('', native_body)
+    # a statement that became empty inside a { } block is fine in C, but tidy a doubled semicolon
+    out = out.replace(';;', ';')
+    return out, len(advs), []
+
+
 _FRAME93 = {}
 _SP_READ93 = re.compile(r"rd\d+\(\s*(?:\(uint32_t\)\s*)?\(?\s*sp0\s*\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*(?:\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*)?\)?\s*\)")
 
@@ -6466,6 +6570,49 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         hazards.append('dropped the sp0 parameter (%s): the body never names the frame, so the declaration '
                        'was the lift\'s plumbing left in our contract, not a frame model; the shim still '
                        'takes it because the vendor adapter calls it' % ', '.join(_drop98))
+
+    # PASS 104: a cast on an assignment TARGET is not C. Fourteen of the twenty rows the release gate
+    # withdrew this run failed exactly this way (build/group_gatefail_104.py): the lift stores through a
+    # cast, the member rewrite makes it a typed field, and the int/pointer crossing then wraps the lvalue.
+    # The crossing belongs on the value, and whether ANY crossing is needed is answered by the kind
+    # types/fields.csv records for that field - goal step 1's own table, not a guess.
+    if re.search(r'^[ \t]*\(uint32_t\)\(uintptr_t\)[A-Za-z_]\w*(?:->|\.)field_0x', native_body,
+                 flags=re.M):
+        # The class comes from the DECLARATIONS, not the body: at this point the parameters live in `args`
+        # and are only spliced into the text at assembly, and the lift's body never repeats `struct X *self`.
+        _parts104 = [a for a in args if isinstance(a, str)]
+        if sig is not None:
+            _parts104.append(sig.group(0) if hasattr(sig, 'group') else str(sig))
+        _decl104 = ' '.join(_parts104) + '\n' + native_body
+        _cls104 = None
+        _md104 = re.search(r'struct\s+([A-Za-z_]\w*)\s*\*\s*self\b', _decl104)
+        if _md104:
+            _cls104 = _md104.group(1)
+        else:
+            _md104 = re.search(r'(?:uint32_t|void|int)\s+\w+\s*\([^)]*?struct\s+([A-Za-z_]\w*)\s*\*',
+                               _decl104)
+            if _md104:
+                _cls104 = _md104.group(1)
+        if not _cls104 and cls:
+            # the oracle's own class for this entry, which is what classes.h declares for it
+            _cls104 = str(cls).strip() or None
+        native_body, _n104, _h104 = fix_cast_lvalue(native_body, _cls104)
+        for _t104 in _h104:
+            hazards.append(_t104)
+        if _n104:
+            hazards.append('moved %d cast(s) off an assignment target onto its value, using the kind '
+                           'types/fields.csv declares for that field' % _n104)
+
+    # PASS 105: a pop's esp advance, left as an assignment to a frame ADDRESS by the value rule, is not C and
+    # is not observable here either - the frame is a fixed-offset buffer with a const base. Dropped only when
+    # it is the sole value-use of that address in the body (measured 13/13 in build/price_popadvance_105.py).
+    native_body, _n105, _h105 = drop_dead_esp_advance(native_body)
+    for _t105 in _h105:
+        hazards.append(_t105)
+    if _n105:
+        hazards.append('dropped %d esp advance(s) from a pop/push the frame rule had rendered as a value; '
+                       'no other line reads the frame address as a value, so the advance moved nothing'
+                       % _n105)
 
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
