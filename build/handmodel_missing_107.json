@@ -1,0 +1,199 @@
+{
+ "100083b0": {
+  "compile": "fail",
+  "missing": [
+   "COW_COUNTED_FLAGS_ACTIVE",
+   "CowCountedObj",
+   "CowCounter",
+   "cow_counted_obj_h",
+   "o"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100083b0.c:26:37: error: unknown type name 'cow_counted_obj_h'"
+ },
+ "100dbe30": {
+  "compile": "ok",
+  "missing": [],
+  "first_error": ""
+ },
+ "100dbe50": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_FRAME_NET_CLOCK_OBJ"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100dbe50.c:72:20: error: use of undeclared identifier 'COW_ADDR_FRAME_NET_CLOCK_OBJ'"
+ },
+ "100dbf00": {
+  "compile": "ok",
+  "missing": [],
+  "first_error": ""
+ },
+ "100dc040": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_FRAME_NET_CLOCK_PTR",
+   "CowFrameNetClock",
+   "clock"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100dc040.c:34:5: error: use of undeclared identifier 'CowFrameNetClock'"
+ },
+ "100dc060": {
+  "compile": "fail",
+  "missing": [
+   "COW_NET_CLOCK_MS_PER_SECOND"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100dc060.c:50:37: error: use of undeclared identifier 'COW_NET_CLOCK_MS_PER_SECOND'"
+ },
+ "100dc080": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_FRAME_NET_CLOCK_PTR",
+   "CowFrameNetClock",
+   "clock"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100dc080.c:29:5: error: use of undeclared identifier 'CowFrameNetClock'"
+ },
+ "100dc090": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_FRAME_NET_CLOCK_PTR",
+   "CowFrameNetClock",
+   "clock"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100dc090.c:28:5: error: use of undeclared identifier 'CowFrameNetClock'"
+ },
+ "100dc150": {
+  "compile": "fail",
+  "missing": [
+   "COW_NET_CLOCK_SAMPLES"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100dc150.c:85:19: error: use of undeclared identifier 'COW_NET_CLOCK_SAMPLES'"
+ },
+ "100dc210": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_FRAME_NET_CLOCK_PTR",
+   "COW_NET_CLOCK_WRAP_MS",
+   "CowFrameNetClock",
+   "clock"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\100dc210.c:56:27: error: call to undeclared function 'cow_call_net_clock_tick_at_top'; ISO C99 and later d"
+ },
+ "101b3f70": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_IME_GET_COMP_STRING_RETURN",
+   "COW_ADDR_IME_RELEASE_RETURN_COMPOSITION",
+   "COW_IME_COMPOSITION_BUF_BYTES",
+   "COW_IME_GCS_COMPSTR",
+   "CowImeWindowOwner",
+   "owner"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\101b3f70.c:73:5: error: use of undeclared identifier 'CowImeWindowOwner'"
+ },
+ "101b40d0": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_IME_D0_GET_CONTEXT_RETURN",
+   "COW_ADDR_IME_D0_GET_CONV_RETURN",
+   "COW_ADDR_IME_D0_GET_OPEN_RETURN",
+   "COW_ADDR_IME_D0_RELEASE_RETURN",
+   "COW_ADDR_IME_D0_RELEASE_RETURN_CLOSED"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\101b40d0.c:68:27: error: call to undeclared function 'cow_call_ime_get_context_at'; ISO C99 and later do n"
+ },
+ "101b4140": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_IME_40_GET_CONTEXT_RETURN",
+   "COW_ADDR_IME_40_GET_CONV_RETURN",
+   "COW_ADDR_IME_40_GET_OPEN_RETURN",
+   "COW_ADDR_IME_40_RELEASE_RETURN"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\101b4140.c:62:27: error: call to undeclared function 'cow_call_ime_get_context_at'; ISO C99 and later do n"
+ },
+ "101b41a0": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_IME_RELEASE_RETURN_CLOSED",
+   "COW_ADDR_IME_RELEASE_RETURN_OPEN",
+   "CowImeWindowOwner",
+   "owner"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\101b41a0.c:67:5: error: use of undeclared identifier 'CowImeWindowOwner'"
+ },
+ "101b41f0": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_IME_F0_GET_CONTEXT_RETURN",
+   "COW_ADDR_IME_F0_GET_CONV_RETURN",
+   "COW_ADDR_IME_F0_GET_OPEN_RETURN",
+   "COW_ADDR_IME_F0_RELEASE_RETURN_CLOSED",
+   "COW_ADDR_IME_F0_RELEASE_RETURN_OPEN"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\101b41f0.c:67:27: error: call to undeclared function 'cow_call_ime_get_context_at'; ISO C99 and later do n"
+ },
+ "102d7c47": {
+  "compile": "fail",
+  "missing": [
+   "RT_INLINE"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\102d7c47.c:158:1: error: unknown type name 'RT_INLINE'"
+ },
+ "102d7ef1": {
+  "compile": "fail",
+  "missing": [
+   "RT_INLINE"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\102d7ef1.c:112:1: error: unknown type name 'RT_INLINE'"
+ },
+ "102d8019": {
+  "compile": "fail",
+  "missing": [
+   "RT_INLINE"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\102d8019.c:123:1: error: unknown type name 'RT_INLINE'"
+ },
+ "102d8161": {
+  "compile": "fail",
+  "missing": [
+   "RT_INLINE"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\102d8161.c:112:12: error: call to undeclared function 'cow_fsub_r'; ISO C99 and later do not support impli"
+ },
+ "102d8be9": {
+  "compile": "ok",
+  "missing": [],
+  "first_error": ""
+ },
+ "102da1d8": {
+  "compile": "ok",
+  "missing": [],
+  "first_error": ""
+ },
+ "102da2b2": {
+  "compile": "fail",
+  "missing": [],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\102da2b2.c:117:24: error: call to undeclared function 'fr_cw'; ISO C99 and later do not support implicit f"
+ },
+ "102e7f5a": {
+  "compile": "fail",
+  "missing": [
+   "CowU32"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\102e7f5a.c:136:1: error: unknown type name 'CowU32'"
+ },
+ "10306a9d": {
+  "compile": "fail",
+  "missing": [],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\10306a9d.c:35:59: error: call to undeclared function 'rd32'; ISO C99 and later do not support implicit fun"
+ },
+ "103165a8": {
+  "compile": "fail",
+  "missing": [
+   "COW_ADDR_SEH_UNWIND_RESUME",
+   "CowAddr",
+   "CowSehUnwindRequest"
+  ],
+  "first_error": "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\hm107\\103165a8.c:50:34: error: unknown type name 'CowAddr'"
+ }
+}

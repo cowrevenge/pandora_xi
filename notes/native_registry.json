@@ -114270,6 +114270,41 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "100dbe30": {
+  "arg_types": [
+   "uint32_t",
+   "PnxNetClockReset*"
+  ],
+  "block_entries": false,
+  "header": "cow_net_clock_reset_accum_100dbe30.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "cow_net_clock_reset_accum",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100dbf00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "cow_clock_window_delta_100dbf00.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "cow_clock_window_delta",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100dbfd0": {
   "arg_types": [
    "uint32_t",
@@ -414448,6 +414483,24 @@
   "n_plain": 0,
   "n_stack": 2,
   "name": "c_D3DXQuaternionRotationMatrix",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102d8be9": {
+  "arg_types": [
+   "float",
+   "const float axis[3]",
+   "PnxQuaternionAxisAngle*"
+  ],
+  "block_entries": false,
+  "header": "cow_quaternion_from_axis_angle_102d8be9.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "cow_quaternion_from_axis_angle",
   "ret": "void",
   "self": false,
   "typed_class": false,
