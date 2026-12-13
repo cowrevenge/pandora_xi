@@ -412,6 +412,9 @@ def _header_index():
 REG_HELPER_FALLBACK = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_call_regs', 'cow_fastcall',
                        'cow_tailcall')
 _PLUMB = re.compile(r'\brd\d+\(|\bwr\d+\(|\bg\s*->|\bsp0\b|COW_IMG|\bcow_')
+# PASS 87: set only while the residue sweep runs, after pass 49 has had its turn (see find_call_sites'
+# caller). It switches off exactly one guard - the stand-down to a path that has already declined.
+_LATE87 = [False]
 
 
 def _strip_outer_parens(e):
@@ -5307,6 +5310,33 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         problems.append('guest call shape cow_%s (not modelled by this pass)'
                         % _m.group(1).replace('bridge_', 'bridge '))
 
+    # --- PASS 87: the residue sweep. Runs AFTER every call path has had its turn and immediately before
+    # the gate derives _scan, so whatever it converts is what the classifier then sees. It takes only sites
+    # still carrying a positional guest-call helper with a NON-literal target: the literal path owns
+    # constants, tail helpers stay refused (their outputs would vanish), and a site still holding plumbing
+    # is refused by the same guards that refused it earlier. Those rows are refused today, so there is no
+    # shipped verdict to move - which is what makes relaxing the pass-49 stand-down safe here and nowhere
+    # else.
+    _LATE87[0] = True
+    try:
+        for _round87 in range(2):
+            _sites87 = sorted([s for s in find_call_sites(out) if isinstance(s[1], str)],
+                              key=lambda a: a[3], reverse=True)
+            if not _sites87:
+                break
+            _chg87 = False
+            for _h87, _t87, _tl87, _s87, _e87 in _sites87:
+                _rp87 = callN_sub(_h87, _t87, _tl87,
+                                  tail_semi=(out[_e87:].lstrip()[:1] == ';'),
+                                  in_return=_inside_return(out, _s87))
+                if _rp87 is None or _rp87 == out[_s87:_e87]:
+                    continue
+                out = out[:_s87] + _rp87 + out[_e87:]
+                _chg87 = True
+            if not _chg87:
+                break
+    finally:
+        _LATE87[0] = False
     _scan = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
     _scan = re.sub(r'//[^\n]*', ' ', _scan)
     _COW_OK = (r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dhi|dlo|entry_at|block_entry'
@@ -6117,11 +6147,15 @@ def call_site_indirect_plan(helper, args, body=None):
         if _PLUMB.search(_a):
             return None
     # pass 49 owns a target it can name as a local/global, and forwards the register slots while doing it
-    try:
-        if indirect_helper_plan(helper, tgt, rest, body) is not None:
-            return None
-    except Exception:                                            # noqa: BLE001
-        return None                      # if its predicate cannot be asked, do not compete with it
+    # - UNLESS pass 49 has already run and declined (the residue sweep sets _LATE87): deferring to a path
+    # that has had its turn and passed is how a site ends up orphaned with the helper still in the body
+    # (168 of 230 sites in the sample; build/attribute_plan_87.py).
+    if not _LATE87[0]:
+        try:
+            if indirect_helper_plan(helper, tgt, rest, body) is not None:
+                return None
+        except Exception:                                            # noqa: BLE001
+            return None          # if its predicate cannot be asked, do not compete with it
     return rest
 
 
