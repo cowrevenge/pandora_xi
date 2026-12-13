@@ -1,29 +1,28 @@
 {
-  "class": "pass 85 the bridge call path never consulted the machine-input hook (wired it; a refusal now always names its cause)",
-  "native_delta": 117,
+  "class": "pass 86 dependency lane after the pass-85 releases; three candidate rules priced and rejected on evidence",
+  "native_delta": 14,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 162,
-  "units_released": 117,
-  "withdrawn": 0,
-  "register_class_rows": 947,
-  "hook_absent_refusals_left": 0,
-  "control": "build/control_bridge_hook_85.py - 7 arms, OVERALL PASS",
+  "runs": {
+    "86a_callees": 0,
+    "86b_dependents": 14,
+    "86c_plumbing_sole": 0
+  },
   "board": {
-    "native": 19292,
+    "native": 19306,
     "universe": 21505,
-    "native_pct": 89.7,
+    "native_pct": 89.8,
     "judged_gold": 4846,
-    "dll": "LINKED (20,099 objects)",
+    "dll": "LINKED (20,113 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19470
+    "units_on_disk": 19484
   },
-  "findings": "Diagnosed by instrumenting the running generator rather than reading 6,100 lines: the bridge path called fill_reg_tail with strict_inputs=True and reg_fallback=None (calls=1 with_fallback=0) while the direct path passed the hook (calls=9 with_fallback=9). One missing keyword argument was holding 268 rows. The census was also lying: 631 of 631 rows printed no reason because getattr(hook, why) is empty when no hook was ever passed - now the two causes are separated, so a refusal without a cause is visible as a defect instead of blending in. 117 units released, 0 withdrawn, verified classify-clean on disk.",
-  "choices": "Committed the rule before the long control run and the release before the board build. Kept the pass-84 saved_<reg> branch out so the attributable arm can attribute one rule at a time. can-fail redefined from list-membership to the claim that matters: rows shipping clean with the rule off must not move (58 unmoved, 0 violations); a row that was refused before and now changes is the rule working. Remaining bridge rows (0x1015e350 9, 0x10266bc0 6) stay listed for their own per-target evidence. Vendor untouched; native and judged separate.",
-  "next": "Next: (1) re-run the dependency lane - 117 new units will have unblocked callees again; (2) callee 0x102e2005 in_fcw/out_fcw x87 control word, 30 rows (docs/FLOAT_RULE.md); (3) remaining bridge targets 0x1015e350 9, 0x10266bc0 6; (4) esp used beyond a push or a slot 58; (5) ambiguous this pointer 51; (6) touches [sp0] 50. Keep the judge queue drained.",
-  "recorded_at": "2026-12-13 22:28 JST",
-  "recorded_at_commit": "9fb29bf6"
+  "findings": "The dependency lane is dry after pass 85: 109 queued callees yielded 1 shipped / 0 kept, and only 16 stale dependent rows remained, of which 14 shipped. Re-asking 25 sole-cause plumbing rows shipped 0, which is the useful result - those need a rule, not a re-run. Three candidate rules were priced and none earned a patch: x87 in_fcw/out_fcw (39 rows) fails because 0 of 39 caller units mention pnx_fcw, so the value is genuinely unnameable without a per-unit fcw model; cow_thiscall under-supply (206 rows) is a MIX of register inputs, stack args and outputs with vendor_pushes=0, so naming the missing words means the callee reads below our esp - per-shape work, not a blanket rule; and the largest plumbing bucket (139 rows once the cow_thiscall_cdecl variants missed by a \\bcow_thiscall\\b pattern are counted) is computed targets already in native accessor form, i.e. pass 80/82 territory and the next rule to write.",
+  "choices": "Spent the remaining effort pricing rather than shipping a likely-zero rule, and recorded the three rejections so they are not re-priced. Left 101f9950 withdrawn (not native: sp0 slot) to its own class. Committed the 14 units before the board build. Vendor untouched; native and judged reported separately.",
+  "next": "Pass 87: the cow_thiscall / cow_thiscall_cdecl COMPUTED-TARGET plumbing rule (139 rows) with its own 7-arm control - the shape is a target already rendered as xi_ld32(XI_PTR(...) + K), so it is the pass-80/82 function-pointer form with the register-slot handling pass 49 prefers. Then per-shape work on cow_thiscall under-supply (206), then esp used beyond a push or a slot (58), ambiguous this pointer (51), touches [sp0] (50). Keep the judge queue drained.",
+  "recorded_at": "2026-12-13 22:52 JST",
+  "recorded_at_commit": "c5a4ac8e"
 }

@@ -4799,6 +4799,59 @@ need their own per-target evidence and stay in the census, listed rather than fo
 native and judged reported as two numbers.
 
 <!-- PANDORA-PASS-85:END -->
+<!-- PANDORA-PASS-86:BEGIN -->
+
+## Pass 86 - dependency lane after the pass-85 releases (+14 native), and three classes priced to refuse a bad rule
+
+**Why this pass is small, said plainly.** Pass 85 released 117 units, and the standing rule is to re-run the
+dependency lane after any rule pass because the census is a snapshot of what was ASKED. This pass did that,
+and the lane is now dry: it paid 14 units and nothing more. The rest of the pass is measurement that
+saved the next pass from a pass-84 repeat.
+
+**What ran.**
+  - 86a: the 109 queued callees asked again -> 1 shipped, 0 kept (`101f9950` withdrawn again, still
+    `not native: sp0 slot` - a different class, correctly left to its owner rather than patched here).
+  - 86b: 16 rows whose every dependency is now installed -> **14 shipped, 0 withdrawn**.
+  - 86c: 25 sole-cause `guest plumbing` rows -> **0 shipped**, which is the useful answer: they are not
+    stale census lines, they need a rule.
+
+**The honest population, with installed rows excluded** (the correction that made pass 84 tell the truth):
+1,972 census rows remain not-installed.
+
+| class | rows |
+| :-- | --: |
+| callee declares N inputs, site supplies M | 555 |
+| callee reads/writes machine registers | 351 |
+| dependency not native yet | 271 |
+| guest plumbing left after rewrite | 158 |
+| esp used beyond a push or a slot | 58 |
+| ambiguous this pointer | 51 |
+| touches [sp0], the return address | 50 |
+
+**Three candidate rules priced and REJECTED on evidence, not shipped on hope.**
+1. **x87 control word** (`in_fcw`/`out_fcw`), 39 rows. The tempting rule was to hand the callee the caller's
+   own `pnx_fcw`. Measured: **0 of 39 caller units mention `pnx_fcw` at all** - there is no value to name, so
+   supplying one would be exactly the invented state pass 57A refuses. Left in the census; it needs the
+   per-unit fcw model (docs/FLOAT_RULE.md), not a call-site rule.
+2. **cow_thiscall under-supply**, 206 rows - the largest single sentence in the arity class. Per-row cards
+   (build/diagnose_arity_86.py) show what is actually missing is a MIX: register inputs (`in_esi`,
+   `machine_edx`) plus stack args (`arg_0x4..6`) plus outputs, while `vendor_pushes=0` - the site pushed
+   nothing, yet the callee reads three stack words. Naming those from our own frame is the pass-77/78 trick
+   for a TAIL call; for a real call it means the callee reads below our esp. That is a rule worth writing
+   only per-shape, and a blanket version is how a row comes back blocks=0/N clean=0. Deferred deliberately.
+3. **guest plumbing** by surviving fragment: the biggest bucket (139 rows counting the `cow_thiscall_cdecl`
+   variants my fragment regex missed - a `cow_thiscall` pattern does not match `cow_thiscall_cdecl`, so
+   84 rows fell into 'no fragment named') is `cow_thiscall`/`cow_thiscall_cdecl` with a COMPUTED target that
+   is already native (`xi_ld32(XI_PTR(unsigned char *, t9) + 0x58)`). That is pass 80/82 territory, and
+   86c's 0-of-25 proves it is a rule, not a re-ask. It is the next pass, written with its own control.
+
+**Choices made without asking.** (a) Spent the turn's remaining effort on pricing rather than shipping a
+likely-0 rule, and wrote the reason here so nobody re-prices the same three. (b) Left `101f9950` withdrawn
+rather than special-case it. (c) Committed the 14 units before the board build. (d) Vendor untouched; native
+and judged kept separate.
+
+<!-- PANDORA-PASS-86:END -->
+
 
 
 
