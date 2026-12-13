@@ -5603,6 +5603,64 @@ write a rule against it); the remaining ~100 machine-register rows whose callee 
 the reverse tail-return direction (22) with `callee_never_writes_reg('eax')` plus the shim-seeded `out_eax`.
 
 <!-- PANDORA-PASS-99:END -->
+<!-- PANDORA-PASS-100:BEGIN -->
+
+## Pass 100 - the in_fcw/out_fcw class: measured, attempted, and DECLINED at 0 of 36 (+0 native)
+
+**Why this class.** The largest concentration in the live panel was `in_fcw / out_fcw`: **37 rows on three
+callees** (`D3DX_codec_fpu_set_truncate` twice and `free_control87`), all refused by the same sentence in
+`fill_reg_tail`. Pass 89's lesson says measure the x87 question on the REWRITTEN body, so
+build/plan_fcw_100.py read the three shipped units and found the decisive asymmetry: each one **writes**
+`out_fcw` (`out_fcw = (uint16_t)t1;`) and none of them is a scratch-and-forget slot - they consume the control
+word. So a constant for the input was out, and the question became: does the caller have a control word to
+hand?
+
+**The premise I believed, and the measurement that killed it.** build/fcw_owners_100.py reported 36 of 37
+lifts mentioning `g->fcw`, and 1,590 shipped units carry `uint32_t pnx_fcw` - so the handoff looked honest.
+I wrote the rule (three hunks: the helper takes `caller_fcw`, the call site supplies it from the same
+`x87_state` flag that decides whether `pnx_fcw` exists in the signature, and the rule hands over `pnx_fcw` /
+`&pnx_fcw`, sharing one word instead of guessing one). **It fired on 0 of 36 rows.** Reading the actual call
+site explained it:
+
+    cow_thiscall_cdecl(g, COW_IMG(0x102e2005u), t6, 3, in_edi, in_esi, rd32(sp0 - 0x1cu));
+
+The `3` is the pushed-word **count**, so `in_fcw` is not a register effect or an FPU state the caller owns -
+it is a **stack argument of the callee**, and these rows never set `x87_state` (they read `g->fcw` without
+touching the stack, so there is no `pnx_fcw` in their signature to hand over). The value the machine puts in
+`in_fcw` is one of the words this site pushed, which is the pass-58 / pass-99 family: positional, with the
+vendor's `layout/cow_call.h` order (the LAST pushed is the FIRST argument) as the authority.
+
+**Decision: revert rather than ship dead code.** A rule in the rewriter that never fires is worse than no
+rule - it reads as coverage and it makes the next person believe the class is handled. So the patch is
+reverted, the instruments stay committed, and the class is left listed with its mechanism named. The two
+proofs the positional rule needs before it can ship are recorded: (1) the helper's argument list order for
+`cow_thiscall_cdecl` specifically, read off the vendor helper rather than assumed, and (2) that the other
+declared positions of this callee were not already consumed positionally by the pool logic, which is the
+reason the names reached `fill_reg_tail` at all.
+
+**Three instrument bugs this class cost, all worth remembering.**
+- The refusal sentence has **two endings** (`... is neither a register slot ...` and `... is not a nameable
+  value`) and my regex matched only one, so the price script printed "0 rows fully answerable / 0 partial" -
+  a clean-looking nothing. An instrument that reports nothing must be distrusted before its conclusion is.
+- The captured clause is prose around identifiers (`register input in_fcw`), so splitting on commas alone
+  produced a token literally named `input in_fcw` and every row looked blocked on a name that does not exist.
+- The patch script's own string literals were unterminated, and **`py_compile` on the target file passed**
+  because the patch had already died before writing - which is why the quick "does one row actually ship"
+  test is now the gate I trust, not the compile of a file that was never edited.
+
+**Also this pass.** 18 units from pass 99's rule and 40 free from the re-run live panel were landed and
+pushed before this class (board **20309** native, x64 errors 0, judged gold 4,846), and a bounded judge
+batch was started so the judged number, which has been static all session, can move.
+
+**Next, in order.** the positional `in_fcw` rule with the two proofs above (37 rows, three callees); the 7
+recurring compile failures from the panel harvests, each a different mechanism (expression not assignable /
+uint32 vs float / too many arguments / undeclared identifier / parameter list without types / array to
+integer); `g->esp used beyond a push or a slot` (58); `touches [sp0], the return address` (50); the 58
+LITERAL-target bridge rows priced on the EMITTED text; the remaining machine-register rows whose callee has no
+adapter statement; and the reverse tail-return direction (22) with its two proofs.
+
+<!-- PANDORA-PASS-100:END -->
+
 
 
 
