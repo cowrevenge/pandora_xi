@@ -1314,6 +1314,55 @@ def callee_param_types(header_name, fname):
     return out
 
 
+def callee_never_writes_reg(callee, entry, reg):
+    """PASS 88: does the callee's OWN generated unit provably leave this machine register alone?
+
+    A tail call is a jmp: the callee inherited our registers and returned for us, so a register it never
+    writes still holds the value this unit had at entry - which is what the shim already seeds (the
+    pass-61 hazard says so at nativeize.py:4236). The claim to prove is therefore narrow: the callee does
+    not write it. Evidence is the callee's own text, the same source callee_param_proved_unused uses:
+      - it declares no out_<reg> parameter (that is how this generator spells 'the callee writes it'), and
+      - its body never assigns a variable named <reg>, with comments and line-comments blanked.
+    FAIL CLOSED: no header, no unit file, unreadable file -> not proved -> the row keeps refusing. A
+    register that is merely not mentioned in a stale registry entry is not evidence of innocence.
+    """
+    if not callee or not entry or not reg:
+        return False
+    if 'out_%s' % reg in (callee_params(callee.get('header'), callee.get('name')) or []):
+        return False                              # it says so; the pass-61 path owns this register
+    nm = callee.get('name') or ''
+    p = _header_index().get(callee.get('header') or '')
+    dirs = [os.path.dirname(p)] if p else []
+    dirs.append(NATIVE)
+    src = None
+    for d in dirs:
+        if not d or not os.path.isdir(d):
+            continue
+        for f in os.listdir(d):
+            if f.endswith('_%s.c' % entry) and (not nm or f.startswith(nm)):
+                src = os.path.join(d, f)
+                break
+        if src:
+            break
+    if not src:
+        return False
+    try:
+        t = open(src, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return False
+    t = re.sub(r'/\*.*?\*/', ' ', t, flags=re.S)
+    t = re.sub(r'//[^\n]*', ' ', t)
+    if re.search(r'\bout_%s\b' % re.escape(reg), t):
+        return False
+    # an assignment to the register by its own name is a write (also catches += and friends).
+    # NOTE: built by CONCATENATION, not %-formatting - the class below contains a literal %, which
+    # %-formatting reads as a broken conversion and raises 'not enough arguments for format string'
+    # at every transpile (that is what this line cost a full measure run to catch).
+    if re.search(r'(?<![\w.])' + re.escape(reg) + r'\s*(?:[-+*/%|&^]?|<<|>>)=', t):
+        return False
+    return True
+
+
 def callee_param_proved_unused(callee, entry, name):
     """Does the callee's OWN generated unit never read this parameter after declaring it?
 
@@ -4197,12 +4246,34 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # (see fill_reg_tail); if one is missing, the value after its ret is unknowable and the row keeps
         # refusing - with the registers named, so the census groups on the cause and not on the count.
         _tail_outs = set()
+        # PASS 88: registers the callee provably does not write. Defined here so every later branch of
+        # this function sees the same value whether or not the tail path ran.
+        _tail_survive = set()
         if helper == 'cow_tailcall' and out_regs:
             _cp61 = callee_params(ent.get('header'), ent.get('name'))
             if _cp61 is not None:
                 _cset61 = {p for p in _cp61 if p.startswith('out_')}
                 if all(('out_%s' % _r) in _cset61 for _r in out_regs):
                     _tail_outs = set(out_regs)
+                else:
+                    # PASS 88: the residue pass 61 does not cover. eax is this unit's own return value, so
+                    # a callee that returns something gives it; every other owed register is admissible only
+                    # on the callee's own text (see callee_never_writes_reg). ALL owed registers must be
+                    # covered - a half-known tail is worse than a refused one.
+                    _ret88 = (ent.get('ret') or 'u32')
+                    for _r88 in out_regs:
+                        if _r88 == 'eax' and _ret88 != 'void':
+                            _tail_survive.add(_r88)
+                            continue
+                        if callee_never_writes_reg(ent, '%08x' % tgt, _r88):
+                            _tail_survive.add(_r88)
+                    if _tail_survive and len(_tail_survive) == len(set(out_regs)):
+                        hazards.append(
+                            'tail call to 0x%x leaves the register output(s) (%s) of this unit, and the '
+                            'callee provably does not write them (no out_ parameter, no assignment in its '
+                            'own unit), so each keeps the value the shim seeded from the Guest at entry - '
+                            'the same fact the pass-61 path states for a callee that DOES declare them'
+                            % (tgt, ', '.join(sorted(_tail_survive))))
         # PASS 58: `explicit` is what the helper itself carries - the words the guest pushed, in the
         # helper's own order. Pass it untrimmed (pass 52 trims `supplied`, not this) so arg_0xN names
         # resolve against the call site and nothing else.
@@ -4224,7 +4295,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # The callee returned FOR US, so this is a return and not a value we then use. Two things
             # can make that false, and both must refuse rather than ship:
             _cret = ent.get('ret') or 'u32'
-            if out_regs and not _tail_outs:
+            if out_regs and not _tail_outs and set(out_regs) - _tail_survive:
                 # our shim still expects these filled; after a jmp nobody will, UNLESS the callee
                 # declares an out_ parameter for each one (PASS 61), which is proved above
                 problems.append('a tail call to 0x%x leaves %d register output(s) for this unit to '
