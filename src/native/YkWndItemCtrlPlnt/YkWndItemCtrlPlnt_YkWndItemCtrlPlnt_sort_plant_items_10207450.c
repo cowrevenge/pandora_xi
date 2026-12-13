@@ -1,0 +1,20 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10207450.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items_10207450.h"
+#include "KmItem_SortSet_1021c7a0.h"
+#include "YkWndList_GetCurPos_101f7100.h"
+
+void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_ecx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint16_t uVar1;
+    ((uint32_t (*)(void))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (84))))();
+      KmItem_SortSet(XI_CAST(unsigned char *, in_ecx), 0u, 1u);
+      uVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_ecx);
+      xi_st16(XI_PTR(unsigned char *, param_1) + (10), (uint16_t)(uVar1));
+      return;
+/* COW_LIFTED END */
+}
