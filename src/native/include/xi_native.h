@@ -206,6 +206,28 @@ static inline double xi_fr(uint32_t fcw, double x)
      * runtime's fr_cw does. Anything else keeps the double. */
     return (((fcw >> 8) & 3u) == 0u) ? (double)(float)x : x;
 }
+/* FIST/FISTP - store a float as an integer, rounded per the control word. Transcribed from
+ * vendor/cow_ffxi_disassembly/runtime/guest.h:238-266, which is
+ *     RT_INLINE int32_t fist32(Guest* g, double x) { return fist32_cw(g->fcw, x); }
+ * so the native form takes the fcw the shim seeded from g->fcw instead of the guest. The
+ * out-of-range / NaN case stores the integer INDEFINITE value: that is the part a plain C cast gets
+ * wrong (a cast is undefined past the range), so it is copied rather than paraphrased. */
+static inline double xi_frnd_cw(uint32_t cw, double x)
+{
+    /* Round per the control word's RC field (00 nearest-even, 01 down, 10 up, 11 truncate). */
+    switch ((cw >> 10) & 3u)
+    {
+    case 0: return nearbyint(x);   /* host default rounding mode is nearest-even */
+    case 1: return floor(x);
+    case 2: return ceil(x);
+    default: return trunc(x);
+    }
+}
+static inline int32_t xi_fist32(uint32_t cw, double x)
+{
+    double r = xi_frnd_cw(cw, x);
+    return (r != r || r < -2147483648.0 || r > 2147483647.0) ? (int32_t)0x80000000u : (int32_t)r;
+}
 static inline void xi_fpush(double *st, unsigned *top, double v)
 {
     *top = (*top - 1u) & 7u;

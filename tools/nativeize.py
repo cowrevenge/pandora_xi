@@ -1564,7 +1564,7 @@ def callee_param_frame_offset(entry, name):
 
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
-                  pushed=None, tail_outs=None, tail_frame=False, frame=None):
+                  pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -1633,6 +1633,29 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             else:
                 reg = pn.split('_', 1)[1]
             if reg in ('st', 'top', 'fcw') or not re.fullmatch(r'[A-Za-z_]\w*', reg):
+                # PASS 101: `fcw` was refused here outright, which is why the two earlier attempts at this
+                # class (both placed further down, before the pnx_ branch) fired on nothing: this line
+                # returns first. in_fcw is the control word the CALLER had - the callee reads it into a
+                # global store, so a constant would be a guess - and x87_state says this unit carries one,
+                # seeded by the shim from g->fcw. Gated on the type the callee itself declares.
+                if reg == 'fcw' and caller_fcw:
+                    _ty101 = (ptypes[_ti] if ptypes and _ti < len(ptypes) else '') or ''
+                    if not _ty101 and callee:
+                        _all101 = callee_param_types(callee.get('header'), callee.get('name')) or []
+                        _nms101 = callee_params(callee.get('header'), callee.get('name')) or []
+                        if pn in _nms101 and _nms101.index(pn) < len(_all101):
+                            _ty101 = _all101[_nms101.index(pn)] or ''
+                    _ty101 = _ty101.strip()
+                    if not _ty101.endswith('*'):
+                        vals.append('pnx_fcw')
+                        notes.append(
+                            'gives the callee its %s from the own pnx_fcw of this unit: the unit calls a '
+                            'callee that reads the control word into a store, so x87_state carries that word '
+                            'in, seeded by the shim from g->fcw, and the callee sees the control word its '
+                            'caller had%s' % (pn, (' (declared %s)' % _ty101) if _ty101 else ''))
+                        continue
+                    return None, ('callee parameter %s is declared %r (a pointer), so the uint32_t control '
+                                  'word of the caller is not what it asked for' % (pn, _ty101))
                 return None, 'callee register input %s is not a nameable value' % pn
             if regvals and reg in regvals:
                 # the call helper named this register at the call site, so this is not a guess
@@ -1699,6 +1722,24 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             reg = pn[4:]
             if not re.fullmatch(r'[A-Za-z_]\w*', reg):
                 return None, 'callee register output %s is not a nameable slot' % pn
+            # PASS 101: the control word the callee SETS is the caller's own. Sharing the word the shim
+            # seeded from g->fcw is what the machine does (the fcw is caller-visible state) and beats the
+            # scratch local below, which would drop the value the callee stored. Gated on the declared type.
+            if reg == 'fcw' and caller_fcw:
+                _ty105 = (ptypes[_ti] if ptypes and _ti < len(ptypes) else '') or ''
+                if not _ty105 and callee:
+                    _all105 = callee_param_types(callee.get('header'), callee.get('name')) or []
+                    _nms105 = callee_params(callee.get('header'), callee.get('name')) or []
+                    if pn in _nms105 and _nms105.index(pn) < len(_all105):
+                        _ty105 = _all105[_nms105.index(pn)] or ''
+                _ty105 = _ty105.strip()
+                if _ty105.endswith('*'):
+                    vals.append('&pnx_fcw')
+                    notes.append(
+                        'lets the callee write the control word of this unit through &pnx_fcw: it declares '
+                        '%s and stores the new fcw there, so sharing the word the shim seeded from g->fcw '
+                        'beats dropping it in a scratch nobody reads' % _ty105)
+                    continue
             # PASS 61: a TAIL call is `return callee(...)`, so this unit never writes its own register
             # outputs - the machine read them from the registers the callee had at its ret. The callee
             # declares exactly those as out_<reg>, and this unit's own outputs are uint32_t *out_<reg>
@@ -2286,7 +2327,7 @@ FLOAT_WRITE_OPS = {'wrf32', 'wrf64', 'wrf80'}
 GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
                   ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
 # x87 / float-stack helpers: a native unit may not use these until docs/FLOAT_RULE.md's model lands
-X87_SUPPORTED = ('fr', 'fpush', 'fpop', 'ST')
+X87_SUPPORTED = ('fr', 'fpush', 'fpop', 'ST', 'fist32')
 
 
 def _balanced_args(text, open_idx):
@@ -2306,7 +2347,7 @@ def _balanced_args(text, open_idx):
 def x87_rewrite(rest):
     '''Rewrite the modelled x87 helpers. Returns (text, unsupported_or_None).'''
     names = set(re.findall(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|'
-                           r'fprem|(?<![\w.])ST)\s*\(', rest))
+                           r'fprem|fist32|(?<![\w.])ST)\s*\(', rest))
     names = {n.split('(')[0].strip() for n in names}
     bad = sorted(n for n in names if n not in X87_SUPPORTED)
     if bad:
@@ -2314,6 +2355,12 @@ def x87_rewrite(rest):
     out = rest
     # fr(g, x) -> xi_fr(pnx_fcw, x); fpush(g, v) -> xi_fpush(pnx_st, &pnx_top, v)
     for nm, repl in (('fr', lambda a: 'xi_fr(pnx_fcw, %s)' % a),
+                     # fist32(g, x) -> xi_fist32(pnx_fcw, x): the vendor's own form is
+                     # fist32_cw(g->fcw, x) (runtime/guest.h:266), and pnx_fcw IS the control word the
+                     # shim seeded from g->fcw. The leading `g,` is dropped here as well as in the
+                     # shared path, so the rewrite stays right if that ever changes.
+                     ('fist32', lambda a: 'xi_fist32(pnx_fcw, %s)'
+                      % re.sub(r'^\s*g\s*,\s*', '', a)),
                      ('fpush', lambda a: 'xi_fpush(pnx_st, pnx_top, %s)' % a)):
         pat = re.compile(r'(?<![\w.])%s\s*\(' % nm)
         pos = 0
@@ -2390,7 +2437,7 @@ def x87_rewrite(rest):
     out = re.sub(r'\bg->top\b', '(*pnx_top)', out)
     out = re.sub(r'\bg->fcw\b', 'pnx_fcw', out)
     _surv = sorted({m.group(1) for m in re.finditer(
-        r'(?<![\w.])(fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem|ST)\s*\(',
+        r'(?<![\w.])(fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem|fist32|ST)\s*\(',
         out)} | {'g->' + m for m in re.findall(r'\bg->(st|top|fcw)\b', out)})
     return out, (None if not _surv else _surv)
 
@@ -2406,7 +2453,7 @@ def x87_rewrite(rest):
 # comment - the vendor's comments quote the guest disassembly - lose its unit. So the state trigger
 # below asks X87_USE or X87_COW_NAMES, and the refusal keeps asking X87_USE alone.
 X87_COW_NAMES = re.compile(r'\bcow_(?:fsw_g|fsw|take_float|ret_float)\s*\(')
-X87_USE = re.compile(r'(?<![\w.])(?:\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)|ST)\s*\(')
+X87_USE = re.compile(r'(?<![\w.])(?:\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem|fist32)|ST)\s*\(')
 # rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
 OFF = r'(?:0x([0-9a-fA-F]+)|(\d+))u?'
 # A file-scope symbol we invent must not be one the implementation already owns. `_errcode` is
@@ -3455,7 +3502,29 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # on purpose: a lift that only MENTIONS cow_fsw in a comment must not gain three parameters and
     # a hazard line it has no use for (the same scanner the balance guard uses, :1168).
     _x87_fsw = bool(X87_COW_NAMES.search(_strip_c_and_strings(rest)))
-    x87_state = bool(X87_USE.search(rest)) or _x87_fsw
+    # PASS 101: does any callee this unit CALLS consume the x87 control word? Our own units for
+    # fpu_set_truncate / control87 declare (self, in_fcw, out_fcw) with n_stack 0, and their bodies READ
+    # in_fcw into a global store and WRITE *out_fcw. In our model the control word is therefore x87 STATE,
+    # seeded by the shim from g->fcw - so a unit that makes such a call depends on that state too, and the
+    # honest value comes from the mechanism that already carries it rather than from a constant invented at
+    # the call site. Measured: 37 rows on three callees are gated on exactly this (build/plan_fcw_100.py),
+    # and none of those callers uses the x87 stack, which is why X87_USE alone never fired for them. The
+    # claim is the registry entry of whatever the site calls; no callee name is hardcoded here.
+    _fcw_call101 = False
+    for _t101 in sorted({x.lower() for x in re.findall(
+            r'cow_(?:thiscall_cdecl|thiscall|cdecl|stdcall|fastcall|call_regs|bridge_\w+)\s*\('
+            r'\s*g\s*,[^,]*?0x([0-9a-fA-F]{8})', rest)}):
+        _ent101 = (registry or {}).get(_t101)
+        if not isinstance(_ent101, dict):
+            continue
+        try:
+            _nm101 = callee_params(_ent101.get('header'), _ent101.get('name')) or []
+        except Exception:                                        # noqa: BLE001
+            _nm101 = []
+        if 'in_fcw' in _nm101 or 'out_fcw' in _nm101:
+            _fcw_call101 = True
+            break
+    x87_state = bool(X87_USE.search(rest)) or _x87_fsw or _fcw_call101
     if x87_state:
         rest, _x87_bad = x87_rewrite(rest)
         if _x87_bad:
@@ -4171,7 +4240,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                         strict_inputs=_aligned, reg_fallback=reg_fallback,
                                         pushed=pushed, tail_outs=tail_outs,
                                         tail_frame=tail_frame,
-                                        frame=(frame_span, frame_used))
+                                        frame=(frame_span, frame_used),
+                                        # the control word this unit may hand over: the SAME flag that
+                                        # decides whether pnx_fcw is in its signature, not a guess about
+                                        # what the body happens to mention
+                                        caller_fcw=bool(x87_state))
             if vals is None:
                 # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
                 # which parameter could not be named, so a census grouping on the clause saw 31 rows with
