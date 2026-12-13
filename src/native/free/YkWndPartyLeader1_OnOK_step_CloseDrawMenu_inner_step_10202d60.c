@@ -1,0 +1,24 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10202d60.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndPartyLeader1_OnOK_step_CloseDrawMenu_inner_step_10202d60.h"
+#include "Yk_SetMode_10202d80.h"
+
+void YkWndPartyLeader1_OnOK_step_CloseDrawMenu_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[84];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (Yk_SetMode(0u, 0u, in_ecx, in_edx, param_4, xi_ld32(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (8)), xi_ld32(pnx_sp0 + (12)), xi_ld32(pnx_sp0 + (16)), in_ebx, in_ecx, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}
