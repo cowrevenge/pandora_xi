@@ -773,6 +773,44 @@ _GLOBAL_WORD = re.compile(r'^\(*\s*X I_GLOBAL\(\s*uint32_t\s*,\s*0x([0-9a-fA-F]+
                           .replace('X I_GLOBAL', 'XI_GLOBAL'))
 _BARE_NAME = re.compile(r'^[A-Za-z_]\w*$')
 
+_F80_STORE = re.compile(r'(?<![\w.])wrf80\s*\(')
+_F80_LOAD = re.compile(r'(?<![\w.])rdf80\s*\(')
+
+
+def f80_refuses(text):
+    """(True, why) when an 80-bit access needs the half of the crossing that does not exist, else (False, '').
+
+    A `wrf80` STORE has no path: it lands in wr_sub, whose cast table is {1, 2, 4, 8} and raises
+    `KeyError: 10` on a width of 10 (measured: 1031b062, 1031b08f, 1031b0b7). Keep refusing that, and say so.
+
+    A `rdf80` LOAD is already covered twice over: the loaders map below names `rdf80 -> xi_ld80`, and
+    src/native/include/xi_native.h defines xi_ld80 as a line-for-line transcription of the vendor\'s own
+    runtime/guest.h:354-383 conversion between the 10-byte x87 encoding and a double - the same code the side
+    we are judged against runs. So a load in the form the map can take (one argument: the address) is not an
+    unmodelled access; anything else about it still refuses, because the crossing is what has to compile.
+    """
+    t = text or ''
+    if _F80_STORE.search(t):
+        return True, ('a wrf80 store: the store path has no 80-bit cast (its table is 1, 2, 4, 8 and a '
+                      'width of 10 raises KeyError)')
+    for m in _F80_LOAD.finditer(t):
+        i = m.end() - 1
+        depth, j = 0, i
+        while j < len(t):
+            if t[j] == '(':
+                depth += 1
+            elif t[j] == ')':
+                depth -= 1
+                if depth == 0:
+                    break
+            j += 1
+        if j >= len(t):
+            return True, 'an unbalanced rdf80'
+        inner = t[i + 1:j]
+        if ',' in inner:
+            return True, 'an rdf80 the loaders map does not cover (more than its address)'
+    return False, ''
+
 _OWN_HELPERS_CACHE = [None]
 
 
@@ -4006,9 +4044,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # receive the ADDRESS, not the dereferenced object
             return '*out_%s = (uint32_t)(uintptr_t)(%s);' % (r, expr)
         return '*out_%s = %s;' % (r, expr)
-    if re.search(r'(?<![\w.])(?:rd|wr)f?80\s*\(', rest):
-        return None, None, None, ('x87 80-bit access not modelled (rdf80/wrf80): there is no 80-bit '
-                                  'long double on the x64 target (docs/FLOAT_RULE.md rule 5)')
+    # PASS 118: the guard used to condemn the unit for ANY 80-bit access, which threw away the loads
+    # with the stores. The store half genuinely cannot cross (wr_sub has no 80-bit cast, and it raises
+    # KeyError on a width of 10), so it still refuses - with the reason named, so the census groups on the
+    # mechanism instead of on `f?80`. The load half is covered by the loaders map (rdf80 -> xi_ld80) and by
+    # xi_native.h's xi_ld80, a transcription of the vendor's own runtime/guest.h:354-383: the same conversion
+    # the judged side runs. The claim about the crossing is recorded later, where the final text proves it.
+    _f80_no, _f80_why = f80_refuses(rest)
+    if _f80_no:
+        return None, None, None, ('x87 80-bit access not modelled: %s (docs/FLOAT_RULE.md rule 5)'
+                                  % _f80_why)
     # the cow_ x87 helpers join the x87 path here. X87_COW_NAMES is asked on comment-blanked text
     # on purpose: a lift that only MENTIONS cow_fsw in a comment must not gain three parameters and
     # a hazard line it has no use for (the same scanner the balance guard uses, :1168).
@@ -7084,6 +7129,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        'no other line reads the frame address as a value, so the advance moved nothing'
                        % _n105)
 
+    # PASS 118: record the 80-bit crossing HERE, where the text that is about to become a file proves it.
+    # At the guard a load can still be removed by a later pass (the x87 rules drop an intermediate that never
+    # reaches a store), and a hazard naming a call the unit no longer makes is precisely the signal that
+    # invites a later pass to trust it.
+    if 'xi_ld80(' in native_body:
+        hazards.append(
+            'reads an 80-bit x87 slot through xi_ld80: the loads map covers `rdf80`, and xi_native.h '
+            'defines xi_ld80 as a line-for-line transcription of the vendor\'s own runtime/guest.h:354-383 '
+            'conversion between the 10-byte encoding and a double, so the value comes from the same code '
+            'the judged side runs. The store half (`wrf80`) is still refused by name at the guard - the '
+            'store path has no 80-bit cast - so a unit that ships here reads 80 bits and does not write them')
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
               '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'
