@@ -1,0 +1,43 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031e132.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "fdiv_fix_dispatch_case_g_1031e132.h"
+
+void fdiv_fix_dispatch_case_g(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[156];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 76;
+double d3;
+    uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    double x0;
+    ;
+    double xin0 = xi_st(pnx_st, pnx_top, 0);
+    double xin1 = xi_st(pnx_st, pnx_top, 1);
+;
+    switch (pnx_entry)
+    {
+    case 0x1031e144u: eax = in_eax; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031e144;
+    default: break;
+    }
+E_1031e132:
+    xi_st80(pnx_sp0 + (-32), (double)(xin0));
+    xi_st80(pnx_sp0 + (-44), (double)(xin1));
+    xi_st80(pnx_sp0 + (-12), (double)(xin1));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (24)));
+
+    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031dfe0u)(xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)));
+    t2 = machine_edx;
+    d3 = xi_fpop(pnx_st, pnx_top);
+    eax = t1;
+    edx = t2;
+    x0 = d3;
+E_1031e144:
+    *out_edx = edx;
+    (*pnx_top) = ((*pnx_top) + 1u) & 7u;
+    xi_fpush(pnx_st, pnx_top, x0);
+    return;
+}
