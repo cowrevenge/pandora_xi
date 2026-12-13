@@ -980,6 +980,41 @@ def tgt_of(expr):
 
 
 
+def bridge_surplus_ceiling(hdr):
+    """(ceiling, why_not) from a callee's OWN declared parameter names, or (None, reason) to fail closed.
+
+    The ceiling is the number of pushed words the callee could possibly read. Register slots (in_/machine_/
+    out_) and the block-entry selector are not stack words and do not raise it. A parameter spelled `arg_0xN`
+    is this generator\'s own name for a callee stack argument, resolved by the argument filler to
+    pushed[N/4 - 1], so it raises the ceiling to N/4. A plain positional name consumes the next word, so they
+    raise it in order. A declaration that MIXES the two spellings does not determine which pushed word each
+    parameter reads - that case returns (None, reason) and the row keeps its refusal.
+    """
+    if hdr is None:
+        return None, 'no header, so nothing says what the callee declares'
+    positions = []
+    n_plain = 0
+    for p in hdr:
+        if p.startswith(('in_', 'machine_', 'out_')) or p == 'pnx_entry':
+            continue
+        if p == 'self':
+            positions.append(1)                # the object is handed as a parameter, one word of the list
+            continue
+        m = re.fullmatch(r'arg_0x([0-9a-fA-F]+)', p)
+        if m:
+            off = int(m.group(1), 16)
+            if off < 4 or off % 4:
+                return None, '%s is not a stack word position' % p
+            positions.append(off // 4)
+        else:
+            n_plain += 1
+    if n_plain and positions:
+        return None, ('mixes %d plain parameter(s) with %s, so which pushed word each parameter reads is not '
+                      'determined by the declaration'
+                      % (n_plain, ', '.join(sorted({'arg_0x%x' % (4 * k) for k in positions}))))
+    return max(positions + ([n_plain] if n_plain else [0]) or [0]), ''
+
+
 # pass 52: the helpers whose argument list is positional and left-to-right in C source order, which is
 # what makes "keep the leading declared values" a reading of the callee rather than a trim. Read off
 # vendor layout/cow_call.h ("the LAST one pushed in the assembly is the FIRST argument here").
@@ -5688,15 +5723,45 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _plain94 = None if _hdr94 is None else [
                 p for p in _hdr94
                 if not (p.startswith(('in_', 'machine_', 'out_')) or p == 'pnx_entry')]
-            if (_keep94 < 0 or _surplus94 <= 0 or _surplus94 > OVERSUPPLY_MAX
-                    or _plain94 is None or len(_plain94) != declared):
-                problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
-                                % (tgt, declared, len(head) + len(supplied)))
+            # PASS 112: the cap guards a MIS-PARSED site, and for a bridge the callee's own declaration can
+            # settle that instead of capping it. Read the highest pushed word the callee could read (see
+            # bridge_surplus_ceiling) and only then let the surplus be larger than OVERSUPPLY_MAX.
+            _bkeep112 = None
+            _bwhy112 = ''
+            if (not is_tail and _hdr94 is not None and _keep94 >= 0 and _surplus94 > OVERSUPPLY_MAX):
+                _ceil112, _bwhy112 = bridge_surplus_ceiling(_hdr94)
+                if _ceil112 is not None:
+                    _cand112 = _ceil112 - len(head)
+                    if 0 <= _cand112 < len(supplied):
+                        _bkeep112 = _cand112
+            if (_bkeep112 is None
+                    and (_keep94 < 0 or _surplus94 <= 0 or _surplus94 > OVERSUPPLY_MAX
+                         or _plain94 is None or len(_plain94) != declared)):
+                problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d%s'
+                                % (tgt, declared, len(head) + len(supplied),
+                                   (' (the declaration could not prove the surplus: %s)' % _bwhy112)
+                                   if _bwhy112 else ''))
                 return None
+            if _bkeep112 is not None:
+                _keep94 = _bkeep112
             _drop94 = supplied[_keep94:]
             supplied = supplied[:_keep94]
-            hazards.append(
-                '0x%x: the bridge carries %d pushed word(s) plus %d head parameter(s) but %s declares %d '
+            if _bkeep112 is not None:
+                hazards.append(
+                    '0x%x: the bridge pushes %d word(s) for %s, whose own header declares parameters reaching '
+                    'only %d of them, so the native call passes the leading %d and drops the trailing %d (%s). '
+                    'The proof is the declaration, not a cap: a bridge list is the callee\'s trailing stack '
+                    'arguments in C source order (vendor layout/cow_call.h: the LAST one pushed in the '
+                    'assembly is the FIRST argument) and this generator names a callee stack argument arg_0xN, '
+                    'resolved to pushed[N/4 - 1], so nothing above the ceiling can be read by that callee. '
+                    'Pass 94 allows the same drop only within OVERSUPPLY_MAX (%d), because beyond that a '
+                    'surplus is normally a mis-parsed site - here the callee says otherwise. Who pops the '
+                    'dropped words is the C compiler, as it already is for cow_call_regs'
+                    % (tgt, len(supplied) + len(_drop94), ent.get('name') or ('0x%08x' % tgt), _keep94,
+                       _keep94, len(_drop94), ', '.join(v[:24] for v in _drop94)[:150], OVERSUPPLY_MAX))
+            else:
+                hazards.append(
+                    '0x%x: the bridge carries %d pushed word(s) plus %d head parameter(s) but %s declares %d '
                 'input(s), and its own header declares exactly %d plain parameter(s), so the native call '
                 'passes the leading %d and drops the trailing %d (%s) as words this callee does not read '
                 'as parameters; who pops them is the C compiler, as it already is for cow_call_regs'
