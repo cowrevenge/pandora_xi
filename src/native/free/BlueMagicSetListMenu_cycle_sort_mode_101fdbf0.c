@@ -1,0 +1,29 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fdbf0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "BlueMagicSetListMenu_cycle_sort_mode_101fdbf0.h"
+#include "BlueMagicSetListMenu_do_C_101fdb40.h"
+#include "YmSePlayMessageFeed_10037f50.h"
+
+void BlueMagicSetListMenu_cycle_sort_mode(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    char cVar1;
+    cVar1 = (uint32_t)(uintptr_t)((int8_t)(*(uint8_t *)((char *)(param_1) + 54u)) + '\x01');
+      *(uint8_t *)((char *)(param_1) + 54u) = (uint8_t)(cVar1);
+;
+      if ('\x03' < cVar1) {
+        *(uint8_t *)((char *)(param_1) + 54u) = (uint8_t)(0);
+;
+      }
+      (YmSePlayMessageFeed(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (BlueMagicSetListMenu_do_C(XI_CAST(unsigned char *, in_ecx), 0u, 0u), 0u);
+      return;
+/* COW_LIFTED END */
+}

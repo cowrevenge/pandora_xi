@@ -1,0 +1,36 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018abb0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmCombineWeather_YmCombineWeather_release_resource_1018abb0.h"
+#include "CMoResource_ReleaseChain_10071ec0.h"
+#include "Generator_ClearSubobjectOrSetFlag_10053890.h"
+#include "YmGenerater_Stop_100538e0.h"
+#include "YmResource_AddRef_10071e90.h"
+
+void YmCombineWeather_YmCombineWeather_release_resource(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (YmResource_AddRef(in_ecx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      YmGenerater_Stop(0u, XI_CAST(unsigned char *, 0u), in_esi, 0, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_eax, in_ebp, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      *(uint8_t *)((char *)(param_1) + 25u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 25u)) | 0x80);
+;
+      (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, 0u), in_esi, in_ecx, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      *(uint8_t *)((char *)(param_1) + 25u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 25u)) & 0x7f);
+;
+      (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, in_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      return;
+/* COW_LIFTED END */
+}
