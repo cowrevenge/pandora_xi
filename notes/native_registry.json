@@ -332837,6 +332837,36 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102966e0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SqMatrixSet_in_file_sqMatrix3_102966e0.h",
+  "n_in": 6,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "SqMatrixSet_in_file_sqMatrix3",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10296800": {
   "arg_types": [
    "uint32_t",
@@ -339890,6 +339920,24 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "102a8100": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF_102a8100.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "102a81f0": {
   "arg_types": [
