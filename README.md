@@ -6,24 +6,25 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 96.4% native, 22.5% judged gold
+## Pandora XI: 96.4% native, 22.6% judged gold
 
-x64 DLL: LINKED (21,910 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 20,908 units on disk)
+x64 DLL: LINKED (21,916 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 20,908 units on disk)
 
 ```
 native   ###################.  96.4%  20,730 / 21,505 functions
-judged   #####...............  22.5%  4,846 / 21,505
+judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.0%  454 / 510 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 20,730 | 96.4% |
-| of which judged gold | 4,846 | 23.4% |
-| compiled x64, not judged yet | 16,062 | 74.7% |
-| judged, failed (vendor lift is the reference) | 7,087 | 33.0% |
+| of which judged gold | 4,852 | 23.4% |
+| compiled x64, not judged yet | 16,056 | 74.7% |
+| judged, failed (vendor lift is the reference) | 7,129 | 33.2% |
 | still vendor lift, not native yet | 775 | 3.6% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -36,19 +37,20 @@ typed    ##################..  89.0%  454 / 510 classes
 | Unknown fields | 1,182 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 367,060 |
+| HAZARDS.csv rows | 367,063 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 309 | esp used beyond a push or a slot 58 | guest plumbing left after rewrite 57 | callee 0x10118db0 reads/writes machine registers 51 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | no cow_fn_<e>(Guest*) body 18
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 122 measured the 58-row esp class and left it alone; pass 123 crossed the 80-bit x87 store to xi_st80 and fixed a hazard-recording bug from pass 118 (+3); pass 124 filled a proven-dead callee parameter with a typed zero (+25), +41 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 125 fixed the judge-tree struct tag collision (C2011) and pass 125b fixed the judge tree copying more than the prover compiled (LNK2019), +0 native, +6 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 20,908 ok / 0 fail, x86 20,908 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

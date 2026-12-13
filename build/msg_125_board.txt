@@ -1,0 +1,12 @@
+Pass 125 board and worklog: judged gold moves 4,846 -> 4,852 for the first time this session
+
+The queue of rows our own harness condemned is drained: 401 rows re-graded through the fixed prover, 6 came
+back gold, 59 fail, 3 hang, and 333 still carry error or nocompile for causes that are not this bug (79 of
+those are link_error whose callee is simply not a native unit yet, and 170 are compile_blocked including the
+C2084 family - the next named targets). Store gold 4,874 -> 4,880, trusted 4,855 -> 4,861, error 207 -> 138,
+fail 6,628 -> 6,690. The board's own filter, which counts only gold rows whose installed unit still classifies
+clean, reports 4,852 of 21,505.
+
+x64 errors 0, pointer-width warnings 0, DLL LINKED, x86 errors 0, native 20,730 of 21,505 (96.4%), classes
+typed 454 of 510. Judged and compiled stay two separate numbers. The verdict store is copied to
+notes/judged.json with the push.

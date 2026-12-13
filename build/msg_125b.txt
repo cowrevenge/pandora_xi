@@ -1,0 +1,23 @@
+Pass 125b rule: compile what the judge tree copied, so a copied callee stops booking link_error
+
+With the C2011 gone, the same three rows moved from failing at compile to failing at LINK: six unresolved
+externals - CTkMouse_OnMouseMove, FontGlyphCache_AddToCounter, FsConfig_getConfigEntry,
+KO_MapLocation_fn_100097f0 and two Shader_do__snprintf shared-step helpers. Every one of them is an installed
+native unit whose .c the tree already holds. The tree and the compile list had two different definitions of
+what a chunk needs: assemble() copies the entries' files, callee_closure(), AND the include-driven closure
+(it follows an include line up to four rounds and copies that unit's .c too), while run() compiled the
+entries plus ONLY callee_closure() as COW_LIFT_EXTRA_SRCS. A unit that reached the chunk through a header was
+therefore present and uncompiled, and the prover booked the ROW as error / link_error. Our harness, our bug.
+
+link_closure(entries, copied) now decides the compile set: it starts from what run() already compiled and
+admits a copied unit only when its exported name is referenced by the compiled set and not defined by it,
+iterating to a bounded fixed point because admitting one unit exposes the need for another. Compiling every
+copied file would be wrong the other way - two objects defining the same shared-step helper is LNK2005, seen
+once already - and the entries' own .c must stay out, because cow_<entry>.c includes it: the first version of
+this rule did exactly that and turned three LNK2019s into three LNK2005s, which is why the fix counts the
+entries' exported names as already defined.
+
+Measured: the three rows went error to fail with real verdicts (store error 207 to 204), the run prints
+link_closure: +8 copied unit(s) the call graph needs and the compile list lacked, and the no-drift arm re-graded
+twelve installed gold rows through the changed harness - 12/12 unchanged in tier, blocks, clean and verified,
+with no extra sources needed.
