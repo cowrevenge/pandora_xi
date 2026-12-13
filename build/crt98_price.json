@@ -1,0 +1,35 @@
+{
+ "candidates": [
+  [
+   "1031383d",
+   "acos"
+  ],
+  [
+   "10313d30",
+   "fseek"
+  ],
+  [
+   "10313de9",
+   "ftell"
+  ],
+  [
+   "1031f3d8",
+   "ldexp"
+  ]
+ ],
+ "real": [
+  [
+   "10313d30",
+   "fseek"
+  ],
+  [
+   "10313de9",
+   "ftell"
+  ]
+ ],
+ "added": [
+  "fseek",
+  "ftell"
+ ],
+ "gold": []
+}

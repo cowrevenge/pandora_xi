@@ -143,6 +143,18 @@ CRT_NAMES = frozenset((
     # and putc but had never been asked about fgetc.
     'fgetc',
     'fgets', 'fputs', 'fread', 'fwrite', 'fopen', 'fclose', 'freopen', 'fflush', 'ungetc', 'getc',
+    # EVIDENCE (pass 96, re-measured by build/price_crt98.py and build/crt98_probe.py over the WHOLE
+    # universe, not this anecdote): 10313d30 and 10313de9 generate as free functions named fseek and
+    # ftell, and xi_native.h includes <stdio.h>, so the TU has seen char *fgets-style prototypes for
+    # them already - clang fails BOTH widths with "fseek_10313d30.h:5:6: error: conflicting types for
+    # 'fseek'" (and the ftell twin). Adding the two names renames them to fn_<entry>, which is how the
+    # list already treats every prior collision (fprintf -> fn_10314d95, swscanf -> fn_10312c57,
+    # fputc -> fn_10317079, fgetc -> fn_10313f6c). Neither row is judged gold, so no verdict moves, and
+    # no INSTALLED unit carries either name (build/crt98_probe.py arm 4 walks src/native and finds none).
+    # The universe has exactly two more candidates - acos (1031383d) and ldexp (1031f3d8) - and both are
+    # refused BEFORE the compiler by the x87 80-bit rule and an unrun callee, so neither is evidence
+    # about its name and pass 36's rule keeps them off the list until a real unit fails because of it.
+    'fseek', 'ftell',
     'putc', 'getchar', 'putchar', 'gets', 'scanf', 'vscanf', 'fscanf', 'vfprintf', 'vfscanf',
     'tmpfile', 'tmpnam', 'setvbuf', 'setbuf', 'remove', 'rename', 'perror', 'fgetpos', 'fsetpos',
     'feof', 'ferror', 'clearerr', 'fmemopen',
