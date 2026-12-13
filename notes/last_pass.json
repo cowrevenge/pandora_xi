@@ -1,35 +1,32 @@
 {
-  "class": "pass 89 dependency lane (+11 native) and an x87 helper whitelist withdrawn at 2 of 41",
-  "native_delta": 11,
+  "class": "pass 90 the pure popping-add x87 helper (cow_faddp) transcribed into the native header and renamed at the call site",
+  "native_delta": 26,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "runs": {
-    "89a_callees": 1,
-    "89b_dependents": 10
-  },
-  "rule_written": true,
-  "rule_shipped": false,
+  "rows_asked": 28,
+  "units_released": 26,
+  "withdrawn": 0,
   "measured": {
-    "asked": 41,
-    "ships_clean": 2,
-    "only_because_of_rule": 2,
-    "regressions": 0
+    "ships_clean": 26,
+    "only_because_of_rule": 26,
+    "regressions": 0,
+    "gold_byte_identical": "40/40"
   },
   "board": {
-    "native": 19515,
+    "native": 19541,
     "universe": 21505,
-    "native_pct": 90.7,
+    "native_pct": 90.9,
     "judged_gold": 4846,
-    "dll": "LINKED (20,322 objects)",
+    "dll": "LINKED (20,348 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19693
+    "units_on_disk": 19719
   },
-  "findings": "The x87 class was not a whitelist problem after all. cow_f2bits and ten sibling helpers are defined in xi_native.h as static inline and already admitted into native bodies by _COW_OK, but the address typer ARITH_PURE_CALLS did not contain them, so COW_IMG(...) + (cow_f2bits(d5)&1u)*0x20u would not type. Admitting them by reading the header (drift-proof, cached) released only 2 of 41 rows, so it was withdrawn at the pass-84 bar. The real content: 28 of the 41 rows mention pnx_fcw in the REWRITTEN body and 2 name fist32 - which contradicts pass 84 reason for rejecting the fcw rule (0 of 39 mention pnx_fcw), because that count was taken on the VENDOR text rather than the artifact the rule acts on. The x87/FPU state model, not a whitelist, is the class. Instrument lessons recorded in the scripts: anchor module-level hunks on a column-0 line (a nested def broke the file and the compile gate caught it), and give each pass its own reversal probes (the shared harness carried pass-88 sentences and falsely reported the rule surviving reversal).",
-  "choices": "Withdrew the whitelist at 2 of 41 rather than ship a low-yield change to the typer, keeping the patch script for when the x87 state model lands. Committed the 11 lane units before the rule work. Reverted the file cleanly (git clean tree) so no unverified rule rides along. Vendor untouched; native and judged separate.",
-  "next": "The x87/FPU state class re-measured on the REWRITTEN unit: pnx_fcw (28 rows) and fist32 (2), per docs/FLOAT_RULE.md. Then bridge target parameter types (59), esp used beyond a push or a slot (58), ambiguous this pointer (51), touches [sp0] (50), no cow_fn body (28). Re-run the dependency lane after each rule pass.",
-  "recorded_at": "2026-12-13 23:26 JST",
-  "recorded_at_commit": "0e29ec33"
+  "findings": "The x87 class was one shape: xi_fr(pnx_fcw, cow_faddp(a,b)) - everything native except the vendor helper, which the native include path cannot even reach (types, src/native, src/native/include only), so those units could not link. cow_faddp is pure (two doubles in, one double out), so it was transcribed into xi_native.h with the vendor measured NaN evidence quoted (the popping form keeps the DESTINATION payload, the opposite of the non-popping forms, measured at 0x1006d270 state 69 - do not unify them), and the call renamed. Renamed rather than whitelisted because cow_ is reserved for guest-facing helpers and admitting it would make the classifier x87 label lie about the remaining forms. Behaviour verified at both widths before use, with a poison control that reported the host SSE add already agrees on this operand pair (recorded, not hidden). 26 of 28 released, all 26 only because of the rule, 0 regressions, 40 gold units unmoved. Gap noted: BD.classify does not flag cow_faddp at all - the gate refused, not the classifier - so a shipped cow_faddp unit would have counted native yet been unlinkable.",
+  "choices": "Transcribe-and-rename instead of widening the gate, to keep the biggest bucket truthful. Patch refuses to apply unless the header defines the new names. Remaining cow_f* x87 helpers are left as separate per-form transcriptions because each carries its own measured NaN choice. Committed the rule and the release separately, and the header before the rename. Vendor read only; native and judged kept separate.",
+  "next": "Re-run the dependency lane (26 new units unblock callees); then the remaining x87 forms per-form (cow_fsubp, cow_fmulp, cow_fdivp, cow_fcompp); bridge target declares N parameter types (59); esp used beyond a push or a slot (58); ambiguous this pointer (51); touches [sp0] (50).",
+  "recorded_at": "2026-12-13 23:35 JST",
+  "recorded_at_commit": "8d10e3bc"
 }
