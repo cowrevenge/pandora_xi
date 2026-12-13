@@ -1,0 +1,107 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dc460.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndBank_ctor_101dc460.h"
+#include "Allocator_Generic_10311bfb.h"
+#include "Yk_InitBase_101f67c0.h"
+
+uint32_t YkWndBank_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    Yk_InitBase((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx);
+    t1 = in_ecx;
+    t2 = machine_edx;
+    xi_st32(self + (0), (uint32_t)(0x10338d88u));
+    xi_st16(self + (80), (uint16_t)(0u));
+    xi_st16(self + (82), (uint16_t)(0u));
+    xi_st32(self + (84), (uint32_t)(0u));
+    xi_st32(self + (88), (uint32_t)(0u));
+    xi_st32(self + (92), (uint32_t)(0u));
+    xi_st8(self + (112), (uint8_t)(0u));
+    xi_st8(self + (113), (uint8_t)(0u));
+    xi_st8(self + (114), (uint8_t)(0u));
+    if ((XI_GLOBAL(uint32_t, 0x1066346cu)) != 0u)
+    {
+        ecx = t1;
+        edx = t2;
+    }
+    else
+    {
+        ecx = t1;
+        edx = t2;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+        t3 = Allocator_Generic(0xcu, in_eax, edx, &pnx_callee_edx);
+        t4 = in_ecx;
+        t5 = machine_edx;
+        if (t3 == 0u)
+        {
+            ecx = t4;
+            edx = t5;
+            XI_GLOBAL(uint32_t, 0x1066346cu) = (uint32_t)(0u);
+;
+        }
+        else
+        {
+            eax = t3;
+            ecx = t4;
+            edx = t5;
+            xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10338d20u));
+            XI_GLOBAL(uint32_t, 0x1066346cu) = (uint32_t)(eax);
+;
+        }
+    }
+    if ((XI_GLOBAL(uint32_t, 0x10663470u)) == 0u)
+    {
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+        t6 = Allocator_Generic(0xcu, in_eax, edx, &pnx_callee_edx);
+        t7 = in_ecx;
+        t8 = machine_edx;
+        if (t6 == 0u)
+        {
+            ecx = t7;
+            edx = t8;
+            XI_GLOBAL(uint32_t, 0x10663470u) = (uint32_t)(0u);
+;
+        }
+        else
+        {
+            eax = t6;
+            ecx = t7;
+            edx = t8;
+            xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10338cb8u));
+            XI_GLOBAL(uint32_t, 0x10663470u) = (uint32_t)(eax);
+;
+        }
+    }
+    if ((XI_GLOBAL(uint32_t, 0x10663474u)) != 0u) goto L_101dc50b;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t9 = Allocator_Generic(0x14u, in_eax, edx, &pnx_callee_edx);
+    if (t9 == 0u) goto L_101dc505;
+    eax = t9;
+    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10338c50u));
+    XI_GLOBAL(uint32_t, 0x10663474u) = (uint32_t)(eax);
+;
+    return (uint32_t)(uintptr_t)(self);
+L_101dc505: ;
+    XI_GLOBAL(uint32_t, 0x10663474u) = (uint32_t)(0u);
+;
+L_101dc50b: ;
+    return (uint32_t)(uintptr_t)(self);
+    return eax;
+}

@@ -1,0 +1,44 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101564f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "TargetMenuSubF_get_first_form_expanded_101564f0.h"
+#include "TargetMenuSubF_do_AppendN_101558a0.h"
+
+void TargetMenuSubF_get_first_form_expanded(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x101564f7u: self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; goto E_101564f7;
+    case 0x101564fcu: self = XI_CAST(unsigned char *, in_ecx); goto E_101564fc;
+    default: break;
+    }
+E_101564f0:
+    if (xi_ld32(self + (4)) != 0u) goto L_101564fc;
+E_101564f7:
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    return;
+L_101564fc: ;
+E_101564fc:
+    t1 = xi_ld32(self + (32));
+    t2 = xi_ld32(self + (36));
+    t3 = xi_ld32(self + (48));
+    t4 = xi_ld32(self + (44));
+    t5 = xi_ld32(self + (40));
+    *out_eax = t4;
+    *out_edx = t3;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t6 = (TargetMenuSubF_do_AppendN(t5, t4, t3, arg1, arg2, arg3, t2, t1, 0u, 0u, 0u, t5, 0u, 0u), 0u);
+    t7 = machine_edx;
+    *out_edx = t7;
+    return;
+}

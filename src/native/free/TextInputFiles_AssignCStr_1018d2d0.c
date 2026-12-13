@@ -1,0 +1,77 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018d2d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "TextInputFiles_AssignCStr_1018d2d0.h"
+#include "Allocator_Generic_10311bfb.h"
+
+uint32_t TextInputFiles_AssignCStr(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+unsigned af;
+    unsigned cf;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    unsigned of;
+    unsigned pf;
+    unsigned sf;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    unsigned zf;
+    if (arg1 != 0u) goto L_1018d2e8;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    ((uint32_t (*)(void))(uintptr_t)0x1018d280u)();
+    t1 = machine_edx;
+    *out_edx = t1;
+    return (uint32_t)(uintptr_t)(self);
+L_1018d2e8: ;
+    edi = arg1;
+    eax = 0u;
+    ecx = 0xffffffffu;
+    cf = 0u;
+    pf = PARITY(0u);
+    af = 0u;
+    zf = 1u;
+    sf = 0u;
+    of = 0u;
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    t2 = ~ecx - 1u;
+    t3 = xi_ld32(self + (8));
+    xi_st32(self + (4), (uint32_t)(t2));
+    *out_ecx = t2 + 1u;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018d230u)(t3, t2 + 1u);
+    t5 = in_ecx;
+    t6 = machine_edx;
+    xi_st32(self + (8), (uint32_t)(t4));
+    t7 = Allocator_Generic(t4, in_eax, t6, &pnx_callee_edx);
+    xi_st32(self + (0), (uint32_t)(t7));
+    eax = t7;
+    ecx = arg1;
+    edx = t7;
+L_1018d316: ;
+    t8 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
+    xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)((uint8_t)t8));
+    if ((uint8_t)t8 != 0u)
+    {
+        eax = (eax & 0xffffff00u) | t8;
+        ecx = ecx + 1u;
+        edx = edx + 1u;
+        goto L_1018d316;
+    }
+    edx = edx + 1u;
+    *out_edx = edx;
+    return (uint32_t)(uintptr_t)(self);
+    return eax;
+}

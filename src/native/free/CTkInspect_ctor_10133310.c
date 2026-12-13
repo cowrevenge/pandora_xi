@@ -1,0 +1,49 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10133310.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkInspect_ctor_10133310.h"
+#include "Allocator_Generic_10311bfb.h"
+#include "CTkInspect_CTkInspect_reset_10131530.h"
+
+uint32_t CTkInspect_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    (CTkInspect_CTkInspect_reset((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u);
+    t1 = in_ecx;
+    t2 = machine_edx;
+    xi_st32(self + (0), (uint32_t)(0x103337e0u));
+    XI_GLOBAL(uint32_t, 0x105781c4u) = (uint32_t)(0u);
+;
+    xi_st32(self + (116), (uint32_t)(0u));
+    xi_st8(self + (335), (uint8_t)(0xffu));
+    xi_st32(self + (336), (uint32_t)(0u));
+    if ((XI_GLOBAL(uint32_t, 0x105781b4u)) != 0u) goto L_1013336a;
+    ecx = t1;
+    edx = t2;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    t3 = Allocator_Generic(0x14u, in_eax, edx, &pnx_callee_edx);
+    if (t3 == 0u) goto L_10133364;
+    eax = t3;
+    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10333778u));
+    xi_st32(XI_PTR(unsigned char *, eax) + (12), (uint32_t)(1u));
+    XI_GLOBAL(uint32_t, 0x105781b4u) = (uint32_t)(eax);
+;
+    return (uint32_t)(uintptr_t)(self);
+L_10133364: ;
+    XI_GLOBAL(uint32_t, 0x105781b4u) = (uint32_t)(0u);
+;
+L_1013336a: ;
+    return (uint32_t)(uintptr_t)(self);
+    return eax;
+}

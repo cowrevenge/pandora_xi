@@ -1,0 +1,58 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10156e00.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "TargetMenu_LoadTable_10156e00.h"
+#include "Allocator_Generic_10311bfb.h"
+#include "DmsgText_BindSource_10257bc0.h"
+#include "DmsgText_GetStride_10257c90.h"
+#include "Scene_GetTableValue_1025b580.h"
+#include "TextInputFiles_EntriesSetCount_101c5a30.h"
+
+void TargetMenu_LoadTable(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c59b0u)(1u);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    t4 = Scene_GetTableValue(0x3eu, t3, t3, &pnx_callee_edx);
+    t5 = machine_edx;
+    *out_edx = t5;
+    t6 = (uint32_t)(uintptr_t)((TextInputFiles_EntriesSetCount((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x860u), t4), 0u));
+    t7 = machine_edx;
+    *out_edx = t7;
+    t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c5a40u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x820u), 0u, 0x40u));
+    t9 = machine_edx;
+    *out_edx = t9;
+    t10 = (uint32_t)(uintptr_t)((DmsgText_BindSource((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x810u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x820u), 0x40u, 0u), 0u));
+    t11 = machine_edx;
+    *out_edx = t11;
+    t12 = (uint32_t)(uintptr_t)((DmsgText_GetStride((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x810u), &pnx_callee_eax), 0u));
+    t13 = in_ecx;
+    t14 = machine_edx;
+    xi_st32(self + (2156), (uint32_t)(t12));
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
+    t15 = Allocator_Generic(t12, in_eax, t14, &pnx_callee_edx);
+    xi_st32(self + (2160), (uint32_t)(t15));
+    xi_st32(self + (2164), (uint32_t)(0xffffffffu));
+    return;
+}
