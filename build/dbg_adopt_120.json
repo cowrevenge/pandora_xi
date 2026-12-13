@@ -1,39 +1,24 @@
 {
  "100dc040": {
-  "adopted": false,
-  "fired": [
-   [
-    160067,
-    "return None                                   # a guest tell"
-   ]
-  ],
+  "adopted": true,
+  "fired": [],
   "why": ""
  },
  "100dc080": {
-  "adopted": false,
-  "fired": [
-   [
-    160067,
-    "return None                                   # a guest tell"
-   ]
-  ],
+  "adopted": true,
+  "fired": [],
   "why": ""
  },
  "100dc090": {
-  "adopted": false,
-  "fired": [
-   [
-    160067,
-    "return None                                   # a guest tell"
-   ]
-  ],
+  "adopted": true,
+  "fired": [],
   "why": ""
  },
  "100dc210": {
   "adopted": false,
   "fired": [
    [
-    160067,
+    181517,
     "return None                                   # a guest tell"
    ]
   ],
@@ -43,7 +28,7 @@
   "adopted": false,
   "fired": [
    [
-    160064,
+    181501,
     "return None                                   # the adapter "
    ]
   ],
@@ -53,7 +38,7 @@
   "adopted": false,
   "fired": [
    [
-    160067,
+    181517,
     "return None                                   # a guest tell"
    ]
   ],
@@ -63,7 +48,7 @@
   "adopted": false,
   "fired": [
    [
-    160067,
+    181517,
     "return None                                   # a guest tell"
    ]
   ],
@@ -73,7 +58,7 @@
   "adopted": false,
   "fired": [
    [
-    160067,
+    181517,
     "return None                                   # a guest tell"
    ]
   ],
@@ -83,7 +68,7 @@
   "adopted": false,
   "fired": [
    [
-    160067,
+    181517,
     "return None                                   # a guest tell"
    ]
   ],
@@ -93,7 +78,7 @@
   "adopted": false,
   "fired": [
    [
-    160045,
+    181482,
     "return None                                   # a guest mode"
    ]
   ],
@@ -103,7 +88,7 @@
   "adopted": false,
   "fired": [
    [
-    160045,
+    181482,
     "return None                                   # a guest mode"
    ]
   ],
@@ -113,7 +98,7 @@
   "adopted": false,
   "fired": [
    [
-    160045,
+    181482,
     "return None                                   # a guest mode"
    ]
   ],
@@ -123,7 +108,7 @@
   "adopted": false,
   "fired": [
    [
-    160064,
+    181501,
     "return None                                   # the adapter "
    ]
   ],
@@ -133,7 +118,7 @@
   "adopted": false,
   "fired": [
    [
-    160064,
+    181501,
     "return None                                   # the adapter "
    ]
   ],
@@ -143,7 +128,7 @@
   "adopted": false,
   "fired": [
    [
-    160064,
+    181501,
     "return None                                   # the adapter "
    ]
   ],
@@ -153,7 +138,7 @@
   "adopted": false,
   "fired": [
    [
-    160064,
+    181501,
     "return None                                   # the adapter "
    ]
   ],
@@ -163,7 +148,7 @@
   "adopted": false,
   "fired": [
    [
-    160064,
+    181501,
     "return None                                   # the adapter "
    ]
   ],
@@ -173,7 +158,7 @@
   "adopted": false,
   "fired": [
    [
-    160067,
+    181517,
     "return None                                   # a guest tell"
    ]
   ],
@@ -183,7 +168,7 @@
   "adopted": false,
   "fired": [
    [
-    160067,
+    181517,
     "return None                                   # a guest tell"
    ]
   ],
