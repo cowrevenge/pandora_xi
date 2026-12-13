@@ -1,0 +1,103 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aeb60.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqinShape_Blend4Bone_102aeb60.h"
+#include "Mat4x4_TransformVec4_1027f000.h"
+#include "PackVec4_10274d60.h"
+
+void sqinShape_Blend4Bone(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[232];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 192;
+uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+;
+    xi_st32(pnx_sp0 + (-68), (uint32_t)(in_ebx));
+    xi_st32(pnx_sp0 + (-72), (uint32_t)(in_ebp));
+    xi_st32(pnx_sp0 + (-76), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-80), (uint32_t)(in_edi));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-84), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg4) + (0))));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-88), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg3) + (0))));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-92), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
+    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-96), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
+    xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+    xi_st32(pnx_sp0 + (-164), xi_ld32(pnx_sp0 + (-80)));
+    (PackVec4(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), xi_ld32(XI_PTR(unsigned char *, arg3) + (0)), xi_ld32(XI_PTR(unsigned char *, arg4) + (0))), 0u);
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg4) + (4));
+    xi_st32(pnx_sp0 + (-104), (uint32_t)(t1));
+    t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
+    xi_st32(pnx_sp0 + (-108), (uint32_t)(t2));
+    t3 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
+    xi_st32(pnx_sp0 + (-112), (uint32_t)(t3));
+    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+    xi_st32(pnx_sp0 + (-116), (uint32_t)(t4));
+    xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
+    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-100)));
+    (PackVec4(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), t4, t3, t2, t1), 0u);
+    t5 = xi_ld32(XI_PTR(unsigned char *, arg4) + (8));
+    xi_st32(pnx_sp0 + (-124), (uint32_t)(t5));
+    t6 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
+    xi_st32(pnx_sp0 + (-128), (uint32_t)(t6));
+    t7 = xi_ld32(XI_PTR(unsigned char *, arg2) + (8));
+    xi_st32(pnx_sp0 + (-132), (uint32_t)(t7));
+    t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+    xi_st32(pnx_sp0 + (-136), (uint32_t)(t8));
+    xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-120)));
+    (PackVec4(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), t8, t7, t6, t5), 0u);
+    t9 = xi_ld32(XI_PTR(unsigned char *, arg4) + (12));
+    xi_st32(pnx_sp0 + (-144), (uint32_t)(t9));
+    t10 = xi_ld32(XI_PTR(unsigned char *, arg3) + (12));
+    xi_st32(pnx_sp0 + (-148), (uint32_t)(t10));
+    t11 = xi_ld32(XI_PTR(unsigned char *, arg2) + (12));
+    xi_st32(pnx_sp0 + (-152), (uint32_t)(t11));
+    t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
+    xi_st32(pnx_sp0 + (-156), (uint32_t)(t12));
+    xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+    xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-140)));
+    (PackVec4(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), t12, t11, t10, t9), 0u);
+    t13 = in_ecx;
+    xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+    xi_st32(pnx_sp0 + (-88), (uint32_t)(0x103bef28u));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)(arg5));
+    *out_eax = arg5;
+    xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-80)));
+    t14 = (Mat4x4_TransformVec4(arg5, 0x103bef28u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
+    xi_st32(pnx_sp0 + (-100), (uint32_t)(0x103bef28u));
+    xi_st32(pnx_sp0 + (-104), (uint32_t)(arg6));
+    *out_edx = arg6;
+    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-92)));
+    (Mat4x4_TransformVec4(arg6, 0x103bef28u, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t15 = in_edx;
+    xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    xi_st32(pnx_sp0 + (-112), (uint32_t)(0x103bef28u));
+    xi_st32(pnx_sp0 + (-116), (uint32_t)(arg7));
+    *out_ecx = arg7;
+    xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-104)));
+    (Mat4x4_TransformVec4(arg7, 0x103bef28u, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t16 = in_ecx;
+    xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-124), (uint32_t)(0x103bef28u));
+    xi_st32(pnx_sp0 + (-128), (uint32_t)(arg8));
+    xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-116)));
+    (Mat4x4_TransformVec4(arg8, 0x103bef28u, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    return;
+}
