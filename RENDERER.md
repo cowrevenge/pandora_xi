@@ -22,6 +22,14 @@ One renderer layer, two backends: DX12 (Windows) and Vulkan (Linux). The game ca
 | specular albedo | linear | Ray Reconstruction spec |
 | normals and roughness | RGB16F or RGB32F at input resolution | Ray Reconstruction spec |
 
+## Renderer needs (HD assets)
+From the step 6 spec (docs/STEP6_ASSETS.md). HD models and textures are the default look, retail DATs stay
+untouched, and anything the HD pack lacks falls back to retail.
+- 4-weight GPU skinning.
+- 32-bit index buffers.
+- Normal maps (tangent space, tangents from the glTF or generated).
+- LOD pick by screen size.
+
 ## Rules
 - Streamline from the start. DLSS 5 is then one more feature, not a rewrite.
 - Linear HDR pipeline with proper tonemapping to the display peak, gamma handled separately for scene and UI.

@@ -38,7 +38,7 @@ Machine work end to end. The only step that needs care is step 1, everything aft
    GDI32 10, ole32 9, WINMM 6, OLEAUT32 5, d3d8, DINPUT8, DSOUND). The 143 PlayOnline viewer stubs go,
    login goes straight to LandSandBoat. The vendor's `runtime/portable` is the reference.
 5. **Renderer.** RENDERER.md.
-6. **Assets.** Replacement hook in the Os2 / Mmb / Bp loaders, by file number, with LODs.
+6. **Assets.** HD pack by file number, retail fallback, HD on by default. Spec: docs/STEP6_ASSETS.md.
 
 ## Board
 Same rule as the disassembly: proven and guessed are two numbers. Progress is counted in judged native units
