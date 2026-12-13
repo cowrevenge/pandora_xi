@@ -1,0 +1,50 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e7e90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWindows_AttachTwoWindows_101e7e90.h"
+#include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
+
+void YkWindows_AttachTwoWindows(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t loc_4;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578244u))) + (8)) == 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578244u))) + (8));
+        t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057823cu))) + (8));
+        edx = t1;
+        loc_4 = t1;
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578244u))) + (8));
+        edx = in_edx;
+        loc_4 = eax;
+    }
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), loc_4, in_ebp, in_ebx, 0x10621838u, in_edi, machine_edx, in_esi, eax, in_ebp, in_ebx, in_edi, machine_edx, in_esi, loc_4, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t2 = machine_edx;
+    t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578468u))) + (8));
+    *out_edx = t2;
+    t4 = (XI_GLOBAL(uint32_t, 0x10578468u));
+    t5 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, in_ebp, in_ebx, 0x10621838u, in_edi, machine_edx, in_esi, t4, in_ebp, in_ebx, in_edi, machine_edx, in_esi, t3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t6 = machine_edx;
+    *out_edx = t6;
+    return;
+}

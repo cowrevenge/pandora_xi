@@ -1,0 +1,45 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013fce0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkMenuWind_TradeCancelCallBack_1013fce0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
+#include "CTkMenuWind_CTkMenuWind_send_trade_reply_10140850.h"
+
+void CTkMenuWind_TradeCancelCallBack(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+
+    *out_edx = in_edx;
+    t1 = (CTkMenuWind_CTkMenuWind_send_trade_reply(0xffffffffu, 0xffffffffu, 0u, 0u, 0u), 0u);
+    t2 = machine_edx;
+    *out_edx = t2;
+    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t4 = machine_edx;
+    *out_edx = t4;
+    (CTkHelp_SetHelpString(0u, (XI_GLOBAL(uint32_t, 0x105781f8u)), 0u), 0u);
+    t5 = machine_edx;
+    t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057823cu))) + (8));
+    (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t6, in_ebp, in_ebx, 0x10621838u, in_edi, machine_edx, in_esi, (XI_GLOBAL(uint32_t, 0x1057823cu)), in_ebp, in_ebx, in_edi, machine_edx, in_esi, t6, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578170u))) + (8));
+    *out_edx = (XI_GLOBAL(uint32_t, 0x10578170u));
+    t8 = (XI_GLOBAL(uint32_t, 0x10578170u));
+    t9 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, in_ebp, in_ebx, 0x10621838u, in_edi, machine_edx, in_esi, t7, in_ebp, in_ebx, in_edi, machine_edx, in_esi, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t10 = machine_edx;
+    *out_edx = t10;
+    return;
+}
