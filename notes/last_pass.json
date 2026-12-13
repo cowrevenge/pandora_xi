@@ -1,22 +1,20 @@
 {
-  "class": "pass 83 the dependency lane: install the gating callees nobody had asked the generator for, then re-ask the dependents the census still thinks are blocked",
-  "native_delta": 60,
+  "class": "pass 84 the register-mapping class (1065 rows): candidate saved_<reg> rule measured and WITHDRAWN at 2 rows; the class is really a handful of named targets",
+  "native_delta": 0,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "runs": {
-    "83a_callees": 120,
-    "83b_dependents": 60,
-    "83c_callees2": 118,
-    "83d_dependents2": 3
+  "rule_written": true,
+  "rule_shipped": false,
+  "register_class_rows": 1064,
+  "census_rows": 2843,
+  "measured": {
+    "text_changed_by_rule": 2,
+    "ship_only_with_rule": 2,
+    "ship_with_rule_off": 122,
+    "regressions": 0,
+    "still_refused": 117
   },
-  "released": {
-    "83a": 14,
-    "83b": 42,
-    "83c": 2,
-    "83d": 2
-  },
-  "rule_written": false,
   "board": {
     "native": 19175,
     "universe": 21505,
@@ -28,9 +26,9 @@
     "x86_errors": 0,
     "units_on_disk": 19353
   },
-  "findings": "The census is a snapshot of what was ASKED, so `callee not native yet` often means nobody ran the generator over the callee - not that the generator cannot. Installing 14 callees moved the ready-to-ask list from 33 rows to 60 and released 42 dependents: three times the direct yield, which is why this lane must be re-run after any rule pass. 20 gating callees have no vendor lift (0x1006adb0 gates 43 rows alone) and are unreachable while vendor is read only - recorded so the lane is priced net of them. After four waves the lane is exhausted (bridge target 43, other not-native 231). The biggest blocker is now ONE rule: `callee reads/writes machine registers` 1,065 rows, sole blocker for 1,006, with all 348 callees already installed - a conv_args register-mapping problem. Availability measured weakly (name in body: 461 all / 477 some / 127 none) and explicitly not trusted: the 319-row arity class died assuming a name match meant the value was there.",
-  "choices": "Ran the cheap lane to exhaustion before writing the register rule. A row is asked only when every dependency it names is installed, so a release cannot be credited to this pass while a blocker it did not clear remains. Two gated failures stay listed with the vendor lift as reference rather than patched (one is an sp0-slot row belonging to another class). Vendor untouched throughout; native and judged kept as separate numbers.",
-  "next": "Pass 84: conv_args register mapping for the 1,006 sole-blocker rows (ask the callee declaration per row; the price script is build/price_registers_84.py). Then `callee declares N inputs, site supplies M` 644, `guest plumbing left after rewrite` 160, `esp used beyond a push or a slot` 58, `ambiguous this pointer` 51, `touches [sp0]` 50. Keep the judge queue drained (todo ~7,900).",
-  "recorded_at": "2026-12-13 22:13 JST",
-  "recorded_at_commit": "31947f57"
+  "findings": "The class was an instrument artifact twice over. price_unused_param_84.py reported 241 WOULD RELEASE by reading the refusal sentence plus callee_param_proved_unused, never asking the shipping transpiler; 122 of those were ALREADY INSTALLED rows that transpile clean in memory forever, and the producer - which excludes installed rows - shipped 0. The candidate rule (admit saved_<reg> with 0u when the callee own unit provably never reads it, the same predicate pnx_fcw uses) changed the text of 2 rows, shipped 2, caused 0 regressions: below this repo bar for touching the argument builder of every guest call, so it was withdrawn and kept as a patch script. What really remains: 386 of 1065 rows also name a bridge target, and the population concentrates on callee 0x10118db0 (51), callee 0x102e2005 (30, the in_fcw/out_fcw x87 shape), bridge target 0x100fc3c0 (28), callee 0x10118220 (24), callee 0x101598a0 (24). Pass 85 attacks those one at a time with per-target evidence, not a general register mapping.",
+  "choices": "Withdrew rather than shipped at 2 of 101 (a rule firing on ~1 in 30 is withdrawn, not shipped), keeping build/patch_saved_param_84.py for when the register model widens. Added the installed-row filter to probe and price scripts and kept the live-vs-reversed arm as the authority on class membership. Restored the single-row nativeize --entries probe write (Game_InGameSubState0_100141c0.c + its HAZARDS rows) from HEAD rather than keep an ungated unit in the tree. Vendor untouched; native and judged reported separately.",
+  "next": "Pass 85, in order: (1) callee 0x102e2005 in_fcw/out_fcw - the x87 control word, 30 rows, docs/FLOAT_RULE.md territory; (2) bridge target 0x100fc3c0 register effects, 28 rows; (3) callee 0x10118db0, 51 rows; (4) the unclaimed small classes: esp used beyond a push or a slot 58, ambiguous this pointer 51, touches [sp0] the return address 50. Keep the judge queue drained (todo ~7,900) and keep re-running the dependency lane after every rule pass.",
+  "recorded_at": "2026-12-13 22:17 JST",
+  "recorded_at_commit": "028ee2c8"
 }

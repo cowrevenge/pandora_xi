@@ -4683,6 +4683,70 @@ guessing which callees are worth asking - is the thing that made the census stal
 `sp0 slot` row is a different class and this pass is not its owner.
 
 <!-- PANDORA-PASS-83:END -->
+<!-- PANDORA-PASS-84:BEGIN -->
+
+## Pass 84 - the register-mapping class: measured, and the rule was withdrawn
+
+**Why this class.** After pass 83 the biggest blocker in the tree was no longer a dependency: 1,065 census
+rows refuse with `callee reads/writes machine registers`, and for 1,006 of them it is the ONLY cause
+(build/price_registers_84.py). All 348 callees involved are already native, so this was a mapping problem
+in `conv_args` / `fill_reg_tail`, not a dependency problem - the callee declares register effects and one of
+its declared parameter names is one the mapper at nativeize.py:1440-1571 does not classify.
+
+**The candidate rule.** The unmapped names are this generator's own spellings, and one family dominates:
+`saved_<reg>` (234 occurrences - e.g. `uint32_t saved_esi` in headers we wrote). The name is evidence about
+what it is: a value the callee pushes and pops for itself. The file already owns the predicate that proves
+the call site owes it nothing - `callee_param_proved_unused`, used for `pnx_fcw` at :1521 - which reads the
+callee's own generated unit and reports whether the name appears anywhere but its declaration. So the rule
+was two hunks: a module-level `_SAVED_SHAPE` (only the eight real registers) and a branch that supplies
+`0u` with a hazard note, placed immediately before the :1571 refusal so every existing class still wins.
+build/patch_saved_param_84.py, with 8 known-answer shape self-checks and a SyntaxWarning gate on the
+spliced text (the pass-80 escape-sequence trap).
+
+**What the measurement said, and the rule did not survive it.** Asking the shipping generator, per row,
+with the rule on disk and exec'd back out in memory (build/attributable_saved_84.py):
+
+    rows whose TEXT the rule changed            : 2
+    ship ONLY because of the rule                : 2
+    ship with the rule OFF too (earlier passes)  : 122
+    refuse only with the rule on (a regression)  : 0
+    still refused either way                     : 117
+
+Two units on a class the price sheet called 241, so it was withdrawn rather than shipped: a rule that
+touches the argument builder for every guest call in the tree has to pay for itself, and 2 rows does not
+clear the bar this repo already sets (a rule firing on roughly 1 row in 30 is withdrawn, not shipped). It
+is kept as a patch script, not a dead end - if a later pass widens the register model, those 2 rows and this
+branch come back with the control that goes with them.
+
+**Two instrument bugs, both of which made the class look huge.** (1) `price_unused_param_84.py` reported
+"241 WOULD RELEASE" by reading the refusal SENTENCE and a proof predicate, never asking the shipping
+transpiler - and 122 of those rows were ALREADY INSTALLED units from pass 83's cascade, which transpile
+clean in memory forever. The producer, which does exclude installed rows, shipped **0** of them. (2) My
+first probe repeated the same mistake until I re-learned the pass-75 rule the hard way: a probe that does
+not exclude installed rows measures the past, not the rule. Both scripts now filter installed entries, and
+the corrected numbers are the ones above. Related cleanup: an early `nativeize --entries` probe on a single
+row wrote `src/native/free/Game_InGameSubState0_100141c0.c` and `types/HAZARDS.csv` while the rule was
+switched on - an ungated write outside the producer - so both were restored from HEAD rather than left in
+the tree as a unit nobody gated.
+
+**What actually blocks the rest.** 386 of the 1,065 rows name a BRIDGE target as well as a callee, and the
+remaining population concentrates on a handful of targets: callee 0x10118db0 (51 rows), callee 0x102e2005
+(30, and it is the x87 `in_fcw/out_fcw` shape), bridge target 0x100fc3c0 (28), callee 0x10118220 (24),
+callee 0x101598a0 (24). So pass 85 is not a general register-mapping rule - it is these targets, and each
+needs its own evidence: 0x102e2005 wants the x87 control-word decision (docs/FLOAT_RULE.md territory,
+26-row sub-class), and 0x100fc3c0 is a bridge whose register effects we do not model. Attacking them one at
+a time is the version of this class that can be proven; "map the registers" is the version that produces a
+241-row price sheet and 2 units.
+
+**Choices made without asking.** (a) Withdrew rather than shipped the rule at 2/101, and said so here, so
+nobody re-applies a half-controlled emitter change. (b) Kept the probe and price scripts with the installed
+filter and the reversal arm, because the failure mode was invisible in the output. (c) Restored the
+probe-written unit and HAZARDS row rather than keep free native bytes nobody gated - the goal says every
+number comes from the files on disk, so an ungated file is a wrong number. (d) Vendor untouched, and native
+and judged still reported as two separate numbers.
+
+<!-- PANDORA-PASS-84:END -->
+
 
 
 
