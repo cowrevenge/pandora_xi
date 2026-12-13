@@ -5408,6 +5408,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 break
     finally:
         _LATE87[0] = False
+    # PASS 90: the popping x87 add. The vendor's cow_faddp (layout/x87.h) is pure arithmetic on two
+    # doubles, and the native world now provides it (xi_native.h defines xi_x87_quiet and xi_faddp,
+    # transcribed with the vendor's measured NaN evidence quoted in place). Rewrite the name so the unit
+    # compiles against the native include path and the x87 label stops counting a helper we ship as guest
+    # plumbing. Runs after every call path and before _scan, so the classifier sees what ships.
+    out = re.sub(r'\bcow_faddp\s*\(', 'xi_faddp(', out)
     _scan = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
     _scan = re.sub(r'//[^\n]*', ' ', _scan)
     _COW_OK = (r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dhi|dlo|entry_at|block_entry'
