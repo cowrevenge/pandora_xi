@@ -1,0 +1,59 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023f8b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CIwHnName_ctor_1023f8b0.h"
+#include "Allocator_Generic_10311bfb.h"
+#include "NetCellFont_ClearWords_10126320.h"
+#include "XiTextInputContext_ctor_101c5be0.h"
+
+uint32_t CIwHnName_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
+    t1 = in_ecx;
+    xi_st16(self + (14), (uint16_t)(0xffffu));
+    xi_st32(self + (8), (uint32_t)(0u));
+    xi_st8(self + (12), (uint8_t)(1u));
+    xi_st32(self + (0), (uint32_t)(0x1033ca88u));
+    xi_st32(self + (36), (uint32_t)(0u));
+    eax = 0x103d3c84u;
+    ecx = t1;
+L_1023f8de: ;
+    t2 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
+    xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - 0x103d3c84u + 0x14u), (uint8_t)((uint8_t)t2));
+    if ((uint8_t)t2 != 0u)
+    {
+        eax = eax + 1u;
+        ecx = (ecx & 0xffffff00u) | t2;
+        goto L_1023f8de;
+    }
+    ecx = (ecx & 0xffffff00u) | t2;
+    xi_st32(self + (40), (uint32_t)(0u));
+    xi_st32(self + (44), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    t3 = (uint32_t)(uintptr_t)(Allocator_Generic(0x6b4u, in_eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u - 0x103d3c84u), &pnx_callee_edx));
+    t4 = in_edx;
+    if (t3 == 0u) goto L_1023f929;
+    eax = t3;
+    edx = t4;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t5 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 3u, 0xfu, (uint32_t)(uintptr_t)(self), 0x1023f940u, 0x103d3c84u, 0x14au, 0xfu, 0x114u, 0u, eax, &pnx_callee_eax));
+    xi_st32(self + (52), (uint32_t)(t5));
+    return (uint32_t)(uintptr_t)(self);
+L_1023f929: ;
+    xi_st32(self + (52), (uint32_t)(0u));
+    return (uint32_t)(uintptr_t)(self);
+    return eax;
+}
