@@ -1328,7 +1328,7 @@ def callee_param_proved_unused(callee, entry, name):
 
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
-                  pushed=None, tail_outs=None):
+                  pushed=None, tail_outs=None, tail_frame=False, frame=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -1499,11 +1499,32 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
         # left-to-right in C source order and vendor/cow_ffxi_disassembly/layout/cow_call.h says the
         # LAST one pushed is the FIRST argument, so arg_0xN is element N/4-1 of that list. Read from
         # the site, not from the caller scope, and refused when the site does not carry that many words.
-        _m58 = re.fullmatch(r'arg_0x([0-9a-f]+)', pn) if pushed is not None else None
+        # PASS 78: a TAIL bridge carries no push array, so `pushed` is empty here and the callee's stack word
+        # would fall to the refusal below. It is not unknowable: a tail call is a jmp, esp was never touched,
+        # so [esp+0xN] at the callee's entry IS [sp0+0xN] of this unit's own frame.
+        _m58 = re.fullmatch(r'arg_0x([0-9a-f]+)', pn) if (pushed is not None or tail_frame) else None
         if _m58:
             _off58 = int(_m58.group(1), 16)
             _k58 = (_off58 // 4 - 1) if (_off58 >= 4 and _off58 % 4 == 0) else None
-            if _k58 is not None and 0 <= _k58 < len(pushed):
+            if tail_frame and frame is not None and not (
+                    pushed is not None and _k58 is not None and 0 <= _k58 < len(pushed)):
+                # only when the site does not already carry the word: the pushed route above still wins
+                _sp, _used = frame
+                vals.append('xi_ld32(pnx_sp0 + (%d))' % _off58)
+                # the buffer is sized from the ACCESSES (nativeize.py:5366) and this one is being invented
+                # here, so the span and the used flag have to move with it or the call compiles and reads
+                # past the end of pnx_frame at runtime
+                if _off58 + 4 > _sp[1]:
+                    _sp[1] = _off58 + 4
+                if _off58 < _sp[0]:
+                    _sp[0] = _off58
+                _used[0] = True
+                notes.append(
+                    'gives the callee its stack argument %s by reading [sp0+0x%x] of THIS unit\'s own frame: '
+                    'the call is a tail call, so esp was never touched and the words the original caller '
+                    'pushed are still the words the callee sees' % (pn, _off58))
+                continue
+            if pushed is not None and _k58 is not None and 0 <= _k58 < len(pushed):
                 vals.append(pushed[_k58])
                 notes.append('gives the callee its stack argument %s the word this call site pushed '
                              'at [esp+0x%x]: element %d of the helper\'s list, because the LAST one '
@@ -3696,7 +3717,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return None
 
     def conv_args(ent, supplied, tgt, helper, regvals=None, selector_present=False,
-                  reg_fallback=None, pushed=None, tail_outs=None):
+                  reg_fallback=None, pushed=None, tail_outs=None, tail_frame=False):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
         _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
@@ -3790,7 +3811,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
                                         _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt,
                                         strict_inputs=_aligned, reg_fallback=reg_fallback,
-                                        pushed=pushed, tail_outs=tail_outs)
+                                        pushed=pushed, tail_outs=tail_outs,
+                                        tail_frame=tail_frame,
+                                        frame=(frame_span, frame_used))
             if vals is None:
                 # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
                 # which parameter could not be named, so a census grouping on the clause saw 31 rows with
@@ -4735,7 +4758,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         callee_headers.add(ent['header'])
         hazards.append('real call to the bridge target 0x%x (%s), %d argument(s)%s'
                        % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
-        _conv = conv_args(ent, supplied, tgt, 'bridge')
+        # PASS 78: tell conv_args this is a tail bridge so it can name the callee's stack words from our own
+        # frame. A CALL bridge keeps pushed=None and behaves exactly as before - new evidence only ADDS.
+        _conv = conv_args(ent, supplied, tgt, 'bridge',
+                          pushed=([] if is_tail else None), tail_frame=bool(is_tail))
         if _conv is None:
             problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
                             ': %s'
