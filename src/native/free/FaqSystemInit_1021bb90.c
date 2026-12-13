@@ -1,0 +1,60 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021bb90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FaqSystemInit_1021bb90.h"
+#include "Allocator_Generic_10311bfb.h"
+#include "FaqSystem_create_window_102174f0.h"
+#include "FaqWndMainW_ctor_102175c0.h"
+
+void FaqSystemInit(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    if ((XI_GLOBAL(uint32_t, 0x106646a0u)) != 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x106646a0u));
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        edx = in_edx;
+        goto L_1021bbc5;
+    }
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t1 = Allocator_Generic(0x37cu, in_eax, in_edx, &pnx_callee_edx);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if (t1 == 0u)
+    {
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+        goto L_1021bbbb;
+    }
+    eax = t1;
+    edx = t3;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t4 = (FaqWndMainW_ctor(eax, eax, eax, edx, &pnx_callee_eax), 0u);
+    t5 = in_ecx;
+    t6 = machine_edx;
+    XI_GLOBAL(uint32_t, 0x106646a0u) = (uint32_t)(t4);
+;
+    *out_edx = t6;
+    FaqSystem_create_window(t6, t6, (uint32_t *)(uintptr_t)(out_edx)); return;
+L_1021bbbb: ;
+    XI_GLOBAL(uint32_t, 0x106646a0u) = (uint32_t)(0u);
+;
+L_1021bbc5: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    FaqSystem_create_window(edx, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
+}
