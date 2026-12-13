@@ -1,0 +1,20 @@
+import io
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+t = io.open(os.path.join(ROOT, 'tools', 'nativeize.py'), encoding='utf-8', newline='').read()
+i = t.index('def f80_refuses(text)')
+print('=== f80_refuses at line', t[:i].count('\n') + 1)
+j = t.index('\ndef ', i + 10)
+print(t[i:j])
+print('=== guard call site')
+k = t.index('_f80_no, _f80_why')
+print(t[k - 400:k + 700])
+print('=== late claim')
+m = t.index("if 'xi_ld80(' in native_body")
+print(t[m - 500:m + 800])
+print('=== store path anchors')
+print('cast table count:', t.count("cast = {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[width]"))
+print('float write ops count:', t.count('if op in FLOAT_WRITE_OPS:'))
+print('OPW defs:', [ln for ln in t.splitlines() if ln.strip().startswith('OPW =')][:2])
+print('FLOAT_WRITE_OPS:', [ln for ln in t.splitlines() if 'FLOAT_WRITE_OPS =' in ln])

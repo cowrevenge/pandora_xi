@@ -1,0 +1,48 @@
+{
+ "claimed": [
+  "1031b062",
+  "1031b08f",
+  "1031b0b7"
+ ],
+ "clean": [
+  "1031b062",
+  "1031b08f",
+  "1031b0b7"
+ ],
+ "results": {
+  "attributable": [
+   true,
+   "3/3 clean rows emit ONLY with the rule (switch off -> the pass-118 refusal); 0 are free ships reported separately so the rule is not credited for them"
+  ],
+  "can-fail": [
+   true,
+   "25 installed gold plus 60 wider installed units byte-identical with the rule silenced"
+  ],
+  "compile": [
+   true,
+   "0 failing compile attempt(s): []"
+  ],
+  "no-drift": [
+   true,
+   "25 installed gold render identical both ways, 0 moved []"
+  ],
+  "population": [
+   true,
+   "3 of 7 store-naming rows emit and classify clean (3 carried by the rule, 0 clean with it silenced)"
+  ],
+  "predicate": [
+   true,
+   "0 problem(s): []"
+  ],
+  "shape": [
+   true,
+   "0 problem(s): []"
+  ]
+ },
+ "why": {
+  "10312cf2": "writes machine c1,c2,c3",
+  "1031dfe0": "caller word sp0+0x4 used as both uint32_t and double",
+  "1031e7e6": "x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule 5)",
+  "1031ea9e": "x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule 5)"
+ }
+}

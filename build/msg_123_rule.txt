@@ -1,0 +1,26 @@
+Pass 123 rule: the 80-bit x87 store gets its case and crosses to xi_st80; 7 arms PASS
+
+Pass 118 split the 80-bit guard by direction and left the job half done: it admitted the load (the loaders map
+names rdf80 -> xi_ld80, and xi_native.h transcribes the vendor's own runtime/guest.h:354-383 encoding) and
+refused the store because wr_sub had no case for a width of 10 - the cast table is {1,2,4,8} and a width of 10
+raised KeyError. That KeyError is why the guard existed, and refusing was right while the store path had nowhere
+to go. But the header already ships the other half of the same transcription:
+
+    static inline void xi_st80(unsigned char *p, double v)
+
+So the decision moved to where the destination is known. F80_STORE_CROSSES (module level, read at call time by
+the guard, by wr_sub, and by f80_store_cross) is the single switch the control silences, which puts the pre-pass
+refusal back word for word. wr_sub renders an 80-bit write ONLY when the destination is the sanctioned address
+form, as xi_st80(<address>, (double)(<value>)); anything else (a typed struct member, which would be an
+assignment to a field that cannot hold ten bytes) still refuses, naming the destination.
+
+Measured on a copy before shipping: the 3 rows pass 118 named as the reason the store refusal had to exist
+(1031b062, 1031b08f, 1031b0b7) become native, emit xi_st80(XI_PTR(unsigned char *, in_ebp) + (-158),
+(double)(xin0)), and nothing else in the tree moves.
+
+WHAT THE CONTROL CAUGHT IS THE PART WORTH KEEPING. The shape arm asserts hazard/text agreement in both
+directions, and it failed - not on my new claim, but on pass 118's too. The ordinary path flushes `hazards` into
+UNIT_HAZARDS at nativeize.py:7087, and both late 80-bit claims append after that, right before the final
+assembly, so neither ever reached the hazard table: the text proved the crossing, the code said so in a
+sentence, and nothing recorded it. Pass 123b adds _note123, which appends to BOTH lists. First control on this
+leg to fail on an earlier pass rather than the one under test - which is exactly what a control is for.

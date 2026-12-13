@@ -777,11 +777,33 @@ _F80_STORE = re.compile(r'(?<![\w.])wrf80\s*\(')
 _F80_LOAD = re.compile(r'(?<![\w.])rdf80\s*\(')
 
 
+F80_STORE_CROSSES = True
+# PASS 123: does the store path have a case for an 80-bit write? It does now, and this single switch is the
+# whole difference between "the store is unmodelled" and "the store crosses to the helper we transcribed". It
+# is module level and read in both places (the guard and wr_sub) so a control can put the pre-pass refusal
+# back exactly as it was - same sentence, same rows refused - instead of having to delete code to test it.
+
+
+def f80_store_cross(width, nd, val):
+    """Render an 80-bit x87 store, or None when the destination cannot take it.
+
+    Only the sanctioned address form (`PTR:` from the last-resort address rule) may carry an 80-bit write:
+    xi_st80 takes an `unsigned char *` and a `double`, which is exactly what that form is. Anything else - a
+    typed struct member, which is the only other destination the store path ever sees - would become an
+    assignment to a field that cannot hold ten bytes, so it returns None and the caller refuses by name.
+
+    Its own function so the control can silence exactly this decision and leave the rest of the file alone.
+    """
+    if not F80_STORE_CROSSES or width != 10 or not nd.startswith('PTR:'):
+        return None
+    return 'xi_st80(%s, (double)(%s))\n' % (nd[4:], val)
+
+
 def f80_refuses(text):
     """(True, why) when an 80-bit access needs the half of the crossing that does not exist, else (False, '').
 
     A `wrf80` STORE has no path: it lands in wr_sub, whose cast table is {1, 2, 4, 8} and raises
-    `KeyError: 10` on a width of 10 (measured: 1031b062, 1031b08f, 1031b0b7). Keep refusing that, and say so.
+    `KeyError: 10` on a width of 10 (measured: 1031b062, 1031b08f, 1031b0b7). PASS 123 gave it the case (see f80_store_cross), so the guard no longer refuses a store on its own: it refuses one only when F80_STORE_CROSSES is off, and the store path refuses by name when the destination is not the address form xi_st80 can take
 
     A `rdf80` LOAD is already covered twice over: the loaders map below names `rdf80 -> xi_ld80`, and
     src/native/include/xi_native.h defines xi_ld80 as a line-for-line transcription of the vendor\'s own
@@ -790,7 +812,11 @@ def f80_refuses(text):
     unmodelled access; anything else about it still refuses, because the crossing is what has to compile.
     """
     t = text or ''
-    if _F80_STORE.search(t):
+    # PASS 123: this used to refuse every store, because wr_sub had no case for a width of 10 and raised
+    # KeyError (measured then: 1031b062, 1031b08f, 1031b0b7 - still the rows that need it now). The store path
+    # has the case, so the guard asks the question where the destination is known instead of here, where it
+    # is not. With F80_STORE_CROSSES False this is the pre-pass refusal, word for word.
+    if _F80_STORE.search(t) and not F80_STORE_CROSSES:
         return True, ('a wrf80 store: the store path has no 80-bit cast (its table is 1, 2, 4, 8 and a '
                       'width of 10 raises KeyError)')
     for m in _F80_LOAD.finditer(t):
@@ -4914,6 +4940,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if why:
             hazards.append(why)
         width = OPW[op]
+        if F80_STORE_CROSSES and width == 10:
+            # PASS 123: an 80-bit write crosses to xi_st80, the store half of the same transcription that made
+            # the load legal in pass 118 (src/native/include/xi_native.h, from the vendor's
+            # runtime/guest.h:354-383). Only the address form takes it; anything else still refuses, naming
+            # the destination, because a ten-byte write to a typed member is a compile-clean lie.
+            _s123 = f80_store_cross(width, nd, val)
+            if _s123 is None:
+                problems.append('an 80-bit store to %s, which is not the address form xi_st80 needs'
+                                % nd[:70])
+                return None
+            return _s123
         cast = {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[width]
         dest_t = member_types.get(nd)
         if nd.startswith('PTR:'):
@@ -7573,17 +7610,32 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        'no other line reads the frame address as a value, so the advance moved nothing'
                        % _n105)
 
+    def _note123(_t):
+        # The flush of `hazards` into UNIT_HAZARDS happened ABOVE (nativeize.py:7087), so a claim recorded at
+        # the final assembly - which is where pass 118 deliberately moved it, so the text proves it - reaches
+        # the hazard table only if it is put in BOTH lists. Without this it is a comment, not a hazard.
+        hazards.append(_t)
+        UNIT_HAZARDS.append((entry, cls, _t))
+
     # PASS 118: record the 80-bit crossing HERE, where the text that is about to become a file proves it.
     # At the guard a load can still be removed by a later pass (the x87 rules drop an intermediate that never
     # reaches a store), and a hazard naming a call the unit no longer makes is precisely the signal that
     # invites a later pass to trust it.
     if 'xi_ld80(' in native_body:
-        hazards.append(
+        _note123(
             'reads an 80-bit x87 slot through xi_ld80: the loads map covers `rdf80`, and xi_native.h '
             'defines xi_ld80 as a line-for-line transcription of the vendor\'s own runtime/guest.h:354-383 '
             'conversion between the 10-byte encoding and a double, so the value comes from the same code '
-            'the judged side runs. The store half (`wrf80`) is still refused by name at the guard - the '
-            'store path has no 80-bit cast - so a unit that ships here reads 80 bits and does not write them')
+            'the judged side runs.')
+    if 'xi_st80(' in native_body:
+        # PASS 123: recorded where the text proves it, not where the guard guessed it. The claim is the same
+        # kind as the load's: the helper is this tree's transcription of the encoding the judged side uses,
+        # and the store only got here because the destination was the sanctioned address form.
+        _note123(
+            'writes an 80-bit x87 slot through xi_st80: xi_native.h defines it as the transcription of the '
+            'vendor\'s own runtime/guest.h conversion between the 10-byte encoding and a double, and the '
+            'store reaches here only through the sanctioned address form (an 80-bit write to anything else '
+            'refuses by name), so the unit writes the same bytes the judged side writes')
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
               '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'
