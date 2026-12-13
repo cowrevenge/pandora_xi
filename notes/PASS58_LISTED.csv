@@ -1,0 +1,2 @@
+entry,reason,evidence,vendor_lift_reference
+101c8910,not native: sp0 slot,compile_gate x64+x86,vendor/cow_ffxi_disassembly/src/lifted/cow_101c8910.c
