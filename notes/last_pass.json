@@ -1,31 +1,39 @@
 {
-  "class": "pass 120 typed CowFrameNetClock from the vendor asserts and crossed the hand-model accessors (+3); pass 121 admitted our own xi_native.h helpers and our own shift ternary into an address expression (+11)",
-  "native_delta": 14,
+  "class": "pass 122 measured the 58-row esp class and left it alone; pass 123 crossed the 80-bit x87 store to xi_st80 and fixed a hazard-recording bug from pass 118 (+3); pass 124 filled a proven-dead callee parameter with a typed zero (+25)",
+  "native_delta": 41,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 57,
-  "units_released": 14,
-  "withdrawn": 0,
+  "rows_asked": 141,
+  "units_released": 41,
+  "withdrawn": 4,
   "measured": {
-    "pass120": "19 live rows split by an instrumented copy into 3 guest models / 6 adapter-ambiguous / 10 surviving-tell; CowFrameNetClock typed with 11 fields.csv rows citing vendor layout/structs.h:722-778, drift and the arrays left out on purpose; gate_check32 x86 asserts ok + x64 compiles ok 0 errors; 7 arms PASS; 3 units released",
-    "pass121": "12 live rows; a copy rendered each four ways (base/helpers/ternary/both) - 11 became native (4 helpers, 5 ternary, 3 both), 1 blocked downstream by a callee that reads/writes machine registers; 26 pure helpers read from xi_native.h; 7 arms PASS; 11 units released",
-    "lanes": "dependency lane re-measured again this leg: plan_callees_99 queued 37 askable callees, harvest shipped 0 - still 41 distinct blockers, not one rule. runtime-helper class priced by NAME: 16 rt_call_indirect + 9 rt_cpuid (both need a shim-side answer; rt_call_indirect takes a Guest*), and the adapter-disambiguation rows die because the filter tests a property of the ADAPTER, not of each def, so both defs survive when the adapter assigns each"
+    "pass122": [
+      "58-row esp class sub-classified by an instrumented copy: 24 bail at the _ESP_WRITE point on g->esp = sp2 / = esp, 32 at the _ESP_ASSIGN point on a register-sized frame rebase; the symbolic-binding rule is safe for only 6 of 58 (52 read sp0 again afterwards) - NOT shipped; dependency lane re-measured dry (37 askable callees, 0 shipped); adapter-disambiguation bug identified (the filter tests a property of the adapter, not of each definition), worth 1 row that hits the COW_IMG wall anyway"
+    ],
+    "pass123": [
+      "3 rows native (1031b062/1031b08f/1031b0b7), the rows pass 118 named as the reason the store refusal existed; 7 arms PASS after the shape arm exposed that the late 80-bit hazard claims (both pass 118 load and pass 123 store) were appended AFTER the UNIT_HAZARDS flush at nativeize.py:7087 and so had never been recorded; fixed with _note123 appending to both lists"
+    ],
+    "pass124": [
+      "27 of 50 rows native on the copy, 25 shipped through the gate; 7 arms PASS; the arm bugs were the control reconstructing (declared uint32_t)0 and attributing a parameter to one callee"
+    ],
+    "panel": "panel_91 --reset after the installs: 622 live rows (was 654); the 4-row ready list is the known compile-failure singletons (10074380, 100ef4c0, 101a1580, 102d2840) - withdrawn and listed again",
+    "judge": "loop restarted for pass 124; store 11,945 rows judged, gold 4,874, trusted 4,855; LNK2019 unresolved externals still the named blocker"
   },
   "board": {
-    "native": 20681,
+    "native": 20702,
     "universe": 21505,
-    "native_pct": 96.2,
+    "native_pct": 96.3,
     "judged_gold": 4846,
-    "dll": "LINKED (21,831 objects)",
+    "dll": "LINKED (21,865 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20859
+    "units_on_disk": 20880
   },
-  "findings": "Fourteen units in two passes, and the interesting part is what kept trying to fool me. Pass 120's census sentence covered three mechanisms; only an instrumented copy that tagged each `return None` showed that, and only then could I say honestly which 10 rows a crossing rule was for. Pass 121's instrument sabotaged the wrong module and printed its own NameError as a result, and its price arm printed only rows that moved - so twelve unchanged rows looked like twelve refusals rather than what they were. Both times the answer was the same: put the switch in the copy you are testing, ask the shipping function, and print every row's actual reason, not just the interesting ones. The unifying defect is now four passes deep (112, 113, 115, 116, 118, 121): a station pre-judges a decision that an authority further down - or a header already in this repo - makes better. The question that keeps paying is not what does this rule refuse, but who else in this tree already answered it.",
-  "choices": "Typed only the eleven fields whose kind the generator can state truthfully and left drift (signed) and the three arrays out, because a false type is worse than padding; crossed all-or-nothing and separated decline from named refusal so an unfired rule cannot relabel a row; declared the alias in the unit's own header rather than weakening the classifier's Cow tell or renaming our generated layout; read the pure-helper set from xi_native.h so it cannot drift, with an unreadable header degrading to today's behaviour; kept every crossing logged in types/HAZARDS.csv. Left 100dc210 as a vendor lift rather than shipping a unit that its missing guest-call helper would strand at the compile gate. Rule and release committed and pushed separately, remote verified equal to local, judge store copied with each push; native and judged kept as two separate numbers.",
-  "next": "14 units booked (3 + 11) since the pass-119 board. In size order the remaining live classes: 58 rows `g->esp used beyond a push or a slot` (the dynamic-esp design), 126 rows across `callee 0xX not native yet` (re-measured dry a third time: 37 askable callees ship 0 - 41 distinct blockers), 33 `indirect bridge with a LITERAL target` (29 fail closed on a genuinely mixed declaration), 25 `guest plumbing left after rewrite` - now priced BY NAME as 16 rt_call_indirect + 9 rt_cpuid, which need a shim-side helper because rt_call_indirect takes a Guest*, 22+6 `a tail call leaves N register output(s)`, 16 `bridge target declares N inputs, the bridge hands M`, 13 `writes [sp0] the return address`, 12 x87 80-bit (3 wrf80 stores remain), 8 `callee reads/writes machine registers`, 7 `negative offset on self`. The hand-model class still holds 16 rows: 6 die because the adapter-disambiguation filter tests a property of the adapter rather than of each definition (a fixable one-rule change), 3 are guest models, and the rest wait on typed classes (CowIme*, JPEG, CowSehUnwindRequest) and missing guest-call helpers. Keep the judge queue draining (restarted for pass 121) and fix its LNK2019 unresolved-externals blocker so judged gold can move.",
-  "recorded_at": "2026-12-14 05:58 JST",
-  "recorded_at_commit": "e980a090"
+  "findings": "Forty-one units in three shipping passes plus one pass that shipped nothing and was still worth doing. The through-line is that a census sentence is a REPORT, not the state of the pipeline, and the two disagree in a way that only an instrumented copy can show: pass 122 found that 58 rows blamed on one sentence are two bails in one function, and that the cheap fix is safe for only 6 of them - so it is recorded and left alone rather than shipped to inflate a number. Pass 124 is pass 117 fixed by moving the question from the census to the station: 25 units, same class, same authorities, right name asked. And pass 123 is the one I would have missed without a control: the shape arm asserted hazard/text agreement and caught a claim that pass 118 had been appending after the flush - a hazard that had never actually been recorded, in four passes of units that were installed and counted as clean. A claim nobody can read is not a claim.",
+  "choices": "Left the 58-row esp class unshipped rather than take 6 units with a walk that would hand the caller an offset table with wrong numbers in it for the other 52; wrote the reasoning and the instruments so the pricing is not repeated. Shipped the 80-bit store only for the sanctioned address form and refused the struct-member case by name instead of letting it compile. Fixed the late-hazard bug for BOTH passes rather than only the one under test. In pass 124 kept the census sentence unchanged for rows still refused, and typed the filled zero by the declared type so a pointer parameter does not receive a bare 0u. Rule and release committed and pushed separately with the remote verified equal to local; the judge store copied with every push; native and judged kept as two separate numbers.",
+  "next": "Forty-one units booked since the pass-119 board (3 + 11 + 3 + 25). Fresh live panel after the installs: 622 rows (was 654). In size order: 58 `g->esp used beyond a push or a slot` (the esp-as-a-value redesign - now sub-classified, do not re-price it), 43+31+19+14+14+11 `callee/bridge 0xX not native yet` (re-measured dry a third time), 33 `indirect bridge with a LITERAL target` (29 fail closed on a genuinely mixed plain/arg_0xN declaration), 25+7 `guest plumbing left after rewrite` (16 rt_call_indirect + 9 rt_cpuid, both needing a shim-side helper because rt_call_indirect takes a Guest*), 22+6 `a tail call leaves N register output(s)`, 16 `bridge target declares N inputs, the bridge hands M`, 16 `no cow_fn body` (typed classes + missing guest-call helpers), 13 `writes [sp0] the return address`, 12+8 `callee reads/writes machine registers`, 7 `negative offset on self`. Keep the judge queue draining and fix its LNK2019 unresolved-externals blocker so judged gold can move.",
+  "recorded_at": "2026-12-14 06:28 JST",
+  "recorded_at_commit": "f8454280"
 }
