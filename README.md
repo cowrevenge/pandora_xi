@@ -179,49 +179,53 @@
 
 
 
+
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 69.8% native, 22.5% judged gold
+## Pandora XI: 72.3% native, 22.5% judged gold
 
-x64 DLL: LINKED (15,465 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 15,176 units on disk)
+x64 DLL: LINKED (16,039 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 15,704 units on disk)
 
 ```
-native   ##############......  69.8%  15,014 / 21,505 functions
+native   ##############......  72.3%  15,541 / 21,505 functions
 judged   #####...............  22.5%  4,846 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 15,014 | 69.8% |
-| of which judged gold | 4,846 | 32.3% |
-| compiled x64, not judged yet | 10,330 | 48.0% |
-| judged, failed (vendor lift is the reference) | 7,248 | 33.7% |
-| still vendor lift, not native yet | 6,491 | 30.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 15,541 | 72.3% |
+| of which judged gold | 4,846 | 31.2% |
+| compiled x64, not judged yet | 10,858 | 50.5% |
+| judged, failed (vendor lift is the reference) | 7,344 | 34.2% |
+| still vendor lift, not native yet | 5,964 | 27.7% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 162 still guest-shaped and listed) | 15,176 |
-| Registry entries (what nativeize shipped) | 15,176 |
+| Units on disk (generated, incl. 163 still guest-shaped and listed) | 15,704 |
+| Registry entries (what nativeize shipped) | 15,704 |
 | Classes typed / total known | 431 / 497 |
 | Fields typed (pointer / float / int) | 546 / 453 / 2,908 |
 | Unknown fields | 2,041 |
 | Conflicts | 1,015 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 135,055 |
+| HAZARDS.csv rows | 155,485 |
 
-Biggest blockers (top 6, units each): guest plumbing left after rewrite 854 | guest call: bridge target not native yet 750 | callee 0x10311bfb declares 1 input(s), the call  223 | SIMD state not modelled 152 | callee 0x102858b0 not native yet (cow_cdecl) 140 | callee 0x10312031 declares 3 input(s), the call  139
+Biggest blockers (top 6, units each): guest plumbing left after rewrite 889 | guest call: bridge target not native yet 750 | callee 0x10312031 reads/writes machine registers 158 | SIMD state not modelled 152 | callee 0x102858b0 not native yet (cow_cdecl) 140 | callee 0x1015e350 not native yet (cow_thiscall) 128
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: passes 48-51: the mirror crossing (integer into a declared pointer parameter), a call through a runtime target (vtable slot / import word / call reg), and cow_tailcall, +1590 native, +0 gold, x64 errors 0 -> 0
+Last pass: passes 48-51: the mirror crossing (integer into a declared pointer parameter), a call through a runtime target (vtable slot / import word / call reg), and cow_tailcall, +1593 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 15,176 ok / 0 fail, x86 15,176 ok / 0 fail.
+sabotage control. Compiled is a third: x64 15,704 ok / 0 fail, x86 15,704 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
+
 
 
 
