@@ -1,0 +1,21 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032814c.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "SaveTextureToFile_eh_handler_1032814c.h"
+#include "free_CxxFrameHandler_10316337_10316337.h"
+
+void SaveTextureToFile_eh_handler(uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[84];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    free_CxxFrameHandler_10316337(XI_CAST(unsigned char *, in_ecx), in_edx, 0x1034c468u, xi_ld32(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (8)), 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (16))), &pnx_callee_df, &pnx_callee_eax);
+    return;
+      return;
+/* COW_LIFTED END */
+}

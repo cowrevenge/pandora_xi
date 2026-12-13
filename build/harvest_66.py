@@ -37,6 +37,8 @@ CENSUS = os.path.join(ROOT, 'build', 'native_refusals.csv')
 REL = os.path.join(ROOT, 'build', 'released_66.json')
 DONE = os.path.join(ROOT, 'build', 'asked_66.json')
 LISTED_OUT = os.path.join(ROOT, 'notes', 'PASS66_LISTED.csv')
+SELECT_ALL = False          # True makes SELECT an AND (see main); wrappers set it when one phrase cannot
+                            # name the class without sweeping in rows the rule does not gate
 BUDGET = float(os.environ.get('HBUDGET', '210'))
 CHUNK = int(os.environ.get('HCHUNK', '300'))
 
@@ -79,9 +81,15 @@ def main():
     disk = installed_entries()
     asked = set(a.lower().rjust(8, '0') for a in load(DONE, []))
     live = []
+    # SELECT_ALL makes the selection AND rather than OR. The class "bridge target ... reads/writes machine
+    # registers" cannot be named by a single substring, because the DIRECT call path emits the same phrase
+    # ("callee 0xX reads/writes machine registers"); with ANY, asking for the bridge class would also sweep in
+    # 674 rows this rule does not gate and burn the harvest budget re-asking them.
+    def _match(why):
+        return all(s in why for s in SELECT) if SELECT_ALL else any(s in why for s in SELECT)
     for row in csv.DictReader(io.open(CENSUS, encoding='utf-8', newline='')):
         why = row.get('why') or ''
-        if not any(s in why for s in SELECT):
+        if not _match(why):
             continue
         e = (row.get('entry') or '').lower().replace('0x', '').lstrip('0')
         if not re.match(r'^[0-9a-f]{6,8}$', e):
