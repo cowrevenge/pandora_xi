@@ -104,7 +104,6 @@ guessing which callees are worth asking - is the thing that made the census stal
 
 
 def main():
-    import build as _b                                             # noqa: F401 (path setup only)
     units = rel('83a') + rel('83b') + rel('83c') + rel('83d')
     body = TEXT.format(mark=MARK, end=END, units=units)
     text = open(WORKLOG, encoding='utf-8', newline='').read()

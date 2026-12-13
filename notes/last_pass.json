@@ -1,28 +1,36 @@
 {
-  "class": "pass 82 a guest call helper with a computed target becomes a call through a function pointer (the residue pass 49 does not claim)",
-  "native_delta": 7,
+  "class": "pass 83 the dependency lane: install the gating callees nobody had asked the generator for, then re-ask the dependents the census still thinks are blocked",
+  "native_delta": 60,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "units_asked": 8,
-  "units_released": 7,
-  "plumbing_gate_rows": 173,
-  "guest_call_helper_rows": 95,
-  "control": "build/control_guestcall_82.py - 7 arms, OVERALL PASS",
+  "runs": {
+    "83a_callees": 120,
+    "83b_dependents": 60,
+    "83c_callees2": 118,
+    "83d_dependents2": 3
+  },
+  "released": {
+    "83a": 14,
+    "83b": 42,
+    "83c": 2,
+    "83d": 2
+  },
+  "rule_written": false,
   "board": {
-    "native": 19115,
+    "native": 19175,
     "universe": 21505,
-    "native_pct": 88.9,
+    "native_pct": 89.2,
     "judged_gold": 4846,
-    "dll": "LINKED (19,912 objects)",
+    "dll": "LINKED (19,973 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19293
+    "units_on_disk": 19353
   },
-  "findings": "The gate label was the lie: guest plumbing left after rewrite is 173 rows but several different mechanisms; priced by the SURVIVING FRAGMENT it is 95 guest-call-helper rows, 26 x87 helper and 24 runtime-helper rows. find_call_sites had been dropping every non-constant target outright (its own comment: an indirect target is the next pass), so the helper and g survived and the unit was refused for a shape nobody looked at. The interesting result is not the 7 units: the first version of the rule ran BEFORE pass 49 (call through a runtime target) and PREEMPTED it, shipping a one-argument call where pass 49 forwarded ecx. can-fail caught it as 7 rows that should not have changed; diffing 10001000 showed the dropped register. The fix was to make this rule the residue - it now asks indirect_helper_plan and stands down when pass 49 claims the shape - which cost nothing (population stayed 8, same 7 ship) and took can-fail to 58 identical / 0 differ. Two instrument bugs found on the way: a price script that assigned its refusal REASON to the boolean it tested (a non-empty string is truthy, so 102 were reported for a class of 8), and that script re-coding the plumbing predicate instead of asking the shipping call_site_indirect_plan.",
-  "choices": "All keeping the vendor read only and the numbers separate. (a) Where two rules can render the same site, the one losing fewer values wins and the other must ask it first - so this rule is the residue, tested in BOTH directions in the predicate arm. (b) cow_tailcall stays refused: silently dropping a tail call outputs is worse than a unit that waits. (c) A literal target that survived is treated as our mis-read, not as an unnameable target (pass 80 hunk E). (d) A row is asked only when EVERY helper site in it is accepted, so no release is credited to this pass while another blocker remains. (e) The 26 x87 and 24 runtime-helper rows were left for their own passes rather than swept in here.",
-  "next": "Next, in order. (1) Judge the 35 units released by passes 81-82 (todo in the queue; native and compiled counted, judged not). (2) The x87 helper sub-class of the plumbing gate, 26 rows, against docs/FLOAT_RULE.md. (3) runtime helper (the guest model leaking in), 24 rows. (4) 21 classes still short of a member because the miner never observed the offset (KO 39, CTkMsgWinData 24, VCalibrate2 12) - a miner-signal pass. (5) callee 0x10129e30 input count mismatch 67. (6) esp used beyond a push or a slot 58 (alloca family). (7) ambiguous this pointer 51.",
-  "recorded_at": "2026-12-13 21:51 JST",
-  "recorded_at_commit": "d66158da"
+  "findings": "The census is a snapshot of what was ASKED, so `callee not native yet` often means nobody ran the generator over the callee - not that the generator cannot. Installing 14 callees moved the ready-to-ask list from 33 rows to 60 and released 42 dependents: three times the direct yield, which is why this lane must be re-run after any rule pass. 20 gating callees have no vendor lift (0x1006adb0 gates 43 rows alone) and are unreachable while vendor is read only - recorded so the lane is priced net of them. After four waves the lane is exhausted (bridge target 43, other not-native 231). The biggest blocker is now ONE rule: `callee reads/writes machine registers` 1,065 rows, sole blocker for 1,006, with all 348 callees already installed - a conv_args register-mapping problem. Availability measured weakly (name in body: 461 all / 477 some / 127 none) and explicitly not trusted: the 319-row arity class died assuming a name match meant the value was there.",
+  "choices": "Ran the cheap lane to exhaustion before writing the register rule. A row is asked only when every dependency it names is installed, so a release cannot be credited to this pass while a blocker it did not clear remains. Two gated failures stay listed with the vendor lift as reference rather than patched (one is an sp0-slot row belonging to another class). Vendor untouched throughout; native and judged kept as separate numbers.",
+  "next": "Pass 84: conv_args register mapping for the 1,006 sole-blocker rows (ask the callee declaration per row; the price script is build/price_registers_84.py). Then `callee declares N inputs, site supplies M` 644, `guest plumbing left after rewrite` 160, `esp used beyond a push or a slot` 58, `ambiguous this pointer` 51, `touches [sp0]` 50. Keep the judge queue drained (todo ~7,900).",
+  "recorded_at": "2026-12-13 22:13 JST",
+  "recorded_at_commit": "31947f57"
 }

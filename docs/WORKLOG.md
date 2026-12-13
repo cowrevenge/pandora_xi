@@ -4626,5 +4626,63 @@ own populations, and the goal says take the class blocking the most, not the cla
 finished.
 
 <!-- PANDORA-PASS-82:END -->
+<!-- PANDORA-PASS-83:BEGIN -->
+
+## Pass 83 - the dependency lane: run the generator over callees nobody had asked it about
+
+**Why this class.** The census's biggest family was `callee ... not native yet`. Two sub-lanes looked
+identical on the board and were nothing alike once measured: 370 rows named a not-native dependency, but
+327 of them had it as their SOLE blocker, and 120 of those callees had a vendor lift sitting unread -
+which is the pass-32/33/79 finding restated: a census records only rows that were ASKED, so a callee
+becomes native only when somebody runs the generator over it. It is not always a missing capability.
+
+**What ran.** build/plan_dep_83.py built the two lists; build/harvest_83.py is a thin wrapper on the
+pass-66 producer with `HENTRIES` (the explicit list, because the census drops a row once it transpiles and
+a withdrawn row has no sentence left to select). Four bounded runs:
+
+  - 83a: 120 gating callees asked -> 15 shipped, 14 kept, 1 withdrawn (`101f9950`, `not native: sp0 slot`).
+  - 83b: re-ask the rows whose every dependency was then installed -> 60 asked, **42 shipped, 0 withdrawn**.
+  - 83c: a second callee wave (118 asked) -> 2 kept, 1 withdrawn. The lane is thin once the obvious
+    callees are in: the remaining ones are refused for their own reasons, not by absence of a request.
+  - 83d: 3 more dependents -> 2 shipped.
+
+Total **60 native units**, 0 withdrawn beyond the two above, all gated classify-clean plus compiling
+at x64 and x86. The cascade is visible in the numbers: installing 14 callees took the ready-to-ask list
+from 33 rows to 60, which released 42 units - **three times** what the callee install itself produced. That
+is why this lane is worth running again after any rule pass: rules make callees native, and the census
+never notices.
+
+**A refusal that is not a bug.** 20 gating callees have NO vendor lift at all (0x1006adb0 alone gates 43
+rows, 0x100fc3b0 7). Vendor is read only, so those rows are unreachable until somebody lifts the callee -
+recorded here so the next pass prices the lane net of them instead of re-asking them forever.
+
+**What the lane is now, measured.** After four waves the dependency class is exhausted as a cheap target:
+`bridge target not native yet` is down to 43 rows and `callee not native yet (other)` to 231, and the
+remaining callees refuse on their own merits. The board's biggest blocker is no longer a dependency at
+all - it is one rule:
+
+  - `callee reads/writes machine registers` **1,065 rows, and for 1,006 of them it is the ONLY blocker**;
+    all 348 distinct callees are ALREADY installed (build/price_registers_84.py). So this is a mapping
+    problem in `conv_args`, not a dependency problem: the callee declares in_eax / machine_ebx / out_edx
+    and the call site does not hand them over. Register demand across those rows:
+    edx 2,336 / esi 2,268 / edi 1,858 / ebx 1,370 / eax 1,367 / ecx 1,176 / ebp 1,085.
+  - Availability at the site, measured the honest way and stated as weak until a rule proves it: every
+    named register appears as a name in the body for 461 rows, some for 477, none for 127. A name match is
+    NOT proof the value is the right one - the 319-row arity class died on exactly that assumption (0 of
+    319 releasable, 246 owed a value the callee actually reads) - so pass 84 must ask the callee's own
+    declaration per row, not grep.
+  - Then `callee declares N inputs, the site supplies M` 644, `guest plumbing left after rewrite` 160,
+    `esp used beyond a push or a slot` 58, `ambiguous this pointer` 51, `touches [sp0]` 50.
+
+**Choices made without asking.** (a) Ran the cheap lane to exhaustion before writing the register rule,
+because a rule pass is expensive and the census had been stale since pass 79. (b) A row is asked only when
+EVERY dependency it names is installed, so no release is credited to this pass while a blocker it did not
+clear remains. (c) The 118-callee second wave was kept even though it yielded 2, because the alternative -
+guessing which callees are worth asking - is the thing that made the census stale in the first place.
+(d) The two withdrawn units stay listed with the vendor lift as reference rather than patched, since one
+`sp0 slot` row is a different class and this pass is not its owner.
+
+<!-- PANDORA-PASS-83:END -->
+
 
 
