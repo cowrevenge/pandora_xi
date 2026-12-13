@@ -23,14 +23,18 @@ _Static_assert(offsetof(struct ActorTechLoadPollingTask, field_0x34) == 0x34, "A
 _Static_assert(offsetof(struct ActorTechLoadPollingTask, field_0x38) == 0x38, "ActorTechLoadPollingTask.field_0x38");
 _Static_assert(offsetof(struct ActorTechLoadPollingTask, field_0x74) == 0x74, "ActorTechLoadPollingTask.field_0x74");
 _Static_assert(offsetof(struct ActorTechLoadPollingTask, field_0x7c) == 0x7c, "ActorTechLoadPollingTask.field_0x7c");
-/* CAcc (5 fields, size 28) */
+/* CAcc (7 fields, size 28) */
 _Static_assert(offsetof(struct CAcc, field_0x0) == 0x0, "CAcc.field_0x0");
+_Static_assert(offsetof(struct CAcc, field_0x4) == 0x4, "CAcc.field_0x4");
+_Static_assert(offsetof(struct CAcc, field_0x8) == 0x8, "CAcc.field_0x8");
 _Static_assert(offsetof(struct CAcc, field_0xc) == 0xc, "CAcc.field_0xc");
 _Static_assert(offsetof(struct CAcc, field_0x10) == 0x10, "CAcc.field_0x10");
 _Static_assert(offsetof(struct CAcc, field_0x14) == 0x14, "CAcc.field_0x14");
 _Static_assert(offsetof(struct CAcc, field_0x18) == 0x18, "CAcc.field_0x18");
-/* CApp (14 fields, size 148) */
+/* CApp (16 fields, size 148) */
 _Static_assert(offsetof(struct CApp, field_0x0) == 0x0, "CApp.field_0x0");
+_Static_assert(offsetof(struct CApp, field_0x4) == 0x4, "CApp.field_0x4");
+_Static_assert(offsetof(struct CApp, field_0x8) == 0x8, "CApp.field_0x8");
 _Static_assert(offsetof(struct CApp, field_0xc) == 0xc, "CApp.field_0xc");
 _Static_assert(offsetof(struct CApp, field_0x14) == 0x14, "CApp.field_0x14");
 _Static_assert(offsetof(struct CApp, field_0x18) == 0x18, "CApp.field_0x18");
@@ -82,27 +86,32 @@ _Static_assert(offsetof(struct CBaseVideoRenderer, field_0x14c) == 0x14c, "CBase
 _Static_assert(offsetof(struct CBaseVideoRenderer, field_0x150) == 0x150, "CBaseVideoRenderer.field_0x150");
 _Static_assert(offsetof(struct CBaseVideoRenderer, field_0x154) == 0x154, "CBaseVideoRenderer.field_0x154");
 _Static_assert(offsetof(struct CBaseVideoRenderer, field_0x158) == 0x158, "CBaseVideoRenderer.field_0x158");
-/* CIwConfirm (3 fields, size 56) */
+/* CIwConfirm (4 fields, size 56) */
+_Static_assert(offsetof(struct CIwConfirm, field_0x8) == 0x8, "CIwConfirm.field_0x8");
 _Static_assert(offsetof(struct CIwConfirm, field_0x14) == 0x14, "CIwConfirm.field_0x14");
 _Static_assert(offsetof(struct CIwConfirm, field_0x30) == 0x30, "CIwConfirm.field_0x30");
 _Static_assert(offsetof(struct CIwConfirm, field_0x34) == 0x34, "CIwConfirm.field_0x34");
-/* CIwFaceMenu (4 fields, size 32) */
+/* CIwFaceMenu (5 fields, size 32) */
 _Static_assert(offsetof(struct CIwFaceMenu, field_0x0) == 0x0, "CIwFaceMenu.field_0x0");
+_Static_assert(offsetof(struct CIwFaceMenu, field_0x8) == 0x8, "CIwFaceMenu.field_0x8");
 _Static_assert(offsetof(struct CIwFaceMenu, field_0x14) == 0x14, "CIwFaceMenu.field_0x14");
 _Static_assert(offsetof(struct CIwFaceMenu, field_0x18) == 0x18, "CIwFaceMenu.field_0x18");
 _Static_assert(offsetof(struct CIwFaceMenu, field_0x1c) == 0x1c, "CIwFaceMenu.field_0x1c");
 _Static_assert(sizeof(struct CIwFaceMenu) == 32, "size CIwFaceMenu");
-/* CIwHairMenu (4 fields, size 32) */
+/* CIwHairMenu (5 fields, size 32) */
 _Static_assert(offsetof(struct CIwHairMenu, field_0x0) == 0x0, "CIwHairMenu.field_0x0");
+_Static_assert(offsetof(struct CIwHairMenu, field_0x8) == 0x8, "CIwHairMenu.field_0x8");
 _Static_assert(offsetof(struct CIwHairMenu, field_0x14) == 0x14, "CIwHairMenu.field_0x14");
 _Static_assert(offsetof(struct CIwHairMenu, field_0x18) == 0x18, "CIwHairMenu.field_0x18");
 _Static_assert(offsetof(struct CIwHairMenu, field_0x1c) == 0x1c, "CIwHairMenu.field_0x1c");
 _Static_assert(sizeof(struct CIwHairMenu) == 32, "size CIwHairMenu");
-/* CIwHnCancel (2 fields, size 28) */
+/* CIwHnCancel (3 fields, size 28) */
+_Static_assert(offsetof(struct CIwHnCancel, field_0x8) == 0x8, "CIwHnCancel.field_0x8");
 _Static_assert(offsetof(struct CIwHnCancel, field_0x14) == 0x14, "CIwHnCancel.field_0x14");
 _Static_assert(offsetof(struct CIwHnCancel, field_0x18) == 0x18, "CIwHnCancel.field_0x18");
 _Static_assert(sizeof(struct CIwHnCancel) == 28, "size CIwHnCancel");
-/* CIwHnHead (11 fields, size 3144) */
+/* CIwHnHead (12 fields, size 3144) */
+_Static_assert(offsetof(struct CIwHnHead, field_0x8) == 0x8, "CIwHnHead.field_0x8");
 _Static_assert(offsetof(struct CIwHnHead, field_0x14) == 0x14, "CIwHnHead.field_0x14");
 _Static_assert(offsetof(struct CIwHnHead, field_0x18) == 0x18, "CIwHnHead.field_0x18");
 _Static_assert(offsetof(struct CIwHnHead, field_0x1c) == 0x1c, "CIwHnHead.field_0x1c");
@@ -115,18 +124,21 @@ _Static_assert(offsetof(struct CIwHnHead, field_0x34) == 0x34, "CIwHnHead.field_
 _Static_assert(offsetof(struct CIwHnHead, field_0x38) == 0x38, "CIwHnHead.field_0x38");
 _Static_assert(offsetof(struct CIwHnHead, field_0xc40) == 0xc40, "CIwHnHead.field_0xc40");
 _Static_assert(sizeof(struct CIwHnHead) == 3144, "size CIwHnHead");
-/* CIwHnList (7 fields, size 1112) */
+/* CIwHnList (9 fields, size 1112) */
 _Static_assert(offsetof(struct CIwHnList, field_0x0) == 0x0, "CIwHnList.field_0x0");
+_Static_assert(offsetof(struct CIwHnList, field_0x8) == 0x8, "CIwHnList.field_0x8");
 _Static_assert(offsetof(struct CIwHnList, field_0x18) == 0x18, "CIwHnList.field_0x18");
 _Static_assert(offsetof(struct CIwHnList, field_0x1c) == 0x1c, "CIwHnList.field_0x1c");
 _Static_assert(offsetof(struct CIwHnList, field_0x48) == 0x48, "CIwHnList.field_0x48");
 _Static_assert(offsetof(struct CIwHnList, field_0x4c) == 0x4c, "CIwHnList.field_0x4c");
 _Static_assert(sizeof(struct CIwHnList) == 1112, "size CIwHnList");
-/* CIwHnListNew (1 fields, size 32) */
+/* CIwHnListNew (2 fields, size 32) */
+_Static_assert(offsetof(struct CIwHnListNew, field_0x8) == 0x8, "CIwHnListNew.field_0x8");
 _Static_assert(offsetof(struct CIwHnListNew, field_0x18) == 0x18, "CIwHnListNew.field_0x18");
 _Static_assert(sizeof(struct CIwHnListNew) == 32, "size CIwHnListNew");
-/* CIwHnName (9 fields, size 56) */
+/* CIwHnName (11 fields, size 56) */
 _Static_assert(offsetof(struct CIwHnName, field_0x0) == 0x0, "CIwHnName.field_0x0");
+_Static_assert(offsetof(struct CIwHnName, field_0x8) == 0x8, "CIwHnName.field_0x8");
 _Static_assert(offsetof(struct CIwHnName, field_0xc) == 0xc, "CIwHnName.field_0xc");
 _Static_assert(offsetof(struct CIwHnName, field_0xe) == 0xe, "CIwHnName.field_0xe");
 _Static_assert(offsetof(struct CIwHnName, field_0x24) == 0x24, "CIwHnName.field_0x24");
@@ -135,27 +147,32 @@ _Static_assert(offsetof(struct CIwHnName, field_0x2c) == 0x2c, "CIwHnName.field_
 _Static_assert(offsetof(struct CIwHnName, field_0x30) == 0x30, "CIwHnName.field_0x30");
 _Static_assert(offsetof(struct CIwHnName, field_0x34) == 0x34, "CIwHnName.field_0x34");
 _Static_assert(sizeof(struct CIwHnName) == 56, "size CIwHnName");
-/* CIwHnWarning (2 fields, size 40) */
+/* CIwHnWarning (3 fields, size 40) */
+_Static_assert(offsetof(struct CIwHnWarning, field_0x8) == 0x8, "CIwHnWarning.field_0x8");
 _Static_assert(offsetof(struct CIwHnWarning, field_0x14) == 0x14, "CIwHnWarning.field_0x14");
 _Static_assert(sizeof(struct CIwHnWarning) == 40, "size CIwHnWarning");
-/* CIwHnYesNo (7 fields, size 84) */
+/* CIwHnYesNo (8 fields, size 84) */
+_Static_assert(offsetof(struct CIwHnYesNo, field_0x8) == 0x8, "CIwHnYesNo.field_0x8");
 _Static_assert(offsetof(struct CIwHnYesNo, field_0x14) == 0x14, "CIwHnYesNo.field_0x14");
 _Static_assert(offsetof(struct CIwHnYesNo, field_0x18) == 0x18, "CIwHnYesNo.field_0x18");
 _Static_assert(offsetof(struct CIwHnYesNo, field_0x2c) == 0x2c, "CIwHnYesNo.field_0x2c");
 _Static_assert(offsetof(struct CIwHnYesNo, field_0x30) == 0x30, "CIwHnYesNo.field_0x30");
 _Static_assert(sizeof(struct CIwHnYesNo) == 84, "size CIwHnYesNo");
-/* CIwJobsMenu (4 fields, size 32) */
+/* CIwJobsMenu (5 fields, size 32) */
 _Static_assert(offsetof(struct CIwJobsMenu, field_0x0) == 0x0, "CIwJobsMenu.field_0x0");
+_Static_assert(offsetof(struct CIwJobsMenu, field_0x8) == 0x8, "CIwJobsMenu.field_0x8");
 _Static_assert(offsetof(struct CIwJobsMenu, field_0x14) == 0x14, "CIwJobsMenu.field_0x14");
 _Static_assert(offsetof(struct CIwJobsMenu, field_0x18) == 0x18, "CIwJobsMenu.field_0x18");
 _Static_assert(offsetof(struct CIwJobsMenu, field_0x1c) == 0x1c, "CIwJobsMenu.field_0x1c");
 _Static_assert(sizeof(struct CIwJobsMenu) == 32, "size CIwJobsMenu");
-/* CIwLicenceMenu (2 fields, size 32) */
+/* CIwLicenceMenu (3 fields, size 32) */
+_Static_assert(offsetof(struct CIwLicenceMenu, field_0x8) == 0x8, "CIwLicenceMenu.field_0x8");
 _Static_assert(offsetof(struct CIwLicenceMenu, field_0x18) == 0x18, "CIwLicenceMenu.field_0x18");
 _Static_assert(offsetof(struct CIwLicenceMenu, field_0x1c) == 0x1c, "CIwLicenceMenu.field_0x1c");
 _Static_assert(sizeof(struct CIwLicenceMenu) == 32, "size CIwLicenceMenu");
-/* CIwNameMenu (8 fields, size 52) */
+/* CIwNameMenu (10 fields, size 52) */
 _Static_assert(offsetof(struct CIwNameMenu, field_0x0) == 0x0, "CIwNameMenu.field_0x0");
+_Static_assert(offsetof(struct CIwNameMenu, field_0x8) == 0x8, "CIwNameMenu.field_0x8");
 _Static_assert(offsetof(struct CIwNameMenu, field_0xc) == 0xc, "CIwNameMenu.field_0xc");
 _Static_assert(offsetof(struct CIwNameMenu, field_0xe) == 0xe, "CIwNameMenu.field_0xe");
 _Static_assert(offsetof(struct CIwNameMenu, field_0x14) == 0x14, "CIwNameMenu.field_0x14");
@@ -164,13 +181,15 @@ _Static_assert(offsetof(struct CIwNameMenu, field_0x28) == 0x28, "CIwNameMenu.fi
 _Static_assert(offsetof(struct CIwNameMenu, field_0x2c) == 0x2c, "CIwNameMenu.field_0x2c");
 _Static_assert(offsetof(struct CIwNameMenu, field_0x30) == 0x30, "CIwNameMenu.field_0x30");
 _Static_assert(sizeof(struct CIwNameMenu) == 52, "size CIwNameMenu");
-/* CIwOkMenu (7 fields, size 608) */
+/* CIwOkMenu (8 fields, size 608) */
+_Static_assert(offsetof(struct CIwOkMenu, field_0x8) == 0x8, "CIwOkMenu.field_0x8");
 _Static_assert(offsetof(struct CIwOkMenu, field_0x14) == 0x14, "CIwOkMenu.field_0x14");
 _Static_assert(offsetof(struct CIwOkMenu, field_0x18) == 0x18, "CIwOkMenu.field_0x18");
 _Static_assert(offsetof(struct CIwOkMenu, field_0x24b) == 0x24b, "CIwOkMenu.field_0x24b");
 _Static_assert(offsetof(struct CIwOkMenu, field_0x258) == 0x258, "CIwOkMenu.field_0x258");
 _Static_assert(offsetof(struct CIwOkMenu, field_0x25c) == 0x25c, "CIwOkMenu.field_0x25c");
-/* CIwOnePic (8 fields, size 56) */
+/* CIwOnePic (9 fields, size 56) */
+_Static_assert(offsetof(struct CIwOnePic, field_0x8) == 0x8, "CIwOnePic.field_0x8");
 _Static_assert(offsetof(struct CIwOnePic, field_0x18) == 0x18, "CIwOnePic.field_0x18");
 _Static_assert(offsetof(struct CIwOnePic, field_0x1c) == 0x1c, "CIwOnePic.field_0x1c");
 _Static_assert(offsetof(struct CIwOnePic, field_0x20) == 0x20, "CIwOnePic.field_0x20");
@@ -180,26 +199,32 @@ _Static_assert(offsetof(struct CIwOnePic, field_0x2c) == 0x2c, "CIwOnePic.field_
 _Static_assert(offsetof(struct CIwOnePic, field_0x30) == 0x30, "CIwOnePic.field_0x30");
 _Static_assert(offsetof(struct CIwOnePic, field_0x34) == 0x34, "CIwOnePic.field_0x34");
 _Static_assert(sizeof(struct CIwOnePic) == 56, "size CIwOnePic");
-/* CIwPassMenu (5 fields, size 60) */
+/* CIwPassMenu (6 fields, size 60) */
+_Static_assert(offsetof(struct CIwPassMenu, field_0x8) == 0x8, "CIwPassMenu.field_0x8");
 _Static_assert(offsetof(struct CIwPassMenu, field_0x14) == 0x14, "CIwPassMenu.field_0x14");
 _Static_assert(offsetof(struct CIwPassMenu, field_0x18) == 0x18, "CIwPassMenu.field_0x18");
 _Static_assert(offsetof(struct CIwPassMenu, field_0x28) == 0x28, "CIwPassMenu.field_0x28");
 _Static_assert(offsetof(struct CIwPassMenu, field_0x38) == 0x38, "CIwPassMenu.field_0x38");
 _Static_assert(sizeof(struct CIwPassMenu) == 60, "size CIwPassMenu");
-/* CIwPatchSub1 (3 fields, size 1556) */
+/* CIwPatchSub1 (4 fields, size 1556) */
+_Static_assert(offsetof(struct CIwPatchSub1, field_0x8) == 0x8, "CIwPatchSub1.field_0x8");
 _Static_assert(sizeof(struct CIwPatchSub1) == 1556, "size CIwPatchSub1");
-/* CIwPatchSub2 (2 fields, size 280) */
+/* CIwPatchSub2 (3 fields, size 280) */
+_Static_assert(offsetof(struct CIwPatchSub2, field_0x8) == 0x8, "CIwPatchSub2.field_0x8");
 _Static_assert(offsetof(struct CIwPatchSub2, field_0x14) == 0x14, "CIwPatchSub2.field_0x14");
 _Static_assert(sizeof(struct CIwPatchSub2) == 280, "size CIwPatchSub2");
-/* CIwPatchSub3 (3 fields, size 292) */
+/* CIwPatchSub3 (4 fields, size 292) */
+_Static_assert(offsetof(struct CIwPatchSub3, field_0x8) == 0x8, "CIwPatchSub3.field_0x8");
 _Static_assert(offsetof(struct CIwPatchSub3, field_0x14) == 0x14, "CIwPatchSub3.field_0x14");
 _Static_assert(offsetof(struct CIwPatchSub3, field_0x18) == 0x18, "CIwPatchSub3.field_0x18");
 _Static_assert(sizeof(struct CIwPatchSub3) == 292, "size CIwPatchSub3");
-/* CIwPatchSub4 (1 fields, size 312) */
+/* CIwPatchSub4 (3 fields, size 312) */
+_Static_assert(offsetof(struct CIwPatchSub4, field_0x8) == 0x8, "CIwPatchSub4.field_0x8");
 _Static_assert(offsetof(struct CIwPatchSub4, field_0x14) == 0x14, "CIwPatchSub4.field_0x14");
 _Static_assert(sizeof(struct CIwPatchSub4) == 312, "size CIwPatchSub4");
-/* CIwRaceMenu (5 fields, size 36) */
+/* CIwRaceMenu (6 fields, size 36) */
 _Static_assert(offsetof(struct CIwRaceMenu, field_0x0) == 0x0, "CIwRaceMenu.field_0x0");
+_Static_assert(offsetof(struct CIwRaceMenu, field_0x8) == 0x8, "CIwRaceMenu.field_0x8");
 _Static_assert(offsetof(struct CIwRaceMenu, field_0x14) == 0x14, "CIwRaceMenu.field_0x14");
 _Static_assert(offsetof(struct CIwRaceMenu, field_0x18) == 0x18, "CIwRaceMenu.field_0x18");
 _Static_assert(offsetof(struct CIwRaceMenu, field_0x1c) == 0x1c, "CIwRaceMenu.field_0x1c");
@@ -215,8 +240,9 @@ _Static_assert(offsetof(struct CIwSelectMenu, field_0xb6c) == 0xb6c, "CIwSelectM
 _Static_assert(offsetof(struct CIwSelectMenu, field_0xb70) == 0xb70, "CIwSelectMenu.field_0xb70");
 _Static_assert(offsetof(struct CIwSelectMenu, field_0xb74) == 0xb74, "CIwSelectMenu.field_0xb74");
 _Static_assert(sizeof(struct CIwSelectMenu) == 3296, "size CIwSelectMenu");
-/* CIwServMenu (10 fields, size 76) */
+/* CIwServMenu (12 fields, size 76) */
 _Static_assert(offsetof(struct CIwServMenu, field_0x0) == 0x0, "CIwServMenu.field_0x0");
+_Static_assert(offsetof(struct CIwServMenu, field_0x8) == 0x8, "CIwServMenu.field_0x8");
 _Static_assert(offsetof(struct CIwServMenu, field_0xc) == 0xc, "CIwServMenu.field_0xc");
 _Static_assert(offsetof(struct CIwServMenu, field_0xe) == 0xe, "CIwServMenu.field_0xe");
 _Static_assert(offsetof(struct CIwServMenu, field_0x14) == 0x14, "CIwServMenu.field_0x14");
@@ -226,33 +252,39 @@ _Static_assert(offsetof(struct CIwServMenu, field_0x30) == 0x30, "CIwServMenu.fi
 _Static_assert(offsetof(struct CIwServMenu, field_0x34) == 0x34, "CIwServMenu.field_0x34");
 _Static_assert(offsetof(struct CIwServMenu, field_0x38) == 0x38, "CIwServMenu.field_0x38");
 _Static_assert(sizeof(struct CIwServMenu) == 76, "size CIwServMenu");
-/* CIwSizeMenu (4 fields, size 32) */
+/* CIwSizeMenu (5 fields, size 32) */
 _Static_assert(offsetof(struct CIwSizeMenu, field_0x0) == 0x0, "CIwSizeMenu.field_0x0");
+_Static_assert(offsetof(struct CIwSizeMenu, field_0x8) == 0x8, "CIwSizeMenu.field_0x8");
 _Static_assert(offsetof(struct CIwSizeMenu, field_0x14) == 0x14, "CIwSizeMenu.field_0x14");
 _Static_assert(offsetof(struct CIwSizeMenu, field_0x18) == 0x18, "CIwSizeMenu.field_0x18");
 _Static_assert(offsetof(struct CIwSizeMenu, field_0x1c) == 0x1c, "CIwSizeMenu.field_0x1c");
 _Static_assert(sizeof(struct CIwSizeMenu) == 32, "size CIwSizeMenu");
-/* CIwTopMenu (2 fields, size 60) */
+/* CIwTopMenu (3 fields, size 60) */
+_Static_assert(offsetof(struct CIwTopMenu, field_0x8) == 0x8, "CIwTopMenu.field_0x8");
 _Static_assert(offsetof(struct CIwTopMenu, field_0x14) == 0x14, "CIwTopMenu.field_0x14");
 _Static_assert(offsetof(struct CIwTopMenu, field_0x18) == 0x18, "CIwTopMenu.field_0x18");
 _Static_assert(sizeof(struct CIwTopMenu) == 60, "size CIwTopMenu");
-/* CIwTownMenu (4 fields, size 36) */
+/* CIwTownMenu (5 fields, size 36) */
+_Static_assert(offsetof(struct CIwTownMenu, field_0x8) == 0x8, "CIwTownMenu.field_0x8");
 _Static_assert(offsetof(struct CIwTownMenu, field_0x14) == 0x14, "CIwTownMenu.field_0x14");
 _Static_assert(offsetof(struct CIwTownMenu, field_0x18) == 0x18, "CIwTownMenu.field_0x18");
 _Static_assert(offsetof(struct CIwTownMenu, field_0x1c) == 0x1c, "CIwTownMenu.field_0x1c");
 _Static_assert(offsetof(struct CIwTownMenu, field_0x20) == 0x20, "CIwTownMenu.field_0x20");
 _Static_assert(sizeof(struct CIwTownMenu) == 36, "size CIwTownMenu");
-/* CIwVerUpMenu (4 fields, size 42432) */
+/* CIwVerUpMenu (5 fields, size 42432) */
+_Static_assert(offsetof(struct CIwVerUpMenu, field_0x8) == 0x8, "CIwVerUpMenu.field_0x8");
 _Static_assert(offsetof(struct CIwVerUpMenu, field_0x14) == 0x14, "CIwVerUpMenu.field_0x14");
 _Static_assert(offsetof(struct CIwVerUpMenu, field_0x18) == 0x18, "CIwVerUpMenu.field_0x18");
 _Static_assert(offsetof(struct CIwVerUpMenu, field_0x1c) == 0x1c, "CIwVerUpMenu.field_0x1c");
 _Static_assert(offsetof(struct CIwVerUpMenu, field_0xa5bc) == 0xa5bc, "CIwVerUpMenu.field_0xa5bc");
-/* CIwWarnMenu (3 fields, size 288) */
+/* CIwWarnMenu (4 fields, size 288) */
+_Static_assert(offsetof(struct CIwWarnMenu, field_0x8) == 0x8, "CIwWarnMenu.field_0x8");
 _Static_assert(offsetof(struct CIwWarnMenu, field_0x14) == 0x14, "CIwWarnMenu.field_0x14");
 _Static_assert(offsetof(struct CIwWarnMenu, field_0x18) == 0x18, "CIwWarnMenu.field_0x18");
 _Static_assert(sizeof(struct CIwWarnMenu) == 288, "size CIwWarnMenu");
-/* CIwYesNoMenu (19 fields, size 42568) */
+/* CIwYesNoMenu (20 fields, size 42568) */
 _Static_assert(offsetof(struct CIwYesNoMenu, field_0x0) == 0x0, "CIwYesNoMenu.field_0x0");
+_Static_assert(offsetof(struct CIwYesNoMenu, field_0x8) == 0x8, "CIwYesNoMenu.field_0x8");
 _Static_assert(offsetof(struct CIwYesNoMenu, field_0x14) == 0x14, "CIwYesNoMenu.field_0x14");
 _Static_assert(offsetof(struct CIwYesNoMenu, field_0x18) == 0x18, "CIwYesNoMenu.field_0x18");
 _Static_assert(offsetof(struct CIwYesNoMenu, field_0x30) == 0x30, "CIwYesNoMenu.field_0x30");
@@ -266,15 +298,18 @@ _Static_assert(offsetof(struct CIwYesNoMenu, field_0xa5e8) == 0xa5e8, "CIwYesNoM
 _Static_assert(offsetof(struct CIwYesNoMenu, field_0xa63f) == 0xa63f, "CIwYesNoMenu.field_0xa63f");
 _Static_assert(offsetof(struct CIwYesNoMenu, field_0xa640) == 0xa640, "CIwYesNoMenu.field_0xa640");
 _Static_assert(offsetof(struct CIwYesNoMenu, field_0xa644) == 0xa644, "CIwYesNoMenu.field_0xa644");
-/* CKaTarget (6 fields, size 38) */
+/* CKaTarget (8 fields, size 38) */
 _Static_assert(offsetof(struct CKaTarget, field_0x0) == 0x0, "CKaTarget.field_0x0");
+_Static_assert(offsetof(struct CKaTarget, field_0x4) == 0x4, "CKaTarget.field_0x4");
+_Static_assert(offsetof(struct CKaTarget, m_pAtelWork) == 0x8, "CKaTarget.m_pAtelWork");
 _Static_assert(offsetof(struct CKaTarget, field_0xc) == 0xc, "CKaTarget.field_0xc");
 _Static_assert(offsetof(struct CKaTarget, field_0x20) == 0x20, "CKaTarget.field_0x20");
 _Static_assert(offsetof(struct CKaTarget, field_0x21) == 0x21, "CKaTarget.field_0x21");
 _Static_assert(offsetof(struct CKaTarget, field_0x22) == 0x22, "CKaTarget.field_0x22");
 _Static_assert(offsetof(struct CKaTarget, field_0x24) == 0x24, "CKaTarget.field_0x24");
-/* CMediaSample (5 fields, size 232) */
+/* CMediaSample (6 fields, size 232) */
 _Static_assert(offsetof(struct CMediaSample, field_0x0) == 0x0, "CMediaSample.field_0x0");
+_Static_assert(offsetof(struct CMediaSample, field_0x8) == 0x8, "CMediaSample.field_0x8");
 _Static_assert(offsetof(struct CMediaSample, field_0xc) == 0xc, "CMediaSample.field_0xc");
 _Static_assert(offsetof(struct CMediaSample, field_0x10) == 0x10, "CMediaSample.field_0x10");
 _Static_assert(offsetof(struct CMediaSample, field_0xe0) == 0xe0, "CMediaSample.field_0xe0");
@@ -298,10 +333,10 @@ _Static_assert(offsetof(struct CMoDX, field_0xeb8) == 0xeb8, "CMoDX.field_0xeb8"
 _Static_assert(offsetof(struct CMoDX, field_0xebc) == 0xebc, "CMoDX.field_0xebc");
 _Static_assert(offsetof(struct CMoDX, field_0xec0) == 0xec0, "CMoDX.field_0xec0");
 _Static_assert(offsetof(struct CMoDX, field_0xec4) == 0xec4, "CMoDX.field_0xec4");
-/* CMoDxStatusMng (2 fields, size 16) */
+/* CMoDxStatusMng (3 fields, size 16) */
 _Static_assert(offsetof(struct CMoDxStatusMng, field_0x0) == 0x0, "CMoDxStatusMng.field_0x0");
 _Static_assert(offsetof(struct CMoDxStatusMng, field_0xc) == 0xc, "CMoDxStatusMng.field_0xc");
-/* CMoOcclusionMng (4 fields, size 28) */
+/* CMoOcclusionMng (5 fields, size 28) */
 _Static_assert(offsetof(struct CMoOcclusionMng, field_0x0) == 0x0, "CMoOcclusionMng.field_0x0");
 _Static_assert(offsetof(struct CMoOcclusionMng, field_0xc) == 0xc, "CMoOcclusionMng.field_0xc");
 _Static_assert(offsetof(struct CMoOcclusionMng, field_0x10) == 0x10, "CMoOcclusionMng.field_0x10");
@@ -336,24 +371,29 @@ _Static_assert(offsetof(struct CMoProcessor, field_0xa9c) == 0xa9c, "CMoProcesso
 _Static_assert(offsetof(struct CMoProcessor, field_0xba0) == 0xba0, "CMoProcessor.field_0xba0");
 _Static_assert(offsetof(struct CMoProcessor, field_0xba4) == 0xba4, "CMoProcessor.field_0xba4");
 _Static_assert(offsetof(struct CMoProcessor, field_0xbac) == 0xbac, "CMoProcessor.field_0xbac");
-/* CShader (4 fields, size 24) */
+/* CShader (6 fields, size 24) */
 _Static_assert(offsetof(struct CShader, field_0x0) == 0x0, "CShader.field_0x0");
+_Static_assert(offsetof(struct CShader, field_0x4) == 0x4, "CShader.field_0x4");
+_Static_assert(offsetof(struct CShader, field_0x8) == 0x8, "CShader.field_0x8");
 _Static_assert(offsetof(struct CShader, field_0x14) == 0x14, "CShader.field_0x14");
-/* CTkBattleMode (6 fields, size 100) */
+/* CTkBattleMode (7 fields, size 100) */
 _Static_assert(offsetof(struct CTkBattleMode, field_0x0) == 0x0, "CTkBattleMode.field_0x0");
+_Static_assert(offsetof(struct CTkBattleMode, field_0x8) == 0x8, "CTkBattleMode.field_0x8");
 _Static_assert(offsetof(struct CTkBattleMode, field_0x50) == 0x50, "CTkBattleMode.field_0x50");
 _Static_assert(offsetof(struct CTkBattleMode, field_0x52) == 0x52, "CTkBattleMode.field_0x52");
 _Static_assert(offsetof(struct CTkBattleMode, field_0x53) == 0x53, "CTkBattleMode.field_0x53");
 _Static_assert(offsetof(struct CTkBattleMode, field_0x54) == 0x54, "CTkBattleMode.field_0x54");
 _Static_assert(offsetof(struct CTkBattleMode, field_0x60) == 0x60, "CTkBattleMode.field_0x60");
-/* CTkChat (4 fields, size 28) */
+/* CTkChat (5 fields, size 28) */
 _Static_assert(offsetof(struct CTkChat, field_0x0) == 0x0, "CTkChat.field_0x0");
+_Static_assert(offsetof(struct CTkChat, field_0x8) == 0x8, "CTkChat.field_0x8");
 _Static_assert(offsetof(struct CTkChat, field_0x14) == 0x14, "CTkChat.field_0x14");
 _Static_assert(offsetof(struct CTkChat, field_0x16) == 0x16, "CTkChat.field_0x16");
 _Static_assert(offsetof(struct CTkChat, field_0x18) == 0x18, "CTkChat.field_0x18");
 _Static_assert(sizeof(struct CTkChat) == 28, "size CTkChat");
-/* CTkDbAccount (17 fields, size 340) */
+/* CTkDbAccount (19 fields, size 340) */
 _Static_assert(offsetof(struct CTkDbAccount, field_0x0) == 0x0, "CTkDbAccount.field_0x0");
+_Static_assert(offsetof(struct CTkDbAccount, field_0x8) == 0x8, "CTkDbAccount.field_0x8");
 _Static_assert(offsetof(struct CTkDbAccount, field_0x14) == 0x14, "CTkDbAccount.field_0x14");
 _Static_assert(offsetof(struct CTkDbAccount, field_0x15) == 0x15, "CTkDbAccount.field_0x15");
 _Static_assert(offsetof(struct CTkDbAccount, field_0x138) == 0x138, "CTkDbAccount.field_0x138");
@@ -363,8 +403,9 @@ _Static_assert(offsetof(struct CTkDbAccount, field_0x144) == 0x144, "CTkDbAccoun
 _Static_assert(offsetof(struct CTkDbAccount, field_0x148) == 0x148, "CTkDbAccount.field_0x148");
 _Static_assert(offsetof(struct CTkDbAccount, field_0x14c) == 0x14c, "CTkDbAccount.field_0x14c");
 _Static_assert(sizeof(struct CTkDbAccount) == 340, "size CTkDbAccount");
-/* CTkDelivery (19 fields, size 500) */
+/* CTkDelivery (21 fields, size 500) */
 _Static_assert(offsetof(struct CTkDelivery, field_0x0) == 0x0, "CTkDelivery.field_0x0");
+_Static_assert(offsetof(struct CTkDelivery, field_0x8) == 0x8, "CTkDelivery.field_0x8");
 _Static_assert(offsetof(struct CTkDelivery, field_0xc) == 0xc, "CTkDelivery.field_0xc");
 _Static_assert(offsetof(struct CTkDelivery, field_0xe) == 0xe, "CTkDelivery.field_0xe");
 _Static_assert(offsetof(struct CTkDelivery, m_DeliveryPhase) == 0x1b4, "CTkDelivery.m_DeliveryPhase");
@@ -378,7 +419,9 @@ _Static_assert(offsetof(struct CTkDelivery, field_0x1ec) == 0x1ec, "CTkDelivery.
 _Static_assert(offsetof(struct CTkDelivery, field_0x1f0) == 0x1f0, "CTkDelivery.field_0x1f0");
 _Static_assert(offsetof(struct CTkDelivery, field_0x1f2) == 0x1f2, "CTkDelivery.field_0x1f2");
 _Static_assert(sizeof(struct CTkDelivery) == 500, "size CTkDelivery");
-/* CTkDrawCtrlButton (20 fields, size 76) */
+/* CTkDrawCtrlButton (22 fields, size 76) */
+_Static_assert(offsetof(struct CTkDrawCtrlButton, field_0x4) == 0x4, "CTkDrawCtrlButton.field_0x4");
+_Static_assert(offsetof(struct CTkDrawCtrlButton, field_0x8) == 0x8, "CTkDrawCtrlButton.field_0x8");
 _Static_assert(offsetof(struct CTkDrawCtrlButton, field_0xc) == 0xc, "CTkDrawCtrlButton.field_0xc");
 _Static_assert(offsetof(struct CTkDrawCtrlButton, field_0x10) == 0x10, "CTkDrawCtrlButton.field_0x10");
 _Static_assert(offsetof(struct CTkDrawCtrlButton, field_0x14) == 0x14, "CTkDrawCtrlButton.field_0x14");
@@ -398,8 +441,9 @@ _Static_assert(offsetof(struct CTkDrawCtrlButton, field_0x40) == 0x40, "CTkDrawC
 _Static_assert(offsetof(struct CTkDrawCtrlButton, field_0x44) == 0x44, "CTkDrawCtrlButton.field_0x44");
 _Static_assert(offsetof(struct CTkDrawCtrlButton, field_0x48) == 0x48, "CTkDrawCtrlButton.field_0x48");
 _Static_assert(sizeof(struct CTkDrawCtrlButton) == 76, "size CTkDrawCtrlButton");
-/* CTkDrawMessageWindow (28 fields, size 96) */
+/* CTkDrawMessageWindow (29 fields, size 96) */
 _Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x0) == 0x0, "CTkDrawMessageWindow.field_0x0");
+_Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x8) == 0x8, "CTkDrawMessageWindow.field_0x8");
 _Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x18) == 0x18, "CTkDrawMessageWindow.field_0x18");
 _Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x1c) == 0x1c, "CTkDrawMessageWindow.field_0x1c");
 _Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x20) == 0x20, "CTkDrawMessageWindow.field_0x20");
@@ -425,9 +469,11 @@ _Static_assert(offsetof(struct CTkDrawMessageWindow, m_cfgEraseLineNeck) == 0x54
 _Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x58) == 0x58, "CTkDrawMessageWindow.field_0x58");
 _Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x59) == 0x59, "CTkDrawMessageWindow.field_0x59");
 _Static_assert(offsetof(struct CTkDrawMessageWindow, field_0x5c) == 0x5c, "CTkDrawMessageWindow.field_0x5c");
-/* CTkEquip (35 fields, size 460) */
+/* CTkEquip (39 fields, size 460) */
 _Static_assert(offsetof(struct CTkEquip, field_0x0) == 0x0, "CTkEquip.field_0x0");
-_Static_assert(offsetof(struct CTkEquip, field_0xa) == 0xa, "CTkEquip.field_0xa");
+_Static_assert(offsetof(struct CTkEquip, field_0x4) == 0x4, "CTkEquip.field_0x4");
+_Static_assert(offsetof(struct CTkEquip, field_0x6) == 0x6, "CTkEquip.field_0x6");
+_Static_assert(offsetof(struct CTkEquip, field_0x8) == 0x8, "CTkEquip.field_0x8");
 _Static_assert(offsetof(struct CTkEquip, field_0xc) == 0xc, "CTkEquip.field_0xc");
 _Static_assert(offsetof(struct CTkEquip, field_0x10) == 0x10, "CTkEquip.field_0x10");
 _Static_assert(offsetof(struct CTkEquip, field_0x14) == 0x14, "CTkEquip.field_0x14");
@@ -457,8 +503,9 @@ _Static_assert(offsetof(struct CTkEquip, field_0x186) == 0x186, "CTkEquip.field_
 _Static_assert(offsetof(struct CTkEquip, field_0x1a6) == 0x1a6, "CTkEquip.field_0x1a6");
 _Static_assert(offsetof(struct CTkEquip, field_0x1c6) == 0x1c6, "CTkEquip.field_0x1c6");
 _Static_assert(offsetof(struct CTkEquip, field_0x1c8) == 0x1c8, "CTkEquip.field_0x1c8");
-/* CTkEquipBase (10 fields, size 50) */
+/* CTkEquipBase (11 fields, size 50) */
 _Static_assert(offsetof(struct CTkEquipBase, field_0x0) == 0x0, "CTkEquipBase.field_0x0");
+_Static_assert(offsetof(struct CTkEquipBase, field_0x8) == 0x8, "CTkEquipBase.field_0x8");
 _Static_assert(offsetof(struct CTkEquipBase, field_0x14) == 0x14, "CTkEquipBase.field_0x14");
 _Static_assert(offsetof(struct CTkEquipBase, field_0x18) == 0x18, "CTkEquipBase.field_0x18");
 _Static_assert(offsetof(struct CTkEquipBase, field_0x1a) == 0x1a, "CTkEquipBase.field_0x1a");
@@ -484,8 +531,9 @@ _Static_assert(offsetof(struct CTkEventMenber, field_0x82c) == 0x82c, "CTkEventM
 _Static_assert(offsetof(struct CTkEventMenber, field_0x82d) == 0x82d, "CTkEventMenber.field_0x82d");
 _Static_assert(offsetof(struct CTkEventMenber, field_0x83c) == 0x83c, "CTkEventMenber.field_0x83c");
 _Static_assert(offsetof(struct CTkEventMenber, field_0x840) == 0x840, "CTkEventMenber.field_0x840");
-/* CTkEventMsg (17 fields, size 108) */
+/* CTkEventMsg (18 fields, size 108) */
 _Static_assert(offsetof(struct CTkEventMsg, field_0x0) == 0x0, "CTkEventMsg.field_0x0");
+_Static_assert(offsetof(struct CTkEventMsg, field_0x8) == 0x8, "CTkEventMsg.field_0x8");
 _Static_assert(offsetof(struct CTkEventMsg, field_0x30) == 0x30, "CTkEventMsg.field_0x30");
 _Static_assert(offsetof(struct CTkEventMsg, field_0x32) == 0x32, "CTkEventMsg.field_0x32");
 _Static_assert(offsetof(struct CTkEventMsg, field_0x38) == 0x38, "CTkEventMsg.field_0x38");
@@ -506,7 +554,8 @@ _Static_assert(offsetof(struct CTkEventMsgData, field_0x206) == 0x206, "CTkEvent
 _Static_assert(offsetof(struct CTkEventMsgData, field_0x207) == 0x207, "CTkEventMsgData.field_0x207");
 _Static_assert(offsetof(struct CTkEventMsgData, field_0x208) == 0x208, "CTkEventMsgData.field_0x208");
 _Static_assert(sizeof(struct CTkEventMsgData) == 548, "size CTkEventMsgData");
-/* CTkFullLog (27 fields, size 228) */
+/* CTkFullLog (28 fields, size 228) */
+_Static_assert(offsetof(struct CTkFullLog, field_0x8) == 0x8, "CTkFullLog.field_0x8");
 _Static_assert(offsetof(struct CTkFullLog, field_0x14) == 0x14, "CTkFullLog.field_0x14");
 _Static_assert(offsetof(struct CTkFullLog, field_0x18) == 0x18, "CTkFullLog.field_0x18");
 _Static_assert(offsetof(struct CTkFullLog, field_0x1c) == 0x1c, "CTkFullLog.field_0x1c");
@@ -531,14 +580,16 @@ _Static_assert(offsetof(struct CTkFullLog, field_0x69) == 0x69, "CTkFullLog.fiel
 _Static_assert(offsetof(struct CTkFullLog, field_0xd8) == 0xd8, "CTkFullLog.field_0xd8");
 _Static_assert(offsetof(struct CTkFullLog, field_0xdc) == 0xdc, "CTkFullLog.field_0xdc");
 _Static_assert(offsetof(struct CTkFullLog, field_0xe0) == 0xe0, "CTkFullLog.field_0xe0");
-/* CTkGift (4 fields, size 88) */
+/* CTkGift (5 fields, size 88) */
 _Static_assert(offsetof(struct CTkGift, field_0x0) == 0x0, "CTkGift.field_0x0");
+_Static_assert(offsetof(struct CTkGift, field_0x8) == 0x8, "CTkGift.field_0x8");
 _Static_assert(offsetof(struct CTkGift, field_0x30) == 0x30, "CTkGift.field_0x30");
 _Static_assert(offsetof(struct CTkGift, field_0x32) == 0x32, "CTkGift.field_0x32");
 _Static_assert(offsetof(struct CTkGift, field_0x34) == 0x34, "CTkGift.field_0x34");
 _Static_assert(sizeof(struct CTkGift) == 88, "size CTkGift");
-/* CTkHandOver (10 fields, size 76) */
+/* CTkHandOver (12 fields, size 76) */
 _Static_assert(offsetof(struct CTkHandOver, field_0x0) == 0x0, "CTkHandOver.field_0x0");
+_Static_assert(offsetof(struct CTkHandOver, field_0x8) == 0x8, "CTkHandOver.field_0x8");
 _Static_assert(offsetof(struct CTkHandOver, field_0xc) == 0xc, "CTkHandOver.field_0xc");
 _Static_assert(offsetof(struct CTkHandOver, field_0xe) == 0xe, "CTkHandOver.field_0xe");
 _Static_assert(offsetof(struct CTkHandOver, field_0x14) == 0x14, "CTkHandOver.field_0x14");
@@ -549,7 +600,8 @@ _Static_assert(offsetof(struct CTkHandOver, field_0x42) == 0x42, "CTkHandOver.fi
 _Static_assert(offsetof(struct CTkHandOver, field_0x44) == 0x44, "CTkHandOver.field_0x44");
 _Static_assert(offsetof(struct CTkHandOver, field_0x48) == 0x48, "CTkHandOver.field_0x48");
 _Static_assert(sizeof(struct CTkHandOver) == 76, "size CTkHandOver");
-/* CTkHelp (10 fields, size 696) */
+/* CTkHelp (11 fields, size 696) */
+_Static_assert(offsetof(struct CTkHelp, field_0x8) == 0x8, "CTkHelp.field_0x8");
 _Static_assert(offsetof(struct CTkHelp, field_0xc) == 0xc, "CTkHelp.field_0xc");
 _Static_assert(offsetof(struct CTkHelp, field_0x10) == 0x10, "CTkHelp.field_0x10");
 _Static_assert(offsetof(struct CTkHelp, field_0x14) == 0x14, "CTkHelp.field_0x14");
@@ -594,8 +646,11 @@ _Static_assert(offsetof(struct CTkInputCtrl, field_0xc4) == 0xc4, "CTkInputCtrl.
 _Static_assert(offsetof(struct CTkInputCtrl, field_0xc8) == 0xc8, "CTkInputCtrl.field_0xc8");
 _Static_assert(offsetof(struct CTkInputCtrl, field_0xcc) == 0xcc, "CTkInputCtrl.field_0xcc");
 _Static_assert(offsetof(struct CTkInputCtrl, field_0xd0) == 0xd0, "CTkInputCtrl.field_0xd0");
-/* CTkInspect (20 fields, size 340) */
+/* CTkInspect (23 fields, size 340) */
 _Static_assert(offsetof(struct CTkInspect, field_0x0) == 0x0, "CTkInspect.field_0x0");
+_Static_assert(offsetof(struct CTkInspect, field_0x4) == 0x4, "CTkInspect.field_0x4");
+_Static_assert(offsetof(struct CTkInspect, field_0x5) == 0x5, "CTkInspect.field_0x5");
+_Static_assert(offsetof(struct CTkInspect, field_0x8) == 0x8, "CTkInspect.field_0x8");
 _Static_assert(offsetof(struct CTkInspect, field_0x1c) == 0x1c, "CTkInspect.field_0x1c");
 _Static_assert(offsetof(struct CTkInspect, field_0x20) == 0x20, "CTkInspect.field_0x20");
 _Static_assert(offsetof(struct CTkInspect, field_0x74) == 0x74, "CTkInspect.field_0x74");
@@ -612,8 +667,9 @@ _Static_assert(offsetof(struct CTkInspect, field_0x14c) == 0x14c, "CTkInspect.fi
 _Static_assert(offsetof(struct CTkInspect, field_0x14e) == 0x14e, "CTkInspect.field_0x14e");
 _Static_assert(offsetof(struct CTkInspect, field_0x14f) == 0x14f, "CTkInspect.field_0x14f");
 _Static_assert(offsetof(struct CTkInspect, field_0x150) == 0x150, "CTkInspect.field_0x150");
-/* CTkItemCtrl (14 fields, size 837) */
+/* CTkItemCtrl (15 fields, size 837) */
 _Static_assert(offsetof(struct CTkItemCtrl, field_0x0) == 0x0, "CTkItemCtrl.field_0x0");
+_Static_assert(offsetof(struct CTkItemCtrl, field_0x8) == 0x8, "CTkItemCtrl.field_0x8");
 _Static_assert(offsetof(struct CTkItemCtrl, field_0x14) == 0x14, "CTkItemCtrl.field_0x14");
 _Static_assert(offsetof(struct CTkItemCtrl, field_0x16) == 0x16, "CTkItemCtrl.field_0x16");
 _Static_assert(offsetof(struct CTkItemCtrl, field_0x1c) == 0x1c, "CTkItemCtrl.field_0x1c");
@@ -639,8 +695,9 @@ _Static_assert(offsetof(struct CTkItemDataMenber, field_0x14) == 0x14, "CTkItemD
 _Static_assert(offsetof(struct CTkItemDataMenber, field_0x18) == 0x18, "CTkItemDataMenber.field_0x18");
 _Static_assert(offsetof(struct CTkItemDataMenber, field_0x22) == 0x22, "CTkItemDataMenber.field_0x22");
 _Static_assert(sizeof(struct CTkItemDataMenber) == 3228, "size CTkItemDataMenber");
-/* CTkItemInfo (37 fields, size 936) */
+/* CTkItemInfo (38 fields, size 936) */
 _Static_assert(offsetof(struct CTkItemInfo, field_0x0) == 0x0, "CTkItemInfo.field_0x0");
+_Static_assert(offsetof(struct CTkItemInfo, field_0x8) == 0x8, "CTkItemInfo.field_0x8");
 _Static_assert(offsetof(struct CTkItemInfo, field_0x18) == 0x18, "CTkItemInfo.field_0x18");
 _Static_assert(offsetof(struct CTkItemInfo, field_0x1c) == 0x1c, "CTkItemInfo.field_0x1c");
 _Static_assert(offsetof(struct CTkItemInfo, field_0x24) == 0x24, "CTkItemInfo.field_0x24");
@@ -675,15 +732,17 @@ _Static_assert(offsetof(struct CTkItemInfo, field_0x390) == 0x390, "CTkItemInfo.
 _Static_assert(offsetof(struct CTkItemInfo, field_0x39b) == 0x39b, "CTkItemInfo.field_0x39b");
 _Static_assert(offsetof(struct CTkItemInfo, field_0x39c) == 0x39c, "CTkItemInfo.field_0x39c");
 _Static_assert(offsetof(struct CTkItemInfo, field_0x3a7) == 0x3a7, "CTkItemInfo.field_0x3a7");
-/* CTkLoot (19 fields, size 360) */
+/* CTkLoot (20 fields, size 360) */
 _Static_assert(offsetof(struct CTkLoot, field_0x0) == 0x0, "CTkLoot.field_0x0");
+_Static_assert(offsetof(struct CTkLoot, field_0x8) == 0x8, "CTkLoot.field_0x8");
 _Static_assert(offsetof(struct CTkLoot, field_0x14) == 0x14, "CTkLoot.field_0x14");
 _Static_assert(offsetof(struct CTkLoot, field_0x18) == 0x18, "CTkLoot.field_0x18");
 _Static_assert(offsetof(struct CTkLoot, field_0x15c) == 0x15c, "CTkLoot.field_0x15c");
 _Static_assert(offsetof(struct CTkLoot, field_0x15e) == 0x15e, "CTkLoot.field_0x15e");
 _Static_assert(offsetof(struct CTkLoot, field_0x160) == 0x160, "CTkLoot.field_0x160");
 _Static_assert(offsetof(struct CTkLoot, field_0x164) == 0x164, "CTkLoot.field_0x164");
-/* CTkLootMenu (7 fields, size 352) */
+/* CTkLootMenu (8 fields, size 352) */
+_Static_assert(offsetof(struct CTkLootMenu, field_0x8) == 0x8, "CTkLootMenu.field_0x8");
 _Static_assert(offsetof(struct CTkLootMenu, field_0x14) == 0x14, "CTkLootMenu.field_0x14");
 _Static_assert(offsetof(struct CTkLootMenu, field_0x18) == 0x18, "CTkLootMenu.field_0x18");
 _Static_assert(offsetof(struct CTkLootMenu, field_0x1c) == 0x1c, "CTkLootMenu.field_0x1c");
@@ -691,7 +750,9 @@ _Static_assert(offsetof(struct CTkLootMenu, field_0x20) == 0x20, "CTkLootMenu.fi
 _Static_assert(offsetof(struct CTkLootMenu, field_0x22) == 0x22, "CTkLootMenu.field_0x22");
 _Static_assert(offsetof(struct CTkLootMenu, field_0x15c) == 0x15c, "CTkLootMenu.field_0x15c");
 _Static_assert(offsetof(struct CTkLootMenu, field_0x15e) == 0x15e, "CTkLootMenu.field_0x15e");
-/* CTkMenuCtrlData (68 fields, size 209) */
+/* CTkMenuCtrlData (70 fields, size 209) */
+_Static_assert(offsetof(struct CTkMenuCtrlData, m_pMD) == 0x4, "CTkMenuCtrlData.m_pMD");
+_Static_assert(offsetof(struct CTkMenuCtrlData, field_0x8) == 0x8, "CTkMenuCtrlData.field_0x8");
 _Static_assert(offsetof(struct CTkMenuCtrlData, m_pMP) == 0xc, "CTkMenuCtrlData.m_pMP");
 _Static_assert(offsetof(struct CTkMenuCtrlData, field_0x10) == 0x10, "CTkMenuCtrlData.field_0x10");
 _Static_assert(offsetof(struct CTkMenuCtrlData, m_DrawShapes) == 0x14, "CTkMenuCtrlData.m_DrawShapes");
@@ -756,8 +817,10 @@ _Static_assert(offsetof(struct CTkMenuCtrlData, field_0xb4) == 0xb4, "CTkMenuCtr
 _Static_assert(offsetof(struct CTkMenuCtrlData, field_0xb8) == 0xb8, "CTkMenuCtrlData.field_0xb8");
 _Static_assert(offsetof(struct CTkMenuCtrlData, field_0xcc) == 0xcc, "CTkMenuCtrlData.field_0xcc");
 _Static_assert(offsetof(struct CTkMenuCtrlData, field_0xd0) == 0xd0, "CTkMenuCtrlData.field_0xd0");
-/* CTkMenuData (13 fields, size 104) */
+/* CTkMenuData (15 fields, size 104) */
 _Static_assert(offsetof(struct CTkMenuData, field_0x0) == 0x0, "CTkMenuData.field_0x0");
+_Static_assert(offsetof(struct CTkMenuData, field_0x4) == 0x4, "CTkMenuData.field_0x4");
+_Static_assert(offsetof(struct CTkMenuData, m_pTkMenuFrame) == 0x8, "CTkMenuData.m_pTkMenuFrame");
 _Static_assert(offsetof(struct CTkMenuData, m_pTkMenuCursol) == 0xc, "CTkMenuData.m_pTkMenuCursol");
 _Static_assert(offsetof(struct CTkMenuData, field_0x10) == 0x10, "CTkMenuData.field_0x10");
 _Static_assert(offsetof(struct CTkMenuData, field_0x14) == 0x14, "CTkMenuData.field_0x14");
@@ -769,8 +832,10 @@ _Static_assert(offsetof(struct CTkMenuData, field_0x20) == 0x20, "CTkMenuData.fi
 _Static_assert(offsetof(struct CTkMenuData, field_0x22) == 0x22, "CTkMenuData.field_0x22");
 _Static_assert(offsetof(struct CTkMenuData, field_0x24) == 0x24, "CTkMenuData.field_0x24");
 _Static_assert(sizeof(struct CTkMenuData) == 104, "size CTkMenuData");
-/* CTkMenuMng (49 fields, size 200) */
+/* CTkMenuMng (51 fields, size 200) */
 _Static_assert(offsetof(struct CTkMenuMng, field_0x0) == 0x0, "CTkMenuMng.field_0x0");
+_Static_assert(offsetof(struct CTkMenuMng, field_0x4) == 0x4, "CTkMenuMng.field_0x4");
+_Static_assert(offsetof(struct CTkMenuMng, field_0x8) == 0x8, "CTkMenuMng.field_0x8");
 _Static_assert(offsetof(struct CTkMenuMng, field_0xc) == 0xc, "CTkMenuMng.field_0xc");
 _Static_assert(offsetof(struct CTkMenuMng, field_0x10) == 0x10, "CTkMenuMng.field_0x10");
 _Static_assert(offsetof(struct CTkMenuMng, field_0x14) == 0x14, "CTkMenuMng.field_0x14");
@@ -828,15 +893,17 @@ _Static_assert(offsetof(struct CTkMenuPrimitive, field_0x58) == 0x58, "CTkMenuPr
 _Static_assert(offsetof(struct CTkMenuPrimitive, field_0x5c) == 0x5c, "CTkMenuPrimitive.field_0x5c");
 _Static_assert(offsetof(struct CTkMenuPrimitive, field_0x68) == 0x68, "CTkMenuPrimitive.field_0x68");
 _Static_assert(offsetof(struct CTkMenuPrimitive, field_0x6c) == 0x6c, "CTkMenuPrimitive.field_0x6c");
-/* CTkMenuWind (3 fields, size 38) */
+/* CTkMenuWind (4 fields, size 38) */
+_Static_assert(offsetof(struct CTkMenuWind, field_0x8) == 0x8, "CTkMenuWind.field_0x8");
 _Static_assert(offsetof(struct CTkMenuWind, field_0x14) == 0x14, "CTkMenuWind.field_0x14");
 _Static_assert(offsetof(struct CTkMenuWind, field_0x25) == 0x25, "CTkMenuWind.field_0x25");
 /* CTkMoney (2 fields, size 28) */
 _Static_assert(offsetof(struct CTkMoney, field_0x14) == 0x14, "CTkMoney.field_0x14");
 _Static_assert(offsetof(struct CTkMoney, field_0x16) == 0x16, "CTkMoney.field_0x16");
 _Static_assert(sizeof(struct CTkMoney) == 28, "size CTkMoney");
-/* CTkMoneyCtrl (11 fields, size 56) */
+/* CTkMoneyCtrl (12 fields, size 56) */
 _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x0) == 0x0, "CTkMoneyCtrl.field_0x0");
+_Static_assert(offsetof(struct CTkMoneyCtrl, field_0x8) == 0x8, "CTkMoneyCtrl.field_0x8");
 _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x14) == 0x14, "CTkMoneyCtrl.field_0x14");
 _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x16) == 0x16, "CTkMoneyCtrl.field_0x16");
 _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x1c) == 0x1c, "CTkMoneyCtrl.field_0x1c");
@@ -847,7 +914,9 @@ _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x28) == 0x28, "CTkMoneyCtrl.
 _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x2c) == 0x2c, "CTkMoneyCtrl.field_0x2c");
 _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x30) == 0x30, "CTkMoneyCtrl.field_0x30");
 _Static_assert(offsetof(struct CTkMoneyCtrl, field_0x34) == 0x34, "CTkMoneyCtrl.field_0x34");
-/* CTkMouse (33 fields, size 164) */
+/* CTkMouse (35 fields, size 164) */
+_Static_assert(offsetof(struct CTkMouse, field_0x4) == 0x4, "CTkMouse.field_0x4");
+_Static_assert(offsetof(struct CTkMouse, field_0x8) == 0x8, "CTkMouse.field_0x8");
 _Static_assert(offsetof(struct CTkMouse, field_0xc) == 0xc, "CTkMouse.field_0xc");
 _Static_assert(offsetof(struct CTkMouse, field_0x10) == 0x10, "CTkMouse.field_0x10");
 _Static_assert(offsetof(struct CTkMouse, field_0x14) == 0x14, "CTkMouse.field_0x14");
@@ -882,8 +951,10 @@ _Static_assert(offsetof(struct CTkMouse, field_0x98) == 0x98, "CTkMouse.field_0x
 _Static_assert(offsetof(struct CTkMouse, field_0x9c) == 0x9c, "CTkMouse.field_0x9c");
 _Static_assert(offsetof(struct CTkMouse, field_0xa0) == 0xa0, "CTkMouse.field_0xa0");
 _Static_assert(sizeof(struct CTkMouse) == 164, "size CTkMouse");
-/* CTkMsgWinData (10 fields, size 102460) */
+/* CTkMsgWinData (13 fields, size 102460) */
 _Static_assert(offsetof(struct CTkMsgWinData, field_0x0) == 0x0, "CTkMsgWinData.field_0x0");
+_Static_assert(offsetof(struct CTkMsgWinData, field_0x4) == 0x4, "CTkMsgWinData.field_0x4");
+_Static_assert(offsetof(struct CTkMsgWinData, field_0x8) == 0x8, "CTkMsgWinData.field_0x8");
 _Static_assert(offsetof(struct CTkMsgWinData, field_0xc) == 0xc, "CTkMsgWinData.field_0xc");
 _Static_assert(offsetof(struct CTkMsgWinData, field_0x10) == 0x10, "CTkMsgWinData.field_0x10");
 _Static_assert(offsetof(struct CTkMsgWinData, field_0x14) == 0x14, "CTkMsgWinData.field_0x14");
@@ -892,8 +963,9 @@ _Static_assert(offsetof(struct CTkMsgWinData, field_0x1a) == 0x1a, "CTkMsgWinDat
 _Static_assert(offsetof(struct CTkMsgWinData, field_0x1c) == 0x1c, "CTkMsgWinData.field_0x1c");
 _Static_assert(offsetof(struct CTkMsgWinData, field_0x20) == 0x20, "CTkMsgWinData.field_0x20");
 _Static_assert(sizeof(struct CTkMsgWinData) == 102460, "size CTkMsgWinData");
-/* CTkMyRoom (8 fields, size 82) */
+/* CTkMyRoom (10 fields, size 82) */
 _Static_assert(offsetof(struct CTkMyRoom, field_0x0) == 0x0, "CTkMyRoom.field_0x0");
+_Static_assert(offsetof(struct CTkMyRoom, field_0x8) == 0x8, "CTkMyRoom.field_0x8");
 _Static_assert(offsetof(struct CTkMyRoom, field_0xc) == 0xc, "CTkMyRoom.field_0xc");
 _Static_assert(offsetof(struct CTkMyRoom, field_0xe) == 0xe, "CTkMyRoom.field_0xe");
 _Static_assert(offsetof(struct CTkMyRoom, field_0x16) == 0x16, "CTkMyRoom.field_0x16");
@@ -901,14 +973,16 @@ _Static_assert(offsetof(struct CTkMyRoom, field_0x18) == 0x18, "CTkMyRoom.field_
 _Static_assert(offsetof(struct CTkMyRoom, field_0x26) == 0x26, "CTkMyRoom.field_0x26");
 _Static_assert(offsetof(struct CTkMyRoom, field_0x30) == 0x30, "CTkMyRoom.field_0x30");
 _Static_assert(offsetof(struct CTkMyRoom, field_0x51) == 0x51, "CTkMyRoom.field_0x51");
-/* CTkMyRoom2 (4 fields, size 48) */
+/* CTkMyRoom2 (5 fields, size 48) */
 _Static_assert(offsetof(struct CTkMyRoom2, field_0x0) == 0x0, "CTkMyRoom2.field_0x0");
+_Static_assert(offsetof(struct CTkMyRoom2, field_0x8) == 0x8, "CTkMyRoom2.field_0x8");
 _Static_assert(offsetof(struct CTkMyRoom2, field_0x1c) == 0x1c, "CTkMyRoom2.field_0x1c");
 _Static_assert(offsetof(struct CTkMyRoom2, field_0x20) == 0x20, "CTkMyRoom2.field_0x20");
 _Static_assert(offsetof(struct CTkMyRoom2, field_0x24) == 0x24, "CTkMyRoom2.field_0x24");
 _Static_assert(sizeof(struct CTkMyRoom2) == 48, "size CTkMyRoom2");
-/* CTkPersona (13 fields, size 40) */
+/* CTkPersona (15 fields, size 40) */
 _Static_assert(offsetof(struct CTkPersona, field_0x0) == 0x0, "CTkPersona.field_0x0");
+_Static_assert(offsetof(struct CTkPersona, field_0x8) == 0x8, "CTkPersona.field_0x8");
 _Static_assert(offsetof(struct CTkPersona, field_0xc) == 0xc, "CTkPersona.field_0xc");
 _Static_assert(offsetof(struct CTkPersona, field_0xe) == 0xe, "CTkPersona.field_0xe");
 _Static_assert(offsetof(struct CTkPersona, field_0x14) == 0x14, "CTkPersona.field_0x14");
@@ -925,7 +999,8 @@ _Static_assert(offsetof(struct CTkPersona, field_0x24) == 0x24, "CTkPersona.fiel
 _Static_assert(offsetof(struct CTkPersonaBattle, field_0x18) == 0x18, "CTkPersonaBattle.field_0x18");
 _Static_assert(offsetof(struct CTkPersonaBattle, field_0x1a) == 0x1a, "CTkPersonaBattle.field_0x1a");
 _Static_assert(sizeof(struct CTkPersonaBattle) == 32, "size CTkPersonaBattle");
-/* CTkPersonaCombine (9 fields, size 324) */
+/* CTkPersonaCombine (10 fields, size 324) */
+_Static_assert(offsetof(struct CTkPersonaCombine, field_0x8) == 0x8, "CTkPersonaCombine.field_0x8");
 _Static_assert(offsetof(struct CTkPersonaCombine, field_0x14) == 0x14, "CTkPersonaCombine.field_0x14");
 _Static_assert(offsetof(struct CTkPersonaCombine, field_0x16) == 0x16, "CTkPersonaCombine.field_0x16");
 _Static_assert(offsetof(struct CTkPersonaCombine, field_0x18) == 0x18, "CTkPersonaCombine.field_0x18");
@@ -933,8 +1008,9 @@ _Static_assert(offsetof(struct CTkPersonaCombine, field_0x114) == 0x114, "CTkPer
 _Static_assert(offsetof(struct CTkPersonaCombine, field_0x118) == 0x118, "CTkPersonaCombine.field_0x118");
 _Static_assert(offsetof(struct CTkPersonaCombine, field_0x13c) == 0x13c, "CTkPersonaCombine.field_0x13c");
 _Static_assert(offsetof(struct CTkPersonaCombine, field_0x140) == 0x140, "CTkPersonaCombine.field_0x140");
-/* CTkPersonaJob (10 fields, size 138) */
+/* CTkPersonaJob (11 fields, size 138) */
 _Static_assert(offsetof(struct CTkPersonaJob, field_0x0) == 0x0, "CTkPersonaJob.field_0x0");
+_Static_assert(offsetof(struct CTkPersonaJob, field_0x8) == 0x8, "CTkPersonaJob.field_0x8");
 _Static_assert(offsetof(struct CTkPersonaJob, field_0x14) == 0x14, "CTkPersonaJob.field_0x14");
 _Static_assert(offsetof(struct CTkPersonaJob, field_0x15) == 0x15, "CTkPersonaJob.field_0x15");
 _Static_assert(offsetof(struct CTkPersonaJob, field_0x16) == 0x16, "CTkPersonaJob.field_0x16");
@@ -948,7 +1024,8 @@ _Static_assert(offsetof(struct CTkPersonaJob, field_0x88) == 0x88, "CTkPersonaJo
 _Static_assert(offsetof(struct CTkPersonaMagic, field_0x18) == 0x18, "CTkPersonaMagic.field_0x18");
 _Static_assert(offsetof(struct CTkPersonaMagic, field_0x1a) == 0x1a, "CTkPersonaMagic.field_0x1a");
 _Static_assert(sizeof(struct CTkPersonaMagic) == 32, "size CTkPersonaMagic");
-/* CTkPersonaMain (12 fields, size 1568) */
+/* CTkPersonaMain (13 fields, size 1568) */
+_Static_assert(offsetof(struct CTkPersonaMain, field_0x8) == 0x8, "CTkPersonaMain.field_0x8");
 _Static_assert(offsetof(struct CTkPersonaMain, field_0x14) == 0x14, "CTkPersonaMain.field_0x14");
 _Static_assert(offsetof(struct CTkPersonaMain, field_0x18) == 0x18, "CTkPersonaMain.field_0x18");
 _Static_assert(offsetof(struct CTkPersonaMain, field_0x24) == 0x24, "CTkPersonaMain.field_0x24");
@@ -959,7 +1036,8 @@ _Static_assert(offsetof(struct CTkPersonaMain, field_0x60) == 0x60, "CTkPersonaM
 _Static_assert(offsetof(struct CTkPersonaMain, field_0x64) == 0x64, "CTkPersonaMain.field_0x64");
 _Static_assert(offsetof(struct CTkPersonaMain, field_0x68) == 0x68, "CTkPersonaMain.field_0x68");
 _Static_assert(offsetof(struct CTkPersonaMain, field_0x61c) == 0x61c, "CTkPersonaMain.field_0x61c");
-/* CTkPersonaProf (16 fields, size 2160) */
+/* CTkPersonaProf (17 fields, size 2160) */
+_Static_assert(offsetof(struct CTkPersonaProf, field_0x8) == 0x8, "CTkPersonaProf.field_0x8");
 _Static_assert(offsetof(struct CTkPersonaProf, field_0x14) == 0x14, "CTkPersonaProf.field_0x14");
 _Static_assert(offsetof(struct CTkPersonaProf, field_0x16) == 0x16, "CTkPersonaProf.field_0x16");
 _Static_assert(offsetof(struct CTkPersonaProf, field_0x1c) == 0x1c, "CTkPersonaProf.field_0x1c");
@@ -974,15 +1052,17 @@ _Static_assert(offsetof(struct CTkPersonaProf, field_0x3c) == 0x3c, "CTkPersonaP
 _Static_assert(offsetof(struct CTkPersonaProf, field_0x4c) == 0x4c, "CTkPersonaProf.field_0x4c");
 _Static_assert(offsetof(struct CTkPersonaProf, field_0x50) == 0x50, "CTkPersonaProf.field_0x50");
 _Static_assert(offsetof(struct CTkPersonaProf, field_0x86c) == 0x86c, "CTkPersonaProf.field_0x86c");
-/* CTkPersonaSkill (5 fields, size 32) */
+/* CTkPersonaSkill (6 fields, size 32) */
+_Static_assert(offsetof(struct CTkPersonaSkill, field_0x8) == 0x8, "CTkPersonaSkill.field_0x8");
 _Static_assert(offsetof(struct CTkPersonaSkill, field_0x14) == 0x14, "CTkPersonaSkill.field_0x14");
 _Static_assert(offsetof(struct CTkPersonaSkill, field_0x16) == 0x16, "CTkPersonaSkill.field_0x16");
 _Static_assert(offsetof(struct CTkPersonaSkill, field_0x18) == 0x18, "CTkPersonaSkill.field_0x18");
 _Static_assert(offsetof(struct CTkPersonaSkill, field_0x1a) == 0x1a, "CTkPersonaSkill.field_0x1a");
 _Static_assert(offsetof(struct CTkPersonaSkill, field_0x1c) == 0x1c, "CTkPersonaSkill.field_0x1c");
 _Static_assert(sizeof(struct CTkPersonaSkill) == 32, "size CTkPersonaSkill");
-/* CTkPost (9 fields, size 69) */
+/* CTkPost (11 fields, size 69) */
 _Static_assert(offsetof(struct CTkPost, field_0x0) == 0x0, "CTkPost.field_0x0");
+_Static_assert(offsetof(struct CTkPost, field_0x8) == 0x8, "CTkPost.field_0x8");
 _Static_assert(offsetof(struct CTkPost, field_0xc) == 0xc, "CTkPost.field_0xc");
 _Static_assert(offsetof(struct CTkPost, field_0xe) == 0xe, "CTkPost.field_0xe");
 _Static_assert(offsetof(struct CTkPost, m_PostPhase) == 0x14, "CTkPost.m_PostPhase");
@@ -991,10 +1071,12 @@ _Static_assert(offsetof(struct CTkPost, m_RequestTimeLimit) == 0x1c, "CTkPost.m_
 _Static_assert(offsetof(struct CTkPost, field_0x20) == 0x20, "CTkPost.field_0x20");
 _Static_assert(offsetof(struct CTkPost, field_0x24) == 0x24, "CTkPost.field_0x24");
 _Static_assert(offsetof(struct CTkPost, field_0x44) == 0x44, "CTkPost.field_0x44");
-/* CTkSocial (1 fields, size 20) */
+/* CTkSocial (2 fields, size 20) */
 _Static_assert(offsetof(struct CTkSocial, field_0x0) == 0x0, "CTkSocial.field_0x0");
+_Static_assert(offsetof(struct CTkSocial, field_0x8) == 0x8, "CTkSocial.field_0x8");
 _Static_assert(sizeof(struct CTkSocial) == 20, "size CTkSocial");
-/* CTkSpoolMsg (11 fields, size 110) */
+/* CTkSpoolMsg (12 fields, size 110) */
+_Static_assert(offsetof(struct CTkSpoolMsg, field_0x8) == 0x8, "CTkSpoolMsg.field_0x8");
 _Static_assert(offsetof(struct CTkSpoolMsg, field_0x30) == 0x30, "CTkSpoolMsg.field_0x30");
 _Static_assert(offsetof(struct CTkSpoolMsg, field_0x34) == 0x34, "CTkSpoolMsg.field_0x34");
 _Static_assert(offsetof(struct CTkSpoolMsg, field_0x4e) == 0x4e, "CTkSpoolMsg.field_0x4e");
@@ -1004,7 +1086,8 @@ _Static_assert(offsetof(struct CTkSpoolMsg, field_0x5c) == 0x5c, "CTkSpoolMsg.fi
 _Static_assert(offsetof(struct CTkSpoolMsg, field_0x64) == 0x64, "CTkSpoolMsg.field_0x64");
 _Static_assert(offsetof(struct CTkSpoolMsg, field_0x68) == 0x68, "CTkSpoolMsg.field_0x68");
 _Static_assert(offsetof(struct CTkSpoolMsg, field_0x6c) == 0x6c, "CTkSpoolMsg.field_0x6c");
-/* CTkSpoolMsgBase (11 fields, size 104) */
+/* CTkSpoolMsgBase (12 fields, size 104) */
+_Static_assert(offsetof(struct CTkSpoolMsgBase, field_0x8) == 0x8, "CTkSpoolMsgBase.field_0x8");
 _Static_assert(offsetof(struct CTkSpoolMsgBase, field_0x48) == 0x48, "CTkSpoolMsgBase.field_0x48");
 _Static_assert(offsetof(struct CTkSpoolMsgBase, field_0x4a) == 0x4a, "CTkSpoolMsgBase.field_0x4a");
 _Static_assert(offsetof(struct CTkSpoolMsgBase, field_0x4c) == 0x4c, "CTkSpoolMsgBase.field_0x4c");
@@ -1019,7 +1102,8 @@ _Static_assert(offsetof(struct CTkSpoolMsgData, field_0x140) == 0x140, "CTkSpool
 _Static_assert(offsetof(struct CTkSpoolMsgData, field_0x144) == 0x144, "CTkSpoolMsgData.field_0x144");
 _Static_assert(offsetof(struct CTkSpoolMsgData, field_0x14a) == 0x14a, "CTkSpoolMsgData.field_0x14a");
 _Static_assert(offsetof(struct CTkSpoolMsgData, field_0x14c) == 0x14c, "CTkSpoolMsgData.field_0x14c");
-/* CTkStringDlg (21 fields, size 368) */
+/* CTkStringDlg (22 fields, size 368) */
+_Static_assert(offsetof(struct CTkStringDlg, field_0x8) == 0x8, "CTkStringDlg.field_0x8");
 _Static_assert(offsetof(struct CTkStringDlg, field_0x14) == 0x14, "CTkStringDlg.field_0x14");
 _Static_assert(offsetof(struct CTkStringDlg, field_0x18) == 0x18, "CTkStringDlg.field_0x18");
 _Static_assert(offsetof(struct CTkStringDlg, field_0x20) == 0x20, "CTkStringDlg.field_0x20");
@@ -1037,7 +1121,8 @@ _Static_assert(offsetof(struct CTkStringDlg, field_0x164) == 0x164, "CTkStringDl
 _Static_assert(offsetof(struct CTkStringDlg, field_0x168) == 0x168, "CTkStringDlg.field_0x168");
 _Static_assert(offsetof(struct CTkStringDlg, field_0x16c) == 0x16c, "CTkStringDlg.field_0x16c");
 _Static_assert(sizeof(struct CTkStringDlg) == 368, "size CTkStringDlg");
-/* CTkSubWindow (7 fields, size 108) */
+/* CTkSubWindow (8 fields, size 108) */
+_Static_assert(offsetof(struct CTkSubWindow, field_0x8) == 0x8, "CTkSubWindow.field_0x8");
 _Static_assert(offsetof(struct CTkSubWindow, field_0x14) == 0x14, "CTkSubWindow.field_0x14");
 _Static_assert(offsetof(struct CTkSubWindow, field_0x16) == 0x16, "CTkSubWindow.field_0x16");
 _Static_assert(offsetof(struct CTkSubWindow, field_0x18) == 0x18, "CTkSubWindow.field_0x18");
@@ -1046,7 +1131,8 @@ _Static_assert(offsetof(struct CTkSubWindow, field_0x2c) == 0x2c, "CTkSubWindow.
 _Static_assert(offsetof(struct CTkSubWindow, field_0x30) == 0x30, "CTkSubWindow.field_0x30");
 _Static_assert(offsetof(struct CTkSubWindow, field_0x34) == 0x34, "CTkSubWindow.field_0x34");
 _Static_assert(sizeof(struct CTkSubWindow) == 108, "size CTkSubWindow");
-/* CTkTarget (24 fields, size 196) */
+/* CTkTarget (25 fields, size 196) */
+_Static_assert(offsetof(struct CTkTarget, field_0x8) == 0x8, "CTkTarget.field_0x8");
 _Static_assert(offsetof(struct CTkTarget, field_0x14) == 0x14, "CTkTarget.field_0x14");
 _Static_assert(offsetof(struct CTkTarget, field_0x48) == 0x48, "CTkTarget.field_0x48");
 _Static_assert(offsetof(struct CTkTarget, field_0x4c) == 0x4c, "CTkTarget.field_0x4c");
@@ -1069,7 +1155,8 @@ _Static_assert(offsetof(struct CTkTarget, field_0xbc) == 0xbc, "CTkTarget.field_
 _Static_assert(offsetof(struct CTkTarget, field_0xbe) == 0xbe, "CTkTarget.field_0xbe");
 _Static_assert(offsetof(struct CTkTarget, field_0xc0) == 0xc0, "CTkTarget.field_0xc0");
 _Static_assert(offsetof(struct CTkTarget, field_0xc2) == 0xc2, "CTkTarget.field_0xc2");
-/* CTkTitle (11 fields, size 1104) */
+/* CTkTitle (12 fields, size 1104) */
+_Static_assert(offsetof(struct CTkTitle, field_0x8) == 0x8, "CTkTitle.field_0x8");
 _Static_assert(offsetof(struct CTkTitle, field_0x14) == 0x14, "CTkTitle.field_0x14");
 _Static_assert(offsetof(struct CTkTitle, field_0x16) == 0x16, "CTkTitle.field_0x16");
 _Static_assert(offsetof(struct CTkTitle, field_0x18) == 0x18, "CTkTitle.field_0x18");
@@ -1080,8 +1167,9 @@ _Static_assert(offsetof(struct CTkTitle, field_0x100) == 0x100, "CTkTitle.field_
 _Static_assert(offsetof(struct CTkTitle, field_0x104) == 0x104, "CTkTitle.field_0x104");
 _Static_assert(offsetof(struct CTkTitle, field_0x448) == 0x448, "CTkTitle.field_0x448");
 _Static_assert(offsetof(struct CTkTitle, field_0x44c) == 0x44c, "CTkTitle.field_0x44c");
-/* CTkTrade (21 fields, size 328) */
+/* CTkTrade (23 fields, size 328) */
 _Static_assert(offsetof(struct CTkTrade, field_0x0) == 0x0, "CTkTrade.field_0x0");
+_Static_assert(offsetof(struct CTkTrade, field_0x8) == 0x8, "CTkTrade.field_0x8");
 _Static_assert(offsetof(struct CTkTrade, field_0xc) == 0xc, "CTkTrade.field_0xc");
 _Static_assert(offsetof(struct CTkTrade, field_0xe) == 0xe, "CTkTrade.field_0xe");
 _Static_assert(offsetof(struct CTkTrade, field_0x18) == 0x18, "CTkTrade.field_0x18");
@@ -1105,21 +1193,24 @@ _Static_assert(sizeof(struct CTkTrade) == 328, "size CTkTrade");
 /* CXiGeomActor (2 fields, size 3257) */
 _Static_assert(offsetof(struct CXiGeomActor, field_0x0) == 0x0, "CXiGeomActor.field_0x0");
 _Static_assert(offsetof(struct CXiGeomActor, field_0xcb8) == 0xcb8, "CXiGeomActor.field_0xcb8");
-/* CXiMainToCalc (6 fields, size 102) */
+/* CXiMainToCalc (8 fields, size 102) */
+_Static_assert(offsetof(struct CXiMainToCalc, field_0x4) == 0x4, "CXiMainToCalc.field_0x4");
+_Static_assert(offsetof(struct CXiMainToCalc, field_0x8) == 0x8, "CXiMainToCalc.field_0x8");
 _Static_assert(offsetof(struct CXiMainToCalc, field_0xc) == 0xc, "CXiMainToCalc.field_0xc");
 _Static_assert(offsetof(struct CXiMainToCalc, field_0x18) == 0x18, "CXiMainToCalc.field_0x18");
 _Static_assert(offsetof(struct CXiMainToCalc, field_0x1c) == 0x1c, "CXiMainToCalc.field_0x1c");
 _Static_assert(offsetof(struct CXiMainToCalc, field_0x1e) == 0x1e, "CXiMainToCalc.field_0x1e");
 _Static_assert(offsetof(struct CXiMainToCalc, field_0x20) == 0x20, "CXiMainToCalc.field_0x20");
 _Static_assert(offsetof(struct CXiMainToCalc, field_0x64) == 0x64, "CXiMainToCalc.field_0x64");
-/* CXiMovie (6 fields, size 36) */
+/* CXiMovie (7 fields, size 36) */
 _Static_assert(offsetof(struct CXiMovie, field_0x0) == 0x0, "CXiMovie.field_0x0");
+_Static_assert(offsetof(struct CXiMovie, field_0x4) == 0x4, "CXiMovie.field_0x4");
 _Static_assert(offsetof(struct CXiMovie, field_0x10) == 0x10, "CXiMovie.field_0x10");
 _Static_assert(offsetof(struct CXiMovie, field_0x14) == 0x14, "CXiMovie.field_0x14");
 _Static_assert(offsetof(struct CXiMovie, field_0x18) == 0x18, "CXiMovie.field_0x18");
 _Static_assert(offsetof(struct CXiMovie, field_0x1c) == 0x1c, "CXiMovie.field_0x1c");
 _Static_assert(offsetof(struct CXiMovie, field_0x20) == 0x20, "CXiMovie.field_0x20");
-/* CXiOpening (10 fields, size 296) */
+/* CXiOpening (11 fields, size 296) */
 _Static_assert(offsetof(struct CXiOpening, field_0x0) == 0x0, "CXiOpening.field_0x0");
 _Static_assert(offsetof(struct CXiOpening, field_0x34) == 0x34, "CXiOpening.field_0x34");
 _Static_assert(offsetof(struct CXiOpening, field_0x38) == 0x38, "CXiOpening.field_0x38");
@@ -1130,11 +1221,16 @@ _Static_assert(offsetof(struct CXiOpening, field_0x118) == 0x118, "CXiOpening.fi
 _Static_assert(offsetof(struct CXiOpening, field_0x11c) == 0x11c, "CXiOpening.field_0x11c");
 _Static_assert(offsetof(struct CXiOpening, field_0x120) == 0x120, "CXiOpening.field_0x120");
 _Static_assert(offsetof(struct CXiOpening, field_0x124) == 0x124, "CXiOpening.field_0x124");
-/* CXiSchStatus (2 fields, size 16) */
+/* CXiSchStatus (5 fields, size 16) */
+_Static_assert(offsetof(struct CXiSchStatus, field_0x2) == 0x2, "CXiSchStatus.field_0x2");
+_Static_assert(offsetof(struct CXiSchStatus, field_0x3) == 0x3, "CXiSchStatus.field_0x3");
+_Static_assert(offsetof(struct CXiSchStatus, field_0x8) == 0x8, "CXiSchStatus.field_0x8");
 _Static_assert(offsetof(struct CXiSchStatus, field_0xa) == 0xa, "CXiSchStatus.field_0xa");
 _Static_assert(offsetof(struct CXiSchStatus, m_pclsData) == 0xc, "CXiSchStatus.m_pclsData");
-/* CXiTimer (11 fields, size 104) */
+/* CXiTimer (13 fields, size 104) */
 _Static_assert(offsetof(struct CXiTimer, field_0x0) == 0x0, "CXiTimer.field_0x0");
+_Static_assert(offsetof(struct CXiTimer, field_0x4) == 0x4, "CXiTimer.field_0x4");
+_Static_assert(offsetof(struct CXiTimer, field_0x8) == 0x8, "CXiTimer.field_0x8");
 _Static_assert(offsetof(struct CXiTimer, field_0x10) == 0x10, "CXiTimer.field_0x10");
 _Static_assert(offsetof(struct CXiTimer, field_0x14) == 0x14, "CXiTimer.field_0x14");
 _Static_assert(offsetof(struct CXiTimer, field_0x20) == 0x20, "CXiTimer.field_0x20");
@@ -1145,8 +1241,9 @@ _Static_assert(offsetof(struct CXiTimer, field_0x50) == 0x50, "CXiTimer.field_0x
 _Static_assert(offsetof(struct CXiTimer, field_0x54) == 0x54, "CXiTimer.field_0x54");
 _Static_assert(offsetof(struct CXiTimer, field_0x60) == 0x60, "CXiTimer.field_0x60");
 _Static_assert(offsetof(struct CXiTimer, field_0x64) == 0x64, "CXiTimer.field_0x64");
-/* CXiTimerLow (5 fields, size 32) */
+/* CXiTimerLow (6 fields, size 32) */
 _Static_assert(offsetof(struct CXiTimerLow, field_0x0) == 0x0, "CXiTimerLow.field_0x0");
+_Static_assert(offsetof(struct CXiTimerLow, field_0x4) == 0x4, "CXiTimerLow.field_0x4");
 _Static_assert(offsetof(struct CXiTimerLow, field_0xc) == 0xc, "CXiTimerLow.field_0xc");
 _Static_assert(offsetof(struct CXiTimerLow, field_0x14) == 0x14, "CXiTimerLow.field_0x14");
 _Static_assert(offsetof(struct CXiTimerLow, field_0x18) == 0x18, "CXiTimerLow.field_0x18");
@@ -1154,8 +1251,10 @@ _Static_assert(offsetof(struct CXiTimerLow, field_0x1c) == 0x1c, "CXiTimerLow.fi
 /* CYyBlendQue (2 fields, size 48) */
 _Static_assert(offsetof(struct CYyBlendQue, field_0x0) == 0x0, "CYyBlendQue.field_0x0");
 _Static_assert(offsetof(struct CYyBlendQue, field_0x2c) == 0x2c, "CYyBlendQue.field_0x2c");
-/* CYyIcon (29 fields, size 124) */
+/* CYyIcon (31 fields, size 124) */
 _Static_assert(offsetof(struct CYyIcon, field_0x0) == 0x0, "CYyIcon.field_0x0");
+_Static_assert(offsetof(struct CYyIcon, field_0x4) == 0x4, "CYyIcon.field_0x4");
+_Static_assert(offsetof(struct CYyIcon, field_0x8) == 0x8, "CYyIcon.field_0x8");
 _Static_assert(offsetof(struct CYyIcon, field_0xc) == 0xc, "CYyIcon.field_0xc");
 _Static_assert(offsetof(struct CYyIcon, field_0x10) == 0x10, "CYyIcon.field_0x10");
 _Static_assert(offsetof(struct CYyIcon, field_0x14) == 0x14, "CYyIcon.field_0x14");
@@ -1184,8 +1283,10 @@ _Static_assert(offsetof(struct CYyIcon, field_0x6c) == 0x6c, "CYyIcon.field_0x6c
 _Static_assert(offsetof(struct CYyIcon, field_0x70) == 0x70, "CYyIcon.field_0x70");
 _Static_assert(offsetof(struct CYyIcon, field_0x74) == 0x74, "CYyIcon.field_0x74");
 _Static_assert(offsetof(struct CYyIcon, field_0x78) == 0x78, "CYyIcon.field_0x78");
-/* CYyObject (2 fields, size 16) */
+/* CYyObject (5 fields, size 16) */
 _Static_assert(offsetof(struct CYyObject, field_0x0) == 0x0, "CYyObject.field_0x0");
+_Static_assert(offsetof(struct CYyObject, field_0x4) == 0x4, "CYyObject.field_0x4");
+_Static_assert(offsetof(struct CYyObject, field_0x8) == 0x8, "CYyObject.field_0x8");
 _Static_assert(offsetof(struct CYyObject, field_0xc) == 0xc, "CYyObject.field_0xc");
 /* CYyOs2VtxBuffer (25 fields, size 142) */
 _Static_assert(offsetof(struct CYyOs2VtxBuffer, field_0x0) == 0x0, "CYyOs2VtxBuffer.field_0x0");
@@ -1213,8 +1314,10 @@ _Static_assert(offsetof(struct CYyOs2VtxBuffer, field_0x7e) == 0x7e, "CYyOs2VtxB
 _Static_assert(offsetof(struct CYyOs2VtxBuffer, field_0x82) == 0x82, "CYyOs2VtxBuffer.field_0x82");
 _Static_assert(offsetof(struct CYyOs2VtxBuffer, field_0x86) == 0x86, "CYyOs2VtxBuffer.field_0x86");
 _Static_assert(offsetof(struct CYyOs2VtxBuffer, field_0x8a) == 0x8a, "CYyOs2VtxBuffer.field_0x8a");
-/* CYyOsmTask (3 fields, size 20) */
+/* CYyOsmTask (5 fields, size 20) */
 _Static_assert(offsetof(struct CYyOsmTask, field_0x0) == 0x0, "CYyOsmTask.field_0x0");
+_Static_assert(offsetof(struct CYyOsmTask, field_0x4) == 0x4, "CYyOsmTask.field_0x4");
+_Static_assert(offsetof(struct CYyOsmTask, field_0x8) == 0x8, "CYyOsmTask.field_0x8");
 _Static_assert(offsetof(struct CYyOsmTask, field_0xc) == 0xc, "CYyOsmTask.field_0xc");
 _Static_assert(offsetof(struct CYyOsmTask, field_0x10) == 0x10, "CYyOsmTask.field_0x10");
 /* CYyTexBase (7 fields, size 72) */
@@ -1225,17 +1328,21 @@ _Static_assert(offsetof(struct CYyTexBase, field_0x14) == 0x14, "CYyTexBase.fiel
 _Static_assert(offsetof(struct CYyTexBase, field_0x18) == 0x18, "CYyTexBase.field_0x18");
 _Static_assert(offsetof(struct CYyTexBase, field_0x40) == 0x40, "CYyTexBase.field_0x40");
 _Static_assert(offsetof(struct CYyTexBase, field_0x44) == 0x44, "CYyTexBase.field_0x44");
-/* CYyTexMng (1 fields, size 4) */
+/* CYyTexMng (2 fields, size 12) */
 _Static_assert(offsetof(struct CYyTexMng, field_0x0) == 0x0, "CYyTexMng.field_0x0");
-/* CYyVbMng (2 fields, size 32) */
+_Static_assert(offsetof(struct CYyTexMng, field_0x8) == 0x8, "CYyTexMng.field_0x8");
+/* CYyVbMng (4 fields, size 32) */
 _Static_assert(offsetof(struct CYyVbMng, field_0x0) == 0x0, "CYyVbMng.field_0x0");
+_Static_assert(offsetof(struct CYyVbMng, field_0x4) == 0x4, "CYyVbMng.field_0x4");
+_Static_assert(offsetof(struct CYyVbMng, field_0x8) == 0x8, "CYyVbMng.field_0x8");
 _Static_assert(offsetof(struct CYyVbMng, field_0x1c) == 0x1c, "CYyVbMng.field_0x1c");
 /* CalcMove (4 fields, size 446) */
 _Static_assert(offsetof(struct CalcMove, field_0xa0) == 0xa0, "CalcMove.field_0xa0");
 _Static_assert(offsetof(struct CalcMove, field_0x120) == 0x120, "CalcMove.field_0x120");
 _Static_assert(offsetof(struct CalcMove, field_0x124) == 0x124, "CalcMove.field_0x124");
 _Static_assert(offsetof(struct CalcMove, field_0x1bd) == 0x1bd, "CalcMove.field_0x1bd");
-/* Cell (34 fields, size 208) */
+/* Cell (36 fields, size 208) */
+_Static_assert(offsetof(struct Cell, field_0x8) == 0x8, "Cell.field_0x8");
 _Static_assert(offsetof(struct Cell, field_0xa) == 0xa, "Cell.field_0xa");
 _Static_assert(offsetof(struct Cell, field_0x10) == 0x10, "Cell.field_0x10");
 _Static_assert(offsetof(struct Cell, field_0x14) == 0x14, "Cell.field_0x14");
@@ -1274,14 +1381,17 @@ _Static_assert(offsetof(struct ChimeTask, field_0x0) == 0x0, "ChimeTask.field_0x
 _Static_assert(offsetof(struct ChimeTask, field_0x34) == 0x34, "ChimeTask.field_0x34");
 _Static_assert(offsetof(struct ChimeTask, field_0x38) == 0x38, "ChimeTask.field_0x38");
 _Static_assert(offsetof(struct ChimeTask, field_0x3c) == 0x3c, "ChimeTask.field_0x3c");
-/* FDtCondition (5 fields, size 64) */
+/* FDtCondition (6 fields, size 64) */
+_Static_assert(offsetof(struct FDtCondition, field_0x4) == 0x4, "FDtCondition.field_0x4");
 _Static_assert(offsetof(struct FDtCondition, field_0xc) == 0xc, "FDtCondition.field_0xc");
 _Static_assert(offsetof(struct FDtCondition, field_0x18) == 0x18, "FDtCondition.field_0x18");
 _Static_assert(offsetof(struct FDtCondition, field_0x1c) == 0x1c, "FDtCondition.field_0x1c");
 _Static_assert(offsetof(struct FDtCondition, field_0x24) == 0x24, "FDtCondition.field_0x24");
 _Static_assert(sizeof(struct FDtCondition) == 64, "size FDtCondition");
-/* FDtDataSet (39 fields, size 4120) */
+/* FDtDataSet (41 fields, size 4120) */
 _Static_assert(offsetof(struct FDtDataSet, field_0x0) == 0x0, "FDtDataSet.field_0x0");
+_Static_assert(offsetof(struct FDtDataSet, field_0x4) == 0x4, "FDtDataSet.field_0x4");
+_Static_assert(offsetof(struct FDtDataSet, field_0x8) == 0x8, "FDtDataSet.field_0x8");
 _Static_assert(offsetof(struct FDtDataSet, field_0xc) == 0xc, "FDtDataSet.field_0xc");
 _Static_assert(offsetof(struct FDtDataSet, field_0xe) == 0xe, "FDtDataSet.field_0xe");
 _Static_assert(offsetof(struct FDtDataSet, field_0x10) == 0x10, "FDtDataSet.field_0x10");
@@ -1319,8 +1429,11 @@ _Static_assert(offsetof(struct FDtDataSet, field_0x1008) == 0x1008, "FDtDataSet.
 _Static_assert(offsetof(struct FDtDataSet, field_0x100c) == 0x100c, "FDtDataSet.field_0x100c");
 _Static_assert(offsetof(struct FDtDataSet, field_0x100e) == 0x100e, "FDtDataSet.field_0x100e");
 _Static_assert(offsetof(struct FDtDataSet, field_0x1014) == 0x1014, "FDtDataSet.field_0x1014");
-/* FDtFileParser (16 fields, size 2288) */
+/* FDtFileParser (19 fields, size 2288) */
 _Static_assert(offsetof(struct FDtFileParser, field_0x0) == 0x0, "FDtFileParser.field_0x0");
+_Static_assert(offsetof(struct FDtFileParser, field_0x4) == 0x4, "FDtFileParser.field_0x4");
+_Static_assert(offsetof(struct FDtFileParser, field_0x6) == 0x6, "FDtFileParser.field_0x6");
+_Static_assert(offsetof(struct FDtFileParser, field_0x8) == 0x8, "FDtFileParser.field_0x8");
 _Static_assert(offsetof(struct FDtFileParser, field_0x10) == 0x10, "FDtFileParser.field_0x10");
 _Static_assert(offsetof(struct FDtFileParser, field_0x14) == 0x14, "FDtFileParser.field_0x14");
 _Static_assert(offsetof(struct FDtFileParser, field_0x18) == 0x18, "FDtFileParser.field_0x18");
@@ -1336,9 +1449,10 @@ _Static_assert(offsetof(struct FDtFileParser, field_0x81a) == 0x81a, "FDtFilePar
 _Static_assert(offsetof(struct FDtFileParser, field_0x8dc) == 0x8dc, "FDtFileParser.field_0x8dc");
 _Static_assert(offsetof(struct FDtFileParser, field_0x8de) == 0x8de, "FDtFileParser.field_0x8de");
 _Static_assert(sizeof(struct FDtFileParser) == 2288, "size FDtFileParser");
-/* FDtHist (22 fields, size 104) */
+/* FDtHist (24 fields, size 104) */
 _Static_assert(offsetof(struct FDtHist, field_0x0) == 0x0, "FDtHist.field_0x0");
-_Static_assert(offsetof(struct FDtHist, field_0xa) == 0xa, "FDtHist.field_0xa");
+_Static_assert(offsetof(struct FDtHist, field_0x4) == 0x4, "FDtHist.field_0x4");
+_Static_assert(offsetof(struct FDtHist, field_0x8) == 0x8, "FDtHist.field_0x8");
 _Static_assert(offsetof(struct FDtHist, field_0xc) == 0xc, "FDtHist.field_0xc");
 _Static_assert(offsetof(struct FDtHist, field_0x10) == 0x10, "FDtHist.field_0x10");
 _Static_assert(offsetof(struct FDtHist, field_0x14) == 0x14, "FDtHist.field_0x14");
@@ -1358,7 +1472,8 @@ _Static_assert(offsetof(struct FDtHist, field_0x44) == 0x44, "FDtHist.field_0x44
 _Static_assert(offsetof(struct FDtHist, field_0x46) == 0x46, "FDtHist.field_0x46");
 _Static_assert(offsetof(struct FDtHist, field_0x48) == 0x48, "FDtHist.field_0x48");
 _Static_assert(offsetof(struct FDtHist, field_0x64) == 0x64, "FDtHist.field_0x64");
-/* FDtHistAttrIter (6 fields, size 64) */
+/* FDtHistAttrIter (7 fields, size 64) */
+_Static_assert(offsetof(struct FDtHistAttrIter, field_0x8) == 0x8, "FDtHistAttrIter.field_0x8");
 _Static_assert(offsetof(struct FDtHistAttrIter, field_0xc) == 0xc, "FDtHistAttrIter.field_0xc");
 _Static_assert(offsetof(struct FDtHistAttrIter, field_0x10) == 0x10, "FDtHistAttrIter.field_0x10");
 _Static_assert(offsetof(struct FDtHistAttrIter, field_0x14) == 0x14, "FDtHistAttrIter.field_0x14");
@@ -1366,16 +1481,21 @@ _Static_assert(offsetof(struct FDtHistAttrIter, field_0x18) == 0x18, "FDtHistAtt
 _Static_assert(offsetof(struct FDtHistAttrIter, field_0x1c) == 0x1c, "FDtHistAttrIter.field_0x1c");
 _Static_assert(offsetof(struct FDtHistAttrIter, field_0x20) == 0x20, "FDtHistAttrIter.field_0x20");
 _Static_assert(sizeof(struct FDtHistAttrIter) == 64, "size FDtHistAttrIter");
-/* FDtHistPathIter (1 fields, size 16) */
+/* FDtHistPathIter (3 fields, size 16) */
 _Static_assert(offsetof(struct FDtHistPathIter, field_0x0) == 0x0, "FDtHistPathIter.field_0x0");
+_Static_assert(offsetof(struct FDtHistPathIter, field_0x4) == 0x4, "FDtHistPathIter.field_0x4");
+_Static_assert(offsetof(struct FDtHistPathIter, field_0x8) == 0x8, "FDtHistPathIter.field_0x8");
 _Static_assert(sizeof(struct FDtHistPathIter) == 16, "size FDtHistPathIter");
-/* FDtLink (4 fields, size 48) */
+/* FDtLink (6 fields, size 48) */
 _Static_assert(offsetof(struct FDtLink, field_0x0) == 0x0, "FDtLink.field_0x0");
+_Static_assert(offsetof(struct FDtLink, field_0x4) == 0x4, "FDtLink.field_0x4");
+_Static_assert(offsetof(struct FDtLink, field_0x8) == 0x8, "FDtLink.field_0x8");
 _Static_assert(offsetof(struct FDtLink, field_0xc) == 0xc, "FDtLink.field_0xc");
 _Static_assert(offsetof(struct FDtLink, field_0x10) == 0x10, "FDtLink.field_0x10");
 _Static_assert(offsetof(struct FDtLink, field_0x14) == 0x14, "FDtLink.field_0x14");
 _Static_assert(sizeof(struct FDtLink) == 48, "size FDtLink");
-/* FDtNode (15 fields, size 120) */
+/* FDtNode (16 fields, size 120) */
+_Static_assert(offsetof(struct FDtNode, field_0x8) == 0x8, "FDtNode.field_0x8");
 _Static_assert(offsetof(struct FDtNode, field_0x20) == 0x20, "FDtNode.field_0x20");
 _Static_assert(offsetof(struct FDtNode, field_0x24) == 0x24, "FDtNode.field_0x24");
 _Static_assert(offsetof(struct FDtNode, field_0x28) == 0x28, "FDtNode.field_0x28");
@@ -1385,8 +1505,10 @@ _Static_assert(offsetof(struct FDtNode, field_0x50) == 0x50, "FDtNode.field_0x50
 _Static_assert(offsetof(struct FDtNode, field_0x54) == 0x54, "FDtNode.field_0x54");
 _Static_assert(offsetof(struct FDtNode, field_0x58) == 0x58, "FDtNode.field_0x58");
 _Static_assert(sizeof(struct FDtNode) == 120, "size FDtNode");
-/* FDtQuestionNode (19 fields, size 120) */
+/* FDtQuestionNode (21 fields, size 120) */
 _Static_assert(offsetof(struct FDtQuestionNode, field_0x0) == 0x0, "FDtQuestionNode.field_0x0");
+_Static_assert(offsetof(struct FDtQuestionNode, field_0x4) == 0x4, "FDtQuestionNode.field_0x4");
+_Static_assert(offsetof(struct FDtQuestionNode, field_0x8) == 0x8, "FDtQuestionNode.field_0x8");
 _Static_assert(offsetof(struct FDtQuestionNode, field_0x24) == 0x24, "FDtQuestionNode.field_0x24");
 _Static_assert(offsetof(struct FDtQuestionNode, field_0x28) == 0x28, "FDtQuestionNode.field_0x28");
 _Static_assert(offsetof(struct FDtQuestionNode, field_0x2a) == 0x2a, "FDtQuestionNode.field_0x2a");
@@ -1403,8 +1525,10 @@ _Static_assert(offsetof(struct FDtQuestionNode, field_0x58) == 0x58, "FDtQuestio
 _Static_assert(offsetof(struct FDtQuestionNode, field_0x5c) == 0x5c, "FDtQuestionNode.field_0x5c");
 _Static_assert(offsetof(struct FDtQuestionNode, field_0x60) == 0x60, "FDtQuestionNode.field_0x60");
 _Static_assert(sizeof(struct FDtQuestionNode) == 120, "size FDtQuestionNode");
-/* FDtSelectionNode (29 fields, size 2436) */
+/* FDtSelectionNode (32 fields, size 2436) */
 _Static_assert(offsetof(struct FDtSelectionNode, field_0x0) == 0x0, "FDtSelectionNode.field_0x0");
+_Static_assert(offsetof(struct FDtSelectionNode, field_0x4) == 0x4, "FDtSelectionNode.field_0x4");
+_Static_assert(offsetof(struct FDtSelectionNode, field_0x8) == 0x8, "FDtSelectionNode.field_0x8");
 _Static_assert(offsetof(struct FDtSelectionNode, field_0x10) == 0x10, "FDtSelectionNode.field_0x10");
 _Static_assert(offsetof(struct FDtSelectionNode, field_0x14) == 0x14, "FDtSelectionNode.field_0x14");
 _Static_assert(offsetof(struct FDtSelectionNode, field_0x18) == 0x18, "FDtSelectionNode.field_0x18");
@@ -1429,7 +1553,8 @@ _Static_assert(offsetof(struct FDtSelectionNode, field_0x900) == 0x900, "FDtSele
 _Static_assert(offsetof(struct FDtSelectionNode, field_0x978) == 0x978, "FDtSelectionNode.field_0x978");
 _Static_assert(offsetof(struct FDtSelectionNode, field_0x97c) == 0x97c, "FDtSelectionNode.field_0x97c");
 _Static_assert(offsetof(struct FDtSelectionNode, field_0x980) == 0x980, "FDtSelectionNode.field_0x980");
-/* FDtSlot (13 fields, size 112) */
+/* FDtSlot (14 fields, size 112) */
+_Static_assert(offsetof(struct FDtSlot, field_0x4) == 0x4, "FDtSlot.field_0x4");
 _Static_assert(offsetof(struct FDtSlot, field_0x10) == 0x10, "FDtSlot.field_0x10");
 _Static_assert(offsetof(struct FDtSlot, field_0x20) == 0x20, "FDtSlot.field_0x20");
 _Static_assert(offsetof(struct FDtSlot, field_0x24) == 0x24, "FDtSlot.field_0x24");
@@ -1440,8 +1565,10 @@ _Static_assert(offsetof(struct FDtSlot, field_0x48) == 0x48, "FDtSlot.field_0x48
 _Static_assert(offsetof(struct FDtSlot, field_0x54) == 0x54, "FDtSlot.field_0x54");
 _Static_assert(offsetof(struct FDtSlot, field_0x64) == 0x64, "FDtSlot.field_0x64");
 _Static_assert(sizeof(struct FDtSlot) == 112, "size FDtSlot");
-/* FDtSubSlot (3 fields, size 40) */
+/* FDtSubSlot (5 fields, size 40) */
 _Static_assert(offsetof(struct FDtSubSlot, field_0x0) == 0x0, "FDtSubSlot.field_0x0");
+_Static_assert(offsetof(struct FDtSubSlot, field_0x4) == 0x4, "FDtSubSlot.field_0x4");
+_Static_assert(offsetof(struct FDtSubSlot, field_0x8) == 0x8, "FDtSubSlot.field_0x8");
 _Static_assert(offsetof(struct FDtSubSlot, field_0x14) == 0x14, "FDtSubSlot.field_0x14");
 _Static_assert(sizeof(struct FDtSubSlot) == 40, "size FDtSubSlot");
 /* FDtXi (7 fields, size 648) */
@@ -1467,8 +1594,9 @@ _Static_assert(offsetof(struct FDtXiErrorReportCtrl, field_0x44a) == 0x44a, "FDt
 _Static_assert(offsetof(struct FDtXiErrorReportCtrl, field_0x44c) == 0x44c, "FDtXiErrorReportCtrl.field_0x44c");
 _Static_assert(offsetof(struct FDtXiErrorReportCtrl, field_0x450) == 0x450, "FDtXiErrorReportCtrl.field_0x450");
 _Static_assert(sizeof(struct FDtXiErrorReportCtrl) == 1168, "size FDtXiErrorReportCtrl");
-/* FFMsg (20 fields, size 4192) */
+/* FFMsg (21 fields, size 4192) */
 _Static_assert(offsetof(struct FFMsg, field_0x0) == 0x0, "FFMsg.field_0x0");
+_Static_assert(offsetof(struct FFMsg, field_0x8) == 0x8, "FFMsg.field_0x8");
 _Static_assert(offsetof(struct FFMsg, field_0x20) == 0x20, "FFMsg.field_0x20");
 _Static_assert(offsetof(struct FFMsg, field_0x38) == 0x38, "FFMsg.field_0x38");
 _Static_assert(offsetof(struct FFMsg, field_0x3c) == 0x3c, "FFMsg.field_0x3c");
@@ -1492,7 +1620,9 @@ _Static_assert(offsetof(struct FFwNumLabel, field_0x18) == 0x18, "FFwNumLabel.fi
 _Static_assert(offsetof(struct FFwNumLabel, field_0x1a) == 0x1a, "FFwNumLabel.field_0x1a");
 _Static_assert(offsetof(struct FFwNumLabel, field_0x1c) == 0x1c, "FFwNumLabel.field_0x1c");
 _Static_assert(sizeof(struct FFwNumLabel) == 32, "size FFwNumLabel");
-/* FFwTextLabel (3 fields, size 24) */
+/* FFwTextLabel (5 fields, size 24) */
+_Static_assert(offsetof(struct FFwTextLabel, field_0x4) == 0x4, "FFwTextLabel.field_0x4");
+_Static_assert(offsetof(struct FFwTextLabel, field_0x6) == 0x6, "FFwTextLabel.field_0x6");
 _Static_assert(offsetof(struct FFwTextLabel, field_0xc) == 0xc, "FFwTextLabel.field_0xc");
 _Static_assert(offsetof(struct FFwTextLabel, field_0x10) == 0x10, "FFwTextLabel.field_0x10");
 _Static_assert(offsetof(struct FFwTextLabel, field_0x14) == 0x14, "FFwTextLabel.field_0x14");
@@ -1501,8 +1631,10 @@ _Static_assert(sizeof(struct FFwTextLabel) == 24, "size FFwTextLabel");
 _Static_assert(offsetof(struct FaqWndClipTextBox, field_0xe) == 0xe, "FaqWndClipTextBox.field_0xe");
 _Static_assert(offsetof(struct FaqWndClipTextBox, field_0xf) == 0xf, "FaqWndClipTextBox.field_0xf");
 _Static_assert(offsetof(struct FaqWndClipTextBox, field_0x10) == 0x10, "FaqWndClipTextBox.field_0x10");
-/* FaqWndMainW (93 fields, size 892) */
+/* FaqWndMainW (95 fields, size 892) */
 _Static_assert(offsetof(struct FaqWndMainW, field_0x0) == 0x0, "FaqWndMainW.field_0x0");
+_Static_assert(offsetof(struct FaqWndMainW, field_0x4) == 0x4, "FaqWndMainW.field_0x4");
+_Static_assert(offsetof(struct FaqWndMainW, field_0x8) == 0x8, "FaqWndMainW.field_0x8");
 _Static_assert(offsetof(struct FaqWndMainW, field_0x14) == 0x14, "FaqWndMainW.field_0x14");
 _Static_assert(offsetof(struct FaqWndMainW, field_0x18) == 0x18, "FaqWndMainW.field_0x18");
 _Static_assert(offsetof(struct FaqWndMainW, field_0x1c) == 0x1c, "FaqWndMainW.field_0x1c");
@@ -1592,22 +1724,29 @@ _Static_assert(offsetof(struct FaqWndMainW, field_0x36c) == 0x36c, "FaqWndMainW.
 _Static_assert(offsetof(struct FaqWndMainW, field_0x370) == 0x370, "FaqWndMainW.field_0x370");
 _Static_assert(offsetof(struct FaqWndMainW, field_0x374) == 0x374, "FaqWndMainW.field_0x374");
 _Static_assert(offsetof(struct FaqWndMainW, field_0x378) == 0x378, "FaqWndMainW.field_0x378");
-/* FaqWndTextBox (6 fields, size 17) */
+/* FaqWndTextBox (10 fields, size 17) */
 _Static_assert(offsetof(struct FaqWndTextBox, field_0x0) == 0x0, "FaqWndTextBox.field_0x0");
+_Static_assert(offsetof(struct FaqWndTextBox, field_0x2) == 0x2, "FaqWndTextBox.field_0x2");
+_Static_assert(offsetof(struct FaqWndTextBox, field_0x4) == 0x4, "FaqWndTextBox.field_0x4");
+_Static_assert(offsetof(struct FaqWndTextBox, field_0x6) == 0x6, "FaqWndTextBox.field_0x6");
+_Static_assert(offsetof(struct FaqWndTextBox, field_0x8) == 0x8, "FaqWndTextBox.field_0x8");
 _Static_assert(offsetof(struct FaqWndTextBox, field_0xa) == 0xa, "FaqWndTextBox.field_0xa");
 _Static_assert(offsetof(struct FaqWndTextBox, field_0xc) == 0xc, "FaqWndTextBox.field_0xc");
 _Static_assert(offsetof(struct FaqWndTextBox, field_0xe) == 0xe, "FaqWndTextBox.field_0xe");
 _Static_assert(offsetof(struct FaqWndTextBox, field_0xf) == 0xf, "FaqWndTextBox.field_0xf");
 _Static_assert(offsetof(struct FaqWndTextBox, field_0x10) == 0x10, "FaqWndTextBox.field_0x10");
-/* FsAcquaintanceContainer (6 fields, size 416) */
+/* FsAcquaintanceContainer (8 fields, size 416) */
 _Static_assert(offsetof(struct FsAcquaintanceContainer, field_0x0) == 0x0, "FsAcquaintanceContainer.field_0x0");
+_Static_assert(offsetof(struct FsAcquaintanceContainer, field_0x4) == 0x4, "FsAcquaintanceContainer.field_0x4");
 _Static_assert(offsetof(struct FsAcquaintanceContainer, field_0x88) == 0x88, "FsAcquaintanceContainer.field_0x88");
 _Static_assert(offsetof(struct FsAcquaintanceContainer, field_0x10c) == 0x10c, "FsAcquaintanceContainer.field_0x10c");
 _Static_assert(offsetof(struct FsAcquaintanceContainer, field_0x10d) == 0x10d, "FsAcquaintanceContainer.field_0x10d");
 _Static_assert(offsetof(struct FsAcquaintanceContainer, field_0x10e) == 0x10e, "FsAcquaintanceContainer.field_0x10e");
 _Static_assert(offsetof(struct FsAcquaintanceContainer, field_0x19e) == 0x19e, "FsAcquaintanceContainer.field_0x19e");
 _Static_assert(sizeof(struct FsAcquaintanceContainer) == 416, "size FsAcquaintanceContainer");
-/* FsBufferedLog (15 fields, size 224) */
+/* FsBufferedLog (17 fields, size 224) */
+_Static_assert(offsetof(struct FsBufferedLog, field_0x4) == 0x4, "FsBufferedLog.field_0x4");
+_Static_assert(offsetof(struct FsBufferedLog, field_0x8) == 0x8, "FsBufferedLog.field_0x8");
 _Static_assert(offsetof(struct FsBufferedLog, field_0xc) == 0xc, "FsBufferedLog.field_0xc");
 _Static_assert(offsetof(struct FsBufferedLog, field_0x10) == 0x10, "FsBufferedLog.field_0x10");
 _Static_assert(offsetof(struct FsBufferedLog, field_0x14) == 0x14, "FsBufferedLog.field_0x14");
@@ -1623,13 +1762,16 @@ _Static_assert(offsetof(struct FsBufferedLog, field_0xcc) == 0xcc, "FsBufferedLo
 _Static_assert(offsetof(struct FsBufferedLog, field_0xd0) == 0xd0, "FsBufferedLog.field_0xd0");
 _Static_assert(offsetof(struct FsBufferedLog, field_0xd8) == 0xd8, "FsBufferedLog.field_0xd8");
 _Static_assert(offsetof(struct FsBufferedLog, field_0xdc) == 0xdc, "FsBufferedLog.field_0xdc");
-/* FsCSKButtons (5 fields, size 36) */
+/* FsCSKButtons (6 fields, size 36) */
+_Static_assert(offsetof(struct FsCSKButtons, field_0x8) == 0x8, "FsCSKButtons.field_0x8");
 _Static_assert(offsetof(struct FsCSKButtons, field_0x14) == 0x14, "FsCSKButtons.field_0x14");
 _Static_assert(offsetof(struct FsCSKButtons, field_0x18) == 0x18, "FsCSKButtons.field_0x18");
 _Static_assert(offsetof(struct FsCSKButtons, field_0x1c) == 0x1c, "FsCSKButtons.field_0x1c");
 _Static_assert(offsetof(struct FsCSKButtons, field_0x1e) == 0x1e, "FsCSKButtons.field_0x1e");
 _Static_assert(offsetof(struct FsCSKButtons, field_0x20) == 0x20, "FsCSKButtons.field_0x20");
-/* FsCSKLogic (9 fields, size 48) */
+/* FsCSKLogic (11 fields, size 48) */
+_Static_assert(offsetof(struct FsCSKLogic, m_keyboardTypeID) == 0x4, "FsCSKLogic.m_keyboardTypeID");
+_Static_assert(offsetof(struct FsCSKLogic, m_step) == 0x8, "FsCSKLogic.m_step");
 _Static_assert(offsetof(struct FsCSKLogic, m_keyboardState) == 0xc, "FsCSKLogic.m_keyboardState");
 _Static_assert(offsetof(struct FsCSKLogic, m_selection) == 0x10, "FsCSKLogic.m_selection");
 _Static_assert(offsetof(struct FsCSKLogic, field_0x14) == 0x14, "FsCSKLogic.field_0x14");
@@ -1639,25 +1781,30 @@ _Static_assert(offsetof(struct FsCSKLogic, field_0x20) == 0x20, "FsCSKLogic.fiel
 _Static_assert(offsetof(struct FsCSKLogic, field_0x24) == 0x24, "FsCSKLogic.field_0x24");
 _Static_assert(offsetof(struct FsCSKLogic, field_0x28) == 0x28, "FsCSKLogic.field_0x28");
 _Static_assert(offsetof(struct FsCSKLogic, field_0x2c) == 0x2c, "FsCSKLogic.field_0x2c");
-/* FsCSKSelect (4 fields, size 36) */
+/* FsCSKSelect (5 fields, size 36) */
+_Static_assert(offsetof(struct FsCSKSelect, field_0x8) == 0x8, "FsCSKSelect.field_0x8");
 _Static_assert(offsetof(struct FsCSKSelect, field_0x14) == 0x14, "FsCSKSelect.field_0x14");
 _Static_assert(offsetof(struct FsCSKSelect, field_0x18) == 0x18, "FsCSKSelect.field_0x18");
 _Static_assert(offsetof(struct FsCSKSelect, field_0x1c) == 0x1c, "FsCSKSelect.field_0x1c");
 _Static_assert(offsetof(struct FsCSKSelect, field_0x20) == 0x20, "FsCSKSelect.field_0x20");
 _Static_assert(sizeof(struct FsCSKSelect) == 36, "size FsCSKSelect");
-/* FsCSKTools (4 fields, size 36) */
+/* FsCSKTools (5 fields, size 36) */
+_Static_assert(offsetof(struct FsCSKTools, field_0x8) == 0x8, "FsCSKTools.field_0x8");
 _Static_assert(offsetof(struct FsCSKTools, field_0x14) == 0x14, "FsCSKTools.field_0x14");
 _Static_assert(offsetof(struct FsCSKTools, field_0x18) == 0x18, "FsCSKTools.field_0x18");
 _Static_assert(offsetof(struct FsCSKTools, field_0x1c) == 0x1c, "FsCSKTools.field_0x1c");
 _Static_assert(offsetof(struct FsCSKTools, field_0x20) == 0x20, "FsCSKTools.field_0x20");
 _Static_assert(sizeof(struct FsCSKTools) == 36, "size FsCSKTools");
-/* FsCandidateList (4 fields, size 8673) */
+/* FsCandidateList (5 fields, size 8673) */
+_Static_assert(offsetof(struct FsCandidateList, field_0x4) == 0x4, "FsCandidateList.field_0x4");
 _Static_assert(offsetof(struct FsCandidateList, field_0x21cc) == 0x21cc, "FsCandidateList.field_0x21cc");
 _Static_assert(offsetof(struct FsCandidateList, field_0x21d0) == 0x21d0, "FsCandidateList.field_0x21d0");
 _Static_assert(offsetof(struct FsCandidateList, field_0x21d8) == 0x21d8, "FsCandidateList.field_0x21d8");
 _Static_assert(offsetof(struct FsCandidateList, field_0x21e0) == 0x21e0, "FsCandidateList.field_0x21e0");
-/* FsCandidateMenu (14 fields, size 8740) */
+/* FsCandidateMenu (16 fields, size 8740) */
 _Static_assert(offsetof(struct FsCandidateMenu, field_0x0) == 0x0, "FsCandidateMenu.field_0x0");
+_Static_assert(offsetof(struct FsCandidateMenu, field_0x4) == 0x4, "FsCandidateMenu.field_0x4");
+_Static_assert(offsetof(struct FsCandidateMenu, field_0x8) == 0x8, "FsCandidateMenu.field_0x8");
 _Static_assert(offsetof(struct FsCandidateMenu, field_0x14) == 0x14, "FsCandidateMenu.field_0x14");
 _Static_assert(offsetof(struct FsCandidateMenu, field_0x21cc) == 0x21cc, "FsCandidateMenu.field_0x21cc");
 _Static_assert(offsetof(struct FsCandidateMenu, field_0x21e0) == 0x21e0, "FsCandidateMenu.field_0x21e0");
@@ -1670,8 +1817,9 @@ _Static_assert(offsetof(struct FsCandidateMenu, field_0x2218) == 0x2218, "FsCand
 _Static_assert(offsetof(struct FsCandidateMenu, field_0x221c) == 0x221c, "FsCandidateMenu.field_0x221c");
 _Static_assert(offsetof(struct FsCandidateMenu, field_0x2220) == 0x2220, "FsCandidateMenu.field_0x2220");
 _Static_assert(offsetof(struct FsCandidateMenu, field_0x2222) == 0x2222, "FsCandidateMenu.field_0x2222");
-/* FsChatFilterConfigMenu (10 fields, size 68) */
+/* FsChatFilterConfigMenu (11 fields, size 68) */
 _Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x0) == 0x0, "FsChatFilterConfigMenu.field_0x0");
+_Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x8) == 0x8, "FsChatFilterConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x14) == 0x14, "FsChatFilterConfigMenu.field_0x14");
 _Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x18) == 0x18, "FsChatFilterConfigMenu.field_0x18");
 _Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x1c) == 0x1c, "FsChatFilterConfigMenu.field_0x1c");
@@ -1681,15 +1829,18 @@ _Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x34) == 0x34, "FsC
 _Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x38) == 0x38, "FsChatFilterConfigMenu.field_0x38");
 _Static_assert(offsetof(struct FsChatFilterConfigMenu, m_systemFilterLevel) == 0x3c, "FsChatFilterConfigMenu.m_systemFilterLevel");
 _Static_assert(offsetof(struct FsChatFilterConfigMenu, field_0x40) == 0x40, "FsChatFilterConfigMenu.field_0x40");
-/* FsConfig (5 fields, size 56) */
+/* FsConfig (8 fields, size 56) */
 _Static_assert(offsetof(struct FsConfig, field_0x0) == 0x0, "FsConfig.field_0x0");
-_Static_assert(offsetof(struct FsConfig, field_0xa) == 0xa, "FsConfig.field_0xa");
+_Static_assert(offsetof(struct FsConfig, field_0x4) == 0x4, "FsConfig.field_0x4");
+_Static_assert(offsetof(struct FsConfig, field_0x8) == 0x8, "FsConfig.field_0x8");
 _Static_assert(offsetof(struct FsConfig, field_0xc) == 0xc, "FsConfig.field_0xc");
 _Static_assert(offsetof(struct FsConfig, field_0x10) == 0x10, "FsConfig.field_0x10");
 _Static_assert(offsetof(struct FsConfig, field_0x24) == 0x24, "FsConfig.field_0x24");
 _Static_assert(sizeof(struct FsConfig) == 56, "size FsConfig");
-/* FsErrorQueue (9 fields, size 148) */
+/* FsErrorQueue (11 fields, size 148) */
 _Static_assert(offsetof(struct FsErrorQueue, field_0x0) == 0x0, "FsErrorQueue.field_0x0");
+_Static_assert(offsetof(struct FsErrorQueue, field_0x4) == 0x4, "FsErrorQueue.field_0x4");
+_Static_assert(offsetof(struct FsErrorQueue, field_0x8) == 0x8, "FsErrorQueue.field_0x8");
 _Static_assert(offsetof(struct FsErrorQueue, field_0xc) == 0xc, "FsErrorQueue.field_0xc");
 _Static_assert(offsetof(struct FsErrorQueue, field_0x10) == 0x10, "FsErrorQueue.field_0x10");
 _Static_assert(offsetof(struct FsErrorQueue, field_0x14) == 0x14, "FsErrorQueue.field_0x14");
@@ -1699,19 +1850,23 @@ _Static_assert(offsetof(struct FsErrorQueue, field_0x84) == 0x84, "FsErrorQueue.
 _Static_assert(offsetof(struct FsErrorQueue, field_0x8c) == 0x8c, "FsErrorQueue.field_0x8c");
 _Static_assert(offsetof(struct FsErrorQueue, field_0x90) == 0x90, "FsErrorQueue.field_0x90");
 _Static_assert(sizeof(struct FsErrorQueue) == 148, "size FsErrorQueue");
-/* FsFepPalette (5 fields, size 48) */
+/* FsFepPalette (6 fields, size 48) */
 _Static_assert(offsetof(struct FsFepPalette, field_0x0) == 0x0, "FsFepPalette.field_0x0");
+_Static_assert(offsetof(struct FsFepPalette, field_0x8) == 0x8, "FsFepPalette.field_0x8");
 _Static_assert(offsetof(struct FsFepPalette, field_0x14) == 0x14, "FsFepPalette.field_0x14");
 _Static_assert(offsetof(struct FsFepPalette, field_0x24) == 0x24, "FsFepPalette.field_0x24");
 _Static_assert(offsetof(struct FsFepPalette, field_0x28) == 0x28, "FsFepPalette.field_0x28");
 _Static_assert(offsetof(struct FsFepPalette, field_0x2c) == 0x2c, "FsFepPalette.field_0x2c");
 _Static_assert(sizeof(struct FsFepPalette) == 48, "size FsFepPalette");
-/* FsFileThreadManager (3 fields, size 148) */
+/* FsFileThreadManager (5 fields, size 148) */
+_Static_assert(offsetof(struct FsFileThreadManager, field_0x4) == 0x4, "FsFileThreadManager.field_0x4");
+_Static_assert(offsetof(struct FsFileThreadManager, m_threadSync) == 0x8, "FsFileThreadManager.m_threadSync");
 _Static_assert(offsetof(struct FsFileThreadManager, field_0x84) == 0x84, "FsFileThreadManager.field_0x84");
 _Static_assert(offsetof(struct FsFileThreadManager, field_0x88) == 0x88, "FsFileThreadManager.field_0x88");
 _Static_assert(offsetof(struct FsFileThreadManager, field_0x90) == 0x90, "FsFileThreadManager.field_0x90");
-/* FsGameConfigMenu (19 fields, size 88) */
+/* FsGameConfigMenu (21 fields, size 88) */
 _Static_assert(offsetof(struct FsGameConfigMenu, field_0x0) == 0x0, "FsGameConfigMenu.field_0x0");
+_Static_assert(offsetof(struct FsGameConfigMenu, field_0x8) == 0x8, "FsGameConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsGameConfigMenu, field_0xc) == 0xc, "FsGameConfigMenu.field_0xc");
 _Static_assert(offsetof(struct FsGameConfigMenu, field_0xe) == 0xe, "FsGameConfigMenu.field_0xe");
 _Static_assert(offsetof(struct FsGameConfigMenu, field_0x14) == 0x14, "FsGameConfigMenu.field_0x14");
@@ -1730,19 +1885,22 @@ _Static_assert(offsetof(struct FsGameConfigMenu, field_0x48) == 0x48, "FsGameCon
 _Static_assert(offsetof(struct FsGameConfigMenu, field_0x4c) == 0x4c, "FsGameConfigMenu.field_0x4c");
 _Static_assert(offsetof(struct FsGameConfigMenu, field_0x50) == 0x50, "FsGameConfigMenu.field_0x50");
 _Static_assert(offsetof(struct FsGameConfigMenu, field_0x54) == 0x54, "FsGameConfigMenu.field_0x54");
-/* FsGlobalConfigMenu (5 fields, size 36) */
+/* FsGlobalConfigMenu (6 fields, size 36) */
+_Static_assert(offsetof(struct FsGlobalConfigMenu, field_0x8) == 0x8, "FsGlobalConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsGlobalConfigMenu, field_0x14) == 0x14, "FsGlobalConfigMenu.field_0x14");
 _Static_assert(offsetof(struct FsGlobalConfigMenu, field_0x18) == 0x18, "FsGlobalConfigMenu.field_0x18");
 _Static_assert(offsetof(struct FsGlobalConfigMenu, field_0x1c) == 0x1c, "FsGlobalConfigMenu.field_0x1c");
 _Static_assert(offsetof(struct FsGlobalConfigMenu, field_0x20) == 0x20, "FsGlobalConfigMenu.field_0x20");
 _Static_assert(offsetof(struct FsGlobalConfigMenu, field_0x22) == 0x22, "FsGlobalConfigMenu.field_0x22");
 _Static_assert(sizeof(struct FsGlobalConfigMenu) == 36, "size FsGlobalConfigMenu");
-/* FsKeyLayoutMenu (2 fields, size 88) */
+/* FsKeyLayoutMenu (3 fields, size 88) */
+_Static_assert(offsetof(struct FsKeyLayoutMenu, field_0x8) == 0x8, "FsKeyLayoutMenu.field_0x8");
 _Static_assert(offsetof(struct FsKeyLayoutMenu, field_0x14) == 0x14, "FsKeyLayoutMenu.field_0x14");
 _Static_assert(offsetof(struct FsKeyLayoutMenu, field_0x18) == 0x18, "FsKeyLayoutMenu.field_0x18");
 _Static_assert(sizeof(struct FsKeyLayoutMenu) == 88, "size FsKeyLayoutMenu");
-/* FsKeyboardConfigMenu (12 fields, size 160) */
+/* FsKeyboardConfigMenu (13 fields, size 160) */
 _Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x0) == 0x0, "FsKeyboardConfigMenu.field_0x0");
+_Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x8) == 0x8, "FsKeyboardConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x14) == 0x14, "FsKeyboardConfigMenu.field_0x14");
 _Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x20) == 0x20, "FsKeyboardConfigMenu.field_0x20");
 _Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x24) == 0x24, "FsKeyboardConfigMenu.field_0x24");
@@ -1755,16 +1913,19 @@ _Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x40) == 0x40, "FsKey
 _Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x44) == 0x44, "FsKeyboardConfigMenu.field_0x44");
 _Static_assert(offsetof(struct FsKeyboardConfigMenu, field_0x6c) == 0x6c, "FsKeyboardConfigMenu.field_0x6c");
 _Static_assert(sizeof(struct FsKeyboardConfigMenu) == 160, "size FsKeyboardConfigMenu");
-/* FsKeyboardConfigMenuInterface (3 fields, size 128) */
+/* FsKeyboardConfigMenuInterface (4 fields, size 128) */
+_Static_assert(offsetof(struct FsKeyboardConfigMenuInterface, field_0x8) == 0x8, "FsKeyboardConfigMenuInterface.field_0x8");
 _Static_assert(offsetof(struct FsKeyboardConfigMenuInterface, field_0x14) == 0x14, "FsKeyboardConfigMenuInterface.field_0x14");
 _Static_assert(offsetof(struct FsKeyboardConfigMenuInterface, field_0x24) == 0x24, "FsKeyboardConfigMenuInterface.field_0x24");
 _Static_assert(offsetof(struct FsKeyboardConfigMenuInterface, field_0x6c) == 0x6c, "FsKeyboardConfigMenuInterface.field_0x6c");
 _Static_assert(sizeof(struct FsKeyboardConfigMenuInterface) == 128, "size FsKeyboardConfigMenuInterface");
-/* FsLanguageConfigEngMenu (4 fields, size 66) */
+/* FsLanguageConfigEngMenu (5 fields, size 66) */
+_Static_assert(offsetof(struct FsLanguageConfigEngMenu, field_0x8) == 0x8, "FsLanguageConfigEngMenu.field_0x8");
 _Static_assert(offsetof(struct FsLanguageConfigEngMenu, field_0x34) == 0x34, "FsLanguageConfigEngMenu.field_0x34");
 _Static_assert(offsetof(struct FsLanguageConfigEngMenu, field_0x3e) == 0x3e, "FsLanguageConfigEngMenu.field_0x3e");
 _Static_assert(offsetof(struct FsLanguageConfigEngMenu, field_0x40) == 0x40, "FsLanguageConfigEngMenu.field_0x40");
-/* FsLanguageConfigMenu (4 fields, size 66) */
+/* FsLanguageConfigMenu (5 fields, size 66) */
+_Static_assert(offsetof(struct FsLanguageConfigMenu, field_0x8) == 0x8, "FsLanguageConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsLanguageConfigMenu, field_0x24) == 0x24, "FsLanguageConfigMenu.field_0x24");
 _Static_assert(offsetof(struct FsLanguageConfigMenu, field_0x34) == 0x34, "FsLanguageConfigMenu.field_0x34");
 _Static_assert(offsetof(struct FsLanguageConfigMenu, field_0x3e) == 0x3e, "FsLanguageConfigMenu.field_0x3e");
@@ -1777,8 +1938,10 @@ _Static_assert(offsetof(struct FsLogPage, field_0xd4) == 0xd4, "FsLogPage.field_
 _Static_assert(offsetof(struct FsLogPage, field_0xd8) == 0xd8, "FsLogPage.field_0xd8");
 _Static_assert(offsetof(struct FsLogPage, field_0xda) == 0xda, "FsLogPage.field_0xda");
 _Static_assert(offsetof(struct FsLogPage, field_0xdc) == 0xdc, "FsLogPage.field_0xdc");
-/* FsMPaletteOneMenu (10 fields, size 80) */
+/* FsMPaletteOneMenu (12 fields, size 80) */
 _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x0) == 0x0, "FsMPaletteOneMenu.field_0x0");
+_Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x4) == 0x4, "FsMPaletteOneMenu.field_0x4");
+_Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x8) == 0x8, "FsMPaletteOneMenu.field_0x8");
 _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x14) == 0x14, "FsMPaletteOneMenu.field_0x14");
 _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x18) == 0x18, "FsMPaletteOneMenu.field_0x18");
 _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x1c) == 0x1c, "FsMPaletteOneMenu.field_0x1c");
@@ -1787,8 +1950,9 @@ _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x24) == 0x24, "FsMPalet
 _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x28) == 0x28, "FsMPaletteOneMenu.field_0x28");
 _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x29) == 0x29, "FsMPaletteOneMenu.field_0x29");
 _Static_assert(offsetof(struct FsMPaletteOneMenu, field_0x4c) == 0x4c, "FsMPaletteOneMenu.field_0x4c");
-/* FsMPaletteTwoMenu (10 fields, size 80) */
+/* FsMPaletteTwoMenu (12 fields, size 80) */
 _Static_assert(offsetof(struct FsMPaletteTwoMenu, field_0x0) == 0x0, "FsMPaletteTwoMenu.field_0x0");
+_Static_assert(offsetof(struct FsMPaletteTwoMenu, field_0x8) == 0x8, "FsMPaletteTwoMenu.field_0x8");
 _Static_assert(offsetof(struct FsMPaletteTwoMenu, field_0x14) == 0x14, "FsMPaletteTwoMenu.field_0x14");
 _Static_assert(offsetof(struct FsMPaletteTwoMenu, field_0x18) == 0x18, "FsMPaletteTwoMenu.field_0x18");
 _Static_assert(offsetof(struct FsMPaletteTwoMenu, field_0x1c) == 0x1c, "FsMPaletteTwoMenu.field_0x1c");
@@ -1802,8 +1966,9 @@ _Static_assert(offsetof(struct FsMacro, field_0x172) == 0x172, "FsMacro.field_0x
 _Static_assert(offsetof(struct FsMacro, field_0x176) == 0x176, "FsMacro.field_0x176");
 _Static_assert(offsetof(struct FsMacro, field_0x17a) == 0x17a, "FsMacro.field_0x17a");
 _Static_assert(sizeof(struct FsMacro) == 392, "size FsMacro");
-/* FsMacroContainer (20 fields, size 9056) */
+/* FsMacroContainer (21 fields, size 9056) */
 _Static_assert(offsetof(struct FsMacroContainer, field_0x0) == 0x0, "FsMacroContainer.field_0x0");
+_Static_assert(offsetof(struct FsMacroContainer, field_0x4) == 0x4, "FsMacroContainer.field_0x4");
 _Static_assert(offsetof(struct FsMacroContainer, field_0xe) == 0xe, "FsMacroContainer.field_0xe");
 _Static_assert(offsetof(struct FsMacroContainer, field_0xf) == 0xf, "FsMacroContainer.field_0xf");
 _Static_assert(offsetof(struct FsMacroContainer, field_0x1db4) == 0x1db4, "FsMacroContainer.field_0x1db4");
@@ -1819,7 +1984,8 @@ _Static_assert(offsetof(struct FsMacroContainer, field_0x235c) == 0x235c, "FsMac
 _Static_assert(offsetof(struct FsMacroContainer, field_0x235d) == 0x235d, "FsMacroContainer.field_0x235d");
 _Static_assert(offsetof(struct FsMacroContainer, field_0x235e) == 0x235e, "FsMacroContainer.field_0x235e");
 _Static_assert(offsetof(struct FsMacroContainer, field_0x235f) == 0x235f, "FsMacroContainer.field_0x235f");
-/* FsMacroController (7 fields, size 48) */
+/* FsMacroController (8 fields, size 48) */
+_Static_assert(offsetof(struct FsMacroController, m_macro) == 0x4, "FsMacroController.m_macro");
 _Static_assert(offsetof(struct FsMacroController, field_0xc) == 0xc, "FsMacroController.field_0xc");
 _Static_assert(offsetof(struct FsMacroController, field_0xd) == 0xd, "FsMacroController.field_0xd");
 _Static_assert(offsetof(struct FsMacroController, field_0xe) == 0xe, "FsMacroController.field_0xe");
@@ -1828,8 +1994,9 @@ _Static_assert(offsetof(struct FsMacroController, field_0x10) == 0x10, "FsMacroC
 _Static_assert(offsetof(struct FsMacroController, field_0x14) == 0x14, "FsMacroController.field_0x14");
 _Static_assert(offsetof(struct FsMacroController, field_0x18) == 0x18, "FsMacroController.field_0x18");
 _Static_assert(sizeof(struct FsMacroController) == 48, "size FsMacroController");
-/* FsMacroEditMenu (10 fields, size 72) */
+/* FsMacroEditMenu (12 fields, size 72) */
 _Static_assert(offsetof(struct FsMacroEditMenu, field_0x0) == 0x0, "FsMacroEditMenu.field_0x0");
+_Static_assert(offsetof(struct FsMacroEditMenu, field_0x8) == 0x8, "FsMacroEditMenu.field_0x8");
 _Static_assert(offsetof(struct FsMacroEditMenu, field_0xc) == 0xc, "FsMacroEditMenu.field_0xc");
 _Static_assert(offsetof(struct FsMacroEditMenu, field_0xe) == 0xe, "FsMacroEditMenu.field_0xe");
 _Static_assert(offsetof(struct FsMacroEditMenu, m_macro) == 0x14, "FsMacroEditMenu.m_macro");
@@ -1840,8 +2007,9 @@ _Static_assert(offsetof(struct FsMacroEditMenu, field_0x24) == 0x24, "FsMacroEdi
 _Static_assert(offsetof(struct FsMacroEditMenu, field_0x28) == 0x28, "FsMacroEditMenu.field_0x28");
 _Static_assert(offsetof(struct FsMacroEditMenu, m_nameContext) == 0x44, "FsMacroEditMenu.m_nameContext");
 _Static_assert(sizeof(struct FsMacroEditMenu) == 72, "size FsMacroEditMenu");
-/* FsMacroEditOne (11 fields, size 73) */
+/* FsMacroEditOne (13 fields, size 73) */
 _Static_assert(offsetof(struct FsMacroEditOne, field_0x0) == 0x0, "FsMacroEditOne.field_0x0");
+_Static_assert(offsetof(struct FsMacroEditOne, field_0x8) == 0x8, "FsMacroEditOne.field_0x8");
 _Static_assert(offsetof(struct FsMacroEditOne, field_0xc) == 0xc, "FsMacroEditOne.field_0xc");
 _Static_assert(offsetof(struct FsMacroEditOne, field_0xd) == 0xd, "FsMacroEditOne.field_0xd");
 _Static_assert(offsetof(struct FsMacroEditOne, field_0xe) == 0xe, "FsMacroEditOne.field_0xe");
@@ -1851,8 +2019,9 @@ _Static_assert(offsetof(struct FsMacroEditOne, field_0x1c) == 0x1c, "FsMacroEdit
 _Static_assert(offsetof(struct FsMacroEditOne, field_0x20) == 0x20, "FsMacroEditOne.field_0x20");
 _Static_assert(offsetof(struct FsMacroEditOne, field_0x24) == 0x24, "FsMacroEditOne.field_0x24");
 _Static_assert(offsetof(struct FsMacroEditOne, field_0x48) == 0x48, "FsMacroEditOne.field_0x48");
-/* FsMacroEditTwo (9 fields, size 7612) */
+/* FsMacroEditTwo (11 fields, size 7612) */
 _Static_assert(offsetof(struct FsMacroEditTwo, field_0x0) == 0x0, "FsMacroEditTwo.field_0x0");
+_Static_assert(offsetof(struct FsMacroEditTwo, field_0x8) == 0x8, "FsMacroEditTwo.field_0x8");
 _Static_assert(offsetof(struct FsMacroEditTwo, field_0x14) == 0x14, "FsMacroEditTwo.field_0x14");
 _Static_assert(offsetof(struct FsMacroEditTwo, field_0x18) == 0x18, "FsMacroEditTwo.field_0x18");
 _Static_assert(offsetof(struct FsMacroEditTwo, field_0x1c) == 0x1c, "FsMacroEditTwo.field_0x1c");
@@ -1863,7 +2032,11 @@ _Static_assert(offsetof(struct FsMacroEditTwo, field_0x1db8) == 0x1db8, "FsMacro
 /* FsMacroEditor (1 fields, size 28) */
 _Static_assert(offsetof(struct FsMacroEditor, field_0xc) == 0xc, "FsMacroEditor.field_0xc");
 _Static_assert(sizeof(struct FsMacroEditor) == 28, "size FsMacroEditor");
-/* FsMiscConfigMenu (12 fields, size 88) */
+/* FsMainConfigMenu (1 fields, size 20) */
+_Static_assert(offsetof(struct FsMainConfigMenu, field_0x8) == 0x8, "FsMainConfigMenu.field_0x8");
+_Static_assert(sizeof(struct FsMainConfigMenu) == 20, "size FsMainConfigMenu");
+/* FsMiscConfigMenu (13 fields, size 88) */
+_Static_assert(offsetof(struct FsMiscConfigMenu, field_0x8) == 0x8, "FsMiscConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsMiscConfigMenu, field_0x20) == 0x20, "FsMiscConfigMenu.field_0x20");
 _Static_assert(offsetof(struct FsMiscConfigMenu, field_0x21) == 0x21, "FsMiscConfigMenu.field_0x21");
 _Static_assert(offsetof(struct FsMiscConfigMenu, field_0x24) == 0x24, "FsMiscConfigMenu.field_0x24");
@@ -1876,8 +2049,9 @@ _Static_assert(offsetof(struct FsMiscConfigMenu, field_0x44) == 0x44, "FsMiscCon
 _Static_assert(offsetof(struct FsMiscConfigMenu, field_0x48) == 0x48, "FsMiscConfigMenu.field_0x48");
 _Static_assert(offsetof(struct FsMiscConfigMenu, field_0x4c) == 0x4c, "FsMiscConfigMenu.field_0x4c");
 _Static_assert(offsetof(struct FsMiscConfigMenu, field_0x54) == 0x54, "FsMiscConfigMenu.field_0x54");
-/* FsPhraseConstructor (20 fields, size 3272) */
+/* FsPhraseConstructor (25 fields, size 3272) */
 _Static_assert(offsetof(struct FsPhraseConstructor, m_isResolvingCategory) == 0x0, "FsPhraseConstructor.m_isResolvingCategory");
+_Static_assert(offsetof(struct FsPhraseConstructor, field_0x1) == 0x1, "FsPhraseConstructor.field_0x1");
 _Static_assert(offsetof(struct FsPhraseConstructor, m_stack) == 0x38, "FsPhraseConstructor.m_stack");
 _Static_assert(offsetof(struct FsPhraseConstructor, m_backupStack) == 0x70, "FsPhraseConstructor.m_backupStack");
 _Static_assert(offsetof(struct FsPhraseConstructor, m_enteredStack) == 0xa4, "FsPhraseConstructor.m_enteredStack");
@@ -1892,7 +2066,9 @@ _Static_assert(offsetof(struct FsPhraseConstructor, m_completionIndex) == 0xc70,
 _Static_assert(offsetof(struct FsPhraseConstructor, m_completionConvertedLen) == 0xc74, "FsPhraseConstructor.m_completionConvertedLen");
 _Static_assert(offsetof(struct FsPhraseConstructor, field_0xc78) == 0xc78, "FsPhraseConstructor.field_0xc78");
 _Static_assert(sizeof(struct FsPhraseConstructor) == 3272, "size FsPhraseConstructor");
-/* FsPreParser (21 fields, size 328) */
+/* FsPreParser (23 fields, size 328) */
+_Static_assert(offsetof(struct FsPreParser, field_0x4) == 0x4, "FsPreParser.field_0x4");
+_Static_assert(offsetof(struct FsPreParser, m_defaultHeader) == 0x8, "FsPreParser.m_defaultHeader");
 _Static_assert(offsetof(struct FsPreParser, m_currentIndex) == 0x108, "FsPreParser.m_currentIndex");
 _Static_assert(offsetof(struct FsPreParser, m_oldIndex) == 0x10c, "FsPreParser.m_oldIndex");
 _Static_assert(offsetof(struct FsPreParser, field_0x110) == 0x110, "FsPreParser.field_0x110");
@@ -1932,9 +2108,11 @@ _Static_assert(offsetof(struct FsPs2TextInput, field_0xf123) == 0xf123, "FsPs2Te
 _Static_assert(offsetof(struct FsPs2TextInput, field_0xf128) == 0xf128, "FsPs2TextInput.field_0xf128");
 _Static_assert(offsetof(struct FsPs2TextInput, field_0xf2f0) == 0xf2f0, "FsPs2TextInput.field_0xf2f0");
 _Static_assert(offsetof(struct FsPs2TextInput, field_0xf2f4) == 0xf2f4, "FsPs2TextInput.field_0xf2f4");
-/* FsReadingPages (1 fields, size 96) */
+/* FsReadingPages (2 fields, size 96) */
+_Static_assert(offsetof(struct FsReadingPages, field_0x4) == 0x4, "FsReadingPages.field_0x4");
 _Static_assert(sizeof(struct FsReadingPages) == 96, "size FsReadingPages");
-/* FsShortcutConfigMenu (35 fields, size 160) */
+/* FsShortcutConfigMenu (36 fields, size 160) */
+_Static_assert(offsetof(struct FsShortcutConfigMenu, field_0x8) == 0x8, "FsShortcutConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsShortcutConfigMenu, field_0x20) == 0x20, "FsShortcutConfigMenu.field_0x20");
 _Static_assert(offsetof(struct FsShortcutConfigMenu, field_0x24) == 0x24, "FsShortcutConfigMenu.field_0x24");
 _Static_assert(offsetof(struct FsShortcutConfigMenu, field_0x28) == 0x28, "FsShortcutConfigMenu.field_0x28");
@@ -1952,12 +2130,15 @@ _Static_assert(offsetof(struct FsShortcutConfigMenu, field_0x46) == 0x46, "FsSho
 _Static_assert(offsetof(struct FsShortcutConfigMenu, field_0x47) == 0x47, "FsShortcutConfigMenu.field_0x47");
 _Static_assert(offsetof(struct FsShortcutConfigMenu, field_0x48) == 0x48, "FsShortcutConfigMenu.field_0x48");
 _Static_assert(sizeof(struct FsShortcutConfigMenu) == 160, "size FsShortcutConfigMenu");
-/* FsShortcutManager (3 fields, size 4728) */
+/* FsShortcutManager (5 fields, size 4728) */
+_Static_assert(offsetof(struct FsShortcutManager, field_0x4) == 0x4, "FsShortcutManager.field_0x4");
+_Static_assert(offsetof(struct FsShortcutManager, field_0x8) == 0x8, "FsShortcutManager.field_0x8");
 _Static_assert(offsetof(struct FsShortcutManager, field_0x100) == 0x100, "FsShortcutManager.field_0x100");
 _Static_assert(offsetof(struct FsShortcutManager, field_0x104) == 0x104, "FsShortcutManager.field_0x104");
 _Static_assert(offsetof(struct FsShortcutManager, field_0x105) == 0x105, "FsShortcutManager.field_0x105");
 _Static_assert(sizeof(struct FsShortcutManager) == 4728, "size FsShortcutManager");
-/* FsSkb (8 fields, size 52) */
+/* FsSkb (9 fields, size 52) */
+_Static_assert(offsetof(struct FsSkb, field_0x8) == 0x8, "FsSkb.field_0x8");
 _Static_assert(offsetof(struct FsSkb, field_0x14) == 0x14, "FsSkb.field_0x14");
 _Static_assert(offsetof(struct FsSkb, field_0x18) == 0x18, "FsSkb.field_0x18");
 _Static_assert(offsetof(struct FsSkb, field_0x1c) == 0x1c, "FsSkb.field_0x1c");
@@ -1967,20 +2148,23 @@ _Static_assert(offsetof(struct FsSkb, field_0x28) == 0x28, "FsSkb.field_0x28");
 _Static_assert(offsetof(struct FsSkb, m_currentKeyboard) == 0x2c, "FsSkb.m_currentKeyboard");
 _Static_assert(offsetof(struct FsSkb, field_0x30) == 0x30, "FsSkb.field_0x30");
 _Static_assert(sizeof(struct FsSkb) == 52, "size FsSkb");
-/* FsSleeper (1 fields, size 16) */
+/* FsSleeper (2 fields, size 16) */
 _Static_assert(offsetof(struct FsSleeper, field_0x0) == 0x0, "FsSleeper.field_0x0");
+_Static_assert(offsetof(struct FsSleeper, field_0x4) == 0x4, "FsSleeper.field_0x4");
 _Static_assert(sizeof(struct FsSleeper) == 16, "size FsSleeper");
 /* FsTextBuffer (2 fields, size 460) */
 _Static_assert(offsetof(struct FsTextBuffer, field_0x1c4) == 0x1c4, "FsTextBuffer.field_0x1c4");
 _Static_assert(offsetof(struct FsTextBuffer, field_0x1c8) == 0x1c8, "FsTextBuffer.field_0x1c8");
 _Static_assert(sizeof(struct FsTextBuffer) == 460, "size FsTextBuffer");
-/* FsTextColorCategoryMenu (6 fields, size 48) */
+/* FsTextColorCategoryMenu (7 fields, size 48) */
+_Static_assert(offsetof(struct FsTextColorCategoryMenu, field_0x8) == 0x8, "FsTextColorCategoryMenu.field_0x8");
 _Static_assert(offsetof(struct FsTextColorCategoryMenu, field_0x14) == 0x14, "FsTextColorCategoryMenu.field_0x14");
 _Static_assert(offsetof(struct FsTextColorCategoryMenu, field_0x18) == 0x18, "FsTextColorCategoryMenu.field_0x18");
 _Static_assert(offsetof(struct FsTextColorCategoryMenu, field_0x1c) == 0x1c, "FsTextColorCategoryMenu.field_0x1c");
 _Static_assert(offsetof(struct FsTextColorCategoryMenu, field_0x28) == 0x28, "FsTextColorCategoryMenu.field_0x28");
 _Static_assert(offsetof(struct FsTextColorCategoryMenu, field_0x2c) == 0x2c, "FsTextColorCategoryMenu.field_0x2c");
-/* FsTextColorColorMenu (9 fields, size 72) */
+/* FsTextColorColorMenu (10 fields, size 72) */
+_Static_assert(offsetof(struct FsTextColorColorMenu, field_0x8) == 0x8, "FsTextColorColorMenu.field_0x8");
 _Static_assert(offsetof(struct FsTextColorColorMenu, field_0x14) == 0x14, "FsTextColorColorMenu.field_0x14");
 _Static_assert(offsetof(struct FsTextColorColorMenu, field_0x1c) == 0x1c, "FsTextColorColorMenu.field_0x1c");
 _Static_assert(offsetof(struct FsTextColorColorMenu, field_0x20) == 0x20, "FsTextColorColorMenu.field_0x20");
@@ -1997,8 +2181,9 @@ _Static_assert(offsetof(struct FsTextColorSampleMenu, field_0x1c) == 0x1c, "FsTe
 _Static_assert(offsetof(struct FsTextColorSampleMenu, field_0x20) == 0x20, "FsTextColorSampleMenu.field_0x20");
 _Static_assert(offsetof(struct FsTextColorSampleMenu, field_0x24) == 0x24, "FsTextColorSampleMenu.field_0x24");
 _Static_assert(sizeof(struct FsTextColorSampleMenu) == 40, "size FsTextColorSampleMenu");
-/* FsTextInput (52 fields, size 62197) */
+/* FsTextInput (54 fields, size 62197) */
 _Static_assert(offsetof(struct FsTextInput, field_0x0) == 0x0, "FsTextInput.field_0x0");
+_Static_assert(offsetof(struct FsTextInput, field_0x4) == 0x4, "FsTextInput.field_0x4");
 _Static_assert(offsetof(struct FsTextInput, field_0xc) == 0xc, "FsTextInput.field_0xc");
 _Static_assert(offsetof(struct FsTextInput, field_0x10) == 0x10, "FsTextInput.field_0x10");
 _Static_assert(offsetof(struct FsTextInput, field_0x14) == 0x14, "FsTextInput.field_0x14");
@@ -2041,7 +2226,8 @@ _Static_assert(offsetof(struct FsTextInput, field_0xf123) == 0xf123, "FsTextInpu
 _Static_assert(offsetof(struct FsTextInput, field_0xf124) == 0xf124, "FsTextInput.field_0xf124");
 _Static_assert(offsetof(struct FsTextInput, field_0xf128) == 0xf128, "FsTextInput.field_0xf128");
 _Static_assert(offsetof(struct FsTextInput, field_0xf2f4) == 0xf2f4, "FsTextInput.field_0xf2f4");
-/* FsTextInputDisplay (9 fields, size 56) */
+/* FsTextInputDisplay (10 fields, size 56) */
+_Static_assert(offsetof(struct FsTextInputDisplay, field_0x8) == 0x8, "FsTextInputDisplay.field_0x8");
 _Static_assert(offsetof(struct FsTextInputDisplay, field_0x14) == 0x14, "FsTextInputDisplay.field_0x14");
 _Static_assert(offsetof(struct FsTextInputDisplay, field_0x18) == 0x18, "FsTextInputDisplay.field_0x18");
 _Static_assert(offsetof(struct FsTextInputDisplay, field_0x1c) == 0x1c, "FsTextInputDisplay.field_0x1c");
@@ -2051,7 +2237,8 @@ _Static_assert(offsetof(struct FsTextInputDisplay, field_0x28) == 0x28, "FsTextI
 _Static_assert(offsetof(struct FsTextInputDisplay, field_0x2c) == 0x2c, "FsTextInputDisplay.field_0x2c");
 _Static_assert(offsetof(struct FsTextInputDisplay, field_0x30) == 0x30, "FsTextInputDisplay.field_0x30");
 _Static_assert(offsetof(struct FsTextInputDisplay, field_0x34) == 0x34, "FsTextInputDisplay.field_0x34");
-/* FsUserData (6 fields, size 296) */
+/* FsUserData (8 fields, size 296) */
+_Static_assert(offsetof(struct FsUserData, field_0x4) == 0x4, "FsUserData.field_0x4");
 _Static_assert(offsetof(struct FsUserData, field_0x108) == 0x108, "FsUserData.field_0x108");
 _Static_assert(offsetof(struct FsUserData, field_0x10c) == 0x10c, "FsUserData.field_0x10c");
 _Static_assert(offsetof(struct FsUserData, field_0x110) == 0x110, "FsUserData.field_0x110");
@@ -2059,8 +2246,9 @@ _Static_assert(offsetof(struct FsUserData, field_0x114) == 0x114, "FsUserData.fi
 _Static_assert(offsetof(struct FsUserData, field_0x118) == 0x118, "FsUserData.field_0x118");
 _Static_assert(offsetof(struct FsUserData, field_0x11c) == 0x11c, "FsUserData.field_0x11c");
 _Static_assert(sizeof(struct FsUserData) == 296, "size FsUserData");
-/* FsWindowConfigMenu (11 fields, size 68) */
+/* FsWindowConfigMenu (12 fields, size 68) */
 _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x0) == 0x0, "FsWindowConfigMenu.field_0x0");
+_Static_assert(offsetof(struct FsWindowConfigMenu, field_0x8) == 0x8, "FsWindowConfigMenu.field_0x8");
 _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x20) == 0x20, "FsWindowConfigMenu.field_0x20");
 _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x21) == 0x21, "FsWindowConfigMenu.field_0x21");
 _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x22) == 0x22, "FsWindowConfigMenu.field_0x22");
@@ -2071,8 +2259,10 @@ _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x2c) == 0x2c, "FsWindo
 _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x30) == 0x30, "FsWindowConfigMenu.field_0x30");
 _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x3c) == 0x3c, "FsWindowConfigMenu.field_0x3c");
 _Static_assert(offsetof(struct FsWindowConfigMenu, field_0x40) == 0x40, "FsWindowConfigMenu.field_0x40");
-/* FsWordCategory (14 fields, size 496) */
+/* FsWordCategory (16 fields, size 496) */
 _Static_assert(offsetof(struct FsWordCategory, field_0x0) == 0x0, "FsWordCategory.field_0x0");
+_Static_assert(offsetof(struct FsWordCategory, field_0x4) == 0x4, "FsWordCategory.field_0x4");
+_Static_assert(offsetof(struct FsWordCategory, field_0x8) == 0x8, "FsWordCategory.field_0x8");
 _Static_assert(offsetof(struct FsWordCategory, field_0xc) == 0xc, "FsWordCategory.field_0xc");
 _Static_assert(offsetof(struct FsWordCategory, field_0x10) == 0x10, "FsWordCategory.field_0x10");
 _Static_assert(offsetof(struct FsWordCategory, field_0x14) == 0x14, "FsWordCategory.field_0x14");
@@ -2086,8 +2276,10 @@ _Static_assert(offsetof(struct FsWordCategory, field_0x2d) == 0x2d, "FsWordCateg
 _Static_assert(offsetof(struct FsWordCategory, field_0x31) == 0x31, "FsWordCategory.field_0x31");
 _Static_assert(offsetof(struct FsWordCategory, field_0x32) == 0x32, "FsWordCategory.field_0x32");
 _Static_assert(sizeof(struct FsWordCategory) == 496, "size FsWordCategory");
-/* FsWordCompletion (23 fields, size 32296) */
+/* FsWordCompletion (25 fields, size 32296) */
 _Static_assert(offsetof(struct FsWordCompletion, m_loaded) == 0x0, "FsWordCompletion.m_loaded");
+_Static_assert(offsetof(struct FsWordCompletion, m_language) == 0x4, "FsWordCompletion.m_language");
+_Static_assert(offsetof(struct FsWordCompletion, field_0x8) == 0x8, "FsWordCompletion.field_0x8");
 _Static_assert(offsetof(struct FsWordCompletion, field_0xc) == 0xc, "FsWordCompletion.field_0xc");
 _Static_assert(offsetof(struct FsWordCompletion, field_0x10) == 0x10, "FsWordCompletion.field_0x10");
 _Static_assert(offsetof(struct FsWordCompletion, field_0x14) == 0x14, "FsWordCompletion.field_0x14");
@@ -2107,7 +2299,9 @@ _Static_assert(offsetof(struct FsWordCompletion, field_0x220) == 0x220, "FsWordC
 _Static_assert(offsetof(struct FsWordCompletion, field_0x224) == 0x224, "FsWordCompletion.field_0x224");
 _Static_assert(offsetof(struct FsWordCompletion, field_0x228) == 0x228, "FsWordCompletion.field_0x228");
 _Static_assert(sizeof(struct FsWordCompletion) == 32296, "size FsWordCompletion");
-/* FsWordEntry (6 fields, size 24) */
+/* FsWordEntry (8 fields, size 24) */
+_Static_assert(offsetof(struct FsWordEntry, field_0x4) == 0x4, "FsWordEntry.field_0x4");
+_Static_assert(offsetof(struct FsWordEntry, field_0x8) == 0x8, "FsWordEntry.field_0x8");
 _Static_assert(offsetof(struct FsWordEntry, field_0xc) == 0xc, "FsWordEntry.field_0xc");
 _Static_assert(offsetof(struct FsWordEntry, field_0x10) == 0x10, "FsWordEntry.field_0x10");
 _Static_assert(offsetof(struct FsWordEntry, field_0x14) == 0x14, "FsWordEntry.field_0x14");
@@ -2115,14 +2309,19 @@ _Static_assert(offsetof(struct FsWordEntry, field_0x15) == 0x15, "FsWordEntry.fi
 _Static_assert(offsetof(struct FsWordEntry, field_0x16) == 0x16, "FsWordEntry.field_0x16");
 _Static_assert(offsetof(struct FsWordEntry, field_0x17) == 0x17, "FsWordEntry.field_0x17");
 _Static_assert(sizeof(struct FsWordEntry) == 24, "size FsWordEntry");
-/* FurnitureLocatedInfo (2 fields, size 1940) */
+/* FurnitureLocatedInfo (3 fields, size 1940) */
 _Static_assert(offsetof(struct FurnitureLocatedInfo, field_0x6c) == 0x6c, "FurnitureLocatedInfo.field_0x6c");
 _Static_assert(sizeof(struct FurnitureLocatedInfo) == 1940, "size FurnitureLocatedInfo");
-/* GNString (1 fields, size 8) */
+/* GNString (3 fields, size 10) */
 _Static_assert(offsetof(struct GNString, field_0x0) == 0x0, "GNString.field_0x0");
-_Static_assert(sizeof(struct GNString) == 8, "size GNString");
-/* JkJobChangeRoot (13 fields, size 120) */
+_Static_assert(offsetof(struct GNString, _rec) == 0x4, "GNString._rec");
+_Static_assert(offsetof(struct GNString, field_0x8) == 0x8, "GNString.field_0x8");
+/* JkJobChangeKind (1 fields, size 20) */
+_Static_assert(offsetof(struct JkJobChangeKind, field_0x8) == 0x8, "JkJobChangeKind.field_0x8");
+_Static_assert(sizeof(struct JkJobChangeKind) == 20, "size JkJobChangeKind");
+/* JkJobChangeRoot (15 fields, size 120) */
 _Static_assert(offsetof(struct JkJobChangeRoot, field_0x0) == 0x0, "JkJobChangeRoot.field_0x0");
+_Static_assert(offsetof(struct JkJobChangeRoot, field_0x8) == 0x8, "JkJobChangeRoot.field_0x8");
 _Static_assert(offsetof(struct JkJobChangeRoot, field_0xc) == 0xc, "JkJobChangeRoot.field_0xc");
 _Static_assert(offsetof(struct JkJobChangeRoot, field_0xe) == 0xe, "JkJobChangeRoot.field_0xe");
 _Static_assert(offsetof(struct JkJobChangeRoot, field_0x14) == 0x14, "JkJobChangeRoot.field_0x14");
@@ -2135,7 +2334,8 @@ _Static_assert(offsetof(struct JkJobChangeRoot, m_targetShapeY) == 0x2c, "JkJobC
 _Static_assert(offsetof(struct JkJobChangeRoot, m_targetShape) == 0x30, "JkJobChangeRoot.m_targetShape");
 _Static_assert(offsetof(struct JkJobChangeRoot, m_menuRes) == 0x74, "JkJobChangeRoot.m_menuRes");
 _Static_assert(sizeof(struct JkJobChangeRoot) == 120, "size JkJobChangeRoot");
-/* KO (17 fields, size 106784) */
+/* KO (18 fields, size 106784) */
+_Static_assert(offsetof(struct KO, field_0x4) == 0x4, "KO.field_0x4");
 _Static_assert(offsetof(struct KO, field_0x38) == 0x38, "KO.field_0x38");
 _Static_assert(offsetof(struct KO, field_0x40) == 0x40, "KO.field_0x40");
 _Static_assert(offsetof(struct KO, field_0x44) == 0x44, "KO.field_0x44");
@@ -2151,8 +2351,9 @@ _Static_assert(offsetof(struct KO, field_0x1807c) == 0x1807c, "KO.field_0x1807c"
 _Static_assert(offsetof(struct KO, field_0x1a114) == 0x1a114, "KO.field_0x1a114");
 _Static_assert(offsetof(struct KO, field_0x1a118) == 0x1a118, "KO.field_0x1a118");
 _Static_assert(offsetof(struct KO, field_0x1a11c) == 0x1a11c, "KO.field_0x1a11c");
-/* KO_MapLocation (65 fields, size 2640) */
+/* KO_MapLocation (66 fields, size 2640) */
 _Static_assert(offsetof(struct KO_MapLocation, field_0x0) == 0x0, "KO_MapLocation.field_0x0");
+_Static_assert(offsetof(struct KO_MapLocation, field_0x8) == 0x8, "KO_MapLocation.field_0x8");
 _Static_assert(offsetof(struct KO_MapLocation, field_0xc) == 0xc, "KO_MapLocation.field_0xc");
 _Static_assert(offsetof(struct KO_MapLocation, field_0x90) == 0x90, "KO_MapLocation.field_0x90");
 _Static_assert(offsetof(struct KO_MapLocation, field_0x94) == 0x94, "KO_MapLocation.field_0x94");
@@ -2216,10 +2417,13 @@ _Static_assert(offsetof(struct KO_Rid, field_0x20) == 0x20, "KO_Rid.field_0x20")
 _Static_assert(offsetof(struct KO_Rid, field_0x24) == 0x24, "KO_Rid.field_0x24");
 _Static_assert(offsetof(struct KO_Rid, field_0x28) == 0x28, "KO_Rid.field_0x28");
 _Static_assert(offsetof(struct KO_Rid, field_0x30) == 0x30, "KO_Rid.field_0x30");
-/* KaBuffData (1 fields, size 56) */
+/* KaBuffData (3 fields, size 56) */
+_Static_assert(offsetof(struct KaBuffData, field_0x4) == 0x4, "KaBuffData.field_0x4");
 _Static_assert(offsetof(struct KaBuffData, field_0x14) == 0x14, "KaBuffData.field_0x14");
 _Static_assert(sizeof(struct KaBuffData) == 56, "size KaBuffData");
-/* KaComDataBuf (11 fields, size 56) */
+/* KaComDataBuf (13 fields, size 56) */
+_Static_assert(offsetof(struct KaComDataBuf, field_0x4) == 0x4, "KaComDataBuf.field_0x4");
+_Static_assert(offsetof(struct KaComDataBuf, field_0x8) == 0x8, "KaComDataBuf.field_0x8");
 _Static_assert(offsetof(struct KaComDataBuf, m_pReq) == 0xc, "KaComDataBuf.m_pReq");
 _Static_assert(offsetof(struct KaComDataBuf, field_0x10) == 0x10, "KaComDataBuf.field_0x10");
 _Static_assert(offsetof(struct KaComDataBuf, field_0x14) == 0x14, "KaComDataBuf.field_0x14");
@@ -2244,8 +2448,10 @@ _Static_assert(offsetof(struct KaCompass, field_0x2a) == 0x2a, "KaCompass.field_
 _Static_assert(offsetof(struct KaCompass, field_0x2c) == 0x2c, "KaCompass.field_0x2c");
 _Static_assert(offsetof(struct KaCompass, field_0x2e) == 0x2e, "KaCompass.field_0x2e");
 _Static_assert(offsetof(struct KaCompass, field_0x30) == 0x30, "KaCompass.field_0x30");
-/* KaHelpMes (20 fields, size 930) */
+/* KaHelpMes (24 fields, size 930) */
 _Static_assert(offsetof(struct KaHelpMes, field_0x0) == 0x0, "KaHelpMes.field_0x0");
+_Static_assert(offsetof(struct KaHelpMes, field_0x4) == 0x4, "KaHelpMes.field_0x4");
+_Static_assert(offsetof(struct KaHelpMes, field_0x8) == 0x8, "KaHelpMes.field_0x8");
 _Static_assert(offsetof(struct KaHelpMes, field_0xc) == 0xc, "KaHelpMes.field_0xc");
 _Static_assert(offsetof(struct KaHelpMes, field_0x10) == 0x10, "KaHelpMes.field_0x10");
 _Static_assert(offsetof(struct KaHelpMes, field_0x12) == 0x12, "KaHelpMes.field_0x12");
@@ -2263,8 +2469,9 @@ _Static_assert(offsetof(struct KaHelpMes, field_0x6c) == 0x6c, "KaHelpMes.field_
 _Static_assert(offsetof(struct KaHelpMes, field_0x70) == 0x70, "KaHelpMes.field_0x70");
 _Static_assert(offsetof(struct KaHelpMes, field_0x3a0) == 0x3a0, "KaHelpMes.field_0x3a0");
 _Static_assert(offsetof(struct KaHelpMes, field_0x3a1) == 0x3a1, "KaHelpMes.field_0x3a1");
-/* KaListBox (28 fields, size 154) */
+/* KaListBox (29 fields, size 154) */
 _Static_assert(offsetof(struct KaListBox, field_0x0) == 0x0, "KaListBox.field_0x0");
+_Static_assert(offsetof(struct KaListBox, field_0x8) == 0x8, "KaListBox.field_0x8");
 _Static_assert(offsetof(struct KaListBox, field_0x1c) == 0x1c, "KaListBox.field_0x1c");
 _Static_assert(offsetof(struct KaListBox, field_0x20) == 0x20, "KaListBox.field_0x20");
 _Static_assert(offsetof(struct KaListBox, field_0x24) == 0x24, "KaListBox.field_0x24");
@@ -2296,8 +2503,9 @@ _Static_assert(offsetof(struct KaMagicData, field_0x880) == 0x880, "KaMagicData.
 /* KaMagicIndex (1 fields, size 1092) */
 _Static_assert(offsetof(struct KaMagicIndex, field_0x0) == 0x0, "KaMagicIndex.field_0x0");
 _Static_assert(sizeof(struct KaMagicIndex) == 1092, "size KaMagicIndex");
-/* KaMenuAbilitySel (16 fields, size 5988) */
+/* KaMenuAbilitySel (17 fields, size 5988) */
 _Static_assert(offsetof(struct KaMenuAbilitySel, field_0x0) == 0x0, "KaMenuAbilitySel.field_0x0");
+_Static_assert(offsetof(struct KaMenuAbilitySel, field_0x8) == 0x8, "KaMenuAbilitySel.field_0x8");
 _Static_assert(offsetof(struct KaMenuAbilitySel, field_0x14) == 0x14, "KaMenuAbilitySel.field_0x14");
 _Static_assert(offsetof(struct KaMenuAbilitySel, field_0x20) == 0x20, "KaMenuAbilitySel.field_0x20");
 _Static_assert(offsetof(struct KaMenuAbilitySel, field_0x30) == 0x30, "KaMenuAbilitySel.field_0x30");
@@ -2318,7 +2526,8 @@ _Static_assert(offsetof(struct KaMenuAbilitySort, field_0x30) == 0x30, "KaMenuAb
 _Static_assert(offsetof(struct KaMenuAbilitySort, field_0x44) == 0x44, "KaMenuAbilitySort.field_0x44");
 _Static_assert(offsetof(struct KaMenuAbilitySort, field_0x64) == 0x64, "KaMenuAbilitySort.field_0x64");
 _Static_assert(offsetof(struct KaMenuAbilitySort, field_0x68) == 0x68, "KaMenuAbilitySort.field_0x68");
-/* KaMenuBuff (27 fields, size 887) */
+/* KaMenuBuff (28 fields, size 887) */
+_Static_assert(offsetof(struct KaMenuBuff, field_0x8) == 0x8, "KaMenuBuff.field_0x8");
 _Static_assert(offsetof(struct KaMenuBuff, field_0x14) == 0x14, "KaMenuBuff.field_0x14");
 _Static_assert(offsetof(struct KaMenuBuff, field_0x18) == 0x18, "KaMenuBuff.field_0x18");
 _Static_assert(offsetof(struct KaMenuBuff, field_0x20) == 0x20, "KaMenuBuff.field_0x20");
@@ -2342,7 +2551,8 @@ _Static_assert(offsetof(struct KaMenuBuff, field_0x288) == 0x288, "KaMenuBuff.fi
 _Static_assert(offsetof(struct KaMenuBuff, field_0x28c) == 0x28c, "KaMenuBuff.field_0x28c");
 _Static_assert(offsetof(struct KaMenuBuff, field_0x374) == 0x374, "KaMenuBuff.field_0x374");
 _Static_assert(offsetof(struct KaMenuBuff, field_0x376) == 0x376, "KaMenuBuff.field_0x376");
-/* KaMenuEvitem (6 fields, size 148) */
+/* KaMenuEvitem (7 fields, size 148) */
+_Static_assert(offsetof(struct KaMenuEvitem, field_0x8) == 0x8, "KaMenuEvitem.field_0x8");
 _Static_assert(offsetof(struct KaMenuEvitem, field_0x1c) == 0x1c, "KaMenuEvitem.field_0x1c");
 _Static_assert(offsetof(struct KaMenuEvitem, field_0x20) == 0x20, "KaMenuEvitem.field_0x20");
 _Static_assert(offsetof(struct KaMenuEvitem, field_0x44) == 0x44, "KaMenuEvitem.field_0x44");
@@ -2351,8 +2561,9 @@ _Static_assert(offsetof(struct KaMenuEvitem, field_0x88) == 0x88, "KaMenuEvitem.
 _Static_assert(offsetof(struct KaMenuEvitem, field_0x90) == 0x90, "KaMenuEvitem.field_0x90");
 /* KaMenuEvitemSub (1 fields, size 352) */
 _Static_assert(sizeof(struct KaMenuEvitemSub) == 352, "size KaMenuEvitemSub");
-/* KaMenuMagicSel (15 fields, size 196) */
+/* KaMenuMagicSel (16 fields, size 196) */
 _Static_assert(offsetof(struct KaMenuMagicSel, field_0x0) == 0x0, "KaMenuMagicSel.field_0x0");
+_Static_assert(offsetof(struct KaMenuMagicSel, field_0x8) == 0x8, "KaMenuMagicSel.field_0x8");
 _Static_assert(offsetof(struct KaMenuMagicSel, field_0x20) == 0x20, "KaMenuMagicSel.field_0x20");
 _Static_assert(offsetof(struct KaMenuMagicSel, field_0x30) == 0x30, "KaMenuMagicSel.field_0x30");
 _Static_assert(offsetof(struct KaMenuMagicSel, field_0x40) == 0x40, "KaMenuMagicSel.field_0x40");
@@ -2365,11 +2576,13 @@ _Static_assert(offsetof(struct KaMenuMagicSel, field_0x70) == 0x70, "KaMenuMagic
 _Static_assert(offsetof(struct KaMenuMagicSel, field_0xbc) == 0xbc, "KaMenuMagicSel.field_0xbc");
 _Static_assert(offsetof(struct KaMenuMagicSel, field_0xbd) == 0xbd, "KaMenuMagicSel.field_0xbd");
 _Static_assert(offsetof(struct KaMenuMagicSel, field_0xc0) == 0xc0, "KaMenuMagicSel.field_0xc0");
-/* KaMenuMagicSort (3 fields, size 96) */
+/* KaMenuMagicSort (4 fields, size 96) */
+_Static_assert(offsetof(struct KaMenuMagicSort, field_0x8) == 0x8, "KaMenuMagicSort.field_0x8");
 _Static_assert(offsetof(struct KaMenuMagicSort, field_0x5c) == 0x5c, "KaMenuMagicSort.field_0x5c");
 _Static_assert(offsetof(struct KaMenuMagicSort, field_0x5e) == 0x5e, "KaMenuMagicSort.field_0x5e");
 _Static_assert(offsetof(struct KaMenuMagicSort, field_0x5f) == 0x5f, "KaMenuMagicSort.field_0x5f");
-/* KaMenuYN (13 fields, size 148) */
+/* KaMenuYN (14 fields, size 148) */
+_Static_assert(offsetof(struct KaMenuYN, field_0x8) == 0x8, "KaMenuYN.field_0x8");
 _Static_assert(offsetof(struct KaMenuYN, field_0x20) == 0x20, "KaMenuYN.field_0x20");
 _Static_assert(offsetof(struct KaMenuYN, field_0x40) == 0x40, "KaMenuYN.field_0x40");
 _Static_assert(offsetof(struct KaMenuYN, field_0x44) == 0x44, "KaMenuYN.field_0x44");
@@ -2383,19 +2596,25 @@ _Static_assert(offsetof(struct KaMenuYN, field_0x88) == 0x88, "KaMenuYN.field_0x
 _Static_assert(offsetof(struct KaMenuYN, field_0x89) == 0x89, "KaMenuYN.field_0x89");
 _Static_assert(offsetof(struct KaMenuYN, field_0x8e) == 0x8e, "KaMenuYN.field_0x8e");
 _Static_assert(offsetof(struct KaMenuYN, field_0x90) == 0x90, "KaMenuYN.field_0x90");
-/* KaWindow (1 fields, size 12) */
+/* KaWindow (3 fields, size 12) */
 _Static_assert(offsetof(struct KaWindow, field_0x0) == 0x0, "KaWindow.field_0x0");
+_Static_assert(offsetof(struct KaWindow, field_0x4) == 0x4, "KaWindow.field_0x4");
+_Static_assert(offsetof(struct KaWindow, field_0x8) == 0x8, "KaWindow.field_0x8");
 _Static_assert(sizeof(struct KaWindow) == 12, "size KaWindow");
 /* KmItem (3 fields, size 9504) */
 _Static_assert(offsetof(struct KmItem, field_0xc) == 0xc, "KmItem.field_0xc");
 _Static_assert(sizeof(struct KmItem) == 9504, "size KmItem");
-/* KmItemBase (4 fields, size 44) */
+/* KmItemBase (6 fields, size 44) */
 _Static_assert(offsetof(struct KmItemBase, field_0x0) == 0x0, "KmItemBase.field_0x0");
+_Static_assert(offsetof(struct KmItemBase, field_0x4) == 0x4, "KmItemBase.field_0x4");
+_Static_assert(offsetof(struct KmItemBase, field_0x8) == 0x8, "KmItemBase.field_0x8");
 _Static_assert(offsetof(struct KmItemBase, field_0xc) == 0xc, "KmItemBase.field_0xc");
 _Static_assert(offsetof(struct KmItemBase, field_0x10) == 0x10, "KmItemBase.field_0x10");
 _Static_assert(offsetof(struct KmItemBase, m_ItemNo) == 0x14, "KmItemBase.m_ItemNo");
 _Static_assert(sizeof(struct KmItemBase) == 44, "size KmItemBase");
-/* KzAfb (4 fields, size 32) */
+/* KzAfb (6 fields, size 32) */
+_Static_assert(offsetof(struct KzAfb, field_0x4) == 0x4, "KzAfb.field_0x4");
+_Static_assert(offsetof(struct KzAfb, field_0x8) == 0x8, "KzAfb.field_0x8");
 _Static_assert(offsetof(struct KzAfb, field_0xc) == 0xc, "KzAfb.field_0xc");
 _Static_assert(offsetof(struct KzAfb, field_0x14) == 0x14, "KzAfb.field_0x14");
 _Static_assert(offsetof(struct KzAfb, field_0x18) == 0x18, "KzAfb.field_0x18");
@@ -2461,12 +2680,21 @@ _Static_assert(offsetof(struct KzElemRef, field_0x28) == 0x28, "KzElemRef.field_
 _Static_assert(offsetof(struct KzElemRef, field_0x70) == 0x70, "KzElemRef.field_0x70");
 _Static_assert(offsetof(struct KzElemRef, field_0x74) == 0x74, "KzElemRef.field_0x74");
 _Static_assert(offsetof(struct KzElemRef, field_0x78) == 0x78, "KzElemRef.field_0x78");
-/* KzFQuat (2 fields, size 16) */
+/* KzFQuat (4 fields, size 16) */
 _Static_assert(offsetof(struct KzFQuat, field_0x0) == 0x0, "KzFQuat.field_0x0");
+_Static_assert(offsetof(struct KzFQuat, field_0x4) == 0x4, "KzFQuat.field_0x4");
+_Static_assert(offsetof(struct KzFQuat, field_0x8) == 0x8, "KzFQuat.field_0x8");
 _Static_assert(offsetof(struct KzFQuat, field_0xc) == 0xc, "KzFQuat.field_0xc");
 _Static_assert(sizeof(struct KzFQuat) == 16, "size KzFQuat");
-/* KzOSM (11 fields, size 200) */
+/* KzModelHd (1 fields, size 64) */
+_Static_assert(sizeof(struct KzModelHd) == 64, "size KzModelHd");
+/* KzMotionQueList (1 fields, size 16) */
+_Static_assert(offsetof(struct KzMotionQueList, start) == 0x4, "KzMotionQueList.start");
+_Static_assert(sizeof(struct KzMotionQueList) == 16, "size KzMotionQueList");
+/* KzOSM (13 fields, size 200) */
 _Static_assert(offsetof(struct KzOSM, field_0x0) == 0x0, "KzOSM.field_0x0");
+_Static_assert(offsetof(struct KzOSM, field_0x4) == 0x4, "KzOSM.field_0x4");
+_Static_assert(offsetof(struct KzOSM, field_0x8) == 0x8, "KzOSM.field_0x8");
 _Static_assert(offsetof(struct KzOSM, field_0xc) == 0xc, "KzOSM.field_0xc");
 _Static_assert(offsetof(struct KzOSM, field_0x1c) == 0x1c, "KzOSM.field_0x1c");
 _Static_assert(offsetof(struct KzOSM, field_0x20) == 0x20, "KzOSM.field_0x20");
@@ -2476,8 +2704,10 @@ _Static_assert(offsetof(struct KzOSM, field_0xb8) == 0xb8, "KzOSM.field_0xb8");
 _Static_assert(offsetof(struct KzOSM, field_0xbc) == 0xbc, "KzOSM.field_0xbc");
 _Static_assert(offsetof(struct KzOSM, field_0xc0) == 0xc0, "KzOSM.field_0xc0");
 _Static_assert(offsetof(struct KzOSM, field_0xc4) == 0xc4, "KzOSM.field_0xc4");
-/* KzObject (17 fields, size 816) */
+/* KzObject (19 fields, size 816) */
 _Static_assert(offsetof(struct KzObject, field_0x0) == 0x0, "KzObject.field_0x0");
+_Static_assert(offsetof(struct KzObject, field_0x4) == 0x4, "KzObject.field_0x4");
+_Static_assert(offsetof(struct KzObject, field_0x8) == 0x8, "KzObject.field_0x8");
 _Static_assert(offsetof(struct KzObject, field_0xc) == 0xc, "KzObject.field_0xc");
 _Static_assert(offsetof(struct KzObject, field_0x10) == 0x10, "KzObject.field_0x10");
 _Static_assert(offsetof(struct KzObject, field_0x14) == 0x14, "KzObject.field_0x14");
@@ -2495,7 +2725,8 @@ _Static_assert(offsetof(struct KzObject, field_0x40) == 0x40, "KzObject.field_0x
 _Static_assert(offsetof(struct KzObject, field_0x44) == 0x44, "KzObject.field_0x44");
 _Static_assert(offsetof(struct KzObject, field_0xc4) == 0xc4, "KzObject.field_0xc4");
 _Static_assert(sizeof(struct KzObject) == 816, "size KzObject");
-/* KzQue (5 fields, size 48) */
+/* KzQue (6 fields, size 48) */
+_Static_assert(offsetof(struct KzQue, status) == 0x8, "KzQue.status");
 _Static_assert(offsetof(struct KzQue, timer) == 0xc, "KzQue.timer");
 _Static_assert(offsetof(struct KzQue, wt) == 0x10, "KzQue.wt");
 _Static_assert(offsetof(struct KzQue, wt_timer) == 0x14, "KzQue.wt_timer");
@@ -2517,8 +2748,10 @@ _Static_assert(offsetof(struct LockConstrainDriveTask, field_0x34) == 0x34, "Loc
 _Static_assert(offsetof(struct LockConstrainDriveTask, field_0x74) == 0x74, "LockConstrainDriveTask.field_0x74");
 _Static_assert(offsetof(struct LockConstrainDriveTask, field_0x78) == 0x78, "LockConstrainDriveTask.field_0x78");
 _Static_assert(offsetof(struct LockConstrainDriveTask, field_0x7c) == 0x7c, "LockConstrainDriveTask.field_0x7c");
-/* MATRIX (14 fields, size 64) */
+/* MATRIX (16 fields, size 64) */
 _Static_assert(offsetof(struct MATRIX, field_0x0) == 0x0, "MATRIX.field_0x0");
+_Static_assert(offsetof(struct MATRIX, field_0x4) == 0x4, "MATRIX.field_0x4");
+_Static_assert(offsetof(struct MATRIX, field_0x8) == 0x8, "MATRIX.field_0x8");
 _Static_assert(offsetof(struct MATRIX, field_0xc) == 0xc, "MATRIX.field_0xc");
 _Static_assert(offsetof(struct MATRIX, field_0x10) == 0x10, "MATRIX.field_0x10");
 _Static_assert(offsetof(struct MATRIX, field_0x14) == 0x14, "MATRIX.field_0x14");
@@ -2533,7 +2766,9 @@ _Static_assert(offsetof(struct MATRIX, field_0x34) == 0x34, "MATRIX.field_0x34")
 _Static_assert(offsetof(struct MATRIX, field_0x38) == 0x38, "MATRIX.field_0x38");
 _Static_assert(offsetof(struct MATRIX, field_0x3c) == 0x3c, "MATRIX.field_0x3c");
 _Static_assert(sizeof(struct MATRIX) == 64, "size MATRIX");
-/* MainFlow (8 fields, size 2612) */
+/* MainFlow (10 fields, size 2612) */
+_Static_assert(offsetof(struct MainFlow, field_0x4) == 0x4, "MainFlow.field_0x4");
+_Static_assert(offsetof(struct MainFlow, field_0x6) == 0x6, "MainFlow.field_0x6");
 _Static_assert(offsetof(struct MainFlow, field_0xa) == 0xa, "MainFlow.field_0xa");
 _Static_assert(offsetof(struct MainFlow, field_0x24) == 0x24, "MainFlow.field_0x24");
 _Static_assert(offsetof(struct MainFlow, field_0x44) == 0x44, "MainFlow.field_0x44");
@@ -2555,7 +2790,8 @@ _Static_assert(offsetof(struct NT, field_0x98) == 0x98, "NT.field_0x98");
 /* NT_GAME (1 fields, size 1152) */
 _Static_assert(offsetof(struct NT_GAME, field_0x0) == 0x0, "NT_GAME.field_0x0");
 _Static_assert(sizeof(struct NT_GAME) == 1152, "size NT_GAME");
-/* NT_SYS (15 fields, size 188) */
+/* NT_SYS (16 fields, size 188) */
+_Static_assert(offsetof(struct NT_SYS, field_0x8) == 0x8, "NT_SYS.field_0x8");
 _Static_assert(offsetof(struct NT_SYS, field_0xc) == 0xc, "NT_SYS.field_0xc");
 _Static_assert(offsetof(struct NT_SYS, field_0x14) == 0x14, "NT_SYS.field_0x14");
 _Static_assert(offsetof(struct NT_SYS, field_0x18) == 0x18, "NT_SYS.field_0x18");
@@ -2571,8 +2807,9 @@ _Static_assert(offsetof(struct NT_SYS, field_0xa4) == 0xa4, "NT_SYS.field_0xa4")
 _Static_assert(offsetof(struct NT_SYS, field_0xa8) == 0xa8, "NT_SYS.field_0xa8");
 _Static_assert(offsetof(struct NT_SYS, field_0xb4) == 0xb4, "NT_SYS.field_0xb4");
 _Static_assert(offsetof(struct NT_SYS, field_0xb8) == 0xb8, "NT_SYS.field_0xb8");
-/* OnDrawCalc (27 fields, size 180) */
+/* OnDrawCalc (28 fields, size 180) */
 _Static_assert(offsetof(struct OnDrawCalc, field_0x0) == 0x0, "OnDrawCalc.field_0x0");
+_Static_assert(offsetof(struct OnDrawCalc, field_0x8) == 0x8, "OnDrawCalc.field_0x8");
 _Static_assert(offsetof(struct OnDrawCalc, field_0x14) == 0x14, "OnDrawCalc.field_0x14");
 _Static_assert(offsetof(struct OnDrawCalc, field_0x1c) == 0x1c, "OnDrawCalc.field_0x1c");
 _Static_assert(offsetof(struct OnDrawCalc, field_0x1e) == 0x1e, "OnDrawCalc.field_0x1e");
@@ -2598,8 +2835,9 @@ _Static_assert(offsetof(struct OnDrawCalc, field_0xa4) == 0xa4, "OnDrawCalc.fiel
 _Static_assert(offsetof(struct OnDrawCalc, field_0xa6) == 0xa6, "OnDrawCalc.field_0xa6");
 _Static_assert(offsetof(struct OnDrawCalc, field_0xa8) == 0xa8, "OnDrawCalc.field_0xa8");
 _Static_assert(offsetof(struct OnDrawCalc, field_0xb0) == 0xb0, "OnDrawCalc.field_0xb0");
-/* OnKeyDown (26 fields, size 148) */
+/* OnKeyDown (27 fields, size 148) */
 _Static_assert(offsetof(struct OnKeyDown, field_0x0) == 0x0, "OnKeyDown.field_0x0");
+_Static_assert(offsetof(struct OnKeyDown, field_0x8) == 0x8, "OnKeyDown.field_0x8");
 _Static_assert(offsetof(struct OnKeyDown, field_0x14) == 0x14, "OnKeyDown.field_0x14");
 _Static_assert(offsetof(struct OnKeyDown, field_0x18) == 0x18, "OnKeyDown.field_0x18");
 _Static_assert(offsetof(struct OnKeyDown, field_0x1c) == 0x1c, "OnKeyDown.field_0x1c");
@@ -2644,8 +2882,10 @@ _Static_assert(offsetof(struct OnMove, field_0x88) == 0x88, "OnMove.field_0x88")
 _Static_assert(offsetof(struct OnMove, field_0x8c) == 0x8c, "OnMove.field_0x8c");
 _Static_assert(offsetof(struct OnMove, field_0x90) == 0x90, "OnMove.field_0x90");
 _Static_assert(offsetof(struct OnMove, field_0x94) == 0x94, "OnMove.field_0x94");
-/* PathDriveActorTask (16 fields, size 164) */
+/* PathDriveActorTask (18 fields, size 164) */
 _Static_assert(offsetof(struct PathDriveActorTask, field_0x0) == 0x0, "PathDriveActorTask.field_0x0");
+_Static_assert(offsetof(struct PathDriveActorTask, field_0x4) == 0x4, "PathDriveActorTask.field_0x4");
+_Static_assert(offsetof(struct PathDriveActorTask, field_0x8) == 0x8, "PathDriveActorTask.field_0x8");
 _Static_assert(offsetof(struct PathDriveActorTask, field_0xc) == 0xc, "PathDriveActorTask.field_0xc");
 _Static_assert(offsetof(struct PathDriveActorTask, field_0x34) == 0x34, "PathDriveActorTask.field_0x34");
 _Static_assert(offsetof(struct PathDriveActorTask, field_0x44) == 0x44, "PathDriveActorTask.field_0x44");
@@ -2661,12 +2901,18 @@ _Static_assert(offsetof(struct PathDriveActorTask, field_0x9c) == 0x9c, "PathDri
 _Static_assert(offsetof(struct PathDriveActorTask, field_0xa0) == 0xa0, "PathDriveActorTask.field_0xa0");
 _Static_assert(offsetof(struct PathDriveActorTask, field_0xa1) == 0xa1, "PathDriveActorTask.field_0xa1");
 _Static_assert(offsetof(struct PathDriveActorTask, field_0xa3) == 0xa3, "PathDriveActorTask.field_0xa3");
-/* StAvatar (3 fields, size 688) */
+/* SA_TASK (1 fields, size 56) */
+_Static_assert(offsetof(struct SA_TASK, field_0x8) == 0x8, "SA_TASK.field_0x8");
+_Static_assert(sizeof(struct SA_TASK) == 56, "size SA_TASK");
+/* StAvatar (4 fields, size 688) */
 _Static_assert(offsetof(struct StAvatar, field_0x0) == 0x0, "StAvatar.field_0x0");
+_Static_assert(offsetof(struct StAvatar, field_0x4) == 0x4, "StAvatar.field_0x4");
 _Static_assert(offsetof(struct StAvatar, field_0x14) == 0x14, "StAvatar.field_0x14");
 _Static_assert(offsetof(struct StAvatar, field_0x18) == 0x18, "StAvatar.field_0x18");
 _Static_assert(sizeof(struct StAvatar) == 688, "size StAvatar");
-/* StDancer (6 fields, size 36) */
+/* StDancer (8 fields, size 36) */
+_Static_assert(offsetof(struct StDancer, m_flags) == 0x4, "StDancer.m_flags");
+_Static_assert(offsetof(struct StDancer, m_raceNdx) == 0x8, "StDancer.m_raceNdx");
 _Static_assert(offsetof(struct StDancer, field_0xc) == 0xc, "StDancer.field_0xc");
 _Static_assert(offsetof(struct StDancer, m_headNdx) == 0x10, "StDancer.m_headNdx");
 _Static_assert(offsetof(struct StDancer, m_sizeNdx) == 0x14, "StDancer.m_sizeNdx");
@@ -2674,12 +2920,20 @@ _Static_assert(offsetof(struct StDancer, m_camNdx) == 0x18, "StDancer.m_camNdx")
 _Static_assert(offsetof(struct StDancer, m_hairNdx) == 0x1c, "StDancer.m_hairNdx");
 _Static_assert(offsetof(struct StDancer, m_jobNdx) == 0x20, "StDancer.m_jobNdx");
 _Static_assert(sizeof(struct StDancer) == 36, "size StDancer");
-/* TkMyroomJobKind (5 fields, size 54) */
+/* TkMyroomJobKind (6 fields, size 54) */
+_Static_assert(offsetof(struct TkMyroomJobKind, field_0x8) == 0x8, "TkMyroomJobKind.field_0x8");
 _Static_assert(offsetof(struct TkMyroomJobKind, field_0x14) == 0x14, "TkMyroomJobKind.field_0x14");
 _Static_assert(offsetof(struct TkMyroomJobKind, field_0x18) == 0x18, "TkMyroomJobKind.field_0x18");
 _Static_assert(offsetof(struct TkMyroomJobKind, field_0x34) == 0x34, "TkMyroomJobKind.field_0x34");
 _Static_assert(offsetof(struct TkMyroomJobKind, field_0x35) == 0x35, "TkMyroomJobKind.field_0x35");
-/* VCalibrate2 (24 fields, size 98432) */
+/* TkMyroomJobMain (1 fields, size 24) */
+_Static_assert(offsetof(struct TkMyroomJobMain, field_0x8) == 0x8, "TkMyroomJobMain.field_0x8");
+_Static_assert(sizeof(struct TkMyroomJobMain) == 24, "size TkMyroomJobMain");
+/* TkMyroomPost (1 fields, size 20) */
+_Static_assert(offsetof(struct TkMyroomPost, field_0x8) == 0x8, "TkMyroomPost.field_0x8");
+_Static_assert(sizeof(struct TkMyroomPost) == 20, "size TkMyroomPost");
+/* VCalibrate2 (25 fields, size 98432) */
+_Static_assert(offsetof(struct VCalibrate2, field_0x8) == 0x8, "VCalibrate2.field_0x8");
 _Static_assert(offsetof(struct VCalibrate2, field_0x30) == 0x30, "VCalibrate2.field_0x30");
 _Static_assert(offsetof(struct VCalibrate2, field_0x34) == 0x34, "VCalibrate2.field_0x34");
 _Static_assert(offsetof(struct VCalibrate2, field_0x38) == 0x38, "VCalibrate2.field_0x38");
@@ -2703,14 +2957,18 @@ _Static_assert(offsetof(struct VCalibrate2, field_0x170) == 0x170, "VCalibrate2.
 _Static_assert(offsetof(struct VCalibrate2, field_0x174) == 0x174, "VCalibrate2.field_0x174");
 _Static_assert(offsetof(struct VCalibrate2, field_0x17c) == 0x17c, "VCalibrate2.field_0x17c");
 _Static_assert(offsetof(struct VCalibrate2, field_0x1807c) == 0x1807c, "VCalibrate2.field_0x1807c");
-/* WorkDirectKeyRot (1 fields, size 8) */
+/* WorkDirectKeyRot (2 fields, size 8) */
 _Static_assert(offsetof(struct WorkDirectKeyRot, field_0x0) == 0x0, "WorkDirectKeyRot.field_0x0");
+_Static_assert(offsetof(struct WorkDirectKeyRot, field_0x4) == 0x4, "WorkDirectKeyRot.field_0x4");
 _Static_assert(sizeof(struct WorkDirectKeyRot) == 8, "size WorkDirectKeyRot");
-/* WorkKeyRot (1 fields, size 12) */
+/* WorkKeyRot (3 fields, size 12) */
 _Static_assert(offsetof(struct WorkKeyRot, field_0x0) == 0x0, "WorkKeyRot.field_0x0");
+_Static_assert(offsetof(struct WorkKeyRot, field_0x4) == 0x4, "WorkKeyRot.field_0x4");
+_Static_assert(offsetof(struct WorkKeyRot, field_0x8) == 0x8, "WorkKeyRot.field_0x8");
 _Static_assert(sizeof(struct WorkKeyRot) == 12, "size WorkKeyRot");
-/* WorkKeyTimeRot (1 fields, size 8) */
+/* WorkKeyTimeRot (5 fields, size 8) */
 _Static_assert(offsetof(struct WorkKeyTimeRot, field_0x0) == 0x0, "WorkKeyTimeRot.field_0x0");
+_Static_assert(offsetof(struct WorkKeyTimeRot, field_0x4) == 0x4, "WorkKeyTimeRot.field_0x4");
 _Static_assert(sizeof(struct WorkKeyTimeRot) == 8, "size WorkKeyTimeRot");
 /* XiActor (36 fields, size 2544) */
 _Static_assert(offsetof(struct XiActor, field_0x0) == 0x0, "XiActor.field_0x0");
@@ -2747,8 +3005,10 @@ _Static_assert(offsetof(struct XiActor, field_0x620) == 0x620, "XiActor.field_0x
 _Static_assert(offsetof(struct XiActor, field_0x624) == 0x624, "XiActor.field_0x624");
 _Static_assert(offsetof(struct XiActor, field_0x814) == 0x814, "XiActor.field_0x814");
 _Static_assert(offsetof(struct XiActor, field_0x9ec) == 0x9ec, "XiActor.field_0x9ec");
-/* XiArea (4 fields, size 352) */
+/* XiArea (6 fields, size 352) */
 _Static_assert(offsetof(struct XiArea, field_0x0) == 0x0, "XiArea.field_0x0");
+_Static_assert(offsetof(struct XiArea, next) == 0x4, "XiArea.next");
+_Static_assert(offsetof(struct XiArea, field_0x8) == 0x8, "XiArea.field_0x8");
 _Static_assert(offsetof(struct XiArea, weathers) == 0x10, "XiArea.weathers");
 _Static_assert(offsetof(struct XiArea, field_0x14) == 0x14, "XiArea.field_0x14");
 _Static_assert(offsetof(struct XiArea, current_weather) == 0x18, "XiArea.current_weather");
@@ -2760,8 +3020,10 @@ _Static_assert(offsetof(struct XiAtelActor, field_0x4c) == 0x4c, "XiAtelActor.fi
 _Static_assert(offsetof(struct XiAtelActor, field_0x68) == 0x68, "XiAtelActor.field_0x68");
 _Static_assert(offsetof(struct XiAtelActor, field_0x6c) == 0x6c, "XiAtelActor.field_0x6c");
 _Static_assert(sizeof(struct XiAtelActor) == 176, "size XiAtelActor");
-/* XiAtelBuff (152 fields, size 684) */
+/* XiAtelBuff (154 fields, size 684) */
 _Static_assert(offsetof(struct XiAtelBuff, field_0x0) == 0x0, "XiAtelBuff.field_0x0");
+_Static_assert(offsetof(struct XiAtelBuff, field_0x4) == 0x4, "XiAtelBuff.field_0x4");
+_Static_assert(offsetof(struct XiAtelBuff, field_0x8) == 0x8, "XiAtelBuff.field_0x8");
 _Static_assert(offsetof(struct XiAtelBuff, field_0xc) == 0xc, "XiAtelBuff.field_0xc");
 _Static_assert(offsetof(struct XiAtelBuff, field_0x10) == 0x10, "XiAtelBuff.field_0x10");
 _Static_assert(offsetof(struct XiAtelBuff, field_0x14) == 0x14, "XiAtelBuff.field_0x14");
@@ -2903,8 +3165,10 @@ _Static_assert(offsetof(struct XiAtelBuff, field_0x2a2) == 0x2a2, "XiAtelBuff.fi
 _Static_assert(offsetof(struct XiAtelBuff, field_0x2a4) == 0x2a4, "XiAtelBuff.field_0x2a4");
 _Static_assert(offsetof(struct XiAtelBuff, field_0x2a6) == 0x2a6, "XiAtelBuff.field_0x2a6");
 _Static_assert(offsetof(struct XiAtelBuff, field_0x2a8) == 0x2a8, "XiAtelBuff.field_0x2a8");
-/* XiAtelMess (43 fields, size 2840) */
+/* XiAtelMess (45 fields, size 2840) */
 _Static_assert(offsetof(struct XiAtelMess, field_0x0) == 0x0, "XiAtelMess.field_0x0");
+_Static_assert(offsetof(struct XiAtelMess, field_0x4) == 0x4, "XiAtelMess.field_0x4");
+_Static_assert(offsetof(struct XiAtelMess, field_0x8) == 0x8, "XiAtelMess.field_0x8");
 _Static_assert(offsetof(struct XiAtelMess, field_0xc) == 0xc, "XiAtelMess.field_0xc");
 _Static_assert(offsetof(struct XiAtelMess, field_0x10) == 0x10, "XiAtelMess.field_0x10");
 _Static_assert(offsetof(struct XiAtelMess, field_0x14) == 0x14, "XiAtelMess.field_0x14");
@@ -2959,8 +3223,9 @@ _Static_assert(offsetof(struct XiCollisionActor, field_0x5e8) == 0x5e8, "XiColli
 _Static_assert(offsetof(struct XiCollisionActor, field_0x5ec) == 0x5ec, "XiCollisionActor.field_0x5ec");
 _Static_assert(offsetof(struct XiCollisionActor, field_0x5f0) == 0x5f0, "XiCollisionActor.field_0x5f0");
 _Static_assert(offsetof(struct XiCollisionActor, field_0x5f4) == 0x5f4, "XiCollisionActor.field_0x5f4");
-/* XiControlActor (78 fields, size 1548) */
+/* XiControlActor (79 fields, size 1548) */
 _Static_assert(offsetof(struct XiControlActor, timer) == 0x0, "XiControlActor.timer");
+_Static_assert(offsetof(struct XiControlActor, field_0x8) == 0x8, "XiControlActor.field_0x8");
 _Static_assert(offsetof(struct XiControlActor, field_0x20) == 0x20, "XiControlActor.field_0x20");
 _Static_assert(offsetof(struct XiControlActor, field_0x24) == 0x24, "XiControlActor.field_0x24");
 _Static_assert(offsetof(struct XiControlActor, field_0x34) == 0x34, "XiControlActor.field_0x34");
@@ -3082,9 +3347,10 @@ _Static_assert(offsetof(struct XiDoorActor, field_0x87c) == 0x87c, "XiDoorActor.
 _Static_assert(offsetof(struct XiDoorActor, field_0x880) == 0x880, "XiDoorActor.field_0x880");
 _Static_assert(offsetof(struct XiDoorActor, field_0x884) == 0x884, "XiDoorActor.field_0x884");
 _Static_assert(offsetof(struct XiDoorActor, field_0x888) == 0x888, "XiDoorActor.field_0x888");
-/* XiEvent (58 fields, size 3089) */
+/* XiEvent (62 fields, size 3089) */
 _Static_assert(offsetof(struct XiEvent, field_0x0) == 0x0, "XiEvent.field_0x0");
-_Static_assert(offsetof(struct XiEvent, field_0xa) == 0xa, "XiEvent.field_0xa");
+_Static_assert(offsetof(struct XiEvent, field_0x4) == 0x4, "XiEvent.field_0x4");
+_Static_assert(offsetof(struct XiEvent, field_0x8) == 0x8, "XiEvent.field_0x8");
 _Static_assert(offsetof(struct XiEvent, field_0xc) == 0xc, "XiEvent.field_0xc");
 _Static_assert(offsetof(struct XiEvent, field_0x10) == 0x10, "XiEvent.field_0x10");
 _Static_assert(offsetof(struct XiEvent, field_0x14) == 0x14, "XiEvent.field_0x14");
@@ -3128,7 +3394,8 @@ _Static_assert(offsetof(struct XiEvent, field_0xc08) == 0xc08, "XiEvent.field_0x
 _Static_assert(offsetof(struct XiEvent, field_0xc0c) == 0xc0c, "XiEvent.field_0xc0c");
 _Static_assert(offsetof(struct XiEvent, field_0xc0e) == 0xc0e, "XiEvent.field_0xc0e");
 _Static_assert(offsetof(struct XiEvent, field_0xc10) == 0xc10, "XiEvent.field_0xc10");
-/* XiFileImpl (13 fields, size 1448) */
+/* XiFileImpl (14 fields, size 1448) */
+_Static_assert(offsetof(struct XiFileImpl, field_0x4) == 0x4, "XiFileImpl.field_0x4");
 _Static_assert(offsetof(struct XiFileImpl, field_0xc) == 0xc, "XiFileImpl.field_0xc");
 _Static_assert(offsetof(struct XiFileImpl, field_0x44) == 0x44, "XiFileImpl.field_0x44");
 _Static_assert(offsetof(struct XiFileImpl, field_0x80) == 0x80, "XiFileImpl.field_0x80");
@@ -3141,12 +3408,14 @@ _Static_assert(offsetof(struct XiFileImpl, field_0xd0) == 0xd0, "XiFileImpl.fiel
 _Static_assert(offsetof(struct XiFileImpl, m_threadManager) == 0x1f0, "XiFileImpl.m_threadManager");
 _Static_assert(offsetof(struct XiFileImpl, field_0x4f4) == 0x4f4, "XiFileImpl.field_0x4f4");
 _Static_assert(sizeof(struct XiFileImpl) == 1448, "size XiFileImpl");
-/* XiFileManager (3 fields, size 156) */
+/* XiFileManager (5 fields, size 156) */
 _Static_assert(offsetof(struct XiFileManager, field_0x0) == 0x0, "XiFileManager.field_0x0");
+_Static_assert(offsetof(struct XiFileManager, m_fileImpl) == 0x4, "XiFileManager.m_fileImpl");
+_Static_assert(offsetof(struct XiFileManager, field_0x8) == 0x8, "XiFileManager.field_0x8");
 _Static_assert(offsetof(struct XiFileManager, field_0xc) == 0xc, "XiFileManager.field_0xc");
 _Static_assert(offsetof(struct XiFileManager, m_versionString) == 0x10, "XiFileManager.m_versionString");
 _Static_assert(sizeof(struct XiFileManager) == 156, "size XiFileManager");
-/* XiLiftActor (20 fields, size 1532) */
+/* XiLiftActor (21 fields, size 1532) */
 _Static_assert(offsetof(struct XiLiftActor, field_0x0) == 0x0, "XiLiftActor.field_0x0");
 _Static_assert(offsetof(struct XiLiftActor, field_0x1a9) == 0x1a9, "XiLiftActor.field_0x1a9");
 _Static_assert(offsetof(struct XiLiftActor, lift) == 0x5c4, "XiLiftActor.lift");
@@ -3198,16 +3467,20 @@ _Static_assert(offsetof(struct XiModelActor, field_0x774) == 0x774, "XiModelActo
 _Static_assert(offsetof(struct XiModelActor, field_0x778) == 0x778, "XiModelActor.field_0x778");
 _Static_assert(offsetof(struct XiModelActor, field_0x779) == 0x779, "XiModelActor.field_0x779");
 _Static_assert(offsetof(struct XiModelActor, field_0x77a) == 0x77a, "XiModelActor.field_0x77a");
-/* XiPng (7 fields, size 524) */
+/* XiPng (9 fields, size 524) */
 _Static_assert(offsetof(struct XiPng, field_0x0) == 0x0, "XiPng.field_0x0");
+_Static_assert(offsetof(struct XiPng, field_0x4) == 0x4, "XiPng.field_0x4");
+_Static_assert(offsetof(struct XiPng, field_0x8) == 0x8, "XiPng.field_0x8");
 _Static_assert(offsetof(struct XiPng, field_0xc) == 0xc, "XiPng.field_0xc");
 _Static_assert(offsetof(struct XiPng, field_0x10) == 0x10, "XiPng.field_0x10");
 _Static_assert(offsetof(struct XiPng, field_0x14) == 0x14, "XiPng.field_0x14");
 _Static_assert(offsetof(struct XiPng, field_0x18) == 0x18, "XiPng.field_0x18");
 _Static_assert(offsetof(struct XiPng, field_0x204) == 0x204, "XiPng.field_0x204");
 _Static_assert(offsetof(struct XiPng, field_0x208) == 0x208, "XiPng.field_0x208");
-/* XiSkeletonActor (240 fields, size 2572) */
+/* XiSkeletonActor (242 fields, size 2572) */
 _Static_assert(offsetof(struct XiSkeletonActor, sema) == 0x0, "XiSkeletonActor.sema");
+_Static_assert(offsetof(struct XiSkeletonActor, field_0x4) == 0x4, "XiSkeletonActor.field_0x4");
+_Static_assert(offsetof(struct XiSkeletonActor, field_0x8) == 0x8, "XiSkeletonActor.field_0x8");
 _Static_assert(offsetof(struct XiSkeletonActor, field_0xc) == 0xc, "XiSkeletonActor.field_0xc");
 _Static_assert(offsetof(struct XiSkeletonActor, field_0x10) == 0x10, "XiSkeletonActor.field_0x10");
 _Static_assert(offsetof(struct XiSkeletonActor, field_0x14) == 0x14, "XiSkeletonActor.field_0x14");
@@ -3428,12 +3701,16 @@ _Static_assert(offsetof(struct XiSkeletonActor, field_0xa08) == 0xa08, "XiSkelet
 _Static_assert(offsetof(struct XiSkeletonActor2, field_0xa0c) == 0xa0c, "XiSkeletonActor2.field_0xa0c");
 _Static_assert(offsetof(struct XiSkeletonActor2, field_0xa0e) == 0xa0e, "XiSkeletonActor2.field_0xa0e");
 _Static_assert(offsetof(struct XiSkeletonActor2, field_0xa10) == 0xa10, "XiSkeletonActor2.field_0xa10");
-/* XiString (4 fields, size 20) */
+/* XiString (6 fields, size 20) */
 _Static_assert(offsetof(struct XiString, field_0x0) == 0x0, "XiString.field_0x0");
+_Static_assert(offsetof(struct XiString, field_0x4) == 0x4, "XiString.field_0x4");
+_Static_assert(offsetof(struct XiString, field_0x8) == 0x8, "XiString.field_0x8");
 _Static_assert(offsetof(struct XiString, field_0xc) == 0xc, "XiString.field_0xc");
 _Static_assert(offsetof(struct XiString, field_0x10) == 0x10, "XiString.field_0x10");
-/* XiTextInputContext (31 fields, size 1716) */
+/* XiTextInputContext (33 fields, size 1716) */
 _Static_assert(offsetof(struct XiTextInputContext, field_0x0) == 0x0, "XiTextInputContext.field_0x0");
+_Static_assert(offsetof(struct XiTextInputContext, field_0x4) == 0x4, "XiTextInputContext.field_0x4");
+_Static_assert(offsetof(struct XiTextInputContext, field_0x8) == 0x8, "XiTextInputContext.field_0x8");
 _Static_assert(offsetof(struct XiTextInputContext, field_0xc) == 0xc, "XiTextInputContext.field_0xc");
 _Static_assert(offsetof(struct XiTextInputContext, field_0xd) == 0xd, "XiTextInputContext.field_0xd");
 _Static_assert(offsetof(struct XiTextInputContext, field_0xe) == 0xe, "XiTextInputContext.field_0xe");
@@ -3462,16 +3739,22 @@ _Static_assert(offsetof(struct XiTextInputContext, field_0x6a8) == 0x6a8, "XiTex
 _Static_assert(offsetof(struct XiTextInputContext, field_0x6ac) == 0x6ac, "XiTextInputContext.field_0x6ac");
 _Static_assert(offsetof(struct XiTextInputContext, field_0x6b0) == 0x6b0, "XiTextInputContext.field_0x6b0");
 _Static_assert(sizeof(struct XiTextInputContext) == 1716, "size XiTextInputContext");
-/* XiTextInputManager (2 fields, size 32) */
+/* XiTextInputManager (4 fields, size 32) */
+_Static_assert(offsetof(struct XiTextInputManager, m_currentContext) == 0x4, "XiTextInputManager.m_currentContext");
+_Static_assert(offsetof(struct XiTextInputManager, m_inputOn) == 0x8, "XiTextInputManager.m_inputOn");
 _Static_assert(offsetof(struct XiTextInputManager, m_textInput) == 0xc, "XiTextInputManager.m_textInput");
 _Static_assert(offsetof(struct XiTextInputManager, field_0x10) == 0x10, "XiTextInputManager.field_0x10");
 _Static_assert(sizeof(struct XiTextInputManager) == 32, "size XiTextInputManager");
-/* XiWorldEnv (21 fields, size 96) */
+/* XiWorldEnv (23 fields, size 96) */
+_Static_assert(offsetof(struct XiWorldEnv, field_0x4) == 0x4, "XiWorldEnv.field_0x4");
+_Static_assert(offsetof(struct XiWorldEnv, field_0x8) == 0x8, "XiWorldEnv.field_0x8");
 _Static_assert(offsetof(struct XiWorldEnv, field_0x10) == 0x10, "XiWorldEnv.field_0x10");
 _Static_assert(offsetof(struct XiWorldEnv, field_0x11) == 0x11, "XiWorldEnv.field_0x11");
 _Static_assert(sizeof(struct XiWorldEnv) == 96, "size XiWorldEnv");
-/* XiZone (24 fields, size 476) */
+/* XiZone (26 fields, size 476) */
 _Static_assert(offsetof(struct XiZone, field_0x0) == 0x0, "XiZone.field_0x0");
+_Static_assert(offsetof(struct XiZone, field_0x4) == 0x4, "XiZone.field_0x4");
+_Static_assert(offsetof(struct XiZone, field_0x8) == 0x8, "XiZone.field_0x8");
 _Static_assert(offsetof(struct XiZone, field_0xc) == 0xc, "XiZone.field_0xc");
 _Static_assert(offsetof(struct XiZone, field_0x10) == 0x10, "XiZone.field_0x10");
 _Static_assert(offsetof(struct XiZone, field_0x14) == 0x14, "XiZone.field_0x14");
@@ -3488,13 +3771,21 @@ _Static_assert(offsetof(struct XiZone, place_code) == 0x1bc, "XiZone.place_code"
 _Static_assert(offsetof(struct XiZone, field_0x1cc) == 0x1cc, "XiZone.field_0x1cc");
 _Static_assert(offsetof(struct XiZone, field_0x1d0) == 0x1d0, "XiZone.field_0x1d0");
 _Static_assert(offsetof(struct XiZone, field_0x1d8) == 0x1d8, "XiZone.field_0x1d8");
-/* YkBitmap (1 fields, size 16) */
+/* YkAlbum (2 fields, size 8) */
+_Static_assert(offsetof(struct YkAlbum, field_0x4) == 0x4, "YkAlbum.field_0x4");
+/* YkBitmap (3 fields, size 16) */
+_Static_assert(offsetof(struct YkBitmap, field_0x4) == 0x4, "YkBitmap.field_0x4");
+_Static_assert(offsetof(struct YkBitmap, field_0x8) == 0x8, "YkBitmap.field_0x8");
 _Static_assert(offsetof(struct YkBitmap, field_0xc) == 0xc, "YkBitmap.field_0xc");
 _Static_assert(sizeof(struct YkBitmap) == 16, "size YkBitmap");
-/* YkDiary (1 fields, size 928) */
+/* YkDiary (2 fields, size 928) */
 _Static_assert(offsetof(struct YkDiary, field_0x39c) == 0x39c, "YkDiary.field_0x39c");
-/* YkFurniture (29 fields, size 244) */
+/* YkFurniture (33 fields, size 244) */
 _Static_assert(offsetof(struct YkFurniture, field_0x0) == 0x0, "YkFurniture.field_0x0");
+_Static_assert(offsetof(struct YkFurniture, field_0x4) == 0x4, "YkFurniture.field_0x4");
+_Static_assert(offsetof(struct YkFurniture, field_0x5) == 0x5, "YkFurniture.field_0x5");
+_Static_assert(offsetof(struct YkFurniture, field_0x6) == 0x6, "YkFurniture.field_0x6");
+_Static_assert(offsetof(struct YkFurniture, field_0x8) == 0x8, "YkFurniture.field_0x8");
 _Static_assert(offsetof(struct YkFurniture, field_0xa) == 0xa, "YkFurniture.field_0xa");
 _Static_assert(offsetof(struct YkFurniture, field_0xc) == 0xc, "YkFurniture.field_0xc");
 _Static_assert(offsetof(struct YkFurniture, field_0x10) == 0x10, "YkFurniture.field_0x10");
@@ -3523,13 +3814,16 @@ _Static_assert(offsetof(struct YkFurniture, field_0x64) == 0x64, "YkFurniture.fi
 _Static_assert(offsetof(struct YkFurniture, field_0x68) == 0x68, "YkFurniture.field_0x68");
 _Static_assert(offsetof(struct YkFurniture, child_num) == 0x6c, "YkFurniture.child_num");
 _Static_assert(offsetof(struct YkFurniture, fp) == 0xf0, "YkFurniture.fp");
-/* YkJpeg (14 fields, size 3324) */
+/* YkJpeg (16 fields, size 3324) */
+_Static_assert(offsetof(struct YkJpeg, m_jpeg) == 0x4, "YkJpeg.m_jpeg");
+_Static_assert(offsetof(struct YkJpeg, m_out) == 0x8, "YkJpeg.m_out");
 _Static_assert(offsetof(struct YkJpeg, field_0xc) == 0xc, "YkJpeg.field_0xc");
 _Static_assert(offsetof(struct YkJpeg, field_0xe) == 0xe, "YkJpeg.field_0xe");
 _Static_assert(sizeof(struct YkJpeg) == 3324, "size YkJpeg");
-/* YkMyroom (40 fields, size 2139) */
+/* YkMyroom (46 fields, size 2139) */
 _Static_assert(offsetof(struct YkMyroom, field_0x0) == 0x0, "YkMyroom.field_0x0");
-_Static_assert(offsetof(struct YkMyroom, field_0xa) == 0xa, "YkMyroom.field_0xa");
+_Static_assert(offsetof(struct YkMyroom, field_0x4) == 0x4, "YkMyroom.field_0x4");
+_Static_assert(offsetof(struct YkMyroom, resfile_myroom) == 0x8, "YkMyroom.resfile_myroom");
 _Static_assert(offsetof(struct YkMyroom, fud_res) == 0xc, "YkMyroom.fud_res");
 _Static_assert(offsetof(struct YkMyroom, smt_res) == 0x10, "YkMyroom.smt_res");
 _Static_assert(offsetof(struct YkMyroom, l_info) == 0x14, "YkMyroom.l_info");
@@ -3564,8 +3858,10 @@ _Static_assert(offsetof(struct YkMyroom, field_0x814) == 0x814, "YkMyroom.field_
 _Static_assert(offsetof(struct YkMyroom, field_0x858) == 0x858, "YkMyroom.field_0x858");
 _Static_assert(offsetof(struct YkMyroom, field_0x859) == 0x859, "YkMyroom.field_0x859");
 _Static_assert(offsetof(struct YkMyroom, field_0x85a) == 0x85a, "YkMyroom.field_0x85a");
-/* YkMyroom2 (1 fields, size 3) */
+/* YkMyroom2 (3 fields, size 3) */
 _Static_assert(offsetof(struct YkMyroom2, field_0x0) == 0x0, "YkMyroom2.field_0x0");
+_Static_assert(offsetof(struct YkMyroom2, field_0x1) == 0x1, "YkMyroom2.field_0x1");
+_Static_assert(offsetof(struct YkMyroom2, field_0x2) == 0x2, "YkMyroom2.field_0x2");
 _Static_assert(sizeof(struct YkMyroom2) == 3, "size YkMyroom2");
 /* YkNetData (5 fields, size 56) */
 _Static_assert(offsetof(struct YkNetData, field_0x0) == 0x0, "YkNetData.field_0x0");
@@ -3574,7 +3870,8 @@ _Static_assert(offsetof(struct YkNetData, field_0x18) == 0x18, "YkNetData.field_
 _Static_assert(offsetof(struct YkNetData, field_0x1c) == 0x1c, "YkNetData.field_0x1c");
 _Static_assert(offsetof(struct YkNetData, field_0x34) == 0x34, "YkNetData.field_0x34");
 _Static_assert(sizeof(struct YkNetData) == 56, "size YkNetData");
-/* YkPartyListBase (7 fields, size 60) */
+/* YkPartyListBase (8 fields, size 60) */
+_Static_assert(offsetof(struct YkPartyListBase, field_0x8) == 0x8, "YkPartyListBase.field_0x8");
 _Static_assert(offsetof(struct YkPartyListBase, field_0x24) == 0x24, "YkPartyListBase.field_0x24");
 _Static_assert(offsetof(struct YkPartyListBase, field_0x28) == 0x28, "YkPartyListBase.field_0x28");
 _Static_assert(offsetof(struct YkPartyListBase, field_0x2c) == 0x2c, "YkPartyListBase.field_0x2c");
@@ -3582,11 +3879,14 @@ _Static_assert(offsetof(struct YkPartyListBase, field_0x30) == 0x30, "YkPartyLis
 _Static_assert(offsetof(struct YkPartyListBase, field_0x34) == 0x34, "YkPartyListBase.field_0x34");
 _Static_assert(offsetof(struct YkPartyListBase, field_0x38) == 0x38, "YkPartyListBase.field_0x38");
 _Static_assert(offsetof(struct YkPartyListBase, field_0x3a) == 0x3a, "YkPartyListBase.field_0x3a");
+/* YkSoldier (2 fields, size 8) */
+_Static_assert(offsetof(struct YkSoldier, field_0x4) == 0x4, "YkSoldier.field_0x4");
 /* YkWndAuctionHistory (2 fields, size 2202) */
 _Static_assert(offsetof(struct YkWndAuctionHistory, field_0x14) == 0x14, "YkWndAuctionHistory.field_0x14");
 _Static_assert(offsetof(struct YkWndAuctionHistory, field_0x898) == 0x898, "YkWndAuctionHistory.field_0x898");
-/* YkWndAuctionItem (16 fields, size 2248) */
+/* YkWndAuctionItem (17 fields, size 2248) */
 _Static_assert(offsetof(struct YkWndAuctionItem, field_0x0) == 0x0, "YkWndAuctionItem.field_0x0");
+_Static_assert(offsetof(struct YkWndAuctionItem, field_0x8) == 0x8, "YkWndAuctionItem.field_0x8");
 _Static_assert(offsetof(struct YkWndAuctionItem, field_0x3c) == 0x3c, "YkWndAuctionItem.field_0x3c");
 _Static_assert(offsetof(struct YkWndAuctionItem, field_0x44) == 0x44, "YkWndAuctionItem.field_0x44");
 _Static_assert(offsetof(struct YkWndAuctionItem, field_0x45) == 0x45, "YkWndAuctionItem.field_0x45");
@@ -3601,16 +3901,20 @@ _Static_assert(offsetof(struct YkWndAuctionItem, field_0x8b4) == 0x8b4, "YkWndAu
 _Static_assert(offsetof(struct YkWndAuctionItem, field_0x8bc) == 0x8bc, "YkWndAuctionItem.field_0x8bc");
 _Static_assert(offsetof(struct YkWndAuctionItem, field_0x8c0) == 0x8c0, "YkWndAuctionItem.field_0x8c0");
 _Static_assert(offsetof(struct YkWndAuctionItem, field_0x8c4) == 0x8c4, "YkWndAuctionItem.field_0x8c4");
-/* YkWndAuctionMain (7 fields, size 48) */
+/* YkWndAuctionMain (9 fields, size 48) */
 _Static_assert(offsetof(struct YkWndAuctionMain, field_0x0) == 0x0, "YkWndAuctionMain.field_0x0");
+_Static_assert(offsetof(struct YkWndAuctionMain, field_0x8) == 0x8, "YkWndAuctionMain.field_0x8");
 _Static_assert(offsetof(struct YkWndAuctionMain, field_0xc) == 0xc, "YkWndAuctionMain.field_0xc");
 _Static_assert(offsetof(struct YkWndAuctionMain, field_0xe) == 0xe, "YkWndAuctionMain.field_0xe");
 _Static_assert(offsetof(struct YkWndAuctionMain, field_0x14) == 0x14, "YkWndAuctionMain.field_0x14");
 _Static_assert(offsetof(struct YkWndAuctionMain, field_0x18) == 0x18, "YkWndAuctionMain.field_0x18");
 _Static_assert(offsetof(struct YkWndAuctionMain, field_0x1c) == 0x1c, "YkWndAuctionMain.field_0x1c");
 _Static_assert(sizeof(struct YkWndAuctionMain) == 48, "size YkWndAuctionMain");
-/* YkWndBank (16 fields, size 115) */
+/* YkWndBank (19 fields, size 115) */
 _Static_assert(offsetof(struct YkWndBank, field_0x0) == 0x0, "YkWndBank.field_0x0");
+_Static_assert(offsetof(struct YkWndBank, field_0x4) == 0x4, "YkWndBank.field_0x4");
+_Static_assert(offsetof(struct YkWndBank, field_0x5) == 0x5, "YkWndBank.field_0x5");
+_Static_assert(offsetof(struct YkWndBank, field_0x8) == 0x8, "YkWndBank.field_0x8");
 _Static_assert(offsetof(struct YkWndBank, field_0x1a) == 0x1a, "YkWndBank.field_0x1a");
 _Static_assert(offsetof(struct YkWndBank, field_0x34) == 0x34, "YkWndBank.field_0x34");
 _Static_assert(offsetof(struct YkWndBank, field_0x3c) == 0x3c, "YkWndBank.field_0x3c");
@@ -3626,19 +3930,23 @@ _Static_assert(offsetof(struct YkWndBank, field_0x5c) == 0x5c, "YkWndBank.field_
 _Static_assert(offsetof(struct YkWndBank, field_0x70) == 0x70, "YkWndBank.field_0x70");
 _Static_assert(offsetof(struct YkWndBank, field_0x71) == 0x71, "YkWndBank.field_0x71");
 _Static_assert(offsetof(struct YkWndBank, field_0x72) == 0x72, "YkWndBank.field_0x72");
-/* YkWndBazarBuyCtrl (6 fields, size 228) */
+/* YkWndBazarBuyCtrl (8 fields, size 228) */
 _Static_assert(offsetof(struct YkWndBazarBuyCtrl, field_0x0) == 0x0, "YkWndBazarBuyCtrl.field_0x0");
+_Static_assert(offsetof(struct YkWndBazarBuyCtrl, field_0x4) == 0x4, "YkWndBazarBuyCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndBazarBuyCtrl, field_0x8) == 0x8, "YkWndBazarBuyCtrl.field_0x8");
 _Static_assert(offsetof(struct YkWndBazarBuyCtrl, field_0x10) == 0x10, "YkWndBazarBuyCtrl.field_0x10");
 _Static_assert(offsetof(struct YkWndBazarBuyCtrl, field_0x11) == 0x11, "YkWndBazarBuyCtrl.field_0x11");
 _Static_assert(offsetof(struct YkWndBazarBuyCtrl, field_0x12) == 0x12, "YkWndBazarBuyCtrl.field_0x12");
 _Static_assert(offsetof(struct YkWndBazarBuyCtrl, field_0x15) == 0x15, "YkWndBazarBuyCtrl.field_0x15");
 _Static_assert(sizeof(struct YkWndBazarBuyCtrl) == 228, "size YkWndBazarBuyCtrl");
-/* YkWndBazarMenu (3 fields, size 20) */
+/* YkWndBazarMenu (5 fields, size 20) */
 _Static_assert(offsetof(struct YkWndBazarMenu, field_0x0) == 0x0, "YkWndBazarMenu.field_0x0");
+_Static_assert(offsetof(struct YkWndBazarMenu, field_0x8) == 0x8, "YkWndBazarMenu.field_0x8");
 _Static_assert(offsetof(struct YkWndBazarMenu, field_0xc) == 0xc, "YkWndBazarMenu.field_0xc");
 _Static_assert(offsetof(struct YkWndBazarMenu, field_0xe) == 0xe, "YkWndBazarMenu.field_0xe");
 _Static_assert(sizeof(struct YkWndBazarMenu) == 20, "size YkWndBazarMenu");
-/* YkWndBazarMessage (9 fields, size 892) */
+/* YkWndBazarMessage (10 fields, size 892) */
+_Static_assert(offsetof(struct YkWndBazarMessage, field_0x8) == 0x8, "YkWndBazarMessage.field_0x8");
 _Static_assert(offsetof(struct YkWndBazarMessage, field_0x14) == 0x14, "YkWndBazarMessage.field_0x14");
 _Static_assert(offsetof(struct YkWndBazarMessage, field_0x15) == 0x15, "YkWndBazarMessage.field_0x15");
 _Static_assert(offsetof(struct YkWndBazarMessage, field_0x16) == 0x16, "YkWndBazarMessage.field_0x16");
@@ -3649,8 +3957,11 @@ _Static_assert(offsetof(struct YkWndBazarMessage, field_0x281) == 0x281, "YkWndB
 _Static_assert(offsetof(struct YkWndBazarMessage, field_0x2fc) == 0x2fc, "YkWndBazarMessage.field_0x2fc");
 _Static_assert(offsetof(struct YkWndBazarMessage, field_0x378) == 0x378, "YkWndBazarMessage.field_0x378");
 _Static_assert(sizeof(struct YkWndBazarMessage) == 892, "size YkWndBazarMessage");
-/* YkWndBazarSellCtrl (7 fields, size 20) */
+/* YkWndBazarSellCtrl (10 fields, size 20) */
 _Static_assert(offsetof(struct YkWndBazarSellCtrl, field_0x0) == 0x0, "YkWndBazarSellCtrl.field_0x0");
+_Static_assert(offsetof(struct YkWndBazarSellCtrl, field_0x4) == 0x4, "YkWndBazarSellCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndBazarSellCtrl, field_0x6) == 0x6, "YkWndBazarSellCtrl.field_0x6");
+_Static_assert(offsetof(struct YkWndBazarSellCtrl, field_0x8) == 0x8, "YkWndBazarSellCtrl.field_0x8");
 _Static_assert(offsetof(struct YkWndBazarSellCtrl, field_0xd) == 0xd, "YkWndBazarSellCtrl.field_0xd");
 _Static_assert(offsetof(struct YkWndBazarSellCtrl, field_0xe) == 0xe, "YkWndBazarSellCtrl.field_0xe");
 _Static_assert(offsetof(struct YkWndBazarSellCtrl, field_0x10) == 0x10, "YkWndBazarSellCtrl.field_0x10");
@@ -3671,11 +3982,14 @@ _Static_assert(offsetof(struct YkWndBlackMain, field_0x49) == 0x49, "YkWndBlackM
 _Static_assert(offsetof(struct YkWndBlackMain, field_0x50) == 0x50, "YkWndBlackMain.field_0x50");
 _Static_assert(offsetof(struct YkWndBlackMain, field_0x54) == 0x54, "YkWndBlackMain.field_0x54");
 _Static_assert(offsetof(struct YkWndBlackMain, field_0x58) == 0x58, "YkWndBlackMain.field_0x58");
-/* YkWndClinkData (2 fields, size 28) */
+/* YkWndClinkData (3 fields, size 28) */
+_Static_assert(offsetof(struct YkWndClinkData, field_0x8) == 0x8, "YkWndClinkData.field_0x8");
 _Static_assert(offsetof(struct YkWndClinkData, field_0x14) == 0x14, "YkWndClinkData.field_0x14");
 _Static_assert(offsetof(struct YkWndClinkData, field_0x18) == 0x18, "YkWndClinkData.field_0x18");
-/* YkWndClinkItem (24 fields, size 121) */
+/* YkWndClinkItem (26 fields, size 121) */
 _Static_assert(offsetof(struct YkWndClinkItem, field_0x0) == 0x0, "YkWndClinkItem.field_0x0");
+_Static_assert(offsetof(struct YkWndClinkItem, field_0x4) == 0x4, "YkWndClinkItem.field_0x4");
+_Static_assert(offsetof(struct YkWndClinkItem, field_0x8) == 0x8, "YkWndClinkItem.field_0x8");
 _Static_assert(offsetof(struct YkWndClinkItem, field_0xc) == 0xc, "YkWndClinkItem.field_0xc");
 _Static_assert(offsetof(struct YkWndClinkItem, field_0xd) == 0xd, "YkWndClinkItem.field_0xd");
 _Static_assert(offsetof(struct YkWndClinkItem, field_0x16) == 0x16, "YkWndClinkItem.field_0x16");
@@ -3699,7 +4013,8 @@ _Static_assert(offsetof(struct YkWndClinkItem, field_0x6c) == 0x6c, "YkWndClinkI
 _Static_assert(offsetof(struct YkWndClinkItem, field_0x70) == 0x70, "YkWndClinkItem.field_0x70");
 _Static_assert(offsetof(struct YkWndClinkItem, field_0x74) == 0x74, "YkWndClinkItem.field_0x74");
 _Static_assert(offsetof(struct YkWndClinkItem, field_0x78) == 0x78, "YkWndClinkItem.field_0x78");
-/* YkWndClinkItemMenuEq (5 fields, size 40) */
+/* YkWndClinkItemMenuEq (6 fields, size 40) */
+_Static_assert(offsetof(struct YkWndClinkItemMenuEq, field_0x8) == 0x8, "YkWndClinkItemMenuEq.field_0x8");
 _Static_assert(offsetof(struct YkWndClinkItemMenuEq, field_0x14) == 0x14, "YkWndClinkItemMenuEq.field_0x14");
 _Static_assert(offsetof(struct YkWndClinkItemMenuEq, field_0x16) == 0x16, "YkWndClinkItemMenuEq.field_0x16");
 _Static_assert(offsetof(struct YkWndClinkItemMenuEq, field_0x18) == 0x18, "YkWndClinkItemMenuEq.field_0x18");
@@ -3719,7 +4034,8 @@ _Static_assert(offsetof(struct YkWndClinkList, field_0x34) == 0x34, "YkWndClinkL
 _Static_assert(offsetof(struct YkWndClinkList, field_0x49) == 0x49, "YkWndClinkList.field_0x49");
 _Static_assert(offsetof(struct YkWndClinkList, field_0x54) == 0x54, "YkWndClinkList.field_0x54");
 _Static_assert(offsetof(struct YkWndClinkList, field_0x894) == 0x894, "YkWndClinkList.field_0x894");
-/* YkWndClinkName (9 fields, size 88) */
+/* YkWndClinkName (10 fields, size 88) */
+_Static_assert(offsetof(struct YkWndClinkName, field_0x8) == 0x8, "YkWndClinkName.field_0x8");
 _Static_assert(offsetof(struct YkWndClinkName, field_0x14) == 0x14, "YkWndClinkName.field_0x14");
 _Static_assert(offsetof(struct YkWndClinkName, field_0x18) == 0x18, "YkWndClinkName.field_0x18");
 _Static_assert(offsetof(struct YkWndClinkName, field_0x2c) == 0x2c, "YkWndClinkName.field_0x2c");
@@ -3729,8 +4045,11 @@ _Static_assert(offsetof(struct YkWndClinkName, field_0x32) == 0x32, "YkWndClinkN
 _Static_assert(offsetof(struct YkWndClinkName, field_0x33) == 0x33, "YkWndClinkName.field_0x33");
 _Static_assert(offsetof(struct YkWndClinkName, field_0x34) == 0x34, "YkWndClinkName.field_0x34");
 _Static_assert(sizeof(struct YkWndClinkName) == 88, "size YkWndClinkName");
-/* YkWndCombine (12 fields, size 116) */
+/* YkWndCombine (16 fields, size 116) */
 _Static_assert(offsetof(struct YkWndCombine, field_0x0) == 0x0, "YkWndCombine.field_0x0");
+_Static_assert(offsetof(struct YkWndCombine, field_0x5) == 0x5, "YkWndCombine.field_0x5");
+_Static_assert(offsetof(struct YkWndCombine, field_0x6) == 0x6, "YkWndCombine.field_0x6");
+_Static_assert(offsetof(struct YkWndCombine, field_0x8) == 0x8, "YkWndCombine.field_0x8");
 _Static_assert(offsetof(struct YkWndCombine, field_0xc) == 0xc, "YkWndCombine.field_0xc");
 _Static_assert(offsetof(struct YkWndCombine, field_0xe) == 0xe, "YkWndCombine.field_0xe");
 _Static_assert(offsetof(struct YkWndCombine, field_0x14) == 0x14, "YkWndCombine.field_0x14");
@@ -3738,7 +4057,11 @@ _Static_assert(offsetof(struct YkWndCombine, field_0x20) == 0x20, "YkWndCombine.
 _Static_assert(offsetof(struct YkWndCombine, field_0x4a) == 0x4a, "YkWndCombine.field_0x4a");
 _Static_assert(offsetof(struct YkWndCombine, field_0x4c) == 0x4c, "YkWndCombine.field_0x4c");
 _Static_assert(offsetof(struct YkWndCombine, field_0x70) == 0x70, "YkWndCombine.field_0x70");
-/* YkWndCombineResult (7 fields, size 79) */
+/* YkWndCombineCtrl (1 fields, size 8) */
+_Static_assert(offsetof(struct YkWndCombineCtrl, field_0x4) == 0x4, "YkWndCombineCtrl.field_0x4");
+_Static_assert(sizeof(struct YkWndCombineCtrl) == 8, "size YkWndCombineCtrl");
+/* YkWndCombineResult (8 fields, size 79) */
+_Static_assert(offsetof(struct YkWndCombineResult, field_0x8) == 0x8, "YkWndCombineResult.field_0x8");
 _Static_assert(offsetof(struct YkWndCombineResult, field_0x14) == 0x14, "YkWndCombineResult.field_0x14");
 _Static_assert(offsetof(struct YkWndCombineResult, field_0x16) == 0x16, "YkWndCombineResult.field_0x16");
 _Static_assert(offsetof(struct YkWndCombineResult, field_0x1c) == 0x1c, "YkWndCombineResult.field_0x1c");
@@ -3746,12 +4069,14 @@ _Static_assert(offsetof(struct YkWndCombineResult, field_0x1d) == 0x1d, "YkWndCo
 _Static_assert(offsetof(struct YkWndCombineResult, field_0x1e) == 0x1e, "YkWndCombineResult.field_0x1e");
 _Static_assert(offsetof(struct YkWndCombineResult, field_0x20) == 0x20, "YkWndCombineResult.field_0x20");
 _Static_assert(offsetof(struct YkWndCombineResult, field_0x4e) == 0x4e, "YkWndCombineResult.field_0x4e");
-/* YkWndCombineSkill (3 fields, size 128) */
+/* YkWndCombineSkill (4 fields, size 128) */
+_Static_assert(offsetof(struct YkWndCombineSkill, field_0x8) == 0x8, "YkWndCombineSkill.field_0x8");
 _Static_assert(offsetof(struct YkWndCombineSkill, field_0x14) == 0x14, "YkWndCombineSkill.field_0x14");
 _Static_assert(offsetof(struct YkWndCombineSkill, field_0x16) == 0x16, "YkWndCombineSkill.field_0x16");
 _Static_assert(offsetof(struct YkWndCombineSkill, field_0x18) == 0x18, "YkWndCombineSkill.field_0x18");
 _Static_assert(sizeof(struct YkWndCombineSkill) == 128, "size YkWndCombineSkill");
-/* YkWndConquestData (13 fields, size 104) */
+/* YkWndConquestData (14 fields, size 104) */
+_Static_assert(offsetof(struct YkWndConquestData, field_0x8) == 0x8, "YkWndConquestData.field_0x8");
 _Static_assert(offsetof(struct YkWndConquestData, field_0x14) == 0x14, "YkWndConquestData.field_0x14");
 _Static_assert(offsetof(struct YkWndConquestData, field_0x15) == 0x15, "YkWndConquestData.field_0x15");
 _Static_assert(offsetof(struct YkWndConquestData, field_0x16) == 0x16, "YkWndConquestData.field_0x16");
@@ -3763,8 +4088,9 @@ _Static_assert(offsetof(struct YkWndConquestData, field_0x1c) == 0x1c, "YkWndCon
 _Static_assert(offsetof(struct YkWndConquestData, field_0x54) == 0x54, "YkWndConquestData.field_0x54");
 _Static_assert(offsetof(struct YkWndConquestData, field_0x64) == 0x64, "YkWndConquestData.field_0x64");
 _Static_assert(sizeof(struct YkWndConquestData) == 104, "size YkWndConquestData");
-/* YkWndConquestMain (44 fields, size 376) */
+/* YkWndConquestMain (46 fields, size 376) */
 _Static_assert(offsetof(struct YkWndConquestMain, field_0x0) == 0x0, "YkWndConquestMain.field_0x0");
+_Static_assert(offsetof(struct YkWndConquestMain, field_0x8) == 0x8, "YkWndConquestMain.field_0x8");
 _Static_assert(offsetof(struct YkWndConquestMain, field_0x14) == 0x14, "YkWndConquestMain.field_0x14");
 _Static_assert(offsetof(struct YkWndConquestMain, field_0x16) == 0x16, "YkWndConquestMain.field_0x16");
 _Static_assert(offsetof(struct YkWndConquestMain, field_0x17) == 0x17, "YkWndConquestMain.field_0x17");
@@ -3806,11 +4132,13 @@ _Static_assert(offsetof(struct YkWndConquestMain, field_0x16a) == 0x16a, "YkWndC
 _Static_assert(offsetof(struct YkWndConquestMain, field_0x16c) == 0x16c, "YkWndConquestMain.field_0x16c");
 _Static_assert(offsetof(struct YkWndConquestMain, field_0x170) == 0x170, "YkWndConquestMain.field_0x170");
 _Static_assert(offsetof(struct YkWndConquestMain, field_0x174) == 0x174, "YkWndConquestMain.field_0x174");
-/* YkWndConquestPow (2 fields, size 36) */
+/* YkWndConquestPow (3 fields, size 36) */
+_Static_assert(offsetof(struct YkWndConquestPow, field_0x8) == 0x8, "YkWndConquestPow.field_0x8");
 _Static_assert(offsetof(struct YkWndConquestPow, field_0x14) == 0x14, "YkWndConquestPow.field_0x14");
 _Static_assert(sizeof(struct YkWndConquestPow) == 36, "size YkWndConquestPow");
-/* YkWndFriendMain (24 fields, size 169) */
+/* YkWndFriendMain (25 fields, size 169) */
 _Static_assert(offsetof(struct YkWndFriendMain, field_0x0) == 0x0, "YkWndFriendMain.field_0x0");
+_Static_assert(offsetof(struct YkWndFriendMain, field_0x8) == 0x8, "YkWndFriendMain.field_0x8");
 _Static_assert(offsetof(struct YkWndFriendMain, field_0x16) == 0x16, "YkWndFriendMain.field_0x16");
 _Static_assert(offsetof(struct YkWndFriendMain, field_0x26) == 0x26, "YkWndFriendMain.field_0x26");
 _Static_assert(offsetof(struct YkWndFriendMain, field_0x2c) == 0x2c, "YkWndFriendMain.field_0x2c");
@@ -3835,43 +4163,56 @@ _Static_assert(offsetof(struct YkWndFriendMain, field_0xa4) == 0xa4, "YkWndFrien
 _Static_assert(offsetof(struct YkWndFriendMain, field_0xa8) == 0xa8, "YkWndFriendMain.field_0xa8");
 /* YkWndFriendMenuMain (1 fields, size 24) */
 _Static_assert(offsetof(struct YkWndFriendMenuMain, field_0x14) == 0x14, "YkWndFriendMenuMain.field_0x14");
-/* YkWndFriendMenuMess (6 fields, size 96) */
+/* YkWndFriendMenuMess (7 fields, size 96) */
+_Static_assert(offsetof(struct YkWndFriendMenuMess, field_0x8) == 0x8, "YkWndFriendMenuMess.field_0x8");
 _Static_assert(offsetof(struct YkWndFriendMenuMess, field_0x34) == 0x34, "YkWndFriendMenuMess.field_0x34");
 _Static_assert(offsetof(struct YkWndFriendMenuMess, field_0x49) == 0x49, "YkWndFriendMenuMess.field_0x49");
 _Static_assert(offsetof(struct YkWndFriendMenuMess, field_0x5c) == 0x5c, "YkWndFriendMenuMess.field_0x5c");
 _Static_assert(offsetof(struct YkWndFriendMenuMess, field_0x5e) == 0x5e, "YkWndFriendMenuMess.field_0x5e");
 _Static_assert(sizeof(struct YkWndFriendMenuMess) == 96, "size YkWndFriendMenuMess");
-/* YkWndFriendMenuStar (2 fields, size 28) */
+/* YkWndFriendMenuStar (3 fields, size 28) */
+_Static_assert(offsetof(struct YkWndFriendMenuStar, field_0x8) == 0x8, "YkWndFriendMenuStar.field_0x8");
 _Static_assert(offsetof(struct YkWndFriendMenuStar, field_0x14) == 0x14, "YkWndFriendMenuStar.field_0x14");
 _Static_assert(offsetof(struct YkWndFriendMenuStar, field_0x18) == 0x18, "YkWndFriendMenuStar.field_0x18");
 _Static_assert(sizeof(struct YkWndFriendMenuStar) == 28, "size YkWndFriendMenuStar");
-/* YkWndGuildBuyCtrl (3 fields, size 20) */
+/* YkWndGuildBuyCtrl (6 fields, size 20) */
 _Static_assert(offsetof(struct YkWndGuildBuyCtrl, field_0x0) == 0x0, "YkWndGuildBuyCtrl.field_0x0");
+_Static_assert(offsetof(struct YkWndGuildBuyCtrl, field_0x4) == 0x4, "YkWndGuildBuyCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndGuildBuyCtrl, field_0x6) == 0x6, "YkWndGuildBuyCtrl.field_0x6");
+_Static_assert(offsetof(struct YkWndGuildBuyCtrl, field_0x8) == 0x8, "YkWndGuildBuyCtrl.field_0x8");
 _Static_assert(offsetof(struct YkWndGuildBuyCtrl, field_0x10) == 0x10, "YkWndGuildBuyCtrl.field_0x10");
 _Static_assert(offsetof(struct YkWndGuildBuyCtrl, field_0x11) == 0x11, "YkWndGuildBuyCtrl.field_0x11");
 _Static_assert(sizeof(struct YkWndGuildBuyCtrl) == 20, "size YkWndGuildBuyCtrl");
-/* YkWndGuildMain (5 fields, size 48) */
+/* YkWndGuildMain (7 fields, size 48) */
 _Static_assert(offsetof(struct YkWndGuildMain, field_0x0) == 0x0, "YkWndGuildMain.field_0x0");
+_Static_assert(offsetof(struct YkWndGuildMain, field_0x8) == 0x8, "YkWndGuildMain.field_0x8");
 _Static_assert(offsetof(struct YkWndGuildMain, field_0xc) == 0xc, "YkWndGuildMain.field_0xc");
 _Static_assert(offsetof(struct YkWndGuildMain, field_0xe) == 0xe, "YkWndGuildMain.field_0xe");
 _Static_assert(offsetof(struct YkWndGuildMain, field_0x14) == 0x14, "YkWndGuildMain.field_0x14");
 _Static_assert(offsetof(struct YkWndGuildMain, field_0x1c) == 0x1c, "YkWndGuildMain.field_0x1c");
 _Static_assert(sizeof(struct YkWndGuildMain) == 48, "size YkWndGuildMain");
-/* YkWndGuildSellCtrl (4 fields, size 20) */
+/* YkWndGuildSellCtrl (7 fields, size 20) */
 _Static_assert(offsetof(struct YkWndGuildSellCtrl, field_0x0) == 0x0, "YkWndGuildSellCtrl.field_0x0");
+_Static_assert(offsetof(struct YkWndGuildSellCtrl, field_0x4) == 0x4, "YkWndGuildSellCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndGuildSellCtrl, field_0x6) == 0x6, "YkWndGuildSellCtrl.field_0x6");
+_Static_assert(offsetof(struct YkWndGuildSellCtrl, field_0x8) == 0x8, "YkWndGuildSellCtrl.field_0x8");
 _Static_assert(offsetof(struct YkWndGuildSellCtrl, field_0x10) == 0x10, "YkWndGuildSellCtrl.field_0x10");
 _Static_assert(offsetof(struct YkWndGuildSellCtrl, field_0x11) == 0x11, "YkWndGuildSellCtrl.field_0x11");
 _Static_assert(offsetof(struct YkWndGuildSellCtrl, field_0x12) == 0x12, "YkWndGuildSellCtrl.field_0x12");
 _Static_assert(sizeof(struct YkWndGuildSellCtrl) == 20, "size YkWndGuildSellCtrl");
-/* YkWndGuildSellListCtrl (5 fields, size 20) */
+/* YkWndGuildSellListCtrl (8 fields, size 20) */
 _Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0x0) == 0x0, "YkWndGuildSellListCtrl.field_0x0");
+_Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0x4) == 0x4, "YkWndGuildSellListCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0x6) == 0x6, "YkWndGuildSellListCtrl.field_0x6");
+_Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0x8) == 0x8, "YkWndGuildSellListCtrl.field_0x8");
 _Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0xc) == 0xc, "YkWndGuildSellListCtrl.field_0xc");
 _Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0xd) == 0xd, "YkWndGuildSellListCtrl.field_0xd");
 _Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0x10) == 0x10, "YkWndGuildSellListCtrl.field_0x10");
 _Static_assert(offsetof(struct YkWndGuildSellListCtrl, field_0x11) == 0x11, "YkWndGuildSellListCtrl.field_0x11");
 _Static_assert(sizeof(struct YkWndGuildSellListCtrl) == 20, "size YkWndGuildSellListCtrl");
-/* YkWndImage (68 fields, size 236) */
+/* YkWndImage (70 fields, size 236) */
 _Static_assert(offsetof(struct YkWndImage, field_0x0) == 0x0, "YkWndImage.field_0x0");
+_Static_assert(offsetof(struct YkWndImage, field_0x8) == 0x8, "YkWndImage.field_0x8");
 _Static_assert(offsetof(struct YkWndImage, field_0xc) == 0xc, "YkWndImage.field_0xc");
 _Static_assert(offsetof(struct YkWndImage, field_0xe) == 0xe, "YkWndImage.field_0xe");
 _Static_assert(offsetof(struct YkWndImage, field_0x14) == 0x14, "YkWndImage.field_0x14");
@@ -3939,8 +4280,9 @@ _Static_assert(offsetof(struct YkWndImage, field_0xdc) == 0xdc, "YkWndImage.fiel
 _Static_assert(offsetof(struct YkWndImage, field_0xe0) == 0xe0, "YkWndImage.field_0xe0");
 _Static_assert(offsetof(struct YkWndImage, field_0xe4) == 0xe4, "YkWndImage.field_0xe4");
 _Static_assert(offsetof(struct YkWndImage, field_0xe8) == 0xe8, "YkWndImage.field_0xe8");
-/* YkWndItem (27 fields, size 156) */
+/* YkWndItem (28 fields, size 156) */
 _Static_assert(offsetof(struct YkWndItem, field_0x0) == 0x0, "YkWndItem.field_0x0");
+_Static_assert(offsetof(struct YkWndItem, field_0x8) == 0x8, "YkWndItem.field_0x8");
 _Static_assert(offsetof(struct YkWndItem, field_0x16) == 0x16, "YkWndItem.field_0x16");
 _Static_assert(offsetof(struct YkWndItem, field_0x20) == 0x20, "YkWndItem.field_0x20");
 _Static_assert(offsetof(struct YkWndItem, field_0x26) == 0x26, "YkWndItem.field_0x26");
@@ -3965,8 +4307,10 @@ _Static_assert(offsetof(struct YkWndItem, field_0x91) == 0x91, "YkWndItem.field_
 _Static_assert(offsetof(struct YkWndItem, field_0x92) == 0x92, "YkWndItem.field_0x92");
 _Static_assert(offsetof(struct YkWndItem, field_0x94) == 0x94, "YkWndItem.field_0x94");
 _Static_assert(offsetof(struct YkWndItem, field_0x98) == 0x98, "YkWndItem.field_0x98");
-/* YkWndItemCtrlAuction (10 fields, size 2240) */
+/* YkWndItemCtrlAuction (12 fields, size 2240) */
 _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x0) == 0x0, "YkWndItemCtrlAuction.field_0x0");
+_Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x4) == 0x4, "YkWndItemCtrlAuction.field_0x4");
+_Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x5) == 0x5, "YkWndItemCtrlAuction.field_0x5");
 _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x20) == 0x20, "YkWndItemCtrlAuction.field_0x20");
 _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x38) == 0x38, "YkWndItemCtrlAuction.field_0x38");
 _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x898) == 0x898, "YkWndItemCtrlAuction.field_0x898");
@@ -3975,8 +4319,15 @@ _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x89c) == 0x89c, "YkW
 _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x8a0) == 0x8a0, "YkWndItemCtrlAuction.field_0x8a0");
 _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x8b8) == 0x8b8, "YkWndItemCtrlAuction.field_0x8b8");
 _Static_assert(offsetof(struct YkWndItemCtrlAuction, field_0x8bc) == 0x8bc, "YkWndItemCtrlAuction.field_0x8bc");
-/* YkWndItemCtrlEquip (11 fields, size 50) */
+/* YkWndItemCtrlCrystal (1 fields, size 10) */
+_Static_assert(offsetof(struct YkWndItemCtrlCrystal, field_0x8) == 0x8, "YkWndItemCtrlCrystal.field_0x8");
+/* YkWndItemCtrlEquip (16 fields, size 50) */
 _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x0) == 0x0, "YkWndItemCtrlEquip.field_0x0");
+_Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x4) == 0x4, "YkWndItemCtrlEquip.field_0x4");
+_Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x5) == 0x5, "YkWndItemCtrlEquip.field_0x5");
+_Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x6) == 0x6, "YkWndItemCtrlEquip.field_0x6");
+_Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x7) == 0x7, "YkWndItemCtrlEquip.field_0x7");
+_Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x8) == 0x8, "YkWndItemCtrlEquip.field_0x8");
 _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0xc) == 0xc, "YkWndItemCtrlEquip.field_0xc");
 _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x14) == 0x14, "YkWndItemCtrlEquip.field_0x14");
 _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x18) == 0x18, "YkWndItemCtrlEquip.field_0x18");
@@ -3986,25 +4337,31 @@ _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x22) == 0x22, "YkWndIt
 _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x26) == 0x26, "YkWndItemCtrlEquip.field_0x26");
 _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x2a) == 0x2a, "YkWndItemCtrlEquip.field_0x2a");
 _Static_assert(offsetof(struct YkWndItemCtrlEquip, field_0x2e) == 0x2e, "YkWndItemCtrlEquip.field_0x2e");
-/* YkWndItemCtrlPlnt (2 fields, size 16) */
+/* YkWndItemCtrlPlnt (3 fields, size 16) */
 _Static_assert(offsetof(struct YkWndItemCtrlPlnt, field_0x0) == 0x0, "YkWndItemCtrlPlnt.field_0x0");
+_Static_assert(offsetof(struct YkWndItemCtrlPlnt, field_0x8) == 0x8, "YkWndItemCtrlPlnt.field_0x8");
 _Static_assert(offsetof(struct YkWndItemCtrlPlnt, field_0xc) == 0xc, "YkWndItemCtrlPlnt.field_0xc");
 _Static_assert(sizeof(struct YkWndItemCtrlPlnt) == 16, "size YkWndItemCtrlPlnt");
-/* YkWndItemCtrlPost (1 fields, size 24) */
+/* YkWndItemCtrlPost (2 fields, size 24) */
+_Static_assert(offsetof(struct YkWndItemCtrlPost, field_0x8) == 0x8, "YkWndItemCtrlPost.field_0x8");
 _Static_assert(offsetof(struct YkWndItemCtrlPost, field_0x14) == 0x14, "YkWndItemCtrlPost.field_0x14");
+/* YkWndItemCtrlSeed (1 fields, size 10) */
+_Static_assert(offsetof(struct YkWndItemCtrlSeed, field_0x8) == 0x8, "YkWndItemCtrlSeed.field_0x8");
 /* YkWndItemCtrlTrade (1 fields, size 4) */
 _Static_assert(offsetof(struct YkWndItemCtrlTrade, field_0x0) == 0x0, "YkWndItemCtrlTrade.field_0x0");
 _Static_assert(sizeof(struct YkWndItemCtrlTrade) == 4, "size YkWndItemCtrlTrade");
 /* YkWndItemCtrlUse (1 fields, size 4) */
 _Static_assert(offsetof(struct YkWndItemCtrlUse, field_0x0) == 0x0, "YkWndItemCtrlUse.field_0x0");
 _Static_assert(sizeof(struct YkWndItemCtrlUse) == 4, "size YkWndItemCtrlUse");
-/* YkWndItemUse (4 fields, size 5408) */
+/* YkWndItemUse (5 fields, size 5408) */
+_Static_assert(offsetof(struct YkWndItemUse, field_0x8) == 0x8, "YkWndItemUse.field_0x8");
 _Static_assert(offsetof(struct YkWndItemUse, field_0x14) == 0x14, "YkWndItemUse.field_0x14");
 _Static_assert(offsetof(struct YkWndItemUse, field_0x14b4) == 0x14b4, "YkWndItemUse.field_0x14b4");
 _Static_assert(offsetof(struct YkWndItemUse, field_0x14bc) == 0x14bc, "YkWndItemUse.field_0x14bc");
 _Static_assert(offsetof(struct YkWndItemUse, field_0x151c) == 0x151c, "YkWndItemUse.field_0x151c");
-/* YkWndList (31 fields, size 157) */
+/* YkWndList (32 fields, size 157) */
 _Static_assert(offsetof(struct YkWndList, field_0x0) == 0x0, "YkWndList.field_0x0");
+_Static_assert(offsetof(struct YkWndList, field_0x8) == 0x8, "YkWndList.field_0x8");
 _Static_assert(offsetof(struct YkWndList, field_0x16) == 0x16, "YkWndList.field_0x16");
 _Static_assert(offsetof(struct YkWndList, field_0x18) == 0x18, "YkWndList.field_0x18");
 _Static_assert(offsetof(struct YkWndList, m_listcur) == 0x1e, "YkWndList.m_listcur");
@@ -4033,13 +4390,14 @@ _Static_assert(offsetof(struct YkWndList, field_0x5c) == 0x5c, "YkWndList.field_
 _Static_assert(offsetof(struct YkWndList, field_0x60) == 0x60, "YkWndList.field_0x60");
 _Static_assert(offsetof(struct YkWndList, field_0x98) == 0x98, "YkWndList.field_0x98");
 _Static_assert(offsetof(struct YkWndList, field_0x9c) == 0x9c, "YkWndList.field_0x9c");
-/* YkWndListItem (5 fields, size 1568) */
+/* YkWndListItem (6 fields, size 1568) */
 _Static_assert(offsetof(struct YkWndListItem, field_0x48) == 0x48, "YkWndListItem.field_0x48");
 _Static_assert(offsetof(struct YkWndListItem, field_0x4c) == 0x4c, "YkWndListItem.field_0x4c");
 _Static_assert(offsetof(struct YkWndListItem, field_0x50) == 0x50, "YkWndListItem.field_0x50");
 _Static_assert(offsetof(struct YkWndListItem, field_0x61c) == 0x61c, "YkWndListItem.field_0x61c");
-/* YkWndMacroButtonEdit (12 fields, size 9055) */
+/* YkWndMacroButtonEdit (14 fields, size 9055) */
 _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x0) == 0x0, "YkWndMacroButtonEdit.field_0x0");
+_Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x8) == 0x8, "YkWndMacroButtonEdit.field_0x8");
 _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x14) == 0x14, "YkWndMacroButtonEdit.field_0x14");
 _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x18) == 0x18, "YkWndMacroButtonEdit.field_0x18");
 _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x1c) == 0x1c, "YkWndMacroButtonEdit.field_0x1c");
@@ -4049,18 +4407,21 @@ _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x172) == 0x172, "YkW
 _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x1dbc) == 0x1dbc, "YkWndMacroButtonEdit.field_0x1dbc");
 _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x235c) == 0x235c, "YkWndMacroButtonEdit.field_0x235c");
 _Static_assert(offsetof(struct YkWndMacroButtonEdit, field_0x235e) == 0x235e, "YkWndMacroButtonEdit.field_0x235e");
-/* YkWndMacroLineEdit (4 fields, size 88) */
+/* YkWndMacroLineEdit (5 fields, size 88) */
 _Static_assert(offsetof(struct YkWndMacroLineEdit, field_0x0) == 0x0, "YkWndMacroLineEdit.field_0x0");
+_Static_assert(offsetof(struct YkWndMacroLineEdit, field_0x8) == 0x8, "YkWndMacroLineEdit.field_0x8");
 _Static_assert(offsetof(struct YkWndMacroLineEdit, field_0x51) == 0x51, "YkWndMacroLineEdit.field_0x51");
 _Static_assert(offsetof(struct YkWndMacroLineEdit, field_0x54) == 0x54, "YkWndMacroLineEdit.field_0x54");
 _Static_assert(sizeof(struct YkWndMacroLineEdit) == 88, "size YkWndMacroLineEdit");
-/* YkWndMap3 (3 fields, size 32) */
+/* YkWndMap3 (4 fields, size 32) */
+_Static_assert(offsetof(struct YkWndMap3, field_0x8) == 0x8, "YkWndMap3.field_0x8");
 _Static_assert(offsetof(struct YkWndMap3, field_0x16) == 0x16, "YkWndMap3.field_0x16");
 _Static_assert(offsetof(struct YkWndMap3, field_0x18) == 0x18, "YkWndMap3.field_0x18");
 _Static_assert(offsetof(struct YkWndMap3, field_0x1c) == 0x1c, "YkWndMap3.field_0x1c");
 _Static_assert(sizeof(struct YkWndMap3) == 32, "size YkWndMap3");
-/* YkWndMapList (22 fields, size 84) */
+/* YkWndMapList (23 fields, size 84) */
 _Static_assert(offsetof(struct YkWndMapList, field_0x0) == 0x0, "YkWndMapList.field_0x0");
+_Static_assert(offsetof(struct YkWndMapList, field_0x8) == 0x8, "YkWndMapList.field_0x8");
 _Static_assert(offsetof(struct YkWndMapList, field_0x14) == 0x14, "YkWndMapList.field_0x14");
 _Static_assert(offsetof(struct YkWndMapList, field_0x18) == 0x18, "YkWndMapList.field_0x18");
 _Static_assert(offsetof(struct YkWndMapList, field_0x1a) == 0x1a, "YkWndMapList.field_0x1a");
@@ -4079,8 +4440,9 @@ _Static_assert(offsetof(struct YkWndMapList, field_0x44) == 0x44, "YkWndMapList.
 _Static_assert(offsetof(struct YkWndMapList, field_0x48) == 0x48, "YkWndMapList.field_0x48");
 _Static_assert(offsetof(struct YkWndMapList, field_0x4c) == 0x4c, "YkWndMapList.field_0x4c");
 _Static_assert(offsetof(struct YkWndMapList, field_0x50) == 0x50, "YkWndMapList.field_0x50");
-/* YkWndMapMain (102 fields, size 2642) */
+/* YkWndMapMain (104 fields, size 2642) */
 _Static_assert(offsetof(struct YkWndMapMain, field_0x0) == 0x0, "YkWndMapMain.field_0x0");
+_Static_assert(offsetof(struct YkWndMapMain, field_0x8) == 0x8, "YkWndMapMain.field_0x8");
 _Static_assert(offsetof(struct YkWndMapMain, field_0x14) == 0x14, "YkWndMapMain.field_0x14");
 _Static_assert(offsetof(struct YkWndMapMain, field_0x16) == 0x16, "YkWndMapMain.field_0x16");
 _Static_assert(offsetof(struct YkWndMapMain, field_0x1c) == 0x1c, "YkWndMapMain.field_0x1c");
@@ -4178,8 +4540,12 @@ _Static_assert(offsetof(struct YkWndMapMain, field_0xa48) == 0xa48, "YkWndMapMai
 _Static_assert(offsetof(struct YkWndMapMain, field_0xa4c) == 0xa4c, "YkWndMapMain.field_0xa4c");
 _Static_assert(offsetof(struct YkWndMapMain, field_0xa50) == 0xa50, "YkWndMapMain.field_0xa50");
 _Static_assert(offsetof(struct YkWndMapMain, field_0xa51) == 0xa51, "YkWndMapMain.field_0xa51");
-/* YkWndMessage (23 fields, size 528) */
+/* YkWndMapMenu (1 fields, size 32) */
+_Static_assert(offsetof(struct YkWndMapMenu, field_0x8) == 0x8, "YkWndMapMenu.field_0x8");
+_Static_assert(sizeof(struct YkWndMapMenu) == 32, "size YkWndMapMenu");
+/* YkWndMessage (25 fields, size 528) */
 _Static_assert(offsetof(struct YkWndMessage, field_0x0) == 0x0, "YkWndMessage.field_0x0");
+_Static_assert(offsetof(struct YkWndMessage, field_0x8) == 0x8, "YkWndMessage.field_0x8");
 _Static_assert(offsetof(struct YkWndMessage, field_0xc) == 0xc, "YkWndMessage.field_0xc");
 _Static_assert(offsetof(struct YkWndMessage, field_0xe) == 0xe, "YkWndMessage.field_0xe");
 _Static_assert(offsetof(struct YkWndMessage, field_0x14) == 0x14, "YkWndMessage.field_0x14");
@@ -4221,7 +4587,8 @@ _Static_assert(offsetof(struct YkWndMessageList, m_item) == 0x68, "YkWndMessageL
 _Static_assert(offsetof(struct YkWndMessageList, m_user) == 0x6c, "YkWndMessageList.m_user");
 _Static_assert(offsetof(struct YkWndMessageList, field_0x70) == 0x70, "YkWndMessageList.field_0x70");
 _Static_assert(offsetof(struct YkWndMessageList, field_0x74) == 0x74, "YkWndMessageList.field_0x74");
-/* YkWndMessageReply1 (7 fields, size 104) */
+/* YkWndMessageReply1 (8 fields, size 104) */
+_Static_assert(offsetof(struct YkWndMessageReply1, field_0x8) == 0x8, "YkWndMessageReply1.field_0x8");
 _Static_assert(offsetof(struct YkWndMessageReply1, field_0x14) == 0x14, "YkWndMessageReply1.field_0x14");
 _Static_assert(offsetof(struct YkWndMessageReply1, field_0x18) == 0x18, "YkWndMessageReply1.field_0x18");
 _Static_assert(offsetof(struct YkWndMessageReply1, field_0x1c) == 0x1c, "YkWndMessageReply1.field_0x1c");
@@ -4236,7 +4603,8 @@ _Static_assert(offsetof(struct YkWndMessageReply2, field_0x1c) == 0x1c, "YkWndMe
 _Static_assert(offsetof(struct YkWndMessageReply2, field_0x20) == 0x20, "YkWndMessageReply2.field_0x20");
 _Static_assert(offsetof(struct YkWndMessageReply2, field_0x24) == 0x24, "YkWndMessageReply2.field_0x24");
 _Static_assert(sizeof(struct YkWndMessageReply2) == 104, "size YkWndMessageReply2");
-/* YkWndMogOut (8 fields, size 32) */
+/* YkWndMogOut (9 fields, size 32) */
+_Static_assert(offsetof(struct YkWndMogOut, field_0x8) == 0x8, "YkWndMogOut.field_0x8");
 _Static_assert(offsetof(struct YkWndMogOut, field_0x14) == 0x14, "YkWndMogOut.field_0x14");
 _Static_assert(offsetof(struct YkWndMogOut, field_0x15) == 0x15, "YkWndMogOut.field_0x15");
 _Static_assert(offsetof(struct YkWndMogOut, field_0x16) == 0x16, "YkWndMogOut.field_0x16");
@@ -4245,12 +4613,18 @@ _Static_assert(offsetof(struct YkWndMogOut, field_0x19) == 0x19, "YkWndMogOut.fi
 _Static_assert(offsetof(struct YkWndMogOut, field_0x1a) == 0x1a, "YkWndMogOut.field_0x1a");
 _Static_assert(offsetof(struct YkWndMogOut, field_0x1b) == 0x1b, "YkWndMogOut.field_0x1b");
 _Static_assert(offsetof(struct YkWndMogOut, field_0x1c) == 0x1c, "YkWndMogOut.field_0x1c");
-/* YkWndMyroomBankCtrlMove (3 fields, size 20) */
+/* YkWndMyroomBankCtrlMove (7 fields, size 20) */
 _Static_assert(offsetof(struct YkWndMyroomBankCtrlMove, field_0x0) == 0x0, "YkWndMyroomBankCtrlMove.field_0x0");
+_Static_assert(offsetof(struct YkWndMyroomBankCtrlMove, field_0x4) == 0x4, "YkWndMyroomBankCtrlMove.field_0x4");
+_Static_assert(offsetof(struct YkWndMyroomBankCtrlMove, field_0x5) == 0x5, "YkWndMyroomBankCtrlMove.field_0x5");
+_Static_assert(offsetof(struct YkWndMyroomBankCtrlMove, field_0x6) == 0x6, "YkWndMyroomBankCtrlMove.field_0x6");
+_Static_assert(offsetof(struct YkWndMyroomBankCtrlMove, field_0x8) == 0x8, "YkWndMyroomBankCtrlMove.field_0x8");
 _Static_assert(offsetof(struct YkWndMyroomBankCtrlMove, field_0xc) == 0xc, "YkWndMyroomBankCtrlMove.field_0xc");
 _Static_assert(offsetof(struct YkWndMyroomBankCtrlMove, field_0x10) == 0x10, "YkWndMyroomBankCtrlMove.field_0x10");
-/* YkWndNetStat (10 fields, size 124) */
+/* YkWndNetStat (12 fields, size 124) */
 _Static_assert(offsetof(struct YkWndNetStat, field_0x0) == 0x0, "YkWndNetStat.field_0x0");
+_Static_assert(offsetof(struct YkWndNetStat, field_0x4) == 0x4, "YkWndNetStat.field_0x4");
+_Static_assert(offsetof(struct YkWndNetStat, field_0x8) == 0x8, "YkWndNetStat.field_0x8");
 _Static_assert(offsetof(struct YkWndNetStat, field_0x10) == 0x10, "YkWndNetStat.field_0x10");
 _Static_assert(offsetof(struct YkWndNetStat, field_0x14) == 0x14, "YkWndNetStat.field_0x14");
 _Static_assert(offsetof(struct YkWndNetStat, field_0x18) == 0x18, "YkWndNetStat.field_0x18");
@@ -4260,8 +4634,9 @@ _Static_assert(offsetof(struct YkWndNetStat, field_0x24) == 0x24, "YkWndNetStat.
 _Static_assert(offsetof(struct YkWndNetStat, field_0x2c) == 0x2c, "YkWndNetStat.field_0x2c");
 _Static_assert(offsetof(struct YkWndNetStat, field_0x30) == 0x30, "YkWndNetStat.field_0x30");
 _Static_assert(sizeof(struct YkWndNetStat) == 124, "size YkWndNetStat");
-/* YkWndParty (4 fields, size 44) */
+/* YkWndParty (5 fields, size 44) */
 _Static_assert(offsetof(struct YkWndParty, field_0x0) == 0x0, "YkWndParty.field_0x0");
+_Static_assert(offsetof(struct YkWndParty, field_0x8) == 0x8, "YkWndParty.field_0x8");
 _Static_assert(offsetof(struct YkWndParty, field_0x14) == 0x14, "YkWndParty.field_0x14");
 _Static_assert(offsetof(struct YkWndParty, field_0x18) == 0x18, "YkWndParty.field_0x18");
 _Static_assert(offsetof(struct YkWndParty, field_0x1c) == 0x1c, "YkWndParty.field_0x1c");
@@ -4269,16 +4644,19 @@ _Static_assert(sizeof(struct YkWndParty) == 44, "size YkWndParty");
 /* YkWndPartyJoin (2 fields, size 40) */
 _Static_assert(offsetof(struct YkWndPartyJoin, field_0x24) == 0x24, "YkWndPartyJoin.field_0x24");
 _Static_assert(sizeof(struct YkWndPartyJoin) == 40, "size YkWndPartyJoin");
-/* YkWndPartyLeader1 (5 fields, size 45) */
+/* YkWndPartyLeader1 (6 fields, size 45) */
+_Static_assert(offsetof(struct YkWndPartyLeader1, field_0x8) == 0x8, "YkWndPartyLeader1.field_0x8");
 _Static_assert(offsetof(struct YkWndPartyLeader1, field_0x14) == 0x14, "YkWndPartyLeader1.field_0x14");
 _Static_assert(offsetof(struct YkWndPartyLeader1, field_0x18) == 0x18, "YkWndPartyLeader1.field_0x18");
 _Static_assert(offsetof(struct YkWndPartyLeader1, field_0x29) == 0x29, "YkWndPartyLeader1.field_0x29");
 _Static_assert(offsetof(struct YkWndPartyLeader1, field_0x2a) == 0x2a, "YkWndPartyLeader1.field_0x2a");
 _Static_assert(offsetof(struct YkWndPartyLeader1, field_0x2c) == 0x2c, "YkWndPartyLeader1.field_0x2c");
-/* YkWndPartyList (1 fields, size 84) */
+/* YkWndPartyList (2 fields, size 84) */
+_Static_assert(offsetof(struct YkWndPartyList, field_0x8) == 0x8, "YkWndPartyList.field_0x8");
 _Static_assert(offsetof(struct YkWndPartyList, field_0x40) == 0x40, "YkWndPartyList.field_0x40");
 _Static_assert(sizeof(struct YkWndPartyList) == 84, "size YkWndPartyList");
-/* YkWndPartySolo1 (11 fields, size 2204) */
+/* YkWndPartySolo1 (12 fields, size 2204) */
+_Static_assert(offsetof(struct YkWndPartySolo1, field_0x8) == 0x8, "YkWndPartySolo1.field_0x8");
 _Static_assert(offsetof(struct YkWndPartySolo1, field_0x16) == 0x16, "YkWndPartySolo1.field_0x16");
 _Static_assert(offsetof(struct YkWndPartySolo1, field_0x18) == 0x18, "YkWndPartySolo1.field_0x18");
 _Static_assert(offsetof(struct YkWndPartySolo1, field_0x26) == 0x26, "YkWndPartySolo1.field_0x26");
@@ -4287,20 +4665,23 @@ _Static_assert(offsetof(struct YkWndPartySolo1, field_0x30) == 0x30, "YkWndParty
 _Static_assert(offsetof(struct YkWndPartySolo1, field_0x34) == 0x34, "YkWndPartySolo1.field_0x34");
 _Static_assert(offsetof(struct YkWndPartySolo1, field_0x49) == 0x49, "YkWndPartySolo1.field_0x49");
 _Static_assert(offsetof(struct YkWndPartySolo1, field_0x898) == 0x898, "YkWndPartySolo1.field_0x898");
-/* YkWndPasswd (5 fields, size 60) */
+/* YkWndPasswd (6 fields, size 60) */
+_Static_assert(offsetof(struct YkWndPasswd, field_0x8) == 0x8, "YkWndPasswd.field_0x8");
 _Static_assert(offsetof(struct YkWndPasswd, field_0x14) == 0x14, "YkWndPasswd.field_0x14");
 _Static_assert(offsetof(struct YkWndPasswd, field_0x18) == 0x18, "YkWndPasswd.field_0x18");
 _Static_assert(offsetof(struct YkWndPasswd, field_0x1c) == 0x1c, "YkWndPasswd.field_0x1c");
 _Static_assert(offsetof(struct YkWndPasswd, field_0x20) == 0x20, "YkWndPasswd.field_0x20");
 _Static_assert(offsetof(struct YkWndPasswd, field_0x38) == 0x38, "YkWndPasswd.field_0x38");
-/* YkWndSearchList (7 fields, size 2197) */
+/* YkWndSearchList (9 fields, size 2197) */
 _Static_assert(offsetof(struct YkWndSearchList, field_0x0) == 0x0, "YkWndSearchList.field_0x0");
+_Static_assert(offsetof(struct YkWndSearchList, field_0x4) == 0x4, "YkWndSearchList.field_0x4");
 _Static_assert(offsetof(struct YkWndSearchList, field_0x34) == 0x34, "YkWndSearchList.field_0x34");
 _Static_assert(offsetof(struct YkWndSearchList, field_0x49) == 0x49, "YkWndSearchList.field_0x49");
 _Static_assert(offsetof(struct YkWndSearchList, field_0x58) == 0x58, "YkWndSearchList.field_0x58");
 _Static_assert(offsetof(struct YkWndSearchList, field_0x894) == 0x894, "YkWndSearchList.field_0x894");
-/* YkWndSearchMain (16 fields, size 2308) */
+/* YkWndSearchMain (17 fields, size 2308) */
 _Static_assert(offsetof(struct YkWndSearchMain, field_0x0) == 0x0, "YkWndSearchMain.field_0x0");
+_Static_assert(offsetof(struct YkWndSearchMain, field_0x8) == 0x8, "YkWndSearchMain.field_0x8");
 _Static_assert(offsetof(struct YkWndSearchMain, field_0x14) == 0x14, "YkWndSearchMain.field_0x14");
 _Static_assert(offsetof(struct YkWndSearchMain, field_0x20) == 0x20, "YkWndSearchMain.field_0x20");
 _Static_assert(offsetof(struct YkWndSearchMain, field_0x26) == 0x26, "YkWndSearchMain.field_0x26");
@@ -4314,16 +4695,24 @@ _Static_assert(offsetof(struct YkWndSearchMain, field_0x54) == 0x54, "YkWndSearc
 _Static_assert(offsetof(struct YkWndSearchMain, field_0x58) == 0x58, "YkWndSearchMain.field_0x58");
 _Static_assert(offsetof(struct YkWndSearchMain, field_0x8fc) == 0x8fc, "YkWndSearchMain.field_0x8fc");
 _Static_assert(offsetof(struct YkWndSearchMain, field_0x900) == 0x900, "YkWndSearchMain.field_0x900");
-/* YkWndSearchMenu (2 fields, size 36) */
+/* YkWndSearchMenu (3 fields, size 36) */
+_Static_assert(offsetof(struct YkWndSearchMenu, field_0x8) == 0x8, "YkWndSearchMenu.field_0x8");
 _Static_assert(offsetof(struct YkWndSearchMenu, field_0x14) == 0x14, "YkWndSearchMenu.field_0x14");
 _Static_assert(offsetof(struct YkWndSearchMenu, field_0x20) == 0x20, "YkWndSearchMenu.field_0x20");
 _Static_assert(sizeof(struct YkWndSearchMenu) == 36, "size YkWndSearchMenu");
 /* YkWndSearchMenuComment (1 fields, size 24) */
 _Static_assert(offsetof(struct YkWndSearchMenuComment, field_0x14) == 0x14, "YkWndSearchMenuComment.field_0x14");
 _Static_assert(sizeof(struct YkWndSearchMenuComment) == 24, "size YkWndSearchMenuComment");
-/* YkWndSearchMenuName (2 fields, size 40) */
+/* YkWndSearchMenuMain (1 fields, size 20) */
+_Static_assert(offsetof(struct YkWndSearchMenuMain, field_0x8) == 0x8, "YkWndSearchMenuMain.field_0x8");
+_Static_assert(sizeof(struct YkWndSearchMenuMain) == 20, "size YkWndSearchMenuMain");
+/* YkWndSearchMenuName (3 fields, size 40) */
+_Static_assert(offsetof(struct YkWndSearchMenuName, field_0x8) == 0x8, "YkWndSearchMenuName.field_0x8");
 _Static_assert(offsetof(struct YkWndSearchMenuName, field_0x14) == 0x14, "YkWndSearchMenuName.field_0x14");
 _Static_assert(sizeof(struct YkWndSearchMenuName) == 40, "size YkWndSearchMenuName");
+/* YkWndSearchMenuSlim (1 fields, size 20) */
+_Static_assert(offsetof(struct YkWndSearchMenuSlim, field_0x8) == 0x8, "YkWndSearchMenuSlim.field_0x8");
+_Static_assert(sizeof(struct YkWndSearchMenuSlim) == 20, "size YkWndSearchMenuSlim");
 /* YkWndSearchMenuZone (15 fields, size 113) */
 _Static_assert(offsetof(struct YkWndSearchMenuZone, field_0x0) == 0x0, "YkWndSearchMenuZone.field_0x0");
 _Static_assert(offsetof(struct YkWndSearchMenuZone, field_0x16) == 0x16, "YkWndSearchMenuZone.field_0x16");
@@ -4340,33 +4729,46 @@ _Static_assert(offsetof(struct YkWndSearchMenuZone, field_0x68) == 0x68, "YkWndS
 _Static_assert(offsetof(struct YkWndSearchMenuZone, field_0x6c) == 0x6c, "YkWndSearchMenuZone.field_0x6c");
 _Static_assert(offsetof(struct YkWndSearchMenuZone, field_0x6d) == 0x6d, "YkWndSearchMenuZone.field_0x6d");
 _Static_assert(offsetof(struct YkWndSearchMenuZone, field_0x70) == 0x70, "YkWndSearchMenuZone.field_0x70");
-/* YkWndShop (6 fields, size 88) */
+/* YkWndShop (7 fields, size 88) */
 _Static_assert(offsetof(struct YkWndShop, field_0x0) == 0x0, "YkWndShop.field_0x0");
+_Static_assert(offsetof(struct YkWndShop, field_0x8) == 0x8, "YkWndShop.field_0x8");
 _Static_assert(offsetof(struct YkWndShop, field_0x14) == 0x14, "YkWndShop.field_0x14");
 _Static_assert(offsetof(struct YkWndShop, field_0x30) == 0x30, "YkWndShop.field_0x30");
 _Static_assert(offsetof(struct YkWndShop, field_0x50) == 0x50, "YkWndShop.field_0x50");
 _Static_assert(offsetof(struct YkWndShop, m_ctrl) == 0x54, "YkWndShop.m_ctrl");
-/* YkWndShopBuyCtrl (6 fields, size 20) */
+/* YkWndShopBuyCtrl (9 fields, size 20) */
 _Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0x0) == 0x0, "YkWndShopBuyCtrl.field_0x0");
+_Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0x4) == 0x4, "YkWndShopBuyCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0x6) == 0x6, "YkWndShopBuyCtrl.field_0x6");
+_Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0x8) == 0x8, "YkWndShopBuyCtrl.field_0x8");
 _Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0xd) == 0xd, "YkWndShopBuyCtrl.field_0xd");
 _Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0xe) == 0xe, "YkWndShopBuyCtrl.field_0xe");
 _Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0x10) == 0x10, "YkWndShopBuyCtrl.field_0x10");
 _Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0x11) == 0x11, "YkWndShopBuyCtrl.field_0x11");
 _Static_assert(offsetof(struct YkWndShopBuyCtrl, field_0x12) == 0x12, "YkWndShopBuyCtrl.field_0x12");
 _Static_assert(sizeof(struct YkWndShopBuyCtrl) == 20, "size YkWndShopBuyCtrl");
-/* YkWndShopMain (4 fields, size 48) */
+/* YkWndShopCtrl (2 fields, size 16) */
+_Static_assert(offsetof(struct YkWndShopCtrl, field_0x4) == 0x4, "YkWndShopCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndShopCtrl, field_0x8) == 0x8, "YkWndShopCtrl.field_0x8");
+_Static_assert(sizeof(struct YkWndShopCtrl) == 16, "size YkWndShopCtrl");
+/* YkWndShopMain (5 fields, size 48) */
 _Static_assert(offsetof(struct YkWndShopMain, field_0x0) == 0x0, "YkWndShopMain.field_0x0");
+_Static_assert(offsetof(struct YkWndShopMain, field_0x8) == 0x8, "YkWndShopMain.field_0x8");
 _Static_assert(offsetof(struct YkWndShopMain, field_0x14) == 0x14, "YkWndShopMain.field_0x14");
 _Static_assert(offsetof(struct YkWndShopMain, field_0x1c) == 0x1c, "YkWndShopMain.field_0x1c");
 _Static_assert(offsetof(struct YkWndShopMain, field_0x25) == 0x25, "YkWndShopMain.field_0x25");
 _Static_assert(sizeof(struct YkWndShopMain) == 48, "size YkWndShopMain");
-/* YkWndShopSellCtrl (4 fields, size 24) */
+/* YkWndShopSellCtrl (7 fields, size 24) */
 _Static_assert(offsetof(struct YkWndShopSellCtrl, field_0x0) == 0x0, "YkWndShopSellCtrl.field_0x0");
+_Static_assert(offsetof(struct YkWndShopSellCtrl, field_0x4) == 0x4, "YkWndShopSellCtrl.field_0x4");
+_Static_assert(offsetof(struct YkWndShopSellCtrl, field_0x6) == 0x6, "YkWndShopSellCtrl.field_0x6");
+_Static_assert(offsetof(struct YkWndShopSellCtrl, field_0x8) == 0x8, "YkWndShopSellCtrl.field_0x8");
 _Static_assert(offsetof(struct YkWndShopSellCtrl, field_0x10) == 0x10, "YkWndShopSellCtrl.field_0x10");
 _Static_assert(offsetof(struct YkWndShopSellCtrl, field_0x11) == 0x11, "YkWndShopSellCtrl.field_0x11");
 _Static_assert(offsetof(struct YkWndShopSellCtrl, field_0x14) == 0x14, "YkWndShopSellCtrl.field_0x14");
 _Static_assert(sizeof(struct YkWndShopSellCtrl) == 24, "size YkWndShopSellCtrl");
-/* YkWndTrack (22 fields, size 120) */
+/* YkWndTrack (23 fields, size 120) */
+_Static_assert(offsetof(struct YkWndTrack, field_0x8) == 0x8, "YkWndTrack.field_0x8");
 _Static_assert(offsetof(struct YkWndTrack, field_0x14) == 0x14, "YkWndTrack.field_0x14");
 _Static_assert(offsetof(struct YkWndTrack, field_0x34) == 0x34, "YkWndTrack.field_0x34");
 _Static_assert(offsetof(struct YkWndTrack, field_0x3c) == 0x3c, "YkWndTrack.field_0x3c");
@@ -4389,13 +4791,16 @@ _Static_assert(offsetof(struct YkWndTrack, field_0x6c) == 0x6c, "YkWndTrack.fiel
 _Static_assert(offsetof(struct YkWndTrack, field_0x6e) == 0x6e, "YkWndTrack.field_0x6e");
 _Static_assert(offsetof(struct YkWndTrack, field_0x70) == 0x70, "YkWndTrack.field_0x70");
 _Static_assert(offsetof(struct YkWndTrack, field_0x74) == 0x74, "YkWndTrack.field_0x74");
-/* YkWndTrackMenu (5 fields, size 24) */
+/* YkWndTrackMenu (7 fields, size 24) */
+_Static_assert(offsetof(struct YkWndTrackMenu, field_0x4) == 0x4, "YkWndTrackMenu.field_0x4");
+_Static_assert(offsetof(struct YkWndTrackMenu, field_0x8) == 0x8, "YkWndTrackMenu.field_0x8");
 _Static_assert(offsetof(struct YkWndTrackMenu, field_0xc) == 0xc, "YkWndTrackMenu.field_0xc");
 _Static_assert(offsetof(struct YkWndTrackMenu, field_0x10) == 0x10, "YkWndTrackMenu.field_0x10");
 _Static_assert(offsetof(struct YkWndTrackMenu, field_0x11) == 0x11, "YkWndTrackMenu.field_0x11");
 _Static_assert(offsetof(struct YkWndTrackMenu, field_0x12) == 0x12, "YkWndTrackMenu.field_0x12");
 _Static_assert(offsetof(struct YkWndTrackMenu, field_0x14) == 0x14, "YkWndTrackMenu.field_0x14");
-/* YkWndYesno (9 fields, size 68) */
+/* YkWndYesno (10 fields, size 68) */
+_Static_assert(offsetof(struct YkWndYesno, field_0x8) == 0x8, "YkWndYesno.field_0x8");
 _Static_assert(offsetof(struct YkWndYesno, field_0x14) == 0x14, "YkWndYesno.field_0x14");
 _Static_assert(offsetof(struct YkWndYesno, field_0x18) == 0x18, "YkWndYesno.field_0x18");
 _Static_assert(offsetof(struct YkWndYesno, field_0x1c) == 0x1c, "YkWndYesno.field_0x1c");
@@ -4404,7 +4809,9 @@ _Static_assert(offsetof(struct YkWndYesno, field_0x3a) == 0x3a, "YkWndYesno.fiel
 _Static_assert(offsetof(struct YkWndYesno, field_0x3b) == 0x3b, "YkWndYesno.field_0x3b");
 _Static_assert(offsetof(struct YkWndYesno, field_0x3c) == 0x3c, "YkWndYesno.field_0x3c");
 _Static_assert(offsetof(struct YkWndYesno, field_0x40) == 0x40, "YkWndYesno.field_0x40");
-/* YkZip (4 fields, size 24) */
+/* YkZip (6 fields, size 24) */
+_Static_assert(offsetof(struct YkZip, field_0x4) == 0x4, "YkZip.field_0x4");
+_Static_assert(offsetof(struct YkZip, field_0x8) == 0x8, "YkZip.field_0x8");
 _Static_assert(offsetof(struct YkZip, field_0xc) == 0xc, "YkZip.field_0xc");
 _Static_assert(offsetof(struct YkZip, field_0x10) == 0x10, "YkZip.field_0x10");
 _Static_assert(offsetof(struct YkZip, field_0x14) == 0x14, "YkZip.field_0x14");
@@ -4438,7 +4845,7 @@ _Static_assert(offsetof(struct YmCamera, field_0x90) == 0x90, "YmCamera.field_0x
 _Static_assert(offsetof(struct YmCamera, field_0x94) == 0x94, "YmCamera.field_0x94");
 _Static_assert(offsetof(struct YmCamera, field_0x98) == 0x98, "YmCamera.field_0x98");
 _Static_assert(offsetof(struct YmCamera, field_0x9c) == 0x9c, "YmCamera.field_0x9c");
-/* YmCameraManager (16 fields, size 280) */
+/* YmCameraManager (17 fields, size 280) */
 _Static_assert(offsetof(struct YmCameraManager, field_0x34) == 0x34, "YmCameraManager.field_0x34");
 _Static_assert(offsetof(struct YmCameraManager, field_0x44) == 0x44, "YmCameraManager.field_0x44");
 _Static_assert(offsetof(struct YmCameraManager, field_0x48) == 0x48, "YmCameraManager.field_0x48");
@@ -4452,7 +4859,7 @@ _Static_assert(offsetof(struct YmCameraManager, field_0x80) == 0x80, "YmCameraMa
 _Static_assert(offsetof(struct YmCameraManager, field_0x84) == 0x84, "YmCameraManager.field_0x84");
 _Static_assert(offsetof(struct YmCameraManager, field_0x110) == 0x110, "YmCameraManager.field_0x110");
 _Static_assert(offsetof(struct YmCameraManager, field_0x114) == 0x114, "YmCameraManager.field_0x114");
-/* YmCameraTask (10 fields, size 200) */
+/* YmCameraTask (11 fields, size 200) */
 _Static_assert(offsetof(struct YmCameraTask, field_0x0) == 0x0, "YmCameraTask.field_0x0");
 _Static_assert(offsetof(struct YmCameraTask, field_0x34) == 0x34, "YmCameraTask.field_0x34");
 _Static_assert(offsetof(struct YmCameraTask, field_0x74) == 0x74, "YmCameraTask.field_0x74");
@@ -4460,8 +4867,10 @@ _Static_assert(offsetof(struct YmCameraTask, field_0x78) == 0x78, "YmCameraTask.
 _Static_assert(offsetof(struct YmCameraTask, field_0x7c) == 0x7c, "YmCameraTask.field_0x7c");
 _Static_assert(offsetof(struct YmCameraTask, field_0xc0) == 0xc0, "YmCameraTask.field_0xc0");
 _Static_assert(offsetof(struct YmCameraTask, field_0xc4) == 0xc4, "YmCameraTask.field_0xc4");
-/* YmCombineWeather (6 fields, size 72) */
+/* YmCombineWeather (8 fields, size 72) */
 _Static_assert(offsetof(struct YmCombineWeather, field_0x0) == 0x0, "YmCombineWeather.field_0x0");
+_Static_assert(offsetof(struct YmCombineWeather, parent) == 0x4, "YmCombineWeather.parent");
+_Static_assert(offsetof(struct YmCombineWeather, field_0x8) == 0x8, "YmCombineWeather.field_0x8");
 _Static_assert(offsetof(struct YmCombineWeather, field_0xc) == 0xc, "YmCombineWeather.field_0xc");
 _Static_assert(offsetof(struct YmCombineWeather, field_0x10) == 0x10, "YmCombineWeather.field_0x10");
 _Static_assert(offsetof(struct YmCombineWeather, field_0x20) == 0x20, "YmCombineWeather.field_0x20");
@@ -4502,8 +4911,9 @@ _Static_assert(offsetof(struct YmDistVumElem, field_0x3c) == 0x3c, "YmDistVumEle
 _Static_assert(offsetof(struct YmDistVumElem, field_0x3e) == 0x3e, "YmDistVumElem.field_0x3e");
 _Static_assert(offsetof(struct YmDistVumElem, field_0x104) == 0x104, "YmDistVumElem.field_0x104");
 _Static_assert(offsetof(struct YmDistVumElem, field_0x1bc) == 0x1bc, "YmDistVumElem.field_0x1bc");
-/* YmElem (60 fields, size 2504) */
+/* YmElem (61 fields, size 2504) */
 _Static_assert(offsetof(struct YmElem, field_0x0) == 0x0, "YmElem.field_0x0");
+_Static_assert(offsetof(struct YmElem, field_0x4) == 0x4, "YmElem.field_0x4");
 _Static_assert(offsetof(struct YmElem, field_0x10) == 0x10, "YmElem.field_0x10");
 _Static_assert(offsetof(struct YmElem, field_0x14) == 0x14, "YmElem.field_0x14");
 _Static_assert(offsetof(struct YmElem, field_0x18) == 0x18, "YmElem.field_0x18");
@@ -4558,8 +4968,9 @@ _Static_assert(offsetof(struct YmElem, field_0x1bc) == 0x1bc, "YmElem.field_0x1b
 _Static_assert(offsetof(struct YmElem, field_0x1bd) == 0x1bd, "YmElem.field_0x1bd");
 _Static_assert(offsetof(struct YmElem, field_0x9c0) == 0x9c0, "YmElem.field_0x9c0");
 _Static_assert(offsetof(struct YmElem, field_0x9c4) == 0x9c4, "YmElem.field_0x9c4");
-/* YmGenerater (47 fields, size 268) */
+/* YmGenerater (49 fields, size 268) */
 _Static_assert(offsetof(struct YmGenerater, field_0x0) == 0x0, "YmGenerater.field_0x0");
+_Static_assert(offsetof(struct YmGenerater, field_0x4) == 0x4, "YmGenerater.field_0x4");
 _Static_assert(offsetof(struct YmGenerater, field_0x14) == 0x14, "YmGenerater.field_0x14");
 _Static_assert(offsetof(struct YmGenerater, field_0x1a) == 0x1a, "YmGenerater.field_0x1a");
 _Static_assert(offsetof(struct YmGenerater, field_0x20) == 0x20, "YmGenerater.field_0x20");
@@ -4604,7 +5015,9 @@ _Static_assert(offsetof(struct YmGenerater, field_0xf8) == 0xf8, "YmGenerater.fi
 _Static_assert(offsetof(struct YmGenerater, field_0xfc) == 0xfc, "YmGenerater.field_0xfc");
 _Static_assert(offsetof(struct YmGenerater, field_0x100) == 0x100, "YmGenerater.field_0x100");
 _Static_assert(offsetof(struct YmGenerater, field_0x108) == 0x108, "YmGenerater.field_0x108");
-/* YmIcon (3 fields, size 40) */
+/* YmIcon (5 fields, size 40) */
+_Static_assert(offsetof(struct YmIcon, field_0x4) == 0x4, "YmIcon.field_0x4");
+_Static_assert(offsetof(struct YmIcon, field_0x8) == 0x8, "YmIcon.field_0x8");
 _Static_assert(offsetof(struct YmIcon, field_0xc) == 0xc, "YmIcon.field_0xc");
 _Static_assert(offsetof(struct YmIcon, field_0x18) == 0x18, "YmIcon.field_0x18");
 _Static_assert(sizeof(struct YmIcon) == 40, "size YmIcon");
@@ -4637,7 +5050,7 @@ _Static_assert(sizeof(struct YmLoadResourceTask) == 84, "size YmLoadResourceTask
 _Static_assert(offsetof(struct YmMcb, field_0xd44) == 0xd44, "YmMcb.field_0xd44");
 _Static_assert(offsetof(struct YmMcb, field_0xd50) == 0xd50, "YmMcb.field_0xd50");
 _Static_assert(offsetof(struct YmMcb, field_0xd58) == 0xd58, "YmMcb.field_0xd58");
-/* YmMenuShape (6 fields, size 62) */
+/* YmMenuShape (7 fields, size 62) */
 _Static_assert(offsetof(struct YmMenuShape, field_0x14) == 0x14, "YmMenuShape.field_0x14");
 _Static_assert(offsetof(struct YmMenuShape, field_0x20) == 0x20, "YmMenuShape.field_0x20");
 _Static_assert(offsetof(struct YmMenuShape, field_0x24) == 0x24, "YmMenuShape.field_0x24");
@@ -4679,8 +5092,10 @@ _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1a4) == 0x1a4, "YmP
 _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1a8) == 0x1a8, "YmPointLightProgElem.field_0x1a8");
 _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1ac) == 0x1ac, "YmPointLightProgElem.field_0x1ac");
 _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1b0) == 0x1b0, "YmPointLightProgElem.field_0x1b0");
-/* YmResource (15 fields, size 200) */
+/* YmResource (17 fields, size 200) */
 _Static_assert(offsetof(struct YmResource, field_0x0) == 0x0, "YmResource.field_0x0");
+_Static_assert(offsetof(struct YmResource, field_0x4) == 0x4, "YmResource.field_0x4");
+_Static_assert(offsetof(struct YmResource, field_0x8) == 0x8, "YmResource.field_0x8");
 _Static_assert(offsetof(struct YmResource, field_0xc) == 0xc, "YmResource.field_0xc");
 _Static_assert(offsetof(struct YmResource, field_0x10) == 0x10, "YmResource.field_0x10");
 _Static_assert(offsetof(struct YmResource, field_0x14) == 0x14, "YmResource.field_0x14");
@@ -4694,7 +5109,8 @@ _Static_assert(offsetof(struct YmResource, field_0x38) == 0x38, "YmResource.fiel
 _Static_assert(offsetof(struct YmResource, field_0x3c) == 0x3c, "YmResource.field_0x3c");
 _Static_assert(offsetof(struct YmResource, field_0x40) == 0x40, "YmResource.field_0x40");
 _Static_assert(offsetof(struct YmResource, field_0xc4) == 0xc4, "YmResource.field_0xc4");
-/* YmResourceFile (1 fields, size 48) */
+/* YmResourceFile (3 fields, size 48) */
+_Static_assert(offsetof(struct YmResourceFile, field_0x4) == 0x4, "YmResourceFile.field_0x4");
 _Static_assert(offsetof(struct YmResourceFile, field_0x24) == 0x24, "YmResourceFile.field_0x24");
 _Static_assert(sizeof(struct YmResourceFile) == 48, "size YmResourceFile");
 /* YmScheduler (21 fields, size 128) */
@@ -4713,8 +5129,10 @@ _Static_assert(offsetof(struct YmScheduler, field_0x54) == 0x54, "YmScheduler.fi
 _Static_assert(offsetof(struct YmScheduler, field_0x5e) == 0x5e, "YmScheduler.field_0x5e");
 _Static_assert(offsetof(struct YmScheduler, field_0x74) == 0x74, "YmScheduler.field_0x74");
 _Static_assert(offsetof(struct YmScheduler, total_frame) == 0x7c, "YmScheduler.total_frame");
-/* YmSchedulerTask (24 fields, size 325) */
+/* YmSchedulerTask (26 fields, size 325) */
 _Static_assert(offsetof(struct YmSchedulerTask, field_0x0) == 0x0, "YmSchedulerTask.field_0x0");
+_Static_assert(offsetof(struct YmSchedulerTask, field_0x4) == 0x4, "YmSchedulerTask.field_0x4");
+_Static_assert(offsetof(struct YmSchedulerTask, field_0x8) == 0x8, "YmSchedulerTask.field_0x8");
 _Static_assert(offsetof(struct YmSchedulerTask, field_0x14) == 0x14, "YmSchedulerTask.field_0x14");
 _Static_assert(offsetof(struct YmSchedulerTask, field_0x34) == 0x34, "YmSchedulerTask.field_0x34");
 _Static_assert(offsetof(struct YmSchedulerTask, field_0x70) == 0x70, "YmSchedulerTask.field_0x70");
@@ -4742,8 +5160,10 @@ _Static_assert(offsetof(struct YmSkeletonElem, field_0x110) == 0x110, "YmSkeleto
 _Static_assert(offsetof(struct YmSkeletonElem, field_0x176) == 0x176, "YmSkeletonElem.field_0x176");
 _Static_assert(offsetof(struct YmSkeletonElem, field_0x1d4) == 0x1d4, "YmSkeletonElem.field_0x1d4");
 _Static_assert(offsetof(struct YmSkeletonElem, field_0x1d5) == 0x1d5, "YmSkeletonElem.field_0x1d5");
-/* YmSoundElem (15 fields, size 488) */
+/* YmSoundElem (17 fields, size 488) */
 _Static_assert(offsetof(struct YmSoundElem, field_0x0) == 0x0, "YmSoundElem.field_0x0");
+_Static_assert(offsetof(struct YmSoundElem, field_0x4) == 0x4, "YmSoundElem.field_0x4");
+_Static_assert(offsetof(struct YmSoundElem, field_0x8) == 0x8, "YmSoundElem.field_0x8");
 _Static_assert(offsetof(struct YmSoundElem, field_0xc) == 0xc, "YmSoundElem.field_0xc");
 _Static_assert(offsetof(struct YmSoundElem, field_0x34) == 0x34, "YmSoundElem.field_0x34");
 _Static_assert(offsetof(struct YmSoundElem, field_0x44) == 0x44, "YmSoundElem.field_0x44");
@@ -4775,8 +5195,10 @@ _Static_assert(offsetof(struct YmSpline, field_0x0) == 0x0, "YmSpline.field_0x0"
 _Static_assert(offsetof(struct YmSpline, field_0x18) == 0x18, "YmSpline.field_0x18");
 _Static_assert(offsetof(struct YmSpline, field_0x20) == 0x20, "YmSpline.field_0x20");
 _Static_assert(sizeof(struct YmSpline) == 48, "size YmSpline");
-/* YmTask (35 fields, size 3764) */
+/* YmTask (37 fields, size 3764) */
 _Static_assert(offsetof(struct YmTask, field_0x0) == 0x0, "YmTask.field_0x0");
+_Static_assert(offsetof(struct YmTask, field_0x4) == 0x4, "YmTask.field_0x4");
+_Static_assert(offsetof(struct YmTask, field_0x8) == 0x8, "YmTask.field_0x8");
 _Static_assert(offsetof(struct YmTask, field_0xc) == 0xc, "YmTask.field_0xc");
 _Static_assert(offsetof(struct YmTask, field_0x10) == 0x10, "YmTask.field_0x10");
 _Static_assert(offsetof(struct YmTask, field_0x14) == 0x14, "YmTask.field_0x14");
@@ -4805,8 +5227,9 @@ _Static_assert(offsetof(struct YmTask, field_0xd50) == 0xd50, "YmTask.field_0xd5
 _Static_assert(offsetof(struct YmTask, field_0xd54) == 0xd54, "YmTask.field_0xd54");
 _Static_assert(offsetof(struct YmTask, field_0xd5c) == 0xd5c, "YmTask.field_0xd5c");
 _Static_assert(offsetof(struct YmTask, field_0xeb0) == 0xeb0, "YmTask.field_0xeb0");
-/* YmVtxList (1 fields, size 16) */
+/* YmVtxList (2 fields, size 16) */
 _Static_assert(offsetof(struct YmVtxList, field_0x0) == 0x0, "YmVtxList.field_0x0");
+_Static_assert(offsetof(struct YmVtxList, field_0x4) == 0x4, "YmVtxList.field_0x4");
 _Static_assert(sizeof(struct YmVtxList) == 16, "size YmVtxList");
 /* YmVuAnmElem (13 fields, size 561) */
 _Static_assert(offsetof(struct YmVuAnmElem, field_0x0) == 0x0, "YmVuAnmElem.field_0x0");
@@ -4830,25 +5253,31 @@ _Static_assert(sizeof(struct YmVuLineProgElem) == 352, "size YmVuLineProgElem");
 _Static_assert(offsetof(struct YmVumElem, field_0xfc) == 0xfc, "YmVumElem.field_0xfc");
 _Static_assert(offsetof(struct YmVumElem, field_0x104) == 0x104, "YmVumElem.field_0x104");
 _Static_assert(offsetof(struct YmVumElem, field_0x179) == 0x179, "YmVumElem.field_0x179");
-/* fdtbrowser (5 fields, size 2312) */
+/* fdtbrowser (6 fields, size 2312) */
 _Static_assert(offsetof(struct fdtbrowser, field_0x0) == 0x0, "fdtbrowser.field_0x0");
+_Static_assert(offsetof(struct fdtbrowser, field_0x8) == 0x8, "fdtbrowser.field_0x8");
 _Static_assert(offsetof(struct fdtbrowser, field_0x80c) == 0x80c, "fdtbrowser.field_0x80c");
 _Static_assert(offsetof(struct fdtbrowser, _curStat) == 0x8e8, "fdtbrowser._curStat");
 _Static_assert(offsetof(struct fdtbrowser, field_0x8ec) == 0x8ec, "fdtbrowser.field_0x8ec");
 _Static_assert(offsetof(struct fdtbrowser, _hist) == 0x8f0, "fdtbrowser._hist");
 _Static_assert(sizeof(struct fdtbrowser) == 2312, "size fdtbrowser");
-/* fdthistiter (4 fields, size 70) */
+/* fdthistiter (5 fields, size 70) */
 _Static_assert(offsetof(struct fdthistiter, _ctrlHist) == 0x0, "fdthistiter._ctrlHist");
 _Static_assert(offsetof(struct fdthistiter, _bDispCheck) == 0x18, "fdthistiter._bDispCheck");
 _Static_assert(offsetof(struct fdthistiter, field_0x34) == 0x34, "fdthistiter.field_0x34");
 _Static_assert(offsetof(struct fdthistiter, field_0x44) == 0x44, "fdthistiter.field_0x44");
-/* fdtnodeslotiter (3 fields, size 20) */
+/* fdtnodeslotiter (6 fields, size 20) */
 _Static_assert(offsetof(struct fdtnodeslotiter, field_0x0) == 0x0, "fdtnodeslotiter.field_0x0");
+_Static_assert(offsetof(struct fdtnodeslotiter, field_0x4) == 0x4, "fdtnodeslotiter.field_0x4");
+_Static_assert(offsetof(struct fdtnodeslotiter, _bDispOrder) == 0x5, "fdtnodeslotiter._bDispOrder");
+_Static_assert(offsetof(struct fdtnodeslotiter, field_0x8) == 0x8, "fdtnodeslotiter.field_0x8");
 _Static_assert(offsetof(struct fdtnodeslotiter, field_0xc) == 0xc, "fdtnodeslotiter.field_0xc");
 _Static_assert(offsetof(struct fdtnodeslotiter, _orderIter) == 0x10, "fdtnodeslotiter._orderIter");
 _Static_assert(sizeof(struct fdtnodeslotiter) == 20, "size fdtnodeslotiter");
-/* ffmsg_msgoperation (48 fields, size 4192) */
+/* ffmsg_msgoperation (50 fields, size 4192) */
 _Static_assert(offsetof(struct ffmsg_msgoperation, pController) == 0x0, "ffmsg_msgoperation.pController");
+_Static_assert(offsetof(struct ffmsg_msgoperation, field_0x4) == 0x4, "ffmsg_msgoperation.field_0x4");
+_Static_assert(offsetof(struct ffmsg_msgoperation, field_0x8) == 0x8, "ffmsg_msgoperation.field_0x8");
 _Static_assert(offsetof(struct ffmsg_msgoperation, field_0x10) == 0x10, "ffmsg_msgoperation.field_0x10");
 _Static_assert(offsetof(struct ffmsg_msgoperation, field_0x18) == 0x18, "ffmsg_msgoperation.field_0x18");
 _Static_assert(offsetof(struct ffmsg_msgoperation, field_0x1c) == 0x1c, "ffmsg_msgoperation.field_0x1c");
@@ -4894,8 +5323,12 @@ _Static_assert(offsetof(struct ffmsg_msgoperation, opPos) == 0x1058, "ffmsg_msgo
 _Static_assert(offsetof(struct ffmsg_msgoperation, field_0x105a) == 0x105a, "ffmsg_msgoperation.field_0x105a");
 _Static_assert(offsetof(struct ffmsg_msgoperation, field_0x105c) == 0x105c, "ffmsg_msgoperation.field_0x105c");
 _Static_assert(sizeof(struct ffmsg_msgoperation) == 4192, "size ffmsg_msgoperation");
-/* ffpmsg_ctrl (20 fields, size 4186) */
+/* ffpmsg_ctrl (24 fields, size 4186) */
 _Static_assert(offsetof(struct ffpmsg_ctrl, field_0x0) == 0x0, "ffpmsg_ctrl.field_0x0");
+_Static_assert(offsetof(struct ffpmsg_ctrl, field_0x4) == 0x4, "ffpmsg_ctrl.field_0x4");
+_Static_assert(offsetof(struct ffpmsg_ctrl, field_0x6) == 0x6, "ffpmsg_ctrl.field_0x6");
+_Static_assert(offsetof(struct ffpmsg_ctrl, field_0x7) == 0x7, "ffpmsg_ctrl.field_0x7");
+_Static_assert(offsetof(struct ffpmsg_ctrl, curOpID) == 0x8, "ffpmsg_ctrl.curOpID");
 _Static_assert(offsetof(struct ffpmsg_ctrl, field_0xa) == 0xa, "ffpmsg_ctrl.field_0xa");
 _Static_assert(offsetof(struct ffpmsg_ctrl, field_0xc) == 0xc, "ffpmsg_ctrl.field_0xc");
 _Static_assert(offsetof(struct ffpmsg_ctrl, field_0xe) == 0xe, "ffpmsg_ctrl.field_0xe");
@@ -4915,8 +5348,10 @@ _Static_assert(offsetof(struct ffpmsg_ctrl, field_0x1048) == 0x1048, "ffpmsg_ctr
 _Static_assert(offsetof(struct ffpmsg_ctrl, field_0x104c) == 0x104c, "ffpmsg_ctrl.field_0x104c");
 _Static_assert(offsetof(struct ffpmsg_ctrl, field_0x1050) == 0x1050, "ffpmsg_ctrl.field_0x1050");
 _Static_assert(offsetof(struct ffpmsg_ctrl, field_0x1058) == 0x1058, "ffpmsg_ctrl.field_0x1058");
-/* fsfilequeue (10 fields, size 148) */
+/* fsfilequeue (12 fields, size 148) */
 _Static_assert(offsetof(struct fsfilequeue, field_0x0) == 0x0, "fsfilequeue.field_0x0");
+_Static_assert(offsetof(struct fsfilequeue, m_eventQueue) == 0x4, "fsfilequeue.m_eventQueue");
+_Static_assert(offsetof(struct fsfilequeue, m_entryNum) == 0x8, "fsfilequeue.m_entryNum");
 _Static_assert(offsetof(struct fsfilequeue, m_contentNum) == 0xc, "fsfilequeue.m_contentNum");
 _Static_assert(offsetof(struct fsfilequeue, m_head) == 0x10, "fsfilequeue.m_head");
 _Static_assert(offsetof(struct fsfilequeue, field_0x14) == 0x14, "fsfilequeue.field_0x14");
@@ -4926,22 +5361,35 @@ _Static_assert(offsetof(struct fsfilequeue, field_0x84) == 0x84, "fsfilequeue.fi
 _Static_assert(offsetof(struct fsfilequeue, field_0x88) == 0x88, "fsfilequeue.field_0x88");
 _Static_assert(offsetof(struct fsfilequeue, field_0x8c) == 0x8c, "fsfilequeue.field_0x8c");
 _Static_assert(offsetof(struct fsfilequeue, field_0x90) == 0x90, "fsfilequeue.field_0x90");
-/* fsfilethreadsync (5 fields, size 32) */
+/* fsfilethreadsync (7 fields, size 32) */
 _Static_assert(offsetof(struct fsfilethreadsync, field_0x0) == 0x0, "fsfilethreadsync.field_0x0");
+_Static_assert(offsetof(struct fsfilethreadsync, field_0x4) == 0x4, "fsfilethreadsync.field_0x4");
+_Static_assert(offsetof(struct fsfilethreadsync, field_0x8) == 0x8, "fsfilethreadsync.field_0x8");
 _Static_assert(offsetof(struct fsfilethreadsync, m_fileThreadSleeper) == 0x10, "fsfilethreadsync.m_fileThreadSleeper");
 _Static_assert(offsetof(struct fsfilethreadsync, m_mainThreadSleeper) == 0x14, "fsfilethreadsync.m_mainThreadSleeper");
 _Static_assert(offsetof(struct fsfilethreadsync, m_threadSemaphore) == 0x18, "fsfilethreadsync.m_threadSemaphore");
 _Static_assert(offsetof(struct fsfilethreadsync, field_0x1c) == 0x1c, "fsfilethreadsync.field_0x1c");
 _Static_assert(sizeof(struct fsfilethreadsync) == 32, "size fsfilethreadsync");
-/* fshistory (4 fields, size 1576) */
+/* fshistory (5 fields, size 1576) */
 _Static_assert(offsetof(struct fshistory, field_0x5ec) == 0x5ec, "fshistory.field_0x5ec");
 _Static_assert(offsetof(struct fshistory, field_0x614) == 0x614, "fshistory.field_0x614");
 _Static_assert(sizeof(struct fshistory) == 1576, "size fshistory");
-/* fssemaphore (1 fields, size 8) */
+/* fssemaphore (2 fields, size 8) */
 _Static_assert(offsetof(struct fssemaphore, field_0x0) == 0x0, "fssemaphore.field_0x0");
+_Static_assert(offsetof(struct fssemaphore, m_semaphore) == 0x4, "fssemaphore.m_semaphore");
 _Static_assert(sizeof(struct fssemaphore) == 8, "size fssemaphore");
-/* kascrollbar (10 fields, size 44) */
+/* fstinystring (1 fields, size 20) */
+_Static_assert(offsetof(struct fstinystring, m_pFontList) == 0x4, "fstinystring.m_pFontList");
+_Static_assert(sizeof(struct fstinystring) == 20, "size fstinystring");
+/* fsuserdataarchive (3 fields, size 24) */
+_Static_assert(offsetof(struct fsuserdataarchive, m_userDataHead) == 0x4, "fsuserdataarchive.m_userDataHead");
+_Static_assert(offsetof(struct fsuserdataarchive, field_0x8) == 0x8, "fsuserdataarchive.field_0x8");
+_Static_assert(offsetof(struct fsuserdataarchive, field_0x9) == 0x9, "fsuserdataarchive.field_0x9");
+_Static_assert(sizeof(struct fsuserdataarchive) == 24, "size fsuserdataarchive");
+/* kascrollbar (12 fields, size 44) */
 _Static_assert(offsetof(struct kascrollbar, m_x) == 0x0, "kascrollbar.m_x");
+_Static_assert(offsetof(struct kascrollbar, m_y) == 0x4, "kascrollbar.m_y");
+_Static_assert(offsetof(struct kascrollbar, m_h) == 0x8, "kascrollbar.m_h");
 _Static_assert(offsetof(struct kascrollbar, m_item) == 0xc, "kascrollbar.m_item");
 _Static_assert(offsetof(struct kascrollbar, m_itemMax) == 0x10, "kascrollbar.m_itemMax");
 _Static_assert(offsetof(struct kascrollbar, m_idx) == 0x14, "kascrollbar.m_idx");
@@ -4957,8 +5405,10 @@ _Static_assert(offsetof(struct kzmotionque, field_0x0) == 0x0, "kzmotionque.fiel
 _Static_assert(offsetof(struct kzmotionque, field_0x24) == 0x24, "kzmotionque.field_0x24");
 _Static_assert(offsetof(struct kzmotionque, mod_res) == 0x34, "kzmotionque.mod_res");
 _Static_assert(sizeof(struct kzmotionque) == 76, "size kzmotionque");
-/* menu_abisortw (20 fields, size 211) */
+/* menu_abisortw (23 fields, size 211) */
 _Static_assert(offsetof(struct menu_abisortw, field_0x0) == 0x0, "menu_abisortw.field_0x0");
+_Static_assert(offsetof(struct menu_abisortw, field_0x4) == 0x4, "menu_abisortw.field_0x4");
+_Static_assert(offsetof(struct menu_abisortw, field_0x8) == 0x8, "menu_abisortw.field_0x8");
 _Static_assert(offsetof(struct menu_abisortw, field_0x14) == 0x14, "menu_abisortw.field_0x14");
 _Static_assert(offsetof(struct menu_abisortw, field_0x18) == 0x18, "menu_abisortw.field_0x18");
 _Static_assert(offsetof(struct menu_abisortw, field_0x1c) == 0x1c, "menu_abisortw.field_0x1c");
@@ -4978,16 +5428,18 @@ _Static_assert(offsetof(struct menu_abisortw, field_0x68) == 0x68, "menu_abisort
 _Static_assert(offsetof(struct menu_abisortw, field_0xd0) == 0xd0, "menu_abisortw.field_0xd0");
 _Static_assert(offsetof(struct menu_abisortw, field_0xd1) == 0xd1, "menu_abisortw.field_0xd1");
 _Static_assert(offsetof(struct menu_abisortw, field_0xd2) == 0xd2, "menu_abisortw.field_0xd2");
-/* menu_actionm1 (2 fields, size 85) */
+/* menu_actionm1 (3 fields, size 85) */
+_Static_assert(offsetof(struct menu_actionm1, field_0x8) == 0x8, "menu_actionm1.field_0x8");
 _Static_assert(offsetof(struct menu_actionm1, field_0x53) == 0x53, "menu_actionm1.field_0x53");
 _Static_assert(offsetof(struct menu_actionm1, field_0x54) == 0x54, "menu_actionm1.field_0x54");
-/* menu_album (5 fields, size 28) */
+/* menu_album (6 fields, size 28) */
 _Static_assert(offsetof(struct menu_album, field_0x0) == 0x0, "menu_album.field_0x0");
 _Static_assert(offsetof(struct menu_album, field_0x14) == 0x14, "menu_album.field_0x14");
 _Static_assert(offsetof(struct menu_album, field_0x16) == 0x16, "menu_album.field_0x16");
 _Static_assert(offsetof(struct menu_album, field_0x18) == 0x18, "menu_album.field_0x18");
 _Static_assert(offsetof(struct menu_album, field_0x1a) == 0x1a, "menu_album.field_0x1a");
-/* menu_arealist (10 fields, size 113) */
+/* menu_arealist (11 fields, size 113) */
+_Static_assert(offsetof(struct menu_arealist, field_0x8) == 0x8, "menu_arealist.field_0x8");
 _Static_assert(offsetof(struct menu_arealist, field_0x50) == 0x50, "menu_arealist.field_0x50");
 _Static_assert(offsetof(struct menu_arealist, field_0x54) == 0x54, "menu_arealist.field_0x54");
 _Static_assert(offsetof(struct menu_arealist, field_0x58) == 0x58, "menu_arealist.field_0x58");
@@ -4998,7 +5450,7 @@ _Static_assert(offsetof(struct menu_arealist, field_0x64) == 0x64, "menu_arealis
 _Static_assert(offsetof(struct menu_arealist, field_0x6c) == 0x6c, "menu_arealist.field_0x6c");
 _Static_assert(offsetof(struct menu_arealist, field_0x6e) == 0x6e, "menu_arealist.field_0x6e");
 _Static_assert(offsetof(struct menu_arealist, field_0x70) == 0x70, "menu_arealist.field_0x70");
-/* menu_bluinven (8 fields, size 88) */
+/* menu_bluinven (9 fields, size 88) */
 _Static_assert(offsetof(struct menu_bluinven, field_0x0) == 0x0, "menu_bluinven.field_0x0");
 _Static_assert(offsetof(struct menu_bluinven, field_0x18) == 0x18, "menu_bluinven.field_0x18");
 _Static_assert(offsetof(struct menu_bluinven, field_0x1a) == 0x1a, "menu_bluinven.field_0x1a");
@@ -5007,17 +5459,21 @@ _Static_assert(offsetof(struct menu_bluinven, field_0x20) == 0x20, "menu_bluinve
 _Static_assert(offsetof(struct menu_bluinven, field_0x2c) == 0x2c, "menu_bluinven.field_0x2c");
 _Static_assert(offsetof(struct menu_bluinven, field_0x2e) == 0x2e, "menu_bluinven.field_0x2e");
 _Static_assert(offsetof(struct menu_bluinven, field_0x54) == 0x54, "menu_bluinven.field_0x54");
-/* menu_chswin (1 fields, size 24) */
+/* menu_chswin (2 fields, size 24) */
+_Static_assert(offsetof(struct menu_chswin, field_0x8) == 0x8, "menu_chswin.field_0x8");
 _Static_assert(offsetof(struct menu_chswin, field_0x14) == 0x14, "menu_chswin.field_0x14");
-/* menu_cmbhwin (6 fields, size 92) */
+/* menu_cmbhwin (8 fields, size 92) */
 _Static_assert(offsetof(struct menu_cmbhwin, field_0x0) == 0x0, "menu_cmbhwin.field_0x0");
+_Static_assert(offsetof(struct menu_cmbhwin, field_0x4) == 0x4, "menu_cmbhwin.field_0x4");
+_Static_assert(offsetof(struct menu_cmbhwin, field_0x8) == 0x8, "menu_cmbhwin.field_0x8");
 _Static_assert(offsetof(struct menu_cmbhwin, field_0xc) == 0xc, "menu_cmbhwin.field_0xc");
 _Static_assert(offsetof(struct menu_cmbhwin, field_0x10) == 0x10, "menu_cmbhwin.field_0x10");
 _Static_assert(offsetof(struct menu_cmbhwin, field_0x50) == 0x50, "menu_cmbhwin.field_0x50");
 _Static_assert(offsetof(struct menu_cmbhwin, field_0x54) == 0x54, "menu_cmbhwin.field_0x54");
 _Static_assert(offsetof(struct menu_cmbhwin, field_0x58) == 0x58, "menu_cmbhwin.field_0x58");
-/* menu_cnqframe (35 fields, size 348) */
+/* menu_cnqframe (36 fields, size 348) */
 _Static_assert(offsetof(struct menu_cnqframe, field_0x0) == 0x0, "menu_cnqframe.field_0x0");
+_Static_assert(offsetof(struct menu_cnqframe, field_0x8) == 0x8, "menu_cnqframe.field_0x8");
 _Static_assert(offsetof(struct menu_cnqframe, field_0x14) == 0x14, "menu_cnqframe.field_0x14");
 _Static_assert(offsetof(struct menu_cnqframe, field_0x16) == 0x16, "menu_cnqframe.field_0x16");
 _Static_assert(offsetof(struct menu_cnqframe, field_0x18) == 0x18, "menu_cnqframe.field_0x18");
@@ -5051,23 +5507,31 @@ _Static_assert(offsetof(struct menu_cnqframe, field_0xb0) == 0xb0, "menu_cnqfram
 _Static_assert(offsetof(struct menu_cnqframe, field_0xb4) == 0xb4, "menu_cnqframe.field_0xb4");
 _Static_assert(offsetof(struct menu_cnqframe, field_0xb8) == 0xb8, "menu_cnqframe.field_0xb8");
 _Static_assert(offsetof(struct menu_cnqframe, field_0x158) == 0x158, "menu_cnqframe.field_0x158");
-/* menu_conf13wi (1 fields, size 44) */
+/* menu_conf12wi (1 fields, size 12) */
+_Static_assert(offsetof(struct menu_conf12wi, field_0x8) == 0x8, "menu_conf12wi.field_0x8");
+/* menu_conf13wi (2 fields, size 44) */
+_Static_assert(offsetof(struct menu_conf13wi, field_0x8) == 0x8, "menu_conf13wi.field_0x8");
 _Static_assert(offsetof(struct menu_conf13wi, field_0x28) == 0x28, "menu_conf13wi.field_0x28");
-/* menu_conf2win (1 fields, size 32) */
+/* menu_conf2win (2 fields, size 32) */
+_Static_assert(offsetof(struct menu_conf2win, field_0x8) == 0x8, "menu_conf2win.field_0x8");
 _Static_assert(offsetof(struct menu_conf2win, field_0x1c) == 0x1c, "menu_conf2win.field_0x1c");
-/* menu_conf3win (1 fields, size 52) */
+/* menu_conf3win (2 fields, size 52) */
+_Static_assert(offsetof(struct menu_conf3win, field_0x8) == 0x8, "menu_conf3win.field_0x8");
 _Static_assert(offsetof(struct menu_conf3win, field_0x30) == 0x30, "menu_conf3win.field_0x30");
-/* menu_fep (2 fields, size 8705) */
+/* menu_fep (3 fields, size 8705) */
+_Static_assert(offsetof(struct menu_fep, field_0x8) == 0x8, "menu_fep.field_0x8");
 _Static_assert(offsetof(struct menu_fep, field_0x14) == 0x14, "menu_fep.field_0x14");
 _Static_assert(offsetof(struct menu_fep, field_0x2200) == 0x2200, "menu_fep.field_0x2200");
-/* menu_fulllog (6 fields, size 1113) */
+/* menu_fulllog (7 fields, size 1113) */
+_Static_assert(offsetof(struct menu_fulllog, field_0x8) == 0x8, "menu_fulllog.field_0x8");
 _Static_assert(offsetof(struct menu_fulllog, field_0x14) == 0x14, "menu_fulllog.field_0x14");
 _Static_assert(offsetof(struct menu_fulllog, field_0x15) == 0x15, "menu_fulllog.field_0x15");
 _Static_assert(offsetof(struct menu_fulllog, field_0x2c) == 0x2c, "menu_fulllog.field_0x2c");
 _Static_assert(offsetof(struct menu_fulllog, field_0x54) == 0x54, "menu_fulllog.field_0x54");
 _Static_assert(offsetof(struct menu_fulllog, field_0x55) == 0x55, "menu_fulllog.field_0x55");
 _Static_assert(offsetof(struct menu_fulllog, field_0x458) == 0x458, "menu_fulllog.field_0x458");
-/* menu_holdtime (12 fields, size 68) */
+/* menu_holdtime (13 fields, size 68) */
+_Static_assert(offsetof(struct menu_holdtime, field_0x8) == 0x8, "menu_holdtime.field_0x8");
 _Static_assert(offsetof(struct menu_holdtime, field_0x14) == 0x14, "menu_holdtime.field_0x14");
 _Static_assert(offsetof(struct menu_holdtime, field_0x18) == 0x18, "menu_holdtime.field_0x18");
 _Static_assert(offsetof(struct menu_holdtime, field_0x1c) == 0x1c, "menu_holdtime.field_0x1c");
@@ -5080,8 +5544,11 @@ _Static_assert(offsetof(struct menu_holdtime, field_0x3a) == 0x3a, "menu_holdtim
 _Static_assert(offsetof(struct menu_holdtime, field_0x3b) == 0x3b, "menu_holdtime.field_0x3b");
 _Static_assert(offsetof(struct menu_holdtime, field_0x3c) == 0x3c, "menu_holdtime.field_0x3c");
 _Static_assert(offsetof(struct menu_holdtime, field_0x40) == 0x40, "menu_holdtime.field_0x40");
-/* menu_itemctrl (10 fields, size 892) */
+/* menu_itemctrl (13 fields, size 892) */
 _Static_assert(offsetof(struct menu_itemctrl, field_0x0) == 0x0, "menu_itemctrl.field_0x0");
+_Static_assert(offsetof(struct menu_itemctrl, field_0x4) == 0x4, "menu_itemctrl.field_0x4");
+_Static_assert(offsetof(struct menu_itemctrl, field_0x6) == 0x6, "menu_itemctrl.field_0x6");
+_Static_assert(offsetof(struct menu_itemctrl, field_0x8) == 0x8, "menu_itemctrl.field_0x8");
 _Static_assert(offsetof(struct menu_itemctrl, field_0xc) == 0xc, "menu_itemctrl.field_0xc");
 _Static_assert(offsetof(struct menu_itemctrl, field_0xd) == 0xd, "menu_itemctrl.field_0xd");
 _Static_assert(offsetof(struct menu_itemctrl, field_0xe) == 0xe, "menu_itemctrl.field_0xe");
@@ -5091,7 +5558,8 @@ _Static_assert(offsetof(struct menu_itemctrl, field_0x16) == 0x16, "menu_itemctr
 _Static_assert(offsetof(struct menu_itemctrl, field_0x18) == 0x18, "menu_itemctrl.field_0x18");
 _Static_assert(offsetof(struct menu_itemctrl, field_0x19) == 0x19, "menu_itemctrl.field_0x19");
 _Static_assert(offsetof(struct menu_itemctrl, field_0x378) == 0x378, "menu_itemctrl.field_0x378");
-/* menu_iteminfo (20 fields, size 899) */
+/* menu_iteminfo (21 fields, size 899) */
+_Static_assert(offsetof(struct menu_iteminfo, field_0x8) == 0x8, "menu_iteminfo.field_0x8");
 _Static_assert(offsetof(struct menu_iteminfo, field_0x14) == 0x14, "menu_iteminfo.field_0x14");
 _Static_assert(offsetof(struct menu_iteminfo, field_0x18) == 0x18, "menu_iteminfo.field_0x18");
 _Static_assert(offsetof(struct menu_iteminfo, field_0x1c) == 0x1c, "menu_iteminfo.field_0x1c");
@@ -5112,12 +5580,14 @@ _Static_assert(offsetof(struct menu_iteminfo, field_0x370) == 0x370, "menu_itemi
 _Static_assert(offsetof(struct menu_iteminfo, field_0x372) == 0x372, "menu_iteminfo.field_0x372");
 _Static_assert(offsetof(struct menu_iteminfo, field_0x380) == 0x380, "menu_iteminfo.field_0x380");
 _Static_assert(offsetof(struct menu_iteminfo, field_0x382) == 0x382, "menu_iteminfo.field_0x382");
-/* menu_itemyinf (2 fields, size 938) */
+/* menu_itemyinf (3 fields, size 938) */
+_Static_assert(offsetof(struct menu_itemyinf, field_0x8) == 0x8, "menu_itemyinf.field_0x8");
 _Static_assert(offsetof(struct menu_itemyinf, field_0x3a8) == 0x3a8, "menu_itemyinf.field_0x3a8");
 _Static_assert(offsetof(struct menu_itemyinf, field_0x3a9) == 0x3a9, "menu_itemyinf.field_0x3a9");
 /* menu_itmstora (1 fields, size 24) */
 _Static_assert(offsetof(struct menu_itmstora, field_0x14) == 0x14, "menu_itmstora.field_0x14");
-/* menu_keylayou (14 fields, size 82) */
+/* menu_keylayou (15 fields, size 82) */
+_Static_assert(offsetof(struct menu_keylayou, field_0x8) == 0x8, "menu_keylayou.field_0x8");
 _Static_assert(offsetof(struct menu_keylayou, field_0x20) == 0x20, "menu_keylayou.field_0x20");
 _Static_assert(offsetof(struct menu_keylayou, field_0x21) == 0x21, "menu_keylayou.field_0x21");
 _Static_assert(offsetof(struct menu_keylayou, field_0x22) == 0x22, "menu_keylayou.field_0x22");
@@ -5132,7 +5602,8 @@ _Static_assert(offsetof(struct menu_keylayou, field_0x40) == 0x40, "menu_keylayo
 _Static_assert(offsetof(struct menu_keylayou, field_0x44) == 0x44, "menu_keylayou.field_0x44");
 _Static_assert(offsetof(struct menu_keylayou, field_0x4e) == 0x4e, "menu_keylayou.field_0x4e");
 _Static_assert(offsetof(struct menu_keylayou, field_0x50) == 0x50, "menu_keylayou.field_0x50");
-/* menu_keytops3 (7 fields, size 498) */
+/* menu_keytops3 (8 fields, size 498) */
+_Static_assert(offsetof(struct menu_keytops3, field_0x8) == 0x8, "menu_keytops3.field_0x8");
 _Static_assert(offsetof(struct menu_keytops3, field_0x1b4) == 0x1b4, "menu_keytops3.field_0x1b4");
 _Static_assert(offsetof(struct menu_keytops3, field_0x1b6) == 0x1b6, "menu_keytops3.field_0x1b6");
 _Static_assert(offsetof(struct menu_keytops3, field_0x1b8) == 0x1b8, "menu_keytops3.field_0x1b8");
@@ -5145,7 +5616,8 @@ _Static_assert(offsetof(struct menu_level, field_0x18) == 0x18, "menu_level.fiel
 _Static_assert(offsetof(struct menu_level, field_0x1a) == 0x1a, "menu_level.field_0x1a");
 _Static_assert(offsetof(struct menu_level, field_0x1c) == 0x1c, "menu_level.field_0x1c");
 _Static_assert(offsetof(struct menu_level, field_0x24) == 0x24, "menu_level.field_0x24");
-/* menu_link4 (8 fields, size 38) */
+/* menu_link4 (9 fields, size 38) */
+_Static_assert(offsetof(struct menu_link4, field_0x8) == 0x8, "menu_link4.field_0x8");
 _Static_assert(offsetof(struct menu_link4, field_0x14) == 0x14, "menu_link4.field_0x14");
 _Static_assert(offsetof(struct menu_link4, field_0x16) == 0x16, "menu_link4.field_0x16");
 _Static_assert(offsetof(struct menu_link4, field_0x18) == 0x18, "menu_link4.field_0x18");
@@ -5154,9 +5626,11 @@ _Static_assert(offsetof(struct menu_link4, field_0x1c) == 0x1c, "menu_link4.fiel
 _Static_assert(offsetof(struct menu_link4, field_0x20) == 0x20, "menu_link4.field_0x20");
 _Static_assert(offsetof(struct menu_link4, field_0x24) == 0x24, "menu_link4.field_0x24");
 _Static_assert(offsetof(struct menu_link4, field_0x25) == 0x25, "menu_link4.field_0x25");
-/* menu_lnowin (1 fields, size 24) */
+/* menu_lnowin (2 fields, size 24) */
+_Static_assert(offsetof(struct menu_lnowin, field_0x8) == 0x8, "menu_lnowin.field_0x8");
 _Static_assert(offsetof(struct menu_lnowin, field_0x14) == 0x14, "menu_lnowin.field_0x14");
-/* menu_lobbywin (42 fields, size 3032) */
+/* menu_lobbywin (43 fields, size 3032) */
+_Static_assert(offsetof(struct menu_lobbywin, field_0x8) == 0x8, "menu_lobbywin.field_0x8");
 _Static_assert(offsetof(struct menu_lobbywin, field_0x14) == 0x14, "menu_lobbywin.field_0x14");
 _Static_assert(offsetof(struct menu_lobbywin, field_0x18) == 0x18, "menu_lobbywin.field_0x18");
 _Static_assert(offsetof(struct menu_lobbywin, field_0x1c) == 0x1c, "menu_lobbywin.field_0x1c");
@@ -5210,17 +5684,20 @@ _Static_assert(offsetof(struct menu_maplist, field_0x5e) == 0x5e, "menu_maplist.
 _Static_assert(offsetof(struct menu_maplist, field_0x60) == 0x60, "menu_maplist.field_0x60");
 _Static_assert(offsetof(struct menu_maplist, field_0x64) == 0x64, "menu_maplist.field_0x64");
 _Static_assert(offsetof(struct menu_maplist, field_0x6c) == 0x6c, "menu_maplist.field_0x6c");
-/* menu_mcresmn (4 fields, size 37) */
+/* menu_mcresmn (5 fields, size 37) */
+_Static_assert(offsetof(struct menu_mcresmn, field_0x8) == 0x8, "menu_mcresmn.field_0x8");
 _Static_assert(offsetof(struct menu_mcresmn, field_0x14) == 0x14, "menu_mcresmn.field_0x14");
 _Static_assert(offsetof(struct menu_mcresmn, field_0x1c) == 0x1c, "menu_mcresmn.field_0x1c");
 _Static_assert(offsetof(struct menu_mcresmn, field_0x20) == 0x20, "menu_mcresmn.field_0x20");
 _Static_assert(offsetof(struct menu_mcresmn, field_0x24) == 0x24, "menu_mcresmn.field_0x24");
-/* menu_mcrselop (5 fields, size 109) */
+/* menu_mcrselop (6 fields, size 109) */
+_Static_assert(offsetof(struct menu_mcrselop, field_0x8) == 0x8, "menu_mcrselop.field_0x8");
 _Static_assert(offsetof(struct menu_mcrselop, field_0x14) == 0x14, "menu_mcrselop.field_0x14");
 _Static_assert(offsetof(struct menu_mcrselop, field_0x1c) == 0x1c, "menu_mcrselop.field_0x1c");
 _Static_assert(offsetof(struct menu_mcrselop, field_0x20) == 0x20, "menu_mcrselop.field_0x20");
 _Static_assert(offsetof(struct menu_mcrselop, field_0x6c) == 0x6c, "menu_mcrselop.field_0x6c");
-/* menu_merityn (1 fields, size 24) */
+/* menu_merityn (2 fields, size 24) */
+_Static_assert(offsetof(struct menu_merityn, field_0x8) == 0x8, "menu_merityn.field_0x8");
 _Static_assert(offsetof(struct menu_merityn, field_0x14) == 0x14, "menu_merityn.field_0x14");
 /* menu_mes2frnd (1 fields, size 4) */
 _Static_assert(offsetof(struct menu_mes2frnd, field_0x0) == 0x0, "menu_mes2frnd.field_0x0");
@@ -5228,7 +5705,8 @@ _Static_assert(offsetof(struct menu_mes2frnd, field_0x0) == 0x0, "menu_mes2frnd.
 _Static_assert(offsetof(struct menu_miss00, field_0x40) == 0x40, "menu_miss00.field_0x40");
 _Static_assert(offsetof(struct menu_miss00, field_0xbc) == 0xbc, "menu_miss00.field_0xbc");
 _Static_assert(offsetof(struct menu_miss00, field_0xbd) == 0xbd, "menu_miss00.field_0xbd");
-/* menu_mp (21 fields, size 360) */
+/* menu_mp (22 fields, size 360) */
+_Static_assert(offsetof(struct menu_mp, field_0x8) == 0x8, "menu_mp.field_0x8");
 _Static_assert(offsetof(struct menu_mp, field_0x14) == 0x14, "menu_mp.field_0x14");
 _Static_assert(offsetof(struct menu_mp, field_0x18) == 0x18, "menu_mp.field_0x18");
 _Static_assert(offsetof(struct menu_mp, field_0x1c) == 0x1c, "menu_mp.field_0x1c");
@@ -5249,7 +5727,8 @@ _Static_assert(offsetof(struct menu_mp, field_0x106) == 0x106, "menu_mp.field_0x
 _Static_assert(offsetof(struct menu_mp, field_0x126) == 0x126, "menu_mp.field_0x126");
 _Static_assert(offsetof(struct menu_mp, field_0x146) == 0x146, "menu_mp.field_0x146");
 _Static_assert(offsetof(struct menu_mp, field_0x166) == 0x166, "menu_mp.field_0x166");
-/* menu_query (13 fields, size 1356) */
+/* menu_query (14 fields, size 1356) */
+_Static_assert(offsetof(struct menu_query, field_0x8) == 0x8, "menu_query.field_0x8");
 _Static_assert(offsetof(struct menu_query, field_0x24) == 0x24, "menu_query.field_0x24");
 _Static_assert(offsetof(struct menu_query, field_0x30) == 0x30, "menu_query.field_0x30");
 _Static_assert(offsetof(struct menu_query, field_0x32) == 0x32, "menu_query.field_0x32");
@@ -5261,11 +5740,14 @@ _Static_assert(offsetof(struct menu_query, field_0x542) == 0x542, "menu_query.fi
 _Static_assert(offsetof(struct menu_query, field_0x546) == 0x546, "menu_query.field_0x546");
 _Static_assert(offsetof(struct menu_query, field_0x548) == 0x548, "menu_query.field_0x548");
 _Static_assert(offsetof(struct menu_query, field_0x54a) == 0x54a, "menu_query.field_0x54a");
+/* menu_raid1 (1 fields, size 12) */
+_Static_assert(offsetof(struct menu_raid1, field_0x8) == 0x8, "menu_raid1.field_0x8");
 /* menu_raid2 (3 fields, size 74) */
 _Static_assert(offsetof(struct menu_raid2, field_0x0) == 0x0, "menu_raid2.field_0x0");
 _Static_assert(offsetof(struct menu_raid2, field_0x34) == 0x34, "menu_raid2.field_0x34");
 _Static_assert(offsetof(struct menu_raid2, field_0x49) == 0x49, "menu_raid2.field_0x49");
-/* menu_rem4line (9 fields, size 110) */
+/* menu_rem4line (10 fields, size 110) */
+_Static_assert(offsetof(struct menu_rem4line, field_0x8) == 0x8, "menu_rem4line.field_0x8");
 _Static_assert(offsetof(struct menu_rem4line, field_0x24) == 0x24, "menu_rem4line.field_0x24");
 _Static_assert(offsetof(struct menu_rem4line, field_0x4e) == 0x4e, "menu_rem4line.field_0x4e");
 _Static_assert(offsetof(struct menu_rem4line, field_0x50) == 0x50, "menu_rem4line.field_0x50");
@@ -5273,8 +5755,9 @@ _Static_assert(offsetof(struct menu_rem4line, field_0x58) == 0x58, "menu_rem4lin
 _Static_assert(offsetof(struct menu_rem4line, field_0x64) == 0x64, "menu_rem4line.field_0x64");
 _Static_assert(offsetof(struct menu_rem4line, field_0x68) == 0x68, "menu_rem4line.field_0x68");
 _Static_assert(offsetof(struct menu_rem4line, field_0x6c) == 0x6c, "menu_rem4line.field_0x6c");
-/* menu_roomlist (27 fields, size 82) */
+/* menu_roomlist (28 fields, size 82) */
 _Static_assert(offsetof(struct menu_roomlist, field_0x0) == 0x0, "menu_roomlist.field_0x0");
+_Static_assert(offsetof(struct menu_roomlist, field_0x8) == 0x8, "menu_roomlist.field_0x8");
 _Static_assert(offsetof(struct menu_roomlist, field_0x16) == 0x16, "menu_roomlist.field_0x16");
 _Static_assert(offsetof(struct menu_roomlist, field_0x18) == 0x18, "menu_roomlist.field_0x18");
 _Static_assert(offsetof(struct menu_roomlist, field_0x1a) == 0x1a, "menu_roomlist.field_0x1a");
@@ -5301,7 +5784,8 @@ _Static_assert(offsetof(struct menu_roomlist, field_0x47) == 0x47, "menu_roomlis
 _Static_assert(offsetof(struct menu_roomlist, field_0x48) == 0x48, "menu_roomlist.field_0x48");
 _Static_assert(offsetof(struct menu_roomlist, field_0x49) == 0x49, "menu_roomlist.field_0x49");
 _Static_assert(offsetof(struct menu_roomlist, field_0x51) == 0x51, "menu_roomlist.field_0x51");
-/* menu_sortyn (9 fields, size 112) */
+/* menu_sortyn (10 fields, size 112) */
+_Static_assert(offsetof(struct menu_sortyn, field_0x8) == 0x8, "menu_sortyn.field_0x8");
 _Static_assert(offsetof(struct menu_sortyn, field_0x14) == 0x14, "menu_sortyn.field_0x14");
 _Static_assert(offsetof(struct menu_sortyn, field_0x18) == 0x18, "menu_sortyn.field_0x18");
 _Static_assert(offsetof(struct menu_sortyn, field_0x1c) == 0x1c, "menu_sortyn.field_0x1c");
@@ -5311,7 +5795,8 @@ _Static_assert(offsetof(struct menu_sortyn, field_0x44) == 0x44, "menu_sortyn.fi
 _Static_assert(offsetof(struct menu_sortyn, field_0x64) == 0x64, "menu_sortyn.field_0x64");
 _Static_assert(offsetof(struct menu_sortyn, field_0x68) == 0x68, "menu_sortyn.field_0x68");
 _Static_assert(offsetof(struct menu_sortyn, field_0x6c) == 0x6c, "menu_sortyn.field_0x6c");
-/* menu_textcol3 (12 fields, size 63) */
+/* menu_textcol3 (13 fields, size 63) */
+_Static_assert(offsetof(struct menu_textcol3, field_0x8) == 0x8, "menu_textcol3.field_0x8");
 _Static_assert(offsetof(struct menu_textcol3, field_0x14) == 0x14, "menu_textcol3.field_0x14");
 _Static_assert(offsetof(struct menu_textcol3, field_0x18) == 0x18, "menu_textcol3.field_0x18");
 _Static_assert(offsetof(struct menu_textcol3, field_0x1c) == 0x1c, "menu_textcol3.field_0x1c");
@@ -5321,13 +5806,18 @@ _Static_assert(offsetof(struct menu_textcol3, field_0x38) == 0x38, "menu_textcol
 _Static_assert(offsetof(struct menu_textcol3, field_0x3c) == 0x3c, "menu_textcol3.field_0x3c");
 _Static_assert(offsetof(struct menu_textcol3, field_0x3d) == 0x3d, "menu_textcol3.field_0x3d");
 _Static_assert(offsetof(struct menu_textcol3, field_0x3e) == 0x3e, "menu_textcol3.field_0x3e");
-/* menu_tskill2 (7 fields, size 116) */
+/* menu_tskill2 (8 fields, size 116) */
+_Static_assert(offsetof(struct menu_tskill2, field_0x8) == 0x8, "menu_tskill2.field_0x8");
 _Static_assert(offsetof(struct menu_tskill2, field_0x14) == 0x14, "menu_tskill2.field_0x14");
 _Static_assert(offsetof(struct menu_tskill2, field_0x20) == 0x20, "menu_tskill2.field_0x20");
 _Static_assert(offsetof(struct menu_tskill2, field_0x4c) == 0x4c, "menu_tskill2.field_0x4c");
 _Static_assert(offsetof(struct menu_tskill2, field_0x70) == 0x70, "menu_tskill2.field_0x70");
-/* menu_windowps (74 fields, size 454) */
+/* menu_ut (1 fields, size 12) */
+_Static_assert(offsetof(struct menu_ut, field_0x8) == 0x8, "menu_ut.field_0x8");
+/* menu_windowps (76 fields, size 454) */
 _Static_assert(offsetof(struct menu_windowps, field_0x0) == 0x0, "menu_windowps.field_0x0");
+_Static_assert(offsetof(struct menu_windowps, field_0x4) == 0x4, "menu_windowps.field_0x4");
+_Static_assert(offsetof(struct menu_windowps, field_0x8) == 0x8, "menu_windowps.field_0x8");
 _Static_assert(offsetof(struct menu_windowps, field_0xc) == 0xc, "menu_windowps.field_0xc");
 _Static_assert(offsetof(struct menu_windowps, field_0x10) == 0x10, "menu_windowps.field_0x10");
 _Static_assert(offsetof(struct menu_windowps, field_0x14) == 0x14, "menu_windowps.field_0x14");
@@ -5398,7 +5888,8 @@ _Static_assert(offsetof(struct menu_windowps, field_0x1c2) == 0x1c2, "menu_windo
 _Static_assert(offsetof(struct menu_windowps, field_0x1c3) == 0x1c3, "menu_windowps.field_0x1c3");
 _Static_assert(offsetof(struct menu_windowps, field_0x1c4) == 0x1c4, "menu_windowps.field_0x1c4");
 _Static_assert(offsetof(struct menu_windowps, field_0x1c5) == 0x1c5, "menu_windowps.field_0x1c5");
-/* tkdrawctrlcursol (7 fields, size 52) */
+/* tkdrawctrlcursol (8 fields, size 52) */
+_Static_assert(offsetof(struct tkdrawctrlcursol, field_0x4) == 0x4, "tkdrawctrlcursol.field_0x4");
 _Static_assert(offsetof(struct tkdrawctrlcursol, field_0xc) == 0xc, "tkdrawctrlcursol.field_0xc");
 _Static_assert(offsetof(struct tkdrawctrlcursol, m_pMC) == 0x14, "tkdrawctrlcursol.m_pMC");
 _Static_assert(offsetof(struct tkdrawctrlcursol, m_LocX) == 0x20, "tkdrawctrlcursol.m_LocX");
@@ -5407,7 +5898,8 @@ _Static_assert(offsetof(struct tkdrawctrlcursol, m_cursolNeck) == 0x2c, "tkdrawc
 _Static_assert(offsetof(struct tkdrawctrlcursol, m_currendSNO) == 0x2e, "tkdrawctrlcursol.m_currendSNO");
 _Static_assert(offsetof(struct tkdrawctrlcursol, field_0x30) == 0x30, "tkdrawctrlcursol.field_0x30");
 _Static_assert(sizeof(struct tkdrawctrlcursol) == 52, "size tkdrawctrlcursol");
-/* tkdrawctrlframe (3 fields, size 80) */
+/* tkdrawctrlframe (4 fields, size 80) */
+_Static_assert(offsetof(struct tkdrawctrlframe, field_0x4) == 0x4, "tkdrawctrlframe.field_0x4");
 _Static_assert(offsetof(struct tkdrawctrlframe, field_0x22) == 0x22, "tkdrawctrlframe.field_0x22");
 _Static_assert(offsetof(struct tkdrawctrlframe, field_0x24) == 0x24, "tkdrawctrlframe.field_0x24");
 _Static_assert(offsetof(struct tkdrawctrlframe, field_0x30) == 0x30, "tkdrawctrlframe.field_0x30");
@@ -5417,11 +5909,20 @@ _Static_assert(offsetof(struct tkoblist, m_pTopNode) == 0x0, "tkoblist.m_pTopNod
 _Static_assert(sizeof(struct tkoblist) == 28, "size tkoblist");
 /* xisortactorelem (1 fields, size 116) */
 _Static_assert(offsetof(struct xisortactorelem, master) == 0x70, "xisortactorelem.master");
-/* ykjpgbit (2 fields, size 20) */
+/* ykjpgbit (5 fields, size 20) */
+_Static_assert(offsetof(struct ykjpgbit, field_0x4) == 0x4, "ykjpgbit.field_0x4");
+_Static_assert(offsetof(struct ykjpgbit, field_0x5) == 0x5, "ykjpgbit.field_0x5");
+_Static_assert(offsetof(struct ykjpgbit, m_buf) == 0x8, "ykjpgbit.m_buf");
 _Static_assert(offsetof(struct ykjpgbit, m_size) == 0xc, "ykjpgbit.m_size");
 _Static_assert(offsetof(struct ykjpgbit, m_max) == 0x10, "ykjpgbit.m_max");
 _Static_assert(sizeof(struct ykjpgbit) == 20, "size ykjpgbit");
-/* ykwndsearchmenulv (5 fields, size 84) */
+/* ykwnditemctrlmove (3 fields, size 8) */
+_Static_assert(offsetof(struct ykwnditemctrlmove, m_select) == 0x4, "ykwnditemctrlmove.m_select");
+_Static_assert(offsetof(struct ykwnditemctrlmove, field_0x5) == 0x5, "ykwnditemctrlmove.field_0x5");
+_Static_assert(offsetof(struct ykwnditemctrlmove, field_0x6) == 0x6, "ykwnditemctrlmove.field_0x6");
+_Static_assert(sizeof(struct ykwnditemctrlmove) == 8, "size ykwnditemctrlmove");
+/* ykwndsearchmenulv (6 fields, size 84) */
+_Static_assert(offsetof(struct ykwndsearchmenulv, field_0x8) == 0x8, "ykwndsearchmenulv.field_0x8");
 _Static_assert(offsetof(struct ykwndsearchmenulv, field_0x14) == 0x14, "ykwndsearchmenulv.field_0x14");
 _Static_assert(offsetof(struct ykwndsearchmenulv, field_0x16) == 0x16, "ykwndsearchmenulv.field_0x16");
 _Static_assert(offsetof(struct ykwndsearchmenulv, field_0x18) == 0x18, "ykwndsearchmenulv.field_0x18");

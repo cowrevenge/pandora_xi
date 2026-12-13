@@ -109,6 +109,16 @@
    "kind": "pointer",
    "name": "field_0x18"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "void *",
    "kind": "pointer",
@@ -151,10 +161,20 @@
    "kind": "int",
    "name": "field_0x3d"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x84": {
    "c_type": "void *",
@@ -389,6 +409,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwFaceMenu": {
@@ -411,6 +436,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwHairMenu": {
@@ -433,6 +463,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwHnCancel": {
@@ -445,6 +480,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwHnHead": {
@@ -498,6 +538,11 @@
    "kind": "int",
    "name": "field_0x38"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc40": {
    "c_type": "void *",
    "kind": "pointer",
@@ -529,6 +574,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x4c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwHnListNew": {
@@ -536,6 +586,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwHnName": {
@@ -569,6 +624,11 @@
    "kind": "int",
    "name": "field_0x34"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -585,6 +645,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwHnYesNo": {
@@ -607,6 +672,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x30"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwJobsMenu": {
@@ -629,6 +699,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwLicenceMenu": {
@@ -641,6 +716,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwNameMenu": {
@@ -673,6 +753,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x30"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -710,6 +795,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x25c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwOnePic": {
@@ -752,6 +842,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwPassMenu": {
@@ -774,14 +869,30 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x38"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
- "CIwPatchSub1": {},
+ "CIwPatchSub1": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
  "CIwPatchSub2": {
   "0x14": {
    "c_type": "float",
    "kind": "float",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwPatchSub3": {
@@ -794,6 +905,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwPatchSub4": {
@@ -801,6 +917,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwRaceMenu": {
@@ -828,6 +949,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwSelectMenu": {
@@ -908,6 +1034,11 @@
    "kind": "int",
    "name": "field_0x38"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -939,6 +1070,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwTopMenu": {
@@ -951,6 +1087,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwTownMenu": {
@@ -973,6 +1114,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CIwVerUpMenu": {
@@ -991,6 +1137,11 @@
    "kind": "int",
    "name": "field_0x1c"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xa5bc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -1007,6 +1158,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CIwYesNoMenu": {
@@ -1029,6 +1185,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x30"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0xa5d4": {
    "c_type": "uint32_t",
@@ -1107,6 +1268,16 @@
    "kind": "int",
    "name": "field_0x24"
   },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "struct XiAtelBuff *",
+   "kind": "pointer",
+   "name": "m_pAtelWork"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -1123,6 +1294,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x10"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -1420,6 +1596,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CTkBattleMode": {
@@ -1452,6 +1638,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x60"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkChat": {
@@ -1474,6 +1665,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkDbAccount": {
@@ -1521,6 +1717,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x15"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CTkDelivery": {
@@ -1578,6 +1779,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x1f2"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -1661,6 +1867,11 @@
    "kind": "int",
    "name": "field_0x3a"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -1675,6 +1886,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x48"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -1812,6 +2028,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x5c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CTkEquip": {
@@ -1910,6 +2131,16 @@
    "kind": "int",
    "name": "field_0x2e"
   },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
   "0x78": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -1924,6 +2155,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x7e"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint16_t",
@@ -1944,11 +2180,6 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x86"
-  },
-  "0xa": {
-   "c_type": "uint16_t",
-   "kind": "int",
-   "name": "field_0xa"
   },
   "0xa6": {
    "c_type": "uint16_t",
@@ -2021,6 +2252,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x2e"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkEventCtrl": {
@@ -2172,6 +2408,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x68"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkEventMsgData": {
@@ -2297,6 +2538,11 @@
    "kind": "int",
    "name": "field_0x69"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xd8": {
    "c_type": "void *",
    "kind": "pointer",
@@ -2333,6 +2579,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CTkHandOver": {
@@ -2375,6 +2626,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x48"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -2422,6 +2678,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x7c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint32_t",
@@ -2662,10 +2923,25 @@
    "kind": "int",
    "name": "field_0x20"
   },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
   "0x74": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x74"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xbc": {
    "c_type": "uint32_t",
@@ -2753,6 +3029,11 @@
    "c_type": "uint8_t",
    "kind": "pointer",
    "name": "field_0x344"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkItemData": {
@@ -2980,6 +3261,11 @@
    "kind": "int",
    "name": "field_0x3a7"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xac": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -3021,6 +3307,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CTkLootMenu": {
@@ -3058,6 +3349,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x22"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkMenuCtrlData": {
@@ -3125,6 +3421,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x3e"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_pMD"
   },
   "0x42": {
    "c_type": "uint32_t",
@@ -3265,6 +3566,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x7c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x84": {
    "c_type": "uint8_t",
@@ -3433,6 +3739,16 @@
    "kind": "int",
    "name": "field_0x24"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_pTkMenuFrame"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -3494,6 +3810,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x3c"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x40": {
    "c_type": "uint32_t",
@@ -3589,6 +3910,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x7c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "float",
@@ -3733,6 +4059,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x25"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CTkMoney": {
@@ -3802,6 +4133,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkMouse": {
@@ -3870,6 +4206,11 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "void *",
    "kind": "pointer",
@@ -3934,6 +4275,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x8c": {
    "c_type": "float",
@@ -4007,6 +4353,16 @@
    "kind": "int",
    "name": "field_0x20"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "void *",
    "kind": "pointer",
@@ -4044,6 +4400,11 @@
    "kind": "int",
    "name": "field_0x51"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -4075,6 +4436,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x24"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkPersona": {
@@ -4132,6 +4498,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x24"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -4191,6 +4562,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkPersonaJob": {
@@ -4223,6 +4599,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint32_t",
@@ -4307,6 +4688,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x68"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkPersonaProf": {
@@ -4375,6 +4761,11 @@
    "kind": "int",
    "name": "field_0x50"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x86c": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -4406,6 +4797,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkPost": {
@@ -4444,6 +4840,11 @@
    "kind": "int",
    "name": "field_0x44"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -4460,6 +4861,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkSpoolMsg": {
@@ -4507,6 +4913,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x6c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkSpoolMsgBase": {
@@ -4554,6 +4965,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x64"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkSpoolMsgData": {
@@ -4658,6 +5074,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x3a"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CTkSubWindow": {
@@ -4695,6 +5116,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CTkTarget": {
@@ -4767,6 +5193,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x74"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0xb8": {
    "c_type": "uint8_t",
@@ -4844,6 +5275,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x44c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x9c": {
    "c_type": "uint32_t",
@@ -4927,6 +5363,11 @@
    "kind": "int",
    "name": "field_0x7c"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x9b": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -4996,10 +5437,20 @@
    "kind": "int",
    "name": "field_0x20"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x64": {
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x64"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -5037,6 +5488,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "CXiOpening": {
@@ -5092,6 +5548,21 @@
   }
  },
  "CXiSchStatus": {
+  "0x2": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x2"
+  },
+  "0x3": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x3"
+  },
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xa": {
    "c_type": "uint16_t",
    "kind": "int",
@@ -5129,6 +5600,11 @@
    "kind": "int",
    "name": "field_0x24"
   },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -5158,6 +5634,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x64"
+  },
+  "0x8": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x8"
   }
  },
  "CXiTimerLow": {
@@ -5180,6 +5661,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -5265,6 +5751,11 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -5340,6 +5831,11 @@
    "kind": "float",
    "name": "field_0x78"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "float",
    "kind": "float",
@@ -5351,6 +5847,16 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -5496,6 +6002,16 @@
    "kind": "int",
    "name": "field_0x10"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "void *",
    "kind": "pointer",
@@ -5544,6 +6060,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x0"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "CYyVbMng": {
@@ -5556,6 +6077,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "CalcMove": {
@@ -5650,6 +6181,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "float",
@@ -5785,6 +6321,11 @@
    "kind": "int",
    "name": "field_0x24"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0xc": {
    "c_type": "void *",
    "kind": "pointer",
@@ -5887,6 +6428,11 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "void *",
    "kind": "pointer",
@@ -5952,6 +6498,11 @@
    "kind": "int",
    "name": "field_0x6c"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x80c": {
    "c_type": "void *",
    "kind": "pointer",
@@ -6008,6 +6559,21 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x1c"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x804": {
    "c_type": "uint32_t",
@@ -6131,6 +6697,11 @@
    "kind": "pointer",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "void *",
    "kind": "pointer",
@@ -6156,10 +6727,10 @@
    "kind": "int",
    "name": "field_0x64"
   },
-  "0xa": {
-   "c_type": "uint16_t",
-   "kind": "pointer",
-   "name": "field_0xa"
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -6193,6 +6764,11 @@
    "kind": "int",
    "name": "field_0x20"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -6204,6 +6780,16 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FDtLink": {
@@ -6221,6 +6807,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -6268,6 +6864,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x58"
+  },
+  "0x8": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FDtQuestionNode": {
@@ -6305,6 +6906,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x3c"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x40": {
    "c_type": "uint32_t",
@@ -6350,6 +6956,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x60"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FDtSelectionNode": {
@@ -6413,6 +7024,11 @@
    "kind": "pointer",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -6437,6 +7053,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x60"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x804": {
    "c_type": "uint32_t",
@@ -6505,6 +7126,11 @@
    "kind": "pointer",
    "name": "field_0x36"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "void *",
    "kind": "pointer",
@@ -6536,6 +7162,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FDtXi": {
@@ -6718,6 +7354,11 @@
    "kind": "int",
    "name": "field_0x64"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x88": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -6766,6 +7407,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
   },
   "0xc": {
    "c_type": "uint16_t",
@@ -7076,6 +7727,11 @@
    "kind": "int",
    "name": "field_0x3e"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint16_t",
    "kind": "pointer",
@@ -7221,6 +7877,11 @@
    "kind": "int",
    "name": "field_0x7e"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0x80": {
    "c_type": "uint16_t",
    "kind": "int",
@@ -7252,6 +7913,26 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x10"
+  },
+  "0x2": {
+   "c_type": "uint16_t",
+   "kind": "pointer",
+   "name": "field_0x2"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0xa": {
    "c_type": "uint16_t",
@@ -7300,6 +7981,11 @@
    "kind": "int",
    "name": "field_0x19e"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x88": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -7327,6 +8013,11 @@
    "kind": "int",
    "name": "field_0x1c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x50": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -7351,6 +8042,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x60"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -7408,6 +8104,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsCSKLogic": {
@@ -7451,6 +8152,16 @@
    "kind": "int",
    "name": "field_0x2c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_keyboardTypeID"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_step"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -7477,6 +8188,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsCSKTools": {
@@ -7499,6 +8215,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsCandidateList": {
@@ -7521,6 +8242,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x21e0"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "FsCandidateMenu": {
@@ -7588,6 +8314,16 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x2222"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsChatFilterConfigMenu": {
@@ -7640,6 +8376,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsConfig": {
@@ -7658,10 +8399,15 @@
    "kind": "int",
    "name": "field_0x24"
   },
-  "0xa": {
-   "c_type": "uint8_t",
+  "0x4": {
+   "c_type": "uint32_t",
    "kind": "int",
-   "name": "field_0xa"
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -7694,6 +8440,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x84": {
    "c_type": "uint32_t",
@@ -7741,9 +8497,24 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x2c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsFileThreadManager": {
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "m_threadSync"
+  },
   "0x84": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -7846,6 +8617,11 @@
    "kind": "int",
    "name": "field_0x54"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -7882,6 +8658,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x22"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsKeyLayoutMenu": {
@@ -7894,6 +8675,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsKeyboardConfigMenu": {
@@ -7956,6 +8742,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x6c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsKeyboardConfigMenuInterface": {
@@ -7973,6 +8764,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x6c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsLanguageConfigEngMenu": {
@@ -7990,6 +8786,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsLanguageConfigMenu": {
@@ -8012,6 +8813,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsLogPage": {
@@ -8092,10 +8898,20 @@
    "kind": "int",
    "name": "field_0x29"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x4c": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x4c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsMPaletteTwoMenu": {
@@ -8143,6 +8959,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x4c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsMacro": {
@@ -8233,6 +9054,11 @@
    "kind": "int",
    "name": "field_0x235f"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0xe": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -8259,6 +9085,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_macro"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -8322,6 +9153,11 @@
    "kind": "int",
    "name": "m_nameContext"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -8368,6 +9204,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x48"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -8425,6 +9266,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x48"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsMacroEditor": {
@@ -8432,6 +9278,13 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0xc"
+  }
+ },
+ "FsMainConfigMenu": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsMiscConfigMenu": {
@@ -8494,6 +9347,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x54"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsPhraseConstructor": {
@@ -8501,6 +9359,11 @@
    "c_type": "uint8_t",
    "kind": "pointer",
    "name": "m_isResolvingCategory"
+  },
+  "0x1": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x1"
   },
   "0x38": {
    "c_type": "uint32_t",
@@ -8673,6 +9536,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x122"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "m_defaultHeader"
   }
  },
  "FsPs2TextInput": {
@@ -8757,7 +9630,13 @@
    "name": "field_0xf2f4"
   }
  },
- "FsReadingPages": {},
+ "FsReadingPages": {
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  }
+ },
  "FsShortcutConfigMenu": {
   "0x20": {
    "c_type": "uint32_t",
@@ -8838,6 +9717,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x48"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsShortcutManager": {
@@ -8855,6 +9739,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x105"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsSkb": {
@@ -8897,6 +9791,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x30"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "FsSleeper": {
@@ -8904,6 +9803,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "FsTextBuffer": {
@@ -8943,6 +9847,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x2c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsTextColorColorMenu": {
@@ -8985,6 +9894,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x42"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsTextColorSampleMenu": {
@@ -9064,6 +9978,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x3c"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x86b8": {
    "c_type": "uint32_t",
@@ -9276,6 +10195,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsUserData": {
@@ -9308,6 +10232,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x11c"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "FsWindowConfigMenu": {
@@ -9365,6 +10294,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "FsWordCategory": {
@@ -9427,6 +10361,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x32"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -9525,6 +10469,16 @@
    "kind": "int",
    "name": "field_0x30"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_language"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "void *",
    "kind": "pointer",
@@ -9557,6 +10511,16 @@
    "kind": "int",
    "name": "field_0x17"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -9575,6 +10539,23 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "_rec"
+  },
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
+ "JkJobChangeKind": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "JkJobChangeRoot": {
@@ -9628,6 +10609,11 @@
    "kind": "int",
    "name": "m_menuRes"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -9674,6 +10660,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x38"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x40": {
    "c_type": "float",
@@ -9751,6 +10742,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1f0"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x810": {
    "c_type": "uint32_t",
@@ -10040,6 +11036,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "KaComDataBuf": {
@@ -10092,6 +11093,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "void *",
@@ -10187,6 +11198,11 @@
    "kind": "int",
    "name": "field_0x3a1"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x48": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -10241,6 +11257,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -10364,6 +11385,11 @@
    "kind": "int",
    "name": "field_0x78"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x8e": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -10459,6 +11485,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xd0": {
    "c_type": "uint8_t",
@@ -10618,6 +11649,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x65"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "KaMenuEvitem": {
@@ -10640,6 +11676,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x58"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x88": {
    "c_type": "uint8_t",
@@ -10704,6 +11745,11 @@
    "kind": "pointer",
    "name": "field_0x70"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xbc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -10735,6 +11781,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x5f"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "KaMenuYN": {
@@ -10773,6 +11824,11 @@
    "kind": "int",
    "name": "field_0x7e"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x82": {
    "c_type": "uint16_t",
    "kind": "pointer",
@@ -10809,6 +11865,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "KmItem": {
@@ -10834,6 +11900,16 @@
    "kind": "int",
    "name": "m_ItemNo"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -10850,6 +11926,16 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x18"
+  },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "float",
@@ -11159,10 +12245,28 @@
    "kind": "float",
    "name": "field_0x0"
   },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "float",
    "kind": "float",
    "name": "field_0xc"
+  }
+ },
+ "KzModelHd": {},
+ "KzMotionQueList": {
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "start"
   }
  },
  "KzOSM": {
@@ -11180,6 +12284,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xb0": {
    "c_type": "uint32_t",
@@ -11283,6 +12397,11 @@
    "kind": "float",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -11292,6 +12411,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x44"
+  },
+  "0x8": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "float",
@@ -11324,6 +12448,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x20"
+  },
+  "0x8": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "status"
   },
   "0xc": {
    "c_type": "float",
@@ -11458,6 +12587,16 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -11485,6 +12624,11 @@
    "kind": "int",
    "name": "field_0x334"
   },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x44": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -11494,6 +12638,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x50"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
   },
   "0xa": {
    "c_type": "uint8_t",
@@ -11570,6 +12719,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint32_t",
@@ -11723,6 +12877,11 @@
    "kind": "int",
    "name": "field_0x7a"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0x94": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -11859,6 +13018,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x7c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint32_t",
@@ -12004,6 +13168,11 @@
    "kind": "int",
    "name": "field_0x34"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x44": {
    "c_type": "float",
    "kind": "float",
@@ -12023,6 +13192,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x74"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "float",
@@ -12075,6 +13249,13 @@
    "name": "field_0xc"
   }
  },
+ "SA_TASK": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
  "StAvatar": {
   "0x0": {
    "c_type": "uint32_t",
@@ -12090,6 +13271,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "StDancer": {
@@ -12118,6 +13304,16 @@
    "kind": "int",
    "name": "m_jobNdx"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_flags"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_raceNdx"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -12144,6 +13340,25 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x35"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
+ "TkMyroomJobMain": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
+ "TkMyroomPost": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "VCalibrate2": {
@@ -12261,6 +13476,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "WorkDirectKeyRot": {
@@ -12268,6 +13488,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "WorkKeyRot": {
@@ -12275,6 +13500,16 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "WorkKeyTimeRot": {
@@ -12282,6 +13517,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "XiActor": {
@@ -12476,6 +13716,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "current_weather"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "next"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "XiAtelActor": {
@@ -13046,6 +14296,11 @@
    "kind": "float",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
+  },
   "0x44": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -13105,6 +14360,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x7c"
+  },
+  "0x8": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x8"
   },
   "0x98": {
    "c_type": "float",
@@ -13288,6 +14548,11 @@
    "kind": "pointer",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -13362,6 +14627,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x784"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x86c": {
    "c_type": "uint32_t",
@@ -13751,6 +15021,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x7c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x88": {
    "c_type": "uint32_t",
@@ -14212,6 +15487,11 @@
    "kind": "int",
    "name": "field_0x3a"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -14227,6 +15507,11 @@
    "kind": "int",
    "name": "field_0x58"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x80": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -14236,11 +15521,6 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x84"
-  },
-  "0xa": {
-   "c_type": "uint16_t",
-   "kind": "int",
-   "name": "field_0xa"
   },
   "0xa0": {
    "c_type": "void *",
@@ -14314,6 +15594,11 @@
    "kind": "int",
    "name": "m_threadManager"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x44": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -14375,6 +15660,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "m_versionString"
+  },
+  "0x4": {
+   "c_type": "struct XiFileImpl *",
+   "kind": "pointer",
+   "name": "m_fileImpl"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -14667,6 +15962,16 @@
    "kind": "pointer",
    "name": "field_0x208"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "pointer",
@@ -14768,6 +16073,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x3c"
+  },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
   },
   "0x42": {
    "c_type": "uint32_t",
@@ -15163,6 +16473,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x7fc"
+  },
+  "0x8": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint32_t",
@@ -15788,6 +17103,16 @@
    "kind": "int",
    "name": "field_0x10"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -15834,6 +17159,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "m_displayString"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x44": {
    "c_type": "uint32_t",
@@ -15884,6 +17214,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x6b0"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint32_t",
@@ -15942,6 +17277,16 @@
    "kind": "int",
    "name": "field_0x10"
   },
+  "0x4": {
+   "c_type": "struct XiTextInputContext *",
+   "kind": "pointer",
+   "name": "m_currentContext"
+  },
+  "0x8": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "m_inputOn"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -15958,6 +17303,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x11"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "XiZone": {
@@ -16011,6 +17366,16 @@
    "kind": "int",
    "name": "field_0x1d8"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xa4": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -16047,7 +17412,24 @@
    "name": "field_0xcc"
   }
  },
+ "YkAlbum": {
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  }
+ },
  "YkBitmap": {
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -16142,6 +17524,16 @@
    "kind": "float",
    "name": "field_0x34"
   },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
   "0x50": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -16172,6 +17564,11 @@
    "kind": "int",
    "name": "field_0x5c"
   },
+  "0x6": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
   "0x60": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -16192,6 +17589,11 @@
    "kind": "int",
    "name": "child_num"
   },
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xa": {
    "c_type": "uint16_t",
    "kind": "int",
@@ -16209,6 +17611,16 @@
   }
  },
  "YkJpeg": {
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_jpeg"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "m_out"
+  },
   "0xc": {
    "c_type": "uint16_t",
    "kind": "int",
@@ -16306,6 +17718,11 @@
    "kind": "int",
    "name": "mog_timer"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -16351,6 +17768,11 @@
    "kind": "float",
    "name": "field_0x7f4"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "resfile_myroom"
+  },
   "0x810": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -16391,11 +17813,6 @@
    "kind": "int",
    "name": "field_0x85a"
   },
-  "0xa": {
-   "c_type": "uint16_t",
-   "kind": "int",
-   "name": "field_0xa"
-  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -16407,6 +17824,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x0"
+  },
+  "0x1": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x1"
+  },
+  "0x2": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x2"
   }
  },
  "YkNetData": {
@@ -16471,6 +17898,18 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x3a"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  }
+ },
+ "YkSoldier": {
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "YkWndAuctionHistory": {
@@ -16505,6 +17944,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x45"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x898": {
    "c_type": "uint8_t",
@@ -16583,6 +18027,11 @@
    "kind": "float",
    "name": "field_0x1c"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -16615,6 +18064,11 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x44": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -16634,6 +18088,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x49"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
   },
   "0x50": {
    "c_type": "uint16_t",
@@ -16674,6 +18133,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x72"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndBazarBuyCtrl": {
@@ -16701,6 +18165,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x15"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndBazarMenu": {
@@ -16708,6 +18182,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x0"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -16765,6 +18244,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x378"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndBazarSellCtrl": {
@@ -16792,6 +18276,21 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x13"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xd": {
    "c_type": "uint8_t",
@@ -16876,6 +18375,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndClinkItem": {
@@ -16918,6 +18422,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x3c"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x44": {
    "c_type": "uint8_t",
@@ -16989,6 +18498,11 @@
    "kind": "int",
    "name": "field_0x78"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -17025,6 +18539,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x25"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndClinkList": {
@@ -17129,6 +18648,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndCombine": {
@@ -17157,10 +18681,25 @@
    "kind": "int",
    "name": "field_0x4c"
   },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
   "0x70": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint16_t",
@@ -17171,6 +18710,13 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0xe"
+  }
+ },
+ "YkWndCombineCtrl": {
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "YkWndCombineResult": {
@@ -17208,6 +18754,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x4e"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndCombineSkill": {
@@ -17225,6 +18776,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndConquestData": {
@@ -17277,6 +18833,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x64"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndConquestMain": {
@@ -17460,6 +19021,11 @@
    "kind": "int",
    "name": "field_0x7a"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x84": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -17496,6 +19062,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndFriendMain": {
@@ -17589,6 +19160,11 @@
    "kind": "int",
    "name": "field_0x68"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x80": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -17642,6 +19218,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x5e"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndFriendMenuStar": {
@@ -17654,6 +19235,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndGuildBuyCtrl": {
@@ -17671,6 +19257,21 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x11"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndGuildMain": {
@@ -17688,6 +19289,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -17720,6 +19326,21 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x12"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndGuildSellListCtrl": {
@@ -17737,6 +19358,21 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x11"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -17924,6 +19560,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x7e"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint16_t",
@@ -18177,6 +19818,11 @@
    "kind": "int",
    "name": "field_0x64"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0x88": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -18234,6 +19880,16 @@
    "kind": "int",
    "name": "field_0x38"
   },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
   "0x898": {
    "c_type": "uint16_t",
    "kind": "int",
@@ -18263,6 +19919,13 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x8bc"
+  }
+ },
+ "YkWndItemCtrlCrystal": {
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndItemCtrlEquip": {
@@ -18311,6 +19974,31 @@
    "kind": "int",
    "name": "field_0x2e"
   },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
+  "0x6": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x7": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x7"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -18323,6 +20011,11 @@
    "kind": "pointer",
    "name": "field_0x0"
   },
+  "0x8": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -18334,6 +20027,18 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
+ "YkWndItemCtrlSeed": {
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndItemCtrlTrade": {
@@ -18370,6 +20075,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x151c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndList": {
@@ -18508,6 +20218,11 @@
    "kind": "int",
    "name": "field_0x60"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x98": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -18591,6 +20306,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x235e"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndMacroLineEdit": {
@@ -18608,6 +20328,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x54"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndMap3": {
@@ -18625,6 +20350,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndMapList": {
@@ -18722,6 +20452,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x50"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndMapMain": {
@@ -19025,6 +20760,11 @@
    "kind": "int",
    "name": "field_0x7e"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x80": {
    "c_type": "uint16_t",
    "kind": "int",
@@ -19216,6 +20956,13 @@
    "name": "field_0xfc"
   }
  },
+ "YkWndMapMenu": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
  "YkWndMessage": {
   "0x0": {
    "c_type": "void *",
@@ -19321,6 +21068,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x53"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -19460,6 +21212,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x63"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndMessageReply2": {
@@ -19524,6 +21281,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndMyroomBankCtrlMove": {
@@ -19536,6 +21298,26 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x10"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
+  "0x6": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -19588,6 +21370,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x30"
+  },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndParty": {
@@ -19610,6 +21402,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndPartyJoin": {
@@ -19644,6 +21441,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x2c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndPartyList": {
@@ -19651,6 +21453,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndPartySolo1": {
@@ -19689,6 +21496,11 @@
    "kind": "int",
    "name": "field_0x49"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0x898": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -19720,6 +21532,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x38"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndSearchList": {
@@ -19732,6 +21549,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x49": {
    "c_type": "uint8_t",
@@ -19810,6 +21632,11 @@
    "kind": "int",
    "name": "field_0x58"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x8fc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -19831,6 +21658,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x20"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndSearchMenuComment": {
@@ -19840,11 +21672,30 @@
    "name": "field_0x14"
   }
  },
+ "YkWndSearchMenuMain": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
  "YkWndSearchMenuName": {
   "0x14": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  }
+ },
+ "YkWndSearchMenuSlim": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndSearchMenuZone": {
@@ -19949,6 +21800,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "m_ctrl"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndShopBuyCtrl": {
@@ -19972,6 +21828,21 @@
    "kind": "int",
    "name": "field_0x12"
   },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "pointer",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xd": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -19981,6 +21852,18 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0xe"
+  }
+ },
+ "YkWndShopCtrl": {
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndShopMain": {
@@ -20003,6 +21886,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x25"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndShopSellCtrl": {
@@ -20025,6 +21913,21 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkWndTrack": {
@@ -20137,6 +22040,11 @@
    "c_type": "float",
    "kind": "float",
    "name": "field_0x74"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "YkWndTrackMenu": {
@@ -20159,6 +22067,16 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x14"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -20206,6 +22124,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "YkZip": {
@@ -20223,6 +22146,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x15"
+  },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "void *",
@@ -20490,6 +22423,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x35"
+  },
+  "0x4": {
+   "c_type": "struct XiArea *",
+   "kind": "pointer",
+   "name": "parent"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -20858,6 +22801,11 @@
    "kind": "int",
    "name": "field_0x38"
   },
+  "0x4": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "void *",
    "kind": "pointer",
@@ -20974,6 +22922,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x34"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x70": {
    "c_type": "float",
@@ -21151,6 +23104,16 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x18"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "void *",
@@ -21529,10 +23492,20 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -21550,6 +23523,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x24"
+  },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
   }
  },
  "YmScheduler": {
@@ -21665,6 +23643,11 @@
    "kind": "int",
    "name": "field_0x34"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x70": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -21679,6 +23662,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x78"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x80": {
    "c_type": "uint32_t",
@@ -21829,10 +23817,20 @@
    "kind": "int",
    "name": "field_0x34"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x44": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x44"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -21975,6 +23973,11 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x44": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -22035,6 +24038,11 @@
    "kind": "int",
    "name": "field_0x7c"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -22071,6 +24079,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
   }
  },
  "YmVuAnmElem": {
@@ -22167,6 +24180,11 @@
    "kind": "pointer",
    "name": "field_0x0"
   },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  },
   "0x80c": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -22220,6 +24238,21 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "_orderIter"
+  },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "_bDispOrder"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -22323,6 +24356,11 @@
    "kind": "int",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -22367,6 +24405,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x78"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x88": {
    "c_type": "uint8_t",
@@ -22525,6 +24568,26 @@
    "kind": "int",
    "name": "field_0x28"
   },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x6"
+  },
+  "0x7": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x7"
+  },
+  "0x8": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "curOpID"
+  },
   "0x88": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -22582,6 +24645,16 @@
    "kind": "pointer",
    "name": "m_queueSemaphore"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "m_eventQueue"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "m_entryNum"
+  },
   "0x84": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -22633,6 +24706,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "fshistory": {
@@ -22652,6 +24735,35 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x0"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_semaphore"
+  }
+ },
+ "fstinystring": {
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "m_pFontList"
+  }
+ },
+ "fsuserdataarchive": {
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_userDataHead"
+  },
+  "0x8": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
+  "0x9": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x9"
   }
  },
  "kascrollbar": {
@@ -22699,6 +24811,16 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "m_isMove"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_y"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "m_h"
   },
   "0xc": {
    "c_type": "uint32_t",
@@ -22774,6 +24896,11 @@
    "kind": "pointer",
    "name": "field_0x38"
   },
+  "0x4": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -22809,6 +24936,11 @@
    "kind": "int",
    "name": "field_0x68"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0xd0": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -22835,6 +24967,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x54"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_album": {
@@ -22914,6 +25051,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_bluinven": {
@@ -22963,6 +25105,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_cmbhwin": {
@@ -22975,6 +25122,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x10"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   },
   "0x50": {
    "c_type": "uint32_t",
@@ -22990,6 +25142,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x58"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "void *",
@@ -23098,6 +25255,11 @@
    "kind": "pointer",
    "name": "field_0x7e"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x84": {
    "c_type": "void *",
    "kind": "pointer",
@@ -23169,11 +25331,23 @@
    "name": "field_0xb8"
   }
  },
+ "menu_conf12wi": {
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  }
+ },
  "menu_conf13wi": {
   "0x28": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x28"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_conf2win": {
@@ -23181,6 +25355,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x1c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_conf3win": {
@@ -23188,6 +25367,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x30"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_fep": {
@@ -23200,6 +25384,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x2200"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_fulllog": {
@@ -23232,6 +25421,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x55"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_holdtime": {
@@ -23294,6 +25488,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x40"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_itemctrl": {
@@ -23331,6 +25530,21 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x378"
+  },
+  "0x4": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x6": {
+   "c_type": "uint16_t",
+   "kind": "pointer",
+   "name": "field_0x6"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0xc": {
    "c_type": "uint8_t",
@@ -23448,6 +25662,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x382"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_itemyinf": {
@@ -23460,6 +25679,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x3a9"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_itmstora": {
@@ -23539,6 +25763,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x50"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_keytops3": {
@@ -23576,6 +25805,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x1f0"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_level": {
@@ -23640,6 +25874,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x25"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_lnowin": {
@@ -23647,6 +25886,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_lobbywin": {
@@ -23694,6 +25938,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x2c"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   },
   "0xb38": {
    "c_type": "uint32_t",
@@ -23933,6 +26182,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x24"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_mcrselop": {
@@ -23955,6 +26209,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x6c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_merityn": {
@@ -23962,6 +26221,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x14"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_mes2frnd": {
@@ -24069,6 +26333,11 @@
    "kind": "int",
    "name": "field_0x66"
   },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  },
   "0x86": {
    "c_type": "uint16_t",
    "kind": "int",
@@ -24145,6 +26414,18 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x54a"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
+  }
+ },
+ "menu_raid1": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_raid2": {
@@ -24199,6 +26480,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x6c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_roomlist": {
@@ -24336,6 +26622,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x51"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_sortyn": {
@@ -24383,6 +26674,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x6c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_textcol3": {
@@ -24430,6 +26726,11 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0x3e"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  },
  "menu_tskill2": {
@@ -24452,6 +26753,18 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x70"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
+  }
+ },
+ "menu_ut": {
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   }
  },
  "menu_windowps": {
@@ -24780,6 +27093,11 @@
    "kind": "pointer",
    "name": "field_0x3c"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0x40": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -24799,6 +27117,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x4c"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x8"
   },
   "0x8c": {
    "c_type": "void *",
@@ -24842,6 +27165,11 @@
    "kind": "int",
    "name": "field_0x30"
   },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -24863,6 +27191,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x30"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4"
   }
  },
  "tkoblist": {
@@ -24885,10 +27218,42 @@
    "kind": "pointer",
    "name": "m_max"
   },
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "m_buf"
+  },
   "0xc": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "m_size"
+  }
+ },
+ "ykwnditemctrlmove": {
+  "0x4": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "m_select"
+  },
+  "0x5": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x5"
+  },
+  "0x6": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x6"
   }
  },
  "ykwndsearchmenulv": {
@@ -24916,6 +27281,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x50"
+  },
+  "0x8": {
+   "c_type": "void *",
+   "kind": "pointer",
+   "name": "field_0x8"
   }
  }
 }

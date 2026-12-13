@@ -42,9 +42,9 @@ OPS = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'wr8': 1, 'wr16': 2, 'wr32': 4, 'wrf32': 
 FLOAT_OPS = {'rdf32', 'rdf64', 'wrf32', 'wrf64'}
 OP_ALTS = '|'.join(sorted(OPS, key=len, reverse=True))
 
-SELF_ACC = re.compile(r'\b(%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*[,)]' % OP_ALTS)
+SELF_ACC = re.compile(r'\b(%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*[,)]' % OP_ALTS)
 ASSIGN_FROM_SELF = re.compile(
-    r'\b(\w+)\s*=\s*(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)\s*;' % OP_ALTS)
+    r'\b(\w+)\s*=\s*(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)\s*;' % OP_ALTS)
 SELF_BIND = re.compile(r'\bself\s*=\s*([^;]+);')
 ENTRY_IN_NAME = re.compile(r'cow_(?:fn_|lift_)?([0-9a-f]{8})\b')
 HEXOFF = re.compile(r'0x([0-9a-fA-F]+)u?')
@@ -55,14 +55,26 @@ HEXOFF = re.compile(r'0x([0-9a-fA-F]+)u?')
 
 
 def offset_of(disp):
-    """` + 0x38u` -> 0x38 ; `` (bare self) -> 0 (the vtable word)."""
+    """` + 0x38u` -> 0x38, ` + 8u` -> 8 ; `` (bare self) -> 0 (the vtable word).
+
+    PASS 71: rise writes small displacements DECIMAL and the Ghidra lifts write hex, so a parser that
+    knows only the hex spelling silently drops every decimal-displaced access in the tree. That is not a
+    field listed unknown - it is a field that never entered types/fields.csv at all, which is why the
+    generator says `offset 0x8 not typed on FDtSelectionNode` for a class whose units plainly do
+    `rd32(self + 8u)`.
+    """
     disp = (disp or '').strip()
     if not disp:
         return 0
     m = HEXOFF.search(disp)
+    if m:
+        val = int(m.group(1), 16)
+        return -val if disp.startswith('-') else val
+    # a decimal displacement, matched so it cannot grab the digits of a hex literal
+    m = re.search(r'(?<![\w])(\d+)u?\b', disp)
     if not m:
         return None
-    val = int(m.group(1), 16)
+    val = int(m.group(1))
     return -val if disp.startswith('-') else val
 
 
@@ -286,7 +298,9 @@ def mine_unit(txt):
     # own kind: a pointer is a WORD holding an address, this is the address OF a member.
     # An occurrence that is the operand of a guest access (`rd32(self + 0x890)`) is NOT this - that is a
     # scalar load the rules above decide - so the lookbehind excludes an op with its open paren in front.
-    for m in re.finditer(r'(?<![\w.])self\s*\+\s*(0x[0-9a-fA-F]+)u?\s*[,)]', body):
+    # PASS 71: the same decimal spelling is legal here - rise takes the address of `self + 8u` exactly
+    # the way it takes the address of `self + 0x10u`, and an embedded member missed is a field missing.
+    for m in re.finditer(r'(?<![\w.])self\s*\+\s*((?:0x[0-9a-fA-F]+|\d+))u?\s*[,)]', body):
         _pre = body[max(0, m.start() - 14):m.start()]
         if re.search(r'\b(?:%s)\(\s*$' % OP_ALTS, _pre):
             continue
@@ -329,13 +343,13 @@ def mine_unit(txt):
     ARITH_OPS = r'[\^\&\|\+\-\*/]'
     CMP_OPS = r'<=|>=|<|>|==|!='
     NEG_ZERO = r'(?!\s*0[uU]?\s*[);,]\s*)'
-    for m in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+    for m in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)'
                          r'\s*(?:%s|%s%s)' % (OP_ALTS, ARITH_OPS, CMP_OPS, NEG_ZERO), body):
         note(offset_of(m.group(1)), 'arith')
         note_use(offset_of(m.group(1)), m.group(0),
                  bool(re.search(r'(?:<=|>=|==|!=|<|>)', m.group(0))))
     for m in re.finditer(r'(?:%s|%s%s)\s*(?:\(+\s*(?:uint8_t|uint16_t|uint32_t|int)\s*\)+\s*)?'
-                         r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+                         r'\b(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)'
                          % (ARITH_OPS, CMP_OPS, NEG_ZERO, OP_ALTS), body):
         note(offset_of(m.group(1)), 'arith')
         note_use(offset_of(m.group(1)), m.group(0),
@@ -379,7 +393,7 @@ def mine_unit(txt):
                     _cut = _j
                     break
             _span = _span[:_cut]
-        for _mm in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+        for _mm in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)'
                                % OP_ALTS, _span):
             _off = offset_of(_mm.group(1))
             if _off is not None:
@@ -407,7 +421,7 @@ def mine_unit(txt):
                     if off is not None:
                         ptr_offsets.add(off)
         # nested: rdXX(... rdYY(self + 0xN) ...) proves the inner offset is a pointer
-        for m in re.finditer(r'\b(?:%s)\(\s*[^;]*?\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+        for m in re.finditer(r'\b(?:%s)\(\s*[^;]*?\b(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)'
                              % (OP_ALTS, OP_ALTS), body):
             off = offset_of(m.group(1))
             if off is not None:
@@ -613,6 +627,22 @@ def main():
     structs, anotes = ashita_structs()
     aaccept, aaudit = ashita_align(structs, mined)
 
+    # PASS 71: a field this tree ALREADY decided keeps its decision. Widening the access patterns adds
+    # EVIDENCE, and new evidence on a field that is already typed would otherwise silently re-type it -
+    # which changes the C of units that are installed and judged against it (this run measured eight
+    # int/pointer flips at the same width before this rule was written). Re-typing is a separate,
+    # supervised change that has to be taken together with a re-judge, so the new patterns may only ADD
+    # fields here; an existing (class, offset) row keeps its kind and width, and says so in kinds_seen
+    # so the file records that it was carried rather than re-derived. Set PNX_NO_CARRY=1 to see what
+    # the uncarried decisions would have been.
+    PRIOR_FIELDS = os.path.join(ROOT, 'types', 'fields.csv')
+    prior = {}
+    if os.environ.get('PNX_NO_CARRY') != '1' and os.path.exists(PRIOR_FIELDS):
+        with open(PRIOR_FIELDS, encoding='utf-8', newline='') as _pfh:
+            for _pr in csv.DictReader(_pfh):
+                if _pr.get('kind') in ('pointer', 'float', 'int', 'subobject'):
+                    prior[(_pr.get('class'), _pr.get('offset'))] = _pr
+
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     rows = 0
     with open(args.out, 'w', encoding='utf-8', newline='') as fh:
@@ -623,6 +653,13 @@ def main():
         for key in sorted(mined, key=lambda k: (k[0], k[1])):
             r = mined[key]
             kind = kind_of(r)
+            # PASS 71: honour the carried decision (see above) for kind and width only; the evidence
+            # columns still describe what this run saw, so nothing is hidden.
+            _pk = prior.get((r['class'], '0x%x' % r['offset']))
+            _carried = ''
+            if _pk:
+                kind = _pk['kind']
+                _carried = '|carried'
             name, src, pts = '', '', ''
             # Only the DWARF rows that already carry an AGREED pc_offset may name a field here.
             # Ashita is not identity-proven, so it is reported as a candidate for review, and a
@@ -645,9 +682,11 @@ def main():
                 if ty and ty.endswith('*'):
                     pts = ty[:-1].replace('const', '').strip()
             width = max(r['widths']) if r['widths'] else ''
+            if _pk and _pk.get('width'):
+                width = _pk['width']
             w.writerow([r['class'], '0x%x' % r['offset'], width, kind, pts, name, src, acand,
                         len(r['fns']), sorted(r['fns'])[0], '|'.join(sorted(r['csrc'])),
-                        kinds_seen(r), r['multi_self']])
+                        kinds_seen(r) + _carried, r['multi_self']])
             rows += 1
 
     classes = len({k[0] for k in mined})
