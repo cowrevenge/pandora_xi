@@ -1,0 +1,2 @@
+entry,reason,evidence,vendor_lift_reference
+100ef4c0,compile,"D:\Projects\Working\cowrevenge\pandora_xi\src\native\free\gcLoginDataloadProc_100ef4c0.c:23:37: error: too many arguments to function call, expected 2, have 3 | D:\Projects\Working\cowrevenge\pandora_xi\src\native\free\gcLoginDataloadProc_100ef4c0.c:23:37: error: too many arguments to function call,",vendor/cow_ffxi_disassembly/src/lifted/cow_100ef4c0.c

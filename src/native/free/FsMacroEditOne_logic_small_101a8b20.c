@@ -1,0 +1,22 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a8b20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsMacroEditOne_logic_small_101a8b20.h"
+#include "NT_global_state_small_c_100f7a20.h"
+#include "config_get_value_10193850.h"
+
+void FsMacroEditOne_logic_small(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    iVar1 = (config_get_value(25u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      if (iVar1 == 0) {
+        (NT_global_state_small_c(0), 0u);
+        return;
+      }
+      (NT_global_state_small_c(1u), 0u);
+      return;
+/* COW_LIFTED END */
+}

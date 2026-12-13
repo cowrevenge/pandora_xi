@@ -1,0 +1,25 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fad00.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndMapMain_fn_101fad00_101fad00.h"
+#include "YkWndMapMain_HideItem_101fad40.h"
+
+void YkWndMapMain_fn_101fad00(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t puVar1;
+    int iVar2;
+    (YkWndMapMain_HideItem(XI_CAST(unsigned char *, param_1), 0), 0u);
+      iVar2 = 10;
+      puVar1 = (uint32_t)(param_2 * 0x140 + 0x174 + (int)param_1);
+      do {
+        if ((char)xi_ld16(XI_PTR(unsigned char *, puVar1) + (0)) < '\0') {
+          xi_st16(XI_PTR(unsigned char *, puVar1) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, puVar1) + (0)) | 1));
+        }
+        puVar1 = puVar1 + 2u * (uint32_t)(0x10);
+        iVar2 = iVar2 + -1;
+      } while (iVar2 != 0);
+      return;
+/* COW_LIFTED END */
+}

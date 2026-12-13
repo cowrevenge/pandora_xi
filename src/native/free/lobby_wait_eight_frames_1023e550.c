@@ -1,0 +1,21 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023e550.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "lobby_wait_eight_frames_1023e550.h"
+#include "LobbyUi_WaitForState1_1023e4d0.h"
+
+void lobby_wait_eight_frames(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    iVar1 = 8;
+      do {
+        LobbyUi_WaitForState1(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx);
+        iVar1 = iVar1 + -1;
+      } while (iVar1 != 0);
+      return;
+/* COW_LIFTED END */
+}
