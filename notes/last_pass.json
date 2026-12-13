@@ -1,28 +1,29 @@
 {
-  "class": "pass 86 dependency lane after the pass-85 releases; three candidate rules priced and rejected on evidence",
-  "native_delta": 14,
+  "class": "pass 87 the residue sweep: render computed-target call helpers that pass 49 claimed but never emitted",
+  "native_delta": 32,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "runs": {
-    "86a_callees": 0,
-    "86b_dependents": 14,
-    "86c_plumbing_sole": 0
-  },
+  "rows_asked": 75,
+  "units_released": 32,
+  "by_rule": 4,
+  "stale_census": 28,
+  "regressions": 0,
+  "no_drift": "40 installed gold units byte-identical",
   "board": {
-    "native": 19306,
+    "native": 19338,
     "universe": 21505,
-    "native_pct": 89.8,
+    "native_pct": 89.9,
     "judged_gold": 4846,
-    "dll": "LINKED (20,113 objects)",
+    "dll": "LINKED (20,145 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19484
+    "units_on_disk": 19516
   },
-  "findings": "The dependency lane is dry after pass 85: 109 queued callees yielded 1 shipped / 0 kept, and only 16 stale dependent rows remained, of which 14 shipped. Re-asking 25 sole-cause plumbing rows shipped 0, which is the useful result - those need a rule, not a re-run. Three candidate rules were priced and none earned a patch: x87 in_fcw/out_fcw (39 rows) fails because 0 of 39 caller units mention pnx_fcw, so the value is genuinely unnameable without a per-unit fcw model; cow_thiscall under-supply (206 rows) is a MIX of register inputs, stack args and outputs with vendor_pushes=0, so naming the missing words means the callee reads below our esp - per-shape work, not a blanket rule; and the largest plumbing bucket (139 rows once the cow_thiscall_cdecl variants missed by a \\bcow_thiscall\\b pattern are counted) is computed targets already in native accessor form, i.e. pass 80/82 territory and the next rule to write.",
-  "choices": "Spent the remaining effort pricing rather than shipping a likely-zero rule, and recorded the three rejections so they are not re-priced. Left 101f9950 withdrawn (not native: sp0 slot) to its own class. Committed the 14 units before the board build. Vendor untouched; native and judged reported separately.",
-  "next": "Pass 87: the cow_thiscall / cow_thiscall_cdecl COMPUTED-TARGET plumbing rule (139 rows) with its own 7-arm control - the shape is a target already rendered as xi_ld32(XI_PTR(...) + K), so it is the pass-80/82 function-pointer form with the register-slot handling pass 49 prefers. Then per-shape work on cow_thiscall under-supply (206), then esp used beyond a push or a slot (58), ambiguous this pointer (51), touches [sp0] (50). Keep the judge queue drained.",
-  "recorded_at": "2026-12-13 22:52 JST",
-  "recorded_at_commit": "c5a4ac8e"
+  "findings": "168 of 230 sampled sites stood down for pass 49 and were then never emitted by it - the pass-82 residue check asks pass 49 predicate at the early find_call_sites moment while pass 49 renders later, so a claim that does not materialise orphans the site with the helper still in the body. A sweep placed after every call path and before the gate derives _scan recovers those, with only the stand-down guard relaxed (late=True). 32 rows released, 4 of them only because of the rule, 0 regressions, 40 gold units unmoved. 57 further sites are blocked only by an x87 helper in the arguments, so docs/FLOAT_RULE.md now has a 57-row customer with the call path ready.",
+  "choices": "Shipped a 4-row rule because it fixes a structural orphan (not a name shape) with zero drift, and said so alongside the honest attribution split; pass 84 set the counter-example (a 2-row name-shape rule withdrawn). Asserted placement in the patch script because placement is the rule. Vendor untouched; native and judged kept separate.",
+  "next": "x87 helper class (28 sole-cause + 57 argument-blocked sites, docs/FLOAT_RULE.md), then runtime helper (the guest model leaking in) 24, then per-shape cow_thiscall under-supply (206), then esp 58 / ambiguous this 51 / touches [sp0] 50. Re-run the dependency lane after each rule pass; keep the judge queue drained.",
+  "recorded_at": "2026-12-13 23:02 JST",
+  "recorded_at_commit": "1ad0ac1f"
 }
