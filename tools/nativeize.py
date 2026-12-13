@@ -1467,6 +1467,46 @@ def callee_param_written_first(callee, entry, name):
     return first_read is None or first_write < first_read
 
 
+_SAVED92 = {}
+
+
+def callee_saved_reg_proved(entry, name, reg):
+    """PASS 92: does the callee's OWN lifted unit assign `name` from `g->reg`?
+
+    `saved_edx` is the vendor's word for a register save, not this toolchain's, so the name alone is not
+    the evidence it is for `in_edx` or `callee_edx`. What is evidence is the lifted unit stating it:
+
+        const uint32_t saved_edx = g->edx;   ...   g->edx = saved_edx;
+
+    which is the callee saying "this value is the caller's edx, and I am handing it back". Read the
+    vendor text (read only, never written), require the exact statement for THIS name and THIS register,
+    and cache it - the same callee is asked about from many call sites. Fail closed: no lifted unit, no
+    such line, unreadable file -> False, and the caller keeps refusing.
+    """
+    if not entry or not name or not reg:
+        return False
+    key = (entry, name, reg)
+    hit = _SAVED92.get(key)
+    if hit is not None:
+        return hit
+    out = False
+    for k in (entry, (entry or '').lstrip('0') or '0'):
+        p = os.path.join(LIFTED, 'cow_%s.c' % k)
+        if not os.path.exists(p):
+            continue
+        try:
+            t = open(p, encoding='utf-8', errors='replace').read()
+        except OSError:
+            break
+        t = re.sub(r'/\*.*?\*/', ' ', t, flags=re.S)
+        t = re.sub(r'//[^\n]*', ' ', t)
+        out = bool(re.search(r'\b%s\b\s*=\s*g\s*->\s*%s\s*;'
+                             % (re.escape(name), re.escape(reg)), t))
+        break
+    _SAVED92[key] = out
+    return out
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None):
@@ -1511,7 +1551,16 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
         # generator wrote itself.
         _sp = (re.fullmatch(r'(callee|entry)_(eax|ecx|edx|ebx|esi|edi|ebp)', pn)
                if not (pn.startswith('in_') or pn.startswith('machine_')) else None)
-        if (pn.startswith('in_') or pn.startswith('machine_') or _sp
+        # PASS 92: a fourth spelling of the same slot, and the only one that is NOT ours to trust.
+        # `saved_R` is the vendor's name for a register save, so it is admitted only where the callee's
+        # own lifted unit says `saved_R = g->R;` - see callee_saved_reg_proved. The seven GPRs only,
+        # which is also what keeps `saved_esp` (frame bookkeeping, nativeize.py:1911) out.
+        _sp92 = None
+        if _sp is None and not (pn.startswith('in_') or pn.startswith('machine_')):
+            _m92 = re.fullmatch(r'saved_(eax|ecx|edx|ebx|esi|edi|ebp)', pn)
+            if _m92 and callee_saved_reg_proved(callee_entry, pn, _m92.group(1)):
+                _sp92 = _m92
+        if (pn.startswith('in_') or pn.startswith('machine_') or _sp or _sp92
                 or pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')):
             if pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp'):
                 reg = pn
@@ -1521,6 +1570,11 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                 # live in the callee's header, not in the caller's lift
                 notes.append('recognised the callee header spelling %s as the register slot %s'
                              % (pn, reg))
+            elif _sp92:
+                reg = _sp92.group(1)
+                notes.append('recognised the callee spelling %s as the register slot %s: its own lifted '
+                             'unit assigns it from g->%s, so the caller owes exactly what an in_%s '
+                             'position owes' % (pn, reg, reg, reg))
             else:
                 reg = pn.split('_', 1)[1]
             if reg in ('st', 'top', 'fcw') or not re.fullmatch(r'[A-Za-z_]\w*', reg):
