@@ -1,0 +1,155 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014bc70.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "JobPointCategoryMenuSubA_OnKey_1014bc70.h"
+#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "JobPointCategoryMenuSubA_OnKey_step_get_entry_thunk_1014c0f0.h"
+#include "JobPointCategoryMenuSubA_do_GetCurPos_1014bd60.h"
+#include "JobPointCategoryMenuSubA_do_get_entry_thunk_1014c070.h"
+#include "JobPointCategoryMenuSubA_do_get_entry_thunk_a_1014c020.h"
+#include "YkWndList_GetCurPos_101f7100.h"
+#include "YmSePlayBeep_10037c50.h"
+
+uint32_t JobPointCategoryMenuSubA_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = (uint32_t)(uintptr_t)((JobPointCategoryMenuSubA_do_GetCurPos((uint32_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax), 0u));
+    t2 = machine_edx;
+    if ((uint32_t)(int16_t)arg1 == 5u)
+    {
+        edx = t2;
+        edi = t1;
+        goto L_1014bca3;
+    }
+    edx = t2;
+    if ((uint32_t)(int16_t)arg1 != 6u)
+    {
+        eax = (uint32_t)(int16_t)arg1 - 6u;
+        goto L_1014bd10;
+    }
+    t3 = xi_ld32(self + (8));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t3, 1u, t3, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t5 = machine_edx;
+    *out_edx = t5;
+    return t4 & 0xffffff00u;
+L_1014bca3: ;
+    if ((int32_t)edi >= 0) goto L_1014bcbe;
+    t6 = xi_ld32(self + (8));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t7 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t6, 1u, (uint32_t)(int16_t)arg1 - 5u, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t8 = machine_edx;
+    *out_edx = t8;
+    return t7 & 0xffffff00u;
+L_1014bcbe: ;
+    *out_eax = (uint32_t)(int16_t)arg1 - 5u;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t9 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
+    t10 = machine_edx;
+    xi_st8(self + (90), (uint8_t)((uint8_t)t9));
+    if (xi_ld8(self + (91)) == 0u)
+    {
+        eax = (t9 & 0xffffff00u) | xi_ld8(self + (91));
+        edx = t10;
+        goto L_1014bcfb;
+    }
+    eax = (t9 & 0xffffff00u) | xi_ld8(self + (91));
+    edx = t10;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t11 = (JobPointCategoryMenuSubA_do_get_entry_thunk_a(edi, in_eax, in_ecx, edi, edx, &pnx_callee_eax), 0u);
+    t12 = machine_edx;
+    if ((uint8_t)t11 != 0u)
+    {
+        eax = t11;
+        edx = t12;
+        goto L_1014bd10;
+    }
+    eax = t11;
+    edx = t12;
+    *out_eax = eax;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t13 = (JobPointCategoryMenuSubA_do_get_entry_thunk(edi, in_eax, 0u, in_ecx, edx, &pnx_callee_eax), 0u);
+    t14 = in_ecx;
+    t15 = machine_edx;
+    if ((uint8_t)t13 == 0u)
+    {
+        eax = t13;
+        edx = t15;
+        goto L_1014bd10;
+    }
+    eax = t13;
+    ecx = t14;
+    edx = t15;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t16 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t17 = machine_edx;
+    t18 = (JobPointCategoryMenuSubA_OnKey_step_get_entry_thunk(0u, edi, t16, in_ecx, edi, t17, in_esi, t16, edi, t17, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t19 = machine_edx;
+    *out_edx = t19;
+    return (t18 & 0xffffff00u) | 1u;
+L_1014bcfb: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    t20 = (XI_GLOBAL(uint32_t, 0x10578158u));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t21 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t20), 0xb2u, 0u, edx, 0xb2u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t22 = in_ecx;
+    t23 = machine_edx;
+    *out_edx = t23;
+    t24 = (YmSePlayBeep(XI_CAST(unsigned char *, t22), t22, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t25 = machine_edx;
+    eax = t24;
+    edx = t25;
+L_1014bd10: ;
+    *out_edx = edx;
+    return eax & 0xffffff00u;
+    return eax;
+}
