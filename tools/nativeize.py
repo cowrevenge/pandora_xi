@@ -2951,8 +2951,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         #     pointer in a 32-bit register, so the guest value is an integer: emit the buffer address
         #     as one, and record it, because an address the guest held in an int is now an address we
         #     hold in a pointer and that conversion must be on purpose.
-        _BIND = re.compile(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\))'
-                           r'\s*;\s*$')
+        # PASS 76: the machine-lift spelling of the entry frame is often REBASED at the binding itself
+        # (`uint32_t sp0 = COW_ENTRY_SP0(g) + 0x190u;`). The old pattern allowed nothing between ')' and ';',
+        # so the line was never consumed and the guard refused the unit for a bare `g` this pass had neither
+        # bound nor removed (44 census rows). Accept a constant, remember it, and fold it into every use of
+        # sp0 below - and grow frame_span for it there, or a value use would index past the buffer.
+        # `g->esp + K` is NOT widened: the esp walk already tracks g->esp per line in _esp_at, and folding a
+        # constant into both would count one machine move twice.
+        _BIND = re.compile(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*COW_ENTRY_SP0\(g\)'
+                           r'(?:\s*([+-])\s*(0x[0-9a-fA-F]+|\d+)u?)?\s*;\s*$')
+        _BIND_PLAIN = re.compile(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*g->esp\s*;\s*$')
+        sp0_shift = [0]
 
         def _frame_values(text):
             out_lines = []
@@ -2962,7 +2971,24 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 # (uint32_t)(COW_ENTRY_SP0(g)));`, which step 4 below could no longer recognise as
                 # the line it deletes - so the unit was refused for a bare `g` that OUR pass wrote.
                 # ';' keeps the line count the rules above depend on.
-                if _BIND.match(ln):
+                if _BIND.match(ln) or _BIND_PLAIN.match(ln):
+                    _bm = _BIND.match(ln)
+                    if _bm and _bm.group(1):
+                        _sg, _dt = _bm.group(1), _bm.group(2)
+                        _v = const_int(_dt)
+                        if _v is None:
+                            out_lines.append(ln)
+                            continue
+                        sp0_shift[0] = _v if _sg == '+' else -_v
+                        hazards_frame.append(
+                            'binds the entry frame at COW_ENTRY_SP0(g) %s 0x%x and treats it as this '
+                            'unit\'s sp0: the machine set esp to a fixed distance above the entry frame '
+                            'before this body ran, so every use of sp0 (and the buffer span) carries that '
+                            'constant' % (_sg, _v))
+                    elif _bm:
+                        sp0_shift[0] = 0
+                    else:
+                        sp0_shift[0] = 0
                     out_lines.append('    ;')
                     continue
                 # NOT skipped when the line already mentions pnx_sp0: that is precisely the mixed
@@ -2979,7 +3005,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     if disp is None:
                         return m.group(0)
                     if which == 'sp0':
-                        off = 0
+                        # PASS 76: the binding may have rebased this name a constant above/below the entry
+                        # frame. Fold it, and extend the buffer to cover it: the span is otherwise sized only
+                        # from the accesses, and a value use at +0x190 would compile clean and read past the
+                        # end of pnx_frame at runtime.
+                        off = sp0_shift[0]
+                        if off + _W['rd32'] > frame_span[1]:
+                            frame_span[1] = off + _W['rd32']
+                        if off < frame_span[0]:
+                            frame_span[0] = off
                     elif which == 'g->esp':
                         off = base_esp
                     else:
@@ -3011,8 +3045,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # 4. the push bookkeeping is now just buffer writes, and the entry binding is the buffer
         #    base, so both lines go. Replaced by `;` so line numbers stay valid for the rules above.
         text = re.sub(r'^\s*g->esp\s*=\s*[^;]+;\s*$', ';', text, flags=re.M)
-        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\))'
-                      r'\s*;\s*$', ';', text, flags=re.M)
+        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*COW_ENTRY_SP0\(g\)'
+                      r'(?:\s*[+-]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?\s*;\s*$', ';', text, flags=re.M)
+        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*g->esp\s*;\s*$', ';', text, flags=re.M)
         return text, ''
 
     # ONE pass, then the guard - the guard used to sit BETWEEN two calls to the same pass, so it
