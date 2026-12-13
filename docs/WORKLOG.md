@@ -4894,6 +4894,57 @@ work on `cow_thiscall` under-supply (206). (4) `esp used beyond a push or a slot
 pointer` 51, `touches [sp0]` 50. Keep re-running the dependency lane after each rule pass.
 
 <!-- PANDORA-PASS-87:END -->
+<!-- PANDORA-PASS-88:BEGIN -->
+
+## Pass 88 - a tail call may fill a register output the callee provably never writes (+166 native)
+
+**Why this class.** With installed rows excluded, the single most-repeated refusal sentence in the census was
+`a tail call to 0xX leaves N register output(s) for this unit to fill (eax, edx), but the callee does not
+declare all of them as out_ parameters` - 260 rows, and it is ONE mechanism (edx 260, eax 174, ecx 65,
+esi 62, edi 45, ebx 33, ebp 24). Pass 61 ships the case where the callee declares `out_R` for every owed
+register; this is the residue.
+
+**The evidence, from the file's own words.** The pass-61 path already states the fact that makes the residue
+knowable (nativeize.py:4236): *the shim seeds each from the Guest at entry, so a callee that does not write
+one leaves the entry value (the guest read the register the callee had at its ret)*. That is exactly what a
+jmp means: the callee inherited our registers and returned for us. So for an owed register R:
+  - **eax** is this unit's own return value, so a callee that returns something gives it (registry `ret`);
+  - **any other R** is admitted only if the callee's OWN generated unit proves it leaves R alone - no
+    `out_R` parameter and no assignment to a variable named R, comments blanked. **Fail closed**: no header,
+    no unit file, unreadable file, or a bare `%`-format bug means *not proved*, and the row keeps refusing.
+Every owed register must be covered. A half-known tail returns a plausible wrong number, which is worse than
+a refused unit that still has its vendor lift.
+
+**Measured, the only way I now trust.** First the price script said 260/260 rows were 'nameable' - too clean
+to be true, and it was: the test was a text guess over vendor prose, the exact failure my notes warn about.
+So the population came from the rule itself, exec'd back out in memory, with installed rows excluded:
+
+| | rows |
+| :-- | --: |
+| asked (not installed) | 253 |
+| ship clean | 175 |
+| **only because of the rule** | **175** |
+| regressions | 0 |
+| installed gold units byte-identical | 40 / 40 |
+
+Every shipping row was the rule's own - no stale-census padding this time. The producer then released
+**166** (its gate is stricter than my in-memory measure, and the release commit message saying 175 was
+my number, not the tree's; the number above comes from build/released_88.json), **0 withdrawn, 0 failed**.
+
+**Two bugs the measurement caught before any unit shipped.** (1) The register-write regex was built with
+`%`-formatting while containing a literal `%` in its character class, so every transpile raised *'not enough
+arguments for format string'* and the first measure run reported 0 ships over 253 RAISED rows. Rewritten as
+concatenation, with the trap recorded in a comment on the line. (2) A `%`-free second run then produced the
+table above - the lesson being that a rule whose first measurement is 0 is usually the instrument, not the
+class.
+
+**Next, in order.** (1) Re-run the dependency lane - 166 new units will have unblocked callees again.
+(2) The x87 helper class, now 47 rows (docs/FLOAT_RULE.md) - and pass 87 left 57 argument-blocked call sites
+waiting on it. (3) `bridge target declares N parameter type(s) for N argument(s)` 59. (4) `esp used beyond a
+push or a slot` 58, `ambiguous this pointer` 51, `touches [sp0]` 50, `no cow_fn_<e>(Guest*) body` 28.
+
+<!-- PANDORA-PASS-88:END -->
+
 
 
 

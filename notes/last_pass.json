@@ -1,29 +1,32 @@
 {
-  "class": "pass 87 the residue sweep: render computed-target call helpers that pass 49 claimed but never emitted",
-  "native_delta": 32,
+  "class": "pass 88 a tail call may fill a register output the callee provably never writes, from the entry value the shim seeds",
+  "native_delta": 166,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 75,
-  "units_released": 32,
-  "by_rule": 4,
-  "stale_census": 28,
-  "regressions": 0,
-  "no_drift": "40 installed gold units byte-identical",
+  "rows_asked": 253,
+  "units_released": 166,
+  "measured": {
+    "ships_clean": 175,
+    "only_because_of_rule": 175,
+    "regressions": 0,
+    "gold_byte_identical": "40/40"
+  },
+  "withdrawn": 0,
   "board": {
-    "native": 19338,
+    "native": 19504,
     "universe": 21505,
-    "native_pct": 89.9,
+    "native_pct": 90.7,
     "judged_gold": 4846,
-    "dll": "LINKED (20,145 objects)",
+    "dll": "LINKED (20,311 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19516
+    "units_on_disk": 19682
   },
-  "findings": "168 of 230 sampled sites stood down for pass 49 and were then never emitted by it - the pass-82 residue check asks pass 49 predicate at the early find_call_sites moment while pass 49 renders later, so a claim that does not materialise orphans the site with the helper still in the body. A sweep placed after every call path and before the gate derives _scan recovers those, with only the stand-down guard relaxed (late=True). 32 rows released, 4 of them only because of the rule, 0 regressions, 40 gold units unmoved. 57 further sites are blocked only by an x87 helper in the arguments, so docs/FLOAT_RULE.md now has a 57-row customer with the call path ready.",
-  "choices": "Shipped a 4-row rule because it fixes a structural orphan (not a name shape) with zero drift, and said so alongside the honest attribution split; pass 84 set the counter-example (a 2-row name-shape rule withdrawn). Asserted placement in the patch script because placement is the rule. Vendor untouched; native and judged kept separate.",
-  "next": "x87 helper class (28 sole-cause + 57 argument-blocked sites, docs/FLOAT_RULE.md), then runtime helper (the guest model leaking in) 24, then per-shape cow_thiscall under-supply (206), then esp 58 / ambiguous this 51 / touches [sp0] 50. Re-run the dependency lane after each rule pass; keep the judge queue drained.",
-  "recorded_at": "2026-12-13 23:02 JST",
-  "recorded_at_commit": "1ad0ac1f"
+  "findings": "260 rows refused on one sentence because pass 61 only covers a callee that declares out_R for every owed register. The residue is knowable: a tail call is a jmp, and the shim already seeds the out_ slots from the Guest at entry (stated in the file at nativeize.py:4236), so a register the callee never writes still holds our entry value. Admitted on evidence - eax via the callee return, every other register only when the callee own unit shows no out_R and no assignment to R, failing closed when the unit cannot be found. 175 rows shipped in the live-vs-reversed measure and ALL 175 only because of the rule (no stale-census padding), 0 regressions, 40 installed gold units byte-identical; the producer released 166 with 0 withdrawn. First measure run said 0 ships / 253 RAISED because the write-detection regex used %-formatting with a literal % in its class - an instrument bug, not an empty class.",
+  "choices": "Required EVERY owed register to be covered rather than shipping a half-known tail. Kept the rule separate from pass 87 residue sweep so attributable can name one rule at a time. Corrected the release count to the tree (166) rather than the commit message (175). Vendor untouched; native and judged kept as two numbers.",
+  "next": "Re-run the dependency lane (166 new units unblock callees), then the x87 helper class (47 rows, docs/FLOAT_RULE.md, with 57 argument-blocked call sites waiting on it from pass 87), then bridge target parameter types (59), esp used beyond a push or a slot (58), ambiguous this pointer (51), touches [sp0] (50), no cow_fn body (28).",
+  "recorded_at": "2026-12-13 23:13 JST",
+  "recorded_at_commit": "745a439f"
 }
