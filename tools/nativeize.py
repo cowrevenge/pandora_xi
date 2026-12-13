@@ -980,6 +980,24 @@ def tgt_of(expr):
 
 
 
+def bridge_plumbing_params(declared):
+    """How many of a callee\'s declared parameters are its OWN x87 plumbing, not the caller\'s to hand.
+
+    fill_reg_tail (nativeize.py:1971) dispatches on the parameter NAME and supplies pnx_st (the unit\'s x87
+    scratch slot), pnx_top (its stack top) and pnx_fcw (0u, because its own unit never reads the control word
+    outside the declaration) for every callee that declares them, recording each one as a hazard. They sit in
+    the callee\'s declared type list while being nothing the call site pushes, which is exactly what the bridge
+    arity guard mistook for a parameter with no type in any table.
+
+    The list is the callee\'s own declaration, so a callee that does not name these gains nothing here; and
+    these three spellings never start with in_/machine_/out_ and are never the object or the entry selector, so
+    counting them cannot double-credit a group the guard already subtracted.
+    """
+    if not declared:
+        return 0
+    return len([p for p in declared if p in ('pnx_st', 'pnx_top', 'pnx_fcw')])
+
+
 def bridge_surplus_ceiling(hdr):
     """(ceiling, why_not) from a callee's OWN declared parameter names, or (None, reason) to fail closed.
 
@@ -5819,7 +5837,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # (patch_bridge_block_entry.py), and depending on it made this rule crash whenever that rule is
         # removed - which is precisely what that rules own negative arm does. Same value while both are
         # in (entry_arg is ['0u'] exactly when block_entries is set), no coupling when one is out.
-        _slack = _outs + _ins + (1 if ent.get('self') else 0) + (1 if ent.get('block_entries') else 0)
+        # PASS 114: the four groups above are not the groups the CALLER must hand. The filler this call
+        # immediately reaches (conv_args -> fill_reg_tail, :4642) also supplies the callee's x87 plumbing by
+        # NAME (:1971), and records it as a hazard; those parameters are in the callee's declared type list and
+        # are nothing the site pushes. Counted from the callee's own declaration, so nothing is admitted for a
+        # callee that does not name them - and if the filler cannot supply one, conv_args still refuses below
+        # with its own reason. The authority that decides is the one that fills.
+        _names114 = callee_params(ent.get('header'), ent.get('name'))
+        _plumb114 = bridge_plumbing_params(_names114)
+        _slack = _outs + _ins + (1 if ent.get('self') else 0) + (1 if ent.get('block_entries') else 0) \
+            + _plumb114
         if len(_at) and len(_at) - _slack > len(supplied):
             problems.append('bridge target 0x%x declares %d parameter type(s) for %d argument(s): '
                             '%d accounted for by its %d register out-parameter(s)%s, so %d typed '
@@ -5831,6 +5858,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return None
         # the other direction needs no test here: `need < 0` above already refused a bridge that hands
         # more than the callee declares, so an over-supply cannot reach this line
+        if _plumb114 and len(_at) - _slack <= len(supplied):
+            hazards.append(
+                '0x%x: %d of the parameters it declares are its own x87 plumbing (pnx_st / pnx_top / pnx_fcw), '
+                'which fill_reg_tail supplies for every callee that declares them - this unit\'s x87 scratch '
+                'slot, its stack top, and 0u for a control word its own body never reads outside the '
+                'declaration. They are in the callee\'s declared list and are not words this site pushes, so '
+                'the arity check above no longer counts them as missing; if the filler ever cannot supply one, '
+                'that call refuses with its own reason' % (tgt, _plumb114))
         callee_headers.add(ent['header'])
         hazards.append('real call to the bridge target 0x%x (%s), %d argument(s)%s'
                        % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
