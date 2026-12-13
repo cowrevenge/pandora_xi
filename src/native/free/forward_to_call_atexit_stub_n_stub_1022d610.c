@@ -1,0 +1,18 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022d610.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "forward_to_call_atexit_stub_n_stub_1022d610.h"
+#include "call_atexit_stub_n_1022d640.h"
+#include "forward_to_call_atexit_stub_n_stub_inner_step_1022d620.h"
+
+void forward_to_call_atexit_stub_n_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (forward_to_call_atexit_stub_n_stub_inner_step(0u, 0u), 0u);
+      (call_atexit_stub_n(in_ecx, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

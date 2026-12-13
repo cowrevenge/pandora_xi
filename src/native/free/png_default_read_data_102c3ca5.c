@@ -1,0 +1,60 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c3ca5.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "png_default_read_data_102c3ca5.h"
+#include "png_error_102bc97e.h"
+
+void png_default_read_data(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x102c3cbcu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3cbc;
+    case 0x102c3cc5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3cc5;
+    case 0x102c3cd0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3cd0;
+    case 0x102c3cd2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102c3cd2;
+    default: break;
+    }
+E_102c3ca5:
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (84));
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)(arg2, 1u, arg3, t1);
+    t3 = in_ecx;
+    t4 = machine_edx;
+    eax = t2;
+    ecx = t3;
+    edx = t4;
+E_102c3cbc:
+    if (eax != arg3)
+    {
+E_102c3cc5:
+        *out_eax = eax;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        t5 = (png_error(0u, arg1, 0x103c8570u, in_ebp, in_ebx, in_ecx, in_edi, edx, in_esi, in_ebx, in_edi, edx, in_esi, arg1, 0x103c8570u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        t6 = machine_edx;
+        eax = t5;
+        edx = t6;
+E_102c3cd0: ;
+    }
+E_102c3cd2:
+    *out_esi = in_esi;
+    *out_edx = edx;
+    return;
+}
