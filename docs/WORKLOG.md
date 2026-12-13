@@ -3480,3 +3480,54 @@ replaced by something that does not provably call.
 Judged gold was never at risk in any of this: the repair skips gold entries (0 skipped this run, because
 none of the suspects is gold) and asserts `tier != 'gold'` before deleting a verdict row.
 <!-- PANDORA-PASS-63:END -->
+
+<!-- PANDORA-PASSES-64-65:BEGIN -->
+## Passes 64-65: a rule measured and withdrawn, and the yield of asking an old census
+
+### Pass 64 - attempted, controlled, withdrawn
+
+The class is the one pass 62's repair hit: `callee 0x10118db0 declares 3 positional input(s), the cow_tailcall
+call supplies 1` (110 census rows / ~2.2 MB, plus 26 of the pass-62 repairs). A tail call is a **jmp**, so the
+callee's esp at entry is this unit's esp and the words it reads at [esp+4], [esp+8] are the words that were
+put there for this unit - which the frame pass already named (`frame_args[off] = ['arg_0x%x' % off, ...]`,
+nativeize.py:2673). The draft rule filled the missing positions by matching the callee's declared parameter
+**name** against the unit's own incoming word of the same name.
+
+build/control_tailargs_64.py said what it was worth: **attributable 1 of 30** (and `shape ok 0 served`,
+`compile 0 clean` because nothing shipped to compile). Population, can-fail and no-drift passed - the rule was
+harmless - but it almost never fires, and the probe explains why in one line: the refusal now reads `this
+unit has no incoming word of that name (arg_0x4, arg_0x8)`. The unit HAS the words; the callee's parameters
+are not named `arg_0xN`, so a name-to-name match misses them. The correspondence is by **offset and
+position**, not by name, and doing that properly means mapping the callee's declared positional list onto
+[esp+4k] and proving the unit models each of those words - a different rule, with its own control, not a
+twiddle of this one.
+
+So the rule was REVERTED (`build/patch_tailargs_64.py --revert`; tools/nativeize.py is at its pass-63 state)
+and kept, with its control, as the instrument that measured the class. The choice, written down instead of
+asked: shipping a rule that fires on 1 row in 30 buys a number and costs a claim - every later "why does this
+unit pass its arguments like that?" would have to be answered with a matching trick. The 26 repair rows stay
+listed against their vendor lifts and the deficit sentence now names the words it had, which is the diagnostic
+the next pass needs.
+
+### Pass 65 - the census is a snapshot, but only where a rule was written for it
+
+With five rules newer than the census (58, 60, 61, 61b, 63), a blanket re-ask should harvest the refusals
+those rules turned into shippable units without touching a rule at all. build/harvest_65.py asked everything
+it had never asked, in chunks, with the usual gate (x64 AND x86 AND classifier-clean, or withdraw and list).
+
+Result: **35 units from 1,600 rows re-asked - 2%.** That is pass 56's finding reproduced at larger scale (it
+shipped 20 of 300): a blanket re-ask is a weak instrument. What it also shows, usefully, is that the new rules
+have already been drained by their own SELECTED producers (passes 58, 60, 61 asked their classes and released
+471, 48 and 43), so the leftovers are genuinely gated on rules that do not exist yet - the positional tail
+mapping above, the untyped classes (menu_holdti, KO_MapLocation, FFMsg, CTkMenuMng), `g->esp used beyond a
+push or a slot` (74 units), `uses the guest frame after the bindings` (52), and SIMD (152). The number is
+recorded as released_65.json = 35 and nothing was forced.
+
+### Where the board stands
+
+Native 17,925 / 21,505 (the 35 above plus the pass-62/63 repairs), x64 errors 0, pointer-width warnings 0,
+x86 errors 0, the DLL linking; judged gold on the board 4,846 and 4,874 in the store, with the passes 58-65
+units still in the judge queue and counted as native-and-compiled only. The next pass is the positional tail
+mapping, or the typing work in types/classes.h for the four classes the census names - both are priced above,
+neither is a re-ask.
+<!-- PANDORA-PASSES-64-65:END -->
