@@ -1,0 +1,18 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a56f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiControlActor_XiControlActor_forward_to_atexit_with_XiControlActor_set_timer_const_on_static_object_100a56f0.h"
+#include "XiControlActor_XiControlActor_construct_static_XiControlActor_compute_100a5700.h"
+#include "XiControlActor_fn_100a5710_100a5710.h"
+
+void XiControlActor_XiControlActor_forward_to_atexit_with_XiControlActor_set_timer_const_on_static_object(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (XiControlActor_XiControlActor_construct_static_XiControlActor_compute(0u, 0u), 0u);
+      (XiControlActor_fn_100a5710(in_ecx, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

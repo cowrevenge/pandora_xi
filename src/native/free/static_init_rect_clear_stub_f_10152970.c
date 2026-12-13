@@ -1,0 +1,18 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152970.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "static_init_rect_clear_stub_f_10152970.h"
+#include "atexit_with_fs_free_owned_pointer_thunk_on_static_object_g_10152990.h"
+#include "rect_clear_on_static_object_g_10152980.h"
+
+void static_init_rect_clear_stub_f(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (rect_clear_on_static_object_g(0u, 0u), 0u);
+      (atexit_with_fs_free_owned_pointer_thunk_on_static_object_g(in_ecx, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

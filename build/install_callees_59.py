@@ -106,7 +106,7 @@ def gate(new, label):
             if new_list:
                 w.writerow(['entry', 'kind', 'reason', 'evidence', 'vendor_lift_reference'])
             for e, kind, detail in fails:
-                w.writerow([e, 'dependent' if label == 'dependents' else 'callee', kind,
+                w.writerow([e, label, kind,
                             detail or 'compile_gate x64+x86',
                             'vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c' % e])
         print('%s: withdrew %d; listed %d' % (label, len(removed), len(fails)))

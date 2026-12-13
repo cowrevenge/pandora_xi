@@ -1,0 +1,18 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10076780.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "static_init_DmsgText_Clear_stub_10076780.h"
+#include "DmsgText_Clear_on_static_object_10076790.h"
+#include "atexit_with_file_buffer_release_data_on_static_object_100767a0.h"
+
+void static_init_DmsgText_Clear_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (DmsgText_Clear_on_static_object(0u, 0u), 0u);
+      (atexit_with_file_buffer_release_data_on_static_object(in_ecx, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

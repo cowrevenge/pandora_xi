@@ -1,0 +1,18 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10010330.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "static_init_MathVector_ReturnThis_stub_10010330.h"
+#include "MathVector_ReturnThis_on_static_object_a_10010340.h"
+#include "atexit_with_MathVector_Nop_on_static_object_a_10010350.h"
+
+void static_init_MathVector_ReturnThis_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (MathVector_ReturnThis_on_static_object_a(0u, 0u), 0u);
+      (atexit_with_MathVector_Nop_on_static_object_a(in_ecx, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}
