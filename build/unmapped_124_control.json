@@ -1,0 +1,91 @@
+{
+ "claimed": [
+  "1001ee60",
+  "1003c8a0",
+  "10042020",
+  "100458f0",
+  "100a6240",
+  "100a7b80",
+  "10107e10",
+  "10154520",
+  "1015fa00",
+  "10165070",
+  "10166810",
+  "1018b5e0",
+  "101bb4b0",
+  "101da6a0",
+  "101ffa20",
+  "1020d7f0",
+  "10228ee0",
+  "10229510",
+  "1022a2d0",
+  "1022a360",
+  "1022a710",
+  "1022ae00",
+  "1022ae40",
+  "1022aed0",
+  "10232b80",
+  "102330b0",
+  "1027d920"
+ ],
+ "clean": [
+  "1001ee60",
+  "1003c8a0",
+  "10042020",
+  "100458f0",
+  "100a6240",
+  "100a7b80",
+  "10107e10",
+  "10154520",
+  "1015fa00",
+  "10165070",
+  "10166810",
+  "1018b5e0",
+  "101bb4b0",
+  "101da6a0",
+  "101ffa20",
+  "1020d7f0",
+  "10228ee0",
+  "10229510",
+  "1022a2d0",
+  "1022a360",
+  "1022a710",
+  "1022ae00",
+  "1022ae40",
+  "1022aed0",
+  "10232b80",
+  "102330b0",
+  "1027d920"
+ ],
+ "free": [],
+ "results": {
+  "attributable": [
+   true,
+   "27/27 clean rows emit ONLY with the rule; 0 free ships reported separately so the rule is not credited for them"
+  ],
+  "can-fail": [
+   true,
+   "25 installed gold plus 60 wider installed units byte-identical with the rule silenced"
+  ],
+  "compile": [
+   true,
+   "0 failing compile attempt(s): []"
+  ],
+  "no-drift": [
+   true,
+   "25 installed gold render identical both ways, 0 moved []"
+  ],
+  "population": [
+   true,
+   "27 of 52 class rows emit and classify clean (27 carried by the rule, 0 were already clean with it silenced)"
+  ],
+  "predicate": [
+   true,
+   "0 problem(s): []"
+  ],
+  "shape": [
+   true,
+   "0 problem(s): []"
+  ]
+ }
+}

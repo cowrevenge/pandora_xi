@@ -1967,6 +1967,34 @@ def reverse_tail_eax_proof(callee, callee_entry, unit_ret):
     return None, ''
 
 
+def unmapped_callee_param_proof(callee, entry, name):
+    """Why this callee parameter may be given a typed zero - or '' when it may not.
+
+    Both answers come from the callee's OWN installed unit, which is the source this file already trusts for
+    the sibling path (pass 91 uses `written first` for a stack argument with no pushed word behind it, and the
+    x87 control word uses `proved unused` at :2167). Nothing is inferred from the name, and both authorities
+    fail closed: no callee dict, no unit file, no proof, and this returns '' so the caller keeps refusing.
+
+      'assigns that parameter before any read of it'  - callee_param_written_first
+      'never reads it outside the declaration'         - callee_param_proved_unused
+
+    Either one means the value this call site carries cannot reach a branch, a store, or a return: it is dead
+    on arrival, so what we pass is a statement about the callee's text rather than a guess about the game.
+
+    Its own function, so the control can switch exactly this decision off and leave the file alone.
+    """
+    if not callee or not entry or not name:
+        return ''
+    try:
+        if callee_param_written_first(callee, entry, name):
+            return 'assigns that parameter before any read of it'
+        if callee_param_proved_unused(callee, entry, name):
+            return 'never reads it outside the declaration'
+    except Exception:                                            # noqa: BLE001
+        return ''
+    return ''
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False):
@@ -2322,6 +2350,26 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                            (', crossed to %s for the pointer the callee declares' % _ty99)
                            if _ty99.endswith('*') else ''))
                     continue
+        # PASS 124: the name that REFUSES the row is the name to ask about - not the one the census printed
+        # (pass 117 proved the census' name and fired on nothing, because this loop refuses on the FIRST
+        # unmapped name while the report quotes the LAST reason). If the callee's own unit shows the value is
+        # dead on arrival, a typed zero by declared type is a claim about that text, and the row ships.
+        _pr124 = unmapped_callee_param_proof(callee, callee_entry, pn)
+        if _pr124:
+            _ty124 = (ptypes[_ti] if ptypes and _ti < len(ptypes) else '') or ''
+            if not _ty124:
+                _all124 = callee_param_types(callee.get('header'), callee.get('name')) or []
+                _ty124 = (_all124[len(_all124) - len(tail) + _ti]
+                          if _all124 and len(_all124) >= len(tail) else '') or ''
+            _ty124 = _ty124.strip()
+            if _ty124.endswith('*'):
+                vals.append('(%s)0' % _ty124[:-1].strip())
+            else:
+                vals.append('0u')
+            notes.append('gives the callee its parameter %s a typed zero%s: its own unit %s, so the value '
+                         'this call carries cannot reach a branch, a store or a return'
+                         % (pn, (' (declared %s)' % _ty124) if _ty124 else '', _pr124))
+            continue
         return None, 'callee parameter %s is neither a register slot we model nor a call argument' % pn
     # The callee DECLARED these parameters. A value that is a pointer by our own type claim must
     # cross to the integer the callee asked for, and a pointer parameter wants the boundary form -

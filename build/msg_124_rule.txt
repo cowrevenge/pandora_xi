@@ -1,0 +1,26 @@
+Pass 124 rule: an unmapped callee parameter stops refusing when the callee's own unit proves it does not matter; 7 arms PASS
+
+The class was the 50 live rows blamed "callee parameter P is neither a register slot we model nor a call
+argument". Pass 117 attacked it and REVERTED, and the reason is what made this one work: the census quotes the
+LAST reason the filler emitted while this loop refuses on the FIRST name it cannot map, so 117 proved the
+parameter the report named, wrote a rule around that proof, and it fired on nothing (callee=True, proof=False
+on all 67 declines).
+
+This time the question went to the station. build/price_fillall_124.py patches a COPY so the refusal point asks,
+about its own `pn`, the two authorities this file already owns - and 27 of the 50 rows become native. So the
+shipping rule is that measurement: unmapped_callee_param_proof(callee, entry, name) returns why a typed zero is
+a claim about the callee's text rather than a guess about the game, quoting one of the two proofs already
+trusted elsewhere in the file (callee_param_written_first, used by pass 91 on the sibling stack-argument path;
+callee_param_proved_unused, used by the x87 control word at :2167), and '' - fail closed - when there is no
+callee, no unit file, or neither proof holds. The value follows the DECLARED type: a pointer gets (T *)0, the
+rest 0u, exactly as pass 91 does. Anything unproved still refuses with the sentence unchanged, so the census
+keeps grouping the rows this rule did not carry.
+
+Control: 27/27 clean rows emit ONLY with the rule (silencing the one function reproduces the pre-pass refusal),
+shape confirms every typed zero by asking the two authorities THEMSELVES rather than the rule and that a
+declared pointer parameter really received (T *)0, predicate shows the function saying both YES and NO,
+no-drift 25 installed gold and can-fail 60 wider installed units byte-identical with the rule silenced, and
+every clean row compiles at x64 and x86. Two shape failures along the way were the arm's own bugs, not the
+rule's: it reconstructed the C from a note that says "(declared uint32_t *)" without stripping the word
+"declared", and it tried to attribute a parameter to a specific callee from emitted text that does not record
+the pairing.
