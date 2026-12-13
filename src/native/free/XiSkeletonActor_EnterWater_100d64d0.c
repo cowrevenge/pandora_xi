@@ -6,7 +6,7 @@
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 #include "YmResource_AddRef_10071e90.h"
 
-void XiSkeletonActor_EnterWater(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiSkeletonActor_EnterWater(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -80,7 +80,7 @@ uint32_t eax;
                         t8 = (YmResource_AddRef(edi, eax, edi, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
                         t9 = machine_edx;
                         xi_st32(XI_PTR(unsigned char *, edi) + (204), (uint32_t)(0u));
-                        (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, edi), eax, in_ebx, edi, edi, edx, in_esi, eax, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                        (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, edi), eax, in_ebp, in_ebx, edi, edi, edx, in_esi, in_fswx, eax, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                         t10 = xi_ld32(XI_PTR(unsigned char *, edi) + (20));
                         xi_st32(self + (2056), (uint32_t)(t10));
                     }

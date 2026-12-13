@@ -66,3 +66,4 @@ entry,reason,vendor_lift_reference
 10057170,gate ok/ok native=[] names=False,vendor/cow_ffxi_disassembly/src/lifted/cow_10057170.c
 100571c0,gate ok/ok native=[] names=False,vendor/cow_ffxi_disassembly/src/lifted/cow_100571c0.c
 100430d0,gate ok/ok native=[] names=False,vendor/cow_ffxi_disassembly/src/lifted/cow_100430d0.c
+100d4bc0,"compile gate after regeneration: fail/fail native=[] too few arguments to function call, expected 10, have 9",vendor/cow_ffxi_disassembly/src/lifted/cow_100d4bc0.c
