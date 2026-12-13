@@ -3,6 +3,7 @@
 #include "Mat4_InvertOrthonormal_100283c0.h"
 #include "KzObject_fn_10028140_10028140.h"
 #include "Matrix_Copy_100279f0.h"
+#include "fn_10026e90_10026e90.h"
 
 void Mat4_InvertOrthonormal(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax)
 {
@@ -29,14 +30,14 @@ double d2;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
     xi_st32(pnx_sp0 + (-108), xi_ld32(pnx_sp0 + (-96)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)(self + 0x30u));
+    (fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)(self + 0x30u), &pnx_callee_edx), 0u);
     xi_st32(self + (60), (uint32_t)(0u));
     xi_st32(self + (56), (uint32_t)(0u));
     xi_st32(self + (52), (uint32_t)(0u));
     xi_st32(self + (48), (uint32_t)(0u));
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     ebx = 4u;
-    edi = (uint32_t)(uintptr_t)(self);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_100283f2: ;
     ecx = edi;
     edx = 4u;

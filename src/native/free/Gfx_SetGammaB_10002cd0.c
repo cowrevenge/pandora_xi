@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_SetGammaB_10002cd0.h"
 #include "GammaRamp_GetRGB_100170d0.h"
+#include "Gfx_SetGammaRGB_10002c00.h"
 
 void Gfx_SetGammaB(uint32_t arg1)
 {
@@ -26,7 +27,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
         t2 = xi_ld32(pnx_sp0 + (-4));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10002c00u)(t2, t1, arg1);
+        (Gfx_SetGammaRGB(t2, t1, arg1, eax, 0u), 0u);
     }
     return;
 }

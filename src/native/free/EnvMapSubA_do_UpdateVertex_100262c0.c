@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EnvMapSubA_do_UpdateVertex_100262c0.h"
 #include "KzCloth_UpdateVertex_10027ae0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 
 void EnvMapSubA_do_UpdateVertex(uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -119,7 +120,7 @@ L_10026395: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-116)));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t16 = (MathVector_Nop(), 0u);
     t17 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-116));
     *out_edx = t17;

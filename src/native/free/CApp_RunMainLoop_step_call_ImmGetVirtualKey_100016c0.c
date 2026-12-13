@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100016c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CApp_RunMainLoop_step_call_ImmGetVirtualKey_100016c0.h"
+#include "AppMainLoop_ForwardMouseMove_10001d90.h"
 #include "CTkMouse_CTkMouse_OnMButtonDown_10124ad0.h"
 #include "CTkMouse_OnMButtonUp_10124b50.h"
 #include "CTkMouse_OnRButtonUp_10124ab0.h"
@@ -10,6 +11,7 @@
 #include "FsTextInput_isInputOn_101b5c90.h"
 #include "Input_SetActive_100087d0.h"
 #include "WinMain_GetSceneStateByte68_100164b0.h"
+#include "mouse_wheel_mode_is_camera_1025e070.h"
 
 void CApp_RunMainLoop_step_call_ImmGetVirtualKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -736,7 +738,7 @@ E_1000187e:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    t48 = ((uint32_t (*)(void))(uintptr_t)0x1025e070u)();
+    t48 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
     t49 = in_ecx;
     t50 = machine_edx;
     if ((uint8_t)t48 == 0u)
@@ -755,7 +757,7 @@ E_10001887:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    t51 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10001d90u)(arg3 >> 0x10u);
+    t51 = (AppMainLoop_ForwardMouseMove(arg3 >> 0x10u, edx, edx, &pnx_callee_edx), 0u);
     t52 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-48));
     *out_esi = xi_ld32(pnx_sp0 + (-56));
@@ -778,7 +780,7 @@ E_1000189b:
     *out_edx = t56;
     t59 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    t60 = ((uint32_t (*)(void))(uintptr_t)0x1025e070u)();
+    t60 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
     t61 = machine_edx;
     if ((uint8_t)t60 == 0u)
     {
@@ -951,7 +953,7 @@ L_10001a5f: ;
 E_10001a5f:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    t102 = ((uint32_t (*)(void))(uintptr_t)0x1025e070u)();
+    t102 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
     if ((uint8_t)t102 == 0u)
     {
         eax = t102;

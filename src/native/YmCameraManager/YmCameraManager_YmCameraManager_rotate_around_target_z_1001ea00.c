@@ -4,15 +4,21 @@
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_fn_10028140_10028140.h"
 #include "Mat4_InvertOrthonormal_100283c0.h"
+#include "MathVector_Length3_10027600.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "Vec3_Set_10026e50.h"
+#include "YmCameraManager_rotate_around_target_z_inner_step_10027070.h"
+#include "fn_10026e90_10026e90.h"
 
 void YmCameraManager_YmCameraManager_rotate_around_target_z(struct YmCameraManager *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 144;
@@ -77,20 +83,20 @@ double d16;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), (uint32_t)(uintptr_t)(self + 0x50u));
+    (fn_10026e90((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), (uint32_t)(uintptr_t)(self + 0x50u), &pnx_callee_edx), 0u);
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-108), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u));
     xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-104)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027070u)((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), (uint32_t)(uintptr_t)(self + 0x44u));
+    (YmCameraManager_rotate_around_target_z_inner_step(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x44u)), 0u);
     t13 = in_ecx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
     *out_ecx = t13;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-100)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10027600u)((uint32_t)(uintptr_t)(pnx_sp0 + (-76)));
+    MathVector_Length3((uint32_t)(uintptr_t)(pnx_sp0 + (-76)), &pnx_callee_st, &pnx_callee_top, 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     d16 = xi_fpop(pnx_st, pnx_top);
@@ -120,7 +126,7 @@ double d16;
     t24 = ((uint32_t (*)(void))(uintptr_t)0x10021c10u)();
     t25 = machine_edx;
     *out_edx = t25;
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t26 = (MathVector_Nop(), 0u);
     t27 = machine_edx;
     *out_edx = t27;
     return;

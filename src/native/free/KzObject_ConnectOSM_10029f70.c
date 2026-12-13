@@ -4,10 +4,14 @@
 #include "KzOSM_fn_10025010_10025010.h"
 #include "KzOSM_fn_10029c90_10029c90.h"
 #include "KzOSM_fn_10029f00_10029f00.h"
+#include "KzObject_fn_100250f0_100250f0.h"
+#include "Mem_AllocDefault_1002c890.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
 uint32_t KzObject_ConnectOSM(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +40,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x1047d128u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(arg1);
+    t2 = (YmResourceFile_fn_10072fb0(arg1, &pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     if ((xi_ld8(XI_PTR(unsigned char *, t2) + (50)) & 0x7fu) == 0u)
@@ -60,7 +64,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x1c8u);
+    t5 = (Mem_AllocDefault(0x1c8u, edx, edx, &pnx_callee_edx), 0u);
     t6 = machine_edx;
     if (t5 == 0u) goto L_10029ff7;
     eax = t5;
@@ -77,7 +81,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100250f0u)(edi);
+    t9 = KzObject_fn_100250f0(XI_CAST(struct KzObject *, esi), edi);
     t10 = machine_edx;
     eax = t9;
     edx = t10;
@@ -94,7 +98,7 @@ L_10029fd8: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x3cu);
+    t11 = (Mem_AllocDefault(0x3cu, edx, edx, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     if (t11 == 0u) goto L_10029ff7;
     eax = t11;

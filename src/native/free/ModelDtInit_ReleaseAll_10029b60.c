@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029b60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ModelDtInit_ReleaseAll_10029b60.h"
+#include "ModelDtInit_ReleaseAll_noop_helper_10025be0.h"
 
 void ModelDtInit_ReleaseAll(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -27,7 +28,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0x10457148u;
 L_10029b66: ;
@@ -64,7 +65,7 @@ L_10029b66: ;
     t7 = machine_edx;
     *out_ecx = t6;
     *out_edx = t7;
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x10025be0u)();
+    t8 = (ModelDtInit_ReleaseAll_noop_helper(), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     t11 = ((uint32_t (*)(void))(uintptr_t)0x100389c0u)();

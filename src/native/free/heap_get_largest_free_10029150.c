@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029150.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "heap_get_largest_free_10029150.h"
+#include "MemBlock_FindLargestFreeSize_100289f0.h"
 
 void heap_get_largest_free(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +39,7 @@ uint32_t t1;
 L_10029164: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100289f0u)((XI_GLOBAL(uint32_t, 0x104570b4u)), (XI_GLOBAL(uint32_t, 0x104570b8u)));
+    MemBlock_FindLargestFreeSize((XI_GLOBAL(uint32_t, 0x104570b4u)), (XI_GLOBAL(uint32_t, 0x104570b8u)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t11 = machine_edx;
     *out_edx = t11;
     return;
@@ -44,7 +47,7 @@ L_1002917a: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104570b8u));
     t9 = (XI_GLOBAL(uint32_t, 0x104570b8u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100289f0u)((XI_GLOBAL(uint32_t, 0x104570b4u)), t9);
+    MemBlock_FindLargestFreeSize((XI_GLOBAL(uint32_t, 0x104570b4u)), t9, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t10 = machine_edx;
     *out_edx = t10;
     return;
@@ -52,14 +55,14 @@ L_10029190: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104570bcu));
     t7 = (XI_GLOBAL(uint32_t, 0x104570bcu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100289f0u)(t7, (XI_GLOBAL(uint32_t, 0x104570c0u)));
+    MemBlock_FindLargestFreeSize(t7, (XI_GLOBAL(uint32_t, 0x104570c0u)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t8 = machine_edx;
     *out_edx = t8;
     return;
 L_100291a7: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100289f0u)((XI_GLOBAL(uint32_t, 0x104570bcu)), (XI_GLOBAL(uint32_t, 0x104570c0u)));
+    MemBlock_FindLargestFreeSize((XI_GLOBAL(uint32_t, 0x104570bcu)), (XI_GLOBAL(uint32_t, 0x104570c0u)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t6 = machine_edx;
     *out_edx = t6;
     return;
@@ -67,7 +70,7 @@ L_100291bd: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104570d0u));
     t4 = (XI_GLOBAL(uint32_t, 0x104570d0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100289f0u)((XI_GLOBAL(uint32_t, 0x104570ccu)), t4);
+    MemBlock_FindLargestFreeSize((XI_GLOBAL(uint32_t, 0x104570ccu)), t4, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t5 = machine_edx;
     *out_edx = t5;
     return;
@@ -75,14 +78,14 @@ L_100291d3: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104570d4u));
     t2 = (XI_GLOBAL(uint32_t, 0x104570d4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100289f0u)(t2, (XI_GLOBAL(uint32_t, 0x104570d8u)));
+    MemBlock_FindLargestFreeSize(t2, (XI_GLOBAL(uint32_t, 0x104570d8u)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t3 = machine_edx;
     *out_edx = t3;
     return;
 L_100291ea: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100289f0u)((XI_GLOBAL(uint32_t, 0x104570c4u)), (XI_GLOBAL(uint32_t, 0x104570c8u)));
+    MemBlock_FindLargestFreeSize((XI_GLOBAL(uint32_t, 0x104570c4u)), (XI_GLOBAL(uint32_t, 0x104570c8u)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t12 = machine_edx;
     *out_edx = t12;
     return;

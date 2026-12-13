@@ -70,6 +70,7 @@ def main():
     print('installed units with a raw call to a NATIVE target: %d (pricing the first %d)'
           % (len(pop), min(LIMIT, len(pop))))
     still = fixed_rule = fixed_stale = nolit = refused = 0
+    regress = []
     reasons = collections.Counter()
     for e, hits in pop[:LIMIT]:
         lift = os.path.join(LIFTED, 'cow_%s.c' % e)
@@ -88,6 +89,11 @@ def main():
         ob = (old[0] if old else '') or ''
         if not lb:
             refused += 1
+            # is the REFUSAL attributable to this patch? If the sabotaged generator still ships the
+            # unit, my rule is what lost it, and the producer must not regenerate that row.
+            if ob and not lb:
+                regress.append((e, re.sub(r'0x[0-9a-f]+', '0xX',
+                                          (live[3] if live and len(live) > 3 else '') or '')[:90]))
             reasons['live refused: ' + re.sub(r'0x[0-9a-f]+', '0xX',
                                                (live[3] if live and len(live) > 3 else '') or '')[:70]] += 1
             continue
@@ -114,6 +120,10 @@ def main():
     print('   of which the patch alone is responsible (live differs from sabotaged): %d' % fixed_rule)
     print('   pure staleness (the current generator fixes it without this patch):      %d' % fixed_stale)
     print('   no vendor lift on disk: %d | live generator now refuses: %d' % (nolit, refused))
+    print('   of those refusals, %d are NOT this patch (the sabotaged generator refuses them too) and '
+          '%d ARE this patch' % (refused - len(regress), len(regress)))
+    for e, why in regress[:6]:
+        print('      REGRESSION %s %s' % (e, why))
     print('\nwhy the refused ones refuse:')
     for k, n in reasons.most_common(8):
         print('  %4d  %s' % (n, k))

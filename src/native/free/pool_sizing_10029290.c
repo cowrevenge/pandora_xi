@@ -2,6 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "pool_sizing_10029290.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "YmDataMcb_SysInit_wrapper_10028830.h"
+#include "YmDataMcb_SysInit_wrapper_a_10028810.h"
+#include "YmDataMcb_SysInit_wrapper_b_100287f0.h"
+#include "YmDataMcb_SysInit_wrapper_c_100287d0.h"
+#include "YmDataMcb_SysInit_wrapper_d_100287b0.h"
 
 uint32_t pool_sizing(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -145,7 +150,7 @@ E_1002932b:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-48)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100287b0u)(t10, edi - 0x80u);
+    t11 = (YmDataMcb_SysInit_wrapper_d(t10, edi - 0x80u, eax, ecx, edx), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0x9fff80u));
@@ -153,7 +158,7 @@ E_1002932b:
     *out_ecx = t12;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100287d0u)(edi + t10, 0x9fff80u);
+    t14 = (YmDataMcb_SysInit_wrapper_c(edi + t10, 0x9fff80u, eax, ecx, edx), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0xf80u));
@@ -162,7 +167,7 @@ E_1002932b:
     *out_ecx = t15;
     *out_edx = t16;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-64)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028810u)(t17, 0xf80u);
+    t18 = (YmDataMcb_SysInit_wrapper_a(t17, 0xf80u, eax, ecx, edx), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0xffff80u));
@@ -171,13 +176,13 @@ E_1002932b:
     *out_ecx = t19;
     *out_edx = t20;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-72)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100287f0u)(t21, 0xffff80u);
+    t22 = (YmDataMcb_SysInit_wrapper_b(t21, 0xffff80u, eax, ecx, edx), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0xf80u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t21 + 0x1000000u));
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028830u)(t21 + 0x1000000u, 0xf80u);
+    t25 = (YmDataMcb_SysInit_wrapper(t21 + 0x1000000u, 0xf80u, eax, ecx, edx), 0u);
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-36));
     *out_edi = xi_ld32(pnx_sp0 + (-40));

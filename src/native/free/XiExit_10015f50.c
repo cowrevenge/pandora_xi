@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10015f50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiExit_10015f50.h"
+#include "XiFileManager_fileSystemUninit_101c4680.h"
 
 void XiExit(uint32_t in_edx, uint32_t machine_edx)
 {
@@ -14,7 +15,7 @@ uint32_t ecx;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10662dccu));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(void))(uintptr_t)0x101c4680u)();
+        XiFileManager_fileSystemUninit(XI_CAST(unsigned char *, ecx));
         t1 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x10662dccu)) != 0u)
         {

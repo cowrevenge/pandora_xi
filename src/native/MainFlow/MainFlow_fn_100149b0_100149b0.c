@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MainFlow_fn_100149b0_100149b0.h"
 #include "NT_NT_SYS_modeGet_100db140.h"
+#include "WinMain_ShutdownActorsAndTables_10014c90.h"
 
 uint32_t MainFlow_fn_100149b0(struct MainFlow *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -38,7 +39,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x103601bcu))), &pnx_callee_eax), 0u);
     t2 = machine_edx;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10014c90u)();
+    t3 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), t2, &pnx_callee_eax), 0u);
     if ((uint8_t)t3 != 0u)
     {
         eax = t3;

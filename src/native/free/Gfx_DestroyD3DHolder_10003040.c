@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10003040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_DestroyD3DHolder_10003040.h"
+#include "Gfx_DestroyD3DHolder_noop_helper_100035a0.h"
 
 void Gfx_DestroyD3DHolder(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -15,7 +16,7 @@ uint32_t ecx;
         ecx = (XI_GLOBAL(uint32_t, 0x103d3cbcu));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(void))(uintptr_t)0x100035a0u)();
+        (Gfx_DestroyD3DHolder_noop_helper(), 0u);
         t1 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x103d3cbcu)) != 0u)
         {

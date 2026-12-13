@@ -1,6 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001d800.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzBm2_check_version_1001d800.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "Kz_check_version_noop_10017d50.h"
+#include "Mem_AllocDefault_1002c890.h"
+#include "TexMgr_Enqueue_1003ab80.h"
 #include "TexMgr_FindByName_1003aea0.h"
 #include "TexObj_CreateAndUpload_10039a30.h"
 #include "Util_Copy16Bytes_10039810.h"
@@ -90,7 +94,7 @@ E_1001d81f:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10017d50u)();
+    t2 = (Kz_check_version_noop(), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     t5 = xi_ld8(self + (48)) >> 4u & 7u;
@@ -104,7 +108,7 @@ E_1001d841:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    t10 = (ErrorReport_NoOpVarargsA(), 0u);
     t11 = machine_edx;
     eax = t10;
     edx = t11;
@@ -139,7 +143,7 @@ E_1001d871:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x48u);
+    t17 = (Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx), 0u);
     t18 = machine_edx;
     if (t17 == 0u)
     {
@@ -173,7 +177,7 @@ E_1001d88c:
     t22 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_edx = t22;
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003ab80u)(edi);
+    t23 = (TexMgr_Enqueue(edi, ecx, edx), 0u);
     t24 = machine_edx;
     *out_edx = t24;
     (YmResource_YmResource_add_root_ref(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
@@ -212,7 +216,7 @@ E_1001d831:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10017d50u)();
+    t6 = (Kz_check_version_noop(), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     t9 = xi_ld8(self + (48)) >> 4u & 7u;

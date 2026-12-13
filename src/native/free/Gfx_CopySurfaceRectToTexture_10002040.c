@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10002040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_CopySurfaceRectToTexture_10002040.h"
+#include "D3DXLoadSurfaceFromSurface_102d4535.h"
+#include "KO_MapLocation_fn_1000a6e0_1000a6e0.h"
 
 uint32_t Gfx_CopySurfaceRectToTexture(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -76,7 +84,7 @@ E_10002040:
     *out_edx = in_edx;
     t3 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-12)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000a6e0u)(t2, t1, 0u, 0u, 1u);
+    t4 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, t3), t2, t1, 0u, 0u, 1u, 0u, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 != 0u)
@@ -97,7 +105,7 @@ E_10002077:
     *out_edx = edx;
     t7 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000a6e0u)(0x200u, 0x200u, eax, eax, 1u);
+    t8 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, t7), 0x200u, 0x200u, eax, eax, 1u, 0u, 0u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t9 = in_ecx;
     t10 = machine_edx;
     if (t8 == 0u)

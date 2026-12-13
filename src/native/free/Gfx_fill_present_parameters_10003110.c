@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10003110.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_fill_present_parameters_10003110.h"
+#include "App_SetErrorCode_100164c0.h"
 
 uint32_t Gfx_fill_present_parameters(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -70,7 +71,7 @@ E_1000316b:
     xi_st32(pnx_sp0 + (-228), (uint32_t)(0x7d0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (224), xi_ld32(pnx_sp0 + (-224)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100164c0u)(0x7d0u);
+    t4 = (App_SetErrorCode(0x7d0u), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -84,7 +85,7 @@ E_10003192:
     xi_st32(pnx_sp0 + (-228), (uint32_t)(0x7d1u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (224), xi_ld32(pnx_sp0 + (-224)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100164c0u)(0x7d1u);
+    t5 = (App_SetErrorCode(0x7d1u), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -94,7 +95,7 @@ E_100031ad:
     xi_st32(pnx_sp0 + (-228), (uint32_t)(0x7d0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (224), xi_ld32(pnx_sp0 + (-224)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100164c0u)(0x7d0u);
+    t6 = (App_SetErrorCode(0x7d0u), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

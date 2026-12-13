@@ -3,6 +3,7 @@
 #include "Dbg_DrawAxesAt_100266c0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 #include "KzObject_GetPos_10027cf0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "matrix44_set_identity_100279b0.h"
 
@@ -128,13 +129,13 @@ uint32_t t1;
     t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)));
     t22 = machine_edx;
     *out_edx = t22;
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t23 = (MathVector_Nop(), 0u);
     t24 = machine_edx;
     *out_edx = t24;
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t25 = (MathVector_Nop(), 0u);
     t26 = machine_edx;
     *out_edx = t26;
-    t27 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t27 = (MathVector_Nop(), 0u);
     t28 = machine_edx;
     *out_edx = t28;
     return;

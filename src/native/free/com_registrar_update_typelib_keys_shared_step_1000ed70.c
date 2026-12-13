@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000ed70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "com_registrar_update_typelib_keys_shared_step_1000ed70.h"
+#include "com_registrar_update_typelib_keys_shared_step_1000ed70.h"
 
 uint32_t com_registrar_update_typelib_keys_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[392];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 352;
@@ -160,7 +166,7 @@ E_1000edea:
 E_1000ee12:
     if (eax != 0u)
     {
-    edi = (uint32_t)(uintptr_t)(self);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1000ee54;
     }
 L_1000ee16: ;
@@ -169,7 +175,7 @@ E_1000ee16:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-288)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000ed70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)));
+    t11 = com_registrar_update_typelib_keys_shared_step(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-280))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-280)), edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t12 = in_ecx;
     t13 = in_edx;
     eax = t11;

@@ -3,6 +3,7 @@
 #include "movie_dir_resolve_100139e0.h"
 #include "App_AdvanceSeqStep_10010d00.h"
 #include "CXiOpening_ctor_alt_100186c0.h"
+#include "Mem_AllocDefault_1002c890.h"
 #include "OpeningSubtitle_IsStateFour_10018840.h"
 #include "fn_10312090_10312090.h"
 #include "fn_10313560_10313560.h"
@@ -94,7 +95,7 @@ L_10013a71: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x128u);
+    t14 = (Mem_AllocDefault(0x128u, edx, edx, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     if (t14 == 0u)
     {

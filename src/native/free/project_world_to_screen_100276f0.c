@@ -2,11 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "project_world_to_screen_100276f0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
+#include "Mat4_TransformCoordInPlace_10028320.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "fn_10026e90_10026e90.h"
 
 void project_world_to_screen(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[276];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 236;
@@ -66,18 +72,18 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-200), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-204), (uint32_t)(arg1));
     *out_edx = arg2;
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(arg1, arg2);
+    t12 = (fn_10026e90(arg1, arg2, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-200), (uint32_t)(arg1));
     *out_edx = t13;
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028320u)(arg1);
+    t14 = (Mat4_TransformCoordInPlace(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))), arg1, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t15 = machine_edx;
     *out_edx = t15;
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t16 = (MathVector_Nop(), 0u);
     t17 = machine_edx;
     *out_edx = t17;
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t18 = (MathVector_Nop(), 0u);
     t19 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     return;
 }

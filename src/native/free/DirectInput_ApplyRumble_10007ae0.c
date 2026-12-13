@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10007ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DirectInput_ApplyRumble_10007ae0.h"
+#include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "DirectInput_ApplyRumble_inner_step_10008ed0.h"
 
 uint32_t DirectInput_ApplyRumble(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -184,7 +189,7 @@ E_10007d74:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-12)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10014cf0u)();
+    t6 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
@@ -289,7 +294,7 @@ E_10007bb6:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-76)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10014cf0u)();
+    t21 = CTkInputCtrl_fn_10014cf0(eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     d24 = xi_fpop(pnx_st, pnx_top);
@@ -409,7 +414,7 @@ E_10007df2:
     t15 = xi_ld32(self + (3228));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10008ed0u)(t15, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)));
+    DirectInput_ApplyRumble_inner_step(0u, t15, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), eax, &pnx_callee_eax);
     loc_4 = xi_ld32(pnx_sp0 + (-4));
 L_10007e0f: ;
 E_10007e0f:

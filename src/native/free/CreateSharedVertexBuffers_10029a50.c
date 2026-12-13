@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CreateSharedVertexBuffers_10029a50.h"
+#include "CreateSharedVertexBuffers_noop_helper_10025bd0.h"
 #include "matrix44_set_identity_100279b0.h"
 
 void CreateSharedVertexBuffers(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -121,7 +122,7 @@ L_10029b3e: ;
     t23 = machine_edx;
     *out_ecx = t22;
     *out_edx = t23;
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x10025bd0u)();
+    t24 = (CreateSharedVertexBuffers_noop_helper(), 0u);
     t25 = in_ecx;
     t26 = machine_edx;
     *out_edx = t26;

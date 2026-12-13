@@ -6,6 +6,7 @@
 #include "KzObject_SetPosFromVec_10028200.h"
 #include "KzObject_SetScale_10027b30.h"
 #include "Mat4_InvertOrthonormal_100283c0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 
 void Dbg_DrawViewAxisGizmo(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -211,13 +212,13 @@ uint32_t t1;
     t35 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
     t36 = in_edx;
     *out_edx = t36;
-    t37 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t37 = (MathVector_Nop(), 0u);
     t38 = in_edx;
     *out_edx = t38;
-    t39 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t39 = (MathVector_Nop(), 0u);
     t40 = in_edx;
     *out_edx = t40;
-    t41 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t41 = (MathVector_Nop(), 0u);
     t42 = in_edx;
     *out_edx = t42;
     return;

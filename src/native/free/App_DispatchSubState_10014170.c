@@ -2,10 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "App_DispatchSubState_10014170.h"
 #include "App_SubStateAdvance_100142a0.h"
+#include "App_SubStateInitCamera_10014200.h"
+#include "CAtelIdleTask_ctor_100142b0.h"
+#include "Game_InGameSubState0_100141c0.h"
 
 uint32_t App_DispatchSubState(unsigned char *self, uint32_t in_edx, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,13 +42,13 @@ uint32_t eax;
 L_10014180: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x100141c0u)();
+    t6 = (uint32_t)(uintptr_t)(Game_InGameSubState0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, &pnx_callee_edx));
     eax = t6;
 L_10014185: ;
     return eax & 0xffffff00u;
 L_10014188: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10014200u)();
+    t5 = (uint32_t)(uintptr_t)((App_SubStateInitCamera((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), in_edx, &pnx_callee_eax), 0u));
     return t5 & 0xffffff00u;
 L_10014190: ;
     *out_eax = eax;
@@ -52,7 +58,7 @@ L_10014190: ;
 L_10014198: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100142b0u)();
+    t3 = CAtelIdleTask_ctor(0u, eax, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     return t3 & 0xffffff00u;
 L_100141a0: ;
     *out_eax = eax;

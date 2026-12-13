@@ -4,9 +4,11 @@
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_SetPosFromVec_10028200.h"
 #include "Mat4_InvertOrthonormal_100283c0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "Vec3_Set_10026e50.h"
 
 void YmCameraManager_YmCameraManager_rotate_around_target_x(struct YmCameraManager *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -73,7 +75,7 @@ double d15;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
     *out_edx = arg1;
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026e50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), arg1, 0u, 0u);
+    t11 = (Vec3_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))), arg1, 0u, 0u), 0u);
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
     *out_edx = t12;
@@ -98,7 +100,7 @@ double d15;
     self->field_0x58 = (float)((float)d20);
 ;
     *out_edx = t14;
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t21 = (MathVector_Nop(), 0u);
     t22 = machine_edx;
     *out_edx = t22;
     return;

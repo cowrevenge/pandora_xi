@@ -3,6 +3,7 @@
 #include "AppMainLoop_ForwardMouseMove_10001d90.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 #include "CTkMouse_OnMouseMove_10124640.h"
+#include "FontGlyphCache_AddToCounter_1025e230.h"
 
 void AppMainLoop_ForwardMouseMove(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -50,6 +51,6 @@ L_10001dd8: ;
     t8 = t7 + (t7 >> 0x1fu);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1025e230u)(t8);
+    (FontGlyphCache_AddToCounter(t8), 0u);
     return;
 }

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10025330.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ProjTex_BeginPass_10025330.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
 
@@ -59,7 +60,7 @@ uint32_t eax;
     edx = t1;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t2 = (MathVector_Nop(), 0u);
     return t2 & 0xffffff00u;
 L_10025358: ;
     XI_GLOBAL(uint32_t, 0x10456e58u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
@@ -212,7 +213,7 @@ L_10025358: ;
     t32 = (XI_GLOBAL(uint32_t, 0x10456e50u));
     t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0)), t31, 0x3cu, t32);
     t34 = machine_edx;
-    t35 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t35 = (MathVector_Nop(), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-68));
     return (t35 & 0xffffff00u) | 1u;
     return eax;

@@ -1,9 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10024020.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SkinVerticesFinish_Commit_step_vec3_sub_10024020.h"
+#include "KzCloth_GetIntersectionCollision_10024410.h"
+#include "MathVector_Length3_10027600.h"
+#include "SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_100243c0.h"
+#include "SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b_10024220.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "YmCameraManager_fn_100274b0_100274b0.h"
+#include "vec3_add_inplace_10026f20.h"
+#include "vec3_sub_10027120.h"
 
 void SkinVerticesFinish_Commit_step_vec3_sub(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[172];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 132;
@@ -182,7 +194,7 @@ E_10024100:
         *out_eax = t14;
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-        t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), t14, ebx);
+        t15 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), XI_CAST(uint32_t *, t14), XI_CAST(uint32_t *, ebx)), 0u);
         t16 = in_ecx;
         eax = t15;
         ecx = t16;
@@ -191,7 +203,7 @@ E_10024110:
         *out_ecx = ecx;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-88)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10027600u)((uint32_t)(uintptr_t)(pnx_sp0 + (-48)));
+        MathVector_Length3((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), &pnx_callee_st, &pnx_callee_top, 0u);
         t17 = in_ecx;
         t18 = in_edx;
         d19 = xi_fpop(pnx_st, pnx_top);
@@ -202,7 +214,7 @@ E_1002411a:
         arg_0x8 = (float)((float)x0);
         xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
         xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-92)));
-        t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100274b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)));
+        t20 = (YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         eax = t20;
 E_10024128:
         ebp = arg_0x1c;
@@ -249,7 +261,7 @@ E_10024166:
             xi_st32(pnx_sp0 + (-84), (uint32_t)(esi));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-36)));
+            (vec3_add_inplace(XI_CAST(uint32_t *, esi), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)))), 0u);
             t26 = in_edx;
             edx = t26;
 E_10024171: ;
@@ -271,7 +283,7 @@ E_100241a2:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-        t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(loc_54, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)));
+        t27 = (vec3_add_inplace(XI_CAST(uint32_t *, loc_54), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)))), 0u);
         t28 = in_edx;
         eax = t27;
         edx = t28;
@@ -300,7 +312,7 @@ E_100241c2:
             xi_st32(pnx_sp0 + (-84), (uint32_t)(ebx));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-            t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)(ebx, t30);
+            t31 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, ebx), t30, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
             eax = t31;
 E_100241cd: ;
         }

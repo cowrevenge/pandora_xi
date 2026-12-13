@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001d240.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Model_BeginTranslucentPass_1001d240.h"
+#include "KO_MapLocation_fn_100096b0_100096b0.h"
 #include "KO_MapLocation_fn_10009e20_10009e20.h"
+#include "KO_MapLocation_fn_1000a1d0_1000a1d0.h"
 
 uint32_t Model_BeginTranslucentPass(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -73,9 +75,9 @@ L_1001d268: ;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
         t4 = (KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t3, t2, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t5 = in_edx;
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100096b0u)(0u, 0u, 1u, 0u, 0x3f800000u, 0u);
+        t6 = (KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t5, t5, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t7 = in_edx;
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000a1d0u)(0u, 0u);
+        t8 = (KO_MapLocation_fn_1000a1d0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, t7), 0u);
         eax = t8;
     }
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (344)) != 0u)
@@ -96,7 +98,7 @@ L_1001d268: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t11 = (KO_MapLocation_fn_10009e20(XI_CAST(struct KO_MapLocation *, ecx), t10, t9, eax, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t12 = in_edx;
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100096b0u)(0u, 0u, 1u, 0u, 0x3f800000u, 0u);
+    t13 = (KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t12, t12, &pnx_callee_eax, &pnx_callee_edx), 0u);
     xi_st8(self + (4), (uint8_t)(1u));
     return (t13 & 0xffffff00u) | 1u;
 L_1001d311: ;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10005720.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CApp_ctor_inner_step_10005720.h"
+#include "CApp_ctor_inner_step_inner_step_10008e70.h"
 
 void CApp_ctor_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -31,7 +32,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10008e70u)();
+    (CApp_ctor_inner_step_inner_step((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);
     t1 = machine_edx;
     if (xi_ld32(self + (144)) == 0u)
     {

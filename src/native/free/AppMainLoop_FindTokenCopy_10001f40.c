@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10001f40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AppMainLoop_FindTokenCopy_10001f40.h"
+#include "fn_10311ef0_10311ef0.h"
 
 uint32_t AppMainLoop_FindTokenCopy(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,7 +50,7 @@ unsigned af;
     t1 = ~ecx - 1u;
     *out_ecx = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(edx, arg1);
+    t2 = fn_10311ef0(0u, edx, arg1, eax, in_ecx, edi, edx, esi, eax, edx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = in_ecx;
     t4 = in_edx;
     if (t2 == 0u) goto L_10001fd0;
@@ -55,7 +60,7 @@ unsigned af;
     *out_ecx = ecx;
     t5 = (XI_GLOBAL(uint32_t, 0x103d3c88u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(t5, arg1);
+    t6 = fn_10311ef0(0u, t5, arg1, t5, in_ecx, edi, edx, esi, t5, edx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t7 = in_ecx;
     t8 = in_edx;
     if (t6 == 0u) goto L_10001fd0;
@@ -82,7 +87,7 @@ L_10001f83: ;
     if ((uint8_t)ecx == 0x39u) goto L_10001fd5;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(eax + 1u, arg1);
+    t9 = fn_10311ef0(0u, eax + 1u, arg1, eax + 1u, in_ecx, edi, edx, esi, eax + 1u, edx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t10 = in_ecx;
     t11 = in_edx;
     if (t9 != 0u)

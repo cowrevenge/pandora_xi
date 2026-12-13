@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10014c60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Camera_wraps_DeleteLowPriority_10014c60.h"
+#include "YmMcb_DeleteLowPriority_10029390.h"
 
 void Camera_wraps_DeleteLowPriority(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -21,7 +22,7 @@ L_10014c6f: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10029390u)(esi);
+        t1 = (YmMcb_DeleteLowPriority(esi, eax, 0u, edx, esi), 0u);
         t2 = machine_edx;
         if ((int32_t)(esi + 8u) < (int32_t)0x10350210u)
         {

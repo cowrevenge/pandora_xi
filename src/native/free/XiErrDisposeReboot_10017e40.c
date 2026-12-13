@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiErrDisposeReboot_10017e40.h"
 #include "CIwOkMenu_SetErrorString_1023c160.h"
+#include "NT_NT_SYS_modeSet_100db170.h"
 
 void XiErrDisposeReboot(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -184,7 +185,7 @@ E_10017efa:
                     *out_ebx = ebx;
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (1024), xi_ld32(pnx_sp0 + (-1024)));
-                    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100db170u)(0x15u, 0u);
+                    t10 = NT_NT_SYS_modeSet(XI_CAST(struct NT *, ecx), 0x15u, 0u, edx, edx, &pnx_callee_edx);
                     t11 = machine_edx;
                     eax = t10;
                     edx = t11;

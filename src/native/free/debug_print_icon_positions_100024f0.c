@@ -3,6 +3,7 @@
 #include "debug_print_icon_positions_100024f0.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "XiControlActor_fn_100026c0_100026c0.h"
 #include "fn_10312031_10312031.h"
 #include "fn_10312090_10312090.h"
 
@@ -54,7 +55,7 @@ uint32_t cf;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-296), xi_ld32(pnx_sp0 + (-260)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100026c0u)();
+    t1 = (XiControlActor_fn_100026c0(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)

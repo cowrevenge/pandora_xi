@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
+#include "Mem_GetPtrMinus0x20_10028730.h"
 
 void Mem_FreeBlockMergeNeighbours(uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,7 +20,7 @@ uint32_t eax;
     uint32_t t6;
     t1 = arg_0x4;
     *out_edx = in_edx;
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10028730u)(t1);
+    t2 = (Mem_GetPtrMinus0x20(t1, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     arg_0x4 = (uint32_t)(t2);
     edx = t3;

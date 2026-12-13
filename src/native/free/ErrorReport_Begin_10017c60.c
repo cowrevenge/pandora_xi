@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ErrorReport_Begin_10017c60.h"
 #include "ErrorReport_Step_10017c20.h"
+#include "app_get_bg_height_10015690.h"
+#include "app_get_bg_width_10015680.h"
 
 void ErrorReport_Begin(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -57,7 +60,7 @@ E_10017c60:
     *out_ecx = arg2;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-44)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10015680u)();
+    t1 = (app_get_bg_width(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = in_edx;
     eax = t1;
@@ -68,7 +71,7 @@ E_10017c92:
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint16_t)eax));
     *out_eax = (uint16_t)eax;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10015690u)();
+    t4 = (app_get_bg_height(&pnx_callee_eax), 0u);
     eax = t4;
 E_10017ca4:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));

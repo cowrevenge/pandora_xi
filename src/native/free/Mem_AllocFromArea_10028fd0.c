@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028fd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mem_AllocFromArea_10028fd0.h"
+#include "MemBlock_AllocFromBack_10028930.h"
+#include "MemBlock_AllocFromFront_10028850.h"
+#include "XiErrDispose_100182e0.h"
 
 uint32_t Mem_AllocFromArea(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -70,7 +77,7 @@ L_10028ff6: ;
     t25 = (XI_GLOBAL(uint32_t, 0x104570b8u));
     t26 = (XI_GLOBAL(uint32_t, 0x104570b4u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10028930u)(0x20u, t26, t25);
+    t27 = MemBlock_AllocFromBack(0x20u, t26, t25, eax, ecx, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t28 = in_ecx;
     t29 = in_edx;
     if (t27 == 0u)
@@ -113,7 +120,7 @@ L_1002904d: ;
     t16 = (XI_GLOBAL(uint32_t, 0x104570bcu));
     t17 = (XI_GLOBAL(uint32_t, 0x104570c0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10028930u)(0x20u, t16, t17);
+    t18 = MemBlock_AllocFromBack(0x20u, t16, t17, eax, ecx, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t19 = in_edx;
     if (t18 == 0u)
     {
@@ -130,7 +137,7 @@ L_10029078: ;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104570bcu));
     t13 = (XI_GLOBAL(uint32_t, 0x104570bcu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10028930u)(0x20u, t13, (XI_GLOBAL(uint32_t, 0x104570c0u)));
+    t14 = MemBlock_AllocFromBack(0x20u, t13, (XI_GLOBAL(uint32_t, 0x104570c0u)), eax, ecx, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t15 = in_edx;
     if (t14 == 0u)
     {
@@ -149,7 +156,7 @@ L_100290a4: ;
     t8 = (XI_GLOBAL(uint32_t, 0x104570d0u));
     t9 = (XI_GLOBAL(uint32_t, 0x104570ccu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10028930u)(0x20u, t9, t8);
+    t10 = MemBlock_AllocFromBack(0x20u, t9, t8, eax, ecx, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t11 = in_ecx;
     t12 = in_edx;
     if (t10 == 0u)
@@ -171,7 +178,7 @@ L_100290cb: ;
     t3 = (XI_GLOBAL(uint32_t, 0x104570d4u));
     t4 = (XI_GLOBAL(uint32_t, 0x104570d8u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10028930u)(0x20u, t3, t4);
+    t5 = MemBlock_AllocFromBack(0x20u, t3, t4, eax, ecx, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = in_ecx;
     t7 = in_edx;
     if (t5 == 0u)
@@ -193,7 +200,7 @@ L_100290f2: ;
     t30 = (XI_GLOBAL(uint32_t, 0x104570c8u));
     t31 = (XI_GLOBAL(uint32_t, 0x104570c4u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t32 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10028930u)(0x20u, t31, t30);
+    t32 = MemBlock_AllocFromBack(0x20u, t31, t30, eax, ecx, 0u, edx, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t33 = in_ecx;
     t34 = in_edx;
     if (t32 == 0u)
@@ -211,7 +218,7 @@ L_100290f2: ;
 L_1002911a: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(0x7d2u);
+    (XiErrDispose(0x7d2u, eax, ecx, edx), 0u);
     t35 = in_edx;
     edx = t35;
 L_10029127: ;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_fn_1001dbd0_1001dbd0.h"
 #include "TexMgr_FindByName_1003aea0.h"
+#include "TexObj_Release_100399d0.h"
 #include "Util_Copy16Bytes_10039810.h"
 
 void YmScheduler_fn_1001dbd0(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -51,7 +52,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            t4 = ((uint32_t (*)(void))(uintptr_t)0x100399d0u)();
+            t4 = (TexObj_Release(XI_CAST(unsigned char *, eax), eax, edx, &pnx_callee_edx), 0u);
             t5 = machine_edx;
             eax = t4;
             edx = t5;

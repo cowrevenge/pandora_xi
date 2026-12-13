@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10002130.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_ProbeDeviceCaps_10002130.h"
+#include "AppMainLoop_SwapRedBlue_10002440.h"
 
 uint32_t Gfx_ProbeDeviceCaps(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -284,7 +286,7 @@ E_10002250:
     *out_edx = edx;
     t27 = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002440u)((uint32_t)(int8_t)t27);
+    t28 = (AppMainLoop_SwapRedBlue((uint32_t)(int8_t)t27, &pnx_callee_eax), 0u);
     t29 = in_ecx;
     t30 = in_edx;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t28));
@@ -337,7 +339,7 @@ E_100022a7:
         *out_edx = xi_ld16(XI_PTR(unsigned char *, edi) + (0)) & 0x3e0u;
         t23 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-        t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002440u)(t22);
+        t24 = (AppMainLoop_SwapRedBlue(t22, &pnx_callee_eax), 0u);
         t25 = in_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t24));
         if (ebx != 1u)
@@ -388,7 +390,7 @@ E_10002321:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-        t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002440u)(t17);
+        t18 = (AppMainLoop_SwapRedBlue(t17, &pnx_callee_eax), 0u);
         t19 = in_ecx;
         t20 = in_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t18));
@@ -442,7 +444,7 @@ E_1000237a:
         *out_edx = edx;
         t13 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002440u)(t13);
+        t14 = (AppMainLoop_SwapRedBlue(t13, &pnx_callee_eax), 0u);
         t15 = in_ecx;
         t16 = in_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t14));

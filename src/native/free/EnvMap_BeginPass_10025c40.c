@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EnvMap_BeginPass_10025c40.h"
 #include "Mat4_PreMultiply_10027e90.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "TexRef_SetTexture_10075960.h"
 #include "matrix44_set_identity_100279b0.h"
 
 uint32_t EnvMap_BeginPass(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -70,7 +72,7 @@ uint32_t eax;
     edx = t2;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t3 = (MathVector_Nop(), 0u);
     return t3 & 0xffffff00u;
 L_10025c67: ;
     XI_GLOBAL(uint32_t, 0x10456e80u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
@@ -90,7 +92,7 @@ L_10025c67: ;
         xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
         *out_edx = arg2;
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10075960u)(0u);
+        (TexRef_SetTexture(XI_CAST(unsigned char *, eax + 0x30u), 0u), 0u);
         t5 = machine_edx;
         edx = t5;
     }
@@ -282,7 +284,7 @@ L_10025c67: ;
     t36 = (XI_GLOBAL(uint32_t, 0x10456e8cu));
     t37 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (200))))(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0)), t35, 0x3cu, t36);
     t38 = machine_edx;
-    t39 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t39 = (MathVector_Nop(), 0u);
     return (t39 & 0xffffff00u) | 1u;
     return eax;
 }

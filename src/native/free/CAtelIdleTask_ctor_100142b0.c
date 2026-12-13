@@ -4,6 +4,7 @@
 #include "App_AdvanceSeqStep_10010d00.h"
 #include "CMoTask_Constructor_10074740.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "FsGameIn_101ab730.h"
 
 uint32_t CAtelIdleTask_ctor(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -48,7 +49,7 @@ E_100142b0:
     *out_eax = t3;
     *out_ecx = t1;
     *out_edx = t2;
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x101ab730u)();
+    t4 = (FsGameIn(edx, edx, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     *out_edx = t6;

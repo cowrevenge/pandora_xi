@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10022120.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Actor_GetPercentScaleByIndex_10022120.h"
+#include "ErrorReport_NoOpVarargsB_10017d30.h"
 
 uint32_t Actor_GetPercentScaleByIndex(unsigned char *self, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
@@ -17,7 +18,7 @@ uint32_t eax;
     if ((int32_t)eax >= 0) goto L_1002213f;
 L_10022130: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d30u)();
+    (ErrorReport_NoOpVarargsB(), 0u);
     eax = 0u;
 L_1002213f: ;
     if (xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0xau)) != 0xffu)

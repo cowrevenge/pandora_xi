@@ -3,7 +3,9 @@
 #include "Gfx_TransformWorldToView_100277e0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 #include "KzObject_fn_10028140_10028140.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "fn_10026e90_10026e90.h"
 
 void Gfx_TransformWorldToView(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -52,15 +54,15 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-140), (uint32_t)(arg1));
     *out_eax = arg2;
     *out_edx = t7;
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(arg1, arg2);
+    t8 = (fn_10026e90(arg1, arg2, &pnx_callee_edx), 0u);
     t9 = machine_edx;
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1));
     *out_edx = t9;
     t10 = (KzObject_fn_10028140(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t11 = machine_edx;
     *out_edx = t11;
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t12 = (MathVector_Nop(), 0u);
     t13 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     return;
 }
