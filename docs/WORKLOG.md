@@ -5191,6 +5191,78 @@ frame route exists.
 beyond a push or a slot` 58; `touches [sp0], the return address` 50; `ambiguous this pointer` 42.
 
 <!-- PANDORA-PASS-92:END -->
+<!-- PANDORA-PASS-93:BEGIN -->
+
+## Pass 93 - a tail call may read the callee's stack arguments out of this unit's own frame (+14 native)
+
+**Why this class.** The pass-92 panel left 1,340 not-installed rows; the largest mechanism still alive was
+the tail-call twin of pass 91's arity class - **110 rows** saying `callee 0xX declares N positional input(s),
+the cow_tailcall call supplies M`. Pass 91's written-before-read proof covered only 9 of them, so I priced
+the residue on a different evidence source and found the class was not missing values at all: it was missing
+a route. A `cow_tailcall` site carries only (g, target, eax, ecx, edx) - a `jmp` pushes nothing - yet the
+callee's own lifted adapter states exactly where each declared parameter comes from:
+
+    vendor/cow_ffxi_disassembly/src/lifted/cow_10074e60.c
+        24:  const uint32_t arg1 = rd32(sp0 + 0x4u);
+        25:  const uint32_t arg2 = rd32(sp0 + 0x8u);
+    vendor/cow_ffxi_disassembly/src/lifted/cow_10265a50.c
+        param_1 = rd32((uint32_t)(sp0 + 4u + 0x0u));  param_2 = rd32((uint32_t)(sp0 + 4u + 0x4u)); ...
+
+Because the call is a `jmp`, esp was never touched, so `[esp+0xN]` at the callee's entry is still
+`[sp0+0xN]` of THIS unit's frame. Pass 78 already reads exactly that - for a bridge, and keyed on the name
+`arg_0xN`. These positions carry the callee's own words (`arg1`, `param_2`), so the name route missed them
+even though the callee had already said where they live.
+
+**The rule, as five hunks - and the two that are pure wiring.**
+  - A. `callee_param_frame_offset(entry, name)` parses the callee's adapter statement and admits ONE shape:
+    a 32-bit read of `sp0 + A (+ B)`, both constants, aligned, 4 <= N < 0x10000. No register in the
+    expression, no computed base, cached, and **fail closed** - anything looser returns None and the row
+    keeps the refusal it has. (The `+ B` sum was added *after* `build/residual_93.py` read the units and
+    showed the lifts spell the word as `sp0 + 4u + 0x4u`; my first version admitted only `+ 0x0`, so
+    exactly one parameter per callee named and the class looked 4x smaller than it is.)
+  - B. `fill_reg_tail`: on a tail call, a declared parameter whose offset the statement gives is read with
+    `xi_ld32(pnx_sp0 + N)` - and the frame buffer's span/used bookkeeping moves with the access, or the call
+    compiles and reads past the end of `pnx_frame` at runtime.
+  - C. the register-passing pool gate stops pre-empting the filler for `cow_tailcall` / `cow_call_regs` /
+    `cow_fastcall` when the callee's header covers the demanded positions; the filler keeps the right to
+    refuse, with its own reason.
+  - D. **the wiring bug**: the direct call path passed `pushed=list(explicit)` - empty for a tail call -
+    and never `tail_frame`, so pass 78's frame route was unreachable from the path that most needed it.
+  - E. and pass 91's gate had to accept `cow_tailcall` too: it is not in the positional helper family
+    precisely *because* a jmp has no left-to-right list - which is exactly why the delegation belongs there.
+
+**Controls (seven arms, all pass).** Population 39 priced rows; **14 units ship and all 14 only because of
+the rule**, 0 regressions; shape inspected 14 rule-changed rows and 25 frame reads, each justified by the
+callee's own text through one of the two routes; predicate on known answers including the sum spelling
+(`param_2 -> 8`), `self` (not a pushed word), a name the adapter never assigns, an absent lifted unit, and
+six parser cases driven through the module's own cache; can-fail 59 rows that shipped clean with the rule
+off kept identical text, 0 moved; **40 installed gold units byte-identical**; 12 compile attempts at x64 and
+x86 on rule-only units, 0 failed.
+
+**My instruments lied three times before the rule was believed, and each was fixed in the instrument.**
+(1) `m.group(2)` did not exist - the second constant sat in a non-capturing group - and my own
+`except Exception` swallowed the IndexError so the helper returned None for everything: the **predicate**
+arm caught it, which is what it is for. (2) A hunk put `need = declared - len(supplied)` inside the
+`if ent.get('self'):` block, so `cow_call_regs` rows raised `UnboundLocalError`: the **can-fail** arm caught
+it by reporting rows that shipped clean with the rule off and then moved. (3) The **shape** arm blamed the
+unit's own push/pop bookkeeping (`xi_st32(pnx_sp0 + (0), ...)`) on the rule and reported 8 phantom defects;
+it now looks only inside a callee's argument list, and the phantom class went to zero. A fourth, in the
+patch script itself: an edit that joined the docstring to its `def` line, caught by the script's
+`compile()` gate before the file was written.
+
+**Releases and what is left.** 14 units released (0 withdrawn). The 25 rows still refused now name
+honest causes rather than a missing route: 10 `a tail call to 0xX cannot give this unit what it must return`,
+8 `a tail call leaves N register output(s) ... the callee does not declare all of them as out_ parameters`,
+2 dependency, 2 register-spelling - which is pass 94's class.
+
+**Next, in order.** the tail-call return shape (10 rows: callee returns u32 while this unit returns void is
+a call plus a discarded value; the reverse needs pass 88's `callee_never_writes_reg` proof plus the
+shim-seeded `out_eax`, so it is two rules, not one); `esp used beyond a push or a slot` 58; `an indirect
+bridge with a LITERAL target` 55 (verify the over-supply bound before writing); `touches [sp0], the return
+address` 50; `ambiguous this pointer` 42; `in_fcw/out_fcw` 34 on callee 0x102e2005.
+
+<!-- PANDORA-PASS-93:END -->
+
 
 
 

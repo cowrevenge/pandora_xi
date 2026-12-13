@@ -1,35 +1,35 @@
 {
-  "class": "pass 92 the register-spelling family: saved_<reg> admitted as the caller value of that register, gated on the vendor lifted unit saying saved_R = g->R",
-  "native_delta": 105,
+  "class": "pass 93 the tail-call positional family (110 live rows): the callee own adapter statement names the word, and because the call is a jmp it is read from this unit own frame",
+  "native_delta": 14,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 214,
-  "units_released": 105,
-  "withdrawn": 12,
+  "rows_asked": 39,
+  "units_released": 14,
+  "withdrawn": 0,
   "measured": {
-    "ships_clean": 94,
-    "only_because_of_rule": 94,
+    "ships_clean": 14,
+    "only_because_of_rule": 14,
     "regressions": 0,
     "gold_byte_identical": "40/40",
-    "compile_attempts": "20 at x64 and x86, 0 failed",
+    "compile_attempts": "12 at x64 and x86, 0 failed",
     "can_fail": "59 identical, 0 moved",
-    "shape": "39 rows inspected, 27 positions served by the proof, 0 defects"
+    "shape": "14 changed rows, 25 frame reads, each justified by the callee text"
   },
   "board": {
-    "native": 19987,
+    "native": 20001,
     "universe": 21505,
-    "native_pct": 92.9,
+    "native_pct": 93.0,
     "judged_gold": 4846,
-    "dll": "LINKED (20,769 objects)",
+    "dll": "LINKED (20,789 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20165
+    "units_on_disk": 20179
   },
-  "findings": "fill_reg_tail recognises a callee register slot under five spellings and the sixth one the vendor uses, saved_R, was never added: 119 live rows name it, 99 with every unnameable position of that shape. Unlike callee_/entry_ (names this toolchain wrote, so the name is the evidence), saved_ is Ghidra vocabulary, so the rule demands the lifted unit state it - cow_101598a0.c:15 const uint32_t saved_edx = g->edx; with g->edx = saved_edx; at :27 - read only, cached, fail closed, seven GPRs only (which excludes saved_esp, frame bookkeeping). 94 of 94 ships attributable, 0 regressions, 40 gold byte-identical, 59 can-fail rows unmoved, 20 compile attempts clean. The dependency lane is dry: 82 queued callees released 1 (withdrawn for an sp0 slot) and 20 gating callees have no vendor lift at all, so with vendor read only that lane is a vendor decision now. Priced pass 93: the 110-row cow_tailcall positional family, where pass 78 already reads [sp0+N] of our own frame for a bridge but keys on the name arg_0xN while these positions carry the callee own names whose source its adapter states - asking that adapter makes 39 releasable, and the direct path never passes tail_frame.",
-  "choices": "A stricter bar than the pass-57-B precedent because the spelling is not ours: proof from the vendor text, not the name. Committed rule and release separately; every release gated at both widths; withdrawn rows listed, not shipped. Panel re-run after every install pass so no class size is quoted from the stale census. Vendor read only; native and judged kept separate.",
-  "next": "Tail-frame rule for the cow_tailcall positional family (39 rows priced releasable, plus wiring tail_frame into the direct path); in_fcw/out_fcw 34 on callee 0x102e2005; bridge hands 1 vs declares 0 (27) and bridge arg_0x4 (28); esp used beyond a push or a slot (58); touches [sp0] (50); ambiguous this pointer (42).",
-  "recorded_at": "2026-12-14 00:37 JST",
-  "recorded_at_commit": "b71cc646"
+  "findings": "The class was missing a route, not values. A cow_tailcall site carries no push list (a jmp), so the pool gate refused it, while the callee lifted adapter states where each declared parameter lives (arg1 = rd32(sp0 + 0x4u), and the lift spells it as a sum: rd32((uint32_t)(sp0 + 4u + 0x4u))). A jmp does not touch esp, so those words are still in THIS unit frame - pass 78 reads exactly that, but only for a bridge and only for a name spelled arg_0xN. Added the offset reader (one admitted shape, fail closed, cached), the tail-call naming in fill_reg_tail with the frame span moved with the access, and two wiring fixes: the direct path never passed tail_frame, and pass 91 gate did not admit cow_tailcall although a jmp is exactly the case where the site cannot carry the words. 14 of 14 ships attributable, 0 regressions, 40 gold byte-identical. Four instrument bugs of mine were caught before the rule was believed: a non-capturing group whose IndexError my own except swallowed (predicate arm), an indentation slip that unbound need (can-fail arm), a shape arm blaming the units own push bookkeeping for the rule (fixed to inspect callee argument lists), and a joined docstring stopped by the patch scripts compile gate.",
+  "choices": "Read the offset from the callee own adapter statement instead of inferring it from the parameter POSITION, and admit one narrow shape with everything else returning None, so an unusual expression keeps the honest refusal. Keep the frame buffer bookkeeping with the invented access rather than letting it compile into an overrun. Delegate at two gates rather than naming values in the gates, so fill_reg_tail keeps the right of refusal with its own reason. Vendor read only; every release gated at both widths; native and judged separate.",
+  "next": "Tail-call return shape (10 rows: callee u32 vs unit void is a call with the value discarded; the reverse needs pass 88 callee_never_writes_reg plus the shim-seeded out_eax - two rules); tail register outputs the callee does not declare (8); esp used beyond a push or a slot (58); an indirect bridge with a LITERAL target (55); touches [sp0] (50); ambiguous this pointer (42); in_fcw/out_fcw (34).",
+  "recorded_at": "2026-12-14 00:55 JST",
+  "recorded_at_commit": "31fbf03c"
 }
