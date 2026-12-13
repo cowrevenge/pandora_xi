@@ -1,0 +1,68 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013c130.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_iteminfo_fn_1013c130_1013c130.h"
+#include "file_buffer_free_101c8230.h"
+#include "operator_delete_10311bf0.h"
+
+void menu_iteminfo_fn_1013c130(struct menu_iteminfo *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((self->field_0x14) == 0u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+    }
+    else
+    {
+        esi = (self->field_0x14);
+        *out_eax = in_eax;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+        t1 = (file_buffer_free(XI_CAST(unsigned char *, esi), eax, esi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t2 = in_ecx;
+        t3 = machine_edx;
+        *out_edx = t3;
+        t4 = operator_delete(esi, eax);
+        t5 = machine_edx;
+        self->field_0x14 = (uint32_t)(0u);
+;
+        eax = t4;
+        edx = t5;
+    }
+    if ((self->field_0x18) != 0u)
+    {
+        esi = (self->field_0x18);
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        t6 = (file_buffer_free(XI_CAST(unsigned char *, esi), eax, esi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t7 = in_ecx;
+        t8 = machine_edx;
+        *out_edx = t8;
+        t9 = operator_delete(esi, eax);
+        t10 = machine_edx;
+        self->field_0x18 = (uint32_t)(0u);
+;
+        eax = t9;
+        edx = t10;
+    }
+    *out_edx = edx;
+    return;
+}

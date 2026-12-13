@@ -1,0 +1,118 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013e2f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
+#include "CTkItemInfo_fn_1013bf40_1013bf40.h"
+#include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
+#include "item_index_is_none_1013e730.h"
+
+void CTkItemInfo_CTkItemInfo_show_for_item(struct CTkItemInfo *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    uint32_t zf;
+    if (arg1 == 0u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+        goto L_1013e3a3;
+    }
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = (item_index_is_none(arg1, in_eax, &pnx_callee_eax), 0u);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if ((uint8_t)t1 != 0u)
+    {
+        eax = t1;
+        edx = t3;
+        goto L_1013e3a3;
+    }
+    eax = t1;
+    ecx = t2;
+    edx = t3;
+    if ((uint8_t)arg2 == 0u)
+    {
+        eax = (eax & 0xffffff00u) | (uint8_t)arg2;
+        goto L_1013e33f;
+    }
+    eax = (eax & 0xffffff00u) | (uint8_t)arg2;
+    if ((self->field_0x24) != xi_ld16(XI_PTR(unsigned char *, arg1) + (0)))
+    {
+        eax = (eax & 0xffff0000u) | (self->field_0x24);
+        goto L_1013e352;
+    }
+    eax = (eax & 0xffff0000u) | (self->field_0x24);
+    if ((self->field_0x26) != xi_ld8(XI_PTR(unsigned char *, arg1) + (2)))
+    {
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
+        goto L_1013e352;
+    }
+    ecx = (ecx & 0xffffff00u) | (self->field_0x26);
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t4 = (CTkItemInfo_show_for_item_shared_step(arg1, &pnx_callee_eax), 0u);
+    t5 = machine_edx;
+    eax = t4;
+    edx = t5;
+    zf = (self->field_0x340) == t4;
+L_1013e350: ;
+    if (zf) goto L_1013e3aa;
+L_1013e352: ;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    (CTkItemInfo_fn_1013bf40((uint32_t)(uintptr_t)(self)), 0u);
+    t6 = in_ecx;
+    t7 = machine_edx;
+    t8 = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
+    self->field_0x24 = (uint16_t)((uint16_t)t8);
+;
+    t9 = xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
+    self->field_0x26 = (uint8_t)((uint8_t)t9);
+;
+    self->field_0x348 = (uint32_t)(arg1 + 0x10u);
+;
+    t10 = (CTkItemInfo_show_for_item_shared_step(arg1, &pnx_callee_eax), 0u);
+    self->field_0x340 = (uint32_t)(t10);
+;
+    if (t10 == 0x12u)
+    {
+        self->field_0x340 = (uint32_t)(0u);
+;
+    }
+    self->field_0x374 = (uint32_t)(0u);
+;
+    self->field_0x3a7 = (uint8_t)(0u);
+;
+    return;
+L_1013e33f: ;
+    if ((self->field_0x24) != xi_ld16(XI_PTR(unsigned char *, arg1) + (0)))
+    {
+        edx = (edx & 0xffff0000u) | (self->field_0x24);
+        goto L_1013e352;
+    }
+    edx = (edx & 0xffff0000u) | (self->field_0x24);
+    eax = (eax & 0xffffff00u) | (self->field_0x26);
+    zf = (uint8_t)((self->field_0x26) - xi_ld8(XI_PTR(unsigned char *, arg1) + (2))) == 0u;
+    goto L_1013e350;
+L_1013e3a3: ;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    (CTkItemInfo_fn_1013bf40((uint32_t)(uintptr_t)(self)), 0u);
+L_1013e3aa: ;
+    return;
+}

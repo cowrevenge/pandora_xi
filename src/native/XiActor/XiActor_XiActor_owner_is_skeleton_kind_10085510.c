@@ -1,0 +1,72 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085510.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiActor_XiActor_owner_is_skeleton_kind_10085510.h"
+#include "CYyObject_IsKindOf_1002c8f0.h"
+
+uint32_t XiActor_XiActor_owner_is_skeleton_kind(struct XiActor *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    if ((self->attached_caster) == 0u)
+    {
+        edx = in_edx;
+        goto L_10085553;
+    }
+    esi = (self->attached_caster);
+    edx = in_edx;
+L_1008551d: ;
+    *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+    *out_edx = edx;
+    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))))(esi);
+    t3 = machine_edx;
+    if (t2 == 0u)
+    {
+        edx = t3;
+        goto L_1008554c;
+    }
+    eax = t2;
+    *out_eax = eax;
+    *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+    t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))(esi, 0x1032b108u);
+    t6 = machine_edx;
+    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t5), 0x1032b108u, t6, t6, &pnx_callee_eax, &pnx_callee_edx);
+    t8 = machine_edx;
+    if ((uint8_t)t7 == 0u)
+    {
+        edx = t8;
+        goto L_1008554c;
+    }
+    edx = t8;
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (196)) == xi_ld32(XI_PTR(unsigned char *, arg1) + (20))) goto L_1008555a;
+L_1008554c: ;
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (44)) != 0u)
+    {
+        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (44));
+        goto L_1008551d;
+    }
+L_10085553: ;
+    *out_edx = edx;
+    return 0u;
+L_1008555a: ;
+    *out_edx = edx;
+    return esi - 0x30u;
+    return eax;
+}

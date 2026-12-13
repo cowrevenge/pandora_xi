@@ -1,0 +1,36 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10009dc0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KO_MapLocation_fn_10009dc0_10009dc0.h"
+
+void KO_MapLocation_fn_10009dc0(uint32_t pnx_entry, struct KO_MapLocation *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[80];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 40;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x10009df0u: eax = in_eax; ecx = in_ecx; esi = machine_esi; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10009df0;
+    default: break;
+    }
+E_10009dc0:
+    esi = arg1;
+    edi = (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0x98u;
+    ecx = 6u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    t1 = ((uint32_t)(uintptr_t)self->field_0xc);
+    *out_eax = t1;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (160))))(xi_ld32(XI_PTR(unsigned char *, t1) + (0)), t1, arg1);
+    eax = t2;
+E_10009df0:
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+}

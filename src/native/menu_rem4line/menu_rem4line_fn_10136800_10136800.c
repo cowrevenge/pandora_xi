@@ -1,0 +1,102 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10136800.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_rem4line_fn_10136800_10136800.h"
+#include "CTkMsgWinData_RemoveEventFlg_10129290.h"
+#include "CTkObList_GetHeadPosition_10126500.h"
+#include "CTkObList_GetNext_10126520.h"
+#include "CTkObList_RemoveAll_101265d0.h"
+#include "operator_delete_10311bf0.h"
+
+void menu_rem4line_fn_10136800(struct menu_rem4line *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[92];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 52;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
+    t1 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), 0u);
+    t2 = machine_edx;
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
+    t3 = (self->field_0x50);
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
+    *out_eax = t3;
+    *out_edx = t2;
+    t4 = (CTkMsgWinData_RemoveEventFlg(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (self->field_0x64)) + (24))), t3, eax, edi, edx, 0u, edx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    t5 = machine_edx;
+    if (xi_ld32(pnx_sp0 + (-4)) == 0u)
+    {
+        eax = t4;
+        edx = t5;
+        goto L_1013685d;
+    }
+    eax = t4;
+    ebx = xi_ld32(pnx_sp0 + (-4));
+L_1013682b: ;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t6 = CTkObList_GetNext((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), &pnx_callee_edx);
+    t7 = machine_edx;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(ebx));
+    *out_edx = t7;
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10126580u)(ebx);
+    t9 = machine_edx;
+    if (t6 == 0u)
+    {
+        eax = t8;
+        edx = t9;
+    }
+    else
+    {
+        eax = t8;
+        edx = t9;
+        edi = t6;
+        *out_eax = eax;
+        *out_ecx = edi;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        t10 = ((uint32_t (*)(void))(uintptr_t)0x10136940u)();
+        t11 = in_ecx;
+        t12 = machine_edx;
+        xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
+        t13 = operator_delete(edi, in_eax);
+        t14 = machine_edx;
+        eax = t13;
+        edx = t14;
+    }
+    if (xi_ld32(pnx_sp0 + (-4)) != 0u)
+    {
+        ebx = xi_ld32(pnx_sp0 + (-4));
+        goto L_1013682b;
+    }
+L_1013685d: ;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), eax, (uint32_t)(uintptr_t)(self + 0x14u), edx), 0u);
+    return;
+}

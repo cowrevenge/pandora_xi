@@ -1,0 +1,133 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10178a20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KO_fn_10178a20_10178a20.h"
+#include "GetIndoorPos_thunk_101779b0.h"
+#include "KO_fn_10178ac0_10178ac0.h"
+#include "XiZone_request_indoor_change_shared_step_10176dd0.h"
+
+void KO_fn_10178a20(uint32_t pnx_entry, struct KO *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[104];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 64;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t loc_14;
+    uint32_t loc_18;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    ;
+;
+    switch (pnx_entry)
+    {
+    case 0x10178a32u: eax = in_eax; ecx = in_ecx; self = XI_CAST(struct KO *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10178a32;
+    case 0x10178a40u: eax = in_eax; ecx = in_ecx; self = XI_CAST(struct KO *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10178a40;
+    case 0x10178a44u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(struct KO *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10178a44;
+    case 0x10178a49u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(struct KO *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10178a49;
+    case 0x10178a5bu: edx = in_edx; self = XI_CAST(struct KO *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10178a5b;
+    case 0x10178a63u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(struct KO *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10178a63;
+    case 0x10178a86u: eax = in_eax; ecx = in_ecx; self = XI_CAST(struct KO *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-24)); in_esi = xi_ld32(pnx_sp0 + (-20)); *out_edi = xi_ld32(pnx_sp0 + (-24)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10178a86;
+    case 0x10178a97u: eax = in_eax; ecx = in_ecx; edx = in_edx; self = XI_CAST(struct KO *, machine_esi); goto E_10178a97;
+    case 0x10178ab5u: eax = in_eax; ecx = in_ecx; edx = in_edx; loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); goto E_10178ab5;
+    default: break;
+    }
+E_10178a20:
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
+    if ((self->field_0x44) != 0u)
+    {
+        loc_14 = in_esi;
+        loc_18 = in_edi;
+        goto L_10178ab5;
+    }
+E_10178a32:
+    if ((self->field_0x17c) == arg2)
+    {
+        loc_14 = in_esi;
+        loc_18 = in_edi;
+        goto L_10178ab5;
+    }
+    eax = (self->field_0x17c);
+E_10178a40:
+    if (arg2 != 0u) goto L_10178a86;
+E_10178a44:
+    if (eax == 0xffffffffu)
+    {
+        loc_14 = in_esi;
+        loc_18 = in_edi;
+        goto L_10178ab5;
+    }
+E_10178a49:
+    if (xi_ld32(XI_PTR(unsigned char *, arg1 * 0x78u + (uint32_t)(uintptr_t)(self) + 0x60u)) == 0u)
+    {
+        eax = arg1 * 0xfu;
+        ecx = arg1;
+        edx = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x78u + (uint32_t)(uintptr_t)(self) + 0x60u));
+    }
+    else
+    {
+        edx = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x78u + (uint32_t)(uintptr_t)(self) + 0x60u));
+E_10178a5b:
+        xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
+        *out_eax = arg1 * 0xfu;
+        xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
+        t1 = (KO_fn_10178ac0(XI_PTRP(struct KO *, self), arg1, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        t2 = in_ecx;
+        t3 = in_edx;
+        eax = t1;
+        ecx = t2;
+        edx = t3;
+    }
+E_10178a63:
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
+    self->field_0x17c = (uint32_t)(0xffffffffu);
+;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fc680u)(1u, 0u);
+    XI_GLOBAL(uint32_t, 0x10376ee8u) = (uint8_t)((uint8_t)t4);
+;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+L_10178a86: ;
+E_10178a86:
+    xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    t5 = (GetIndoorPos_thunk(eax, (uint32_t)(uintptr_t)(self), edx), 0u);
+    if (t5 == 0u)
+    {
+        loc_14 = in_esi;
+        loc_18 = in_edi;
+    }
+    else
+    {
+        eax = t5;
+E_10178a97:
+        xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
+        self->field_0x48 = (uint32_t)(arg2);
+;
+        self->field_0x38 = (uint32_t)(arg1);
+;
+        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+        (XiZone_request_indoor_change_shared_step(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34330u), 0u), 0u);
+        self->field_0x44 = (uint32_t)(1u);
+;
+        loc_14 = xi_ld32(pnx_sp0 + (-20));
+        loc_18 = xi_ld32(pnx_sp0 + (-24));
+    }
+L_10178ab5: ;
+E_10178ab5:
+    *out_esi = loc_14;
+    *out_edi = loc_18;
+    return;
+}

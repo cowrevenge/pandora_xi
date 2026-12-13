@@ -1,0 +1,29 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10009d20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KO_MapLocation_fn_10009d20_10009d20.h"
+
+void KO_MapLocation_fn_10009d20(struct KO_MapLocation *self, uint32_t *out_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0x98u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0x9cu), (uint32_t)(0u));
+    t1 = (self->field_0x15c);
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0xa0u), (uint32_t)(t1));
+    t2 = (self->field_0x160);
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0xa4u), (uint32_t)(t2));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0xa8u), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0xacu), (uint32_t)(0x3f800000u));
+    t3 = (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0x98u;
+    t4 = ((uint32_t)(uintptr_t)self->field_0xc);
+    *out_eax = t4;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0xc))) + (160))))(t3, t4, t3);
+    return;
+}
