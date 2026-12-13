@@ -115973,6 +115973,22 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100dc040": {
+  "arg_types": [
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "cow_net_clock_ms_since_frame_100dc040.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "cow_net_clock_ms_since_frame",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100dc050": {
   "arg_types": [
    "uint32_t *"
@@ -116003,6 +116019,38 @@
   "n_stack": 0,
   "name": "cow_net_clock_total_ms",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100dc080": {
+  "arg_types": [
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "cow_net_clock_seconds_100dc080.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "cow_net_clock_seconds",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100dc090": {
+  "arg_types": [
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "cow_net_clock_ms_accum_100dc090.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "cow_net_clock_ms_accum",
+  "ret": "u32",
   "self": false,
   "typed_class": false,
   "untyped_self": false
