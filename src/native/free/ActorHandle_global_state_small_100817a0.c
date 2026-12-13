@@ -14,7 +14,7 @@ uint32_t ecx;
     XI_GLOBAL(uint32_t, 0x1047d4c8u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ActorHandle_Destructor(XI_CAST(uint32_t *, 0x1047d600u)); return;
 L_100817be: ;
     return;
 }

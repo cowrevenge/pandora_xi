@@ -14,7 +14,7 @@ uint32_t ecx;
     XI_GLOBAL(uint32_t, 0x10662790u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    XiFileBase_dtor(XI_CAST(uint32_t *, 0x1066278cu)); return;
 L_1019f6ee: ;
     return;
 }

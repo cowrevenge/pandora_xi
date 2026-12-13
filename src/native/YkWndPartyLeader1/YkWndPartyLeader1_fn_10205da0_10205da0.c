@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205da0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyLeader1_fn_10205da0_10205da0.h"
+#include "YkWndPartyLeader1_OnOK_step_SetModeFwd_102051d0.h"
+#include "YkWndPartyLeader1_fn_10204d50_10204d50.h"
 
 void YkWndPartyLeader1_fn_10205da0(struct YkWndPartyLeader1 *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -40,7 +42,7 @@ uint32_t eax;
 L_10205db2: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    YkWndPartyLeader1_fn_10204d50(XI_PTRP(struct YkWndPartyLeader1 *, self), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10205dbb: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -59,16 +61,16 @@ L_10205dc3: ;
 L_10205dcb: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10205100u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
 L_10205dd4: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    YkWndPartyLeader1_OnOK_step_SetModeFwd((uint32_t)(uintptr_t)(self), in_edx, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10205ddd: ;
     t4 = (eax & 0xffffff00u) | (self->field_0x2c) == 0u;
     arg_0x4 = (uint32_t)(t4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10204ee0u)(t4, (uint32_t)(uintptr_t)(self), in_edx); return;
 L_10205dee: ;
     *out_eax = eax;
     *out_edx = in_edx;

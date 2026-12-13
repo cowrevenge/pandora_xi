@@ -93,8 +93,26 @@ def suspects():
     return out
 
 
+def names_callee(txt, c, reg):
+    """Does this body call the unit that the lift jumped to at 0x<c>?
+
+    Three spellings count, and the second one is the one that mattered: an installed unit is called by the
+    name the registry gives it (`ActorHandle_Destructor(...)`), NOT by `<name>_<entry>` - the entry suffix is
+    a FILE naming convention, not a C identifier. A gate that only looks for the suffixed form rejects a
+    regeneration that really did restore the call, which is how 59 units were left on their old text.
+    """
+    if re.search(r'\b\w+_%s\s*\(' % re.escape(c), txt) or ('0x%s' % c) in txt:
+        return True
+    row = reg.get(c) or reg.get(c.lstrip('0').rjust(8, '0')) or reg.get(c.lstrip('0'))
+    nm = (row or {}).get('name') if isinstance(row, dict) else None
+    if nm and re.fullmatch(r'[A-Za-z_]\w*', nm):
+        return bool(re.search(r'(?<![\w.])%s\s*\(' % re.escape(nm), txt))
+    return False
+
+
 def main():
     store = load(STORE, {})
+    reg_live = load(os.path.join(ROOT, 'notes', 'native_registry.json'), {})
     gold = {k for k, v in store.items()
             if isinstance(v, dict) and v.get('tier') == 'gold'}
     cand = suspects()
@@ -132,8 +150,7 @@ def main():
         hits = BD.classify(txt)
         st64, e64, _w = BD.compile_unit(p, 'x64')
         st32, e32, _w = BD.compile_unit(p, 'x86')
-        names_it = all(re.search(r'\b\w+_%s\s*\(' % re.escape(c), txt) or ('0x%s' % c) in txt
-                       for c in lost_map.get(e, []))
+        names_it = all(names_callee(txt, c, load(reg_path, {})) for c in lost_map.get(e, []))
         if st64 == 'ok' and st32 == 'ok' and not hits and names_it:
             kept.append(e)
             continue

@@ -20,7 +20,7 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x104df770u));
     if (eax != 2u) goto L_100e7fd9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    gcFriendPolDbFormRelease(eax, ecx, in_edx); return;
 L_100e7fd9: ;
     return;
 }

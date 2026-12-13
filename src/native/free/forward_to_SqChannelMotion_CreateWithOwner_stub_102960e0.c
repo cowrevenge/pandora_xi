@@ -13,5 +13,5 @@ uint32_t t1;
 
     t1 = arg_0x8;
     arg_0x8 = (uint32_t)(t1);
-    return;
+    SqChannelMotion_CreateWithOwner((uint32_t *)(uintptr_t)(uintptr_t)(self), in_edx, t1, (uint32_t)(uintptr_t)(self), in_edx); return;
 }

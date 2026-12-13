@@ -23,5 +23,5 @@ uint32_t eax;
         arg_0x4 = (uint32_t)(0x1037f018u);
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, in_edx), 0x10621838u, in_edx, 0u, &pnx_callee_edx); return;
 }

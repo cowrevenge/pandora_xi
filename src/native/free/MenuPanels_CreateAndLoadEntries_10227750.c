@@ -4,12 +4,17 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "MenuPanels_ConstructAllocEntries_102271b0.h"
 #include "MenuPanels_ConstructBuffersAt8_10228200.h"
+#include "MenuPanels_LoadNamedEntries_102271d0.h"
 #include "MenuPanels_wraps_ctor_c_102278b0.h"
 
-void MenuPanels_CreateAndLoadEntries(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanels_CreateAndLoadEntries(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -135,12 +140,12 @@ E_102277b7:
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    MenuPanels_LoadNamedEntries(0u, XI_CAST(unsigned char *, eax), in_cf, eax, in_ebp, in_ebx, eax, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 L_102277c3: ;
 E_102277c3:
     XI_GLOBAL(uint32_t, 0x106671b4u) = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    return;
+    MenuPanels_LoadNamedEntries(0u, XI_CAST(unsigned char *, 0u), in_cf, 0u, in_ebp, in_ebx, 0u, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 }

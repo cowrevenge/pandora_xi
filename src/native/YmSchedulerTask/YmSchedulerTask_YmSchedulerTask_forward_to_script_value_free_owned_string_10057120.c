@@ -14,7 +14,7 @@ uint32_t ecx;
     XI_GLOBAL(uint32_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 2u));
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    script_value_free_owned_string(0x1047befcu, (in_eax & 0xffffff00u) | 2u, in_edx); return;
 L_1005713e: ;
     return;
 }

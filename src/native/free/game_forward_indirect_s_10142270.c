@@ -5,5 +5,5 @@
 
 void game_forward_indirect_s(uint32_t in_eax, uint32_t in_edx)
 {
-return; return;
+BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(in_eax, in_edx); return; return;
 }
