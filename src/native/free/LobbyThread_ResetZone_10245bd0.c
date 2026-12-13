@@ -1,0 +1,31 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10245bd0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "LobbyThread_ResetZone_10245bd0.h"
+#include "Actor_ResetDrawLists_10081a50.h"
+#include "CAtelIdleTask_class_name_10014cb0.h"
+#include "CYyCamMng2_CreateGlobal_1001e470.h"
+#include "XiZone_GetInstance_1018b130.h"
+#include "XiZone_ResetState_1018b620.h"
+
+uint32_t LobbyThread_ResetZone(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) == 0) {
+        return 0;
+      }
+      (XiZone_ResetState(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (CAtelIdleTask_class_name(0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (XiZone_GetInstance(0u, 0u), 0u);
+      (CYyCamMng2_CreateGlobal(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      return (Actor_ResetDrawLists(0u, 0u), 0u);
+      return 1;
+    return 0;   /* fell through: no tail call taken, run the epilogue */
+/* COW_LIFTED END */
+    return 0u;
+}

@@ -1,0 +1,20 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023e510.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "Iw_play_menu_close_effects_1023e510.h"
+#include "YmScheduler_LoadAndExecute_10062e20.h"
+#include "lobby_wait_eight_frames_1023e550.h"
+
+void Iw_play_menu_close_effects(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (YmScheduler_LoadAndExecute(33193u, 1852401267u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (YmScheduler_LoadAndExecute(33193u, 1852401254u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (lobby_wait_eight_frames(0u, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

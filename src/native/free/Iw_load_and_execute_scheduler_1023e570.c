@@ -1,0 +1,20 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023e570.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "Iw_load_and_execute_scheduler_1023e570.h"
+#include "Iw_wraps_WaitForState1_1023e5b0.h"
+#include "YmScheduler_LoadAndExecute_10062e20.h"
+
+void Iw_load_and_execute_scheduler(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (YmScheduler_LoadAndExecute(33193u, 1953457779u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (YmScheduler_LoadAndExecute(33193u, 1953457766u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+      (Iw_wraps_WaitForState1(0u, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}
