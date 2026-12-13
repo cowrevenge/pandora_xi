@@ -925,6 +925,75 @@ def tgt_of(expr):
     return int(m.group(1), 16) if m else 0
 
 
+
+# pass 52: the helpers whose argument list is positional and left-to-right in C source order, which is
+# what makes "keep the leading declared values" a reading of the callee rather than a trim. Read off
+# vendor layout/cow_call.h ("the LAST one pushed in the assembly is the FIRST argument here").
+OVERSUPPLY_HELPERS = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_cdecl', 'cow_stdcall',
+                      'cow_fastcall', 'cow_call_regs')
+OVERSUPPLY_MAX = 8                # a bigger disagreement is a mis-read of the site, not a callee ignoring words
+
+
+def oversupply_split(helper, declared, supplied):
+    """(keep, drop) when the call site carries MORE values than the callee declares, else None.
+
+    None means leave the row to the refusal it already has: the under-supply direction needs values from
+    somewhere and is not this rule's to invent, a helper outside the positional family has no left-to-right
+    list to read, and a huge surplus says the site was mis-parsed.
+    """
+    if helper not in OVERSUPPLY_HELPERS:
+        return None
+    n = const_int(declared) if isinstance(declared, str) else declared
+    if n is None or n < 0 or supplied is None:
+        return None
+    if len(supplied) <= n:
+        return None                          # equal or under: the existing code decides those
+    if len(supplied) - n > OVERSUPPLY_MAX:
+        return None
+    return list(supplied[:n]), list(supplied[n:])
+
+
+
+_INT_DECL_RE = re.compile(r'\b(?:u?int(?:8|16|32|64)_t|unsigned(?:\s+int)?|size_t|uint_least32_t)\s+'
+                          r'([A-Za-z_]\w*)\s*[=,;)]')
+
+
+def assign_cross(out, ptr_names):
+    """Cross `int_local = declared_pointer;` through uintptr_t. Right side EXACTLY one name.
+
+    Deliberately the narrowest thing that covers the four recorded instances. The left side must be
+    something this text declares as an integer (a local with a type spelling, or a register the register
+    pass keeps as a variable), and the right side must be a single identifier that the text declares as a
+    pointer - so a call, a member read, an arithmetic expression or an existing cast all stay exactly as
+    another rule left them.
+    """
+    if not out or not ptr_names:
+        return out, 0
+    names = {n for n in ptr_names if n and re.match(r'^[A-Za-z_]\w*$', n)}
+    if not names:
+        return out, 0
+    ints = set(_INT_DECL_RE.findall(out))
+    for reg in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp'):
+        if re.search(r'\b(?:u?int(?:32|64)_t|unsigned)\s+%s\b' % reg, out):
+            ints.add(reg)
+    if not ints:
+        return out, 0
+    n = 0
+
+    def _sub(m):
+        nonlocal n
+        lhs, rhs = m.group(1), m.group(2)
+        if lhs not in ints or rhs not in names:
+            return m.group(0)
+        if '(uintptr_t)' in m.group(0):
+            return m.group(0)
+        n += 1
+        return '%s = (uint32_t)(uintptr_t)(%s);' % (lhs, rhs)
+
+    out = re.sub(r'(?<![\w.\]])([A-Za-z_]\w*)\s*=\s*([A-Za-z_]\w*)\s*;', _sub, out)
+    return out, n
+
+
 def callee_params(header_name, fname):
     """The declared parameter names of a generated unit, read from the header we wrote for it.
 
@@ -3549,9 +3618,53 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if _drop_object:
             supplied = supplied[1:]
         if declared != len(supplied):
-            problems.append('callee 0x%x declares %d input(s), the call site supplies %d (%s)'
-                            % (tgt, declared, len(supplied), helper))
-            return None
+            # pass 52: the OVER-supply direction. The callee's declaration says which of the call site's
+            # values are its parameters, and vendor layout/cow_call.h says the helper's list is left to
+            # right in C source order - so the leading `declared` values ARE the arguments and the tail is
+            # words the guest pushed that this callee does not read. The under-supply direction stays
+            # refused: there the site owes values, and inventing them is not this rule's to do.
+            #
+            # The number kept is the LARGER of the registry counter and the callee's own header parameter
+            # list. Not a hedge: conv_args below fills positions from the header, so trimming below what
+            # the header declares is undone there and the emitted call keeps its real arity - which the
+            # control caught (the hazard said "declares 1" while every emitted call passed 4). Dropping
+            # only what BOTH authorities agree the callee does not read is the honest statement.
+            _hdr = callee_params(ent.get('header'), ent.get('name'))
+            _hdr_n = None
+            if _hdr is not None:
+                _hdr_n = len([p for p in _hdr
+                              if not (p.startswith('in_') or p.startswith('machine_')
+                                      or p.startswith('out_') or p == 'pnx_entry')])
+            _keep_n = declared if _hdr_n is None else max(declared, _hdr_n)
+            if _keep_n == len(supplied):
+                # the header says every value the site carries IS a parameter: nothing is dropped, and the
+                # disagreement was between two records of the callee, not between callee and call site. It
+                # must not fall back into the refusal just because the registry counter is smaller.
+                _odrop = []
+                hazards.append(
+                    '0x%x: the call site carries %d value(s) and the registry counts %d input(s) for %s, '
+                    'but its own header declares %d parameter(s) - the header is the callee saying what '
+                    'its arguments are, so all %d are passed and nothing was dropped'
+                    % (tgt, len(supplied), declared, ent.get('name') or ('0x%08x' % tgt), _hdr_n,
+                       len(supplied)))
+            else:
+                _osplit = oversupply_split(helper, _keep_n, supplied)
+                if _osplit is None:
+                    problems.append('callee 0x%x declares %d input(s), the call site supplies %d (%s)'
+                                    % (tgt, declared, len(supplied), helper))
+                    return None
+                supplied, _odrop = _osplit
+                hazards.append(
+                    '0x%x: the call site carries %d value(s) but %s declares %d input(s)%s, so the native '
+                    'call passes the leading %d - the helper list is left-to-right in C source order '
+                    '(vendor layout/cow_call.h: the LAST one pushed in the assembly is the FIRST '
+                    'argument), which makes this a reading of the callee and not a trim. The %d dropped '
+                    'value(s) (%s) are words the guest pushed that this callee does not read as '
+                    'parameters; who pops them is now the C compiler, as it already is for cow_call_regs'
+                    % (tgt, len(supplied) + len(_odrop), ent.get('name') or ('0x%08x' % tgt), declared,
+                       (' and its header declares %d parameter(s)' % _hdr_n)
+                       if _hdr_n is not None else '', _keep_n, len(_odrop),
+                       ', '.join(v[:24] for v in _odrop)[:150]))
         callee_headers.add(ent['header'])
         _conv = conv_args(ent, supplied, tgt, helper, regvals, selector_present=_selector_present)
         if _conv is None:
@@ -4157,6 +4270,21 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return m.group(0)                    # unknown argument: we do not know the address, so stop
 
     out = re.sub(r'COW_IMG\(\s*([^()]*?)\s*\)', _cowimg, out)
+
+    # --- pass 53: the assignment-site crossing. Runs last among the body rewrites so the pointer-name
+    # sets are final, and only on `int_local = pointer_name;` - the four recorded instances (two in
+    # notes/PASS49_LISTED.csv, one in notes/PASS40_LISTED.csv, one block entry in 0x100016c0). Casts are
+    # pass 43/47's; this is the shape they do not reach.
+    # `_ptr_arg_names` is the set the call paths already trust: it folds in the object, the pointer
+    # locals, the pointer parameters and every body declaration with a star. `star_declared_names` is
+    # unioned again because this runs after those passes and the body has changed since.
+    _ac_names = set(_ptr_arg_names or ()) | star_declared_names(out)
+    out, _ac_n = assign_cross(out, _ac_names)
+    if _ac_n:
+        hazards.append('crosses %d pointer-to-integer ASSIGNMENT(s) (int_local = declared_pointer): the '
+                       'guest had a 32-bit register holding an address, so the machine\'s `mov` becomes a '
+                       'crossing through uintptr_t rather than a pointer assignment x64 would reject'
+                       % _ac_n)
 
     # --- pass 49: call through a runtime target. PLACEMENT IS PART OF THE RULE: it runs after the
     # COW_IMG-to-XI_GLOBAL rewrite above, because before it a function-pointer word still reads
