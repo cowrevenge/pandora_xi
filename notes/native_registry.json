@@ -346435,6 +346435,28 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10313f6c": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fn_10313f6c_10313f6c.h",
+  "n_in": 6,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "fn_10313f6c",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10313f9d": {
   "arg_types": [
    "uint32_t",

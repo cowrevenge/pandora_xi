@@ -34,7 +34,7 @@ C_LIB_NAMES = """abs labs div ldiv lldiv free malloc calloc realloc exit abort a
 atoi atol atoll strtod strtol strtoul strtoll rand srand qsort bsearch pow fabs floor ceil round
 trunc sqrt sin cos tan asin acos atan atan2 exp log log2 log10 fmod ldexp frexp modf hypot
 printf sprintf snprintf vsprintf vsnprintf vprintf fprintf fscanf sscanf scanf vfscanf vsscanf
-vfprintf puts putchar fgets fputs fputc fread fwrite fopen fclose freopen fflush ungetc getc putc
+vfprintf puts putchar fgets fputs fputc fgetc fread fwrite fopen fclose freopen fflush ungetc getc putc
 getchar puts gets tmpfile tmpnam setvbuf setbuf remove rename perror fgetpos fsetpos feof
 ferror clearerr memchr memcmp memcpy memmove memset strcpy strncpy strcat strcasecmp strchr
 strrchr strstr strerror strlen strspn strcspn strtok strcoll strdup wcslen wcscpy wcsncmp wmemcpy

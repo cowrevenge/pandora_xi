@@ -136,6 +136,12 @@ CRT_NAMES = frozenset((
     # types for fputc' at x64 and x86 - and it is not judged gold, so the rename moves no verdict. The
     # stdio block above already named fputs, putc and getchar but had never been asked about fputc.
     'fputc',
+    # EVIDENCE (build/crt_evidence_48.py, whose candidate list had to be widened to name fgetc;
+    # 16,901 units compiled against the C library names): the only collision is
+    # src/native/free/fgetc_10313f6c.c, 'conflicting types for fgetc' at x64 and x86, and it is not
+    # judged gold, so the rename moves no verdict. The stdio block below names fgets, fputs, getc
+    # and putc but had never been asked about fgetc.
+    'fgetc',
     'fgets', 'fputs', 'fread', 'fwrite', 'fopen', 'fclose', 'freopen', 'fflush', 'ungetc', 'getc',
     'putc', 'getchar', 'putchar', 'gets', 'scanf', 'vscanf', 'fscanf', 'vfprintf', 'vfscanf',
     'tmpfile', 'tmpnam', 'setvbuf', 'setbuf', 'remove', 'rename', 'perror', 'fgetpos', 'fsetpos',
