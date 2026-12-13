@@ -33931,6 +33931,46 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1003d220": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "YmCameraTask_OnMove_1003d220.h",
+  "n_in": 13,
+  "n_outs": 7,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YmCameraTask_OnMove",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1003d5c0": {
   "arg_types": [
    "uint32_t",
@@ -367756,6 +367796,32 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1026e890": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "StAvatar_do_sqgxColor_1026e890.h",
+  "n_in": 8,
+  "n_outs": 0,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "StAvatar_do_sqgxColor",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1026e920": {
   "arg_types": [
    "uint32_t",
@@ -404183,6 +404249,34 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "102b3840": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "game_do_sqgxShapeBegin_102b3840.h",
+  "n_in": 9,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 1,
+  "name": "game_do_sqgxShapeBegin",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "102b38d0": {
   "arg_types": [
@@ -450139,6 +450233,74 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1031adb8": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fn_1031adb8_1031adb8.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_1031adb8",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1031ae50": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "fn_1031ae50_1031ae50.h",
+  "n_in": 7,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_1031ae50",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031ae91": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "rtforexpinf_1031ae91.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "rtforexpinf",
+  "ret": "f64",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1031b054": {
   "arg_types": [
    "uint32_t",
@@ -450197,6 +450359,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1031b0f6": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fn_1031b0f6_1031b0f6.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_1031b0f6",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1031b120": {
   "arg_types": [
@@ -453232,6 +453414,30 @@
   "n_stack": 2,
   "name": "free_ctrlfp_1031ff40",
   "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031ff63": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "free_set_statfp_1031ff63_1031ff63.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "free_set_statfp_1031ff63",
+  "ret": "void",
   "self": true,
   "typed_class": false,
   "untyped_self": true
