@@ -8,5 +8,5 @@ void CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner(struct
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 arg_0x4 = (uint32_t)(arg_0x4 - 4u);
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021df40u)(in_eax, (uint32_t)(uintptr_t)(self), in_edx); return;
 }

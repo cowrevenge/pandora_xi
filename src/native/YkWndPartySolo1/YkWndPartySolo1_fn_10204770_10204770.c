@@ -46,5 +46,5 @@ E_10010204793:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     *out_edi = (uint32_t)(uintptr_t)(self);
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10204793u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
 }

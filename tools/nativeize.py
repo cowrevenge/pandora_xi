@@ -4174,7 +4174,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             r'(?m)^\s*(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
             r'[A-Za-z_]\w*\s*(?:(?:const|volatile)\s+)*\*\s*([A-Za-z_]\w*)\s*=', txt)}
         m = re.match(r'\s*([A-Za-z_]\w*)', a)
-        return bool(m and m.group(1) in names)
+        if m and m.group(1) in names:
+            return True
+        # PASS 63: the declaration regex above needs an `=`, so it never sees a pointer PARAMETER - and a
+        # unit's `self` is exactly that (`struct CBaseVideoRenderer *self`). The model that typed it is the
+        # authority: `types` covers locals, parameters, stack words and machine inputs (nativeize:3050-3059),
+        # so a bare name it types as a pointer is a pointer, and a name it types uint32_t (or does not
+        # know) keeps the behaviour it has today. This is the pass-48 rule - cross only what can be SHOWN
+        # to be the other kind - applied at the raw-call fallback, which writes uint32_t prototypes.
+        _m63 = re.fullmatch(r'\s*([A-Za-z_]\w*)\s*', a or '')
+        if _m63:
+            _t63 = ((types or {}).get(_m63.group(1)) or '').strip()
+            if _t63.endswith('*'):
+                return True
+        return False
 
     def iat_forward(txt):
         n_done = 0
