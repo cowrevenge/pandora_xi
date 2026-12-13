@@ -1837,6 +1837,45 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                              'the callee\'s own adapter assigns that parameter from sp0+0x%x'
                              % (pn, _off93, _off93))
                 continue
+        # PASS 99: the same evidence, on a CALL bridge. The callee says which word this parameter IS
+        # (`const uint32_t arg1 = rd32(sp0 + 0x4u);`), and on a call the words at [sp0+N] at the callee's
+        # entry are the ones THIS site pushed - pass 58's indexing, element N/4-1, because the helper list
+        # is left-to-right in C source order and vendor layout/cow_call.h says the LAST one pushed is the
+        # FIRST argument. Pass 93 already trusts that statement for a tail call; this consults it on the
+        # path that was never wired to it, and pass 96 is what makes `pushed` exist here at all. Nothing
+        # is invented, and a site without that many words keeps the refusal below exactly as today. The
+        # arg_0xN spelling is excluded because pass 58 already handled it above.
+        if pushed is not None and callee_entry and not _m58:
+            _off99 = callee_param_frame_offset(callee_entry, pn)
+            if _off99 is not None and _off99 >= 4 and _off99 % 4 == 0:
+                _k99 = _off99 // 4 - 1
+                if 0 <= _k99 < len(pushed):
+                    _val99 = pushed[_k99]
+                    # the callee may declare a POINTER there while the site pushed an integer word; the
+                    # compile arm caught that on 0x10202110, so cross it with a uintptr_t step like every
+                    # other int/pointer mix in this file (the pointer-width family is -Werror here).
+                    _ty99 = (ptypes[_ti] if ptypes and _ti < len(ptypes) else '') or ''
+                    if not _ty99 and callee:
+                        _all99 = callee_param_types(callee.get('header'), callee.get('name')) or []
+                        _ty99 = (_all99[len(_all99) - len(tail) + _ti]
+                                 if _all99 and len(_all99) >= len(tail) else '') or ''
+                    _ty99 = _ty99.strip()
+                    if _ty99.endswith('*'):
+                        _val99 = '(%s)(uintptr_t)%s' % (_ty99, _val99)
+                    elif ptrnames:
+                        _t099 = re.match(r'^([A-Za-z_]\w*)', _val99)
+                        if _t099 and _t099.group(1) in ptrnames and '(uintptr_t)' not in _val99:
+                            _val99 = '(uint32_t)(uintptr_t)(%s)' % _val99
+                    vals.append(_val99)
+                    notes.append(
+                        'gives the callee its parameter %s the word this call site pushed at [sp0+0x%x]: '
+                        'the callee declares that parameter with a 32-bit read of sp0+0x%x, and element %d '
+                        'of the %d-word list is that word because the LAST one pushed is the FIRST '
+                        'argument (vendor layout/cow_call.h)%s'
+                        % (pn, _off99, _off99, _k99, len(pushed),
+                           (', crossed to %s for the pointer the callee declares' % _ty99)
+                           if _ty99.endswith('*') else ''))
+                    continue
         return None, 'callee parameter %s is neither a register slot we model nor a call argument' % pn
     # The callee DECLARED these parameters. A value that is a pointer by our own type claim must
     # cross to the integer the callee asked for, and a pointer parameter wants the boundary form -
