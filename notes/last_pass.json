@@ -1,17 +1,17 @@
 {
-  "class": "pass 114 bridge arity stopped counting the callees x87 plumbing (+70), pass 115 a void tail callee can still supply the return value (+26)",
-  "native_delta": 96,
+  "class": "pass 117 measured-and-reverted (the census quotes one clause, the pipeline refuses on the first); pass 118 the 80-bit guard split by direction (+5)",
+  "native_delta": 5,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 149,
-  "units_released": 96,
+  "rows_asked": 62,
+  "units_released": 5,
   "withdrawn": 0,
   "measured": {
-    "pass114": "80 live rows; 76 explained by exactly one group (the three names fill_reg_tail supplies at :1971); 70 released; 7 arms PASS - predicate includes look-alikes (in_st, pnx_stx, out_top, st, top) counted 0; can-fail 45 byte-identical; no-drift 25 gold; compile 140 attempts 0 failing; the two groups that measured 0 (bare regs, sp0) were left out",
-    "pass115": "28 live rows; 18 by the declared-out_eax proof, 10 by never-writes-eax; 26 released; 7 arms PASS; 2 f64 rows left refused for the float rule; x64 caught a wrong in_return on 2 rows and the fix was the files own splice-time guard at :5604",
-    "dependency_lane": "152 live rows name a non-native callee; the 41 askable callees shipped 0, and their blockers are 41 distinct mechanisms (largest 4) - closed again, with the instrument kept",
-    "board": "native 20,602 / 21,505 = 95.8%; x64 errors 0; pointer-width 0; x86 errors 0; DLL LINKED (21,661 objects); judged gold 4,846 on the board, queue draining"
+    "pass117": "50 live rows; 29 had the blamed parameter proved unused by the callee, yet the applied rule fired on 0 - the logger showed callee=True proof=False on all 67 declines because the census prints the LAST reason while fill_reg_tail refuses on the FIRST unmapped name. Reverted (git diff clean), kept the instruments",
+    "pass118": "12 live rows; relaxing the guard in a copy gave 5 clean / 0 dirty / 3 KeyError:10 in wr_sub (a wrf80 store, whose cast table is 1,2,4,8). Rule refuses stores and uncovered loads, admits the plain load, and records the claim only where native_body proves it. 7 arms PASS; compile 10 attempts 0 failing; can-fail 44 byte-identical; no-drift 25 gold",
+    "lane_status": "dependency lane re-measured dry again (0 of 39 askable callees); literal-target bridge is 29 fail-closed mixed-declaration + 6 admissible, i.e. not one mechanism",
+    "judge": "store 11,785 rows judged, gold 4,874, trusted 4,855; queue restarting; LNK2019 unresolved externals still the named blocker"
   },
   "board": {
     "native": 20602,
@@ -24,9 +24,9 @@
     "x86_errors": 0,
     "units_on_disk": 20780
   },
-  "findings": "Three of the four rules this leg (112, 113, 114, 115) are the SAME defect wearing different clothes: a station that PRE-JUDGES a decision an authority further down the pipeline already makes better. Pass 112 refused to drop a bridge surplus the callee's declaration proved; 113 refused a tail whose registers were covered by two complementary proofs; 114 counted as missing types the parameters the very next call fills; 115 refused a return value that two existing authorities determine. Each fix was to stop guessing above the authority and let it decide below. The pass also produced two instrument rules the hard way: a rule's helper must be switchable by its own control (an OFF mode that leaves half the rule running reports a weak rule where the arm is weak), and positional flags like in_return are not evidence when the file already has a splice-time check against the live text.",
-  "choices": "Kept every rule fail-closed and the population honest: 114 counts only the three names the filler supplies by name and skips the two groups that measured 0 in the class; 115 takes a void callee only on a proof, and the two f64 rows stay refused for the float rule; the 152-row dependency lane was re-measured and closed at 41 distinct mechanisms rather than prettied into one class. Rule and each release committed and pushed separately with the remote verified, judge store copied with every push. Native and judged kept as two numbers; the board re-run after 52+70+26 units rather than quoted from memory.",
-  "next": "Refresh the live panel after 114/115 and take the biggest remaining live class - the ~72 rows of 'guest plumbing left after rewrite' (guest call helper / runtime helper with a bare `Guest *g`), which is the largest single group now that the bridge and tail families have moved. Then the 58-row dynamic-esp class (esp as a value: a runtime-computed stack probe the walk cannot place), the 33-row 'indirect bridge with a LITERAL target survived', the 8-row 'assignment to a cast' (the fourth sibling of the pass-104/105/111 lvalue family), and the 13 'writes [sp0], the return address' rows. Keep the judge queue draining and fix its LNK2019 unresolved-externals blocker, the only thing holding judged gold while native climbs.",
-  "recorded_at": "2026-12-14 05:00 JST",
-  "recorded_at_commit": "9b3590e3"
+  "findings": "One pass shipped and one did not, and both are recorded. 117 is the cautionary one: the rule was written exactly as the census suggested, applied, and fired on NOTHING, because the census prints ONE clause (the last reason the filler emitted) while the pipeline refuses on the FIRST unmapped name - so the parameter I proved unused was not the one that refused the row. Reverted rather than left as dead weight. 118 is the same discipline working: relaxing the 80-bit guard in a copy showed 5 rows clean and 0 dirty but 3 crashes in wr_sub, which is precisely the evidence that the guard was protecting the STORE path only - so the rule refuses stores and admits loads, instead of removing the guard or keeping it whole. The shape arm then caught me over-claiming a crossing (a hazard naming xi_ld80 in a unit whose load a later pass had deleted), and the claim moved to where the final text proves it.",
+  "choices": "Reverted pass 117 rather than shipping a rule that fires on nothing, and wrote down the measurement so the class is not re-priced off the same census sentence; for 118 refused to either delete the guard or keep it, and split it by the direction the crossing can actually serve, citing the vendor line the header transcription came from (runtime/guest.h:354-383) as the reason the load is not a guess; kept the store refusal explicit so the census groups on a mechanism. Native and judged separate; each rule and release committed and pushed separately with the remote verified; judge store copied with every push.",
+  "next": "Make the fill_reg_tail refusal name EVERY outstanding unmapped parameter (a census-fidelity change), then return to pass 117s class with the callee-never-reads proof asked of each name instead of the one the report printed. In size order the rest is: 58 g->esp dynamic-esp, 43+31+19+14+14 callee-not-native (re-measured dry: 41 distinct blockers), 33 indirect-bridge literal target (29 of which fail closed on a genuinely mixed plain/arg_0xN declaration), 25 guest-plumbing runtime helpers (16 rt_call_indirect, 9 rt_cpuid), 22+11 tail register outputs, 19 no cow_fn body, 13 writes [sp0] the return address, and the 8-row assignment-to-a-cast (fourth sibling of the pass-104/105/111 lvalue family). Keep the judge queue draining and fix its LNK2019 unresolved-externals blocker.",
+  "recorded_at": "2026-12-14 05:24 JST",
+  "recorded_at_commit": "b7a81149"
 }

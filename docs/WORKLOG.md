@@ -6335,6 +6335,144 @@ objects); judged gold 4,846 on the board with the queue draining.** Native and j
 
 <!-- PANDORA-PASS-115:END -->
 
+<!-- PANDORA-PASS-116:BEGIN -->
+
+## Pass 116 - the census blamed the target; an argument was refusing the call (+45 native)
+
+**Why this class.** 51 live rows said
+
+    call target xi_ld32(XI_PTR(unsigned char *, t9) + (88)) not resolvable (cow_thiscall)
+
+so the obvious next rule was about targets. It was not. The census line is printed with `_tgt[:36]` - a
+truncation meant for a report - and two of my probes asked the shipping authorities about those 36-character
+fragments and got `unbalanced` for every one, which measured the probe and not the tree. So I stopped reading
+and instrumented:
+
+1. `build/dbg_declines_116.py` rewrites a COPY of the file so every `return None` inside `indirect_helper_plan`
+   logs the **source line** it came from (positional tags were my first attempt and they were off by one - a
+   line number cannot lie). **46 of 51 decline at :934**, the loop that rejects one of the site's values for
+   carrying guest plumbing - not at the target test on :895.
+2. `build/dbg_argfail_116.py` logs, inside the shipping code, the argument and the tell at the station's own
+   moment - because measuring the VENDOR text counted `rd32(`/`sp0` that the pipeline had already crossed by
+   then. Every decline, all 64 of them, is one argument shape:
+
+       cow_f2bits(d4)      cow_f2bits((double)(float)d92)      cow_f2bits(d2)
+
+**What `cow_f2bits` actually is.** Not the guest model leaking in. It is defined by OUR header -
+`src/native/include/xi_native.h:291  static inline uint32_t cow_f2bits(double x)`, transcribed line for line from
+the vendor's `layout/cow_rise.h` so a native unit can bit-cast a double the way the original did without
+including `cow.h`. **191 installed units already call it**, and `tools/build.py classify()` does not flag it: its
+call tell names the `cow_call` / `cow_bridge_` / `cow_cdecl` / `cow_stdcall` / `cow_fastcall` / `cow_call_regs`
+family, and its typedef tell is `Cow[A-Z]`. The two authorities in our own tree disagreed - the definition of
+native (the classifier) accepted it, the admission gate (`_PLUMB`'s blunt `\bcow_`) refused it - and the
+admission gate was the one with no basis.
+
+**The rule.** Ask that one plumbing test with our own header's `static inline` names removed. The whitelist is
+**read from the header**, never typed here: if `xi_native.h` grows, this grows with it, and if the header cannot
+be read the set is empty and every check behaves exactly as today. And it is confined to the one decline that
+measured (:933) - the other `_PLUMB` uses are untouched, because a wider change than the evidence supports is
+how a pass starts shipping what it cannot name.
+
+**Control: 7 arms PASS.** population 46 of 51; attributable 46/46 (silence `carries_plumbing` to the blunt
+`_PLUMB` and every one of them refuses again - that IS the pre-pass state); shape 0 problems, and the shape arm
+is the one that keeps the rule honest: comments are blanked first (a `cow_` token in the provenance header is not
+a call the unit makes) and then EVERY `cow_*` token left in the emitted code must be a name the header defines -
+plus the runtime-target hazard must have been recorded; predicate 6 must-pass and 11 must-refuse cases exact,
+including the two that make it a whitelist rather than an amnesty - `cow_notinourheader(q)` plumbs, and
+`cow_f2bits(rd32(x))` still plumbs because the helper is nested around real plumbing; can-fail 44 rows
+byte-identical with the rule OFF; no-drift 25 gold; compile 92 attempts at both widths, 0 failing.
+
+**Released 45** (one row never shipped from the generator). The 5 still refused name a different leftover -
+`image global COW_IMG` - which is a separate mechanism, not this one.
+
+**Two arm bugs, both worth keeping as rules.** Blank comments before asserting anything about the emitted text,
+and put an empty/None expression on the side of the predicate that agrees with the shipped function (`''` carries
+no plumbing) instead of asserting what feels safe.
+
+<!-- PANDORA-PASS-116:END -->
+
+<!-- PANDORA-PASS-117:BEGIN -->
+
+## Pass 117 - measured, and the rule did not fire: reverted (0 units)
+
+The class was 50 live rows blaming `callee parameter P is neither a register slot we model nor a call argument`
+(the last refusal in `fill_reg_tail`, after every naming rule has failed). The price instrument
+(build/price_unusedparam2_117.py) said something encouraging: for **29 of 50** rows, the callees OWN unit
+provably never reads the parameter that was blamed - and the authority to prove that (`callee_param_proved_unused`,
+:1431) already exists and already carries the FPU control word, with its sibling `callee_param_written_first`
+one branch above the refusal.
+
+So the rule was written in exactly that shape (typed zero by declared type, pointer-aware, with the claim
+recorded) and applied. **Then it fired on nothing.** Not "released a few": the logger
+(build/dbg_fire_117.py, which instruments a COPY and prints what the branch actually held - `callee=True,
+proof=False` on all 67 declines) shows why: the census quotes ONE parameter per row (the last reason that came
+out of the filler, via `_conv_reason.pop()`), but the loop refuses on the FIRST name it cannot map. The parameter
+the census blamed was proved unused; a *different* unmapped name in the same tail is genuinely read - and that
+one still refuses the row, with a sentence the census then does not print.
+
+**This is the pass-112 lesson one layer deeper.** Pass 112 taught me to measure the firing before believing a
+patch; this taught me that a price measured on the CENSUS can disagree with a price measured on the PIPELINE,
+because the census keeps one clause and the pipeline has many. The honest responses were both taken: the rule was
+**reverted rather than kept as dead weight** (`python build/patch_unusedparam_117.py --revert`, proved clean by
+`git diff`), and the measurement stays in the worklog so nobody re-prices this class off the census sentence.
+
+What would actually move these 50 rows: fill or prove EVERY unmapped name in a tail, not the one the report
+happened to print - which means changing the refusal to name all its outstanding names first (a census-fidelity
+change in itself), and then asking the callee about each. Recorded in `next`, not shipped on half an evidence
+chain.
+
+<!-- PANDORA-PASS-117:END -->
+
+<!-- PANDORA-PASS-118:BEGIN -->
+
+## Pass 118 - the 80-bit guard refused the half that cannot cross, and the half that can (+5 native)
+
+The guard said the whole unit was unmodelled:
+
+    if re.search(r'(?<![\w.])(?:rd|wr)f?80\s*\(', rest):
+        return None, None, None, ('x87 80-bit access not modelled (rdf80/wrf80): there is no 80-bit long
+                                  double on the x64 target (docs/FLOAT_RULE.md rule 5)')
+
+But this tree already ships the answer for one of the two directions, twice: the loaders map below the guard
+names both halves (`_LD[..., 'rdf80': 'xi_ld80']`, `_ST[..., 'wrf80': 'xi_st80']`, `_W['rdf80'] = 10`), and
+`src/native/include/xi_native.h` defines `xi_ld80` as a **line-for-line transcription of the vendor's own
+runtime/guest.h:354-383** - "the vendor's own bodies are pure value-level conversions between that encoding and a
+double ... Copied, not re-derived: the encoding is the thing the judge compares against".
+
+Measured before believed (build/measure_f80_118.py relaxes the guard in a COPY of the file and renders the 12
+rows): **5 come out clean and none come out dirty** - so the guard was not protecting the classifier - and **3
+throw**, which is what the guard was really for:
+
+    File "tools/nativeize.py", line 4426, in wr_sub
+        cast = {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t', 8: 'uint64_t'}[width]
+    KeyError: 10
+
+That is a `wrf80` **store** reaching the store path, whose cast table has 1, 2, 4 and 8. So the two directions
+are not one decision: the store half cannot cross and still must refuse; the load half is covered by code copied
+from the side we are judged against.
+
+**The rule** asks `f80_refuses(text)`: a `wrf80` refuses, with the reason named - `a wrf80 store: the store path
+has no 80-bit cast (its table is 1, 2, 4, 8 and a width of 10 raises KeyError)` - and so does an `rdf80` that is
+not the plain one-address load the loaders map covers, or an unbalanced one. Everything else stops refusing, and
+the census now groups on the mechanism instead of on `f?80`. The claim is recorded at the end, where the emitted
+text proves it (`if 'xi_ld80(' in native_body:`), because at the guard a later pass can still delete the load and
+a hazard naming a call the unit no longer makes is exactly the signal that invites a later pass to trust it.
+
+**Control: 7 arms PASS.** population 5 of 12; attributable 5/5 (sabotage `f80_refuses` to the blunt pre-pass
+test and they refuse again); shape asserts the emitted code holds no 80-bit guest accessor, no `wrf80`, and -
+the part that caught a real defect in my first version - that the hazard and the text AGREE (`hazard says
+xi_ld80=True but the emitted text says False` was the arm refusing to let me over-claim); predicate 9 cases
+exact (4 admit, 3 refuse naming why, 2 no-access), asked of the shipping function on synthetic text; can-fail 44
+byte-identical; no-drift 25 gold; compile 10 attempts, 0 failing.
+
+**Released 5.** The 3 stores still refuse, now by name, which is the difference between a refused unit and a
+refused unit somebody can plan against.
+
+<!-- PANDORA-PASS-118:END -->
+
+
+
+
 
 
 
