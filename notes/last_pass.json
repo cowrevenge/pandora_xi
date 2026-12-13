@@ -1,32 +1,31 @@
 {
-  "class": "pass 100 (measured and declined) the in_fcw/out_fcw class: 37 rows on three callees, and the control word turns out to be a stack argument of the callee, not FPU state of the caller",
-  "native_delta": 0,
+  "class": "pass 102 the callee g->esp entry binding as the frame word (187 answers the pass-93 authority could not read) plus pass 101 the x87 control-word handoff and FIST32",
+  "native_delta": 84,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 36,
-  "units_released": 0,
-  "withdrawn": 36,
+  "rows_asked": 151,
+  "units_released": 84,
+  "withdrawn": 7,
   "measured": {
-    "class": "37 live rows name in_fcw/out_fcw; by callee 30 on 0x102e2005, 6 on 0x102f22ef, 1 on 0x10311cba; all three shipped units WRITE out_fcw and consume the control word",
-    "rule_attempted": "three hunks (helper takes caller_fcw; the call site supplies it from the same x87_state flag that decides whether pnx_fcw is in the signature; the rule hands pnx_fcw / &pnx_fcw)",
-    "why_declined": "fired on 0 of 36: these rows never set x87_state (they read g->fcw without touching the stack, so there is no pnx_fcw to hand), and the real call site shows cow_thiscall_cdecl(g, COW_IMG(0x102e2005u), t6, 3, in_edi, in_esi, rd32(sp0 - 0x1cu)) where 3 is the pushed-word count, so in_fcw is a STACK ARGUMENT of the callee",
-    "decision": "reverted rather than leaving a never-firing rule in the rewriter, which would read as coverage; instruments committed and the class left listed with its mechanism named"
+    "pass101": "7 arms PASS: 34/34 attributable; xi_fist32 one-for-one with the lift and always takes pnx_fcw; predicate refuses fist64 and refuses fist32 again with its admission removed; can-fail 89; no-drift 40/40; compile 28 clean",
+    "pass102": "7 arms PASS: population 68 of 203 family rows; 43/43 attributable; shape one argument per declared parameter; gate proved by erasing the binding in memory; can-fail 90; no-drift 40/40; compile 20 clean at both widths",
+    "rejected": "callee-declared sp0 (21 rows): the file owns only two proofs for it and they answer 2 rows, so it is not a class - priced, listed, instruments committed"
   },
   "board": {
-    "native": 20309,
+    "native": 20393,
     "universe": 21505,
-    "native_pct": 94.4,
+    "native_pct": 94.8,
     "judged_gold": 4846,
-    "dll": "LINKED (21,168 objects)",
+    "dll": "LINKED (21,276 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20487
+    "units_on_disk": 20571
   },
-  "findings": "The premise that died: 36 of 37 lifts mention g->fcw and 1,590 shipped units carry uint32_t pnx_fcw, so handing the caller own control word over looked honest and was measured before writing. It fired on nothing because these callers read g->fcw without using the x87 stack, so x87_state is false and their signature has no pnx_fcw to hand. Reading the actual call site named the real mechanism: cow_thiscall_cdecl(g, target, this, 3, in_edi, in_esi, rd32(sp0 - 0x1cu)) where 3 is the pushed-word count, so in_fcw is a stack argument of the callee and the rule belongs to the pass-58/pass-99 positional family with the vendor cow_call.h order as authority. Three instrument bugs came with it: the refusal sentence has two endings and my regex matched one, so the price printed 0 and 0 (an instrument that reports nothing must be distrusted); the captured clause is prose around identifiers so the token input in_fcw appeared as a name; and the patch script had unterminated string literals while py_compile on the target still passed because the patch died before writing, which is why the does-one-row-actually-ship test is now the gate I trust.",
-  "choices": "Revert instead of shipping a rule that never fires, and keep the instruments in the tree so the next pass starts from the measurement rather than re-deriving it. Named the two proofs the positional rule needs: the cow_thiscall_cdecl argument-list order read off the vendor helper, and that the other declared positions were not already consumed positionally by the pool logic. Started a bounded judge batch because judged gold has been static at 4846 all session. Vendor read only; native and judged kept as separate numbers; tree left clean with the rewriter at HEAD.",
-  "next": "The positional in_fcw rule with those two proofs (37 rows, three callees); the 7 recurring panel compile failures, each a different mechanism (expression is not assignable, uint32 vs float, too many arguments, undeclared identifier, parameter list without types, array to integer); g->esp used beyond a push or a slot (58); touches [sp0] the return address (50); the 58 LITERAL-target bridge rows priced on the EMITTED text; the remaining machine-register rows whose callee has no adapter statement; the reverse tail-return direction (22) with callee_never_writes_reg(eax) plus the shim-seeded out_eax.",
-  "recorded_at": "2026-12-14 02:32 JST",
-  "recorded_at_commit": "ee578435"
+  "findings": "Two classes were blocked by our own vocabulary rather than by missing knowledge. in_fcw/out_fcw was refused by a pre-existing guard in the register-input branch that no later branch could reach, so the first two attempts fired on nothing; and 187 callee parameter answers were spelled g->esp + N, which pass 93s authority did not recognise although the same lift binds sp0 to g->esp at entry. In both cases the fix was to place or widen an existing authority rather than invent a value, and both are gated on evidence from the callee own unit: it must state the binding, and the x87 state must exist because the unit calls a callee that consumes it. The pair lesson from pass 101 is recorded: the fcw handoff alone released nothing and only became correct once FIST32 existed, so it should not have been shipped separately. The gate test in pass 102 needed three arm fixes before it could actually fail, including clearing the binding cache as well as the offset cache.",
+  "choices": "Transcribed the vendor helper rather than paraphrasing it, so the integer-INDEFINITE case is exactly the runtime behaviour instead of an undefined C cast. Admitted the g->esp spelling only where the callee own lift states the sp0 binding, and kept every pass-93 guard. Rejected the sp0-parameter class on measurement instead of shipping 2 rows under a 21-row label. Started the judge again in the background because judged gold has not moved and its LNK2005 blocker is now named. Vendor read only; native and judged kept separate; rule and each release committed and pushed separately with the remote verified.",
+  "next": "Fix the 7 rows that fail the release gate for the third harvest running (each a distinct compile mechanism) before taking a new class; then g->esp used beyond a push or a slot (58); touches [sp0] the return address (50); the 58 LITERAL-target bridge rows priced on the EMITTED text; fist64 and the fild neighbours pass 101 left refused; the reverse tail-return direction (22) with callee_never_writes_reg(eax) plus the shim-seeded out_eax; and the judge LNK2005 duplicate symbol.",
+  "recorded_at": "2026-12-14 03:01 JST",
+  "recorded_at_commit": "2b2a82b8"
 }
