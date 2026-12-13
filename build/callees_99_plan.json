@@ -1,20 +1,12 @@
 {
  "askable": [
   {
-   "entry": "1015e530",
-   "gates": 25
-  },
-  {
    "entry": "101601d0",
    "gates": 10
   },
   {
    "entry": "100d9b20",
    "gates": 9
-  },
-  {
-   "entry": "101c4820",
-   "gates": 8
   },
   {
    "entry": "100384b0",
@@ -25,28 +17,8 @@
    "gates": 6
   },
   {
-   "entry": "101f6870",
-   "gates": 6
-  },
-  {
-   "entry": "1015f760",
-   "gates": 5
-  },
-  {
-   "entry": "1015dbb0",
-   "gates": 5
-  },
-  {
    "entry": "102abee0",
    "gates": 5
-  },
-  {
-   "entry": "10112780",
-   "gates": 4
-  },
-  {
-   "entry": "10112810",
-   "gates": 4
   },
   {
    "entry": "1015f3e0",
@@ -77,19 +49,7 @@
    "gates": 2
   },
   {
-   "entry": "10112900",
-   "gates": 2
-  },
-  {
-   "entry": "1011d990",
-   "gates": 2
-  },
-  {
    "entry": "1019fd50",
-   "gates": 2
-  },
-  {
-   "entry": "101c3e90",
    "gates": 2
   },
   {
@@ -113,10 +73,6 @@
    "gates": 1
   },
   {
-   "entry": "101201c0",
-   "gates": 1
-  },
-  {
    "entry": "10029450",
    "gates": 1
   },
@@ -137,10 +93,6 @@
    "gates": 1
   },
   {
-   "entry": "1003e910",
-   "gates": 1
-  },
-  {
    "entry": "1004a870",
    "gates": 1
   },
@@ -157,10 +109,6 @@
    "gates": 1
   },
   {
-   "entry": "100dc060",
-   "gates": 1
-  },
-  {
    "entry": "100dc080",
    "gates": 1
   },
@@ -173,15 +121,7 @@
    "gates": 1
   },
   {
-   "entry": "10112a30",
-   "gates": 1
-  },
-  {
    "entry": "1015af60",
-   "gates": 1
-  },
-  {
-   "entry": "101569b0",
    "gates": 1
   },
   {
@@ -197,23 +137,11 @@
    "gates": 1
   },
   {
-   "entry": "102201a0",
-   "gates": 1
-  },
-  {
    "entry": "10160250",
    "gates": 1
   },
   {
    "entry": "10252400",
-   "gates": 1
-  },
-  {
-   "entry": "1028bbf0",
-   "gates": 1
-  },
-  {
-   "entry": "10270ee0",
    "gates": 1
   },
   {
