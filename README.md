@@ -181,6 +181,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 72.3% native, 22.5% judged gold
@@ -217,13 +218,14 @@ Biggest blockers (top 6, units each): guest plumbing left after rewrite 889 | gu
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: passes 48-51: the mirror crossing (integer into a declared pointer parameter), a call through a runtime target (vtable slot / import word / call reg), and cow_tailcall, +1593 native, +0 gold, x64 errors 0 -> 0
+Last pass: passes 52-53: admit over-supply (the callee and its header decide which values are parameters) and cross int_local = declared_pointer at assignment, +2118 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 15,704 ok / 0 fail, x86 15,704 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

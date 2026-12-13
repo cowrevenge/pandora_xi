@@ -36,7 +36,7 @@ def board():
 
 def main():
     native, gold, x64, disk = board()
-    released = sum(rel('build/released_%s.json' % n) for n in ('48', '49', '50', '51'))
+    released = sum(rel('build/released_%s.json' % n) for n in ('48', '49', '50', '51', '52'))
     prev = 0
     p = os.path.join(ROOT, 'notes', 'last_pass_snapshot.json')
     if os.path.exists(p):
@@ -48,8 +48,8 @@ def main():
     print('measured: native %d (snapshot %s -> delta %s), judged gold %d, x64 errors %d, units on disk %d'
           % (native, prev, native_delta, gold, x64, disk))
     print('released by passes 48-51 (release lists): %d' % released)
-    spec = ('class=passes 48-51: the mirror crossing (integer into a declared pointer parameter), a call '
-            'through a runtime target (vtable slot / import word / call reg), and cow_tailcall; '
+    spec = ('class=passes 52-53: admit over-supply (the callee and its header decide which values are '
+            'parameters) and cross int_local = declared_pointer at assignment; '
             'native_delta=%d;gold_delta=%d;x64_before=%d;x64_after=%d;units_on_disk=%d;released=%d'
             % (native_delta, 0, x64, x64, disk, released))
     r = subprocess.run([sys.executable, 'tools/status.py', '--record-pass', spec],
