@@ -1,0 +1,27 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d7a4a.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "init_D3DXMatrixRotationX_102d7a4a.h"
+#include "D3DXCpuOptimizations_102e7670.h"
+
+void init_D3DXMatrixRotationX(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d4;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    t1 = D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    d4 = (double)(float)(double)arg_0x8;
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc488u))))(t2, arg1, cow_f2bits(d4));
+    return;
+}
