@@ -7,37 +7,38 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 83.2% native, 22.5% judged gold
 
-x64 DLL: LINKED (18,463 objects) | x64 errors 4 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 4 | measured by full build (all 18,058 units on disk)
+x64 DLL: LINKED (18,466 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 18,057 units on disk)
 
 ```
-native   #################...  83.2%  17,891 / 21,505 functions
+native   #################...  83.2%  17,890 / 21,505 functions
 judged   #####...............  22.5%  4,846 / 21,505
 typed    #################...  86.7%  431 / 497 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 17,891 | 83.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 17,890 | 83.2% |
 | of which judged gold | 4,846 | 27.1% |
-| compiled x64, not judged yet | 13,208 | 61.4% |
+| compiled x64, not judged yet | 13,211 | 61.4% |
 | judged, failed (vendor lift is the reference) | 6,230 | 29.0% |
-| still vendor lift, not native yet | 3,614 | 16.8% |
+| still vendor lift, not native yet | 3,615 | 16.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 167 still guest-shaped and listed) | 18,058 |
-| Registry entries (what nativeize shipped) | 18,058 |
+| Units on disk (generated, incl. 167 still guest-shaped and listed) | 18,057 |
+| Registry entries (what nativeize shipped) | 18,057 |
 | Classes typed / total known | 431 / 497 |
 | Fields typed (pointer / float / int) | 546 / 453 / 2,908 |
 | Unknown fields | 2,041 |
 | Conflicts | 1,015 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 260,767 |
+| HAZARDS.csv rows | 260,834 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 792 | guest plumbing left after rewrite 439 | SIMD state not modelled 152 | esp used beyond a push or a slot 74 | callee 0x10129e30 declares 4 input(s), the call  67 | x87 opcode not modelled 53
 
@@ -47,9 +48,10 @@ Last pass: pass 60: prove a block-entry self rebind from its leaves, not its sha
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 18,054 ok / 4 fail, x86 18,054 ok / 4 fail.
+sabotage control. Compiled is a third: x64 18,057 ok / 0 fail, x86 18,057 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
