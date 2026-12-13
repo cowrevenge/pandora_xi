@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_1031400a_1031400a.h"
 #include "fn_10317480_10317480.h"
+#include "free_ftbuf_1031f0c6_1031f0c6.h"
 #include "free_unlock_file_103171ff_103171ff.h"
 
 uint32_t fn_1031400a(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
@@ -55,7 +56,7 @@ uint32_t t1;
     *out_ecx = t12;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-44)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1031f0c6u)(t7, arg2);
+    t14 = (free_ftbuf_1031f0c6(t7, arg2, 0u, 0u, &pnx_callee_edx), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-52)));

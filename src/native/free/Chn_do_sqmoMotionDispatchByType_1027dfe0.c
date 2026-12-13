@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027dfe0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Chn_do_sqmoMotionDispatchByType_1027dfe0.h"
+#include "Chn_do_sqmoMotionDispatchByType_shared_step_1027ca10.h"
 
 void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -60,7 +61,7 @@ double d10;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027ca10u)(arg1, esi);
+    (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), esi, eax, 0u, edx, esi), 0u);
     t9 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, arg3) + (156)) == 0x3f800000u)
     {

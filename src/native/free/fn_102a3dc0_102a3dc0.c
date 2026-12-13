@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_102a3dc0_102a3dc0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "fn_102a3e20_102a3e20.h"
 
 uint32_t fn_102a3dc0()
 {
@@ -33,7 +34,7 @@ uint32_t ecx;
     t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (56));
     xi_st32(XI_PTR(unsigned char *, ecx) + (52), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102a3e20u)(t3);
+    (fn_102a3e20(t3), 0u);
     return t3;
     return 0u;
 }

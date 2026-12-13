@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_10294810.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "SqmoFrameChannel_Apply_10294500.h"
 
 void SqmoFrameChannel_in_file_sqmoFrameChannel(uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -62,7 +63,7 @@ L_1029486f: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10294500u)(arg1, edi);
+    (SqmoFrameChannel_Apply(arg1, edi, ecx, edx), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)))

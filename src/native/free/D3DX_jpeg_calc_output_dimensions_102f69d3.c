@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f69d3.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jpeg_calc_output_dimensions_102f69d3.h"
+#include "D3DX_jdiv_round_up_102f58cd.h"
 #include "D3DX_use_merged_upsample_102f6962.h"
 
 void D3DX_jpeg_calc_output_dimensions(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -104,7 +105,7 @@ uint32_t eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-                t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t19, 2u);
+                t20 = D3DX_jdiv_round_up(t19, 2u, &pnx_callee_edx);
                 t21 = in_ecx;
                 t22 = in_edx;
                 t23 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
@@ -112,7 +113,7 @@ uint32_t eax;
                 *out_ecx = t21;
                 *out_edx = t22;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-                t24 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t23, 2u);
+                t24 = D3DX_jdiv_round_up(t23, 2u, &pnx_callee_edx);
                 t25 = in_ecx;
                 t26 = in_edx;
                 xi_st32(XI_PTR(unsigned char *, esi) + (276), (uint32_t)(4u));
@@ -129,7 +130,7 @@ uint32_t eax;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t11, 4u);
+            t12 = D3DX_jdiv_round_up(t11, 4u, &pnx_callee_edx);
             t13 = in_ecx;
             t14 = in_edx;
             t15 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
@@ -137,7 +138,7 @@ uint32_t eax;
             *out_ecx = t13;
             *out_edx = t14;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-            t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t15, 4u);
+            t16 = D3DX_jdiv_round_up(t15, 4u, &pnx_callee_edx);
             t17 = in_ecx;
             t18 = in_edx;
             xi_st32(XI_PTR(unsigned char *, esi) + (276), (uint32_t)(2u));
@@ -156,7 +157,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t3, 8u);
+        t4 = D3DX_jdiv_round_up(t3, 8u, &pnx_callee_edx);
         t5 = in_ecx;
         t6 = in_edx;
         t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
@@ -164,7 +165,7 @@ uint32_t eax;
         *out_ecx = t5;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t7, 8u);
+        t8 = D3DX_jdiv_round_up(t7, 8u, &pnx_callee_edx);
         t9 = in_ecx;
         t10 = in_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (276), (uint32_t)(1u));
@@ -222,7 +223,7 @@ L_102f6b1d: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        t37 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t36, t35);
+        t37 = D3DX_jdiv_round_up(t36, t35, &pnx_callee_edx);
         t38 = in_ecx;
         t39 = in_edx;
         xi_st32(XI_PTR(unsigned char *, edi) + (4), (uint32_t)(t37));
@@ -232,7 +233,7 @@ L_102f6b1d: ;
         *out_ecx = t38;
         *out_edx = t39;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        t42 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t41, t40);
+        t42 = D3DX_jdiv_round_up(t41, t40, &pnx_callee_edx);
         t43 = in_ecx;
         t44 = in_edx;
         xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(t42));

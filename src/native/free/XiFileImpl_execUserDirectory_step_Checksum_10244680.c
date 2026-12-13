@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10244680.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_execUserDirectory_step_Checksum_10244680.h"
+#include "ByteSwap_ByteSwap32_1000d150.h"
+#include "ByteSwap_Swap16_1000d100.h"
+#include "XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_1000d230.h"
 #include "YkWndMapMain_fn_101c8c50_101c8c50.h"
 
 void XiFileImpl_execUserDirectory_step_Checksum(uint32_t pnx_entry, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -85,7 +89,7 @@ E_10244693:
     *out_edx = in_edx;
     t3 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000d230u)(t2, t1);
+    t4 = XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step(t2, t1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t3) + (4), (uint32_t)(t6));
@@ -122,7 +126,7 @@ E_102446d7:
     *out_ecx = t15;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d100u)(t15);
+    t16 = (ByteSwap_Swap16(t15, &pnx_callee_eax), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     t19 = xi_ld16(XI_PTR(unsigned char *, edi) + (2));
@@ -131,7 +135,7 @@ E_102446d7:
     *out_ecx = t17;
     *out_edx = t20;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d100u)(t20);
+    t21 = (ByteSwap_Swap16(t20, &pnx_callee_eax), 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     xi_st16(XI_PTR(unsigned char *, edi) + (2), (uint16_t)((uint16_t)t21));
@@ -166,14 +170,14 @@ E_10244726:
     *out_ecx = t25;
     t26 = arg_0x4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d150u)(t25);
+    t27 = (ByteSwap_ByteSwap32(t25, &pnx_callee_eax), 0u);
     t28 = in_ecx;
     t29 = xi_ld32(XI_PTR(unsigned char *, t26) + (4));
     xi_st32(XI_PTR(unsigned char *, t26) + (0), (uint32_t)(t27));
     *out_ecx = t28;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d150u)(t29);
+    t30 = (ByteSwap_ByteSwap32(t29, &pnx_callee_eax), 0u);
     t31 = in_ecx;
     t32 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t26) + (4), (uint32_t)(t30));
@@ -198,7 +202,7 @@ E_1024475c:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t37 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d100u)(t36);
+    t37 = (ByteSwap_Swap16(t36, &pnx_callee_eax), 0u);
     t38 = in_ecx;
     t39 = machine_edx;
     t40 = xi_ld16(XI_PTR(unsigned char *, esi) + (2));
@@ -207,7 +211,7 @@ E_1024475c:
     *out_ecx = t41;
     *out_edx = t39;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d100u)(t41);
+    t42 = (ByteSwap_Swap16(t41, &pnx_callee_eax), 0u);
     t43 = in_ecx;
     t44 = machine_edx;
     xi_st16(XI_PTR(unsigned char *, esi) + (2), (uint16_t)((uint16_t)t42));

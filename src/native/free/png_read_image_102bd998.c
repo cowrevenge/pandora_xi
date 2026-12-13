@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bd998.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_read_image_102bd998.h"
+#include "png_set_interlace_handling_102c3149.h"
 
 void png_read_image(uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,7 +26,7 @@ uint32_t eax;
     t1 = arg_0x4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102c3149u)(t1);
+    t2 = (png_set_interlace_handling(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
     t3 = machine_edx;
     t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (204));
     xi_st32(XI_PTR(unsigned char *, t1) + (208), (uint32_t)(t4));

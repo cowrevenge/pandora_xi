@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327511.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "exception_dtor_10327511.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t exception_dtor(unsigned char *self, uint32_t ecx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -12,7 +13,7 @@ const uint32_t cond = xi_ld32(self + (8));
     {
         const uint32_t arg = xi_ld32(self + (4));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(arg);
+        operator_delete(arg, 0u);
 
         /* Original: pop ecx after the call. */
         *out_ecx = arg;

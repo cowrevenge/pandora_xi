@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026cc50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "tcpCloseList_1026cc50.h"
+#include "perror_fragment_10316dab.h"
 
 void tcpCloseList(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -63,7 +64,7 @@ E_1026cc81:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (412), xi_ld32(pnx_sp0 + (-412)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    t4 = (perror_fragment(0u), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -90,7 +91,7 @@ E_1026cc95:
     t7 = xi_ld32(pnx_sp0 + (-408));
     t8 = xi_ld32(pnx_sp0 + (-412));
     xi_st32(pnx_sp0 + (412), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     esi = t7;
     edi = t8;
 E_1026cca4:

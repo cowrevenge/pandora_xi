@@ -1,6 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_do_sqgxColor_102a2aa0.h"
+#include "SqPlanarShadow_do_sqsdShaderNewByType_shared_step_10297310.h"
+#include "sqgxColor_10283350.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxMatrixShape_10283e20.h"
 
 void Sqgx_do_sqgxColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -73,7 +77,7 @@ E_102a2aa0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-20)));
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283350u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    t1 = (sqgxColor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -121,7 +125,7 @@ E_102a2ae1:
     t13 = arg_0x8;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
 
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)(t12);
+    t14 = (sqgxMatrixShape(t12, eax, ecx, edx), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     eax = t14;
@@ -185,7 +189,7 @@ E_102a2b0d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
 
-    t29 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297310u)(0xffffffffu);
+    t29 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(0xffffffffu), 0u);
     t30 = in_ecx;
     t31 = machine_edx;
     eax = t29;

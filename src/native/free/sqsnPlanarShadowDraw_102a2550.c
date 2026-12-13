@@ -2,6 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsnPlanarShadowDraw_102a2550.h"
 #include "PackVec4_10274d60.h"
+#include "SqPlanarShadow_do_SetCurrentIndex_1028f610.h"
+#include "sqgxAlphaDstTest_102823d0.h"
+#include "sqgxAmbient_102833a0.h"
+#include "sqgxColor_10283350.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxMatrixShape_10283e20.h"
+#include "sqgxTextureSet_10281c40.h"
 #include "sqgxZMask_10282490.h"
 
 void sqsnPlanarShadowDraw(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -146,7 +153,7 @@ E_102a256c:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0xffffffffu));
         *out_ecx = t8;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c40u)(0xffffffffu);
+        t10 = (sqgxTextureSet(0xffffffffu), 0u);
         t11 = in_ecx;
         d12 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, t6) + (28)));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3f800000u));
@@ -166,7 +173,7 @@ E_102a256c:
         *out_ecx = t16;
         *out_edx = t17;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-48)));
-        t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102833a0u)(0x3f800000u);
+        t18 = (sqgxAmbient(0x3f800000u), 0u);
         t19 = in_ecx;
         t20 = in_edx;
         *out_ecx = t19;
@@ -178,7 +185,7 @@ E_102a256c:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
         *out_ecx = t21;
         *out_edx = t22;
-        t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283350u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+        t23 = (sqgxColor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
         t24 = in_ecx;
         t25 = in_edx;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(4u));
@@ -279,7 +286,7 @@ E_102a2697:
                 *out_eax = t49;
                 *out_edx = xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, ebx) + (72)) + 0x28u));
                 t50 = xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, ebx) + (72)) + 0x28u));
-                t51 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)(t49);
+                t51 = (sqgxMatrixShape(t49, eax, ecx, edx), 0u);
                 t52 = in_edx;
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(4u));
                 t53 = arg_0x8;
@@ -352,7 +359,7 @@ E_102a2714:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t65 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102823d0u)(0u, 0u);
+        t65 = (sqgxAlphaDstTest(0u, 0u), 0u);
         t66 = in_ecx;
         t67 = in_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0xfffffffcu));

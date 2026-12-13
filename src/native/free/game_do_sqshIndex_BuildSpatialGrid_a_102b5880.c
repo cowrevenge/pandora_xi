@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b5880.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_sqshIndex_BuildSpatialGrid_a_102b5880.h"
+#include "game_do_sqshIndex_BuildSpatialGrid_shared_step_102ba9d0.h"
 
 uint32_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -134,7 +139,7 @@ E_102b5903:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ba9d0u)(esi, edi - 2u, edi - 2u);
+        (game_do_sqshIndex_BuildSpatialGrid_shared_step(esi, edi - 2u, edi - 2u, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t12 = in_ecx;
         t13 = machine_edx;
         *out_eax = edi - 1u;

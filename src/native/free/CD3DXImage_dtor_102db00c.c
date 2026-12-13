@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102db00c.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXImage_dtor_102db00c.h"
+#include "CD3DXImage_dtor_102db00c.h"
+#include "operator_delete_10311bf0.h"
 
 void CD3DXImage_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +30,7 @@ uint32_t eax;
     uint32_t t9;
     if (xi_ld32(self + (4)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -34,14 +38,14 @@ uint32_t eax;
         eax = xi_ld32(self + (4));
         if (xi_ld32(self + (56)) == 0u)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
         {
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+            operator_delete(eax, eax);
             t1 = machine_edx;
             ecx = eax;
             edx = t1;
@@ -59,7 +63,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+            t2 = operator_delete(eax, eax);
             t3 = machine_edx;
             eax = t2;
             edx = t3;
@@ -71,11 +75,11 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x102db00cu)();
+        t4 = (CD3DXImage_dtor(XI_CAST(unsigned char *, edi), edi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         *out_edx = t6;
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+        t7 = operator_delete(edi, eax);
         t8 = machine_edx;
         eax = t7;
         edx = t8;
@@ -86,11 +90,11 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x102db00cu)();
+        t9 = (CD3DXImage_dtor(XI_CAST(unsigned char *, esi), esi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t10 = in_ecx;
         t11 = machine_edx;
         *out_edx = t11;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(esi);
+        operator_delete(esi, eax);
         t12 = machine_edx;
         edx = t12;
     }

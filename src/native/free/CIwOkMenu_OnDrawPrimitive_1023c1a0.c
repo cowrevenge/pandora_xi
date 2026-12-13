@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023c1a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwOkMenu_OnDrawPrimitive_1023c1a0.h"
+#include "CIwConfirm_OnDrawPrimitive_shared_step_1023bf50.h"
 #include "CIwConfirm_wraps_GetWindowLocate_1011a730.h"
+#include "CIwLicenceMenu_OnDrawPrimitive_shared_step_1023c000.h"
 #include "XiString_c_str_1018d470.h"
 
 void CIwOkMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -88,7 +90,7 @@ uint32_t t1;
     t17 = (CIwConfirm_wraps_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), machine_edx, machine_edx, &pnx_callee_edx), 0u);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1023bf50u)((uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
+    (CIwConfirm_OnDrawPrimitive_shared_step((uint32_t)(uintptr_t)(pnx_sp0 + (-8))), 0u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
@@ -98,7 +100,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t19));
     *out_edx = t21;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1023c000u)(t19, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t22 = (CIwLicenceMenu_OnDrawPrimitive_shared_step(t19, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), 0u);
     t23 = machine_edx;
     *out_edx = t23;
     return;

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c35cd.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_zalloc_102c35cd.h"
+#include "fn_10316dd0_10316dd0.h"
 
 uint32_t png_zalloc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -48,7 +50,7 @@ E_102c3603:
         {
 E_102c362f:
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316dd0u)(eax, 0u, esi);
+            fn_10316dd0(eax, 0u, esi, 0u, &pnx_callee_edx);
         }
         else
         {
@@ -56,12 +58,12 @@ E_102c360c:
             *out_ecx = 0x8000u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316dd0u)(eax, 0u, 0x8000u);
+            fn_10316dd0(eax, 0u, 0x8000u, 0u, &pnx_callee_edx);
             t5 = in_ecx;
             t6 = machine_edx;
             t7 = arg_0x8 + 0x8000u;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316dd0u)(t7, 0u, esi - 0x8000u);
+            fn_10316dd0(t7, 0u, esi - 0x8000u, 0u, &pnx_callee_edx);
         }
 E_102c363a:
         eax = arg_0x8;

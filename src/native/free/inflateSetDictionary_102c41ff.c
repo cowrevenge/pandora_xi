@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c41ff.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "inflateSetDictionary_102c41ff.h"
+#include "inflate_set_dictionary_102c7986.h"
 
 uint32_t inflateSetDictionary(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
@@ -61,7 +62,7 @@ L_102c4234: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c7986u)(t7, t6, edx);
+    (inflate_set_dictionary(t7, t6, edx, edi, 0u), 0u);
     t8 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (0), (uint32_t)(7u));
     eax = 0u;

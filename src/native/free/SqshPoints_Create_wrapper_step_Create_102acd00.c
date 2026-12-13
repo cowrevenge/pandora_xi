@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102acd00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqshPoints_Create_wrapper_step_Create_102acd00.h"
+#include "SqBounds_ComputeBounds_1028da40.h"
+#include "SqVtx_Create_102a9540.h"
 
 void SqshPoints_Create_wrapper_step_Create(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -32,7 +37,7 @@ E_102acd00:
 E_102acd0d:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x102a9540u)();
+        t1 = (SqVtx_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(t1));
     }
 E_102acd15:
@@ -57,7 +62,7 @@ E_102acd15:
     edx = t5;
 E_102acd3b:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028da40u)(arg1 + 0x14u, eax, arg2);
+    (SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg2, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
@@ -65,7 +70,7 @@ L_102acd4c: ;
 E_102acd4c:
     t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (84));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028da40u)(arg1 + 0x14u, t6, arg2);
+    (SqBounds_ComputeBounds(arg1 + 0x14u, t6, arg2, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

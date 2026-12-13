@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_stbuf_1031f039_1031f039.h"
 #include "fn_10312fd6_10312fd6.h"
+#include "free_isatty_10323bce_10323bce.h"
 
 uint32_t free_stbuf_1031f039(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -38,7 +40,7 @@ E_1031f039:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10323bceu)(t1);
+    t2 = (free_isatty_10323bce(t1, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     if (t2 == 0u)
     {

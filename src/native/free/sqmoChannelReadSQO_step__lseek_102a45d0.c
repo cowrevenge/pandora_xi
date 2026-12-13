@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a45d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoChannelReadSQO_step__lseek_102a45d0.h"
+#include "fn_102a4010_102a4010.h"
+#include "free_lseek_1031f0f0_1031f0f0.h"
+#include "game_in_file_sqmoStreamChannel_102a4800.h"
+#include "game_in_file_sqmoStreamChannel_a_102a46f0.h"
 
 uint32_t sqmoChannelReadSQO_step__lseek(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -65,7 +75,7 @@ E_102a45dc:
     *out_eax = in_eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102a4010u)();
+    t1 = (fn_102a4010(eax, ecx, edx, &pnx_callee_eax), 0u);
     eax = t1;
 E_102a45e1:
     XI_GLOBAL(uint32_t, 0x109a2858u) = (uint32_t)(eax);
@@ -92,7 +102,7 @@ E_102a4654:
     *out_eax = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a46f0u)(t6, t5);
+    t7 = game_in_file_sqmoStreamChannel_a(XI_CAST(unsigned char *, t5), t6, t5, ebx, t5, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t7;
 E_102a4666:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2858u))) + (60), (uint32_t)(eax));
@@ -157,7 +167,7 @@ E_102a463b:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x102a4010u)();
+    t3 = (fn_102a4010(eax, ecx, edx, &pnx_callee_eax), 0u);
     eax = t3;
 E_102a4640:
     XI_GLOBAL(uint32_t, 0x109a2858u) = (uint32_t)(eax);
@@ -188,7 +198,7 @@ E_102a4681:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031f0f0u)(t8, 0u, 1u);
+    t9 = free_lseek_1031f0f0(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2858u))), t8, 0u, 1u, machine_eax, (XI_GLOBAL(uint32_t, 0x109a2858u)), t8, t8, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t9;
 E_102a469b:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2858u))) + (40), (uint32_t)(eax));
@@ -197,13 +207,13 @@ E_102a469b:
     *out_eax = t11;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
 
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031f0f0u)(t11, t10, 1u);
+    t12 = free_lseek_1031f0f0(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2858u))) + (40))), t11, t10, 1u, machine_eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2858u))) + (40))), t10, t10, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t12;
 E_102a46c5:
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x109a2858u))) + (60));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102a4800u)(t13);
+    (game_in_file_sqmoStreamChannel(t13, ecx, 0u, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_102a46d4:
     ebp = (XI_GLOBAL(uint32_t, 0x109a2858u));
 L_102a46dd: ;

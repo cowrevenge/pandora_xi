@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102825b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_ResetHandles_102825b0.h"
+#include "SqgxTexture_FreeSlot_10281a90.h"
 
 void SqgxContext_ResetHandles(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,15 +18,15 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2212));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10281a90u)(t1);
+    (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, t1), t1, t1, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2216));
     *out_eax = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10281a90u)(t3);
+    t4 = (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, t2), t3, t2, &pnx_callee_eax), 0u);
     t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2220));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10281a90u)(t5);
+    (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))), t5, (XI_GLOBAL(uint32_t, 0x1099d200u)), &pnx_callee_eax), 0u);
     t6 = machine_edx;
     XI_GLOBAL(uint32_t, 0x103b484cu) = (uint32_t)(0xffffffffu);
 ;

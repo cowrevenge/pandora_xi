@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b79b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a_102b79b0.h"
+#include "SqVec_Normalize_10274910.h"
+#include "SqVec_ZeroDwords_10274660.h"
+#include "sq_vec3_copy_10274670.h"
 
 void sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -30,7 +37,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10274660u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
+    (SqVec_ZeroDwords(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     if ((int32_t)arg3 <= 0)
@@ -71,7 +78,7 @@ L_102b79e0: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10274910u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    t5 = (SqVec_Normalize((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t6 = machine_edx;
     if ((int32_t)arg3 > 0)
     {
@@ -85,7 +92,7 @@ L_102b7a4a: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+        t7 = (sq_vec3_copy(XI_CAST(uint32_t *, esi), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
         t8 = machine_edx;
         if (edi != 1u)
         {

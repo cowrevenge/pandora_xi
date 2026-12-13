@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwPatchSub1_OnDrawPrimitive_10240bc0.h"
 #include "ShapeMng_FindShape_10120450.h"
+#include "mojishadow_10129f00.h"
 
 void CIwPatchSub1_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -50,7 +51,7 @@ uint32_t t1;
     t4 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8)) - 0xc0u;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t4));
     *out_eax = t4;
-    t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t4, t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, 0x80808080u));
+    t5 = (uint32_t)(uintptr_t)((mojishadow(t4, t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, 0x80808080u, 0u, 0u), 0u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x80808080u));
     t6 = xi_ld16(pnx_sp0 + (-6));
     xi_st16(pnx_sp0 + (-6), (uint16_t)((uint16_t)(t6 + 0x12u)));

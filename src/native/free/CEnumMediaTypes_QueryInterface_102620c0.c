@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102620c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CEnumMediaTypes_QueryInterface_102620c0.h"
+#include "GetInterface_10265b00.h"
 
 uint32_t CEnumMediaTypes_QueryInterface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -81,7 +82,7 @@ L_1026210a: ;
 E_1026210a:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10265b00u)(arg1, arg3);
+    t1 = GetInterface(arg1, arg3);
     t2 = in_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

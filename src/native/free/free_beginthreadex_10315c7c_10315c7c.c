@@ -3,6 +3,7 @@
 #include "free_beginthreadex_10315c7c_10315c7c.h"
 #include "fn_10312eed_10312eed.h"
 #include "free_dosmaperr_10319c16_10319c16.h"
+#include "free_initptd_1031a03a_1031a03a.h"
 
 uint32_t free_beginthreadex_10315c7c(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -58,7 +59,7 @@ E_10315c7c:
 E_10315c94:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1031a03au)(esi);
+    (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
     t3 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(0xffffffffu));
     xi_st32(XI_PTR(unsigned char *, esi) + (72), (uint32_t)(arg3));

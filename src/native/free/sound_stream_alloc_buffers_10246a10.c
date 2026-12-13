@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sound_stream_alloc_buffers_10246a10.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "sound_stream_alloc_buffers_inner_step_10246a40.h"
 
 void sound_stream_alloc_buffers(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx)
 {
@@ -24,6 +25,6 @@ uint32_t t1;
     t5 = machine_edx;
     xi_st32(self + (12), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10246a40u)(arg1);
+    (sound_stream_alloc_buffers_inner_step((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, t5, 0u), 0u);
     return;
 }

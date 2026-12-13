@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10284020.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_TestClipBounds_10284020.h"
+#include "M4fTransform_1027ef40.h"
+#include "M4fTranspose_1027f090.h"
+#include "SqMatrixConnect_TransformVec3_1027efa0.h"
 
 uint32_t SqgxContext_TestClipBounds(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[296];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 256;
@@ -66,12 +71,12 @@ double d10;
     xi_st32(pnx_sp0 + (-196), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-192)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027f090u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
+    (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)))), 0u);
     xi_st32(pnx_sp0 + (-204), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-212), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160))));
     xi_st32(pnx_sp0 + (192), xi_ld32(pnx_sp0 + (-200)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027ef40u)((uint32_t)(uintptr_t)(pnx_sp0 + (-160)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), arg1);
+    (M4fTransform((uint32_t)(uintptr_t)(pnx_sp0 + (-160)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), arg1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     xi_st32(pnx_sp0 + (-140), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg2));
@@ -82,7 +87,7 @@ double d10;
     xi_st32(pnx_sp0 + (-224), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-180))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-212)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027efa0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-180)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)));
+    t5 = (SqMatrixConnect_TransformVec3((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-180)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     d6 = (double)xi_ldf32(pnx_sp0 + (-180));
     if (!(d6 < (XI_GLOBAL(uint32_t, 0x1032a108u))))
     {

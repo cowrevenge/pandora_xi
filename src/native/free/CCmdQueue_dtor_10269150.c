@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CCmdQueue_dtor_10269150.h"
 #include "CAMEvent_dtor_10265bb0.h"
+#include "CBaseList_GetNextI_10269b90.h"
 #include "CBaseList_RemoveAll_10269b20.h"
 #include "CGenericList_dtor_10269ac0.h"
 
 void CCmdQueue_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -87,7 +89,7 @@ E_10269187:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-32)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10269b90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
+    t3 = (CBaseList_GetNextI(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
     t4 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t3 + 0xcu));
     *out_edx = t4;
@@ -124,7 +126,7 @@ E_102691ba:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10269b90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
+    t8 = (CBaseList_GetNextI(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
     t9 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t8 + 0xcu));
     *out_edx = t9;

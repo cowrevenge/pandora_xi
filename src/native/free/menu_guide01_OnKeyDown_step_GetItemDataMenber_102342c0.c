@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102342c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_guide01_OnKeyDown_step_GetItemDataMenber_102342c0.h"
+#include "KaListBox_DisableDrawScroll_10221c50.h"
 #include "KaListBox_DisableDraw_10221c30.h"
 #include "KaListBox_fn_10233f70_10233f70.h"
 #include "menu_guide01_OnKeyDown_step_GetItemDataMenber_step_Open_wrapper_101f7ad0.h"
@@ -76,7 +77,7 @@ uint32_t eax;
     t8 = (uint32_t)(uintptr_t)((KaListBox_DisableDraw((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
                                     t9 = machine_edx;
                                     *out_edx = t9;
-                                    t10 = ((uint32_t (*)(void))(uintptr_t)0x10221c50u)();
+    t10 = (uint32_t)(uintptr_t)((KaListBox_DisableDrawScroll((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
                                     t11 = machine_edx;
                                     if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)
                                     {

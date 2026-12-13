@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10262470.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBasePin_ctor_10262470.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "CMediaType_ctor_1026a150.h"
 #include "CUnknown_ctor_102659d0.h"
+#include "wide_string_length_102661a0.h"
 
 uint32_t CBasePin_ctor(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 (void)arg3;
 
     (CUnknown_ctor((uint32_t)(uintptr_t)(self), arg0, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
@@ -33,11 +36,11 @@ uint32_t CBasePin_ctor(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32
 
     if (arg4 != 0u)
     {
-        uint32_t n = ((uint32_t (*)(uint32_t))(uintptr_t)0x102661a0u)(arg4);
+        uint32_t n = (wide_string_length(arg4), 0u);
         n = n + 1u;
 
         uint32_t size = n + n;
-        uint32_t dst = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(size);
+        uint32_t dst = Allocator_Generic(size, 0u, 0u, &pnx_callee_edx);
 
         xi_st32(self + (20), (uint32_t)(dst));
 

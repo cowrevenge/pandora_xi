@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102cf2f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_tonal_components_102cf2f0.h"
+#include "atrac3_dec_get_bit_102cf4a0.h"
 
 uint32_t atrac3_dec_tonal_components(uint32_t arg5, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -134,7 +135,7 @@ L_102cf340: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102cf4a0u)(esi);
+        t14 = atrac3_dec_get_bit(esi);
         t15 = in_ecx;
         t16 = machine_edx;
         eax = t14;

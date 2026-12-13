@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031c756.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_old_sbh_new_region_1031c756_1031c756.h"
+#include "fn_10316dd0_10316dd0.h"
 
 uint32_t free_old_sbh_new_region_1031c756(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -59,7 +61,7 @@ E_1031c756:
     if ((XI_GLOBAL(uint32_t, 0x103d09c8u)) != 0xffffffffu) goto L_1031c76a;
 E_1031c763:
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0x103d09b8u;
 L_1031c787: ;
@@ -148,7 +150,7 @@ E_1031c81d:
 E_1031c83a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316dd0u)(edi, 0u, 0x10000u);
+    fn_10316dd0(edi, 0u, 0x10000u, 0u, &pnx_callee_edx);
     t12 = machine_edx;
     edx = t12;
 L_1031c846: ;

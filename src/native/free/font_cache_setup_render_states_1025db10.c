@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025db10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "font_cache_setup_render_states_1025db10.h"
+#include "FontGlyphCache_GetDevice_1025d770.h"
 
 void font_cache_setup_render_states(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -166,7 +168,7 @@ uint32_t eax;
 E_1025db10:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t1 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t2 = machine_edx;
     *out_edx = t2;
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
@@ -174,7 +176,7 @@ E_1025db10:
     t5 = in_ecx;
     t6 = machine_edx;
     *out_ecx = t5;
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t7 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t8 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
     t9 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
@@ -182,7 +184,7 @@ E_1025db10:
     t11 = in_ecx;
     t12 = machine_edx;
     *out_edx = t12;
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t13 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t14 = machine_edx;
     *out_edx = t14;
     t15 = xi_ld32(XI_PTR(unsigned char *, t13) + (0));
@@ -190,7 +192,7 @@ E_1025db10:
     t17 = in_ecx;
     t18 = machine_edx;
     *out_ecx = t17;
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t19 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t20 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t19) + (0));
     t21 = xi_ld32(XI_PTR(unsigned char *, t19) + (0));
@@ -198,7 +200,7 @@ E_1025db10:
     t23 = in_ecx;
     t24 = machine_edx;
     *out_edx = t24;
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t25 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t26 = machine_edx;
     *out_edx = t26;
     t27 = xi_ld32(XI_PTR(unsigned char *, t25) + (0));
@@ -206,7 +208,7 @@ E_1025db10:
     t29 = in_ecx;
     t30 = machine_edx;
     *out_ecx = t29;
-    t31 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t31 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t32 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t31) + (0));
     t33 = xi_ld32(XI_PTR(unsigned char *, t31) + (0));
@@ -214,7 +216,7 @@ E_1025db10:
     t35 = in_ecx;
     t36 = machine_edx;
     *out_edx = t36;
-    t37 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t37 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t38 = machine_edx;
     *out_edx = t38;
     t39 = xi_ld32(XI_PTR(unsigned char *, t37) + (0));
@@ -222,7 +224,7 @@ E_1025db10:
     t41 = in_ecx;
     t42 = machine_edx;
     *out_ecx = t41;
-    t43 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t43 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t44 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t43) + (0));
     t45 = xi_ld32(XI_PTR(unsigned char *, t43) + (0));
@@ -230,7 +232,7 @@ E_1025db10:
     t47 = in_ecx;
     t48 = machine_edx;
     *out_edx = t48;
-    t49 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t49 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t50 = machine_edx;
     *out_edx = t50;
     t51 = xi_ld32(XI_PTR(unsigned char *, t49) + (0));
@@ -238,7 +240,7 @@ E_1025db10:
     t53 = in_ecx;
     t54 = machine_edx;
     *out_ecx = t53;
-    t55 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t55 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t56 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t55) + (0));
     t57 = xi_ld32(XI_PTR(unsigned char *, t55) + (0));
@@ -246,7 +248,7 @@ E_1025db10:
     t59 = in_ecx;
     t60 = machine_edx;
     *out_edx = t60;
-    t61 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t61 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t62 = machine_edx;
     *out_edx = t62;
     t63 = xi_ld32(XI_PTR(unsigned char *, t61) + (0));
@@ -254,7 +256,7 @@ E_1025db10:
     t65 = in_ecx;
     t66 = machine_edx;
     *out_ecx = t65;
-    t67 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t67 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t68 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t67) + (0));
     t69 = xi_ld32(XI_PTR(unsigned char *, t67) + (0));
@@ -262,7 +264,7 @@ E_1025db10:
     t71 = in_ecx;
     t72 = machine_edx;
     *out_edx = t72;
-    t73 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t73 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t74 = machine_edx;
     *out_edx = t74;
     t75 = xi_ld32(XI_PTR(unsigned char *, t73) + (0));
@@ -270,7 +272,7 @@ E_1025db10:
     t77 = in_ecx;
     t78 = machine_edx;
     *out_ecx = t77;
-    t79 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t79 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t80 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t79) + (0));
     t81 = xi_ld32(XI_PTR(unsigned char *, t79) + (0));
@@ -278,7 +280,7 @@ E_1025db10:
     t83 = in_ecx;
     t84 = machine_edx;
     *out_edx = t84;
-    t85 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t85 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t86 = machine_edx;
     *out_edx = t86;
     t87 = xi_ld32(XI_PTR(unsigned char *, t85) + (0));
@@ -286,7 +288,7 @@ E_1025db10:
     t89 = in_ecx;
     t90 = machine_edx;
     *out_ecx = t89;
-    t91 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t91 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t92 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t91) + (0));
     t93 = xi_ld32(XI_PTR(unsigned char *, t91) + (0));
@@ -294,7 +296,7 @@ E_1025db10:
     t95 = in_ecx;
     t96 = machine_edx;
     *out_edx = t96;
-    t97 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t97 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t98 = machine_edx;
     *out_edx = t98;
     t99 = xi_ld32(XI_PTR(unsigned char *, t97) + (0));
@@ -302,7 +304,7 @@ E_1025db10:
     t101 = in_ecx;
     t102 = machine_edx;
     *out_ecx = t101;
-    t103 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t103 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t104 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t103) + (0));
     t105 = xi_ld32(XI_PTR(unsigned char *, t103) + (0));
@@ -310,7 +312,7 @@ E_1025db10:
     t107 = in_ecx;
     t108 = machine_edx;
     *out_edx = t108;
-    t109 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t109 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t110 = machine_edx;
     *out_edx = t110;
     t111 = xi_ld32(XI_PTR(unsigned char *, t109) + (0));
@@ -318,7 +320,7 @@ E_1025db10:
     t113 = in_ecx;
     t114 = machine_edx;
     *out_ecx = t113;
-    t115 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t115 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t116 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t115) + (0));
     t117 = xi_ld32(XI_PTR(unsigned char *, t115) + (0));
@@ -326,7 +328,7 @@ E_1025db10:
     t119 = in_ecx;
     t120 = machine_edx;
     *out_edx = t120;
-    t121 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t121 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t122 = machine_edx;
     *out_edx = t122;
     t123 = xi_ld32(XI_PTR(unsigned char *, t121) + (0));
@@ -334,7 +336,7 @@ E_1025db10:
     t125 = in_ecx;
     t126 = machine_edx;
     *out_ecx = t125;
-    t127 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t127 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t128 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t127) + (0));
     t129 = xi_ld32(XI_PTR(unsigned char *, t127) + (0));
@@ -342,7 +344,7 @@ E_1025db10:
     t131 = in_ecx;
     t132 = machine_edx;
     *out_edx = t132;
-    t133 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t133 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t134 = machine_edx;
     *out_edx = t134;
     t135 = xi_ld32(XI_PTR(unsigned char *, t133) + (0));
@@ -350,7 +352,7 @@ E_1025db10:
     t137 = in_ecx;
     t138 = machine_edx;
     *out_ecx = t137;
-    t139 = ((uint32_t (*)(void))(uintptr_t)0x1025d770u)();
+    t139 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
     t140 = in_ecx;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t139) + (0));
     t141 = xi_ld32(XI_PTR(unsigned char *, t139) + (0));

@@ -2,12 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "mdlChannelAdd_step_sqTimerNow_1027dc30.h"
 #include "Chn_GetSubIndex_1027df90.h"
+#include "SqBounds_SumAxis_1028d9b0.h"
+#include "SqChannelMotion_CreateWithOwner_102960c0.h"
+#include "SqgxVertexShaderRelease_GetFloat20_10284f40.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t mdlChannelAdd_step_sqTimerNow(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -102,7 +107,7 @@ E_1027dc51:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102960c0u)(ebx, 0u);
+    t8 = (SqChannelMotion_CreateWithOwner(XI_CAST(uint32_t *, ebx), 0u, eax, ecx, edx), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     eax = t8;
@@ -112,7 +117,7 @@ E_1027dc5a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10284f40u)(ebx);
+    SqgxVertexShaderRelease_GetFloat20(ebx, &pnx_callee_st, &pnx_callee_top, 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     d13 = xi_fpop(pnx_st, pnx_top);
@@ -135,7 +140,7 @@ E_1027dc75:
     *out_ecx = t16;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d9b0u)(edi);
+    t17 = SqBounds_SumAxis(edi, &pnx_callee_st, &pnx_callee_top, 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     d20 = xi_fpop(pnx_st, pnx_top);

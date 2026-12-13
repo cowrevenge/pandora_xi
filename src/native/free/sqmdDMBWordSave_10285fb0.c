@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10285fb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBWordSave_10285fb0.h"
+#include "SqScriptRead_ReturnZero_1028a100.h"
 #include "fn_10314d95_10314d95.h"
 
 uint32_t sqmdDMBWordSave(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
@@ -40,7 +42,7 @@ uint32_t ebx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1028a100u)();
+    t2 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 == 0u)

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028aa90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxShapeIndexBufferBegin_1028aa90.h"
+#include "fn_10312fd6_10312fd6.h"
 
 void sqgxShapeIndexBufferBegin()
 {
@@ -37,7 +38,7 @@ uint32_t eax;
             ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (720));
             t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (2452)) * 2u;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10312fd6u)(t1);
+            t2 = fn_10312fd6(t1);
             xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2460), (uint32_t)(t2));
         }
         eax = (XI_GLOBAL(uint32_t, 0x1099d200u));

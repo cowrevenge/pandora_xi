@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102704e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ModelMinMax_in_file_mdl_step_GetItemKind2_102704e0.h"
+#include "SqVec_SetXyz_10274690.h"
+#include "SqmdModel_GetItemKind2_10279890.h"
 
 void ModelMinMax_in_file_mdl_step_GetItemKind2(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -42,7 +44,7 @@ L_1027052c: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279890u)(esi, edi);
+            t3 = (SqmdModel_GetItemKind2(esi, edi, eax, ecx, edx), 0u);
             t4 = in_edx;
             if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) != 0xb0001u)
             {
@@ -63,7 +65,7 @@ L_1027052c: ;
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274690u)(eax + 0x78u, arg2, arg2, arg2);
+                        (SqVec_SetXyz(XI_CAST(uint32_t *, eax + 0x78u), arg2, arg2, arg2), 0u);
                         t5 = in_ecx;
                         t6 = in_edx;
                         ecx = t5;

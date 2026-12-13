@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024ff70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_GetOffset_1024ff70.h"
+#include "SqBoneTransform_TransformOrigin_1027cd10.h"
+#include "SqmdModel_GetItemKind2_10279890.h"
 
 uint32_t StAvatar_GetOffset(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -56,7 +58,7 @@ L_1024ffca: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279890u)(ebx, edi);
+    t3 = (SqmdModel_GetItemKind2(ebx, edi, eax, ecx, edx), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) != 0xb0001u)
@@ -84,7 +86,7 @@ L_1024fff4: ;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (28))) + (104), (uint32_t)(0u));
     t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027cd10u)(esi, t7, arg2);
+    (SqBoneTransform_TransformOrigin(0u, esi, t7, arg2), 0u);
     d8 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x103890e4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
     xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((float)d8));
     d9 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x103890e4u)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)));

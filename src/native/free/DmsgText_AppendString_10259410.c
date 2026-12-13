@@ -3,10 +3,12 @@
 #include "DmsgText_AppendString_10259410.h"
 #include "DmsgText_Append_10259120.h"
 #include "DmsgText_IsEmpty_10259150.h"
+#include "TextInputFiles_AssignCStr_1018d2d0.h"
 
 void DmsgText_AppendString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -43,7 +45,7 @@ unsigned af;
         xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(1u));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033ceacu));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1018d2d0u)(arg1);
+        TextInputFiles_AssignCStr(XI_CAST(unsigned char *, edi + 0xcu), arg1, 0u, eax, edi + 0xcu, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033cebcu));
         eax = edi;
     }

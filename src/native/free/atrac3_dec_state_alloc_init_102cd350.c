@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102cd350.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_state_alloc_init_102cd350.h"
+#include "atrac3_dec_select_cpu_routines_102cd470.h"
 
 uint32_t atrac3_dec_state_alloc_init(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -91,7 +92,7 @@ E_102cd39f:
     ecx = t3 & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)(uint8_t)eax)); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102cd470u)(ebx);
+    (atrac3_dec_select_cpu_routines(XI_CAST(uint32_t *, ebx), eax, ecx, edx), 0u);
 E_102cd3ca:
     xi_st32(XI_PTR(unsigned char *, ebx) + (48), (uint32_t)(arg1));
     if (arg2 == 0u)

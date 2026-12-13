@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10252ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StModelItem_SetPositionAndScale_10252ae0.h"
+#include "SqVec_SetXyz_10274690.h"
+#include "SqmdModel_GetItemKind2_10279890.h"
 
 uint32_t StModelItem_SetPositionAndScale(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -31,14 +33,14 @@ uint32_t eax;
             {
                 eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (32))) + (68));
                 ebx = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = in_edx;
                 edi = 0u;
 L_10252b01: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279890u)(ebx, edi);
+                t1 = (SqmdModel_GetItemKind2(ebx, edi, eax, ecx, edx), 0u);
                 t2 = machine_edx;
                 if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) != 0xb0001u)
                 {
@@ -60,7 +62,7 @@ L_10252b01: ;
                             t4 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
                             t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
                             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274690u)(esi + 0x5cu, t5, t4, t3);
+                            (SqVec_SetXyz(XI_CAST(uint32_t *, esi + 0x5cu), t5, t4, t3), 0u);
                             t6 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
                             t7 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
                             *out_ecx = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));

@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d1570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_bit_alloc_iterate_102d1570.h"
+#include "atrac3_enc_copy_channel_state_102d1a70.h"
+#include "atrac3_enc_gain_points_count_102d1c50.h"
 
 uint32_t atrac3_enc_bit_alloc_iterate(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 144;
@@ -475,7 +480,7 @@ E_102d17ff:
     *out_ecx = ecx;
     *out_edx = t28;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-88)));
-    t29 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d1c50u)(edi, t28);
+    t29 = atrac3_enc_gain_points_count(0u, edi, t28, eax, ecx, edi, esi, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_esi);
     t30 = in_ecx;
     t31 = in_edx;
     if ((int32_t)t29 < 0)
@@ -669,7 +674,7 @@ E_102d19fb:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-88)));
-    t49 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d1a70u)(ebx, (uint32_t)(uintptr_t)(eax));
+    t49 = atrac3_enc_copy_channel_state(ebx, eax);
     t50 = xi_ld32(pnx_sp0 + (-72)) - xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x103cc0c8u + xi_ld32(XI_PTR(unsigned char *, ebx) + (288)) * 8u))) + (4)) * t49 * (uint32_t)(uintptr_t)(arg_0xc);
     xi_st32(pnx_sp0 + (-72), (uint32_t)(t50));
     esi = esi - xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x103cc0ccu + xi_ld32(XI_PTR(unsigned char *, ebx) + (288)) * 8u))) + (4)) * t49 * (uint32_t)(uintptr_t)(arg_0xc);

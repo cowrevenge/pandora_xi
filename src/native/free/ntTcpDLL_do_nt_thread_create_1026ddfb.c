@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026ddfb.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpDLL_do_nt_thread_create_1026ddfb.h"
+#include "perror_fragment_10316dab.h"
 
 void ntTcpDLL_do_nt_thread_create(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -49,7 +50,7 @@ E_1026de0b:
     {
 E_1026de07:
         eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
 E_1026de1d:
@@ -62,7 +63,7 @@ E_1026de1d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    t5 = (perror_fragment(0u), 0u);
     t6 = machine_edx;
     *out_ebp = in_ebp;
     *out_edx = t6;

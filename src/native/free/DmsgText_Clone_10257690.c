@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_Clone_10257690.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "DmsgText_Align4_102575b0.h"
+#include "DmsgText_GetCellData_10257570.h"
+#include "DmsgText_GetWord40_102575f0.h"
+#include "DmsgText_IsNotHashOrDot_102575d0.h"
 
 uint32_t DmsgText_Clone(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -91,7 +96,7 @@ E_102576b8:
     xi_st16(XI_PTR(unsigned char *, t4) + (8), (uint16_t)(0x10u));
     *out_edx = t4;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102575f0u)(arg1);
+    t5 = (DmsgText_GetWord40(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
     t6 = machine_edx;
     t7 = xi_ld32(XI_PTR(unsigned char *, t6) + (40));
     xi_st16(XI_PTR(unsigned char *, t6) + (62), (uint16_t)((uint16_t)t5));
@@ -119,12 +124,12 @@ E_10257719:
     *out_eax = arg1;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10257570u)(arg1, edi, esi);
+    t9 = DmsgText_GetCellData(arg1, edi, esi, &pnx_callee_edx);
     t10 = in_ecx;
     *out_ecx = t10;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102575d0u)(t9);
+    t11 = DmsgText_IsNotHashOrDot(t9, edx, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     if ((uint8_t)t11 == 0u)
@@ -192,7 +197,7 @@ E_10257734:
         *out_eax = eax;
         *out_ecx = ~ecx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-28)));
-        t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102575b0u)(~ecx);
+        t16 = DmsgText_Align4(~ecx, &pnx_callee_edx);
         t17 = in_ecx;
         ecx = t17;
         ebx = ebx + t16;

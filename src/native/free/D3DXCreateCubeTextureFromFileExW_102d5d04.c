@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXCreateCubeTextureFromFileExW_102d5d04.h"
 #include "CD3DXFile_ctor_102e70c5.h"
+#include "D3DXCreateCubeTextureFromFileInMemoryEx_102d5a5d.h"
 
 uint32_t D3DXCreateCubeTextureFromFileExW(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x28, uint32_t arg_0x2c, uint32_t arg_0x30, uint32_t arg_0x34, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -105,7 +106,7 @@ E_102d5d24:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-        t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d5a5du)(t20, t19, t18, t17, t16, t15, t14, t13, t12, t11, t10, t9, t8, t7);
+        t21 = (D3DXCreateCubeTextureFromFileInMemoryEx(t20, t19, t18, t17, t16, t15, t14, t13, t12, t11, t10, t9, t8, t7, eax, ecx, edx), 0u);
         t22 = machine_edx;
         eax = t21;
         edx = t22;

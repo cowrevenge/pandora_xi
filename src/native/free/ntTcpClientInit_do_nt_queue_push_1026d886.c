@@ -1,9 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d886.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpClientInit_do_nt_queue_push_1026d886.h"
+#include "nt_queue_push_1026d1d4.h"
+#include "perror_fragment_10316dab.h"
 
 void ntTcpClientInit_do_nt_queue_push(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ebp, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -88,7 +101,7 @@ E_1026d907:
     t3 = arg1 + xi_ld32(pnx_sp0 + (-24)) * 0x10058u + 0x803cu;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026d1d4u)(t3, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), loc_1c);
+    (nt_queue_push(XI_CAST(unsigned char *, arg1), t3, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u, arg1, edx, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t4 = arg5 + arg_0xc;
     arg_0xc = (uint32_t)(t4);
     t5 = arg_0xc;
@@ -117,7 +130,7 @@ E_1026d952:
     t7 = arg1 + xi_ld32(pnx_sp0 + (-24)) * 0x10058u + 0x4034u;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026d1d4u)(t7, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), loc_1c);
+    (nt_queue_push(XI_CAST(unsigned char *, t7), t7, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u, t7, edx, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t8 = arg5 + arg_0xc;
     arg_0xc = (uint32_t)(t8);
     t9 = arg_0xc;
@@ -156,7 +169,7 @@ E_1026d9be:
     *out_sf = 0u;
     *out_of = 0u;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     return;
 }

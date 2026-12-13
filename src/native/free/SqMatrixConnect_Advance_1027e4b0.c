@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027e4b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrixConnect_Advance_1027e4b0.h"
+#include "SqDebug_GetFlagByte14_102857f0.h"
 #include "SqDebug_SetByte14_10285800.h"
+#include "SqMatrixConnect_IsConnected_1027e460.h"
 
 void SqMatrixConnect_Advance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -49,7 +52,7 @@ E_1027e4b0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027e460u)(arg1);
+    t1 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 0u)
@@ -61,7 +64,7 @@ E_1027e4c7:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102857f0u)(arg1 + 0x20u);
+        t4 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, arg1 + 0x20u), &pnx_callee_eax), 0u);
         t5 = in_ecx;
         if ((uint8_t)t4 != 0u)
         {

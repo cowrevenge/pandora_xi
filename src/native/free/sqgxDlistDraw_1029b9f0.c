@@ -1,9 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029b9f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxDlistDraw_1029b9f0.h"
+#include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
+#include "sqgxShapeBegin_1028b000.h"
 
 void sqgxDlistDraw(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -51,12 +62,12 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a750u)(0u, 0u);
+    t1 = (game_in_file_sqshDraw_shared_step_a(0u, 0u), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     *out_ecx = t2;
     *out_edx = t3;
-    ((uint32_t (*)(void))(uintptr_t)0x1028b000u)();
+    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if (!(xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2608)) & 1u))

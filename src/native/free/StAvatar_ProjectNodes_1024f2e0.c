@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024f2e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_ProjectNodes_1024f2e0.h"
+#include "M4fTranspose_1027f090.h"
+#include "scnCameraGetInfo_10273390.h"
+#include "scnGetFlags_10271eb0.h"
 
 void StAvatar_ProjectNodes(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -104,7 +107,7 @@ E_1024f2e0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-280), xi_ld32(pnx_sp0 + (-228)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10271eb0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-152)));
+    (scnGetFlags((uint32_t)(uintptr_t)(pnx_sp0 + (-152))), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     if (!(xi_ld32(pnx_sp0 + (-152)) >> 8u & 1u))
@@ -133,18 +136,18 @@ E_1024f307:
 E_1024f31d:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (228), xi_ld32(pnx_sp0 + (-228)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10273390u)(loc_f0, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148)));
+    t4 = (scnCameraGetInfo(loc_f0, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148))), 0u);
     t5 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x208u;
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027f090u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), t5);
+    (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), XI_CAST(uint32_t *, t5)), 0u);
     t6 = machine_edx;
     t7 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x2ecu;
     xi_st32(pnx_sp0 + (-240), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-244), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     xi_st32(pnx_sp0 + (228), xi_ld32(pnx_sp0 + (-236)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027f090u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), t7);
+    (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), XI_CAST(uint32_t *, t7)), 0u);
     xi_st32(pnx_sp0 + (-248), (uint32_t)(arg1 + 0x88u));
     xi_st32(pnx_sp0 + (-252), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-256), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144))));

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023c040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "IwMenu_DrawMessageText_1023c040.h"
+#include "CIwHnListNew_OnDrawPrimitive_shared_step_1011d7f0.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "TextInputFiles_Append_1018d440.h"
 #include "XiString_c_str_1018d470.h"
@@ -9,6 +10,8 @@
 void IwMenu_DrawMessageText(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -50,7 +53,7 @@ L_1023c06f: ;
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-28), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1018d440u)(xi_ld32(XI_PTR(unsigned char *, eax) + (0)));
+        (TextInputFiles_Append(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), 0u, edx), 0u);
         t4 = in_edx;
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0u)
         {
@@ -86,7 +89,7 @@ L_1023c06f: ;
     t8 = in_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
     *out_edx = t8;
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011d7f0u)(t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u);
+    t9 = (CIwHnListNew_OnDrawPrimitive_shared_step(t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u, 0u, 0u, edx, esi, edx, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t10 = in_edx;
     (XiString_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, t10), 0u);
     *out_esi = esi;

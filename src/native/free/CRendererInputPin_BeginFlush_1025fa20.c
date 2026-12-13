@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025fa20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CRendererInputPin_BeginFlush_1025fa20.h"
+#include "CBaseInputPin_BeginFlush_10263810.h"
 
 uint32_t CRendererInputPin_BeginFlush(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -65,7 +67,7 @@ uint32_t t1;
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t4));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(1u));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10263810u)(t4);
+    CBaseInputPin_BeginFlush(XI_CAST(unsigned char *, t10), t4, t10, t11, t11, &pnx_callee_edx);
     t12 = machine_edx;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (204))) + (0));
     *out_edx = t12;

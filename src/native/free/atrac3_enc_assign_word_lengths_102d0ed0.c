@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d0ed0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_assign_word_lengths_102d0ed0.h"
+#include "atrac3_enc_sum_doubled_102d0e70.h"
 
 uint32_t atrac3_enc_assign_word_lengths(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -154,7 +156,7 @@ E_102d0fe3:
     t9 = eax * 4u + ebx + 0xc80u;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102d0e70u)(t9);
+    t10 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, t9), &pnx_callee_eax), 0u);
     if (xi_ld32(XI_PTR(unsigned char *, ebx + (uint32_t)((int32_t)ebp >> 6u) * 0x20u + ((int32_t)t10 > 30) * 0x218u + 0x128u)) != 7u)
     {
         esi = (int32_t)t10 > 30;
@@ -268,7 +270,7 @@ L_102d117d: ;
 E_102d117d:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-44)));
-        t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102d0e70u)(edi);
+        t23 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
         t24 = arg_0x10;
         xi_st32(XI_PTR(unsigned char *, arg3 + t24 * 4u), (uint32_t)(t23));
         if ((int32_t)esi >= (int32_t)t23)

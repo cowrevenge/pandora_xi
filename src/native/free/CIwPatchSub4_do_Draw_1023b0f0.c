@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023b0f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwPatchSub4_do_Draw_1023b0f0.h"
+#include "CIwPatchSub4_do_Draw_inner_step_1011c920.h"
 
 uint32_t CIwPatchSub4_do_Draw(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -62,7 +63,7 @@ E_1023b0f0:
     if (arg2 == 0u)
     {
         eax = 0u;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -153,7 +154,7 @@ L_1023b178: ;
 E_1023b178:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c920u)(ecx);
+    t3 = CIwPatchSub4_do_Draw_inner_step(XI_CAST(uint32_t *, ecx));
     if ((uint8_t)t3 == 0u) goto L_1023b1f6;
 E_1023b185:
     if (xi_ld8(XI_PTR(unsigned char *, arg2 + ebx + 1u)) != 0xbeu)

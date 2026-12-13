@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10254480.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_invalid_dmsg_step_std_string_Grow_10254480.h"
+#include "std_return_constant_indirect_102554a0.h"
 #include "std_string_Grow_10255260.h"
 #include "std_string_Tidy_10255380.h"
 
@@ -81,7 +82,7 @@ E_1025448e:
     if ((uint8_t)t2 == 0u)
     {
         ecx = t3;
-    ebx = (uint32_t)(uintptr_t)(self);
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -98,7 +99,7 @@ E_102544ae:
         xi_st32(self + (8), (uint32_t)(ebp));
         xi_st8(XI_PTR(unsigned char *, ebp + t5), (uint8_t)(0u));
         ecx = t5;
-    ebx = (uint32_t)(uintptr_t)(self);
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
 L_1025452d: ;
 E_1025452d:
@@ -115,7 +116,7 @@ E_102544cd:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x102554a0u)();
+    t6 = (std_return_constant_indirect(&pnx_callee_eax), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     if (t6 >= arg2)
@@ -151,7 +152,7 @@ E_102544ef:
 E_102544f7:
     if (eax >= arg2)
     {
-    ebx = (uint32_t)(uintptr_t)(self);
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         ebp = arg2;
         goto L_1025450c;
     }

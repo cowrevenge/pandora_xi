@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10271d90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_SelectEntry_10271d90.h"
+#include "StAvatar_StoreEntry_10271d20.h"
+#include "StAvatar_StoreParams_10271cc0.h"
 
 void StAvatar_SelectEntry(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -27,7 +29,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x1099b128u)) != 0xdu)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(void))(uintptr_t)0x10271d20u)();
+        (StAvatar_StoreEntry(), 0u);
     }
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x103b1c30u + arg1 * 0x24u));
     t2 = xi_ld32(XI_PTR(unsigned char *, 0x103b1c2cu + arg1 * 0x24u));
@@ -41,7 +43,7 @@ uint32_t eax;
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10271cc0u)(t9, t8, t7, t6, t5, t4, t3, t2, t1);
+    (StAvatar_StoreParams(t9, t8, t7, t6, t5, t4, t3, t2, t1), 0u);
     t10 = in_ecx;
     t11 = in_edx;
     if (((XI_GLOBAL(uint32_t, 0x1099b0d8u)) >> 8u & 2u) != 0u)

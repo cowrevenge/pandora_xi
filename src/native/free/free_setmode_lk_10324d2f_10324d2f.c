@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10324d2f.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_setmode_lk_10324d2f_10324d2f.h"
+#include "free_errno_10319c89_10319c89.h"
 
 uint32_t free_setmode_lk_10324d2f(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,7 +37,7 @@ L_10324d80: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10319c89u)();
+    t1 = (free_errno_10319c89(eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = in_edx;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x16u));
     *out_edx = t2;

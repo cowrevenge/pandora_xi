@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f75e8.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_png_create_struct_102f75e8.h"
+#include "fn_10312fd6_10312fd6.h"
 
 uint32_t D3DX_png_create_struct(uint32_t arg1, uint32_t in_df, uint32_t *out_edx)
 {
@@ -17,7 +18,7 @@ uint32_t eax;
     esi = 0x40u;
 L_102f7601: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10312fd6u)(esi);
+    t1 = fn_10312fd6(esi);
     if (t1 == 0u)
     {
         edx = t1;

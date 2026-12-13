@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274390.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqVec_GetInterpolated_10274390.h"
+#include "SqMatrixConnect_IsConnected_1027e460.h"
 
 uint32_t SqVec_GetInterpolated(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,7 +27,7 @@ double d7;
     t2 = arg_0x8;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027e460u)(t1);
+    t4 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
     t5 = in_edx;
     if (t4 == 0u)
     {

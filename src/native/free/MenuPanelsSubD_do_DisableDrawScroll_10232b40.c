@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_do_DisableDrawScroll_10232b40.h"
 #include "KaListBox_DisableDrawButton_10221c90.h"
+#include "KaListBox_DisableDrawScroll_10221c50.h"
 #include "MenuPanelsSubD_test_global_indirect_10232760.h"
 
 void MenuPanelsSubD_do_DisableDrawScroll(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -35,7 +36,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10221c50u)();
+        t4 = (KaListBox_DisableDrawScroll(XI_CAST(uint32_t *, ecx), eax, ecx, edx), 0u);
         t5 = machine_edx;
         *out_edx = t5;
     t6 = (uint32_t)(uintptr_t)((KaListBox_DisableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028ffa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_DrawFadeSprite_1028ffa0.h"
+#include "sqgxTextureDecal_10281c70.h"
+#include "sqgxTextureSet_10281c40.h"
 
 void SqsnScene_DrawFadeSprite(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -65,7 +67,7 @@ E_1028ffc2:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c40u)(esi);
+    t8 = (sqgxTextureSet(esi), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     eax = t8;
@@ -76,7 +78,7 @@ E_1028ffc8:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c70u)(1u);
+    t11 = (sqgxTextureDecal(1u), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;

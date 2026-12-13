@@ -1,6 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2b30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_do_sqsdShaderNewByType_102a2b30.h"
+#include "SqPlanarShadow_do_SetCurrentIndex_1028f610.h"
+#include "SqPlanarShadow_do_sqsdShaderNewByType_shared_step_10297310.h"
+#include "Sqgx_do_sqsdShaderNewByType_inner_step_10281d40.h"
+#include "sqgxMatrixShape_10283e20.h"
 
 void Sqgx_do_sqsdShaderNewByType(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -88,7 +92,7 @@ E_102a2b30:
     xi_st32(XI_PTR(unsigned char *, t6) + (32), (uint32_t)(0u));
     t9 = xi_ld32(XI_PTR(unsigned char *, t2) + (4));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)(t9);
+    (sqgxMatrixShape(t9, eax, ecx, edx), 0u);
     t10 = xi_ld32(XI_PTR(unsigned char *, arg3 * 0x30u + xi_ld32(XI_PTR(unsigned char *, arg1) + (64))));
     *out_eax = t10;
     *out_ecx = arg3 * 0x30u;
@@ -106,7 +110,7 @@ E_102a2b30:
     *out_ecx = t16;
     *out_edx = t17;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297310u)(2u);
+    t18 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(2u), 0u);
     t19 = in_ecx;
     t20 = in_edx;
     *out_edx = t20;
@@ -149,7 +153,7 @@ E_102a2b9f:
     }
 E_102a2bb3:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10281d40u)(0u, 0u, 0u);
+    (Sqgx_do_sqsdShaderNewByType_inner_step(0u, 0u, 0u), 0u);
     t29 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24)) + xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) * 0xcu;
     t30 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
     *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
@@ -163,7 +167,7 @@ E_102a2bb3:
     *out_ecx = t33;
     *out_edx = t34;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t35 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10281d40u)(0x80u, 0x80u, 1u);
+    t35 = (Sqgx_do_sqsdShaderNewByType_inner_step(0x80u, 0x80u, 1u), 0u);
     t36 = in_ecx;
     t37 = in_edx;
     *out_ecx = t36;
@@ -179,7 +183,7 @@ E_102a2bb3:
     *out_ecx = t42;
     *out_edx = t43;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
-    t44 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297310u)(0xffffffffu);
+    t44 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(0xffffffffu), 0u);
     t45 = in_ecx;
     t46 = in_edx;
     *out_ecx = t45;

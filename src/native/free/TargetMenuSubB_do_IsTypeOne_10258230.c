@@ -1,10 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10258230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenuSubB_do_IsTypeOne_10258230.h"
+#include "DmsgText_GetFormString_10258060.h"
+#include "DmsgText_IsTypeOne_10258000.h"
+#include "DmsgText_IsTypeRange_10258010.h"
+#include "DmsgText_PickFormString_10258170.h"
+#include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t TargetMenuSubB_do_IsTypeOne(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -58,7 +64,7 @@ L_1025824b: ;
     *out_ecx = arg5;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10258000u)(esi);
+    t1 = (DmsgText_IsTypeOne(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = in_edx;
     if (t1 == 0u)
@@ -100,7 +106,7 @@ L_10258298: ;
 L_102582cf: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258170u)(ebx, arg4, ecx, edx, esi);
+    t7 = DmsgText_PickFormString(ebx, arg4, ecx, edx, esi, &pnx_callee_edx);
     t8 = in_ecx;
     edi = t7;
     eax = 0u;
@@ -156,7 +162,7 @@ L_10258307: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-20)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10258010u)(loc_18);
+    t10 = DmsgText_IsTypeRange(XI_CAST(uint32_t *, loc_18), eax, edx, &pnx_callee_edx);
     t11 = in_ecx;
     t12 = in_edx;
     if (t10 == 0u)
@@ -195,7 +201,7 @@ L_1025832b: ;
 L_1025836d: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258060u)(arg4, ecx, eax);
+    t14 = (DmsgText_GetFormString(arg4, ecx, eax, &pnx_callee_eax), 0u);
     t15 = in_ecx;
     edi = t14;
     eax = 0u;
@@ -250,7 +256,7 @@ L_1025836a: ;
 L_102583a3: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(esi);
+    t17 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t18 = in_edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
     fn_10312090(arg1 + ebp, esi, t17, arg1, in_edx, &pnx_callee_edx);

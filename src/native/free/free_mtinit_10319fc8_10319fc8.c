@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10319fc8.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_mtinit_10319fc8_10319fc8.h"
+#include "free_initptd_1031a03a_1031a03a.h"
 #include "free_mtinitlocks_1031cf81_1031cf81.h"
 
 uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -98,7 +99,7 @@ E_1031a000:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031a03au)(esi);
+    t12 = (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
     t13 = machine_edx;
     eax = t12;
     edx = t13;

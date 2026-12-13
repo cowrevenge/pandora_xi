@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f5b66.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_per_scan_setup_102f5b66.h"
+#include "D3DX_jdiv_round_up_102f58cd.h"
 
 uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -98,7 +100,7 @@ E_102f5bf5:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t11, t10);
+        t12 = D3DX_jdiv_round_up(t11, t10, &pnx_callee_edx);
         t13 = in_ecx;
         t14 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, in_esi) + (308), (uint32_t)(t12));
@@ -106,7 +108,7 @@ E_102f5bf5:
         t16 = xi_ld32(XI_PTR(unsigned char *, in_esi) + (28));
         *out_eax = t15;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58cdu)(t16, t15);
+        t17 = D3DX_jdiv_round_up(t16, t15, &pnx_callee_edx);
         t18 = xi_ld32(XI_PTR(unsigned char *, in_esi) + (288));
         xi_st32(XI_PTR(unsigned char *, in_esi) + (312), (uint32_t)(t17));
         xi_st32(XI_PTR(unsigned char *, in_esi) + (316), (uint32_t)(0u));

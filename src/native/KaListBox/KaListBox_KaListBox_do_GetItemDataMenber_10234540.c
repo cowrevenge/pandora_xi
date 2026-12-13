@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10234540.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_KaListBox_do_GetItemDataMenber_10234540.h"
+#include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_fn_10233f70_10233f70.h"
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
@@ -86,7 +87,7 @@ E_10234587:
                         *out_edx = t8;
                         t9 = (KaMenuMagicSel_fn_10221900(0u, 0u, (uint16_t)t6, 8u, (uint32_t)(uintptr_t)(self), edx), 0u);
                         t10 = machine_edx;
-                        t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)((uint16_t)t6, 0u);
+                        t11 = (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), (uint16_t)t6, 0u, eax, (uint32_t)(uintptr_t)(self), edi, t10, esi, t10, &pnx_callee_eax, &pnx_callee_edx), 0u);
                         self->field_0x1c = (uint32_t)(0x102345f0u);
 ;
                         if ((int32_t)(uint16_t)t6 <= 0) goto L_102345e5;

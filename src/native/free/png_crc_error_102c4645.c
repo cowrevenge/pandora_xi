@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c4645.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_crc_error_102c4645.h"
+#include "png_get_uint_32_102c453c.h"
 
 uint32_t png_crc_error(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -52,7 +54,7 @@ L_102c4671: ;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102c453cu)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+        t3 = (png_get_uint_32(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), &pnx_callee_eax), 0u);
         t4 = machine_edx;
         t5 = t3 != xi_ld32(XI_PTR(unsigned char *, arg1) + (272));
         eax = t5;
@@ -66,11 +68,11 @@ L_102c4671: ;
 L_102c4669: ;
     if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (109)) & 8u) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edi = 1u;
         goto L_102c4671;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     goto L_102c466f;
     return eax;
 }

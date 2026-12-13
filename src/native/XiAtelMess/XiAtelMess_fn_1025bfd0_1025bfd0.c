@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025bfd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_fn_1025bfd0_1025bfd0.h"
+#include "char_is_double_byte_lead_1011da80.h"
 #include "sjis_read_char_1011daa0.h"
 
 uint32_t XiAtelMess_fn_1025bfd0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
@@ -161,7 +163,7 @@ E_1025c0ad:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(arg3);
+    t11 = (char_is_double_byte_lead(arg3, eax, ecx, edx, &pnx_callee_eax), 0u);
     esi = arg3;
     edi = arg1;
     ecx = t11 >> 2u;

@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102efb87.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_png_read_destroy_102efb87.h"
+#include "D3DX_inflateEnd_102f6ffe.h"
 #include "D3DX_png_free_102f766d.h"
 
 void D3DX_png_read_destroy(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -70,7 +73,7 @@ uint32_t eax;
     if (arg_0x8 == 0u)
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -220,7 +223,7 @@ L_102efc58: ;
     }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg1 + 0x64u));
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-72)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102f6ffeu)(arg1 + 0x64u, xi_ld32(pnx_sp0 + (-80)), xi_ld32(pnx_sp0 + (-76)));
+    D3DX_inflateEnd(0u, XI_CAST(unsigned char *, ecx), arg1 + 0x64u, machine_eax, ecx, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x10u));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x67u));
     t42 = xi_ld32(XI_PTR(unsigned char *, arg1) + (72));

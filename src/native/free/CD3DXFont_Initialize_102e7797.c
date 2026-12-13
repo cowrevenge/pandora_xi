@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e7797.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXFont_Initialize_102e7797.h"
+#include "CD3DXText_Create_102f51a0.h"
 
 uint32_t CD3DXFont_Initialize(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -37,7 +40,7 @@ E_102e77aa:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102f51a0u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), in_edi));
+    t1 = (uint32_t)(uintptr_t)(CD3DXText_Create(XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), in_edi, eax, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx));
     t2 = machine_edx;
     if ((int32_t)t1 < 0)
     {

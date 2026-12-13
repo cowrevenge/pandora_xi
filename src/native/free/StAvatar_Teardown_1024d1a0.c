@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024d1a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_Teardown_1024d1a0.h"
+#include "StAvatar_RegisterTriggers_1024d490.h"
+#include "StAvatar_Reset_1024d420.h"
+#include "StAvatar_SetChannel_1024d560.h"
+#include "StAvatar_SetPending_1024d5e0.h"
+#include "StAvatar_SetTableValues_1024d4c0.h"
 
 uint32_t StAvatar_Teardown(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -114,7 +122,7 @@ E_1024d1d1:
     xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(t1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1024d5e0u)(eax, arg3, in_ebx);
+    t2 = StAvatar_SetPending(XI_CAST(unsigned char *, eax), arg3, in_ebx, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t2;
 E_1024d1df:
     *out_ebx = in_ebx;
@@ -163,7 +171,7 @@ E_1024d21e:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1024d420u)(esi);
+    t11 = (StAvatar_Reset(esi, eax, ecx, edx), 0u);
     t12 = in_ecx;
     t13 = in_edx;
     eax = t11;
@@ -187,7 +195,7 @@ E_1024d22c:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1024d490u)(esi, t17);
+    t18 = (StAvatar_RegisterTriggers(esi, t17, eax, ecx, edx), 0u);
     t19 = in_ecx;
     t20 = in_edx;
     eax = t18;
@@ -221,7 +229,7 @@ E_1024d255:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1024d4c0u)(esi, edi, in_edi);
+    StAvatar_SetTableValues(XI_CAST(unsigned char *, esi), edi, in_edi, ecx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t25 = in_ecx;
     t26 = in_edx;
     ecx = t25;
@@ -254,7 +262,7 @@ E_1024d284:
     edx = t30;
 E_1024d291:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1024d560u)(esi, edi, arg3);
+    StAvatar_SetChannel(esi, edi, arg3, &pnx_callee_eax);
     loc_1c = edi;
     loc_20 = esi;
 E_1024d299:

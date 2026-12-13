@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102cf6f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_spectrum_102cf6f0.h"
+#include "atrac3_dec_get_bit_102cf4a0.h"
 
 uint32_t atrac3_dec_spectrum(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -33,7 +34,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102cf4a0u)(t1);
+    t2 = atrac3_dec_get_bit(t1);
     t3 = in_ecx;
     t4 = machine_edx;
     t5 = 0x10344370u + t2 * 0x40u;

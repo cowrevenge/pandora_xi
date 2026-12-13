@@ -3,6 +3,7 @@
 #include "sqmoBuildKeyChannel_10285300.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqScriptRead_ReadBlock_1028a110.h"
+#include "SqmoKeyChannel_Create_102957d0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqmoBuildKeyChannel(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -89,7 +90,7 @@ E_10285300:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 4u, 1u, t2, t1);
+    t3 = (SqScriptRead_ReadBlock((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 4u, 1u, t2, t1, ecx, edx, &pnx_callee_eax), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     eax = t3;
@@ -126,7 +127,7 @@ E_1028533d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x102957d0u)();
+    t6 = (SqmoKeyChannel_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     eax = t6;
@@ -142,7 +143,7 @@ E_10285344:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)(eax + 0x20u, 4u, 1u, ebx + 0x50u, edi);
+    t9 = (SqScriptRead_ReadBlock(eax + 0x20u, 4u, 1u, ebx + 0x50u, edi, ecx, edx, &pnx_callee_eax), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     ecx = t10;
@@ -204,7 +205,7 @@ E_1028538b:
     *out_ecx = t19;
     *out_edx = t20;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-16)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)(eax, 4u, t20, t19, edi);
+    t21 = (SqScriptRead_ReadBlock(eax, 4u, t20, t19, edi, ecx, edx, &pnx_callee_eax), 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     eax = t21;

@@ -1,11 +1,24 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10271820.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_do_SetIdentity_10271820.h"
+#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 #include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxMatrixShape_10283e20.h"
+#include "sqgxShapeBegin_1028b000.h"
 
 void StAvatar_do_SetIdentity(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 144;
@@ -393,7 +406,7 @@ E_10271882:
     *out_ecx = t61;
     *out_edx = t62;
     xi_st32(pnx_sp0 + (-116), xi_ld32(pnx_sp0 + (-72)));
-    t63 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027ebf0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+    t63 = (SqMatrixConnect_SetIdentity((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, ecx, edx), 0u);
     t64 = in_ecx;
     t65 = in_edx;
     eax = t63;
@@ -415,7 +428,7 @@ E_10271b15:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-84)));
-    t68 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+    t68 = (sqgxMatrixShape((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, ecx, edx), 0u);
     t69 = in_ecx;
     t70 = in_edx;
     eax = t68;
@@ -462,7 +475,7 @@ E_10271b3a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-100)));
-    t80 = ((uint32_t (*)(void))(uintptr_t)0x1028b000u)();
+    t80 = (sqgxShapeBegin(0u, 0u, eax, 0u, 0u, ecx, 0u, edx, esi, 0u, 0u, 0u, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t81 = in_ecx;
     t82 = in_edx;
     eax = t80;

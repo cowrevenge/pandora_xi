@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_png_create_read_struct_102ef2b1.h"
 #include "D3DX_inflateInit__102f7121.h"
+#include "D3DX_png_create_struct_102f75e8.h"
 #include "D3DX_png_destroy_struct_102f762a.h"
 #include "D3DX_png_error_102ef234.h"
 #include "D3DX_png_free_102f766d.h"
+#include "D3DX_png_set_error_fn_102ef212.h"
 #include "D3DX_png_set_read_fn_102f1fb7.h"
 
 uint32_t D3DX_png_create_read_struct(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -82,7 +84,7 @@ E_102ef2b1:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102f75e8u)(1u);
+    t1 = D3DX_png_create_struct(1u, 0u, &pnx_callee_edx);
     t2 = machine_edx;
     eax = t1;
     edx = t2;
@@ -156,7 +158,7 @@ E_102ef2f2:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ef212u)(esi, arg2, arg3, arg4);
+    (D3DX_png_set_error_fn(XI_CAST(uint32_t *, esi), arg2, arg3, arg4), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     ecx = t10;

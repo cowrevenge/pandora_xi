@@ -3,6 +3,7 @@
 #include "CD3DXImage_LoadDDS_102dcb23.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CD3DXImage_ctor_102daff3.h"
+#include "D3DXGetFormatInfo_102d2626.h"
 
 uint32_t CD3DXImage_LoadDDS(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -326,7 +327,7 @@ E_102dcc79:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-60)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102d2626u)((uint32_t)(uintptr_t)(edi));
+    t4 = D3DXGetFormatInfo(edi, edx, &pnx_callee_edx);
     t5 = machine_edx;
     if ((xi_ld8(XI_PTR(unsigned char *, esi) + (6)) & 0x80u) == 0u)
     {

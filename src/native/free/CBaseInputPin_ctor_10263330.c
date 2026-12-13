@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263330.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseInputPin_ctor_10263330.h"
+#include "CBasePin_ctor_10262470.h"
 
 void CBaseInputPin_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -9,7 +10,7 @@ void CBaseInputPin_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     uint32_t puVar2;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10262470u)(param_2, param_3, param_4, param_5, param_6, 0);
+    CBasePin_ctor(XI_CAST(unsigned char *, param_1), param_2, param_3, param_4, param_5, param_6, 0);
       xi_st32(XI_PTR(unsigned char *, param_1) + (156), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (160), (uint8_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (161), (uint8_t)(0));

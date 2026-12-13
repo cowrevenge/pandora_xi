@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102adea0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_102adea0.h"
+#include "SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_inner_step_10274e00.h"
+#include "sq_vec3_copy_10274670.h"
 
 void SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[228];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 188;
@@ -100,7 +104,7 @@ L_102adf4d: ;
             xi_stf32(pnx_sp0 + (-92), (float)((float)d8));
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
             xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-116)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274e00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
+            SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_inner_step((uint32_t)(uintptr_t)(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_st, &pnx_callee_top, 0u);
             t9 = in_ecx;
             d10 = xi_fpop(pnx_st, pnx_top);
             xi_stf32(pnx_sp0 + (-80), (float)((float)(double)(float)d10));
@@ -108,14 +112,14 @@ L_102adf4d: ;
             xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96))));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
             xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-124)));
-            t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274e00u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)));
+            t11 = SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), &pnx_callee_st, &pnx_callee_top, 0u);
             d12 = xi_fpop(pnx_st, pnx_top);
             xi_stf32(pnx_sp0 + (-76), (float)((float)(double)(float)d12));
             xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
             xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96))));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
             xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-132)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274e00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)));
+            SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_inner_step((uint32_t)(uintptr_t)(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), &pnx_callee_st, &pnx_callee_top, 0u);
             t13 = in_edx;
             d14 = xi_fpop(pnx_st, pnx_top);
             xi_stf32(pnx_sp0 + (-72), (float)((float)(double)(float)d14));
@@ -123,14 +127,14 @@ L_102adf4d: ;
             xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96))));
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
             xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-140)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274e00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+            SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_inner_step((uint32_t)(uintptr_t)(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_st, &pnx_callee_top, 0u);
             t15 = in_ecx;
             d16 = xi_fpop(pnx_st, pnx_top);
             xi_stf32(pnx_sp0 + (-68), (float)((float)(double)(float)d16));
             xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
             xi_st32(pnx_sp0 + (-156), (uint32_t)(esi));
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-148)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-80)));
+            (sq_vec3_copy(XI_CAST(uint32_t *, esi), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)))), 0u);
             d17 = xi_fr(pnx_fcw, (double)arg_0xc + (double)xi_ldf32(pnx_sp0 + (-100)));
             arg_0xc = (float)((float)d17);
             if (edi != 1u)

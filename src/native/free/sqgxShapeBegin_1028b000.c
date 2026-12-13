@@ -1,12 +1,24 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028b000.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxShapeBegin_1028b000.h"
+#include "SqgxContext_NoOpA_10283260.h"
+#include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
+#include "game_in_file_sqshDraw_a_shared_step_b_1028a790.h"
+#include "sqgxColorUpdate_10283440.h"
+#include "sqgxShapeBegin_inner_step_b_1029bf70.h"
+#include "sqgxShapeBegin_inner_step_c_1029bd70.h"
+#include "sqgxShapeBegin_step_M4fTranspose_1029c970.h"
+#include "sqgxShapeBegin_step_M4fTranspose_a_10297340.h"
 #include "sqgxTextureUpdate_10281dd0.h"
 
 void sqgxShapeBegin(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -426,7 +438,7 @@ E_1028b094:
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t12));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-52)));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a790u)(t12, 1u);
+        (game_in_file_sqshDraw_a_shared_step_b(t12, 1u), 0u);
 E_1028b0a8:
         loc_10 = xi_ld32(pnx_sp0 + (-16));
         loc_14 = xi_ld32(pnx_sp0 + (-20));
@@ -465,7 +477,7 @@ E_1028b14d:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t27));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-48)));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a790u)(t27, esi);
+        (game_in_file_sqshDraw_a_shared_step_b(t27, esi), 0u);
 E_1028b160:
         loc_10 = xi_ld32(pnx_sp0 + (-16));
         loc_14 = xi_ld32(pnx_sp0 + (-20));
@@ -542,7 +554,7 @@ E_1028b1db:
         *out_edx = t37;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-28)));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a790u)(t37, esi);
+        (game_in_file_sqshDraw_a_shared_step_b(t37, esi), 0u);
         t38 = machine_edx;
         edx = t38;
 E_1028b1f2:
@@ -550,7 +562,7 @@ E_1028b1f2:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t39));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a7b0u)(t39);
+        (game_in_file_sqshDraw_a_shared_step_a(t39), 0u);
 E_1028b203:
         loc_10 = xi_ld32(pnx_sp0 + (-16));
         loc_14 = xi_ld32(pnx_sp0 + (-20));
@@ -588,7 +600,7 @@ E_1028b242:
         *out_edx = t44;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a7b0u)(t44);
+        (game_in_file_sqshDraw_a_shared_step_a(t44), 0u);
         t45 = machine_edx;
         edx = t45;
 E_1028b254:
@@ -616,7 +628,7 @@ E_1028b274:
         *out_eax = t48;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
 
-        t49 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10297340u)(t48, t47, t46);
+        t49 = (sqgxShapeBegin_step_M4fTranspose_a(t48, t47, t46, ebp, ebx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, &pnx_callee_edi), 0u);
         eax = t49;
 E_1028b294:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(esi));
@@ -625,7 +637,7 @@ E_1028b294:
         *out_edx = t50;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a790u)(t50, esi);
+        (game_in_file_sqshDraw_a_shared_step_b(t50, esi), 0u);
         t51 = machine_edx;
         edx = t51;
 E_1028b2a8:
@@ -667,7 +679,7 @@ E_1028b2ed:
         *out_ecx = t57;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-44)));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a7b0u)(t57);
+        (game_in_file_sqshDraw_a_shared_step_a(t57), 0u);
         t58 = in_ecx;
         ecx = t58;
 E_1028b2fe:
@@ -705,7 +717,7 @@ E_1028b31b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t62 = ((uint32_t (*)(void))(uintptr_t)0x10283260u)();
+    t62 = (SqgxContext_NoOpA(), 0u);
     t63 = in_ecx;
     t64 = machine_edx;
     eax = t62;
@@ -729,7 +741,7 @@ E_1028b325:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t68 = ((uint32_t (*)(void))(uintptr_t)0x10283440u)();
+    t68 = (sqgxColorUpdate(0u, 0u, eax, ecx, edi, edx, esi, 0u, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t69 = in_ecx;
     t70 = machine_edx;
     eax = t68;
@@ -1269,7 +1281,7 @@ E_1028b0e2:
     *out_edx = t19;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-52)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a790u)(t19, esi);
+    (game_in_file_sqshDraw_a_shared_step_b(t19, esi), 0u);
     t20 = machine_edx;
     edx = t20;
 E_1028b0f6:
@@ -1277,7 +1289,7 @@ E_1028b0f6:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t21));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a7b0u)(t21);
+    (game_in_file_sqshDraw_a_shared_step_a(t21), 0u);
 E_1028b107:
     loc_10 = xi_ld32(pnx_sp0 + (-16));
     loc_14 = xi_ld32(pnx_sp0 + (-20));

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10288970.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBResolveShaders_10288970.h"
+#include "SqmdDMB_TraceDelta_10288680.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
 
@@ -97,7 +98,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t1 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t2 = in_ecx;
         t3 = in_edx;
         *out_ecx = t2;
@@ -169,7 +170,7 @@ L_102889c5: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t17 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t18 = in_ecx;
         t19 = in_edx;
         *out_ebx = ebx;
@@ -219,7 +220,7 @@ L_10288a41: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t28 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t29 = in_ecx;
         t30 = in_edx;
         *out_ebx = ebx;
@@ -309,7 +310,7 @@ L_10288aa1: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-        t63 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t63 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t64 = in_ecx;
         t65 = in_edx;
         *out_ebx = ebx;

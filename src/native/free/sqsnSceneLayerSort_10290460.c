@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10290460.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsnSceneLayerSort_10290460.h"
+#include "M4fTransform_1027ef40.h"
+#include "M4fTranspose_1027f090.h"
+#include "SqBounds_GetCenter_1028dbd0.h"
+#include "sqgxMatrixCamera_10283d80.h"
+#include "sqgxMatrixShape_10283e20.h"
 
 void sqsnSceneLayerSort(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[2288];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 2248;
@@ -58,7 +65,7 @@ E_10290460:
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (24)) + xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 8u)) * 0xcu + 4u));
     xi_st32(pnx_sp0 + (-2176), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-2220), xi_ld32(pnx_sp0 + (-2172)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)(t1);
+    (sqgxMatrixCamera(t1, eax, ecx, edx), 0u);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 4u)) > 0)
     {
         eax = arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72));
@@ -71,11 +78,11 @@ E_102904b1:
         t2 = xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, eax) + (40)))) + 0x14u;
         xi_st32(pnx_sp0 + (-2180), (uint32_t)(t2));
         xi_st32(pnx_sp0 + (2172), xi_ld32(pnx_sp0 + (-2172)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028dbd0u)(t2, (uint32_t)(uintptr_t)(pnx_sp0 + (-2140)));
+        (SqBounds_GetCenter(t2, (uint32_t)(uintptr_t)(pnx_sp0 + (-2140)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t3 = xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 0x28u)) + 4u));
         xi_st32(pnx_sp0 + (-2184), (uint32_t)(t3));
         xi_st32(pnx_sp0 + (2172), xi_ld32(pnx_sp0 + (-2180)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)(t3);
+        (sqgxMatrixShape(t3, eax, ecx, edx), 0u);
         t4 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x208u;
         xi_st32(pnx_sp0 + (-2188), (uint32_t)(t4));
         t5 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x1c8u;
@@ -88,12 +95,12 @@ E_102904b1:
         xi_st32(pnx_sp0 + (-2200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2128))));
         xi_st32(pnx_sp0 + (-2204), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2064))));
         xi_st32(pnx_sp0 + (2184), xi_ld32(pnx_sp0 + (-2196)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027f090u)((uint32_t)(uintptr_t)(pnx_sp0 + (-2064)), (uint32_t)(uintptr_t)(pnx_sp0 + (-2128)));
+        (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2064))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2128)))), 0u);
         xi_st32(pnx_sp0 + (-2208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2140))));
         xi_st32(pnx_sp0 + (-2212), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2064))));
         xi_st32(pnx_sp0 + (-2216), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2152))));
         xi_st32(pnx_sp0 + (2196), xi_ld32(pnx_sp0 + (-2204)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027ef40u)((uint32_t)(uintptr_t)(pnx_sp0 + (-2152)), (uint32_t)(uintptr_t)(pnx_sp0 + (-2064)), (uint32_t)(uintptr_t)(pnx_sp0 + (-2140)));
+        (M4fTransform((uint32_t)(uintptr_t)(pnx_sp0 + (-2152)), (uint32_t)(uintptr_t)(pnx_sp0 + (-2064)), (uint32_t)(uintptr_t)(pnx_sp0 + (-2140)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (72));
         t8 = xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 4u));
         d9 = (double)xi_ldf32(pnx_sp0 + (-2144));

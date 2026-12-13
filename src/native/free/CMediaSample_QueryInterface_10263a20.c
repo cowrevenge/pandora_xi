@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263a20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMediaSample_QueryInterface_10263a20.h"
+#include "GetInterface_10265b00.h"
 
 void CMediaSample_QueryInterface(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -52,7 +53,7 @@ void CMediaSample_QueryInterface(uint32_t param_1, uint32_t param_2, uint32_t pa
           }
         }
       }
-      uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10265b00u)(param_1, param_3);
+      uVar1 = GetInterface(param_1, param_3);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

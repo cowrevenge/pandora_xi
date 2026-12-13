@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032635c.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_ld12mul_1032635c_1032635c.h"
+#include "free_shl_12_10325ec0_10325ec0.h"
+#include "free_shr_12_10325eee_10325eee.h"
 
 void free_ld12mul_1032635c(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -353,7 +355,7 @@ E_10326494:
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10325ec0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-40)));
+    (free_shl_12_10325ec0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)))), 0u);
     t29 = in_edx;
     edx = t29;
 E_1032649d:
@@ -410,7 +412,7 @@ E_103264d5:
         xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10325eeeu)((uint32_t)(uintptr_t)(pnx_sp0 + (-40)));
+        (free_shr_12_10325eee(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)))), 0u);
         t37 = in_edx;
         edx = t37;
 E_103264de:

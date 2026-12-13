@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10269c30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseList_RemoveI_10269c30.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t CBaseList_RemoveI(unsigned char *self, uint32_t arg1)
 {
@@ -57,7 +58,7 @@ L_10269c3f: ;
     return edi;
 L_10269c90: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(arg1);
+    operator_delete(arg1, 0u);
     t6 = xi_ld32(self + (8)) - 1u;
     xi_st32(self + (8), (uint32_t)(t6));
     return edi;

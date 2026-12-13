@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a9f90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqVtxAllocateField_wrapper_102a9f90.h"
+#include "sqVtxAllocateField_102a99a0.h"
 
 void sqVtxAllocateField_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
 {
@@ -10,7 +11,7 @@ void sqVtxAllocateField_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_
     int iVar1;
     int iVar2;
     if ((*(uint32_t *)((char *)(param_1) + 92u)) == 0) {
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a99a0u)(in_esi, 2u, 2u);
+        (sqVtxAllocateField(in_esi, 2u, 2u, 0u, 0u, 0u, 0u), 0u);
       }
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 92u)));
       iVar2 = 0;

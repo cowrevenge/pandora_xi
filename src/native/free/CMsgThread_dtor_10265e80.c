@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265e80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMsgThread_dtor_10265e80.h"
+#include "CBaseList_GetNextI_10269b90.h"
 #include "CBaseList_RemoveAll_10269b20.h"
 #include "CGenericList_dtor_10269ac0.h"
+#include "operator_delete_10311bf0.h"
 
 void CMsgThread_dtor(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -87,12 +90,12 @@ L_10265ed3: ;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10269b90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
+    t7 = (CBaseList_GetNextI(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t7));
     *out_edx = t9;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t7);
+    operator_delete(t7, eax);
     t10 = machine_edx;
     if (xi_ld32(pnx_sp0 + (-20)) != 0u)
     {

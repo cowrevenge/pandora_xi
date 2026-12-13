@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029a9d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqinSkin_do_sqTimerNow_1029a9d0.h"
+#include "SqVec_Normalize_10274910.h"
+#include "SqinSkin_do_sqTimerNow_inner_step_1029a130.h"
 
 void SqinSkin_do_sqTimerNow(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -134,7 +140,7 @@ E_1029aa03:
 E_1029aa0d:
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x1029a130u)(arg1);
+                (SqinSkin_do_sqTimerNow_inner_step(arg1), 0u);
 E_1029aa13:
                 cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72)) < (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
                 pf = PARITY((uint8_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72))));
@@ -217,7 +223,7 @@ E_1029aa71:
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-                        t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10274910u)(esi);
+                        t11 = (SqVec_Normalize(esi, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                         t12 = in_ecx;
                         t13 = machine_edx;
                         d14 = xi_fpop(pnx_st, pnx_top);

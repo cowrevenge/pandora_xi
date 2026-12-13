@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10288c40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBResolveStrings_10288c40.h"
+#include "SqmdDMB_TraceDelta_10288680.h"
 #include "fn_10314d95_10314d95.h"
 
 uint32_t sqmdDMBResolveStrings(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -59,7 +61,7 @@ unsigned af;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(arg2);
+        t1 = (SqmdDMB_TraceDelta(arg2, &pnx_callee_eax), 0u);
         t2 = in_ecx;
         t3 = in_edx;
         *out_ecx = t2;
@@ -90,7 +92,7 @@ L_10288c85: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t8 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t9 = in_ecx;
         t10 = in_edx;
         *out_ebx = arg1;
@@ -134,7 +136,7 @@ L_10288c85: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+            t13 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
             t14 = in_ecx;
             t15 = in_edx;
             *out_ebx = arg1;
@@ -180,7 +182,7 @@ L_10288d32: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t17 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t18 = in_ecx;
         t19 = in_edx;
         *out_ebx = arg1;
@@ -225,7 +227,7 @@ L_10288d32: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+            t23 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
             t24 = in_ecx;
             t25 = in_edx;
             *out_ebx = arg1;

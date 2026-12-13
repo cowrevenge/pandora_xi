@@ -2,13 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_game_do_std_Xran_10256800.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "game_do_game_do_std_Xran_shared_step_10257290.h"
 #include "game_do_game_do_std_Xran_shared_step_a_102570f0.h"
 #include "game_do_game_do_std_Xran_shared_step_b_102570c0.h"
 #include "game_do_game_do_std_Xran_shared_step_d_10256ec0.h"
+#include "game_do_game_do_std_Xran_shared_step_e_10255d50.h"
 #include "game_do_game_do_std_Xran_shared_step_f_10255220.h"
 #include "game_do_std_do_std_Xran_b_shared_step_a_102553d0.h"
 #include "game_do_std_do_std_Xran_b_shared_step_b_102551f0.h"
 #include "operator_delete_10311bf0.h"
+#include "std_do_std_Xran_b_10255840.h"
 
 uint32_t game_do_game_do_std_Xran(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -416,7 +419,7 @@ E_10256a12:
                 t56 = game_do_game_do_std_Xran_shared_step_f(XI_CAST(unsigned char *, ebx));
                 t57 = machine_edx;
                 t58 = t55 + t56 * 4u;
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10257290u)(t55, t58, xi_ld32(XI_PTR(unsigned char *, esi) + (0)));
+                (game_do_game_do_std_Xran_shared_step(t55, t58, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), 0u);
                 t59 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
                 t60 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
                 *out_eax = t60;
@@ -437,7 +440,7 @@ E_102569d9:
             *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             t47 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t48 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10257290u)(xi_ld32(XI_PTR(unsigned char *, edi) + (0)), t46, t47);
+            t48 = (game_do_game_do_std_Xran_shared_step(xi_ld32(XI_PTR(unsigned char *, edi) + (0)), t46, t47), 0u);
             t49 = machine_edx;
             t50 = game_do_game_do_std_Xran_shared_step_f(XI_CAST(unsigned char *, edi - 4u));
             eax = t50 * 4u + xi_ld32(XI_PTR(unsigned char *, esi) + (0));

@@ -3,6 +3,7 @@
 #include "sqshQuadMeshCalcFaceNormals_102b5ee0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sq_vec3_copy_10274670.h"
 
 void sqshQuadMeshCalcFaceNormals(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -122,23 +123,23 @@ E_102b5f55:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-64)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), t5);
+    (sq_vec3_copy(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), XI_CAST(uint32_t *, t5)), 0u);
     t6 = edi + xi_ld32(XI_PTR(unsigned char *, esi) + (-4)) * 0xcu;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-72)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), t6);
+    (sq_vec3_copy(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), XI_CAST(uint32_t *, t6)), 0u);
     t7 = edi + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xcu;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)((uint32_t)(uintptr_t)(pnx_sp0 + (-24)), t7);
+    (sq_vec3_copy(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), XI_CAST(uint32_t *, t7)), 0u);
     t8 = edi + xi_ld32(XI_PTR(unsigned char *, esi) + (4)) * 0xcu;
     xi_st32(pnx_sp0 + (-92), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     *out_edx = t8;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-88)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), t8);
+    (sq_vec3_copy(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), XI_CAST(uint32_t *, t8)), 0u);
     t9 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));

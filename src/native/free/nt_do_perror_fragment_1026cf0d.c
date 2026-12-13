@@ -1,9 +1,24 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026cf0d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "nt_do_perror_fragment_1026cf0d.h"
+#include "fn_10316dd0_10316dd0.h"
+#include "ntTcpClient_do_perror_fragment_1026d0ea.h"
+#include "nt_queue_push_1026d1d4.h"
+#include "perror_fragment_10316dab.h"
 
 void nt_do_perror_fragment(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -59,7 +74,7 @@ E_1026cf0d:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-24)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026d0eau)(arg1 + 0x4034u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), in_esi);
+    t1 = (ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, arg1 + 0x4034u), arg1 + 0x4034u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -83,7 +98,7 @@ E_1026cf42:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t4));
         *out_eax = t4;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316dd0u)(t4, 0u, 0x10u);
+        t5 = fn_10316dd0(t4, 0u, 0x10u, 0u, &pnx_callee_edx);
         eax = t5;
 E_1026cf55:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(4u));
@@ -122,7 +137,7 @@ E_1026cf82:
         *out_of = 0u;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t14 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+        t14 = (perror_fragment(0u), 0u);
         eax = t14;
 E_1026cf89:
         t15 = xi_ld32(pnx_sp0 + (-24));
@@ -132,7 +147,7 @@ E_1026cf89:
         xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1 + 0x2cu));
         *out_edx = t15;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026d1d4u)(arg1 + 0x2cu, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-28)));
+        (nt_queue_push(XI_CAST(unsigned char *, arg1 + 0x2cu), arg1 + 0x2cu, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u, arg1 + 0x2cu, edx, esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
         t16 = in_ecx;
         t17 = machine_edx;
         ecx = t16;
@@ -150,7 +165,7 @@ E_1026cfb1:
     *out_sf = 0u;
     *out_of = 0u;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     esi = loc_1c;
 E_1026cfbc:
     *out_esi = esi;

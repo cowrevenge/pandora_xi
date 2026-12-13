@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mdl_do_GetSubIndex_a_1026f2c0.h"
 #include "Chn_GetSubIndex_1027df90.h"
+#include "Mdl_do_GetFlagByte14_1026f490.h"
 
 void Mdl_do_GetSubIndex_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -68,7 +69,7 @@ L_1026f2d4: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1026f490u)(edi);
+            (Mdl_do_GetFlagByte14(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
             t7 = in_ecx;
             t8 = machine_edx;
             ecx = t7;

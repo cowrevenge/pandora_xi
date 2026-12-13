@@ -1,6 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027e580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrixConnect_do_sqmoChannelGetValue_1027e580.h"
+#include "Chn_do_sqmoMotionDispatchByType_shared_step_1027ca10.h"
+#include "game_in_file_sqmoMixerMotion_b_shared_step_a_1027d0d0.h"
+#include "game_in_file_sqmoMixerMotion_b_shared_step_b_1027d0a0.h"
+#include "vec4_copy_1027a720.h"
 
 void SqMatrixConnect_do_sqmoChannelGetValue(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -239,7 +243,7 @@ E_1027e69d:
                 xi_st32(pnx_sp0 + (-92), (uint32_t)(t30));
                 xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
                 xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-84)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027d0d0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), t30, esi);
+                (game_in_file_sqmoMixerMotion_b_shared_step_a(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), t30, esi), 0u);
 E_1027e6ad:
                 xi_st32(pnx_sp0 + (-100), (uint32_t)(esi));
                 t31 = xi_ld32(pnx_sp0 + (-52));
@@ -248,7 +252,7 @@ E_1027e6ad:
                 xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-60), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ebp) + (0))));
                 t32 = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
                 xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-96)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027d0d0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), t31, esi);
+                (game_in_file_sqmoMixerMotion_b_shared_step_a(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), t31, esi), 0u);
 E_1027e6c4:
                 t33 = xi_ld32(XI_PTR(unsigned char *, ebp) + (4));
                 xi_st32(pnx_sp0 + (-68), (uint32_t)(t33));
@@ -266,7 +270,7 @@ E_1027e6e7:
                 xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
                 xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-128)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027a720u)((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+                (vec4_copy(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
                 t36 = in_edx;
                 edx = t36;
 E_1027e6f6:
@@ -276,7 +280,7 @@ E_1027e6f6:
                 xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
                 *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
                 xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-136)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027d0a0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), t37, esi);
+                (game_in_file_sqmoMixerMotion_b_shared_step_b(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), t37, esi), 0u);
                 t38 = in_ecx;
                 ecx = t38;
 E_1027e705:
@@ -316,7 +320,7 @@ E_1027e715:
             *out_eax = arg1;
             *out_edx = t39;
             xi_st32(pnx_sp0 + (136), xi_ld32(pnx_sp0 + (-84)));
-            t40 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027ca10u)(arg1, t39);
+            t40 = (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), t39, eax, ecx, edx, esi), 0u);
             t41 = in_edx;
             eax = t40;
             edx = t41;

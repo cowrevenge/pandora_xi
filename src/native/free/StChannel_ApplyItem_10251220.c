@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251220.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StChannel_ApplyItem_10251220.h"
+#include "Mdl_GetEntryTable_1026f510.h"
+#include "SqDebug_GetFlagByte14_102857f0.h"
+#include "SqDebug_InvokeCallback18_10285810.h"
 #include "SqDebug_SetByte14_10285800.h"
 
 uint32_t StChannel_ApplyItem(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -57,7 +61,7 @@ E_10251236:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1026f510u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0u);
+    Mdl_GetEntryTable((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0u);
 E_10251242:
     if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (12)) * 0xc0u + arg_0x4)) & 2u) == 0u)
     {
@@ -88,7 +92,7 @@ E_1025127e:
                 *out_eax = eax;
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-                t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102857f0u)(eax);
+                t5 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, eax), &pnx_callee_eax), 0u);
                 t6 = in_ecx;
                 eax = t5;
                 ecx = t6;
@@ -113,7 +117,7 @@ E_10251299:
                     *out_eax = t10;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-                    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10285810u)(t10);
+                    t11 = (SqDebug_InvokeCallback18(XI_CAST(unsigned char *, t10), eax, ecx), 0u);
                     t12 = in_edx;
                     eax = t11;
                     edx = t12;

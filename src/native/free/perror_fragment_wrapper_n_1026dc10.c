@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "perror_fragment_wrapper_n_1026dc10.h"
 #include "ntTcpClient_shared_step_d_1026d199.h"
+#include "perror_fragment_10316dab.h"
 
 void perror_fragment_wrapper_n(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -26,6 +27,6 @@ uint32_t t1;
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     return;
 }

@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10305981.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jinit_upsampler_10305981.h"
+#include "D3DX_jround_up_102f58dd.h"
 
 void D3DX_jinit_upsampler(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x7, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -288,7 +296,7 @@ E_10305afc:
     t44 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
 
-    t45 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f58ddu)(t43, t42);
+    t45 = D3DX_jround_up(t43, t42, eax, 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t46 = machine_edx;
     eax = t45;
     edx = t46;

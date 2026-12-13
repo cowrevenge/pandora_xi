@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ae330.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshCurves_a_step_sq_vec3_copy_102ae330.h"
+#include "SqVec_Sub_102749e0.h"
+#include "SqVec_ZeroDwords_10274660.h"
+#include "game_in_file_sqshCurves_a_step_sq_vec3_copy_inner_step_102ae4e0.h"
+#include "sq_vec3_copy_10274670.h"
+#include "sqinCluster_in_file_sqinCluster_shared_step_10274950.h"
 
 void game_in_file_sqshCurves_a_step_sq_vec3_copy(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[180];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 140;
@@ -82,7 +89,7 @@ E_102ae330:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-76)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(arg4, t1);
+    (sq_vec3_copy(XI_CAST(uint32_t *, arg4), XI_CAST(uint32_t *, t1)), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t1));
@@ -92,7 +99,7 @@ E_102ae330:
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-84)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102749e0u)(arg5, t1 + 0xcu, t1);
+    t4 = (SqVec_Sub(XI_CAST(uint32_t *, arg5), XI_CAST(uint32_t *, t1 + 0xcu), XI_CAST(uint32_t *, t1)), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0x40400000u));
@@ -100,7 +107,7 @@ E_102ae330:
     xi_st32(pnx_sp0 + (-108), (uint32_t)(arg5));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-96)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274950u)(arg5, arg5, 0x40400000u);
+    (sqinCluster_in_file_sqinCluster_shared_step(arg5, arg5, 0x40400000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg2 - 3u));
@@ -159,13 +166,13 @@ E_102ae3af:
         *out_ecx = xi_ld32(pnx_sp0 + (-60));
         t16 = xi_ld32(pnx_sp0 + (-60));
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-96)));
-        t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10274660u)(t15);
+        t17 = (SqVec_ZeroDwords(XI_CAST(uint32_t *, t15)), 0u);
         t18 = in_ecx;
         t19 = xi_ld32(pnx_sp0 + (-60));
         xi_st32(pnx_sp0 + (-104), (uint32_t)(t19));
         *out_edx = t19;
         xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-100)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10274660u)(t19);
+        (SqVec_ZeroDwords(XI_CAST(uint32_t *, t19)), 0u);
         t20 = machine_edx;
         eax = t11 * 0xcu + arg_0x4 + 8u;
         ecx = 0u;
@@ -228,7 +235,7 @@ E_102ae492:
     t31 = arg4 + arg3 * 0xcu - 0xcu;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(t31));
     xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-76)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(t31, t30);
+    (sq_vec3_copy(XI_CAST(uint32_t *, t31), XI_CAST(uint32_t *, t30)), 0u);
     t32 = arg2 * 0xcu + edi - 0x18u;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t32));
     t33 = arg_0x4;
@@ -239,14 +246,14 @@ E_102ae492:
     *out_ecx = t33;
     *out_edx = arg2 * 3u - 6u;
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-84)));
-    t35 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102749e0u)(t34, t33, t32);
+    t35 = (SqVec_Sub(XI_CAST(uint32_t *, t34), XI_CAST(uint32_t *, t33), XI_CAST(uint32_t *, t32)), 0u);
     t36 = in_ecx;
     t37 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0x40400000u));
     xi_st32(pnx_sp0 + (-104), (uint32_t)(t34));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t34));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-96)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274950u)(t34, t34, 0x40400000u);
+    (sqinCluster_in_file_sqinCluster_shared_step(t34, t34, 0x40400000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-64));
     *out_esi = xi_ld32(pnx_sp0 + (-72));
     *out_edi = xi_ld32(pnx_sp0 + (-76));

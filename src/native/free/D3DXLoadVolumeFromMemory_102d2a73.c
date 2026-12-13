@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXLoadVolumeFromMemory_102d2a73.h"
 #include "CD3DXBlt_ctor_102dd5da.h"
+#include "CD3DXBlt_dtor_102dd5e4.h"
 #include "CD3DXLockVolume_ctor_102e1005.h"
+#include "CD3DXLockVolume_dtor_102e1439.h"
 
 uint32_t D3DXLoadVolumeFromMemory(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg11, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x28, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[272];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 232;
@@ -48,9 +51,9 @@ L_102d2a95: ;
     loc_b0 = in_esi;
 L_102d2b2c: ;
     xi_st32(pnx_sp0 + (176), xi_ld32(pnx_sp0 + (-176)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x102e1439u)();
+    t9 = CD3DXLockVolume_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     t10 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x102dd5e4u)();
+    (CD3DXBlt_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), t10, t10, &pnx_callee_edx), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-176));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     return esi;

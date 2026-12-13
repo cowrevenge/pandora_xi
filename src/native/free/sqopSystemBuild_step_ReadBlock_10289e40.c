@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10289e40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqopSystemBuild_step_ReadBlock_10289e40.h"
+#include "SqScriptRead_ReadBlock_1028a110.h"
 
 uint32_t sqopSystemBuild_step_ReadBlock(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 108;
@@ -59,7 +61,7 @@ E_10289e40:
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)(arg1, 4u, 1u, t1, 0u);
+    t2 = (SqScriptRead_ReadBlock(arg1, 4u, 1u, t1, 0u, ecx, edx, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

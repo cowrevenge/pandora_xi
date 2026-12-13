@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f6839.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jinit_memory_mgr_102f6839.h"
+#include "D3DX_jpeg_get_small_103028cb.h"
+#include "D3DX_jpeg_mem_init_10302910.h"
+#include "D3DX_jpeg_mem_term_10302913.h"
 
 void D3DX_jinit_memory_mgr(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,12 +29,12 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10302910u)();
+    t1 = (D3DX_jpeg_mem_init(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103028cbu)(arg1, 0x50u);
+    t4 = D3DX_jpeg_get_small(arg1, 0x50u, ecx, &pnx_callee_ecx);
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 != 0u)
@@ -73,7 +78,7 @@ L_102f68ce: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(void))(uintptr_t)0x10302913u)();
+        (D3DX_jpeg_mem_term(), 0u);
         t7 = in_ecx;
         t8 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (20), (uint32_t)(0x35u));

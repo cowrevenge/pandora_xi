@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBoxSubA_OnKeyDown_10233e30.h"
 #include "KaListBoxSubA_do_ClearHelpMes_wrapper_10234080.h"
+#include "KaListBoxSubA_menu_guide_01_10233ba0.h"
+#include "KaListBox_DisableDrawScroll_10221c50.h"
 #include "KaListBox_DisableDraw_10221c30.h"
 
 void KaListBoxSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -56,10 +58,10 @@ L_10233e5e: ;
     t5 = (uint32_t)(uintptr_t)((KaListBox_DisableDraw((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
         t6 = machine_edx;
         *out_edx = t6;
-        t7 = ((uint32_t (*)(void))(uintptr_t)0x10221c50u)();
+    t7 = (uint32_t)(uintptr_t)((KaListBox_DisableDrawScroll((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         t8 = machine_edx;
         *out_edx = t8;
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10233ba0u)(arg2 - 1u);
+        t9 = (KaListBoxSubA_menu_guide_01(arg2 - 1u, eax, 0u, edx, 0u), 0u);
         t10 = machine_edx;
         eax = t9;
         edx = t10;

@@ -5,6 +5,8 @@
 #include "SqinSkinAppend_Append_1029a3a0.h"
 #include "sqIOReadItems_10292420.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqinClusterNew_102af560.h"
+#include "sqskSkeleton_GetNodeByIndex_1029a440.h"
 
 void sqinIOReadSkinBinary(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -283,7 +285,7 @@ L_102b184a: ;
     *out_ecx = t31;
     *out_edx = t32;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-124)));
-    t33 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1029a440u)(arg1, t32);
+    t33 = (sqskSkeleton_GetNodeByIndex(arg1, t32, &pnx_callee_eax), 0u);
     t34 = in_ecx;
     t35 = machine_edx;
     if (t33 == 0u)
@@ -296,7 +298,7 @@ L_102b184a: ;
         edx = t35;
         edi = t33;
         xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-108)));
-        t36 = ((uint32_t (*)(void))(uintptr_t)0x102af560u)();
+        t36 = (sqinClusterNew(eax, ecx, edx, &pnx_callee_eax), 0u);
         t37 = xi_ld32(pnx_sp0 + (-84));
         xi_st32(XI_PTR(unsigned char *, t36) + (156), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-112), (uint32_t)(t36));

@@ -1,13 +1,25 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b2e00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshDraw_Submit_102b2e00.h"
+#include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
+#include "game_in_file_sqshDraw_a_shared_step_b_1028a790.h"
+#include "game_in_file_sqshDraw_a_shared_step_c_1028a770.h"
+#include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqgxShapeBegin_1028b000.h"
+#include "sqshDraw_Submit_shared_step_1028a7f0.h"
 
 void sqshDraw_Submit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -103,14 +115,14 @@ E_102b2e1e:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (76));
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-32)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a750u)(t1, ecx);
+    t4 = (game_in_file_sqshDraw_shared_step_a(t1, ecx), 0u);
     t5 = in_ecx;
     t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (96));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t6));
     *out_ecx = t5;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a7b0u)(t6);
+    (game_in_file_sqshDraw_a_shared_step_a(t6), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     t9 = xi_ld32(XI_PTR(unsigned char *, edi) + (88));
@@ -118,14 +130,14 @@ E_102b2e1e:
     *out_eax = t9;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a770u)(t9);
+    t10 = (game_in_file_sqshDraw_a_shared_step_c(t9), 0u);
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0u));
     t12 = xi_ld32(XI_PTR(unsigned char *, edi) + (92));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t12));
     *out_ecx = t12;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a790u)(t12, 0u);
+    (game_in_file_sqshDraw_a_shared_step_b(t12, 0u), 0u);
     t13 = in_ecx;
     t14 = xi_ld32(XI_PTR(unsigned char *, edi) + (104));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t14));
@@ -135,13 +147,13 @@ E_102b2e1e:
     *out_ecx = t13;
     *out_edx = t14;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028a7f0u)(t15, t14);
+    t16 = (sqshDraw_Submit_shared_step(t15, t14), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     *out_ecx = t17;
     *out_edx = t18;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(void))(uintptr_t)0x1028b000u)();
+    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     if (arg2 == 0u)

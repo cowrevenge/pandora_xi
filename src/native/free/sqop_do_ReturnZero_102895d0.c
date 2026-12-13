@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102895d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqop_do_ReturnZero_102895d0.h"
+#include "SqScriptRead_ReturnZero_1028a100.h"
 
 uint32_t sqop_do_ReturnZero(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -23,7 +25,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1028a100u)();
+    t2 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 == 0u)

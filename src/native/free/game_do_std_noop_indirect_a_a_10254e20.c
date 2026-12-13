@@ -3,6 +3,8 @@
 #include "game_do_std_noop_indirect_a_a_10254e20.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "game_do_std_noop_indirect_a_a_inner_step_10255240.h"
+#include "game_do_std_noop_indirect_a_shared_step_10256530.h"
+#include "game_do_std_noop_indirect_a_shared_step_a_10255440.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -183,7 +185,7 @@ E_10254ee5:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10256530u)(ebp, ebx);
+    (game_do_std_noop_indirect_a_shared_step(ebp, XI_CAST(uint32_t *, ebx)), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     ecx = t6;
@@ -264,7 +266,7 @@ E_10254f48:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10255440u)(t20, t19, eax);
+    t21 = (game_do_std_noop_indirect_a_shared_step_a(t20, t19, eax), 0u);
     t22 = machine_edx;
     eax = t21;
     edx = t22;

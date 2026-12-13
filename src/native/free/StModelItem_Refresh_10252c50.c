@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10252c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StModelItem_Refresh_10252c50.h"
+#include "Mdl_GetSlotWord0_102702b0.h"
+#include "Mdl_SetSlotVisible_10270430.h"
 
 uint32_t StModelItem_Refresh(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
@@ -43,7 +45,7 @@ E_10252c5e:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t2));
     *out_ecx = t2;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10270430u)(t2, t1);
+    (Mdl_SetSlotVisible(t2, t1, eax, ecx, 0u, esi), 0u);
     t3 = in_ecx;
     ecx = t3;
 E_10252c6c:
@@ -52,7 +54,7 @@ E_10252c6c:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t4));
     *out_eax = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102702b0u)(t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+    t5 = (Mdl_GetSlotWord0(t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), 0u);
     eax = t5;
 E_10252c7a:
     if ((arg_0x4 & 4u) == 0u)

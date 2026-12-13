@@ -3,9 +3,11 @@
 #include "menu_guide01_OnDrawCalc_10234140.h"
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
+#include "menu_do_DestroyDrawMenu_P15CTkMenuCtrlDatac_10234230.h"
 
 void menu_guide01_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
@@ -62,7 +64,7 @@ L_10234158: ;
 E_10234158:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10234230u)(0u);
+    (menu_do_DestroyDrawMenu_P15CTkMenuCtrlDatac((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     xi_st8(self + (104), (uint8_t)(0u));
     edx = t3;

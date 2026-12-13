@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103084da.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_inflate_blocks_reset_103084da.h"
+#include "D3DX_inflate_codes_free_1030ba19.h"
 
 void D3DX_inflate_blocks_reset(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -38,7 +40,7 @@ uint32_t eax;
 E_103084da:
     if (arg3 == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -79,7 +81,7 @@ E_1030850b:
 E_10308510:
         t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1030ba19u)(t6, arg2, in_edi, in_esi);
+        (D3DX_inflate_codes_free(0u, XI_CAST(unsigned char *, ecx), t6, arg2, edx, edx, &pnx_callee_edx), 0u);
         t7 = machine_edx;
         ecx = arg2;
         edx = t7;

@@ -1,10 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2fa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqPlanarShadow_do_Normalize_102a2fa0.h"
+#include "SqVec_Normalize_10274910.h"
 #include "SqgxContext_SetPerspective_10283c30.h"
+#include "StAvatarControlCameraUpdate_do_CrossProduct_1027ad10.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxMatrixCamera_10283d80.h"
+#include "sqgxMatrixShape_10283e20.h"
 
 uint32_t SqPlanarShadow_do_Normalize(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[304];
@@ -226,7 +233,7 @@ E_102a30bf:
     d13 = xi_fr(pnx_fcw, cow_bits2f(loc_2c) - (double)xi_ldf32(pnx_sp0 + (-160)));
     xi_stf32(pnx_sp0 + (-132), (float)((float)(double)(float)d13));
     xi_st32(pnx_sp0 + (-236), xi_ld32(pnx_sp0 + (-188)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10274910u)((uint32_t)(uintptr_t)(pnx_sp0 + (-140)));
+    (SqVec_Normalize((uint32_t)(uintptr_t)(pnx_sp0 + (-140)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     d14 = xi_fpop(pnx_st, pnx_top);
     x0 = d14;
 E_102a30ea:
@@ -287,7 +294,7 @@ E_102a318e:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-188)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)));
+    t23 = (sqgxMatrixCamera((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), eax, ecx, edx), 0u);
     t24 = in_edx;
     eax = t23;
     edx = t24;
@@ -340,7 +347,7 @@ E_102a31e4:
             t32 = xi_ld32(XI_PTR(unsigned char *, edi + xi_ld32(XI_PTR(unsigned char *, eax) + (40)) + 4u));
             xi_st32(pnx_sp0 + (-192), (uint32_t)(t32));
             xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-188)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)(t32);
+            (sqgxMatrixShape(t32, eax, ecx, edx), 0u);
 E_102a31f1:
             t33 = xi_ld32(pnx_sp0 + (-156));
             xi_st32(pnx_sp0 + (-196), (uint32_t)(t33));
@@ -380,7 +387,7 @@ E_102a3235:
     *out_edx = edx;
     t37 = xi_ld32(pnx_sp0 + (-156));
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-188)));
-    t38 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)(t36);
+    t38 = (sqgxMatrixCamera(t36, eax, ecx, edx), 0u);
     t39 = in_edx;
     eax = t38;
     edx = t39;
@@ -407,7 +414,7 @@ E_102a325a:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     xi_st32(pnx_sp0 + (192), xi_ld32(pnx_sp0 + (-188)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)));
+    (sqgxMatrixCamera((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), eax, ecx, edx), 0u);
     t42 = in_ecx;
     t43 = in_edx;
     ecx = t42;
@@ -492,7 +499,7 @@ E_102a32b6:
     t61 = xi_ld32(XI_PTR(unsigned char *, (t60 & 0x7fffu) * 0x90u + xi_ld32(XI_PTR(unsigned char *, ((int32_t)t60 >> 0x10u) * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72)) + 0x28u)) + 4u));
     xi_st32(pnx_sp0 + (-192), (uint32_t)(t61));
     xi_st32(pnx_sp0 + (228), xi_ld32(pnx_sp0 + (-188)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)(t61);
+    (sqgxMatrixShape(t61, eax, ecx, edx), 0u);
     ebx = (t60 & 0x7fffu) * 0x90u;
     edi = (uint32_t)((int32_t)t60 >> 0x10u) * 0x2cu;
 E_102a32eb:
@@ -532,7 +539,7 @@ E_102a3317:
     *out_edx = edx;
     t69 = xi_ld32(pnx_sp0 + (-156));
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-192)));
-    t70 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)(t68);
+    t70 = (sqgxMatrixCamera(t68, eax, ecx, edx), 0u);
     t71 = in_edx;
     eax = t70;
     edx = t71;

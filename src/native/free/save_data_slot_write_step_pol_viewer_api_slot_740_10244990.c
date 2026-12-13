@@ -3,6 +3,7 @@
 #include "save_data_slot_write_step_pol_viewer_api_slot_740_10244990.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
+#include "pol_viewer_api_slot_740_10310929.h"
 
 uint32_t save_data_slot_write_step_pol_viewer_api_slot_740(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -69,7 +70,7 @@ E_10244990:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-300), xi_ld32(pnx_sp0 + (-280)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10310929u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272)));
+    t1 = (pol_viewer_api_slot_740(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272))), edx), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((int32_t)t1 < 0)

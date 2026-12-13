@@ -2,8 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_ComposeTextA_102599b0.h"
 #include "DmsgText_FindFirstTypeByteInText_102586f0.h"
+#include "DmsgText_FindNextTyped_10259170.h"
 #include "DmsgText_GetDataPtr_10258710.h"
+#include "DmsgText_GetQuantifierByIndex_10258ef0.h"
+#include "DmsgText_GetSolchForm_10258e30.h"
 #include "DmsgText_IsEmpty_10259150.h"
+#include "DmsgText_PickFormString2_10258d20.h"
+#include "DmsgText_PickFormString_10258170.h"
+#include "DmsgText_SelectAdjectiveForm_10258f20.h"
+#include "DmsgText_SelectGenderForm_10258f80.h"
+#include "DmsgText_SelectNounForm_10258e70.h"
+#include "DmsgText_SelectQuantifierForm_10258d90.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "TextInputFiles_AppendBuf_1018d450.h"
 #include "TextInputFiles_Append_1018d440.h"
@@ -275,7 +284,7 @@ E_102599d7:
     edx = t6;
     esi = xi_ld32(self + (4));
 E_102599f3:
-    edi = (uint32_t)(uintptr_t)(self);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_102599f9: ;
 E_102599f9:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) - 1u > 7u)
@@ -375,7 +384,7 @@ E_10259a56:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t99 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10259170u)(esi);
+    t99 = (DmsgText_FindNextTyped(esi, &pnx_callee_eax), 0u);
     t100 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t99) + (8)) != 7u)
     {
@@ -396,7 +405,7 @@ E_10259a72:
     *out_eax = eax;
     *out_edx = t107;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t108 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10258e30u)(t107);
+    t108 = (DmsgText_GetSolchForm(t107, &pnx_callee_eax), 0u);
     t109 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t108));
     (TextInputFiles_Append(t108, arg1, edx), 0u);
@@ -411,7 +420,7 @@ E_10259a72:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t113));
     *out_eax = t112;
     *out_edx = t111;
-    t114 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258e70u)(t113, 0u, t112, t111, t110);
+    t114 = DmsgText_SelectNounForm(t113, 0u, t112, t111, t110, &pnx_callee_edx);
     t115 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t114));
     *out_edx = t115;
@@ -434,7 +443,7 @@ E_10259aaf:
     *out_eax = t120;
     *out_edx = t121;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t122 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258e70u)(ecx, t121, t120, t119, t118);
+    t122 = DmsgText_SelectNounForm(ecx, t121, t120, t119, t118, &pnx_callee_edx);
     t123 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t122));
     *out_edx = t123;
@@ -481,7 +490,7 @@ E_10259b08:
         *out_eax = t94;
         *out_edx = t93;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t95 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258170u)(ecx, t94, t93, t92, t91);
+        t95 = DmsgText_PickFormString(ecx, t94, t93, t92, t91, &pnx_callee_edx);
         t96 = machine_edx;
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t95));
         *out_edx = t96;
@@ -510,7 +519,7 @@ E_10259b36:
     t65 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(esi));
     *out_edx = t65;
-    t66 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10259170u)(esi);
+    t66 = (DmsgText_FindNextTyped(esi, &pnx_callee_eax), 0u);
     t67 = machine_edx;
     if (t66 == 0u)
     {
@@ -529,7 +538,7 @@ E_10259b51:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            t68 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10259170u)(eax);
+            t68 = (DmsgText_FindNextTyped(eax, &pnx_callee_eax), 0u);
             t69 = machine_edx;
             if (t68 == 0u)
             {
@@ -564,7 +573,7 @@ E_10259b73:
                         *out_eax = t72;
                         *out_edx = t71;
                         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                        t73 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258f20u)(t72, t71, t70);
+                        t73 = (DmsgText_SelectAdjectiveForm(t72, t71, t70, &pnx_callee_eax), 0u);
                         t74 = machine_edx;
                         eax = t73;
                         edx = t74;
@@ -613,7 +622,7 @@ E_10259bb6:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t85 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10258ef0u)(t84);
+        t85 = (DmsgText_GetQuantifierByIndex(t84, &pnx_callee_eax), 0u);
         t86 = machine_edx;
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t85));
         *out_edx = t86;
@@ -636,7 +645,7 @@ E_10259b8b:
     *out_eax = t77;
     *out_edx = t76;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t78 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258f80u)(t77, t76, t75);
+    t78 = (DmsgText_SelectGenderForm(t77, t76, t75, &pnx_callee_eax), 0u);
     t79 = machine_edx;
     eax = t78;
     edx = t79;
@@ -660,7 +669,7 @@ E_10259bf3:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10259170u)(esi);
+    t24 = (DmsgText_FindNextTyped(esi, &pnx_callee_eax), 0u);
     t25 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t24) + (8)) != 7u)
     {
@@ -727,7 +736,7 @@ E_10259c46:
     *out_eax = t59;
     *out_edx = t58;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t60 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258d20u)(0u, t59, t58, t57);
+    t60 = DmsgText_PickFormString2(0u, t59, t58, t57, &pnx_callee_edx);
     t61 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t60));
     *out_edx = t61;
@@ -755,7 +764,7 @@ E_10259c74:
     *out_eax = eax;
     *out_edx = t27;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t28 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258d20u)(1u, t27, 0u, t26);
+    t28 = DmsgText_PickFormString2(1u, t27, 0u, t26, &pnx_callee_edx);
     t29 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t28));
     *out_edx = t29;
@@ -785,7 +794,7 @@ E_10259ca0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t45 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258d90u)(loc_40, loc_3c, loc_38, loc_34, loc_30);
+    t45 = DmsgText_SelectQuantifierForm(loc_40, loc_3c, loc_38, loc_34, loc_30, &pnx_callee_edx);
     t46 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t45));
     *out_edx = t46;
@@ -849,7 +858,7 @@ E_10259cec:
     *out_edx = t51;
     t52 = xi_ld32(XI_PTR(unsigned char *, esi) + (16));
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-44)));
-    t53 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258d20u)(1u, t51, t50, t49);
+    t53 = DmsgText_PickFormString2(1u, t51, t50, t49, &pnx_callee_edx);
     t54 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t53));
     *out_edx = t54;

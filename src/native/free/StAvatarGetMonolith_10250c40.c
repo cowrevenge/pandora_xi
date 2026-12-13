@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10250c40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarGetMonolith_10250c40.h"
+#include "StAvatarGetMonolith_shared_step_10274d40.h"
 
 uint32_t StAvatarGetMonolith(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_esi)
 {
@@ -159,7 +160,7 @@ E_10250cd2:
 E_10250cd4:
     t3 = 0x103890fcu + esi * 0x24u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274d40u)(arg5, t3);
+    (StAvatarGetMonolith_shared_step(XI_CAST(uint32_t *, arg5), XI_CAST(uint32_t *, t3)), 0u);
 E_10250ce9:
     *out_esi = in_esi;
     return 0u;
@@ -242,7 +243,7 @@ L_10250d7b: ;
 E_10250d7b:
     t6 = 0x103890fcu + eax * 4u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274d40u)(arg5, t6);
+    (StAvatarGetMonolith_shared_step(XI_CAST(uint32_t *, arg5), XI_CAST(uint32_t *, t6)), 0u);
 E_10250d8d:
 L_10250d90: ;
 E_10250d90:

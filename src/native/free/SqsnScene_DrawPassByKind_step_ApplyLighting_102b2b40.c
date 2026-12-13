@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b2b40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_DrawPassByKind_step_ApplyLighting_102b2b40.h"
+#include "SqgxLighting_ApplyLighting_102a34f0.h"
+#include "Sqgx_ResetPendingList_1029c1a0.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqsdAmbientMapAllocate_1029c1d0.h"
 
 void SqsnScene_DrawPassByKind_step_ApplyLighting(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -70,7 +79,7 @@ E_102b2b50:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a34f0u)(arg1 + 0x14u);
+    t1 = (SqgxLighting_ApplyLighting(arg1 + 0x14u, ecx, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -100,7 +109,7 @@ E_102b2b71:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x1029c1a0u)();
+    (Sqgx_ResetPendingList(), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     ecx = t9;
@@ -124,7 +133,7 @@ E_102b2b8d:
         t12 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029c1d0u)(t12, ebp, t11);
+        (sqsdAmbientMapAllocate(t12, XI_CAST(uint32_t *, ebp), t11, ecx, edx), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         ecx = t13;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10236390.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Create_Tarutaru_Male_Names_10236390.h"
+#include "Calculate_Chances_102361b0.h"
 #include "fn_10312090_10312090.h"
 #include "rand_103149e0.h"
 
@@ -60,7 +61,7 @@ E_10236390:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-28)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102361b0u)();
+    t1 = (Calculate_Chances(), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     t4 = rand(XI_CAST(unsigned char *, t2), t3, t3, &pnx_callee_edx);

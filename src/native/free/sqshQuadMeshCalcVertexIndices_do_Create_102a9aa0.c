@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a9aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshQuadMeshCalcVertexIndices_do_Create_102a9aa0.h"
+#include "SqVtx_Create_102a9540.h"
 
 void sqshQuadMeshCalcVertexIndices_do_Create(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -57,7 +59,7 @@ E_102a9aaf:
         *out_edx = in_edx;
         t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x102a9540u)();
+        t2 = (SqVtx_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
         t3 = machine_edx;
         t4 = arg_0x14;
         xi_st32(XI_PTR(unsigned char *, t2) + (20), (uint32_t)(t4));

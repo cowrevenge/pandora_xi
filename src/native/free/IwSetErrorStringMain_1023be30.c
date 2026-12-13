@@ -4,6 +4,8 @@
 #include "CIwOkMenu_SetErrorString_1023c160.h"
 #include "NT_SYS_getPOLCON_100dbaa0.h"
 #include "XiErrDisplayPolMsgBusyCheck_10018270.h"
+#include "XiErrDispose_100182e0.h"
+#include "gcPolMessageProc_100f7700.h"
 
 void IwSetErrorStringMain(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -82,7 +84,7 @@ E_1023be43:
 E_1023be47:
     xi_st32(pnx_sp0 + (-1032), (uint32_t)(arg1 + 0xbb8u));
     xi_st32(pnx_sp0 + (-1060), xi_ld32(pnx_sp0 + (-1028)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(arg1 + 0xbb8u);
+    (XiErrDispose(arg1 + 0xbb8u, eax, ecx, edx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -109,7 +111,7 @@ E_1023be6d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1028), xi_ld32(pnx_sp0 + (-1028)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100f7700u)();
+    t5 = (gcPolMessageProc(eax, ecx, edx, &pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     if ((uint8_t)t5 == 0u)
@@ -126,7 +128,7 @@ E_1023be76:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1028), xi_ld32(pnx_sp0 + (-1028)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(arg1);
+    t8 = (XiErrDispose(arg1, eax, ecx, edx), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     *out_ecx = t9;
@@ -148,7 +150,7 @@ E_1023bea2:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (1028), xi_ld32(pnx_sp0 + (-1028)));
-        t17 = ((uint32_t (*)(void))(uintptr_t)0x100f7700u)();
+        t17 = (gcPolMessageProc(eax, ecx, edx, &pnx_callee_eax), 0u);
         t18 = in_ecx;
         t19 = machine_edx;
         eax = t17;

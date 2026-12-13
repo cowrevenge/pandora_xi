@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a35b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_do_M4fTranspose_102a35b0.h"
+#include "M4fTranspose_1027f090.h"
 
 void Sqgx_do_M4fTranspose(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -70,7 +71,7 @@ E_102a35b0:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     xi_st32(pnx_sp0 + (-480), xi_ld32(pnx_sp0 + (-420)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027f090u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), t1);
+    (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), XI_CAST(uint32_t *, t1)), 0u);
     t2 = in_ecx;
     ecx = t2;
 E_102a35ce:
@@ -80,7 +81,7 @@ E_102a35ce:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-384));
     xi_st32(pnx_sp0 + (420), xi_ld32(pnx_sp0 + (-428)));
 
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027f090u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-384)), t3);
+    t4 = (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-384))), XI_CAST(uint32_t *, t3)), 0u);
     eax = t4;
 E_102a35e5:
     t5 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x2ecu;
@@ -89,7 +90,7 @@ E_102a35e5:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192));
     xi_st32(pnx_sp0 + (428), xi_ld32(pnx_sp0 + (-436)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027f090u)((uint32_t)(uintptr_t)(pnx_sp0 + (-192)), t5);
+    (M4fTranspose(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))), XI_CAST(uint32_t *, t5)), 0u);
     t6 = in_edx;
     edx = t6;
 E_102a35ff:

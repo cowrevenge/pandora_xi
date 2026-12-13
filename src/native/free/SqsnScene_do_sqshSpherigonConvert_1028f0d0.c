@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028f0d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_do_sqshSpherigonConvert_1028f0d0.h"
+#include "sqsdAniso_BakeOntoShape_10299630.h"
 
 void SqsnScene_do_sqshSpherigonConvert(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -72,7 +77,7 @@ E_1028f131:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10299630u)(ecx, eax);
+        t6 = sqsdAniso_BakeOntoShape(ecx, eax, 0u, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
         t7 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t6));
         eax = t6;

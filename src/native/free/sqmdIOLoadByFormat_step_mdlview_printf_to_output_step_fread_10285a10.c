@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10285a10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread_10285a10.h"
+#include "SqScriptRead_ReturnZero_1028a100.h"
 
 uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,7 +32,7 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x1028a100u)();
+    t4 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
     t5 = machine_edx;
     if (t4 == 0u)
     {

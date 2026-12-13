@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_write_lk_10319884_10319884.h"
 #include "free_doserrno_10319c92_10319c92.h"
+#include "free_dosmaperr_10319c16_10319c16.h"
 #include "free_errno_10319c89_10319c89.h"
 
 uint32_t free_write_lk_10319884(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -130,7 +131,7 @@ L_103198a4: ;
 E_103198a4:
     if ((xi_ld8(XI_PTR(unsigned char *, (arg_0x4 & 0x1fu) * 0x24u + xi_ld32(XI_PTR(unsigned char *, 0x109f82e0u + (uint32_t)((int32_t)arg_0x4 >> 5u) * 4u)) + 4u)) & 0x20u) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = 0x109f82e0u + (uint32_t)((int32_t)arg_0x4 >> 5u) * 4u;
         esi = (arg_0x4 & 0x1fu) * 0x24u;
@@ -287,7 +288,7 @@ E_103199d0:
         xi_st32(pnx_sp0 + (-1064), (uint32_t)(t26));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-        t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10319c16u)(t26);
+        t27 = (free_dosmaperr_10319c16(t26, in_eax, ecx, edx), 0u);
         t28 = machine_edx;
         eax = t27;
         edx = t28;

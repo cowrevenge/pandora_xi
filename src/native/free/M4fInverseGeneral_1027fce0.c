@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027fce0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "M4fInverseGeneral_1027fce0.h"
+#include "SqMatrix3_Determinant_10296800.h"
+#include "SqMatrixSet_Set_10296430.h"
 
 uint32_t M4fInverseGeneral(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[272];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 232;
@@ -102,12 +106,12 @@ double d19;
     *out_ecx = t5;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
     xi_st32(pnx_sp0 + (-204), xi_ld32(pnx_sp0 + (-112)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10296430u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), t5, t8, t7, t9, t12, t11, t13, t16, t15);
+    (SqMatrixSet_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), t5, t8, t7, t9, t12, t11, t13, t16, t15), 0u);
     t17 = in_ecx;
     t18 = in_edx;
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-152)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10296800u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)));
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
     d19 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-160), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (-164), (uint32_t)(t16));
@@ -128,11 +132,11 @@ double d19;
     arg_0x4 = (float)((float)d25);
     *out_edx = t24;
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-156)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10296430u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), t24, t23, t22, t21, t20, t11, t13, t16, t15);
+    (SqMatrixSet_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), t24, t23, t22, t21, t20, t11, t13, t16, t15), 0u);
     t26 = in_edx;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-112)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10296800u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)));
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
     d27 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-120), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t16));
@@ -155,12 +159,12 @@ double d19;
     *out_ecx = t33;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-116)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10296430u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), t33, t32, t31, t30, t29, t28, t13, t16, t15);
+    (SqMatrixSet_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), t33, t32, t31, t30, t29, t28, t13, t16, t15), 0u);
     t35 = in_ecx;
     t36 = in_edx;
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-156)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10296800u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)));
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
     d37 = xi_fpop(pnx_st, pnx_top);
     xi_st32(pnx_sp0 + (-164), (uint32_t)(t11));
     t38 = xi_ld32(pnx_sp0 + (-96));
@@ -181,11 +185,11 @@ double d19;
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     *out_edx = t42;
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-160)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10296430u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), t42, t41, t40, t30, t29, t28, t39, t38, t11);
+    (SqMatrixSet_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), t42, t41, t40, t30, t29, t28, t39, t38, t11), 0u);
     t44 = in_edx;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-112)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10296800u)((uint32_t)(uintptr_t)(pnx_sp0 + (-36)));
+    SqMatrix3_Determinant((uint32_t)(uintptr_t)(pnx_sp0 + (-36)), &pnx_callee_st, &pnx_callee_top, 0u);
     d45 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)arg_0x4 - xi_fr(pnx_fcw, d45 * (double)xi_ldf32(pnx_sp0 + (-40)))));
     return 0u;

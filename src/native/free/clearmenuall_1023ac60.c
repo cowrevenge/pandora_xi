@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023ac60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "clearmenuall_1023ac60.h"
+#include "CIwMenu_reset_list_1023d920.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
 void clearmenuall(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -107,7 +108,7 @@ uint32_t t1;
     t37 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038812cu, 0u, 0u, &pnx_callee_edx), 0u);
     t38 = machine_edx;
     *out_edx = t38;
-    t39 = ((uint32_t (*)(void))(uintptr_t)0x1023d920u)();
+    t39 = (CIwMenu_reset_list((XI_GLOBAL(uint32_t, 0x1066901cu)), 0u, 0u), 0u);
     t40 = machine_edx;
     *out_edx = t40;
     t41 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388104u, 0u, 0u, &pnx_callee_edx), 0u);

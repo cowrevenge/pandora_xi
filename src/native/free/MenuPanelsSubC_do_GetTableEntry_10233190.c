@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233190.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubC_do_GetTableEntry_10233190.h"
+#include "Menu_GetTableEntry_10220cf0.h"
 #include "XiString_c_str_1018d470.h"
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
@@ -67,7 +68,7 @@ E_102331b6:
 E_102331b9:
     *out_eax = arg3 - 1u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(4u, 0xaau);
+    t3 = Menu_GetTableEntry(4u, 0xaau);
     eax = t3;
     ecx = 0u;
     edx = 1u;
@@ -102,7 +103,7 @@ L_102331d1: ;
 E_102331d1:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(0u, 0x23u);
+    t4 = Menu_GetTableEntry(0u, 0x23u);
     eax = t4;
     ecx = 4u;
     edx = 5u;

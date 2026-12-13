@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102553d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_std_do_std_Xran_b_shared_step_a_102553d0.h"
+#include "operator_delete_10311bf0.h"
 
 void game_do_std_do_std_Xran_b_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -15,7 +16,7 @@ uint32_t eax;
     uint32_t t2;
     if (arg1 != arg2)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         esi = arg1;
 L_102553e1: ;
@@ -49,7 +50,7 @@ L_102553fb: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+    operator_delete(eax, eax);
     t1 = in_ecx;
     t2 = machine_edx;
     ecx = t1;

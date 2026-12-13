@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bc780.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshQuadMeshCalcVertexIndices_logic_small_x_102bc780.h"
+#include "sqshQuadMeshCalcVertexIndices_logic_small_102bc450.h"
+#include "sqshQuadMeshCalcVertexIndices_logic_small_s_102bc6e0.h"
 
 uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_esi)
 {
@@ -15,7 +17,7 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(uint32_t param1, uint32_t p
     *out_eax = param1;
     *out_esi = param2;
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102bc450u)(param1, param2);
+    (sqshQuadMeshCalcVertexIndices_logic_small(param1, XI_CAST(uint32_t *, param2)), 0u);
 
     /* Original:
        push esi

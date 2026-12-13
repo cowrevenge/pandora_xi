@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10260a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseVideoRenderer_GetStdDev_10260a30.h"
+#include "free_alldiv_10316840_10316840.h"
+#include "llMulDiv_102662e0.h"
 
 uint32_t CBaseVideoRenderer_GetStdDev(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -75,7 +78,7 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-44), (uint32_t)(arg3 - t4));
                 *out_ecx = arg3 - t4;
                 *out_edx = t6;
-                t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316840u)(arg3 - t4, t7, arg1 - 1u, t6);
+                t8 = free_alldiv_10316840(arg3 - t4, t7, arg1 - 1u, t6, &pnx_callee_edx);
                 t9 = in_ecx;
                 t10 = machine_edx;
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(t8));

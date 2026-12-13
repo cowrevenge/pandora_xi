@@ -1,6 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028f510.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_do_SetCurrentIndex_1028f510.h"
+#include "SqgxContext_SetCurrentIndex_10283280.h"
+#include "SqgxContext_SetFloat72C_10283e00.h"
+#include "SqgxContext_SetTransposedMatrix_10283dc0.h"
+#include "SqgxContext_StoreVec14_1026e3f0.h"
+#include "SqsnScene_SetupLayerLights_shared_step_10283320.h"
 
 void SqsnScene_do_SetCurrentIndex(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -43,7 +48,7 @@ uint32_t eax;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (32)) <= 0)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg2) + (32));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = arg2;
         ebx = 0u;
         ebp = 0u;
@@ -78,30 +83,30 @@ L_1028f535: ;
                 *out_ecx = ecx;
                 *out_edx = ecx == 0u;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-                t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10283280u)(eax, ecx == 0u);
+                t1 = (SqgxContext_SetCurrentIndex(eax, ecx == 0u), 0u);
                 t2 = in_ecx;
                 t3 = in_edx;
                 *out_ecx = t2;
                 *out_edx = t3;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x1026e3f0u)(esi);
+                (SqgxContext_StoreVec14(esi), 0u);
                 t4 = in_ecx;
                 t5 = in_edx;
                 t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
                 *out_eax = t6;
                 *out_edx = t5;
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-                t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283dc0u)(t6);
+                t7 = (SqgxContext_SetTransposedMatrix(t6, ecx, edx), 0u);
                 t8 = in_edx;
                 t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
                 *out_ecx = t9;
                 *out_edx = t8;
                 xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
-                t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e00u)(t9);
+                t10 = (SqgxContext_SetFloat72C(t9), 0u);
                 t11 = in_ecx;
                 t12 = in_edx;
                 xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10283320u)(1u);
+                (SqsnScene_SetupLayerLights_shared_step(1u), 0u);
             }
         }
     }
@@ -124,13 +129,13 @@ L_1028f5c8: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-16)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10283280u)(ebx, 0u);
+    t13 = (SqgxContext_SetCurrentIndex(ebx, 0u), 0u);
     t14 = in_ecx;
     t15 = in_edx;
     *out_ecx = t14;
     *out_edx = t15;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283320u)(0u);
+    t16 = (SqsnScene_SetupLayerLights_shared_step(0u), 0u);
     t17 = in_ecx;
     t18 = in_edx;
     if ((int32_t)(ebx + 1u) < 4)
@@ -151,13 +156,13 @@ L_1028f5e5: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10283280u)(ebp, 1u);
+    t19 = (SqgxContext_SetCurrentIndex(ebp, 1u), 0u);
     t20 = in_ecx;
     t21 = in_edx;
     *out_ecx = t20;
     *out_edx = t21;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283320u)(0u);
+    t22 = (SqsnScene_SetupLayerLights_shared_step(0u), 0u);
     t23 = in_ecx;
     t24 = in_edx;
     if ((int32_t)(ebp + 1u) < 4)

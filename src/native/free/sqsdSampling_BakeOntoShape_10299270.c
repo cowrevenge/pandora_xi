@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10299270.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsdSampling_BakeOntoShape_10299270.h"
+#include "SqBounds_Copy_1028d9e0.h"
+#include "SqshDispList_Create_102a2020.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxDlistNew_1029b5e0.h"
 
 uint32_t sqsdSampling_BakeOntoShape(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -83,7 +88,7 @@ E_1029928e:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x1029b5e0u)();
+    t4 = (sqgxDlistNew(eax, ecx, edx), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -119,7 +124,7 @@ E_102992a9:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x102a2020u)();
+    t13 = (SqshDispList_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
     t14 = in_ecx;
     ecx = t14;
     edi = eax;
@@ -133,7 +138,7 @@ E_102992b0:
     *out_edx = t15;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028d9e0u)(eax + 0x14u, t15);
+    t16 = (SqBounds_Copy(XI_CAST(uint32_t *, eax + 0x14u), XI_CAST(uint32_t *, t15)), 0u);
     t17 = machine_edx;
     edx = t17;
     esi = eax;

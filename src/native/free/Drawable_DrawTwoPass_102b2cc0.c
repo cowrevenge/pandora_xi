@@ -1,9 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b2cc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Drawable_DrawTwoPass_102b2cc0.h"
+#include "SqgxContext_SetFloat76C_102833c0.h"
+#include "SqgxLighting_ApplyLighting_102a34f0.h"
+#include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
+#include "sqgxAmbient_102833a0.h"
+#include "sqgxColor_10283350.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxTextureDecal_10281c70.h"
+#include "sqgxTextureUpdate_10281dd0.h"
 
 void Drawable_DrawTwoPass(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -106,20 +120,20 @@ E_102b2ce8:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     *out_edx = t5;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283350u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    t7 = (sqgxColor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
     t8 = in_edx;
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t9));
     *out_ecx = t9;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102833a0u)(t9);
+    t10 = (sqgxAmbient(t9), 0u);
     t11 = in_ecx;
     t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t12));
     *out_ecx = t11;
     *out_edx = t12;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102833c0u)(t12);
+    t13 = (SqgxContext_SetFloat76C(t12), 0u);
     t14 = in_ecx;
     t15 = in_edx;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
@@ -135,7 +149,7 @@ E_102b2ce8:
     *out_ecx = t17;
     *out_edx = t18;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c70u)(0u);
+    (sqgxTextureDecal(0u), 0u);
     t19 = in_ecx;
     t20 = in_edx;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1 + 0x14u));
@@ -143,7 +157,7 @@ E_102b2ce8:
     *out_ecx = t19;
     *out_edx = t20;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a34f0u)(arg1 + 0x14u);
+    t21 = (SqgxLighting_ApplyLighting(arg1 + 0x14u, ecx, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t22 = in_ecx;
     t23 = in_edx;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (80)) == 0u)
@@ -179,7 +193,7 @@ E_102b2d80:
         t26 = in_edx;
         *out_ecx = t25;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-        t27 = ((uint32_t (*)(void))(uintptr_t)0x10281dd0u)();
+        t27 = (sqgxTextureUpdate(0u, in_eax, in_ecx, t26, esi, t26, esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t28 = in_ecx;
         t29 = in_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -242,7 +256,7 @@ E_102b2da5:
     t54 = in_ecx;
     t55 = in_edx;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c70u)(0u);
+    (sqgxTextureDecal(0u), 0u);
 L_102b2def: ;
 E_102b2def:
     *out_esi = xi_ld32(pnx_sp0 + (-20));

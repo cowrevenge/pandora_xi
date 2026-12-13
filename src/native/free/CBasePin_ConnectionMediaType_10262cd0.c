@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBasePin_ConnectionMediaType_10262cd0.h"
 #include "CMediaType_InitMediaType_1026a510.h"
+#include "CopyMediaType_1026a6a0.h"
 
 uint32_t CBasePin_ConnectionMediaType(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -85,7 +86,7 @@ L_10262d09: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1026a6a0u)(ebx, arg1 + 0x28u);
+    t5 = CopyMediaType(ebx, arg1 + 0x28u, 0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));

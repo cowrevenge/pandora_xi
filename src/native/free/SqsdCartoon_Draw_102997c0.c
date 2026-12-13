@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102997c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsdCartoon_Draw_102997c0.h"
+#include "SqgxLighting_ApplyLighting_102a34f0.h"
+#include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
 
 void SqsdCartoon_Draw(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -89,7 +97,7 @@ E_102997e6:
     *out_eax = eax;
     *out_ecx = arg1 + 0x14u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a34f0u)(arg1 + 0x14u);
+    t3 = (SqgxLighting_ApplyLighting(arg1 + 0x14u, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t4 = in_ecx;
     eax = t3;
     ecx = t4;

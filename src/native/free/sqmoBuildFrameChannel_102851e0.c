@@ -3,6 +3,7 @@
 #include "sqmoBuildFrameChannel_102851e0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqScriptRead_ReadBlock_1028a110.h"
+#include "SqmoFrameChannel_Apply_10294500.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqmoBuildFrameChannel(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -93,7 +94,7 @@ E_102851e0:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 4u, 1u, t2, t1);
+    t3 = (SqScriptRead_ReadBlock((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 4u, 1u, t2, t1, ecx, edx, &pnx_callee_eax), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     eax = t3;
@@ -142,7 +143,7 @@ E_10285224:
     *out_ecx = ecx;
     *out_edx = eax + 0x20u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)(eax + 0x20u, 4u, 1u, edi + 0x50u, ebx);
+    t8 = (SqScriptRead_ReadBlock(eax + 0x20u, 4u, 1u, edi + 0x50u, ebx, ecx, edx, &pnx_callee_eax), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     ecx = t9;
@@ -205,7 +206,7 @@ E_1028526a:
     *out_ecx = esi + 0x24u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-16)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)(esi + 0x24u, 4u, 1u, eax, ebx);
+    t20 = (SqScriptRead_ReadBlock(esi + 0x24u, 4u, 1u, eax, ebx, ecx, edx, &pnx_callee_eax), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     eax = t20;
@@ -283,7 +284,7 @@ E_102852e1:
     xi_st8(XI_PTR(unsigned char *, ebx + t35), (uint8_t)(0u));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10294500u)(esi, ebx);
+    (SqmoFrameChannel_Apply(esi, ebx, ecx, edx), 0u);
     t36 = in_ecx;
     ecx = t36;
 E_102852ef:

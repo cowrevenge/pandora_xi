@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102614c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseObject_dtor_from_outer_ptr_102614c0.h"
+#include "CBaseObject_dtor_10265980.h"
 
 void CBaseObject_dtor_from_outer_ptr(unsigned char *self)
 {
+    uint32_t pnx_callee_edx = 0u;
 if ((uint32_t)(uintptr_t)(self) != 0u)
     {
         self += 4u;
@@ -13,5 +15,5 @@ if ((uint32_t)(uintptr_t)(self) != 0u)
         self = (unsigned char *)(uintptr_t)(0u);
     }
 
-    ((uint32_t (*)(void))(uintptr_t)0x10265980u)();
+    (CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_edx), 0u);
 }

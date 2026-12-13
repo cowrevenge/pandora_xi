@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3960.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqStructArray_e_wrapper_d_wrapper_102b3960.h"
+#include "game_in_file_sqStructArray_e_wrapper_d_102b3ae0.h"
 
 void game_in_file_sqStructArray_e_wrapper_d_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
@@ -12,7 +13,7 @@ void game_in_file_sqStructArray_e_wrapper_d_wrapper(uint32_t param_1, uint32_t i
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x102b39a0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x102b39b0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x102b3a70u));
-      ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b3ae0u)(in_eax, 0u, 0u, 0u, 0u, 0u);
+      (game_in_file_sqStructArray_e_wrapper_d(in_eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

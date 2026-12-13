@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10270f50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarScene_UpdateScene_10270f50.h"
+#include "SqMatrix4_ScaleAxes_102806d0.h"
+#include "SqQuatMul_Mul_1027b190.h"
+#include "StAvatar_ApplyEffectFlags_10271610.h"
+#include "sqxfXformTD_Update_1026e210.h"
 
 void StAvatarScene_UpdateScene(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +42,7 @@ uint32_t eax;
     uint32_t t9;
     if (((XI_GLOBAL(uint32_t, 0x1099b0d8u)) & 8u) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         esi = arg_0x4;
     }
@@ -53,7 +59,7 @@ uint32_t eax;
         t3 = machine_edx;
         *out_edx = t3;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10271610u)(esi);
+        (StAvatar_ApplyEffectFlags(XI_CAST(unsigned char *, t2), esi), 0u);
         t4 = in_ecx;
         t5 = machine_edx;
         t6 = ((XI_GLOBAL(uint32_t, 0x1099b0d8u)) & 0xffffff00u) | ((XI_GLOBAL(uint32_t, 0x1099b0d8u)) & 0xf7u);
@@ -95,28 +101,28 @@ L_10270fd2: ;
         *out_eax = 0x1099b33cu + ebx * 0x7cu;
         *out_ecx = esi - 0x26cu;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b190u)(esi - 0x26cu, t11, edi);
+        t12 = (SqQuatMul_Mul(esi - 0x26cu, t11, edi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t13 = in_ecx;
         *out_ecx = t13;
         *out_edx = esi - 0x2d4u;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1026e210u)(esi - 0x2d4u);
+        t14 = (sqxfXformTD_Update(esi - 0x2d4u, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t15 = in_ecx;
         t16 = machine_edx;
         *out_ecx = t15;
         *out_edx = t16;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b190u)(esi, t11, edi);
+        (SqQuatMul_Mul(esi, t11, edi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t17 = in_ecx;
         t18 = machine_edx;
         *out_eax = esi - 0x68u;
         *out_edx = t18;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-        t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1026e210u)(esi - 0x68u);
+        t19 = (sqxfXformTD_Update(esi - 0x68u, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t20 = machine_edx;
         *out_edx = t20;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102806d0u)(esi - 0x4cu, 0x3e800000u, 0x3e800000u, 0x3e800000u);
+        (SqMatrix4_ScaleAxes(esi - 0x4cu, 0x3e800000u, 0x3e800000u, 0x3e800000u), 0u);
         t21 = machine_edx;
         edx = t21;
     }

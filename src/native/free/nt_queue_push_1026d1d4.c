@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d1d4.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "nt_queue_push_1026d1d4.h"
+#include "perror_fragment_10316dab.h"
 
 void nt_queue_push(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -64,7 +65,7 @@ uint32_t eax;
         *out_of = 0u;
         *out_ecx = t3;
         *out_edx = t4;
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+        t5 = (perror_fragment(0u), 0u);
         t6 = in_ecx;
         t7 = in_edx;
         eax = 0xffffffffu;
@@ -79,7 +80,7 @@ uint32_t eax;
     *out_of = 0u;
     t10 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     *out_esi = t10;
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     return;

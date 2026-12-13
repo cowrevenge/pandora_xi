@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103275e8.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseRenderer_GetMediaPositionInterface_eh_unwind_1_103275e8.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t CBaseRenderer_GetMediaPositionInterface_eh_unwind_1(uint32_t ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx)
 {
@@ -11,7 +12,7 @@ uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (-16));
     uint32_t ecx_val;
 
     /* push eax (param), call FUN_10311bf0, pop ecx */
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(param);
+    operator_delete(param, 0u);
     ecx_val = in_eax; /* after cdecl return, eax holds callee's return value; but we need to track what the original leaves in eax and edx */
 
     /* The original:

@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10269410.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CCmdQueue_Remove_10269410.h"
+#include "CBaseList_GetI_10269bb0.h"
+#include "CBaseList_GetNextI_10269b90.h"
 #include "CBaseList_RemoveI_10269c30.h"
+#include "CCmdQueue_SetTimeAdvise_10269570.h"
 
 uint32_t CCmdQueue_Remove(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -78,7 +83,7 @@ L_10269461: ;
     *out_ecx = esi;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10269bb0u)(eax);
+    t3 = (CBaseList_GetI(eax, &pnx_callee_eax), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if (t3 == arg1)
@@ -92,7 +97,7 @@ L_10269461: ;
     *out_ecx = esi;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10269b90u)((uint32_t)(uintptr_t)(pnx_sp0 + (-24)));
+    (CBaseList_GetNextI(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), &pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     if (xi_ld32(pnx_sp0 + (-24)) != 0u)
@@ -148,7 +153,7 @@ L_10269497: ;
     *out_edx = t8;
     t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (8))))(xi_ld32(XI_PTR(unsigned char *, arg1) + (12)), arg1 + 0xcu);
     t10 = machine_edx;
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10269570u)();
+    t11 = (uint32_t)(uintptr_t)((CCmdQueue_SetTimeAdvise((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), t10, t10, &pnx_callee_edx), 0u));
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;

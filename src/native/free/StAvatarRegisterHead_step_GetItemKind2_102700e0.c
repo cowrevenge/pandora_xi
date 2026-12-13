@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102700e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarRegisterHead_step_GetItemKind2_102700e0.h"
+#include "SqSnapRef_CreateRef_1028de30.h"
+#include "SqmdModel_AppendPairFlagged_1027a240.h"
+#include "SqmdModel_GetItemKind2_10279890.h"
 
 void StAvatarRegisterHead_step_GetItemKind2(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -76,7 +79,7 @@ E_10270142:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279890u)(esi, edi);
+        t4 = (SqmdModel_GetItemKind2(esi, edi, eax, ecx, edx), 0u);
         t5 = in_edx;
         eax = t4;
         edx = t5;
@@ -115,7 +118,7 @@ E_1027017e:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279890u)(edi, esi);
+                t6 = (SqmdModel_GetItemKind2(edi, esi, eax, ecx, edx), 0u);
                 t7 = in_edx;
                 eax = t6;
                 edx = t7;
@@ -132,7 +135,7 @@ E_10270192:
                     *out_ecx = t8;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028de30u)(eax, ebp, 0u, t8);
+                    t9 = (SqSnapRef_CreateRef(eax, ebp, 0u, t8), 0u);
                     t10 = in_ecx;
                     t11 = in_edx;
                     eax = t9;
@@ -156,7 +159,7 @@ E_102701ab:
 E_102701b2:
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027a240u)(edi, esi, loc_18);
+                        (SqmdModel_AppendPairFlagged(XI_CAST(unsigned char *, ecx), edi, esi), 0u);
                         t15 = in_ecx;
                         t16 = in_edx;
                         ecx = t15;

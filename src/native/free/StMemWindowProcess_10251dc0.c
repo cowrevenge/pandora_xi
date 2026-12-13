@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251dc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StMemWindowProcess_10251dc0.h"
+#include "StMemWindowProcess_compute_helper_10252130.h"
+#include "StMemWindowProcess_inner_step_10252480.h"
+#include "StMemWindowProcess_inner_step_a_102520f0.h"
+#include "StMemWindowProcess_shared_step_10252020.h"
+#include "StMemWindowScroll_10252040.h"
 
 uint32_t StMemWindowProcess(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,7 +70,7 @@ L_10251dd0: ;
         eax = eax - 1u;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10252130u)(arg1, 0xffffffffu);
+        (StMemWindowProcess_compute_helper(XI_CAST(uint32_t *, arg1), 0xffffffffu), 0u);
         t1 = machine_edx;
         edx = t1;
 L_10251e0f: ;
@@ -85,7 +93,7 @@ L_10251e12: ;
         if (eax != 1u) goto L_10251e55;
         eax = eax - 1u;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10252130u)(arg1, 1u);
+        (StMemWindowProcess_compute_helper(XI_CAST(uint32_t *, arg1), 1u), 0u);
 L_10251e52: ;
     }
 L_10251e55: ;
@@ -103,7 +111,7 @@ L_10251e55: ;
         if (eax != 1u) goto L_10251eb3;
         t4 = 1u - xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10252130u)(arg1, t4);
+        (StMemWindowProcess_compute_helper(XI_CAST(uint32_t *, arg1), t4), 0u);
 L_10251eb0: ;
     }
 L_10251eb3: ;
@@ -132,7 +140,7 @@ L_10251eb3: ;
             t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56)) - 1u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10252130u)(arg1, t7);
+            (StMemWindowProcess_compute_helper(XI_CAST(uint32_t *, arg1), t7), 0u);
             t8 = machine_edx;
             edx = t8;
 L_10251f0b: ;
@@ -170,7 +178,7 @@ L_10251f6a: ;
             t18 = machine_edx;
             *out_edx = t18;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10252020u)(arg1, t16);
+            (StMemWindowProcess_shared_step(XI_CAST(uint32_t *, arg1), t16), 0u);
             t19 = machine_edx;
             edx = t19;
 L_10251f7a: ;
@@ -224,40 +232,40 @@ L_10251f7a: ;
 L_10251dfd: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10252040u)(arg1, 0xffffffffu, in_edi);
+    (StMemWindowScroll(arg1, 0xffffffffu, in_edi, eax, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), 0u);
     t2 = machine_edx;
     edx = t2;
     goto L_10251e0f;
 L_10251e07: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102520f0u)(arg1, 0xffffffffu);
+    (StMemWindowProcess_inner_step_a(XI_CAST(uint32_t *, arg1), 0xffffffffu), 0u);
     t3 = machine_edx;
     edx = t3;
     goto L_10251e0f;
 L_10251e40: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10252040u)(arg1, 1u, in_edi);
+    (StMemWindowScroll(arg1, 1u, in_edi, eax, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), 0u);
     goto L_10251e52;
 L_10251e4a: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102520f0u)(arg1, 1u);
+    (StMemWindowProcess_inner_step_a(XI_CAST(uint32_t *, arg1), 1u), 0u);
     goto L_10251e52;
 L_10251e8c: ;
     t5 = 1u - xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10252040u)(arg1, t5, in_edi);
+    (StMemWindowScroll(arg1, t5, in_edi, eax, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), 0u);
     goto L_10251eb0;
 L_10251e9f: ;
     t6 = 1u - xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102520f0u)(arg1, t6);
+    (StMemWindowProcess_inner_step_a(XI_CAST(uint32_t *, arg1), t6), 0u);
     goto L_10251eb0;
 L_10251ef3: ;
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (48)) - 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10252040u)(arg1, t9, in_edi);
+    (StMemWindowScroll(arg1, t9, in_edi, eax, ecx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), 0u);
     t10 = machine_edx;
     edx = t10;
     goto L_10251f0b;
@@ -265,7 +273,7 @@ L_10251f00: ;
     t11 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40)) - 1u;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102520f0u)(arg1, t11);
+    (StMemWindowProcess_inner_step_a(XI_CAST(uint32_t *, arg1), t11), 0u);
     t12 = machine_edx;
     edx = t12;
     goto L_10251f0b;
@@ -284,7 +292,7 @@ L_10251fca: ;
 L_10251fe9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10252020u)(arg1, eax);
+    (StMemWindowProcess_shared_step(XI_CAST(uint32_t *, arg1), eax), 0u);
     t15 = machine_edx;
     edx = t15;
     goto L_10251f7a;
@@ -299,7 +307,7 @@ L_10252005: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10252480u)(arg1);
+    t22 = (StMemWindowProcess_inner_step(arg1), 0u);
     t23 = machine_edx;
     *out_edx = t23;
     return t22 & 0xffffff00u;

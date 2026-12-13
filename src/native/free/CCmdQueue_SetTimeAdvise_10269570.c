@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10269570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CCmdQueue_SetTimeAdvise_10269570.h"
+#include "CBaseList_GetI_10269bb0.h"
 
 void CCmdQueue_SetTimeAdvise(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -48,7 +50,7 @@ uint32_t eax;
             t3 = xi_ld32(self + (32));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10269bb0u)(t3);
+            t4 = (CBaseList_GetI(t3, &pnx_callee_eax), 0u);
             t5 = machine_edx;
             edx = t5;
             ebx = xi_ld32(XI_PTR(unsigned char *, t4) + (28));
@@ -60,7 +62,7 @@ uint32_t eax;
             {
                 t6 = xi_ld32(self + (56));
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10269bb0u)(t6);
+                t7 = (CBaseList_GetI(t6, &pnx_callee_eax), 0u);
                 if ((edi | ebx) == 0u)
                 {
                     eax = xi_ld32(self + (108)) + xi_ld32(XI_PTR(unsigned char *, t7) + (28)) + (xi_ld32(self + (104)) + xi_ld32(XI_PTR(unsigned char *, t7) + (24)) < xi_ld32(XI_PTR(unsigned char *, t7) + (24)));

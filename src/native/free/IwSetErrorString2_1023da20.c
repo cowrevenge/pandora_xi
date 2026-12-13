@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023da20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "IwSetErrorString2_1023da20.h"
+#include "IwErrorList_add_line_1023d950.h"
 
 uint32_t IwSetErrorString2(unsigned char *self, uint32_t eax0, uint32_t ecx, uint32_t edx0, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 uint32_t eax = eax0;
     uint32_t edx = edx0;
 
@@ -40,7 +45,7 @@ uint32_t eax = eax0;
     *out_eax = eax;
     *out_edx = edx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    ((uint32_t (*)(void))(uintptr_t)0x1023d950u)();
+    (IwErrorList_add_line((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /* 1023da37: ret 4 */
     *out_edx = in_edx;

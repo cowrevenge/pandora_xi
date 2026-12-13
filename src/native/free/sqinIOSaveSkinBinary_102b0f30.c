@@ -3,6 +3,7 @@
 #include "sqinIOSaveSkinBinary_102b0f30.h"
 #include "fn_10312031_10312031.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqinIOPrintClusters_shared_step_1029a400.h"
 
 void sqinIOSaveSkinBinary(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -176,7 +177,7 @@ E_102b0fd7:
     t12 = arg_0x8;
     t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (56)) + arg_0x8 * 4u));
     xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-112)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1029a400u)(edi, t11);
+    t14 = sqinIOPrintClusters_shared_step(edi, t11);
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t14));
     if (t14 == 0xffffffffu)
@@ -243,7 +244,7 @@ E_102b104b:
     t24 = xi_ld32(XI_PTR(unsigned char *, edi) + (56));
     t25 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (56)) + arg_0x8 * 4u));
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-112)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1029a400u)(edi, t22);
+    t26 = sqinIOPrintClusters_shared_step(edi, t22);
     t27 = in_ecx;
     t28 = machine_edx;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t26));

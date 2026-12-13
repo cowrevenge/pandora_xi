@@ -1,14 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102886f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBResolveTextures_102886f0.h"
+#include "SqmdDMB_TraceDelta_10288680.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqgxTextureClutAdd_102819f0.h"
 
 uint32_t sqmdDMBResolveTextures(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -134,7 +139,7 @@ E_10288703:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t1 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t2 = in_ecx;
         t3 = in_edx;
         *out_ecx = t2;
@@ -192,7 +197,7 @@ E_1028877a:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
-            t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+            t10 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
             t11 = in_ecx;
             t12 = in_edx;
             *out_ebx = ebx;
@@ -225,7 +230,7 @@ E_102887d8:
                 *out_ecx = arg1;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-                t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+                t13 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
                 t14 = in_ecx;
                 t15 = in_edx;
                 *out_ebx = ebx;
@@ -276,7 +281,7 @@ E_10288826:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-                t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+                t23 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
                 t24 = in_ecx;
                 t25 = in_edx;
                 *out_ebx = ebx;
@@ -332,7 +337,7 @@ E_10288915:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-                    t54 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+                    t54 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
                     t55 = in_ecx;
                     t56 = in_edx;
                     *out_ebx = ebx;
@@ -346,7 +351,7 @@ E_1028892e:
                 *out_ebx = ebx;
                 *out_eax = t57;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-                t60 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102819f0u)(t59, t58, t57);
+                t60 = sqgxTextureClutAdd(t59, t58, t57, eax, ebx, ecx, edi, esi, ebx, edi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 xi_st32(XI_PTR(unsigned char *, loc_8) + (0), (uint32_t)(t60));
                 ecx = loc_8;
                 esi = ebx + esi;

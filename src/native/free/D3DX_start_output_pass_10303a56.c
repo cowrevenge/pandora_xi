@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10303a56.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_start_output_pass_10303a56.h"
+#include "D3DX_smoothing_ok_10303456.h"
 
 void D3DX_start_output_pass(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -49,7 +51,7 @@ E_10303a6e:
         *out_eax = in_eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x10303456u)();
+        t3 = D3DX_smoothing_ok(machine_eax, 0u, &pnx_callee_eax);
         t4 = machine_edx;
         eax = t3;
         edx = t4;

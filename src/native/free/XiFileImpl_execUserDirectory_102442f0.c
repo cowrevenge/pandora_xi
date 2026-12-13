@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102442f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_execUserDirectory_102442f0.h"
+#include "XiFileImpl_execUserDirectory_step_Checksum_10244680.h"
+#include "XiFileImpl_stamp_md5_into_header_10244540.h"
 #include "XiFileImpl_wraps_Swap16_102447a0.h"
 #include "fn_10312800_10312800.h"
 #include "fn_10312980_10312980.h"
@@ -339,7 +341,7 @@ L_102444c8: ;
         t26 = machine_edx;
         *out_edx = t26;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10244540u)(arg2, ebp);
+        (XiFileImpl_stamp_md5_into_header(arg2, ebp, edx, esi, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t27 = machine_edx;
         edx = t27;
     }

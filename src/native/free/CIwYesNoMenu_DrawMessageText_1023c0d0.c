@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023c0d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwYesNoMenu_DrawMessageText_1023c0d0.h"
+#include "CIwHnListNew_OnDrawPrimitive_shared_step_1011d7f0.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "TextInputFiles_Append_1018d440.h"
 #include "XiString_c_str_1018d470.h"
@@ -9,6 +10,8 @@
 void CIwYesNoMenu_DrawMessageText(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -97,7 +100,7 @@ L_1023c100: ;
     t10 = in_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t8));
     *out_edx = t10;
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011d7f0u)(t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u);
+    t11 = (CIwHnListNew_OnDrawPrimitive_shared_step(t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0u, 0u, edi, edx, esi, edx, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t12 = in_edx;
     (XiString_dtor((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, edx), 0u);
     *out_edi = edi;

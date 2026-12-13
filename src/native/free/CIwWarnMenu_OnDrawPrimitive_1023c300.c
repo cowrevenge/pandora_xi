@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023c300.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwWarnMenu_OnDrawPrimitive_1023c300.h"
+#include "CIwConfirm_OnDrawPrimitive_shared_step_1023bf50.h"
 #include "CIwConfirm_wraps_GetWindowLocate_1011a730.h"
+#include "IwMenu_DrawMessageText_1023c040.h"
 
 void CIwWarnMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[248];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 208;
@@ -156,13 +160,13 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100));
     *out_edx = t31;
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1023bf50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100)));
+    t32 = (CIwConfirm_OnDrawPrimitive_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100))), 0u);
     t33 = machine_edx;
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100))));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t29));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100));
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-116)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1023c040u)(t29, (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
+    (IwMenu_DrawMessageText(t29, (uint32_t)(uintptr_t)(pnx_sp0 + (-100)), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t34 = in_ecx;
     xi_st16(pnx_sp0 + (-98), (uint16_t)((uint16_t)(xi_ld16(pnx_sp0 + (-98)) + 0x30u)));
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100))));
@@ -170,7 +174,7 @@ uint32_t t1;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100));
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-124)));
-    t35 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1023c040u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100)));
+    t35 = (IwMenu_DrawMessageText((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100)), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t36 = machine_edx;
     *out_edx = t36;
     return;

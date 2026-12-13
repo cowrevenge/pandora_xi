@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026cca8.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "perror_fragment_wrapper_d_1026cca8.h"
+#include "perror_fragment_10316dab.h"
 
 void perror_fragment_wrapper_d(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -52,7 +53,7 @@ E_1026ccb4:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    t4 = (perror_fragment(0u), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -69,7 +70,7 @@ E_1026ccbb:
     *out_edx = edx;
     t7 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    t8 = (perror_fragment(0u), 0u);
     t9 = machine_edx;
     eax = t8;
     edx = t9;

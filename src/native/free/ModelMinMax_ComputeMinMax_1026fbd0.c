@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026fbd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ModelMinMax_ComputeMinMax_1026fbd0.h"
+#include "Mdl_ComputeSlotBounds_1026ffa0.h"
+#include "SqBounds_Reset_1028d9c0.h"
 
 uint32_t ModelMinMax_ComputeMinMax(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -40,7 +42,7 @@ double d10;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d9c0u)(t1);
+    (SqBounds_Reset(XI_CAST(uint32_t *, t1)), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     t4 = (XI_GLOBAL(uint32_t, 0x1099aeccu));

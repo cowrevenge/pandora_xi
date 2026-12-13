@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102545b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_bit_math_routine_a_102545b0.h"
+#include "call_operator_delete_stub_102555d0.h"
+#include "operator_delete_10311bf0.h"
+#include "std_compute_indirect_102555c0.h"
 
 void png_bit_math_routine_a(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,7 +39,7 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t1);
+    t2 = operator_delete(t1, eax);
     t3 = machine_edx;
     xi_st32(self + (36), (uint32_t)(0u));
     xi_st32(self + (40), (uint32_t)(0u));
@@ -44,7 +48,7 @@ uint32_t eax;
     *out_ecx = t4;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t4);
+    operator_delete(t4, eax);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(self + (20), (uint32_t)(0u));
@@ -65,7 +69,7 @@ L_102545e9: ;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102555c0u)(eax);
+        t7 = (std_compute_indirect(eax, &pnx_callee_eax), 0u);
         if (xi_ld8(XI_PTR(unsigned char *, t7) + (0)) == 0u)
         {
             eax = t7;
@@ -74,7 +78,7 @@ L_102545e9: ;
         t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         *out_edx = t8;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102555c0u)(t8);
+        t9 = (std_compute_indirect(t8, &pnx_callee_eax), 0u);
         t10 = machine_edx;
         if (xi_ld8(XI_PTR(unsigned char *, t9) + (0)) == 0xffu)
         {
@@ -86,7 +90,7 @@ L_102545e9: ;
         *out_ecx = esi;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102555c0u)(t11);
+        t12 = (std_compute_indirect(t11, &pnx_callee_eax), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         xi_st8(XI_PTR(unsigned char *, t12) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, t12) + (0)) - 1u)));
@@ -105,7 +109,7 @@ L_1025462e: ;
 L_1025463e: ;
     t19 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t19);
+    operator_delete(t19, eax);
     xi_st32(self + (4), (uint32_t)(0u));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st32(self + (12), (uint32_t)(0u));
@@ -116,7 +120,7 @@ L_1025461b: ;
     *out_ecx = esi;
     *out_edx = t16;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102555d0u)(t16, t15);
+    (call_operator_delete_stub(t16, t15, eax, edx), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     ecx = t17;

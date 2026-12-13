@@ -1,11 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102733d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SceneCamera_SelectCamera_102733d0.h"
+#include "SceneCamera_SetCameraEntry_102734b0.h"
 #include "SqsnScene_SetCursorIfInRange_1028f4c0.h"
 #include "SqsnScene_SetEntryField8_1028ec50.h"
 
 void SceneCamera_SelectCamera(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -76,7 +86,7 @@ L_1027343b: ;
     *out_ecx = ecx * 0xdu;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102734b0u)(6u, t11, t10);
+    (SceneCamera_SetCameraEntry(6u, t11, t10, ecx, edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t12 = in_ecx;
     t13 = in_edx;
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099b1ccu));

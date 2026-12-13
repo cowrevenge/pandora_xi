@@ -1,11 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032839b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXCodec_Create_eh_unwind_11_1032839b.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t CD3DXCodec_Create_eh_unwind_11(uint32_t ebp, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_edx)
 {
 const uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(param);
+    operator_delete(param, 0u);
     /* The callee FUN_10311bf0 writes eax and edx; we must preserve them.
        Since we cannot inspect the callee's internals here, we rely on the fact that
        cow_cdecl updates in_eax and in_edx appropriately if the callee is also a COW function,

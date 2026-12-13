@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028c430.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOWriteTextures_1028c430.h"
+#include "SqmdModel_FindItemName_10279bc0.h"
+#include "SqmdModel_GetItemKind0_10279850.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
 
@@ -108,7 +110,7 @@ E_1028c462:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279850u)(arg1, ebp);
+            t3 = (SqmdModel_GetItemKind0(arg1, ebp, eax, ecx, edx), 0u);
             t4 = in_ecx;
             t5 = machine_edx;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(ebp));
@@ -201,7 +203,7 @@ E_1028c47e:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-                t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279bc0u)(arg1, 0u, ebp);
+                t9 = SqmdModel_FindItemName(arg1, 0u, ebp);
                 t10 = machine_edx;
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(t9));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));

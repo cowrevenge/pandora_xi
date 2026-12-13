@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_wcstombs_lk_10324037_10324037.h"
 #include "fn_10311ecf_10311ecf.h"
+#include "free_errno_10319c89_10319c89.h"
 
 uint32_t free_wcstombs_lk_10324037(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -86,7 +88,7 @@ L_10324095: ;
     if ((XI_GLOBAL(uint32_t, 0x103d023cu)) != 1u) goto L_103240ee;
     if (edx == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -277,7 +279,7 @@ L_103241aa: ;
 L_103241d3: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t27 = ((uint32_t (*)(void))(uintptr_t)0x10319c89u)();
+    t27 = (free_errno_10319c89(eax, ecx, edx, &pnx_callee_eax), 0u);
     xi_st32(XI_PTR(unsigned char *, t27) + (0), (uint32_t)(0x2au));
     eax = 0xffffffffu;
     goto L_103241e1;

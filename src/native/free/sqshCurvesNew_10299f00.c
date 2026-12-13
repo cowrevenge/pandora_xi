@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10299f00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshCurvesNew_10299f00.h"
+#include "SqBounds_ComputeBounds_1028da40.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "SqScriptRead_ReadBlock_1028a110.h"
+#include "SqshCurves_Create_102acf40.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqshCurvesNew(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -9,6 +12,8 @@ uint32_t sqshCurvesNew(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uin
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -86,7 +91,7 @@ E_10299f00:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 4u, 1u, t2, t1);
+    t3 = (SqScriptRead_ReadBlock((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 4u, 1u, t2, t1, ecx, edx, &pnx_callee_eax), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     eax = t3;
@@ -122,7 +127,7 @@ E_10299f43:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x102acf40u)();
+    t7 = (SqshCurves_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     eax = t7;
@@ -176,7 +181,7 @@ E_10299f78:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi + 0x14u));
     *out_ecx = esi + 0x14u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028da40u)(esi + 0x14u, t13, t12);
+    (SqBounds_ComputeBounds(esi + 0x14u, t13, t12, ebx, edi, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t14 = in_ecx;
     ecx = t14;
 E_10299f8d:
@@ -190,7 +195,7 @@ E_10299f8d:
     *out_ecx = ecx;
     *out_edx = t15;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)(esi + 0x4cu, 4u, 1u, t15, ebx);
+    t16 = (SqScriptRead_ReadBlock(esi + 0x4cu, 4u, 1u, t15, ebx, ecx, edx, &pnx_callee_eax), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     eax = t16;
@@ -239,7 +244,7 @@ E_10299fca:
     *out_edx = t24;
     t25 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-16)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028a110u)(ebp, 4u, t25, t24, ebx);
+    t26 = (SqScriptRead_ReadBlock(ebp, 4u, t25, t24, ebx, ecx, edx, &pnx_callee_eax), 0u);
     t27 = in_ecx;
     t28 = machine_edx;
     eax = t26;

@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a17d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdParseJointSnapTag_102a17d0.h"
+#include "SqSnapRef_CreateRef_1028de30.h"
 #include "SqmdModel_AppendPairFlagged_1027a240.h"
+#include "SqmdModel_ItemKindName_1027a1e0.h"
+#include "SqmdModel_LookupKind2_10279d70.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqmdParseJointSnapTag(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -320,7 +323,7 @@ E_102a193c:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t46 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027a1e0u)(2u);
+    t46 = (SqmdModel_ItemKindName(2u, &pnx_callee_eax), 0u);
     t47 = in_ecx;
     t48 = machine_edx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t46));
@@ -494,7 +497,7 @@ E_102a19e1:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
     *out_eax = t67;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-36)));
-    t68 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279d70u)(arg1, t67, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    t68 = (SqmdModel_LookupKind2(arg1, t67, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, ecx, edx), 0u);
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     t69 = xi_ld32(pnx_sp0 + (-20));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t69));
@@ -502,7 +505,7 @@ E_102a19e1:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = t69;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-48)));
-    t70 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279d70u)(arg1, t69, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    t70 = (SqmdModel_LookupKind2(arg1, t69, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, ecx, edx), 0u);
     t71 = in_ecx;
     t72 = machine_edx;
     if (t68 != 0u)
@@ -596,7 +599,7 @@ E_102a1a88:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-36)));
-    t83 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028de30u)(edi, ebx, ecx, eax);
+    t83 = (SqSnapRef_CreateRef(edi, ebx, ecx, eax), 0u);
     t84 = in_ecx;
     t85 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t85));

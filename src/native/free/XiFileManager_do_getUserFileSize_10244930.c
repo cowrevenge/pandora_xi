@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileManager_do_getUserFileSize_10244930.h"
 #include "XiFileManager_getUserFileSize_101c4b60.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t XiFileManager_do_getUserFileSize(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -63,7 +64,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(esi);
+        t15 = operator_delete(esi, eax);
         t16 = machine_edx;
         eax = t15;
         edx = t16;

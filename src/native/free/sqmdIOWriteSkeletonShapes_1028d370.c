@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028d370.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOWriteSkeletonShapes_1028d370.h"
+#include "SqmdModel_FindItemName_10279bc0.h"
 #include "fn_10314d95_10314d95.h"
 
 void sqmdIOWriteSkeletonShapes(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -188,7 +189,7 @@ E_1028d3fc:
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(3u));
                 xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-                t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279bc0u)(arg1, 3u, edi);
+                t12 = SqmdModel_FindItemName(arg1, 3u, edi);
                 xi_st32(pnx_sp0 + (-4), (uint32_t)(t12));
                 t13 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (152))));
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(t13));

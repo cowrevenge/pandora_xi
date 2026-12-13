@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10323c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_wctomb_lk_10323c50_10323c50.h"
+#include "free_errno_10319c89_10319c89.h"
 
 uint32_t free_wctomb_lk_10323c50(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -64,7 +66,7 @@ L_10323c77: ;
 L_10323ca9: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10319c89u)();
+    t4 = (free_errno_10319c89(eax, ecx, edx, &pnx_callee_eax), 0u);
     t5 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t4) + (0), (uint32_t)(0x2au));
     eax = 0xffffffffu;

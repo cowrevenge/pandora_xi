@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_update_trigger_items_1024fee0.h"
 #include "StAvatar_ComputeRatioValue_10251430.h"
+#include "StAvatar_GetOffset_1024ff70.h"
 #include "sqopSystemActivate_102531d0.h"
 
 void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -108,7 +110,7 @@ E_1024ff27:
                 t5 = arg_0x4;
                 xi_st32(XI_PTR(unsigned char *, esi) + (60), (uint32_t)(t5));
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1024ff70u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+                StAvatar_GetOffset(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_1024ff39:
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));

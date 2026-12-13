@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031a04d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_getptd_1031a04d_1031a04d.h"
+#include "free_initptd_1031a03a_1031a03a.h"
 
 uint32_t free_getptd_1031a04d(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -88,7 +89,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031a03au)(esi);
+        t12 = (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
         t13 = machine_edx;
         *out_edx = t13;
         t14 = ((uint32_t (*)(uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329218u))))(esi);

@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025f3f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseRenderer_schedule_end_of_stream_timer_1025f3f0.h"
+#include "CBaseRenderer_NotifyEndOfStream_1025f4b0.h"
 #include "call_timeSetEvent_10266b20.h"
+#include "free_alldiv_10316840_10316840.h"
 
 uint32_t CBaseRenderer_schedule_end_of_stream_timer(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -56,7 +59,7 @@ uint32_t eax;
     eax = xi_ld32(self + (24));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1025f4b0u)();
+    t1 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, 0u, in_edx, &pnx_callee_edx));
     t2 = machine_edx;
     *out_edx = t2;
     return t1;
@@ -84,7 +87,7 @@ L_1025f42b: ;
     *out_edx = t7;
     t10 = xi_ld32(pnx_sp0 + (-4));
     t11 = xi_ld32(pnx_sp0 + (-8));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316840u)(t9, t8, 0x2710u, 0u);
+    t12 = free_alldiv_10316840(t9, t8, 0x2710u, 0u, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     if ((int32_t)t12 >= 50)
@@ -98,7 +101,7 @@ L_1025f42b: ;
     edx = t14;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x1025f4b0u)();
+    t15 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_edx));
     t16 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t16;
@@ -124,7 +127,7 @@ L_1025f47b: ;
     edx = t18;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1025f4b0u)();
+    t19 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_edx));
     t20 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t20;

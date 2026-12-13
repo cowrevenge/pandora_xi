@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqskSkeleton_in_file_sqskSkeleton_a_1027c720.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "SqskSkeleton_in_file_sqskSkeleton_shared_step_a_1027c6c0.h"
 
 uint32_t SqskSkeleton_in_file_sqskSkeleton_a(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -48,7 +49,7 @@ L_1027c752: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027c6c0u)(t3);
+        t4 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(XI_CAST(uint32_t *, t3), &pnx_callee_eax), 0u);
         t5 = in_ecx;
         t6 = in_edx;
         xi_st32(XI_PTR(unsigned char *, ebx + t6 * 4u), (uint32_t)(t4));

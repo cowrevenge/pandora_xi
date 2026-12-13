@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102813d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxTextureImage_CompositeBlendPasses_102813d0.h"
+#include "SqgxContext_NoOpA_10283260.h"
+#include "sqgxTextureDecal_10281c70.h"
+#include "sqgxTextureGetSize_10281b80.h"
+#include "sqgxTextureSet_10281c40.h"
+#include "sqgxTextureUpdate_10281dd0.h"
+#include "sqgxZMask_10282490.h"
 
 void SqgxTextureImage_CompositeBlendPasses(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -56,16 +64,16 @@ E_102813d0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c70u)(1u);
+    t1 = (sqgxTextureDecal(1u), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10282490u)(0u, 1u, in_esi);
+    t4 = (sqgxZMask(0u, XI_CAST(unsigned char *, t2), 0u, in_eax, t2, esi, &pnx_callee_esi), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(void))(uintptr_t)0x10281dd0u)();
+    (sqgxTextureUpdate(0u, in_eax, in_ecx, t6, esi, t6, esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2224));
@@ -74,7 +82,7 @@ E_102813d0:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     *out_edx = (XI_GLOBAL(uint32_t, 0x1099d200u));
     t8 = (XI_GLOBAL(uint32_t, 0x1099d200u));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10281b80u)(t7, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t9 = (sqgxTextureGetSize(t7, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)))), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     if ((int32_t)arg_0x4 <= 0)
@@ -107,7 +115,7 @@ E_10281421:
         t15 = machine_edx;
         *out_ecx = t14;
         *out_edx = t15;
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10283260u)();
+        t16 = (SqgxContext_NoOpA(), 0u);
         t17 = in_ecx;
         t18 = machine_edx;
         if (esi != 1u)
@@ -129,7 +137,7 @@ E_10281433:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10282490u)(1u, loc_c, xi_ld32(pnx_sp0 + (-8)));
+    t19 = (sqgxZMask(0u, XI_CAST(unsigned char *, ecx), 1u, in_eax, ecx, esi, &pnx_callee_esi), 0u);
     t20 = in_ecx;
     t21 = machine_edx;
     *out_ecx = t20;
@@ -140,12 +148,12 @@ E_10281433:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0xffffffffu));
     *out_ecx = t23;
     *out_edx = t24;
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c40u)(0xffffffffu);
+    t25 = (sqgxTextureSet(0xffffffffu), 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c70u)(0u);
+    (sqgxTextureDecal(0u), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = edi;
     return;

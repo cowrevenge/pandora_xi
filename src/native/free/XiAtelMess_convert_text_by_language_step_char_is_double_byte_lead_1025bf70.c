@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025bf70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead_1025bf70.h"
+#include "char_is_double_byte_lead_1011da80.h"
 
 void XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -34,7 +36,7 @@ L_1025bf93: ;
     return;
 L_1025bfa6: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(arg3);
+    t1 = (char_is_double_byte_lead(arg3, eax, ecx, edx, &pnx_callee_eax), 0u);
     esi = arg3;
     edi = arg1;
     ecx = t1 >> 2u;

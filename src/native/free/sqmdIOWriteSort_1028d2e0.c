@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028d2e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOWriteSort_1028d2e0.h"
+#include "SqmdModel_GetItemKind2_10279890.h"
+#include "SqmdModel_GetItemKind3_102798b0.h"
 #include "fn_10314d95_10314d95.h"
 
 void sqmdIOWriteSort(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -62,7 +64,7 @@ E_1028d2f5:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279890u)(arg1, ebp);
+            t1 = (SqmdModel_GetItemKind2(arg1, ebp, eax, ecx, edx), 0u);
             t2 = in_ecx;
             t3 = machine_edx;
             if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) != 0x1c0003u)
@@ -84,7 +86,7 @@ E_1028d312:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102798b0u)(arg1, esi);
+                t4 = (SqmdModel_GetItemKind3(arg1, esi, eax, ecx, edx), 0u);
                 t5 = machine_edx;
                 if (xi_ld32(XI_PTR(unsigned char *, ebx) + (36)) == t4)
                 {

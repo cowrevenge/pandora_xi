@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXLoadSurfaceFromMemory_102d2888.h"
 #include "CD3DXBlt_ctor_102dd5da.h"
+#include "CD3DXBlt_dtor_102dd5e4.h"
 #include "CD3DXLockSurface_ctor_102e0f8c.h"
+#include "CD3DXLockSurface_dtor_102e1021.h"
 
 uint32_t D3DXLoadSurfaceFromMemory(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x24, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[288];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 248;
@@ -87,9 +90,9 @@ E_102d28ab:
 E_102d294d:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x102e1021u)();
+    t10 = CD3DXLockSurface_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), edx, &pnx_callee_edx);
     t11 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x102dd5e4u)();
+    (CD3DXBlt_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), t11, t11, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-188));
     *out_esi = esi;

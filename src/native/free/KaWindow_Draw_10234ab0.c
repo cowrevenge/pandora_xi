@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaWindow_Draw_10234ab0.h"
 #include "Cell_DrawFirstStretched_10120000.h"
+#include "Menu_GetGlobalTableEntry_10220d10.h"
 
 void KaWindow_Draw(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -83,7 +84,7 @@ double d2;
     t8 = in_ecx;
     t9 = machine_edx;
     t10 = -(xi_ld8(self + (8)) != 0u) & 9u;
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(t10);
+    t11 = (Menu_GetGlobalTableEntry(t10, &pnx_callee_eax), 0u);
     t12 = xi_ld32(self + (4));
     *out_ebx = arg5;
     *out_edx = xi_ld32(self + (0));
@@ -106,14 +107,14 @@ double d2;
         t18 = xi_ld32(self + (0)) - 0x30u;
         arg_0x1c = (uint32_t)(t18);
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(2u);
+        t19 = (Menu_GetGlobalTableEntry(2u, &pnx_callee_eax), 0u);
         t20 = arg_0x1c;
         *out_ebx = arg5;
         *out_edx = arg3;
         (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t19), edi, ebp, 0x18u, 0u, t20, 5u, arg3, arg4, arg5, 0u, 0u, eax, t19, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t21 = in_ecx;
         t22 = machine_edx;
-        t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(7u);
+        t23 = (Menu_GetGlobalTableEntry(7u, &pnx_callee_eax), 0u);
         t24 = arg_0x1c;
         t25 = arg_0x4;
         *out_ebx = arg5;
@@ -134,14 +135,14 @@ double d2;
             arg_0x1c = (uint32_t)(t28);
             arg_0x4 = (uint32_t)(eax - 0x30u);
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t29 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(4u);
+            t29 = (Menu_GetGlobalTableEntry(4u, &pnx_callee_eax), 0u);
             t30 = arg_0x4;
             *out_ebx = arg5;
             *out_edx = t30;
             (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t29), edi, ebp, 0u, 0x18u, 5u, t30, arg3, arg4, arg5, 0u, 0u, eax, t29, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t31 = in_ecx;
             t32 = machine_edx;
-            t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(5u);
+            t33 = (Menu_GetGlobalTableEntry(5u, &pnx_callee_eax), 0u);
             t34 = arg_0x4;
             t35 = arg_0x1c;
             *out_ebx = arg5;
@@ -156,26 +157,26 @@ double d2;
         t39 = xi_ld32(self + (4));
         arg_0x1c = (uint32_t)(t38);
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(1u);
+        t40 = (Menu_GetGlobalTableEntry(1u, &pnx_callee_eax), 0u);
         *out_ebx = arg5;
         *out_edx = arg3;
         (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t40), edi, ebp, 0u, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t40, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t41 = in_ecx;
         t42 = machine_edx;
-        t43 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(3u);
+        t43 = (Menu_GetGlobalTableEntry(3u, &pnx_callee_eax), 0u);
         t44 = arg_0x1c;
         *out_ebx = arg5;
         *out_edx = arg3;
         (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t43), edi, ebp, t44, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t43, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t45 = in_ecx;
         t46 = machine_edx;
-        t47 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(6u);
+        t47 = (Menu_GetGlobalTableEntry(6u, &pnx_callee_eax), 0u);
         *out_ebx = arg5;
         *out_edx = arg4;
         (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t47), edi, ebp, 0u, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t47, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t48 = in_ecx;
         t49 = machine_edx;
-        t50 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10220d10u)(8u);
+        t50 = (Menu_GetGlobalTableEntry(8u, &pnx_callee_eax), 0u);
         t51 = arg_0x1c;
         *out_ebx = arg5;
         t52 = (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t50), edi, ebp, t51, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, eax, t50, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);

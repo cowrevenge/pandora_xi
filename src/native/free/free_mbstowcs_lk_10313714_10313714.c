@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_mbstowcs_lk_10313714_10313714.h"
 #include "fn_10317480_10317480.h"
+#include "free_errno_10319c89_10319c89.h"
 
 uint32_t free_mbstowcs_lk_10313714(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -99,7 +101,7 @@ L_10313765: ;
     edx = t10;
 L_10313790: ;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10319c89u)();
+    t21 = (free_errno_10319c89(eax, ecx, edx, &pnx_callee_eax), 0u);
     xi_st32(XI_PTR(unsigned char *, t21) + (0), (uint32_t)(0x2au));
     eax = 0xffffffffu;
     goto L_1031380f;

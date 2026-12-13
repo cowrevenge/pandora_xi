@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102986f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqimImage_do_fclose_wrapper_102986f0.h"
+#include "fclose_wrapper_102a8e50.h"
 
 uint32_t SqimImage_do_fclose_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -21,7 +22,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a8e50u)(arg1);
+    t1 = fclose_wrapper(arg1, eax, ecx);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXStringBuffer_AddString_102f5655.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t CD3DXStringBuffer_AddString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -118,7 +119,7 @@ L_102f570f: ;
     if (eax < xi_ld32(self + (16))) goto L_102f5703;
     t10 = xi_ld32(self + (12));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t10);
+    operator_delete(t10, eax);
     xi_st32(self + (12), (uint32_t)(loc_c));
     xi_st32(self + (8), (uint32_t)(loc_8));
     xi_st32(self + (16), (uint32_t)(esi));

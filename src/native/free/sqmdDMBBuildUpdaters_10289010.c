@@ -1,15 +1,29 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10289010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBBuildUpdaters_10289010.h"
+#include "SqhiNode_AppendChild_10291f30.h"
+#include "SqhiNode_Create_10291b90.h"
+#include "SqinSkin_PropagateValue38_1029a250.h"
+#include "SqmdDMB_TraceDelta_10288680.h"
 #include "SqmdModel_AppendPairFlagged_1027a240.h"
+#include "SqmdModel_FindItemName_10279bc0.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sq_vec3_copy_10274670.h"
+#include "sqmdDMBBuildUpdaters_shared_step_10291f20.h"
+#include "sqmdModel_GetItemName_10279ad0.h"
+#include "sqskJointNew_10291380.h"
+#include "vec4_copy_1027a720.h"
 
 uint32_t sqmdDMBBuildUpdaters(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 116;
@@ -304,7 +318,7 @@ E_10289026:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10288680u)(esi);
+        t1 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
         t2 = in_ecx;
         t3 = in_edx;
         eax = t1;
@@ -363,7 +377,7 @@ E_1028907c:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
-        t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279bc0u)(ebx, 2u, ebp);
+        t11 = SqmdModel_FindItemName(ebx, 2u, ebp);
         t12 = in_edx;
         eax = t11;
         edx = t12;
@@ -633,7 +647,7 @@ E_1028938a:
                             *out_ecx = ecx;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-64)));
-                            t102 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1029a250u)(esi, edi);
+                            t102 = (SqinSkin_PropagateValue38(esi, edi), 0u);
                             t103 = in_ecx;
                             t104 = in_edx;
                             eax = t102;
@@ -745,7 +759,7 @@ E_102891cb:
                             *out_ecx = ecx;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
-                            t45 = ((uint32_t (*)(void))(uintptr_t)0x10291b90u)();
+                            t45 = (SqhiNode_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
                             t46 = in_ecx;
                             t47 = in_edx;
                             eax = t45;
@@ -755,7 +769,7 @@ E_102891d0:
                             *out_eax = eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                            t48 = ((uint32_t (*)(void))(uintptr_t)0x10291380u)();
+                            t48 = (sqskJointNew(eax, ecx, edx, &pnx_callee_eax), 0u);
                             t49 = in_edx;
                             edx = t49;
                             loc_14 = eax;
@@ -763,33 +777,33 @@ E_102891d0:
 E_102891d9:
                             *out_ecx = eax + 0x5cu;
                             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(eax + 0x5cu, edi + 0x10u);
+                            (sq_vec3_copy(XI_CAST(uint32_t *, eax + 0x5cu), XI_CAST(uint32_t *, edi + 0x10u)), 0u);
                             t50 = in_ecx;
                             ecx = t50;
                             esi = eax;
 E_102891e8:
                             *out_eax = esi + 0x78u;
                             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-                            t51 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(esi + 0x78u, edi + 0x30u);
+                            t51 = (sq_vec3_copy(XI_CAST(uint32_t *, esi + 0x78u), XI_CAST(uint32_t *, edi + 0x30u)), 0u);
                             eax = t51;
 E_102891f5:
                             *out_ecx = edi + 0x20u;
                             *out_edx = esi + 0x68u;
                             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-52)));
-                            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027a720u)(esi + 0x68u, edi + 0x20u);
+                            (vec4_copy(XI_CAST(uint32_t *, esi + 0x68u), XI_CAST(uint32_t *, edi + 0x20u)), 0u);
                             t52 = in_ecx;
                             t53 = in_edx;
                             ecx = t52;
                             edx = t53;
 E_10289202:
                             xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-                            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10291f20u)(loc_14, esi);
+                            (sqmdDMBBuildUpdaters_shared_step(loc_14, esi), 0u);
 E_1028920d:
                             t54 = xi_ld32(XI_PTR(unsigned char *, loc_10) + (28));
                             *out_eax = loc_14;
                             *out_edx = t54;
                             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-68)));
-                            t55 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10291f30u)(loc_14, t54);
+                            t55 = (SqhiNode_AppendChild(loc_14, t54), 0u);
                             t56 = in_edx;
                             eax = t55;
                             edx = t56;
@@ -871,7 +885,7 @@ E_1028909e:
             *out_eax = 0u;
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-            t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279ad0u)(ebx, 2u, ebp);
+            t13 = sqmdModel_GetItemName(0u, ebx, 2u, ebp, eax, edx, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t14 = in_ecx;
             eax = t13;
             ecx = t14;

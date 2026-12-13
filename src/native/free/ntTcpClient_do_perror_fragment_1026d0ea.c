@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d0ea.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpClient_do_perror_fragment_1026d0ea.h"
+#include "perror_fragment_10316dab.h"
 
 void ntTcpClient_do_perror_fragment(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -47,6 +48,6 @@ uint32_t eax;
     *out_sf = 0u;
     *out_of = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     return;
 }

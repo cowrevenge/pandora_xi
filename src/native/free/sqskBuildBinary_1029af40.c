@@ -2,9 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqskBuildBinary_1029af40.h"
 #include "SqNibbleSwap_SwapNibblesXor_102924b0.h"
+#include "SqQuat_Set_1027a740.h"
+#include "SqScriptRead_ReturnZero_1028a100.h"
+#include "SqVec_SetXyz_10274690.h"
+#include "SqhiNode_AppendChild_10291f30.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqskBone_set_max_angle_102917b0.h"
 #include "sqskBone_set_min_angle_102917a0.h"
+#include "sqskBuildBinary_shared_step_102916f0.h"
+#include "sqskSkeletonNew_1027b5a0.h"
 
 uint32_t sqskBuildBinary(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -175,7 +181,7 @@ E_1029afa4:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x1027b5a0u)();
+    t6 = (sqskSkeletonNew(eax, ecx, edx, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     eax = t6;
     ecx = t7;
@@ -221,7 +227,7 @@ E_1029afdb:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x1028a100u)();
+    t15 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
     t16 = in_ecx;
     t17 = machine_edx;
     eax = t15;
@@ -261,7 +267,7 @@ E_1029b006:
         t22 = xi_ld32(XI_PTR(unsigned char *, edi) + (36));
         t23 = arg_0xc;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-60)));
-        t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274690u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), t20, t19, t18);
+        t24 = (SqVec_SetXyz(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))), t20, t19, t18), 0u);
         t25 = in_ecx;
         eax = t24;
         ecx = t25;
@@ -285,7 +291,7 @@ E_1029b034:
         *out_eax = t29;
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
         xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-84)));
-        t30 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027a740u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t29, t28, t27, t26);
+        t30 = (SqQuat_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), t29, t28, t27, t26), 0u);
         t31 = in_ecx;
         eax = t30;
         ecx = t31;
@@ -306,7 +312,7 @@ E_1029b05b:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
         *out_edx = t34;
         xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-112)));
-        t35 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274690u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), t34, t33, t32);
+        t35 = (SqVec_SetXyz(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), t34, t33, t32), 0u);
         t36 = machine_edx;
         eax = t35;
         edx = t36;
@@ -331,7 +337,7 @@ E_1029b082:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-68)));
-        t40 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102916f0u)(edi, esi + 0xcu);
+        t40 = (sqskBuildBinary_shared_step(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0xcu)), 0u);
         t41 = in_ecx;
         t42 = machine_edx;
         eax = t40;
@@ -373,7 +379,7 @@ E_1029b0ba:
             t48 = xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xf8u + xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (32));
             xi_st32(pnx_sp0 + (-68), (uint32_t)(t48));
             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10291f30u)(t48, ebx);
+            (SqhiNode_AppendChild(t48, ebx), 0u);
 E_1029b0d4: ;
         }
 E_1029b0d7:

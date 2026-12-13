@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10314d95.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_10314d95_10314d95.h"
+#include "free_ftbuf_1031f0c6_1031f0c6.h"
+#include "free_output_10318c9e_10318c9e.h"
 #include "free_unlock_file_103171ff_103171ff.h"
 
 uint32_t fn_10314d95(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -53,7 +55,7 @@ uint32_t t1;
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1031f0c6u)(t3, arg1);
+    t9 = (free_ftbuf_1031f0c6(t3, arg1, 0u, 0u, &pnx_callee_edx), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));

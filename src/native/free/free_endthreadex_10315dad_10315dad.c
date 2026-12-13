@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_endthreadex_10315dad_10315dad.h"
 #include "free_freeptd_1031a0b4_1031a0b4.h"
+#include "free_getptd_1031a04d_1031a04d.h"
 
 void free_endthreadex_10315dad(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -39,7 +40,7 @@ E_10315dad:
     if ((XI_GLOBAL(uint32_t, 0x103cffb4u)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x103cffb4u));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -61,7 +62,7 @@ E_10315db8:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x1031a04du)();
+    t4 = free_getptd_1031a04d(XI_CAST(unsigned char *, ecx), eax, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;

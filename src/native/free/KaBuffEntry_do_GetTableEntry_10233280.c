@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaBuffEntry_do_GetTableEntry_10233280.h"
+#include "Menu_GetTableEntry_10220cf0.h"
 #include "XiString_c_str_1018d470.h"
+#include "get_font_by_index_101c8c30.h"
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_do_menu_button_rect_get_10117240.h"
 #include "menu_do_menu_button_rect_get_a_10117150.h"
@@ -63,7 +65,7 @@ L_102332a6: ;
     *out_eax = arg3;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(0u, 0x23u);
+    t14 = Menu_GetTableEntry(0u, 0x23u);
     t15 = machine_edx;
     t16 = arg1 + arg2 * 6u + 4u;
     eax = t16;
@@ -105,7 +107,7 @@ L_102332bc: ;
     *out_eax = arg3;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(4u, 0xaau);
+    t11 = Menu_GetTableEntry(4u, 0xaau);
     t12 = machine_edx;
     eax = t11;
     edx = t12;
@@ -118,7 +120,7 @@ L_1023331c: ;
 L_102332cd: ;
     *out_eax = arg3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t10 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t10) + (0))) + (1732));
     edx = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
 L_10233319: ;
@@ -126,7 +128,7 @@ L_10233319: ;
 L_102332de: ;
     *out_eax = arg3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t3 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (404));
     t5 = arg1 + arg2 * 6u;
     *out_ebx = arg1;
@@ -143,7 +145,7 @@ L_102332de: ;
 L_1023330a: ;
     *out_eax = arg3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t2 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (1532));
     edx = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
     goto L_10233319;

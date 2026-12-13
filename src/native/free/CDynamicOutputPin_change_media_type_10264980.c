@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10264980.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CDynamicOutputPin_change_media_type_10264980.h"
+#include "CDynamicOutputPin_ChangeMediaTypeHelper_10264a60.h"
+#include "CDynamicOutputPin_DynamicReconnect_10264b30.h"
 
 uint32_t CDynamicOutputPin_change_media_type(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -102,7 +109,7 @@ E_102649ef:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10264a60u)(arg1);
+    t5 = (uint32_t)(uintptr_t)(CDynamicOutputPin_ChangeMediaTypeHelper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t6 = in_ecx;
     t7 = in_edx;
     eax = t5;
@@ -138,7 +145,7 @@ E_10264a28:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10264b30u)(arg1);
+    t11 = (uint32_t)(uintptr_t)(CDynamicOutputPin_DynamicReconnect((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, &pnx_callee_eax));
     t12 = in_ecx;
     eax = t11;
     ecx = t12;

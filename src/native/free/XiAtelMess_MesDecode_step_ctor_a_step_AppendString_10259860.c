@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_MesDecode_step_ctor_a_step_AppendString_10259860.h"
 #include "DmsgText_AppendString_10259410.h"
+#include "DmsgText_PickFormString2_10258d20.h"
+#include "DmsgText_SelectNounForm_10258e70.h"
 
 uint32_t XiAtelMess_MesDecode_step_ctor_a_step_AppendString(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -34,7 +36,7 @@ L_1025988a: ;
     t1 = machine_edx;
     *out_eax = arg3;
     *out_edx = t1;
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258e70u)(0u, 0u, arg2, arg3, arg4);
+    t2 = DmsgText_SelectNounForm(0u, 0u, arg2, arg3, arg4, &pnx_callee_edx);
     t3 = machine_edx;
     t4 = (uint32_t)(uintptr_t)((DmsgText_AppendString((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u));
     return t4;
@@ -44,7 +46,7 @@ L_102598ba: ;
     t5 = in_ecx;
     *out_eax = arg2;
     *out_edx = arg3;
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258e70u)(1u, 0u, arg2, arg3, arg4);
+    t6 = DmsgText_SelectNounForm(1u, 0u, arg2, arg3, arg4, &pnx_callee_edx);
     t7 = machine_edx;
     t8 = (uint32_t)(uintptr_t)((DmsgText_AppendString((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t6, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u));
     return t8;
@@ -52,7 +54,7 @@ L_102598ea: ;
     *out_eax = arg1;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10258d20u)(1u, arg2, arg3, arg4);
+    t9 = DmsgText_PickFormString2(1u, arg2, arg3, arg4, &pnx_callee_edx);
     t10 = machine_edx;
     t11 = (uint32_t)(uintptr_t)((DmsgText_AppendString((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t9, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u));
     return t11;

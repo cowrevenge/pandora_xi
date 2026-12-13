@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102333f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step_102333f0.h"
+#include "MenuPanelsSubC_do_game_get_global_indirect_f_shared_step_10233500.h"
 
 void MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
@@ -58,7 +59,7 @@ L_102334d1: ;
     xi_st32(pnx_sp0 + (-92), (uint32_t)(eax * (uint32_t)(uintptr_t)(arg3)));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-80)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10233500u)(ecx, eax * arg3, arg4, arg5);
+    (MenuPanelsSubC_do_game_get_global_indirect_f_shared_step(ecx, eax * arg3, XI_CAST(uint32_t *, arg4), XI_CAST(uint32_t *, arg5)), 0u);
     return;
 L_102334eb: ;
     ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-78))));

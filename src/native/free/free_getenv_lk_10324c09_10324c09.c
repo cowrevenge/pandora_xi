@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_getenv_lk_10324c09_10324c09.h"
 #include "fn_10317480_10317480.h"
+#include "free_wtomb_environ_10326637_10326637.h"
 
 uint32_t free_getenv_lk_10324c09(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -33,7 +36,7 @@ uint32_t eax;
     if (esi != 0u)
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         goto L_10324c3a;
     }
@@ -43,7 +46,7 @@ uint32_t eax;
         goto L_10324c80;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10326637u)();
+    t1 = (uint32_t)(uintptr_t)(free_wtomb_environ_10326637((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx));
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 0u)

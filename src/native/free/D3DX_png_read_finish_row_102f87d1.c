@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f87d1.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_png_read_finish_row_102f87d1.h"
+#include "D3DX_inflateReset_102f6fbf.h"
 #include "D3DX_png_error_102ef234.h"
+#include "D3DX_png_get_uint_32_102f76da.h"
 #include "D3DX_png_memset_check_102f76a9.h"
+#include "D3DX_png_reset_crc_102f20e1.h"
 
 void D3DX_png_read_finish_row(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -232,7 +235,7 @@ E_102f88d0:
     *out_ecx = t16;
     *out_edx = t17;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102f76dau)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+    t18 = (D3DX_png_get_uint_32(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), &pnx_callee_eax), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
@@ -240,7 +243,7 @@ E_102f88d0:
     *out_ecx = t19;
     *out_edx = t20;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102f20e1u)(arg1);
+    t21 = (D3DX_png_reset_crc(XI_CAST(uint32_t *, arg1), eax, ecx, edx), 0u);
     t22 = in_ecx;
     t23 = machine_edx;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(4u));
@@ -422,7 +425,7 @@ E_102f89e1:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1 + 0x64u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102f6fbfu)(arg1 + 0x64u);
+    D3DX_inflateReset(arg1 + 0x64u, eax, edx, &pnx_callee_edx);
     t35 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (88), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (88)) | 8u));
     edx = t35;

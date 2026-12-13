@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ca3b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_state_alloc_init_102ca3b0.h"
+#include "atrac3_enc_build_window_tables_102ca570.h"
+#include "atrac3_enc_select_cpu_routines_102ca600.h"
 
 uint32_t atrac3_enc_state_alloc_init(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -58,7 +61,7 @@ uint32_t eax;
     }
 E_102ca3b0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102ca570u)();
+    t1 = (atrac3_enc_build_window_tables(&pnx_callee_eax), 0u);
     if ((int32_t)t1 >= 0) goto L_102ca3c2;
 E_102ca3bc:
     *out_ebx = in_ebx;
@@ -128,7 +131,7 @@ E_102ca43a:
     ecx = t5 & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)(uint8_t)eax)); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102ca600u)(ebx);
+    (atrac3_enc_select_cpu_routines(XI_CAST(uint32_t *, ebx), eax, ecx, 0u), 0u);
     xi_st32(XI_PTR(unsigned char *, ebx) + (3184), (uint32_t)(ebp));
     xi_st32(XI_PTR(unsigned char *, ebx) + (2908), (uint32_t)(arg1));
     arg_0x18 = (uint32_t)(0u);

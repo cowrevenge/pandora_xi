@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f4a63.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXText_OnResetDevice_102f4a63.h"
+#include "D3DXCheckTextureRequirements_102d2f60.h"
 
 uint32_t CD3DXText_OnResetDevice(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -71,7 +72,7 @@ E_102f4aa3:
         *out_ecx = 0u;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
-    t2 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d2f60u)(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), 0u, loc_10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), loc_c));
+    t2 = (uint32_t)(uintptr_t)((D3DXCheckTextureRequirements(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), 0u, loc_10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), loc_c, eax, ecx, edx), 0u));
         t3 = in_ecx;
         t4 = machine_edx;
         if ((int32_t)t2 < 0)

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1030655d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_merged_2v_upsample_1030655d.h"
+#include "D3DX_jcopy_sample_rows_102f58f5.h"
 
 void D3DX_merged_2v_upsample(unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x1c, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -95,7 +96,7 @@ uint32_t eax;
         *out_eax = esi + 0x20u;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102f58f5u)(esi + 0x20u, 0u, t2, 0u, 1u, t1, in_edi);
+        t3 = (D3DX_jcopy_sample_rows(esi + 0x20u, 0u, t2, 0u, 1u, t1, in_edi, 0u, ebx, edi, esi), 0u);
         t4 = machine_edx;
         xi_st8(XI_PTR(unsigned char *, esi) + (36), (uint8_t)(0u));
         eax = t3;

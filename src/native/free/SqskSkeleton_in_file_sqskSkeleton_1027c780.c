@@ -2,6 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqskSkeleton_in_file_sqskSkeleton_1027c780.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "SqskSkeleton_in_file_sqskSkeleton_inner_step_a_1027c6e0.h"
+#include "SqskSkeleton_in_file_sqskSkeleton_shared_step_10291760.h"
+#include "SqskSkeleton_in_file_sqskSkeleton_shared_step_a_1027c6c0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t SqskSkeleton_in_file_sqskSkeleton(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -77,7 +80,7 @@ E_1027c780:
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-28)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027c6e0u)(t1);
+    t2 = SqskSkeleton_in_file_sqskSkeleton_inner_step_a(t1, ecx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t3 = (uint32_t)((int32_t)((t2 + 1u) * t2 - (uint32_t)((int32_t)((t2 + 1u) * t2) >> 0x1fu)) >> 1u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
     if ((uint32_t)((int32_t)((t2 + 1u) * t2 - (uint32_t)((int32_t)((t2 + 1u) * t2) >> 0x1fu)) >> 1u) != 0u)
@@ -185,7 +188,7 @@ E_1027c81c:
         *out_ecx = arg_0x4;
         t15 = arg_0x4;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10291760u)(t14, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+        (SqskSkeleton_in_file_sqskSkeleton_shared_step(XI_CAST(uint32_t *, t14), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
         t16 = in_ecx;
         if (xi_ld32(pnx_sp0 + (-16)) == 0u)
         {
@@ -202,7 +205,7 @@ E_1027c83b:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027c6c0u)(t17);
+            t18 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(XI_CAST(uint32_t *, t17), &pnx_callee_eax), 0u);
             t19 = in_ecx;
             t20 = in_edx;
             xi_st32(pnx_sp0 + (-8), (uint32_t)(t18));

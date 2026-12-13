@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027e3d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqMatrixConnect_ReleaseConnection_1027e3d0.h"
+#include "SqMatrixConnect_UpdateMask_1027e170.h"
+#include "SqcoConnector_Init_1028d710.h"
 
 uint32_t SqMatrixConnect_ReleaseConnection(uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -69,14 +71,14 @@ uint32_t eax;
         *out_ecx = esi + 0x20u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d710u)(esi + 0x20u);
+        t7 = (SqcoConnector_Init(XI_CAST(uint32_t *, esi + 0x20u)), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(2u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027e170u)(esi, 2u, 0u);
+        (SqMatrixConnect_UpdateMask(XI_CAST(uint32_t *, esi), 2u, 0u), 0u);
     }
     return 1u;
     return eax;

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10326275.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_filwbuf_10326275_10326275.h"
+#include "free_getbuf_10323b8a_10323b8a.h"
 
 uint32_t free_filwbuf_10326275(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,7 +39,7 @@ L_1032629b: ;
     {
         t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
         xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t4));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -45,7 +47,7 @@ L_1032629b: ;
         eax = t2;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10323b8au)(arg1);
+        (free_getbuf_10323b8a(arg1, edx, edx, &pnx_callee_edx), 0u);
         t3 = machine_edx;
         ecx = arg1;
         edx = t3;

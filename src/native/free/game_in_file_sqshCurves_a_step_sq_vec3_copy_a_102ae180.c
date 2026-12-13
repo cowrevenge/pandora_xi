@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ae180.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshCurves_a_step_sq_vec3_copy_a_102ae180.h"
+#include "SqVec_ZeroDwords_10274660.h"
+#include "game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step_102ae2b0.h"
+#include "sq_vec3_copy_10274670.h"
 
 void game_in_file_sqshCurves_a_step_sq_vec3_copy_a(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -44,7 +48,7 @@ double d15;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-56)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(arg4, t1);
+    (sq_vec3_copy(XI_CAST(uint32_t *, arg4), XI_CAST(uint32_t *, t1)), 0u);
     arg_0x4 = (uint32_t)(1u);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg2 - 3u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg3 - 1u));
@@ -85,7 +89,7 @@ L_102ae1d2: ;
         xi_stf32(pnx_sp0 + (-24), (float)((float)d8));
         d9 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * d7) * d7);
         xi_stf32(pnx_sp0 + (-20), (float)((float)d9));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102ae2b0u)(t4, arg2 - 3u);
+        t10 = (game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step(t4, arg2 - 3u, &pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
         xi_st32(pnx_sp0 + (-80), (uint32_t)(t10));
         xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
@@ -98,7 +102,7 @@ L_102ae1d2: ;
         xi_st32(pnx_sp0 + (-88), (uint32_t)(ebx));
         *out_edx = t13;
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-84)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10274660u)(ebx);
+        (SqVec_ZeroDwords(XI_CAST(uint32_t *, ebx)), 0u);
         t14 = in_edx;
         eax = ebp + t4 * 0xcu + 8u;
         ecx = 0u;
@@ -136,7 +140,7 @@ L_102ae234: ;
     t22 = arg4 + arg3 * 0xcu - 0xcu;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t22));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-56)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(t22, t21);
+    (sq_vec3_copy(XI_CAST(uint32_t *, t22), XI_CAST(uint32_t *, t21)), 0u);
     *out_ebx = ebx;
     *out_edi = edi;
     return;

@@ -1,18 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024d420.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_Reset_1024d420.h"
+#include "Mdl_ReleaseEntries_1026f1d0.h"
 #include "StChannel_ClearFlags_10251180.h"
 
 void StAvatar_Reset(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     int iVar2;
     ((uint32_t (*)(void))(uintptr_t)0x1026ece0u)();
-      ((uint32_t (*)(void))(uintptr_t)0x1026f1d0u)();
+      Mdl_ReleaseEntries(0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
       iVar1 = 4;
       xi_st32(XI_PTR(unsigned char *, param_1) + (176), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (212), (uint32_t)(0xffffffff));

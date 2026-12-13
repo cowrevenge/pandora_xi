@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102734b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SceneCamera_SetCameraEntry_102734b0.h"
+#include "sq_matrix44_copy_1027eb30.h"
+#include "sq_vec3_copy_10274670.h"
+#include "sqxfXformTD_Update_1026e210.h"
+#include "vec4_copy_1027a720.h"
 
 void SceneCamera_SetCameraEntry(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -68,22 +74,22 @@ uint32_t ecx;
         *out_of = edx * 0x7cu >> 0x1fu ^ (((edx << 5u) - edx) >> 0x1eu & 1u);
         *out_eax = t9;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027eb30u)(t9, arg3 + 0x1cu);
+        t10 = (sq_matrix44_copy(t9, arg3 + 0x1cu, 0u), 0u);
         t11 = 0x1099b398u + edx * 0x7cu;
         *out_edx = t11;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(t11, arg3 + 0x5cu);
+        (sq_vec3_copy(XI_CAST(uint32_t *, t11), XI_CAST(uint32_t *, arg3 + 0x5cu)), 0u);
         t12 = in_edx;
         t13 = 0x1099b3a4u + edx * 0x7cu;
         *out_eax = arg3 + 0x68u;
         *out_ecx = t13;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-        t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027a720u)(t13, arg3 + 0x68u);
+        t14 = (vec4_copy(XI_CAST(uint32_t *, t13), XI_CAST(uint32_t *, arg3 + 0x68u)), 0u);
         t15 = in_ecx;
         t16 = xi_ld32(XI_PTR(unsigned char *, arg3) + (120));
         xi_st32(XI_PTR(unsigned char *, 0x1099b3b4u + edx * 0x7cu), (uint32_t)(t16));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1026e210u)(arg3);
+        (sqxfXformTD_Update(arg3, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     }
     return;
 }

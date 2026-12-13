@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025fd70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseVideoRenderer_ctor_1025fd70.h"
+#include "CBaseRenderer_ctor_1025e280.h"
+#include "CBaseVideoRenderer_ResetStreamingTimes_1025fe60.h"
 
 uint32_t CBaseVideoRenderer_ctor(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -27,7 +35,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025e280u)(arg1, arg2, arg3, arg4);
+    CBaseRenderer_ctor((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t2 = in_edx;
     xi_st32(self + (224), (uint32_t)(0x1034073cu));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
@@ -39,7 +47,7 @@ uint32_t t1;
     xi_st32(self + (16), (uint32_t)(0x10340624u));
     xi_st32(self + (224), (uint32_t)(0x10340600u));
     xi_st32(self + (228), (uint32_t)(0x103405ecu));
-    ((uint32_t (*)(void))(uintptr_t)0x1025fe60u)();
+    (CBaseVideoRenderer_ResetStreamingTimes((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);
     t3 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t3));
     *out_esi = in_esi;

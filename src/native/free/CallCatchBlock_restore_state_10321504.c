@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10321504.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CallCatchBlock_restore_state_10321504.h"
+#include "free_abnormal_termination_10316652_10316652.h"
 #include "free_getptd_1031a04d_1031a04d.h"
 
 void CallCatchBlock_restore_state(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -91,7 +92,7 @@ E_10321543:
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-                        t13 = ((uint32_t (*)(void))(uintptr_t)0x10316652u)();
+                        t13 = free_abnormal_termination_10316652(edx, 0u, &pnx_callee_edx);
                         t14 = in_ecx;
                         t15 = machine_edx;
                         eax = t13;

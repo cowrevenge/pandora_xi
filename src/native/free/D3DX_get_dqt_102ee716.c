@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ee716.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_get_dqt_102ee716.h"
+#include "D3DX_jpeg_alloc_quant_table_102f692a.h"
 
 uint32_t D3DX_get_dqt(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -106,7 +108,7 @@ E_102ee716:
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebx) + (20))) + (4));
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebx) + (20))) + (4)) != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         esi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebx) + (20))) + (0));
         edi = xi_ld32(XI_PTR(unsigned char *, in_ebx) + (20));
@@ -250,7 +252,7 @@ E_102ee7e7:
 E_102ee7f6:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
-        t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102f692au)(in_ebx);
+        t19 = (D3DX_jpeg_alloc_quant_table(in_ebx, &pnx_callee_eax), 0u);
         t20 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, loc_14) + (0), (uint32_t)(t19));
         eax = loc_14;

@@ -3,6 +3,13 @@
 #include "sqskIOSaveFile_in_file_sqskSkeleton_1027c000.h"
 #include "fn_10312031_10312031.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sq_vec3_copy_wrapper_a_102916d0.h"
+#include "sq_vec3_copy_wrapper_b_10291620.h"
+#include "sqskIOSaveFile_in_file_sqskSkeleton_shared_step_102917e0.h"
+#include "sqskIOSaveFile_in_file_sqskSkeleton_shared_step_a_102917c0.h"
+#include "sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b_10291730.h"
+#include "sqskIOSaveFile_in_file_sqskSkeleton_shared_step_c_1027c970.h"
+#include "vec4_copy_wrapper_b_102916b0.h"
 
 void sqskIOSaveFile_in_file_sqskSkeleton(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -130,7 +137,7 @@ L_1027c0c7: ;
     *out_edx = loc_98;
     t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-168)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027c970u)(arg1, t9);
+    t11 = sqskIOSaveFile_in_file_sqskSkeleton_shared_step_c(arg1, t9);
     t12 = in_ecx;
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-148), (uint32_t)(t11));
@@ -152,7 +159,7 @@ L_1027c0f7: ;
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-132));
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-168)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10291620u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-132)));
+    (sq_vec3_copy_wrapper_b(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-132)), eax, ecx, edx), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-180), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96))));
@@ -160,20 +167,20 @@ L_1027c0f7: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
     *out_edx = t18;
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-176)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102916b0u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)));
+    t19 = (vec4_copy_wrapper_b(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), eax, ecx, edx), 0u);
     t20 = machine_edx;
     xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108))));
     xi_st32(pnx_sp0 + (-192), (uint32_t)(esi));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108));
     xi_st32(pnx_sp0 + (176), xi_ld32(pnx_sp0 + (-184)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102916d0u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108)));
+    t21 = (sq_vec3_copy_wrapper_a(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108)), eax, ecx, edx), 0u);
     t22 = in_ecx;
     xi_st32(pnx_sp0 + (-196), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-120))));
     xi_st32(pnx_sp0 + (-200), (uint32_t)(esi));
     *out_ecx = t22;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-120));
     xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-192)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10291730u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-120)));
+    (sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b(XI_CAST(uint32_t *, esi), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-120)))), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-204), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140))));
@@ -181,13 +188,13 @@ L_1027c0f7: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140));
     *out_edx = t24;
     xi_st32(pnx_sp0 + (192), xi_ld32(pnx_sp0 + (-200)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102917c0u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)));
+    t25 = (sqskIOSaveFile_in_file_sqskSkeleton_shared_step_a(XI_CAST(uint32_t *, esi), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)))), 0u);
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (-212), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144))));
     xi_st32(pnx_sp0 + (-216), (uint32_t)(esi));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144));
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-208)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102917e0u)(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-144)));
+    (sqskIOSaveFile_in_file_sqskSkeleton_shared_step(XI_CAST(uint32_t *, esi), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144)))), 0u);
     t27 = in_ecx;
     xi_st32(pnx_sp0 + (-220), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-224), (uint32_t)(3u));

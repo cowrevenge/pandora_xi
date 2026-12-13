@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e88fe.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXRenderToEnvMap_Init_102e88fe.h"
+#include "D3DXCheckTextureRequirements_102d2f60.h"
 
 uint32_t CD3DXRenderToEnvMap_Init(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
@@ -21,7 +22,7 @@ uint32_t eax;
         t1 = xi_ld32(self + (8));
         xi_st32(self + (20), (uint32_t)(arg5));
         xi_st32(self + (24), (uint32_t)(arg6));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d2f60u)(t1, (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0x1cu), 0u, (uint32_t)(uintptr_t)(self + 0x10u), 0u);
+        (D3DXCheckTextureRequirements(t1, (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0x1cu), 0u, (uint32_t)(uintptr_t)(self + 0x10u), 0u, eax, 0u, 0u), 0u);
         t2 = xi_ld32(self + (12));
         xi_stf32(self + (1156), (float)((float)0.0));
         xi_st32(self + (1140), (uint32_t)(0u));

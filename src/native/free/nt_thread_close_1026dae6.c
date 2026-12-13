@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026dae6.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "nt_thread_close_1026dae6.h"
+#include "perror_fragment_10316dab.h"
 
 void nt_thread_close(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -46,7 +47,7 @@ uint32_t eax;
             *out_of = 0u;
             *out_ecx = t3;
             *out_edx = t4;
-            t5 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+            t5 = (perror_fragment(0u), 0u);
             t6 = in_ecx;
             t7 = machine_edx;
             if (t5 != 0u)
@@ -75,7 +76,7 @@ uint32_t eax;
                 *out_of = 0u;
                 *out_ecx = t9;
                 *out_edx = t10;
-                ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+                (perror_fragment(0u), 0u);
                 t11 = in_ecx;
                 t12 = machine_edx;
                 eax = 0u;
@@ -86,14 +87,14 @@ uint32_t eax;
         else
         {
             eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
     }
     else
     {
         eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     *out_cf = 0u;
@@ -103,6 +104,6 @@ uint32_t eax;
     *out_sf = 0u;
     *out_of = 0u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     return;
 }

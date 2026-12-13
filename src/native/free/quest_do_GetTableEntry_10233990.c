@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "quest_do_GetTableEntry_10233990.h"
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_step_roe_get_timed_record_id_shared_step_10230ad0.h"
+#include "Menu_GetTableEntry_10220cf0.h"
 #include "fn_10312031_10312031.h"
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
+#include "menu_sortyn_fn_102225f0_102225f0.h"
+#include "roe_get_timed_record_id_100990c0.h"
+#include "roe_touch_globals_indirect_100990d0.h"
 
 void quest_do_GetTableEntry(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -141,7 +146,7 @@ E_10233990:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t13));
     *out_edx = t15;
     xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-204)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(0u, 0x23u);
+    t16 = Menu_GetTableEntry(0u, 0x23u);
     t17 = machine_edx;
     xi_st32(pnx_sp0 + (-168), (uint32_t)(t16));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(5u));
@@ -197,7 +202,7 @@ E_10233a2f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102225f0u)(1u);
+    t26 = (menu_sortyn_fn_102225f0(1u, &pnx_callee_eax), 0u);
     t27 = machine_edx;
     eax = t26;
     edx = t27;
@@ -255,12 +260,12 @@ E_10233a40:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x10230ad0u)();
+    t28 = MenuPanelsSubD_OnDrawPrimitive_step_roe_get_timed_record_id_shared_step();
     t29 = in_ecx;
     t30 = machine_edx;
     *out_ecx = t29;
     *out_edx = t30;
-    t31 = ((uint32_t (*)(void))(uintptr_t)0x100990c0u)();
+    t31 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
     t32 = in_ecx;
     t33 = machine_edx;
     if ((uint16_t)t31 == 0u)
@@ -283,7 +288,7 @@ E_10233a6b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-    t34 = ((uint32_t (*)(void))(uintptr_t)0x100990d0u)();
+    t34 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
     t35 = machine_edx;
     if ((uint16_t)t34 == 0u)
     {

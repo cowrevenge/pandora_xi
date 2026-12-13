@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d12c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_band_noise_level_102d12c0.h"
+#include "atrac3_enc_sum_doubled_102d0e70.h"
 
 void atrac3_enc_band_noise_level(uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -37,7 +39,7 @@ double d10;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
     d2 = (double)(XI_GLOBAL(uint32_t, 0x10344dc4u));
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102d0e70u)(t1);
+    t3 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t3));
     t4 = t1 + arg_0x10 * 4u;
     t5 = arg_0x10;

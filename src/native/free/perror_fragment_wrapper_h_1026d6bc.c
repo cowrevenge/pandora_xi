@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d6bc.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "perror_fragment_wrapper_h_1026d6bc.h"
+#include "perror_fragment_10316dab.h"
 
 void perror_fragment_wrapper_h(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -27,7 +28,7 @@ uint32_t t1;
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    t4 = (perror_fragment(0u), 0u);
     t5 = xi_divu(t4, 0x3e8u);
     t6 = xi_modu(t4, 0x3e8u);
     *out_cf = 0u;
@@ -37,6 +38,6 @@ uint32_t t1;
     *out_sf = 0u;
     *out_of = 0u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10316dabu)();
+    (perror_fragment(0u), 0u);
     return;
 }

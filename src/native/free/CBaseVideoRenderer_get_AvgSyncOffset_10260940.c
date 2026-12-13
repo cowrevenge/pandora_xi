@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10260940.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseVideoRenderer_get_AvgSyncOffset_10260940.h"
+#include "free_alldiv_10316840_10316840.h"
 
 uint32_t CBaseVideoRenderer_get_AvgSyncOffset(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -66,7 +68,7 @@ L_102609a0: ;
     *out_ecx = t7;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316840u)(t7, t6, eax - 1u, t5);
+    t8 = free_alldiv_10316840(t7, t6, eax - 1u, t5, &pnx_callee_edx);
     t9 = in_ecx;
     t10 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t8));

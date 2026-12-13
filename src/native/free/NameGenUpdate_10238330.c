@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10238330.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NameGenUpdate_10238330.h"
+#include "CIwNameMenu_wraps_sqPlayOnlineVulgarCharaEntryTest_wrapper_101ba240.h"
 #include "XiTextInputContext_setString_101c5f30.h"
+#include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "fn_10313560_10313560.h"
 
 void NameGenUpdate(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -165,7 +167,7 @@ E_1023841b:
             xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
             xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-20)));
-            t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101ba240u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
+            t8 = (CIwNameMenu_wraps_sqPlayOnlineVulgarCharaEntryTest_wrapper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
             t9 = in_edx;
             if (t8 == 0u)
             {
@@ -179,7 +181,7 @@ E_1023842c:
                 XiTextInputContext_setString(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc4u))) + (48))), (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc4u))) + (48))), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
                 t11 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc4u))) + (48));
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(t11));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6870u)(t11);
+                (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t11, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
             }
         }
 E_1023845f:

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_lc_strtolc_10317e4a_10317e4a.h"
 #include "fn_10312090_10312090.h"
+#include "fn_10316dd0_10316dd0.h"
 #include "fn_10317500_10317500.h"
 #include "fn_10322bb0_10322bb0.h"
 
@@ -62,7 +63,7 @@ E_10317e4a:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10316dd0u)(arg1, 0u, 0x88u);
+    t1 = fn_10316dd0(arg1, 0u, 0x88u, 0u, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if (xi_ld8(XI_PTR(unsigned char *, arg_0x8) + (0)) == 0u) goto L_10317e88;

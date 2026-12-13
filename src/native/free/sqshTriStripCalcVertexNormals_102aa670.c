@@ -2,13 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshTriStripCalcVertexNormals_102aa670.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "SqVec_Normalize_10274910.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sq_vec3_copy_10274670.h"
 
 void sqshTriStripCalcVertexNormals(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -234,7 +238,7 @@ E_102aa708:
         xi_stf32(pnx_sp0 + (-16), (float)((float)d16));
         t17 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(t13, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)));
+        (sq_vec3_copy(XI_CAST(uint32_t *, t13), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)))), 0u);
         d18 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-24)) + (double)xi_ldf32(XI_PTR(unsigned char *, esi + t17 * 0xcu)));
         xi_stf32(XI_PTR(unsigned char *, esi + t17 * 0xcu), (uint32_t)((float)d18));
         d19 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-20)) + (double)xi_ldf32(XI_PTR(unsigned char *, esi + t17 * 0xcu + 4u)));
@@ -310,7 +314,7 @@ E_102aaa24:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-76)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10274910u)(t54);
+    (SqVec_Normalize(t54, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t55 = in_ecx;
     t56 = machine_edx;
     d57 = xi_fpop(pnx_st, pnx_top);
@@ -414,7 +418,7 @@ E_102aa8c1:
     xi_stf32(pnx_sp0 + (-16), (float)((float)d39));
     t40 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-80)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10274670u)(t37, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)));
+    (sq_vec3_copy(XI_CAST(uint32_t *, t37), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)))), 0u);
     t41 = xi_ld32(pnx_sp0 + (-40));
     d42 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-24)) + (double)xi_ldf32(XI_PTR(unsigned char *, esi + loc_30 * 0xcu)));
     xi_stf32(XI_PTR(unsigned char *, esi + loc_30 * 0xcu), (uint32_t)((float)d42));

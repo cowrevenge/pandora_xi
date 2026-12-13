@@ -1,14 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c9d40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_reinit_102c9d40.h"
+#include "atrac3_enc_select_format_102c9c50.h"
 
 void atrac3_enc_reinit(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102c9c50u)(in_eax);
+    iVar1 = atrac3_enc_select_format(in_eax, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
       *out_eax = (uint32_t)((-1 < iVar1) - 1 & 0x80000005); return;
 /* COW_LIFTED END */
 }

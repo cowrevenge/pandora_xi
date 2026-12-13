@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028d4b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper_1028d4b0.h"
+#include "SqmdModel_GetItemKind2_10279890.h"
+#include "sqmdModelGetObjectByIndex_wrapper_102798f0.h"
 
 uint32_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -30,7 +32,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102798f0u)(arg1, ebp);
+    (sqmdModelGetObjectByIndex_wrapper(arg1, ebp, eax, ecx, edx), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
@@ -45,7 +47,7 @@ L_1028d4dc: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279890u)(arg1, edi);
+    t4 = (SqmdModel_GetItemKind2(arg1, edi, eax, ecx, edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) != 0xb0001u)

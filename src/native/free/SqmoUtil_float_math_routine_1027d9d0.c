@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027d9d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmoUtil_float_math_routine_1027d9d0.h"
+#include "SqmoFrameChannel_in_file_sqmoMixerMotion_10294990.h"
+#include "SqmoKeyChannel_Create_102957d0.h"
 
 uint32_t SqmoUtil_float_math_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -73,7 +76,7 @@ E_1027d9d0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102957d0u)();
+    t1 = (SqmoKeyChannel_Create(eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -108,7 +111,7 @@ E_1027d9f6:
 E_1027d9fd:
     if ((int32_t)edi <= 0)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -200,7 +203,7 @@ E_1027daac:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
 
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10294990u)();
+    t17 = (SqmoFrameChannel_in_file_sqmoMixerMotion(eax, ecx, edx, &pnx_callee_eax), 0u);
     eax = t17;
 E_1027dab4:
     t18 = arg_0x8;

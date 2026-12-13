@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025a950.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_BuildNodeString_1025a950.h"
+#include "DmsgText_FindNextTyped9_1025a8b0.h"
 #include "DmsgText_GetText14_10258af0.h"
+#include "Sjis_IsCodeInSet_1011db40.h"
 #include "XiString_c_str_1018d470.h"
+#include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t DmsgText_BuildNodeString(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -124,7 +127,7 @@ E_1025a950:
     *out_eax = t1;
     *out_edx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025a8b0u)(t1);
+    t2 = (DmsgText_FindNextTyped9(t1, &pnx_callee_eax), 0u);
     t3 = in_edx;
     eax = t2;
     edx = t3;
@@ -154,7 +157,7 @@ E_1025a985:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025a8b0u)(eax);
+        t7 = (DmsgText_FindNextTyped9(eax, &pnx_callee_eax), 0u);
         t8 = in_edx;
         eax = t7;
         edx = t8;
@@ -222,7 +225,7 @@ E_1025a9e7:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(loc_10);
+        t24 = (char_is_double_byte_lead(loc_10, eax, ecx, edx, &pnx_callee_eax), 0u);
         t25 = in_ecx;
         eax = t24;
         ecx = t25;
@@ -384,7 +387,7 @@ E_1025aa63:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t37 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(loc_10);
+        t37 = (char_is_double_byte_lead(loc_10, eax, ecx, edx, &pnx_callee_eax), 0u);
         t38 = in_ecx;
         eax = t37;
         ecx = t38;

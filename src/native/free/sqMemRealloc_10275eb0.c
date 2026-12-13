@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10275eb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqMemRealloc_10275eb0.h"
+#include "SqMem_ClassifyBlock_10275310.h"
+#include "SqMem_FindArena_10275690.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqMemRealloc(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -129,7 +131,7 @@ E_10275ef1:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10275690u)(esi);
+    t1 = SqMem_FindArena(esi);
     t2 = machine_edx;
     eax = t1;
     edx = t2;
@@ -170,7 +172,7 @@ E_10275f2e:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
 
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10275310u)(loc_18);
+    t4 = (SqMem_ClassifyBlock(XI_CAST(uint32_t *, loc_18), &pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;

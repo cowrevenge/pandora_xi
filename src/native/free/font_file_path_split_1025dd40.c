@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "font_file_path_split_1025dd40.h"
 #include "fn_10312090_10312090.h"
+#include "fn_10315210_10315210.h"
 
 void font_file_path_split(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[2172];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 2132;
@@ -68,7 +72,7 @@ uint32_t eax;
     }
 E_1025dd40:
     eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1025dd53: ;
 E_1025dd53:
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
@@ -91,7 +95,7 @@ E_1025dd5d:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)) - arg1;
     xi_st32(pnx_sp0 + (-2104), xi_ld32(pnx_sp0 + (-2072)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), 0xau, in_edi);
+    t2 = fn_10315210(ecx, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024))), 0xau, in_edi, eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = in_ecx;
     t4 = in_edx;
     eax = t2;
@@ -125,7 +129,7 @@ E_1025dd89:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (2072), xi_ld32(pnx_sp0 + (-2072)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)(eax, 0xau, xi_ld32(pnx_sp0 + (-2076)));
+    t5 = fn_10315210(ecx, XI_CAST(unsigned char *, eax), 0xau, xi_ld32(pnx_sp0 + (-2076)), eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = in_ecx;
     t7 = in_edx;
     eax = t5;
@@ -182,7 +186,7 @@ E_1025ddf5:
         xi_st32(pnx_sp0 + (-2084), (uint32_t)(edi));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (2072), xi_ld32(pnx_sp0 + (-2072)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)(edi, 0xau, xi_ld32(pnx_sp0 + (-2076)));
+        t8 = fn_10315210(ecx, XI_CAST(unsigned char *, edi), 0xau, xi_ld32(pnx_sp0 + (-2076)), eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t9 = in_ecx;
         eax = t8;
         ecx = t9;
@@ -248,7 +252,7 @@ E_1025de6a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (2076), xi_ld32(pnx_sp0 + (-2072)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)(edi, 0u, xi_ld32(pnx_sp0 + (-2076)));
+    t15 = fn_10315210(ecx, XI_CAST(unsigned char *, edi), 0u, xi_ld32(pnx_sp0 + (-2076)), eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t16 = in_edx;
     eax = t15;
     edx = t16;

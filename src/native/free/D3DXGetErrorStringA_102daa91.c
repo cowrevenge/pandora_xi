@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102daa91.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXGetErrorStringA_102daa91.h"
+#include "free_snprintf_10313507_10313507.h"
 
 uint32_t D3DXGetErrorStringA(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi)
 {
@@ -37,7 +38,7 @@ L_102dacd4: ;
             loc_10 = 0x10345dd8u;
 L_102dace2: ;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313507u)(arg2, arg3, loc_10, loc_c, in_edi, in_esi);
+            t1 = free_snprintf_10313507(arg2, arg3, loc_10, loc_c, in_edi, in_esi);
             if ((int32_t)t1 < 0)
             {
                 if (arg3 != 0u)

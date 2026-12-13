@@ -3,6 +3,7 @@
 #include "menu_guide01_OnDrawPrimitive_step_GetItemDataMenber_102341b0.h"
 #include "KaListBox_GetXY_10221be0.h"
 #include "KaListBox_fn_10233f70_10233f70.h"
+#include "mojishadow_10129f00.h"
 
 void menu_guide01_OnDrawPrimitive_step_GetItemDataMenber(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -57,7 +58,7 @@ uint32_t eax;
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
                     t7 = xi_ld32(pnx_sp0 + (-4)) + 0x3cu;
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(t7));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t7, t6, t5, 0u, 0x80808080u);
+                    (mojishadow(t7, t6, t5, 0u, 0x80808080u, ecx, edx), 0u);
                 }
             }
         }

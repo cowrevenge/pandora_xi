@@ -1,14 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMediaType_dtor_1026a140.h"
+#include "FreeMediaType_1026a710.h"
 
 void CMediaType_dtor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1026a710u)(param_1);
+    (FreeMediaType(XI_CAST(unsigned char *, param_1), param_1, 0u, 0u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

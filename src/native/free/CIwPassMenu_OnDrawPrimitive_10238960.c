@@ -4,6 +4,7 @@
 #include "CIwPassMenu_OnDrawPrimitive_get_member_helper_1023da60.h"
 #include "CIwPassMenu_wraps_GetCurPos_1023da70.h"
 #include "CTkMenuCtrlData_DisableDrawButtonALL_1011a3d0.h"
+#include "mojishadow_10129f00.h"
 
 void CIwPassMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -101,7 +102,7 @@ L_102389c3: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t10));
     *out_edx = t10;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t10, t9, (uint32_t)(uintptr_t)(self + 0x1cu), 0u, 0x80808080u);
+    (mojishadow(t10, t9, (uint32_t)(uintptr_t)(self + 0x1cu), 0u, 0x80808080u, ecx, edx), 0u);
     t11 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668fc4u))) + (8)) == 0u)
     {

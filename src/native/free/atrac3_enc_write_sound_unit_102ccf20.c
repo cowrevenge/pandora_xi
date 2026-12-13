@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ccf20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_write_sound_unit_102ccf20.h"
+#include "atrac3_enc_put_bits_102cd100.h"
+#include "atrac3_enc_write_spectrum_102cd140.h"
 
 void atrac3_enc_write_sound_unit(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -107,7 +109,7 @@ E_102ccfb6:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cd100u)(t5, 3u, t4, edi);
+        (atrac3_enc_put_bits(t5, 3u, t4, edi), 0u);
         t6 = machine_edx;
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) <= 0)
         {
@@ -126,7 +128,7 @@ E_102ccfdc:
             t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
             t8 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) + xi_ld32(XI_PTR(unsigned char *, ebx) + (32)) * 0x20u;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cd100u)(t8, 9u, t7, edi);
+            (atrac3_enc_put_bits(t8, 9u, t7, edi), 0u);
             if ((int32_t)(ebp + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg_0xc) + (0)))
             {
                 edx = arg_0xc;
@@ -159,7 +161,7 @@ E_102cd029:
     *out_ecx = t13;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cd100u)(t13, 5u, t12, edi);
+    (atrac3_enc_put_bits(t13, 5u, t12, edi), 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (268)) == 0u)
@@ -184,7 +186,7 @@ E_102cd05b:
     *out_ecx = t18;
     *out_edx = t17;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cd100u)(t18, 6u, t17, edi);
+    (atrac3_enc_put_bits(t18, 6u, t17, edi), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (256)) <= 0)
@@ -204,7 +206,7 @@ E_102cd087:
     *out_ecx = ecx;
     *out_edx = t21;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cd100u)(t22, 3u, t21, edi);
+    (atrac3_enc_put_bits(t22, 3u, t21, edi), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (256)))
@@ -236,7 +238,7 @@ E_102cd0bd:
         *out_ecx = t25;
         *out_edx = t26;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cd100u)(t26, 6u, t25, edi);
+        (atrac3_enc_put_bits(t26, 6u, t25, edi), 0u);
         t27 = in_ecx;
         t28 = machine_edx;
         ecx = t27;

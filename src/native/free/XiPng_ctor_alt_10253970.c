@@ -3,10 +3,15 @@
 #include "XiPng_ctor_alt_10253970.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "XiPng_XiPng_clear_102539e0.h"
+#include "XiPng_XiPng_load_from_file_10253a40.h"
 
 void XiPng_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -21,7 +26,7 @@ void XiPng_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32
         xi_st8(XI_PTR(unsigned char *, param_2 + 1u * (uint32_t)((int)param_1 + iVar2)), (uint8_t)(cVar1));
         param_2 = param_2 + 1;
       } while (cVar1 != '\0');
-      cVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10253a40u)(param_3);
+      cVar1 = XiPng_XiPng_load_from_file(XI_CAST(struct XiPng *, in_ecx), param_3, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 != '\0') {
         iVar2 = (Mem_AllocDefault(124u, 0u, 0u, &pnx_callee_edx), 0u);
         if (iVar2 != 0) {

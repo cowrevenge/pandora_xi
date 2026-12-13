@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBoxSubA_OnDrawCalc_step_free_buffers_10233ef0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 
@@ -37,7 +38,7 @@ uint32_t eax;
     t3 = machine_edx;
     t4 = xi_ld8(self + (102));
     *out_edx = t3;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)(t4, 0u);
+    (KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, 0u, eax, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     t7 = xi_ld8(self + (102));

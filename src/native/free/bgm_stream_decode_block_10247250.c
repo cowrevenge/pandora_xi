@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "bgm_stream_decode_block_10247250.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "atrac3_dec_decode_frame_102ca210.h"
 #include "bgm_stream_decode_block_shared_step_a_10246a90.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t bgm_stream_decode_block(uint32_t pnx_entry, uint32_t arg4, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -461,7 +463,7 @@ E_102474ab:
                     xi_st32(pnx_sp0 + (-56), (uint32_t)(t26));
                     *out_eax = t26;
                     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                    t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ca210u)(t26, esi, t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+                    t27 = atrac3_dec_decode_frame(t26, esi, t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), &pnx_callee_eax);
                     eax = t27;
 E_102474c9:
                     if (eax != 0u) goto L_102474d6;
@@ -571,7 +573,7 @@ E_102475ea:
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(t44));
                 *out_eax = t43;
                 xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                t45 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ca210u)(t44, ebx, t43, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+                t45 = atrac3_dec_decode_frame(t44, ebx, t43, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), &pnx_callee_eax);
                 eax = t45;
 E_10247608:
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
@@ -767,7 +769,7 @@ E_102477d0:
                     xi_st32(pnx_sp0 + (-56), (uint32_t)(t67));
                     *out_eax = t66;
                     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                    t68 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ca210u)(t67, ebx, t66, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+                    t68 = atrac3_dec_decode_frame(t67, ebx, t66, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), &pnx_callee_eax);
                     eax = t68;
 E_102477ee:
                     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));

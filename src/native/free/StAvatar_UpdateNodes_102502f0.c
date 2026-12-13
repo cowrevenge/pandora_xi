@@ -1,11 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102502f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_UpdateNodes_102502f0.h"
+#include "StAvatarGetClosestMonolith_10250c20.h"
+#include "StAvatar_SetEntryTransform_102728a0.h"
 #include "ZoneMap_GetAddr0E4_10186f70.h"
+#include "sqxfXformTD_Update_1026e210.h"
+#include "vec4_copy_1027a720.h"
 
 void StAvatar_UpdateNodes(uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 108;
@@ -92,7 +99,7 @@ L_10250304: ;
     *out_edx = edx;
     t6 = (XI_GLOBAL(uint32_t, 0x10389314u));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-48)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10250c20u)(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36)));
+    t7 = (StAvatarGetClosestMonolith(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), &pnx_callee_eax), 0u);
     t8 = in_edx;
     if ((int32_t)xi_ld32(pnx_sp0 + (-36)) < 0)
     {
@@ -151,13 +158,13 @@ L_1025044e: ;
     t23 = (XI_GLOBAL(uint32_t, 0x1038931cu));
     t24 = (XI_GLOBAL(uint32_t, 0x10389330u));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-64)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1027a720u)(t22, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    t25 = (vec4_copy(XI_CAST(uint32_t *, t22), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
     t26 = in_ecx;
     t27 = in_edx;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t24));
     *out_edx = t27;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-72)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1026e210u)(t24);
+    (sqxfXformTD_Update(t24, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t28 = in_edx;
     *out_edx = t28;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-48)));
@@ -182,7 +189,7 @@ L_1025044e: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(4u));
     d40 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) * (double)xi_ldf32(XI_PTR(unsigned char *, t37) + (8)));
     xi_stf32(XI_PTR(unsigned char *, t23) + (28), (uint32_t)((float)d40));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102728a0u)(4u, t23, t24);
+    (StAvatar_SetEntryTransform(4u, t23, t24, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));
     return;

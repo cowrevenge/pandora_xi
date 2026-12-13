@@ -3,9 +3,16 @@
 #include "KaListBoxSubA_OnDrawCalc_10233cf0.h"
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
+#include "KaListBoxSubA_OnDrawCalc_step_free_buffers_10233ef0.h"
+#include "KaListBoxSubA_do_ClearHelpMes_wrapper_10234080.h"
+#include "KaListBoxSubA_do_GetItemDataMenber_10234010.h"
+#include "KaListBox_SetListCnt_10221a80.h"
+#include "KaListBox_free_buffers_10221a30.h"
+#include "KaMenuMagicSel_fn_10221900_10221900.h"
 
 void KaListBoxSubA_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
@@ -78,7 +85,7 @@ L_10233d0b: ;
 E_10233d0b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10234080u)();
+    (KaListBoxSubA_do_ClearHelpMes_wrapper((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     xi_st8(self + (136), (uint8_t)(0u));
     edx = t3;
@@ -128,7 +135,7 @@ E_10233d5d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10234010u)();
+    t14 = (uint32_t)(uintptr_t)((KaListBoxSubA_do_GetItemDataMenber((uint32_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax), 0u));
     t15 = machine_edx;
     if (xi_ld32(self + (140)) >= 0xau)
     {
@@ -145,12 +152,12 @@ E_10233d6f:
 E_10233d73:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10221a30u)();
+    t16 = (uint32_t)(uintptr_t)((KaListBox_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
         t17 = machine_edx;
         *out_edx = t17;
-        t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10221900u)(0u, 0u, 0u, 0u);
+    t18 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), edx), 0u));
         t19 = machine_edx;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)(0u, 0u);
+        (KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, eax, (uint32_t)(uintptr_t)(self), 0u, t19, 0u, t19, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t20 = machine_edx;
         xi_st32(self + (28), (uint32_t)(0x10233dc0u));
         edx = t20;
@@ -170,7 +177,7 @@ E_10233db1:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t22 = ((uint32_t (*)(void))(uintptr_t)0x10233ef0u)();
+    t22 = (uint32_t)(uintptr_t)((KaListBoxSubA_OnDrawCalc_step_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
         t23 = machine_edx;
         eax = t22;
         edx = t23;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_InitEntriesFromTables_1024d150.h"
 #include "StAvatar_InitEntriesFromTables_inner_step_10272a00.h"
+#include "StAvatar_SetEntryFlag2_10272770.h"
 #include "StAvatar_SetEntryFlag_10272650.h"
 #include "StAvatar_SetEntryTransform_102728a0.h"
 
@@ -16,7 +17,7 @@ void StAvatar_InitEntriesFromTables(uint32_t in_eax, uint32_t in_ecx, uint32_t i
     iVar1 = 0;
       do {
         (StAvatar_SetEntryTransform(iVar1, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + 4u * (uint32_t)(iVar1))), xi_ld32(XI_PTR(unsigned char *, 0x10389320u + 4u * (uint32_t)(iVar1))), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10272770u)(iVar1, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10389304u)) + iVar1 * 4)));
+        (StAvatar_SetEntryFlag2(iVar1, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10389304u)) + iVar1 * 4)), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         (StAvatar_SetEntryFlag(iVar1, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10389308u)) + iVar1 * 4)), 0u, 0u), 0u);
         iVar1 = iVar1 + 1;
       } while (iVar1 < 5);

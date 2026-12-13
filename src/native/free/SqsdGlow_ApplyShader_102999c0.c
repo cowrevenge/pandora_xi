@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102999c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsdGlow_ApplyShader_102999c0.h"
+#include "SqgxContext_SetViewportVec4_10283990.h"
+#include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
 
 uint32_t SqsdGlow_ApplyShader(uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -79,7 +82,7 @@ L_10299a48: ;
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283990u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
+    t6 = (SqgxContext_SetViewportVec4(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)))), 0u);
     t7 = in_ecx;
     t8 = in_edx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));

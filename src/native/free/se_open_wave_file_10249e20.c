@@ -6,6 +6,7 @@
 #include "fn_1031201e_1031201e.h"
 #include "fn_10312031_10312031.h"
 #include "operator_delete_10311bf0.h"
+#include "se_open_wave_file_shared_step_10249c80.h"
 #include "sound_cache_evict_10249d90.h"
 
 uint32_t se_open_wave_file(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -467,7 +468,7 @@ E_10249fd7:
             t42 = in_edx;
             *out_edx = t42;
             xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-96)));
-            t43 = ((uint32_t (*)(void))(uintptr_t)0x10249c80u)();
+            t43 = (se_open_wave_file_shared_step(), 0u);
             t44 = in_edx;
             xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(1u));
             xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(arg1));

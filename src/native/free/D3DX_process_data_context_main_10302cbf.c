@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10302cbf.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_process_data_context_main_10302cbf.h"
+#include "D3DX_set_bottom_pointers_10302bc1.h"
+#include "D3DX_set_wraparound_pointers_10302aed.h"
 
 void D3DX_process_data_context_main(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -31,7 +33,7 @@ uint32_t eax;
     uint32_t t9;
     if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (384))) + (48)) != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = xi_ld32(XI_PTR(unsigned char *, arg1) + (384));
         goto L_10302cf5;
@@ -94,7 +96,7 @@ L_10302d45: ;
         *out_esi = arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(void))(uintptr_t)0x10302bc1u)();
+        (D3DX_set_bottom_pointers(esi), 0u);
         t9 = machine_edx;
         edx = t9;
     }
@@ -124,7 +126,7 @@ L_10302d6c: ;
             *out_edi = arg1;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(void))(uintptr_t)0x10302aedu)();
+            (D3DX_set_wraparound_pointers(0u), 0u);
             t15 = machine_edx;
             edx = t15;
         }

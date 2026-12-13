@@ -1,13 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024cf70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarInit_1024cf70.h"
+#include "PackVec4_10274d60.h"
 #include "SceneRecord_InitRecord_102738f0.h"
+#include "StAvatar_InitEntriesFromTables_1024d150.h"
 #include "StAvatar_InitIndices_10250da0.h"
+#include "StAvatar_InitSlotRecord_102524d0.h"
+#include "StAvatar_SetSceneValue1_10271c80.h"
+#include "StAvatar_SetSceneValue2_10271ca0.h"
 #include "StModelItem_Init_10252ca0.h"
 #include "scnFini_10271b60.h"
 
 uint32_t StAvatarInit(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -125,12 +131,12 @@ E_1024cf70:
     xi_st32(XI_PTR(unsigned char *, t1) + (116), (uint32_t)(0u));
     *out_eax = 0u;
     *out_ecx = t1 + 0x88u;
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274d60u)(t1 + 0x88u, 0u, 0u, 0x41a00000u, 0x3f800000u);
+    t4 = (PackVec4(XI_CAST(uint32_t *, t1 + 0x88u), 0u, 0u, 0x41a00000u, 0x3f800000u), 0u);
     t5 = in_ecx;
     *out_ecx = t5;
     *out_edx = t1 + 0x98u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274d60u)(t1 + 0x98u, 0u, 0u, 0u, 0x3f800000u);
+    (PackVec4(XI_CAST(uint32_t *, t1 + 0x98u), 0u, 0u, 0u, 0x3f800000u), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     *out_eax = t1 + 0x280u;
@@ -139,12 +145,12 @@ E_1024cf70:
     t9 = machine_edx;
     *out_ecx = t1 + 0xa8u;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102524d0u)(t1 + 0xa8u);
+    t10 = (StAvatar_InitSlotRecord(XI_CAST(uint32_t *, t1 + 0xa8u), &pnx_callee_eax), 0u);
     t11 = in_ecx;
     *out_ecx = t11;
     *out_edx = t1 + 0xccu;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-64)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102524d0u)(t1 + 0xccu);
+    (StAvatar_InitSlotRecord(XI_CAST(uint32_t *, t1 + 0xccu), &pnx_callee_eax), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     ecx = t12;
@@ -278,19 +284,19 @@ E_1024d107:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t42 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10271c80u)(1u, 0x40u);
+    t42 = (StAvatar_SetSceneValue1(1u, 0x40u, eax, ecx, edx), 0u);
     t43 = in_ecx;
     t44 = machine_edx;
     *out_ecx = t43;
     *out_edx = t44;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t45 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10271ca0u)(0u, 0x40u);
+    t45 = (StAvatar_SetSceneValue2(0u, 0x40u, eax, ecx, edx), 0u);
     t46 = in_ecx;
     t47 = machine_edx;
     *out_ecx = t46;
     *out_edx = t47;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t48 = ((uint32_t (*)(void))(uintptr_t)0x1024d150u)();
+    t48 = (StAvatar_InitEntriesFromTables(eax, ecx, edx), 0u);
     t49 = in_ecx;
     t50 = machine_edx;
     *out_ecx = t49;

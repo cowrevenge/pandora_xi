@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXCodecDXT_dtor_102e1b6b.h"
 #include "CD3DXCodec_dtor_102e1799.h"
+#include "operator_delete_10311bf0.h"
 
 void CD3DXCodecDXT_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -45,7 +46,7 @@ uint32_t eax;
     if (xi_ld32(self + (4284)) == 0u)
     {
         eax = 0x102e1b75u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_10 = t1;
     }
@@ -55,7 +56,7 @@ uint32_t eax;
         if (xi_ld32(self + (4288)) == 0u)
         {
             eax = xi_ld32(self + (4288));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -65,7 +66,7 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
             if (xi_ld32(self + (4252)) >= xi_ld32(self + (4256)))
             {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = in_edx;
             }
             else
@@ -73,7 +74,7 @@ uint32_t eax;
                 ebx = xi_ld32(self + (4252));
                 loc_14 = eax;
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(in_edi));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = in_edx;
 L_102e1bad: ;
                 edi = xi_ld32(self + (4240));
@@ -93,14 +94,14 @@ L_102e1bc8: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-28)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t6);
+    t7 = operator_delete(t6, eax);
     t8 = in_ecx;
     t9 = machine_edx;
     t10 = xi_ld32(self + (4288));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t10));
     *out_edx = t9;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t10);
+    t11 = operator_delete(t10, eax);
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
@@ -114,7 +115,7 @@ L_102e1bb5: ;
     *out_eax = loc_14;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t2);
+    t3 = operator_delete(t2, eax);
     t4 = machine_edx;
     t5 = xi_ld32(pnx_sp0 + (-20)) + 8u;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t5));

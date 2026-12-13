@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3d20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_102b3d20_102b3d20.h"
+#include "game_in_file_sqStructArray_e_wrapper_a_shared_step_102b3c30.h"
 
 void fn_102b3d20(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -54,7 +55,7 @@ uint32_t eax;
         edx = t8;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b3c30u)(arg1, arg2, arg3);
+    (game_in_file_sqStructArray_e_wrapper_a_shared_step(XI_CAST(uint32_t *, arg1), arg2, arg3), 0u);
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t9));
     return;

@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_ftell_lk_10313e0b_10313e0b.h"
 #include "free_errno_10319c89_10319c89.h"
+#include "free_lseek_1031f0f0_1031f0f0.h"
 
 uint32_t free_ftell_lk_10313e0b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -92,7 +95,7 @@ E_10313e24:
 E_10313e27:
     *out_eax = in_eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031f0f0u)(esi, 0u, 1u);
+    t2 = (uint32_t)(uintptr_t)(free_lseek_1031f0f0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 0u, 1u, machine_eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx));
     t3 = machine_edx;
     if ((int32_t)t2 < 0)
     {
@@ -171,7 +174,7 @@ E_10313ec8:
 E_10313eef:
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031f0f0u)(loc_10, 0u, 2u);
+                    t8 = free_lseek_1031f0f0(XI_CAST(unsigned char *, ecx), loc_10, 0u, 2u, machine_eax, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
                     t9 = in_ecx;
                     t10 = machine_edx;
                     if (t8 != loc_8)
@@ -181,7 +184,7 @@ E_10313eef:
                         edx = t10;
 E_10313f20:
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031f0f0u)(loc_10, loc_8, 0u);
+                        free_lseek_1031f0f0(XI_CAST(unsigned char *, ecx), loc_10, loc_8, 0u, machine_eax, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
                         t11 = machine_edx;
                         if (arg_0x4 > 0x200u)
                         {

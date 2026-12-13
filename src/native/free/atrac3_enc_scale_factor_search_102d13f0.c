@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d13f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_scale_factor_search_102d13f0.h"
+#include "atrac3_enc_band_peak_102d14d0.h"
 
 uint32_t atrac3_enc_scale_factor_search(uint32_t arg4, uint32_t in_df, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -54,7 +57,7 @@ L_102d1451: ;
     t7 = arg_0x8;
     arg_0x8 = (uint32_t)(t6);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d14d0u)(t6, t5, t4, arg4);
+    (atrac3_enc_band_peak(t6, t5, t4, arg4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     if ((int32_t)ebx < 6)
     {
         ebp = arg4 + ebx * 4u + ecx * 0x218u + t7 * 0x20u + 0x12cu;

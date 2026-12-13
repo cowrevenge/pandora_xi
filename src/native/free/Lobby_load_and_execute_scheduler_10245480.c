@@ -3,11 +3,13 @@
 #include "Lobby_load_and_execute_scheduler_10245480.h"
 #include "SqsSePlay_10072290.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus_10056b80.h"
 
 void Lobby_load_and_execute_scheduler(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -65,7 +67,7 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10056b80u)(0u, 0u);
+                YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(0u, XI_CAST(struct YmScheduler *, eax), 0u, 0u, eax, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
                 loc_4 = xi_ld32(pnx_sp0 + (-4));
             }
         }

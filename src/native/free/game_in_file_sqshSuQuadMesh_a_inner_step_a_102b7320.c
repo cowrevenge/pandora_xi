@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b7320.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshSuQuadMesh_a_inner_step_a_102b7320.h"
+#include "game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_a_102b74a0.h"
+#include "game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b_102b7470.h"
 
 void game_in_file_sqshSuQuadMesh_a_inner_step_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -59,7 +62,7 @@ E_102b7320:
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edi = 0u;
     }
     else
@@ -91,7 +94,7 @@ E_102b7401:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b74a0u)(edi, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+        t9 = game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_a(0u, edi, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), eax, &pnx_callee_esi);
         t10 = in_ecx;
         t11 = machine_edx;
         t12 = ((uint8_t)t9 != 0u) + 1u;
@@ -112,7 +115,7 @@ E_102b7355:
         *out_eax = eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b7470u)(edi, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+        t4 = game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b(edi, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
         t5 = machine_edx;
         if ((uint8_t)t4 == 0u)
         {

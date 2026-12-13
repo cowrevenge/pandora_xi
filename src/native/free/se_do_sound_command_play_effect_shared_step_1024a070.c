@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024a070.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "se_do_sound_command_play_effect_shared_step_1024a070.h"
+#include "sound_command_play_effect_shared_step_1024a740.h"
+#include "sound_command_set_listener_a_step_se_open_wave_file_shared_step_a_10249d30.h"
 
 void se_do_sound_command_play_effect_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -58,7 +61,7 @@ L_1024a093: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1024a740u)(0u, t3);
+        t4 = (sound_command_play_effect_shared_step(0u, t3), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         *out_edx = t6;
@@ -85,7 +88,7 @@ L_1024a0cc: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10249d30u)(arg1);
+    t11 = sound_command_set_listener_a_step_se_open_wave_file_shared_step_a(arg1, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     if (t11 == 0u)
@@ -104,7 +107,7 @@ L_1024a0cc: ;
         *out_ecx = ecx;
         *out_edx = t14;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1024a740u)(0u, t14);
+        t15 = (sound_command_play_effect_shared_step(0u, t14), 0u);
         t16 = in_ecx;
         t17 = machine_edx;
         *out_ecx = t16;

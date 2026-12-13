@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102742e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqVec_do_ToggleLayerState_102742e0.h"
+#include "Mdl_GetEntryTable_1026f510.h"
 
 void SqVec_do_ToggleLayerState(uint32_t pnx_entry, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -56,7 +57,7 @@ E_10274302:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1026f510u)((uint32_t)(uintptr_t)(pnx_sp0 + (8)), 0u);
+    Mdl_GetEntryTable((uint32_t)(uintptr_t)(pnx_sp0 + (8)), 0u);
 E_1027430e:
     t7 = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, esi) + (16)) + 4u)) * 0xc0u + 0xa4u));
     t8 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));

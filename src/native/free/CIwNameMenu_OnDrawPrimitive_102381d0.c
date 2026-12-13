@@ -4,6 +4,7 @@
 #include "CIwNameMenu_capitalize_name_10238480.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
+#include "NameGenUpdate_10238330.h"
 #include "ShapeMng_FindShape_10120450.h"
 #include "XiTextInputContext_getString_101c5e50.h"
 
@@ -12,6 +13,7 @@ void CIwNameMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_df, uint32_t i
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -78,7 +80,7 @@ unsigned af;
     xi_st16(pnx_sp0 + (-258), (uint16_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-316), xi_ld32(pnx_sp0 + (-288)));
-    ((uint32_t (*)(void))(uintptr_t)0x10238330u)();
+    (NameGenUpdate(0u, af, cf, 0u, eax, 0u, ecx, edi, edx, 0u, of, pf, sf, zf, 0u, edi, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t1 = machine_edx;
     xi_st32(pnx_sp0 + (-292), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-264))));
     *out_edx = t1;

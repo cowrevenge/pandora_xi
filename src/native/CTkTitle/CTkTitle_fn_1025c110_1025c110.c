@@ -4,6 +4,7 @@
 #include "CTkTitle_fn_1025bea0_1025bea0.h"
 #include "Sjis_CopyPrefix_1011de80.h"
 #include "XiAtelMess_fn_1025bfd0_1025bfd0.h"
+#include "char_is_double_byte_lead_1011da80.h"
 
 uint32_t CTkTitle_fn_1025c110(struct CTkTitle *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -49,7 +50,7 @@ L_1025c12c: ;
     *out_ecx = t5;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(arg3);
+    t7 = (char_is_double_byte_lead(arg3, 0u, ecx, edx, &pnx_callee_eax), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     *out_edx = t9;

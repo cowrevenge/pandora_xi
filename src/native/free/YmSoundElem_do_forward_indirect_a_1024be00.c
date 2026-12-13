@@ -3,6 +3,7 @@
 #include "YmSoundElem_do_forward_indirect_a_1024be00.h"
 #include "LobbyThread_forward_indirect_a_102469b0.h"
 #include "operator_delete_10311bf0.h"
+#include "sound_command_play_effect_shared_step_1024a740.h"
 
 void YmSoundElem_do_forward_indirect_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -170,7 +171,7 @@ E_1024be00:
     if ((XI_GLOBAL(uint32_t, 0x106690b8u)) == 0u)
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = (XI_GLOBAL(uint32_t, 0x103290f8u));
         esi = (XI_GLOBAL(uint32_t, 0x106690b8u));
@@ -186,7 +187,7 @@ E_1024be1c:
         if (t1 == 0u)
         {
             eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -196,7 +197,7 @@ E_1024be21:
             xi_st32(XI_PTR(unsigned char *, esi) + (148), (uint32_t)(0xffffffffu));
             if (t2 == 0u)
             {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             }
             else
             {
@@ -306,7 +307,7 @@ E_1024be8f:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1024a740u)(0xffffffffu, 0u);
+        (sound_command_play_effect_shared_step(0xffffffffu, 0u), 0u);
         t26 = in_ecx;
         t27 = machine_edx;
         ecx = t26;

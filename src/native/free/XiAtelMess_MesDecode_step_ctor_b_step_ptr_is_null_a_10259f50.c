@@ -3,6 +3,7 @@
 #include "XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null_a_10259f50.h"
 #include "TextInputFiles_AppendBuf_1018d450.h"
 #include "TextInputFiles_Append_1018d440.h"
+#include "XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null_a_inner_step_10259f10.h"
 #include "XiString_Assign_cstr_1018d430.h"
 #include "XiString_c_str_1018d470.h"
 #include "forward_to_XiString_c_str_stub_a_10258910.h"
@@ -250,7 +251,7 @@ E_1025a05c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10259f10u)(esi);
+    t10 = (XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null_a_inner_step(esi, &pnx_callee_eax), 0u);
     t11 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t10) + (8)) != 4u)
     {

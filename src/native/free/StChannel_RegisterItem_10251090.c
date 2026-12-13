@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251090.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StChannel_RegisterItem_10251090.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "Mdl_GetEntryTable_1026f510.h"
+#include "Mdl_UpdateEntryFlags_1026f9c0.h"
 
 uint32_t StChannel_RegisterItem(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -73,7 +76,7 @@ E_1025109c:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10389830u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    t1 = (ErrorReport_NoOpVarargsA(), 0u);
     eax = t1;
 E_102510a6:
 L_102510a9: ;
@@ -109,7 +112,7 @@ E_102510c2:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026f9c0u)(eax, 0x200u, 1u);
+    (Mdl_UpdateEntryFlags(eax, 0x200u, 1u), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     ecx = t7;
@@ -152,7 +155,7 @@ E_10251103:
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1026f510u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0u);
+    Mdl_GetEntryTable((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0u);
     t16 = in_ecx;
     ecx = t16;
 E_1025110f:

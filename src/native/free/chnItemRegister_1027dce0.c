@@ -2,12 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "chnItemRegister_1027dce0.h"
 #include "Chn_GetSubIndex_1027df90.h"
+#include "SqBounds_SumAxis_1028d9b0.h"
+#include "SqChannelMotion_CreateWithOwner_102960c0.h"
+#include "SqgxVertexShaderRelease_GetFloat20_10284f40.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t chnItemRegister(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,13 +50,13 @@ double d10;
     t4 = arg_0x8;
     *out_ecx = t2;
     *out_edx = t3;
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102960c0u)(t4, 0u);
+    t5 = (SqChannelMotion_CreateWithOwner(XI_CAST(uint32_t *, t4), 0u, eax, ecx, edx), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     *out_ecx = t6;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10284f40u)(t4);
+    SqgxVertexShaderRelease_GetFloat20(t4, &pnx_callee_st, &pnx_callee_top, 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     d10 = xi_fpop(pnx_st, pnx_top);
@@ -65,7 +70,7 @@ double d10;
     *out_ecx = t13;
     *out_edx = t12;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d9b0u)(t5);
+    t14 = SqBounds_SumAxis(t5, &pnx_callee_st, &pnx_callee_top, 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     d17 = xi_fpop(pnx_st, pnx_top);

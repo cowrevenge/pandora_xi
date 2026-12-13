@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bca0a.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_warning_102bca0a.h"
+#include "png_default_warning_102bcb9d.h"
 
 void png_warning(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -70,7 +74,7 @@ E_102bca2c:
 E_102bca3c:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102bcb9du)(arg1, loc_8);
+        (png_default_warning(XI_CAST(unsigned char *, in_ecx), arg1, in_eax, 0u, in_ecx, 0u, arg1, esi, arg1, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx), 0u);
         t5 = in_edx;
         edx = t5;
     }

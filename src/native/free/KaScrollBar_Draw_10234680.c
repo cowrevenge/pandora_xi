@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaScrollBar_Draw_10234680.h"
 #include "Cell_DrawFirstStretched_10120000.h"
+#include "Menu_GetTableEntry_10220cf0.h"
 
 void KaScrollBar_Draw(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -75,7 +76,7 @@ double d1;
         t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
         t8 = in_ecx;
         t9 = machine_edx;
-        t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(3u, 0u);
+        t10 = Menu_GetTableEntry(3u, 0u);
         t11 = xi_ld32(self + (28));
         t12 = xi_ld32(self + (24));
         t13 = xi_ld32(self + (36));
@@ -108,7 +109,7 @@ double d1;
             loc_c = t17;
         }
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(3u, 3u);
+        t19 = Menu_GetTableEntry(3u, 3u);
         t20 = xi_ld32(self + (28));
         t21 = xi_ld32(self + (24));
         t22 = xi_ld32(self + (36));
@@ -117,7 +118,7 @@ double d1;
         (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t19), ebx, ebp, 1u, loc_c + 4u, 6u, loc_8, t23, t22, t21, t20, 0u, eax, t19, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t24 = in_ecx;
         t25 = machine_edx;
-        t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(3u, 1u);
+        t26 = Menu_GetTableEntry(3u, 1u);
         t27 = xi_ld32(self + (28));
         t28 = xi_ld32(self + (24));
         t29 = xi_ld32(self + (36));
@@ -127,7 +128,7 @@ double d1;
         t31 = in_ecx;
         t32 = machine_edx;
         t33 = xi_ld32(self + (8));
-        t34 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220cf0u)(3u, 2u);
+        t34 = Menu_GetTableEntry(3u, 2u);
         t35 = xi_ld32(self + (28));
         t36 = xi_ld32(self + (24));
         t37 = xi_ld32(self + (36));

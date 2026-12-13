@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e90fa.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXRenderToEnvMap_Setup_102e90fa.h"
+#include "CD3DXRenderToEnvMap_Project_102e9000.h"
 
 uint32_t CD3DXRenderToEnvMap_Setup(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[892];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 852;
@@ -679,7 +682,7 @@ E_102e9d8d:
                             *out_edx = edx;
                             t100 = xi_ld32(pnx_sp0 + (-88));
                             xi_st32(pnx_sp0 + (796), xi_ld32(pnx_sp0 + (-796)));
-                            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102e9000u)(t99, (uint32_t)(uintptr_t)(pnx_sp0 + (-688)), t98, t97);
+                            (CD3DXRenderToEnvMap_Project(t99, (uint32_t)(uintptr_t)(pnx_sp0 + (-688)), t98, t97, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
                             t101 = in_ecx;
                             t102 = in_edx;
                             ecx = t101;
@@ -1037,7 +1040,7 @@ E_102e9a90:
                             *out_edx = edx;
                             t51 = xi_ld32(pnx_sp0 + (-88));
                             xi_st32(pnx_sp0 + (796), xi_ld32(pnx_sp0 + (-796)));
-                            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102e9000u)(t50, (uint32_t)(uintptr_t)(pnx_sp0 + (-748)), t49, t48);
+                            (CD3DXRenderToEnvMap_Project(t50, (uint32_t)(uintptr_t)(pnx_sp0 + (-748)), t49, t48, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
                             t52 = in_ecx;
                             t53 = in_edx;
                             ecx = t52;
