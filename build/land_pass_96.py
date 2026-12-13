@@ -79,7 +79,10 @@ or a slot` (58); `touches [sp0], the return address` (50); the reverse tail-retu
 
 def main():
     units = sum(rel(t) for t in TAGS)
-    body = TEXT.format(mark=MARK, end=END, units=units)
+    # replace, not format: the text quotes generator code containing literal braces, and str.format would
+    # try to substitute those too (this is what killed the first run of this land script)
+    body = (TEXT.replace('{mark}', MARK).replace('{end}', END)
+                .replace('{units}', str(units)))
     text = open(WORKLOG, encoding='utf-8', newline='').read()
     if MARK in text:
         i = text.index(MARK)

@@ -1,35 +1,35 @@
 {
-  "class": "pass 95 the tail-call return-shape family, value-callee/void-unit direction: the judge own RET_KINDS table says eax is unread for a void return, so the value is discarded, not guessed",
-  "native_delta": 18,
+  "class": "pass 96 the bridge arg_0xN class (133 live rows): a CALL bridge hands the argument filler the words it pushes, so pass 58 can finally read them",
+  "native_delta": 103,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 104,
-  "units_released": 18,
-  "withdrawn": 12,
+  "rows_asked": 117,
+  "units_released": 103,
+  "withdrawn": 2,
   "measured": {
-    "ships_clean": 17,
-    "only_because_of_rule": 17,
+    "ships_clean": 105,
+    "only_because_of_rule": 105,
     "regressions": 0,
     "gold_byte_identical": "40/40",
     "compile_attempts": "24 at x64 and x86, 0 failed",
     "can_fail": "59 identical, 0 moved",
-    "predicate": "judge2.RET_KINDS asked directly; admissible kinds read back out of the shipping file; 6 rows confirmed refused without the rule"
+    "shape": "37 changed rows; 46 arg_0xN values traced to the words this site pushes, 2 to positional/hook routes; 0 defects"
   },
   "board": {
-    "native": 20087,
+    "native": 20190,
     "universe": 21505,
-    "native_pct": 93.4,
+    "native_pct": 93.9,
     "judged_gold": 4846,
-    "dll": "LINKED (20,894 objects)",
+    "dll": "LINKED (21,009 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20265
+    "units_on_disk": 20368
   },
-  "findings": "The refusal that looked like a semantic wall was a constants question. judge2.RET_KINDS gives, per return kind, the eax bits nobody reads: 0xFFFFFFFF for void, 0 for u32. So a tail callee that returns a value, from a unit whose own contract is void, can emit call;return - the value is unobservable, exactly as the guest discarded it - while the reverse direction must stay refused because all 32 bits of eax are compared and a void callee hands us none. Guarded on the units own COW_CONTRACT line, on the callee kind being integer (floats travel in st(0), which the judge always compares), and mirrored the void/void in_return split after my first version would have emitted return f(x); return; in a void function. 17 of 17 attributable, 0 regressions, 40 gold byte-identical, 24 compile attempts clean. Dependency lane confirmed dry (71 queued callees release 0; 20 gating callees have no vendor lift at all).",
-  "choices": "Believed the judge, not my model of the judge: the control imports judge2 and asserts the two table entries, so a change there fails the control rather than silently shipping units. Kept the float kinds out until an x87-state proof exists. Left the 22-row reverse direction refused rather than returning a constant. Vendor read only; releases gated at both widths; withdrawn rows listed; native and judged separate.",
-  "next": "Reverse tail return direction (22 rows) with callee_never_writes_reg for eax plus the shim-seeded out_eax; tail register outputs the callee does not declare (21); in_fcw/out_fcw (34) on callee 0x102e2005; bridge arg_0x4 neither-a-register-slot (28+11); ambiguous this pointer (42, first make the refusal say why); esp used beyond a push or a slot (58); touches [sp0] (50).",
-  "recorded_at": "2026-12-14 01:24 JST",
-  "recorded_at_commit": "85f0ecae"
+  "findings": "The class was a missing keyword argument, not a missing capability: conv_args for the bridge path was called with pushed=([] if is_tail else None), so on a call bridge the filler could not read the very list the bridge pushes, although pass 58 exists to read exactly that (element N/4-1, vendor cow_call.h left-to-right) and the file calls values the callee trailing stack arguments. Third pass this session where a rule existed and a path never passed the argument. One argument changed, 105 of 105 ships attributable, 0 regressions, 40 gold byte-identical, 24 compile attempts clean, and the predicate verifies at the consumer (fill_reg_tail with an empty list must refuse, with one word must name it and log the vendor-order note). The shape arm needed two widenings to be honest rather than agreeable: a position can be covered positionally by the bridge forwarded register slots or by a caller local / the machine-input hook, which are other passes routes. Two rows withdrawn at the gate now fail with conflicting types in their own generated headers (fseek_10313d30, ftell_10313de9) - a new error from this class, so it is next passes first job.",
+  "choices": "Keep the tail bridge on the frame route ([] + tail_frame) rather than handing it values it does not push, and leave pass 58 fail-closed refusal in place so the change can only turn refusals into calls. Rather than loosen the shape arm until it agreed, widened it only along routes that are already documented elsewhere in the file, and kept the rejection of anything unaccounted for. Withdrew the two compile failures instead of shipping them, and recorded them as this classs residue. Vendor read only; native and judged separate; committed and pushed rule and release separately with remote verified.",
+  "next": "Fix the two withdrawn headers (conflicting types) first, per the goals own rule that new errors from the class get fixed before the next pass; then in_fcw/out_fcw (34) on callee 0x102e2005; tail register outputs the callee does not declare (21); ambiguous this pointer (42) - make the refusal say why; esp used beyond a push or a slot (58); touches [sp0] (50); the reverse tail-return direction (22) with the never-writes-eax plus out_eax proofs.",
+  "recorded_at": "2026-12-14 01:38 JST",
+  "recorded_at_commit": "b20cbbda"
 }
