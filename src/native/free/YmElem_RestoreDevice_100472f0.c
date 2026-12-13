@@ -1,0 +1,134 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100472f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmElem_RestoreDevice_100472f0.h"
+#include "CMoDX_SetViewMatrix_1006a520.h"
+#include "MoDX_SetInvalid_1006ad90.h"
+#include "StateBlockHolder_ApplyRenderStates_1006af00.h"
+#include "fn_103134c6_103134c6.h"
+
+void YmElem_RestoreDevice(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[156];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 116;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+;
+    if ((uint16_t)arg1 != 0xffffu)
+    {
+        eax = arg1;
+    }
+    else
+    {
+        eax = (arg1 & 0xffff0000u) | xi_ld16(self + (364));
+    }
+    if ((uint8_t)eax == 0x62u)
+    {
+        eax = (uint8_t)eax;
+        goto L_10047321;
+    }
+    eax = (uint8_t)eax;
+    if ((uint16_t)eax == 0x42u) goto L_10047321;
+    if ((uint16_t)eax == 0x43u) goto L_10047321;
+    if ((uint16_t)eax != 0x41u)
+    {
+        edx = in_edx;
+        goto L_10047328;
+    }
+L_10047321: ;
+    xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-64)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10046550u)(0u);
+    t1 = machine_edx;
+    edx = t1;
+L_10047328: ;
+    t2 = (XI_GLOBAL(uint32_t, 0x1047bfa8u)) + 0xb50u;
+    xi_st32(pnx_sp0 + (-68), (uint32_t)(t2));
+    *out_eax = t2;
+    *out_edx = edx;
+    t3 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
+    xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
+    t4 = (CMoDX_SetViewMatrix(t3, t2, eax, t3, edx), 0u);
+    t5 = in_ecx;
+    t6 = machine_edx;
+    if ((XI_GLOBAL(uint32_t, 0x1047bbc4u)) & 1u)
+    {
+        eax = (t4 & 0xffffff00u) | 1u;
+        edx = t6;
+    }
+    else
+    {
+        eax = (t4 & 0xffffff00u) | 1u;
+        ecx = (t5 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1047bbc4u));
+        edx = t6;
+        XI_GLOBAL(uint32_t, 0x1047bbc4u) = (uint8_t)((uint8_t)(ecx | eax));
+;
+        *out_eax = eax;
+        *out_edx = (edx & 0xffffff00u) | (uint8_t)(ecx | eax);
+        xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
+        t7 = (MoDX_SetInvalid(XI_CAST(uint32_t *, 0x1047bc1cu)), 0u);
+        t8 = in_ecx;
+        t9 = machine_edx;
+        xi_st32(pnx_sp0 + (-68), (uint32_t)(0x100473e0u));
+        *out_edx = t9;
+        t10 = fn_103134c6(0x100473e0u, eax, edx, eax, ecx, &pnx_callee_ecx, &pnx_callee_edx);
+        t11 = machine_edx;
+        eax = t10;
+        edx = t11;
+    }
+    xi_st32(pnx_sp0 + (-68), (uint32_t)(0x10353668u));
+    xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
+    (StateBlockHolder_ApplyRenderStates(0u, XI_CAST(unsigned char *, 0x1047bc1cu), 0x10353668u, eax, in_ebx, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t12 = in_ecx;
+    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))) + (234904)) == 0u)
+    {
+        ecx = (t12 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))) + (234904));
+        goto L_100473bc;
+    }
+    eax = (XI_GLOBAL(uint32_t, 0x10631f24u));
+    xi_st32(pnx_sp0 + (-68), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-72), (uint32_t)(in_edi));
+    esi = eax + 0x39550u;
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    ecx = 0x10u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+    xi_st32(pnx_sp0 + (-80), (uint32_t)(3u));
+    t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
+    xi_st32(pnx_sp0 + (-84), (uint32_t)(t13));
+    xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-72)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0))) + (148))))((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), t13, 3u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
+    return;
+L_100473bc: ;
+    xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
+    xi_st32(pnx_sp0 + (-72), (uint32_t)(0x2fu));
+    t14 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
+    xi_st32(pnx_sp0 + (-76), (uint32_t)(t14));
+    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-64)));
+    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t14) + (0))) + (200))))(ecx, t14, 0x2fu, 0u);
+    return;
+}

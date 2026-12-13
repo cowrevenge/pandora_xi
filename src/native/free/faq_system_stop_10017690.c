@@ -1,0 +1,145 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10017690.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "faq_system_stop_10017690.h"
+#include "CTkMenuMng_DeleteMenuAll_1015d9e0.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "FDtXiRestart_101151e0.h"
+#include "gcPolMessageTerm_100f76d0.h"
+#include "sqPolSetReturnValue_10310f85.h"
+
+void faq_system_stop(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x100176a5u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176a5;
+    case 0x100176aeu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176ae;
+    case 0x100176b8u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176b8;
+    case 0x100176c3u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176c3;
+    case 0x100176cau: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176ca;
+    case 0x100176d2u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176d2;
+    case 0x100176d6u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176d6;
+    case 0x100176e0u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176e0;
+    case 0x100176e3u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176e3;
+    case 0x100176ecu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176ec;
+    case 0x100176f3u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176f3;
+    case 0x100176f4u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_100176f4;
+    default: break;
+    }
+E_10017690:
+    t1 = (XI_GLOBAL(uint32_t, 0x10456a28u));
+    xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0xb0u));
+    *out_eax = t1;
+    *out_edx = in_edx;
+    t2 = (CTkMenuMng_DeleteMenuAll(0u, XI_CAST(unsigned char *, 0x10621838u), eax, in_ebp, in_ebx, 0x10621838u, in_edi, edx, in_esi, in_ebp, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t3 = in_ecx;
+    t4 = machine_edx;
+    eax = t2;
+    ecx = t3;
+    edx = t4;
+E_100176a5:
+    if ((XI_GLOBAL(uint32_t, 0x104638f5u)) == 0u)
+    {
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+    }
+    else
+    {
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104638f5u));
+E_100176ae:
+        if ((XI_GLOBAL(uint32_t, 0x1046393cu)) == 0u)
+        {
+            ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
+        }
+        else
+        {
+            ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
+E_100176b8:
+            *out_eax = eax;
+            *out_ecx = ecx;
+            *out_edx = edx;
+            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+            t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10246790u)(0xffffffffu, 0u, 0u);
+            t6 = in_ecx;
+            t7 = machine_edx;
+            eax = t5;
+            ecx = t6;
+            edx = t7;
+        }
+    }
+E_100176c3:
+    *out_ecx = ecx;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t8 = gcPolMessageTerm(1u, eax);
+    t9 = in_ecx;
+    t10 = machine_edx;
+    eax = t8;
+    ecx = t9;
+    edx = t10;
+E_100176ca:
+    *out_eax = eax;
+    *out_ecx = ecx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    t11 = FDtXiRestart(in_eax, edx);
+    t12 = in_ecx;
+    t13 = machine_edx;
+    eax = t11;
+    ecx = t12;
+    edx = t13;
+E_100176d2:
+    if ((int32_t)eax < 0)
+    {
+E_100176d6:
+        *out_eax = eax;
+        *out_ecx = ecx;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t14 = (ErrorReport_NoOpVarargsA(), 0u);
+        t15 = in_ecx;
+        t16 = machine_edx;
+        eax = t14;
+        ecx = t15;
+        edx = t16;
+E_100176e0: ;
+    }
+E_100176e3:
+    if ((XI_GLOBAL(uint32_t, 0x10456a50u)) == 0u)
+    {
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10456a50u));
+E_100176ec:
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+        (sqPolSetReturnValue(XI_CAST(unsigned char *, 0u), edx), 0u);
+E_100176f3: ;
+    }
+E_100176f4:
+    return;
+}
