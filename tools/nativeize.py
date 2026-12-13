@@ -1287,7 +1287,7 @@ def callee_param_proved_unused(callee, entry, name):
 
 
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
-                  callee=None, callee_entry=None, strict_inputs=False):
+                  callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -1323,10 +1323,24 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
         # name this generator chose itself (pass 18). One condition, so both spellings share the same
         # three sources in the same order: the value the call helper named, a local the caller
         # declares, then 0u with the claim logged. No new guessing.
-        if (pn.startswith('in_') or pn.startswith('machine_')
+        # PASS 57 B: the callee's own header also spells the same slot `callee_eax` or `entry_esi`.
+        # Pass 18 learned the bare `eax` spelling; these two prefixes were never added to the test, so
+        # the row dies at 'neither a register slot we model nor a call argument' for a name this
+        # generator wrote itself.
+        _sp = (re.fullmatch(r'(callee|entry)_(eax|ecx|edx|ebx|esi|edi|ebp)', pn)
+               if not (pn.startswith('in_') or pn.startswith('machine_')) else None)
+        if (pn.startswith('in_') or pn.startswith('machine_') or _sp
                 or pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')):
-            reg = (pn if pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
-                   else pn.split('_', 1)[1])
+            if pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp'):
+                reg = pn
+            elif _sp:
+                reg = _sp.group(2)
+                # logged, so a control can see this call was served by the spelling rule: the names
+                # live in the callee's header, not in the caller's lift
+                notes.append('recognised the callee header spelling %s as the register slot %s'
+                             % (pn, reg))
+            else:
+                reg = pn.split('_', 1)[1]
             if reg in ('st', 'top', 'fcw') or not re.fullmatch(r'[A-Za-z_]\w*', reg):
                 return None, 'callee register input %s is not a nameable value' % pn
             if regvals and reg in regvals:
@@ -1352,14 +1366,31 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                              % (reg, reg))
             else:
                 if strict_inputs:
+                    # PASS 57 A: before refusing, ask the caller's machine input. This is the ONLY
+                    # place the hook is consulted, and that placement is the safety of the whole rule:
+                    # every path that ships today (including the 0u fallback below) keeps its exact
+                    # text, so no installed unit - and above all no judged gold row - can move.
+                    if reg_fallback is not None:
+                        _fb = reg_fallback(reg)
+                        if _fb:
+                            vals.append(_fb)
+                            notes.append('gives the callee its register input %s from the caller '
+                                         'machine input %s: the caller neither declares nor assigns '
+                                         'that register, so the value at the call is the value it '
+                                         'arrived with (the shim fills it from the Guest)'
+                                         % (reg, _fb))
+                            continue
                     # The 0u fallback below is what pass 18 shipped units on, and it is a guess. This
                     # call only EXISTS because the block-entry selector was just inserted (the call
                     # refused before), so there is no shipped verdict to preserve here and no reason to
                     # hand the callee a pointer we invented - it dereferences it and the row comes back
                     # blocks=0/N clean=0. Refuse, and name the register that is missing.
-                    return None, ('callee register input %s has no value the caller can name, and '
-                                  'this call was enabled by aligning the block-entry selector, so 0u '
-                                  'would be invented state rather than preserved behaviour' % pn)
+                    return None, ('callee register input %s has no value the caller can name '
+                                          '(%s), and this call was enabled by aligning the block-entry '
+                                          'selector, so 0u would be invented state rather than '
+                                          'preserved behaviour'
+                                          % (pn, getattr(reg_fallback, 'why', '')
+                                             or 'no reason recorded'))
                 vals.append('0u')
                 notes.append('gives the callee 0u for its register input %s (the call helper never '
                              'modelled it, so the caller has no such value)' % reg)
@@ -3341,7 +3372,46 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                           out):
         _ptr_arg_names.add(_m.group(1))
 
-    def conv_args(ent, supplied, tgt, helper, regvals=None, selector_present=False):
+    def _machine_reg_input(reg):
+        """PASS 57 A: a machine input parameter for a register the CALLER never owns.
+
+        Returns a parameter name, or None when the caller cannot be trusted to have left the register
+        alone - recording WHICH test said so on the function's own `why` attribute, because the hook
+        is a closure here while fill_reg_tail is module level and the refusal has to quote it. The two
+        ownership tests are the same ones fill_reg_tail's own source uses, so a caller that declares
+        or assigns the register keeps supplying its own value. An input the caller ALREADY takes for
+        that register is the answer rather than a collision: the first version treated it as a
+        collision and refused rows for want of the value it was already holding.
+        """
+        if not reg or not re.fullmatch(r'[A-Za-z_]\w*', reg):
+            _machine_reg_input.why = 'the name is not a simple register'
+            return None
+        _plain = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
+        _plain = re.sub(r'//[^\n]*', ' ', _plain)
+        if reg in body_declared_names(_plain) \
+                or re.search(r'(?<![\w.])%s\s*=' % re.escape(reg), _plain):
+            _machine_reg_input.why = 'the caller declares or assigns ' + reg
+            return None                       # the caller owns it; its value is the authority
+        taken = (set(in_regs) | {self_var} | set(param_names) | set(types)
+                 | {v for v, _o in stack_args_vars}
+                 | {n for n, _c, _w in frame_args.values()}
+                 | set(out_regs))
+        for _nm, _rg in sorted(in_regs.items()):
+            if _rg == reg and re.fullmatch(r'(?:in|machine)_[A-Za-z_]\w*', _nm):
+                _machine_reg_input.why = 'the caller already takes ' + _nm + ' for it'
+                return _nm
+        for cand in ('in_' + reg, 'machine_' + reg):
+            if cand in taken:
+                continue
+            _machine_reg_input.why = 'registered ' + cand + ' on the caller'
+            in_regs[cand] = reg               # the parameter loop and the shim already do the
+            return cand                       # work for a name registered this way
+        _machine_reg_input.why = ('the names in_' + reg + ' and machine_' + reg
+                                  + ' are both taken on this caller')
+        return None
+
+    def conv_args(ent, supplied, tgt, helper, regvals=None, selector_present=False,
+                  reg_fallback=None):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
         _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
@@ -3434,7 +3504,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch, regvals,
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
                                         _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt,
-                                        strict_inputs=_aligned)
+                                        strict_inputs=_aligned, reg_fallback=reg_fallback)
             if vals is None:
                 # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
                 # which parameter could not be named, so a census grouping on the clause saw 31 rows with
@@ -3729,7 +3799,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        if _hdr_n is not None else '', _keep_n, len(_odrop),
                        ', '.join(v[:24] for v in _odrop)[:150]))
         callee_headers.add(ent['header'])
-        _conv = conv_args(ent, supplied, tgt, helper, regvals, selector_present=_selector_present)
+        # the hook registers a parameter on the caller's signature; if the call is then declined for
+        # another reason it must not stay, or the emitted signature and the shim's marshalling change
+        # for a call that never happened
+        _inreg_snapshot = dict(in_regs)
+        _conv = conv_args(ent, supplied, tgt, helper, regvals, selector_present=_selector_present,
+                          reg_fallback=_machine_reg_input)
+        if _conv is None:
+            for _k57 in [k for k in in_regs if k not in _inreg_snapshot]:
+                del in_regs[_k57]
         if _conv is None:
             problems.append('callee 0x%x reads/writes machine registers (n_in %s, n_outs %s): %s'
                             % (tgt, ent.get('n_in'), ent.get('n_outs'),
