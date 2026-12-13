@@ -1,0 +1,17 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10120190.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "color_forward_indirect_10120190.h"
+#include "menu_shape_sheets_destroy_all_wrapper_101201f0.h"
+
+void color_forward_indirect(uint32_t in_eax, uint32_t in_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (menu_shape_sheets_destroy_all_wrapper(XI_CAST(unsigned char *, 0x104e1bf8u), 0u, 0u, &pnx_callee_edx), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}
