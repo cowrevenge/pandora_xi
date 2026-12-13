@@ -5040,7 +5040,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _cp61 = callee_params(ent.get('header'), ent.get('name'))
             if _cp61 is not None:
                 _cset61 = {p for p in _cp61 if p.startswith('out_')}
-                if all(('out_%s' % _r) in _cset61 for _r in out_regs):
+                _declared113 = {r for r in out_regs if ('out_%s' % r) in _cset61}
+                if _declared113 == set(out_regs):
                     _tail_outs = set(out_regs)
                 else:
                     # PASS 88: the residue pass 61 does not cover. eax is this unit's own return value, so
@@ -5049,12 +5050,33 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     # covered - a half-known tail is worse than a refused one.
                     _ret88 = (ent.get('ret') or 'u32')
                     for _r88 in out_regs:
+                        if _r88 in _declared113:
+                            continue      # PASS 113: the callee writes that one through our own pointer
                         if _r88 == 'eax' and _ret88 != 'void':
                             _tail_survive.add(_r88)
                             continue
                         if callee_never_writes_reg(ent, '%08x' % tgt, _r88):
                             _tail_survive.add(_r88)
-                    if _tail_survive and len(_tail_survive) == len(set(out_regs)):
+                    # PASS 113: the two authorities are COMPLEMENTARY, not alternatives. Pass 61 asked for an
+                    # out_ on every owed register and pass 88 then asked for never_writes on every owed
+                    # register, so a callee that declares one and ignores the other was covered completely -
+                    # by two proofs - and refused by both. Admit the union; the declared subset is what the
+                    # callee may write through our pointers, and the rest keep the value the shim seeded from
+                    # the Guest at entry. With no declared out_ at all this reduces to pass 88's condition, so
+                    # nothing that ships today changes its text.
+                    if _tail_survive and (_declared113 | _tail_survive) == set(out_regs):
+                        _tail_outs = set(_declared113)
+                        hazards.append(
+                            'tail call to 0x%x leaves the register output(s) (%s) of this unit: the callee '
+                            'declares out_ parameter(s) for (%s) and writes those through the pointers we '
+                            'pass, and provably never writes (%s) (no out_ parameter, no assignment in its '
+                            'own unit), which therefore keep the value the shim seeded from the Guest at '
+                            'entry. Together the two proofs cover every register this unit owes; a tail is a '
+                            'jmp, so nothing else could supply them'
+                            % (tgt, ', '.join(sorted(set(out_regs))),
+                               ', '.join(sorted(_declared113)) or 'none',
+                               ', '.join(sorted(_tail_survive))))
+                    elif _tail_survive and len(_tail_survive) == len(set(out_regs)) and not _declared113:
                         hazards.append(
                             'tail call to 0x%x leaves the register output(s) (%s) of this unit, and the '
                             'callee provably does not write them (no out_ parameter, no assignment in its '
