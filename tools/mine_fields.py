@@ -340,6 +340,53 @@ def mine_unit(txt):
         note(offset_of(m.group(1)), 'arith')
         note_use(offset_of(m.group(1)), m.group(0),
                  bool(re.search(r'(?:<=|>=|==|!=|<|>)', m.group(0))))
+    # PASS 67: a PRECISE address signal, alongside the loose one, so nothing that was decided before
+    # this pass can change. The nested pattern below allows anything up to a semicolon between the two
+    # accesses, which pairs sibling reads of one field and invents a dereference. Here each guest access
+    # is walked to its own matching close paren, and the offset is counted strong only when the read of
+    # `self + O` lies INSIDE that argument list - for a store, in its FIRST argument, because that is
+    # where an address goes and the rest is data. It also runs whether or not any local holds a self
+    # read: the block below is gated on `holders`, so a body doing rd16(rd32(self + 0x54u) + 0x4cu)
+    # with no local at all was getting no nested evidence whatsoever.
+    strong_offsets = set()
+    for _m in re.finditer(r'\b(?:%s)\(' % OP_ALTS, body):
+        _i = _m.end() - 1
+        _depth = 0
+        _n = len(body)
+        while _i < _n:
+            _ch = body[_i]
+            if _ch == '(':
+                _depth += 1
+            elif _ch == ')':
+                _depth -= 1
+                if _depth == 0:
+                    break
+            _i += 1
+        if _i >= _n:
+            continue
+        _span = body[_m.end():_i]
+        # a store writes its SECOND argument to the address in its FIRST; only the first is evidence
+        _outer = body[_m.start():_m.end() - 1]
+        if _outer.startswith('wr'):
+            _cut = 0
+            _d2 = 0
+            for _j, _ch in enumerate(_span):
+                if _ch == '(':
+                    _d2 += 1
+                elif _ch == ')':
+                    _d2 -= 1
+                elif _ch == ',' and _d2 == 0:
+                    _cut = _j
+                    break
+            _span = _span[:_cut]
+        for _mm in re.finditer(r'\b(?:%s)\(\s*self((?:\s*[-+]\s*0x[0-9a-fA-F]+u?)?)\s*\)'
+                               % OP_ALTS, _span):
+            _off = offset_of(_mm.group(1))
+            if _off is not None:
+                strong_offsets.add(_off)
+    for _off in strong_offsets:
+        note(_off, 'addr_strong')
+
     # address use
     # which locals hold a value read from self, and are any of them used as an address?
     holders = {}
@@ -387,6 +434,22 @@ def kind_of(rec):
         return 'subobject'
     addr = rec.get('addr') or rec.get('vtable')
     arith = rec.get('arith')
+    # PASS 67: the conflict branch, and ONLY the conflict branch, is changed by this pass. `addr and
+    # arith` used to break one way (purely additive use -> pointer) and otherwise gave up, which left
+    # 1,015 fields omitted from their struct - including a word whose only address evidence was two
+    # sibling reads of itself. So ask whether there is any real dereference at all.
+    if (addr or rec.get('addr_strong')) and arith and not rec.get('vtable')             and not (rec.get('subobj') and not rec.get('ops')):
+        _ops = rec.get('arith_ops') or set()
+        if rec.get('addr_strong') and not rec.get('float'):
+            # the value is dereferenced somewhere in this unit AND used additively: that is a pointer
+            # you walk and index, which is the ordinary shape of an array or a vtable
+            return 'pointer'
+        if (not rec.get('addr_strong') and not rec.get('subobj')
+                and (rec.get('arith_cmp') or (_ops - set('+-')))):
+            # no dereference survived the precise test, and the value is compared to a non-zero value or
+            # combined with a bitwise/multiplicative operator: that is what you do to an INTEGER, and it
+            # is the only evidence left standing
+            return 'int'
     if rec.get('vtable') and addr and not rec.get('float'):
         # The vtable word. The miner detected and RECORDED this (offset 0 of a class whose fields are
         # used as addresses), and then kind_of ignored it: a unit doing `rd32(rd32(self) + 0x24u)` sets
@@ -425,6 +488,9 @@ def kinds_seen(rec):
     if rec.get('arith'):
         ops = ''.join(sorted(rec.get('arith_ops') or ()))
         seen.append('arith(%s%s)' % (ops, '~' if rec.get('arith_cmp') else ''))
+    if rec.get('addr_strong'):
+        # recorded, so a decision the rule made can be checked per field instead of believed per rule
+        seen.append('addr_strong')
     if rec.get('subobj'):
         seen.append('subobj')
     if rec.get('ops'):
