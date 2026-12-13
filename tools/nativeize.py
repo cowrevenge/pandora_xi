@@ -1497,6 +1497,81 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
     return vals, notes
 
 
+_INT_OK_OPS = ('+', '-', '*', '/', '%', '&', '|', '^')
+_INT_OK_CASTS = ('int', 'unsigned', 'signed', 'long', 'short', 'char',
+                 'int8_t', 'int16_t', 'int32_t', 'int64_t',
+                 'uint8_t', 'uint16_t', 'uint32_t', 'uint64_t')
+_INT_OK_LEAF = re.compile(r'(?:0x[0-9a-fA-F]+|\d+)[uUlL]*$')
+_INT_OK_LOAD = re.compile(r'(?:xi_(?:ld8|ld16|ld32|ld64|ldf32|ldf64)|'
+                          r'XI_GLOBAL\s*\(\s*(?:u?int(?:8|16|32|64)_t|unsigned|signed|char|short)'
+                          r'(?:\s+long)?\s*,)[^;]*\)$')
+
+
+def rebind_int_expr(e, types, depth=0):
+    """PASS 60: is this expression provably a 32-bit guest integer value?
+
+    Used for `self = <expr>` in a block-entry case, which is emitted as XI_CAST(<class> *, <expr>) and
+    therefore wants a guest ADDRESS (xi_native.h:56 adds XI_BASE to a (uint32_t) of the operand). The
+    leaves this accepts are the things the model already types as 32-bit integers - an integer literal, a
+    load (xi_ld*/XI_GLOBAL), or a bare name present in `types` as uint32_t, which is what the unit's
+    locals, parameters, stack words and machine/in_ inputs all are (nativeize.py:3052-3059). Everything
+    else refuses: a host-pointer crossing, an unmodelled call, a comma, a comparison, a ternary, a field
+    read through `->`, or anything past a bounded depth. It is deliberately NOT a "looks numeric" test -
+    a wrong answer here hands the object pointer to a whole unit's field accesses.
+    """
+    if depth > 6:
+        return False
+    s = (e or '').strip()
+    while s[:1] in ('!', '~', '-', '+'):           # a tested flag, a complement or a negation is still
+        s = s[1:].strip()                          # an integer (a LEADING sign, never a binary minus)
+    if not s:
+        return False
+    if _INT_OK_LEAF.match(s):
+        return True
+    if _INT_OK_LOAD.match(s):
+        return True
+    if re.fullmatch(r'[A-Za-z_]\w*', s):
+        return (types or {}).get(s) == 'uint32_t'
+    # one balanced pair of outer parentheses, and only if it really wraps the whole expression
+    if s.startswith('(') and s.endswith(')'):
+        d, whole = 0, True
+        for i, ch in enumerate(s):
+            if ch == '(':
+                d += 1
+            elif ch == ')':
+                d -= 1
+                if d == 0 and i != len(s) - 1:
+                    whole = False
+                    break
+        if whole:
+            return rebind_int_expr(s[1:-1], types, depth + 1)
+    # a plain integer cast
+    m = re.match(r'^\(\s*([A-Za-z_]\w*(?:\s+[A-Za-z_]\w*)?)\s*\)(.*)$', s, re.S)
+    if m and m.group(1).split()[0] in _INT_OK_CASTS:
+        return rebind_int_expr(m.group(2), types, depth + 1)
+    # a top-level integer operator: split on the LOWEST precedence first so the tree is the C one
+    for ops in (('+', '-'), ('*', '/', '%'), ('&', '|', '^')):
+        d, i = 0, len(s) - 1
+        while i > 0:
+            ch = s[i]
+            if ch == ')':
+                d += 1
+            elif ch == '(':
+                d -= 1
+            elif d == 0 and ch in ops:
+                left, right = s[:i], s[i + 1:]
+                if not left.strip():              # unary minus/plus/bitwise-not
+                    if ch in ('+', '-', '&', '~'):
+                        return rebind_int_expr(right, types, depth + 1)
+                    return False
+                if rebind_int_expr(left, types, depth + 1) \
+                        and rebind_int_expr(right, types, depth + 1):
+                    return True
+                return False
+            i -= 1
+    return False
+
+
 def _is_crt_name(nm):
     """Would a free function called this collide with a declaration the headers already give us?"""
     if not nm:
@@ -3069,6 +3144,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             rhs = m.group(1).strip()
             if (rhs in types and types[rhs] == 'uint32_t') or _int_lit.match(rhs) \
                     or _loader.match(rhs):
+                return '%s = XI_CAST(%s, %s);' % (self_var, _self_ct, rhs)
+            # PASS 60: the three shapes above are leaves. An EXPRESSION built only out of things the
+            # model already types as uint32_t is just as much a 32-bit guest value, and XI_CAST wants
+            # exactly that - so ask the prover instead of refusing on the shape. It is module level so
+            # the control can put the same question to the shipping function.
+            if rebind_int_expr(rhs, types):
+                hazards_frame.append('re-points self from %s, an expression whose every leaf the model '
+                                     'types as uint32_t (a 32-bit guest value, which is what XI_CAST '
+                                     'takes)' % rhs[:48])
                 return '%s = XI_CAST(%s, %s);' % (self_var, _self_ct, rhs)
             _rebind.bad = rhs
             return m.group(0)
