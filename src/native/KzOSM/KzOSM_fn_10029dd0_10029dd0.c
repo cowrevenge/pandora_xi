@@ -1,0 +1,123 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029dd0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KzOSM_fn_10029dd0_10029dd0.h"
+#include "CMoResource_ReleaseChain_10071ec0.h"
+#include "CYySkl_ctor_alt_10034270.h"
+#include "KzMotionQueList_DeleteAll_1001b140.h"
+#include "KzMotionQueList_dtor_1001ac30.h"
+
+void KzOSM_fn_10029dd0(struct KzOSM *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    t1 = (self->field_0xc);
+    self->field_0x0 = (void *)(uintptr_t)(0x1032a710u);
+;
+    if (t1 == 0u)
+    {
+        eax = t1;
+        edx = in_edx;
+    }
+    else
+    {
+        eax = t1;
+        *out_eax = eax;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+        t2 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t3 = machine_edx;
+        eax = t2;
+        edx = t3;
+    }
+    if ((self->field_0x4) != 0u)
+    {
+        ecx = (self->field_0x4);
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        *out_edx = edx;
+        t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))(ecx, 1u);
+        t6 = machine_edx;
+        self->field_0x4 = (uint32_t)(0u);
+;
+        eax = t5;
+        edx = t6;
+    }
+    if ((self->field_0x20) != 0u)
+    {
+        ecx = (self->field_0x20);
+        *out_eax = eax;
+        *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        t7 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))))(ecx, 1u);
+        t9 = machine_edx;
+        self->field_0x20 = (uint32_t)(0u);
+;
+        eax = t8;
+        edx = t9;
+    }
+    ebx = 7u;
+    edi = (uint32_t)(uintptr_t)(self) + 0x24u;
+L_10029e15: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t10 = (KzMotionQueList_DeleteAll(edi, eax, edx), 0u);
+    t11 = machine_edx;
+    if (ebx != 1u)
+    {
+        eax = t10;
+        edx = t11;
+        ebx = ebx - 1u;
+        edi = edi + 0x14u;
+        goto L_10029e15;
+    }
+    eax = t10;
+    edx = t11;
+    ebx = 7u;
+    edi = (uint32_t)(uintptr_t)(self) + 0xb0u;
+L_10029e2d: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    t12 = (KzMotionQueList_dtor(XI_CAST(uint32_t *, edi - 0x14u), eax, edi - 0x14u, edx), 0u);
+    t13 = machine_edx;
+    if (ebx != 1u)
+    {
+        eax = t12;
+        edx = t13;
+        ebx = ebx - 1u;
+        edi = edi - 0x14u;
+        goto L_10029e2d;
+    }
+    eax = t12;
+    edx = t13;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    CYySkl_ctor_alt((uint32_t)(uintptr_t)(self + 8u), eax, (uint32_t)(uintptr_t)(self + 8u), edx); return;
+    return;
+}

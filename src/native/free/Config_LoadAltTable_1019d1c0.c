@@ -1,0 +1,108 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019d1c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "Config_LoadAltTable_1019d1c0.h"
+#include "Config_do_mouse_wheel_mode_is_camera_1019d320.h"
+#include "FsConfig_setConfigValue_10193830.h"
+
+void Config_LoadAltTable(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    xi_st8(self + (41), (uint8_t)(0x11u));
+    xi_st8(self + (42), (uint8_t)(0x1fu));
+    xi_st8(self + (43), (uint8_t)(0x1eu));
+    xi_st8(self + (44), (uint8_t)(0x20u));
+    xi_st8(self + (45), (uint8_t)(0x17u));
+    xi_st8(self + (46), (uint8_t)(0x25u));
+    xi_st8(self + (47), (uint8_t)(0x24u));
+    xi_st8(self + (48), (uint8_t)(0x26u));
+    xi_st8(self + (49), (uint8_t)(0u));
+    xi_st8(self + (50), (uint8_t)(0u));
+    xi_st8(self + (51), (uint8_t)(0u));
+    xi_st8(self + (52), (uint8_t)(0u));
+    xi_st8(self + (53), (uint8_t)(0x34u));
+    xi_st8(self + (54), (uint8_t)(0x33u));
+    xi_st8(self + (55), (uint8_t)(0u));
+    xi_st8(self + (56), (uint8_t)(0u));
+    xi_st8(self + (57), (uint8_t)(0u));
+    xi_st8(self + (58), (uint8_t)(0u));
+    xi_st8(self + (59), (uint8_t)(0x15u));
+    xi_st8(self + (60), (uint8_t)(0x31u));
+    xi_st8(self + (61), (uint8_t)(0x2fu));
+    xi_st8(self + (62), (uint8_t)(0x13u));
+    xi_st8(self + (63), (uint8_t)(0x23u));
+    xi_st8(self + (64), (uint8_t)(0x21u));
+    xi_st8(self + (65), (uint8_t)(0xcu));
+    xi_st8(self + (66), (uint8_t)(0x2cu));
+    xi_st8(self + (67), (uint8_t)(0x1bu));
+    xi_st8(self + (68), (uint8_t)(0x1au));
+    xi_st8(self + (71), (uint8_t)(0u));
+    xi_st8(self + (72), (uint8_t)(0u));
+    xi_st8(self + (69), (uint8_t)(0x12u));
+    xi_st8(self + (70), (uint8_t)(0x10u));
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) == 2u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) - 2u;
+        xi_st8(self + (59), (uint8_t)(0x2cu));
+        xi_st8(self + (66), (uint8_t)(0x15u));
+        xi_st8(self + (65), (uint8_t)(0xf3u));
+        xi_st8(self + (67), (uint8_t)(0x1au));
+        xi_st8(self + (68), (uint8_t)(0x1bu));
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) - 2u;
+        if (eax != 1u)
+        {
+            eax = eax - 1u;
+        }
+        else
+        {
+            eax = eax - 1u;
+            xi_st8(self + (41), (uint8_t)(0x2cu));
+            xi_st8(self + (43), (uint8_t)(0x10u));
+            xi_st8(self + (65), (uint8_t)(0xfcu));
+            xi_st8(self + (66), (uint8_t)(0x11u));
+            xi_st8(self + (67), (uint8_t)(0xf9u));
+            xi_st8(self + (68), (uint8_t)(0xfau));
+            xi_st8(self + (53), (uint8_t)(0x27u));
+            xi_st8(self + (54), (uint8_t)(0x33u));
+            xi_st8(self + (70), (uint8_t)(0x1eu));
+        }
+    }
+    edx = (in_edx & 0xffffff00u) | 0x10u;
+    edi = 0x4au;
+L_1019d28a: ;
+    t1 = xi_ld8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) - 0x21u));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t2 = (FsConfig_setConfigValue(edi, t1, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
+    t3 = machine_edx;
+    if ((int32_t)(edi + 1u) <= 105)
+    {
+        eax = t2;
+        edx = t3;
+        edi = edi + 1u;
+        goto L_1019d28a;
+    }
+    eax = t2;
+    edx = t3;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019d350u)(in_edi);
+    t5 = machine_edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = t5;
+    Config_do_mouse_wheel_mode_is_camera((uint32_t)(uintptr_t)(self), t4, (uint32_t)(uintptr_t)(self), t5); return;
+    return;
+}

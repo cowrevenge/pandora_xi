@@ -1,0 +1,32 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10062140.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ActorColorDriveTaskSubE_vector_deleting_dtor_step_GetCaster_10062140.h"
+#include "CMoTask_Destructor_100747c0.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "YmResource_dtor_1003b5c0.h"
+
+void ActorColorDriveTaskSubE_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    xi_st32(self + (0), (uint32_t)(0x1032bf70u));
+    xi_st32(self + (52), (uint32_t)(0x1032bf54u));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_edx));
+    t2 = machine_edx;
+    xi_st32(XI_PTR(unsigned char *, t1) + (2240), (uint32_t)(0u));
+    *out_edx = t2;
+    t3 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_edx), 0u));
+    t4 = machine_edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = t4;
+    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t3, t4); return;
+    return;
+}

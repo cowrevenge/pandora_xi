@@ -1,0 +1,78 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019d350.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsKeyboardConfigMenu_keyboardStoreToAssin_1019d350.h"
+#include "Config_do_mouse_wheel_mode_is_camera_1019d320.h"
+#include "FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step_10123650.h"
+
+void FsKeyboardConfigMenu_keyboardStoreToAssin(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebp;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    if ((XI_GLOBAL(uint32_t, 0x1037a1a0u)) == 0xffu)
+    {
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1037a1a0u));
+        edx = in_edx;
+    }
+    else
+    {
+        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1037a1a0u));
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        edx = in_edx;
+        ebx = 0x1037a1a0u;
+        ebp = 0x1037a1a0u;
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x29u);
+L_1019d36c: ;
+        esi = 0u;
+L_1019d36e: ;
+        if (xi_ld8(XI_PTR(unsigned char *, ebx + esi)) == 0xffu)
+        {
+            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + esi));
+            goto L_1019d387;
+        }
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + esi));
+        t1 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (0));
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+        t2 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(eax, t1), 0u);
+        t3 = in_ecx;
+        t4 = machine_edx;
+        if ((int32_t)(esi + 1u) < 4)
+        {
+            eax = t2;
+            ecx = t3;
+            edx = t4;
+            esi = esi + 1u;
+            goto L_1019d36e;
+        }
+        eax = t2;
+        ecx = t3;
+        edx = t4;
+L_1019d387: ;
+        if (xi_ld8(XI_PTR(unsigned char *, ebp) + (4)) != 0xffu)
+        {
+            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebp) + (4));
+            ebx = ebp + 4u;
+            ebp = ebp + 4u;
+            edi = edi + 1u;
+            goto L_1019d36c;
+        }
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebp) + (4));
+    }
+    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
+    *out_edx = edx;
+    Config_do_mouse_wheel_mode_is_camera((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx); return;
+    return;
+}
