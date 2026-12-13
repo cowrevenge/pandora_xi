@@ -310118,3 +310118,1006 @@ entry,class,hazard,why_it_matters
 101f7d70,,image global COW_ADDR_LIFT_10663884,pointer width: 32-bit guest code moved addresses in ints
 101f7d70,,"inlined 1 generated address name(s) in the shim adapter (the value is the suffix, by the table convention)",pointer width: 32-bit guest code moved addresses in ints
 101f7d70,,"real call to the bridge target 0x101f7d80 (YkWndMapMain_do_chat_get_channel_label_string_shared_step), 0 argument(s) as a tail call",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x1000bdb0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x1003e330: gives the callee 0u for its register input fswx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x1003e330: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x1003e330: gives the callee its stack argument arg_0x8 the word this call site pushed at [esp+0x8]: element 1 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x1003e330: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x1003e330: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x1003e330: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: drops the callee register output ebp into pnx_callee_ebp (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: drops the callee register output ebx into pnx_callee_ebx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: drops the callee register output edi into pnx_callee_edi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: gives the callee its register input df from the caller machine input in_df: the caller neither declares nor assigns that register, so the value at the call is the value it arrived with (the shim fills it from the Guest)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x10045d40: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: gives the callee its register input ebp from the caller machine input in_ebp: the caller neither declares nor assigns that register, so the value at the call is the value it arrived with (the shim fills it from the Guest)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x10045d40: gives the callee its register input ebx from the caller local ebx,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x10045d40: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x10045d40: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x10045d40: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: gives the callee its register input fswx from the caller machine input in_fswx: the caller neither declares nor assigns that register, so the value at the call is the value it arrived with (the shim fills it from the Guest)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x10045d40: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x10045d40: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x10045d40: passes the address self to the integer parameter out_esi,pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x100467e0: cow_call_regs to a fragment this generator has not made native became a RAW call (the form the cdecl family already uses). The callee is original code at that address, so in the 32-bit judge build the value is a real pointer; what the guest also put in the registers this helper fills - t12, self, machine_edx, 0 - does NOT travel through a C call and was dropped rather than invented, which is why the judge and not this rule decides the row. no argument needed a crossing",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x100472f0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x100472f0: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x100472f0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x100472f0: gives the callee its register input ebx from the caller local ebx,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x100472f0: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x100472f0: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x100472f0: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x100472f0: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10046070,,0x100472f0: passes the address self to the integer parameter out_edx,pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x102d83e6: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x102d83e6: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"0x102d83e6: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"12 COW_RET(site) statement(s) dropped: a native call pushes its own real return address, the guest had to be told the one it would return to",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"call through a runtime slot: xi_ld32(XI_PTR(unsigned char *, edi) + (148)) used as the target of a cow_thiscall became a raw call over the value (slot 0x94 as a function of 4 argument(s)). The lift wrote that helper because the guest instruction was a call through this value, so the value IS the address; there is no callee to look up, so the prototype was declared from the values this site pushed and the call goes through uintptr_t. Every value the helper named is passed",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"call through a runtime slot: xi_ld32(XI_PTR(unsigned char *, t45) + (72)) used as the target of a cow_thiscall became a raw call over the value (slot 0x48 as a function of 1 argument(s)). The lift wrote that helper because the guest instruction was a call through this value, so the value IS the address; there is no callee to look up, so the prototype was declared from the values this site pushed and the call goes through uintptr_t. Every value the helper named is passed, 1 argument(s) crossed to integers",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"call through a runtime slot: xi_ld32(XI_PTR(unsigned char *, t9) + (76)) used as the target of a cow_thiscall became a raw call over the value (slot 0x4c as a function of 4 argument(s)). The lift wrote that helper because the guest instruction was a call through this value, so the value IS the address; there is no callee to look up, so the prototype was declared from the values this site pushed and the call goes through uintptr_t. Every value the helper named is passed, 1 argument(s) crossed to integers",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"call through a runtime slot: xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t48) + (0))) + (148)) used as the target of a cow_thiscall became a raw call over the value (slot 0x94 as a function of 4 argument(s)). The lift wrote that helper because the guest instruction was a call through this value, so the value IS the address; there is no callee to look up, so the prototype was declared from the values this site pushed and the call goes through uintptr_t. Every value the helper named is passed",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"call through a runtime slot: xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (200)) used as the target of a cow_thiscall became a raw call over the value (slot 0xc8 as a function of 1 argument(s)). The lift wrote that helper because the guest instruction was a call through this value, so the value IS the address; there is no callee to look up, so the prototype was declared from the values this site pushed and the call goes through uintptr_t. Every value the helper named is passed",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"callee 0x10045d40 is a block-entry unit: gave its pnx_entry selector 0u and shifted the call sites values onto the parameters they belong to (the registry declares its inputs without the selector, so the value at position 0 was the callers first argument, not an entry choice)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"cow_call_regs to 0x1003e330: the guest put eax/ecx/edx in those registers here and the callee popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x103295d8u,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x10329d40u,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x1032b080u,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x1032b088u,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x1032b08cu,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x10353444u,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x104568fcu,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x1047bc0cu,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x1047bfa8u,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x1047cf7cu,pointer width: 32-bit guest code moved addresses in ints
+10046070,,image global 0x10631f24u,pointer width: 32-bit guest code moved addresses in ints
+10046070,,"pass 55 prefer the installed callee: the site stated the address 0x102d83e6, the registry has it as D3DXMatrixPerspectiveFovRH, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,passes t31 to 0x1000bdb0 as struct KO_MapLocation * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+10046070,,"passes xi_ld32(XI_PTR(unsigned char *,  to 0x1000bdb0 as struct KO_MapLocation * (the callee proved it is an address)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,real cow_call_regs to 0x1003e330 (SkyDome_ScaleAlpha) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10046070,,real cow_thiscall to 0x1000bdb0 (KO_MapLocation_fn_1000bdb0) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10046070,,real cow_thiscall to 0x10045d40 (RegisterWithProcessor) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10046070,,real cow_thiscall to 0x100472f0 (YmElem_RestoreDevice) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10046070,,real stdcall to 0x102d83e6 (D3DXMatrixPerspectiveFovRH) with 5 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +732",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +732",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +736",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +744",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +752",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +756",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x1047bfa8u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +3528",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x1047bfa8u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +3772",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + xi_ld32(XI_PTR(unsigned as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x1047cf7cu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +2704",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x10631f24u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +234904",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats (XI_GLOBAL(uint32_t, 0x10631f24u)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +234900",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +234900",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +744",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +752",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +148",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t12 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +2704",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t33 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +234904",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t45 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t48 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t52 * 4u + t53 + 0xa10u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t53 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +2704",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats t9 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +76",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats xi_ld32(XI_PTR(unsigned char *, t48) + ( as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +148",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"treats xi_ld32(XI_PTR(unsigned char *, t7) + (0 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +200",pointer width: 32-bit guest code moved addresses in ints
+10046070,,12 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10046070,,a block-entry case re-points self; converted with XI_CAST(unsigned char *),pointer width: 32-bit guest code moved addresses in ints
+10046070,,"dropped the guest stack probe cow_frame(g, sp0, 120): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10046070,,"reads frame bytes at sp0-78 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"reads frame bytes at sp0-84 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"reads frame bytes at sp0-88 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"reads frame bytes at sp0-92 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"reads frame bytes at sp0-96 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10046070,,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+10046070,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,float store to self->field_0x34 (docs/FLOAT_RULE.md),pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,image global 0x10329a08u,pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,a block-entry case re-points self; converted with XI_CAST(struct YmKeyFrame *),pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+100545a0,YmKeyFrame,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,image global 0x10329a08u,pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,a block-entry case re-points self; converted with XI_CAST(struct YmKeyFrame *),pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10054650,YmKeyFrame,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+100546f0,,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+100546f0,,image global 0x10329a08u,pointer width: 32-bit guest code moved addresses in ints
+100546f0,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100546f0,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+100546f0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100546f0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+100546f0,,a block-entry case re-points self; converted with XI_CAST(unsigned char *),pointer width: 32-bit guest code moved addresses in ints
+100546f0,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+100546f0,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+100546f0,,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+100547a0,,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+100547a0,,image global 0x10329a08u,pointer width: 32-bit guest code moved addresses in ints
+100547a0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100547a0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+100547a0,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+100547a0,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+100547a0,,a block-entry case re-points self; converted with XI_CAST(unsigned char *),pointer width: 32-bit guest code moved addresses in ints
+100547a0,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+100547a0,,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,image global 0x103295d8u,pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"dropped the guest stack probe cow_frame(g, sp0, 88): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"reads frame bytes at sp0-68 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"reads frame bytes at sp0-72 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"reads frame bytes at sp0-76 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"reads frame bytes at sp0-80 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"reads frame bytes at sp0-84 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1006d270,CMoProcessor,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1006d7e0,CMoProcessor,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10084100: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10084100: gives the callee its stack argument arg_0xc the word this call site pushed at [esp+0xc]: element 2 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10084100: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10084100: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x100fc510: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10151ad0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10151ad0: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10151ad0: drops the callee register output edi into pnx_callee_edi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10151ad0: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10151ad0: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10151ad0: gives the callee its register input df from the caller machine input in_df: the caller neither declares nor assigns that register, so the value at the call is the value it arrived with (the shim fills it from the Guest)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,0x10151ad0: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+10152490,,0x10151ad0: gives the callee its register input ecx from the caller local ecx,pointer width: 32-bit guest code moved addresses in ints
+10152490,,0x10151ad0: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+10152490,,0x10151ad0: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+10152490,,"0x10151ad0: gives the callee its register input esi from the caller machine input in_esi: the caller neither declares nor assigns that register, so the value at the call is the value it arrived with (the shim fills it from the Guest)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"3 COW_RET(site) statement(s) dropped: a native call pushes its own real return address, the guest had to be told the one it would return to",pointer width: 32-bit guest code moved addresses in ints
+10152490,,COW_IMG used as a value became the guest address 0x10480af0u,pointer width: 32-bit guest code moved addresses in ints
+10152490,,"callee 0x10151ad0 is a block-entry unit: gave its pnx_entry selector 0u and shifted the call sites values onto the parameters they belong to (the registry declares its inputs without the selector, so the value at position 0 was the callers first argument, not an entry choice)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,image global 0x103344b4u,pointer width: 32-bit guest code moved addresses in ints
+10152490,,"pass 55 prefer the installed callee: the site stated the address 0x10084100, the registry has it as CXiActor_IsWithinRadius, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"pass 55 prefer the installed callee: the site stated the address 0x100fc510, the registry has it as gcZoneCharID, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"pass 55 prefer the installed callee: the site stated the address 0x10151ad0, the registry has it as CTkTrade_AddSystemMessage, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,real cdecl to 0x10084100 (CXiActor_IsWithinRadius) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10152490,,real cdecl to 0x10151ad0 (CTkTrade_AddSystemMessage) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10152490,,real stdcall to 0x100fc510 (gcZoneCharID) with 0 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats COW_IMG(0x10480af0u) + xi_ld32(XI_PTR(unsigned char *, arg1) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats COW_IMG(0x10480af0u) + xi_ld32(XI_PTR(unsigned char *, eax)  as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld16 at offset +528",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +160",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +160",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+10152490,,3 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10152490,,a block-entry case re-points self; converted with XI_CAST(unsigned char *),pointer width: 32-bit guest code moved addresses in ints
+10152490,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10152490,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10152490,,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+10152490,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+10171440,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10171440,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x1001e760: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x1001e760: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x1001e760: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x1001e780: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x1001e780: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x1001e780: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x1001e780: gives the callee 0u for its register input fswx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x1001e780: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x1001e780: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x1001e780: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x1001e780: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x1001e780: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x1001e780: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x1001e780: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x101cd9a0: cow_call_regs passed 1 argument(s) in registers; the native call passes them positionally because that is what the callee declares,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x101cd9a0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x101d4310: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x101d4310: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,0x101d4310: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"0x101d4310: gives the callee its stack argument arg_0x4 the word this call site pushed at [esp+0x4]: element 0 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"7 COW_RET(site) statement(s) dropped: a native call pushes its own real return address, the guest had to be told the one it would return to",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"call through a runtime slot: xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (444)) used as the target of a cow_thiscall became a raw call over the value (slot 0x1bc as a function of 1 argument(s)). The lift wrote that helper because the guest instruction was a call through this value, so the value IS the address; there is no callee to look up, so the prototype was declared from the values this site pushed and the call goes through uintptr_t. Every value the helper named is passed",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"cow_call_regs to 0x101cd9a0: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,image global 0x103295d8u,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,image global 0x1032a3acu,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,image global 0x1032b15cu,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,image global 0x1032df40u,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,image global 0x104568fcu,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,passes edi to 0x1001e780 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,real cow_call_regs to 0x101cd9a0 (YkFurniture_YkFurniture_get_third_actor_model) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,real cow_thiscall to 0x1001e760 (Camera_SetPosition) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,real cow_thiscall to 0x1001e780 (Camera_SetTargetIfMoved) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,real cow_thiscall to 0x101d4310 (YkMyroom_HideOccluders) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats (XI_GLOBAL(uint32_t, 0x104568fcu)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +80",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats arg_0x4 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +2",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats ebx * 4u + self + xi_ld8(XI_PTR(unsigned char *, arg_0x4) +  as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +2",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +76",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +88",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +68",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +72",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +76",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +80",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +84",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +88",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats pnx_sp0 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -32",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats self + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) * 4u + (ar as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"treats xi_ld32(XI_PTR(unsigned char *, esi) + ( as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +444",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,7 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+101d4500,,a block-entry case re-points self; converted with XI_CAST(unsigned char *),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"dropped the guest stack probe cow_frame(g, sp0, 72): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"reads frame bytes at sp0-52 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"reads frame bytes at sp0-56 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"reads frame bytes at sp0-60 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,"reads frame bytes at sp0-64 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+101d4500,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10123970: cow_thiscall_cdecl to a fragment this generator has not made native became a RAW call (the form the cdecl family already uses). The callee is original code at that address, so in the 32-bit judge build the value is a real pointer; what the guest also put in the registers this helper fills - ecx - does NOT travel through a C call and was dropped rather than invented, which is why the judge and not this rule decides the row. no argument needed a crossing",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10123970: cow_thiscall_cdecl to a fragment this generator has not made native became a RAW call (the form the cdecl family already uses). The callee is original code at that address, so in the 32-bit judge build the value is a real pointer; what the guest also put in the registers this helper fills - self - does NOT travel through a C call and was dropped rather than invented, which is why the judge and not this rule decides the row. no argument needed a crossing",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e740: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e740: gives the callee its register input ecx from the caller local ecx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e740: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: drops the callee register output edi into pnx_callee_edi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e780: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e780: gives the callee its register input ecx from the caller local ecx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e780: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e780: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024e780: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: gives the callee its register input fswx from the caller machine input in_fswx: the caller neither declares nor assigns that register, so the value at the call is the value it arrived with (the shim fills it from the Guest)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024e780: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f070: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f070: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f070: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024f070: gives the callee its register input ecx from the caller local ecx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024f070: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: drops the callee register output ebx into pnx_callee_ebx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: drops the callee register output edi into pnx_callee_edi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: gives the callee 0u for its register input fswx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024f0d0: gives the callee its register input ebx from the caller local ebx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024f0d0: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024f0d0: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024f0d0: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1024f0d0: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1024f0d0: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10273d80: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10273d80: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10273d80: gives the callee its register input ecx from the caller local ecx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10273d80: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10274210: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10274210: drops the callee register output ebp into pnx_callee_ebp (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10274210: drops the callee register output ebx into pnx_callee_ebx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10274210: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x10274210: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10274210: gives the callee its register input ebp from the caller local ebp,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10274210: gives the callee its register input ebx from the caller local ebx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10274210: gives the callee its register input ecx from the caller local ecx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10274210: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10274210: gives the callee its register input edx from the caller local edx,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x10274210: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: drops the callee register output ebx into pnx_callee_ebx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: drops the callee register output edi into pnx_callee_edi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1027d130: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1027d130: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: gives the callee its register input fswx from the caller machine input in_fswx: the caller neither declares nor assigns that register, so the value at the call is the value it arrived with (the shim fills it from the Guest)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: gives the callee its stack argument arg_0x4 the word this call site pushed at [esp+0x4]: element 0 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: gives the callee its stack argument arg_0x8 the word this call site pushed at [esp+0x8]: element 1 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027d130: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1027d130: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1027d130: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,0x1027d130: gives the callee register input edx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"0x1027df90: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"14 COW_RET(site) statement(s) dropped: a native call pushes its own real return address, the guest had to be told the one it would return to",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,COW_IMG used as a value became the guest address 0x1024f2e0u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,COW_IMG used as a value became the guest address 0x10389438u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"callee 0x1024e780 is a block-entry unit: gave its pnx_entry selector 0u and shifted the call sites values onto the parameters they belong to (the registry declares its inputs without the selector, so the value at position 0 was the callers first argument, not an entry choice)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"callee 0x1027d130 is a block-entry unit: gave its pnx_entry selector 0u and shifted the call sites values onto the parameters they belong to (the registry declares its inputs without the selector, so the value at position 0 was the callers first argument, not an entry choice)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"cow_call_regs to 0x1027d130: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"cow_call_regs to 0x1027df90: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x103295d8u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1032a3e0u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1032a3f0u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1032b074u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1032c9a4u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1032df90u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1032df98u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x10331360u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1033bf74u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1033cd64u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,image global 0x1033cd68u,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"no load: the callee IS the address 0x1024f2e0, so the site states the callee itself rather than a word holding it (pass 55 asks the registry whether that address is one of our native units and makes a real call when it is; only when it is not does the call reach the original code at that address in the judge build): calls through COW_IMG(0x1024f2e0u) as a function of 1 argument(s) (the target is stated at the site, not through a local). no load: the callee IS the address 0x1024f2e0, so the site states the callee itself rather than a word holding it (pass 55 asks the registry whether that address is one of our native units and makes a real call when it is; only when it is not does the call reach the original code at that address in the judge build) The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"pass 55 prefer the installed callee: the site stated the address 0x1024e740, the registry has it as StAvatar_SetFlagsBoth, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"pass 55 prefer the installed callee: the site stated the address 0x1024e780, the registry has it as StAvatarControlCameraUpdate, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"pass 55 prefer the installed callee: the site stated the address 0x1024f070, the registry has it as StAvatar_GetCameraMatrix, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"pass 55 prefer the installed callee: the site stated the address 0x10252ec0, the registry has it as StTrigger_FindIndexAtLeast, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"pass 55 prefer the installed callee: the site stated the address 0x10273d80, the registry has it as Chasm_ApplyAtCurrentIndex, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"pass 55 prefer the installed callee: the site stated the address 0x10274210, the registry has it as SqVec_Relink, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,passes (uint32_t)(uintptr_t)(pnx_sp0 +  to 0x1024f0d0 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,passes ecx to 0x1024f0d0 as unsigned char * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,passes t62 to 0x1027df90 as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cdecl to 0x1024e740 (StAvatar_SetFlagsBoth) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cdecl to 0x1024e780 (StAvatarControlCameraUpdate) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cdecl to 0x1024f070 (StAvatar_GetCameraMatrix) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cdecl to 0x10252ec0 (StTrigger_FindIndexAtLeast) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cdecl to 0x10273d80 (Chasm_ApplyAtCurrentIndex) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cdecl to 0x10274210 (SqVec_Relink) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cow_call_regs to 0x1027d130 (SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cow_call_regs to 0x1027df90 (Chn_GetSubIndex) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,real cow_thiscall_cdecl to 0x1024f0d0 (StAvatar_UpdateHeading) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats COW_IMG(0x10389438u) + ebx * 4u + xi_ld32(XI_PTR(unsigned ch as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats COW_IMG(0x10389438u) + xi_ld32(XI_PTR(unsigned char *, eax)  as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats eax * 0xd8u + xi_ld32(XI_PTR(unsigned char *, esi) + (672))  as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +644",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +660",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +672",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +136",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +140",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +144",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +156",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +136",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +140",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +144",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +156",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats xi_ld32(XI_PTR(unsigned char *, eax * 0x as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats xi_ld32(XI_PTR(unsigned char *, xi_ld32( as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats xi_ld32(XI_PTR(unsigned char *, xi_ld32( as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"treats xi_ld32(XI_PTR(unsigned char *, xi_ld32( as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,14 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,a block-entry case re-points self; converted with XI_CAST(unsigned char *),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"caller word sp0+0x4 is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"dropped the guest stack probe cow_frame(g, sp0, 84): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-20 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-24 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-32 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-36 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-40 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-48 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-52 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-56 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads frame bytes at sp0-60 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1024e2a0,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"2 COW_RET(site) statement(s) dropped: a native call pushes its own real return address, the guest had to be told the one it would return to",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"pass 55 prefer the installed callee: the site stated the address 0x1027a720, the registry has it as vec4_copy, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"pass 55 prefer the installed callee: the site stated the address 0x1027b080, the registry has it as SqQuatMul_NegateInPlace, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,passes (uint32_t)(uintptr_t)(pnx_sp0 +  to 0x1027a720 as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,passes t1 to 0x1027a720 as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,real cdecl to 0x1027a720 (vec4_copy) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,real cdecl to 0x1027b080 (SqQuatMul_NegateInPlace) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats t6 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats t6 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"treats t6 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,2 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"dropped the guest stack probe cow_frame(g, sp0, 36): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"reads frame bytes at sp0-12 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"reads frame bytes at sp0-16 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"reads frame bytes at sp0-20 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+1027b0a0,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+1027f000,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+10280160,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10280160,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+10296640,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+10296640,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102b4470: gives the callee 0u for its register input fswx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102b4470: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102b4470: gives the callee its stack argument arg_0x4 the word this call site pushed at [esp+0x4]: element 0 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102b4470: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102b4470: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102bc2d0: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,0x102bc2d0: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,0x102bc2d0: gives the callee its register input esi from the caller local esi,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102bc2d0: gives the callee its stack argument arg_0x4 the word this call site pushed at [esp+0x4]: element 0 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102bc2d0: gives the callee its stack argument arg_0x8 the word this call site pushed at [esp+0x8]: element 1 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102bc2d0: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x102bc2d0: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x10312cd0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x10312cd0: gives the callee 0u for pnx_fcw: its own unit never reads it outside the declaration, so the value cannot reach a branch, a store or a return",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,0x10312cd0: gives the callee its register input eax from the caller local eax,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x10312cd0: gives the callee its x87 slot pnx_st as the scratch local &pnx_callee_st (its header declares double *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"0x10312cd0: gives the callee its x87 slot pnx_top as the scratch local &pnx_callee_top (its header declares unsigned *, so the callee writes it and this unit never reads it)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"5 COW_RET(site) statement(s) dropped: a native call pushes its own real return address, the guest had to be told the one it would return to",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"cow_call_regs to 0x102b4470: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"cow_call_regs to 0x102bc2d0: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x103295d8u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x1032961cu,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x10329a08u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x1032ab90u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x1032abc8u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x10337d24u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x10340be4u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x109f8244u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,image global 0x109f8248u,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"pass 55 prefer the installed callee: the site stated the address 0x10312cd0, the registry has it as free_CIpow_10312cd0, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,real cow_call_regs to 0x102b4470 (sqshSuQuadMeshPrepareControlPoints_do__CIpow_shared_step) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+102bb630,,real cow_call_regs to 0x102bc2d0 (sqshQuadMeshCalcVertexIndices_float_math_routine) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+102bb630,,real stdcall to 0x10312cd0 (free_CIpow_10312cd0) with 0 argument(s),pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats arg_0x10 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats eax * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-64)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats eax * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-96)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats eax * 4u + ecx + (uint32_t)(uintptr_t)(pnx_sp0 + (-64)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebp as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebp as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -4",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebp as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -8",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +100",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +104",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +108",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +112",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +116",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +120",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +124",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +128",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +132",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +136",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +140",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +144",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +148",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +152",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +156",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +160",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +164",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +168",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +172",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +176",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +96",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats ecx * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-64)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats edx * 4u + (uint32_t)(uintptr_t)(pnx_sp0 + (-80)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats loc_6c + xi_ld32(pnx_sp0 + (-112)) * 4u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats pnx_sp0 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -108",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t32 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t32 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t33 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t33 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t33 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t6 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t6 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,5 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"caller word sp0+0x8 is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"caller word sp0+0xc is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"dropped the guest stack probe cow_frame(g, sp0, 156): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-104 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-108 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-112 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-116 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-120 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-124 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-128 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-132 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads frame bytes at sp0-136 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+102bb630,,"writes its own argument word sp0+0xc; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,COW_IMG used as a value became the guest address 0x10343d24u,pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,COW_IMG used as a value became the guest address 0x10343d78u,pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,COW_IMG used as a value became the guest address 0x10343d7cu,pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,image global 0x10343d20u,pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + ebp as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + ebx as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + edx as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + esi as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + loc_1244 as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + t17 as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + t18 as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + xi_ld32(pnx_sp0 + (-4652)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + xi_ld32(pnx_sp0 + (-4660)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax + xi_ld32(pnx_sp0 + (-4684)) as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -12",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -4",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -8",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -12",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -4",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -8",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats t23 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset -12",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats t23 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset -16",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats t23 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset -20",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats t23 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset -24",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats xi_ld32(pnx_sp0 + (-4688)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats xi_ld32(pnx_sp0 + (-4688)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"treats xi_ld32(pnx_sp0 + (-4688)) as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"dropped the guest stack probe cow_frame(g, sp0, 4712): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4652 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4656 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4660 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4664 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4668 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4672 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4676 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4680 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4684 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4688 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4692 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4696 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4700 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4704 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,"reads frame bytes at sp0-4708 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cc6d0,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+102cea40,,COW_IMG used as a value became the guest address 0x103449d4u,pointer width: 32-bit guest code moved addresses in ints
+102cea40,,COW_IMG used as a value became the guest address 0x10344a28u,pointer width: 32-bit guest code moved addresses in ints
+102cea40,,image global 0x103449d0u,pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +184",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +188",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +192",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +196",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +552",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +556",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +560",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +564",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +188",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +192",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +196",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +552",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +556",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +560",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +564",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -4",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -8",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -4",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats edx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset -8",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"caller word sp0+0x4 is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"reads frame bytes at sp0-16 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"reads frame bytes at sp0-20 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"reads frame bytes at sp0-24 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102cea40,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x103295d8u,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x1032a1acu,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x1032a378u,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x1032d3dcu,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x10337190u,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x10343990u,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x103456f8u,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x103456fcu,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,image global 0x10345700u,pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats eax + esi as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ebp as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ebp as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ebp as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -16",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset -60",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset -64",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +64",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +68",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -60",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -64",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +2916",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +2956",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +2952",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +2956",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"caller word sp0+0x4 is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"dropped the guest stack probe cow_frame(g, sp0, 36): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads frame bytes at sp0-12 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads frame bytes at sp0-20 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads frame bytes at sp0-24 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads frame bytes at sp0-28 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads frame bytes at sp0-32 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"reads the guest FSW (C0-C3 and the x87 exception bits) as the machine values at entry, not as this unit left them (layout/cow_rise.h:80)",pointer width: 32-bit guest code moved addresses in ints
+102d2440,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg4 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,"treats arg4 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d6428,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"0x10314508: the call site carries 3 value(s) but free_finite_10314508 declares 1 input(s) and its header declares 1 parameter(s), so the native call passes the leading 1 - the helper list is left-to-right in C source order (vendor layout/cow_call.h: the LAST one pushed in the assembly is the FIRST argument), which makes this a reading of the callee and not a trim. The 2 dropped value(s) (cow_dhi(d55), cow_f2bits(loc_58_f)) are words the guest pushed that this callee does not read as parameters; who pops them is now the C compiler, as it already is for cow_call_regs",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"1 COW_RET(site) statement(s) dropped: a native call pushes its own real return address, the guest had to be told the one it would return to",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"no load: the callee IS the address 0x10314508, so the site states the callee itself rather than a word holding it (pass 55 asks the registry whether that address is one of our native units and makes a real call when it is; only when it is not does the call reach the original code at that address in the judge build): left the call through COW_IMG(0x10314508u) alone (an argument still carries guest plumbing)",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,real cow_cdecl to 0x10314508 (free_finite_10314508) with 1 argument(s),pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats arg_0xc as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"treats t7 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,1 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"caller word sp0+0xc is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-12 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-20 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-36 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-40 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-44 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-48 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-52 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-56 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-64 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-68 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-72 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-76 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-80 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-84 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-88 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"reads frame bytes at sp0-96 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102d745b,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+102d745b,,"writes its own argument word sp0+0xc; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102d94b7,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f4389,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg1 as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +16",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +20",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +24",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +28",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +40",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +44",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +48",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +52",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +56",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +60",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,"treats arg3 as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f4473,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ebx + esi * 4u + 0x10u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ebx + esi * 4u + 0x40u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx + esi * 4u + 0x40u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx + esi * 4u + 0x44u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx + esi * 4u + 0x48u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx + esi * 4u + 0x4cu as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edi * 4u + edx + 0x10u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edi * 4u + edx + 0x20u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edi * 4u + edx + 0x30u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edi * 4u + edx + 0x40u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edx + esi * 4u + 0x10u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edx + esi * 4u + 0x20u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edx + esi * 4u + 0x30u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats edx + esi * 4u + 0x40u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"dropped the guest stack probe cow_frame(g, sp0, 88): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"reads frame bytes at sp0-72 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"reads frame bytes at sp0-76 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"reads frame bytes at sp0-80 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f461b,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+102f461b,,"writes its own argument word sp0+0xc; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats ebx as an address (the guest kept a pointer in an int); the boundary macro at that point, stf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +12",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +4",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats ecx as an address (the guest kept a pointer in an int); the boundary macro at that point, ldf32 at offset +8",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats edx + esi * 4u + 0x10u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats edx + esi * 4u + 0x20u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats edx + esi * 4u + 0x30u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats edx + esi * 4u + 0x40u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"treats esi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"dropped the guest stack probe cow_frame(g, sp0, 92): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"reads frame bytes at sp0-76 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"reads frame bytes at sp0-80 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,"reads frame bytes at sp0-84 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102f46fe,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
