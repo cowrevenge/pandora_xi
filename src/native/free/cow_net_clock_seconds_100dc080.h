@@ -3,5 +3,5 @@
 #include "xi_native.h"
 #include "classes.h"
 #include "constants.h"
-typedef struct CowFrameNetClock PnxFrameNetClock;
+typedef struct PnxCowFrameNetClock PnxFrameNetClock;
 uint32_t cow_net_clock_seconds(void);

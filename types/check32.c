@@ -1400,17 +1400,17 @@ _Static_assert(offsetof(struct ChimeTask, field_0x34) == 0x34, "ChimeTask.field_
 _Static_assert(offsetof(struct ChimeTask, field_0x38) == 0x38, "ChimeTask.field_0x38");
 _Static_assert(offsetof(struct ChimeTask, field_0x3c) == 0x3c, "ChimeTask.field_0x3c");
 /* CowFrameNetClock (11 fields, size 88) */
-_Static_assert(offsetof(struct CowFrameNetClock, tick_last) == 0x0, "CowFrameNetClock.tick_last");
-_Static_assert(offsetof(struct CowFrameNetClock, frame_ms_copy) == 0x4, "CowFrameNetClock.frame_ms_copy");
-_Static_assert(offsetof(struct CowFrameNetClock, ms_since_frame) == 0x8, "CowFrameNetClock.ms_since_frame");
-_Static_assert(offsetof(struct CowFrameNetClock, seconds) == 0xc, "CowFrameNetClock.seconds");
-_Static_assert(offsetof(struct CowFrameNetClock, ms_accum) == 0x10, "CowFrameNetClock.ms_accum");
-_Static_assert(offsetof(struct CowFrameNetClock, field_0x18) == 0x18, "CowFrameNetClock.field_0x18");
-_Static_assert(offsetof(struct CowFrameNetClock, field_0x40) == 0x40, "CowFrameNetClock.field_0x40");
-_Static_assert(offsetof(struct CowFrameNetClock, field_0x4a) == 0x4a, "CowFrameNetClock.field_0x4a");
-_Static_assert(offsetof(struct CowFrameNetClock, tick_wrap_count) == 0x4c, "CowFrameNetClock.tick_wrap_count");
-_Static_assert(offsetof(struct CowFrameNetClock, tick_ms) == 0x50, "CowFrameNetClock.tick_ms");
-_Static_assert(offsetof(struct CowFrameNetClock, marked_alive) == 0x54, "CowFrameNetClock.marked_alive");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, tick_last) == 0x0, "CowFrameNetClock.tick_last");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, frame_ms_copy) == 0x4, "CowFrameNetClock.frame_ms_copy");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, ms_since_frame) == 0x8, "CowFrameNetClock.ms_since_frame");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, seconds) == 0xc, "CowFrameNetClock.seconds");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, ms_accum) == 0x10, "CowFrameNetClock.ms_accum");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, field_0x18) == 0x18, "CowFrameNetClock.field_0x18");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, field_0x40) == 0x40, "CowFrameNetClock.field_0x40");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, field_0x4a) == 0x4a, "CowFrameNetClock.field_0x4a");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, tick_wrap_count) == 0x4c, "CowFrameNetClock.tick_wrap_count");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, tick_ms) == 0x50, "CowFrameNetClock.tick_ms");
+_Static_assert(offsetof(struct PnxCowFrameNetClock, marked_alive) == 0x54, "CowFrameNetClock.marked_alive");
 /* FDtCondition (6 fields, size 64) */
 _Static_assert(offsetof(struct FDtCondition, field_0x4) == 0x4, "FDtCondition.field_0x4");
 _Static_assert(offsetof(struct FDtCondition, field_0xc) == 0xc, "FDtCondition.field_0xc");

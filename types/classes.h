@@ -2169,7 +2169,7 @@ struct ChimeTask {
 } PANDORA_PACKED;
 
 /* class CowFrameNetClock | fields=11 | size=88 | size_source=derived(partial) | parent=- | name_sources=code,vendor:structs.h | class_source=vendor:structs.h */
-struct CowFrameNetClock {
+struct PnxCowFrameNetClock {
     uint32_t tick_last;
     uint32_t frame_ms_copy;
     uint32_t ms_since_frame;

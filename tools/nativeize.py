@@ -3117,6 +3117,39 @@ _HAND_TYPED120 = None
 _HAND_CONSTS120 = None
 
 
+_LAYOUT_MAP125 = None
+
+
+def layout_map():
+    """{class: struct tag} for the typed classes whose tag types/gen_classes.py had to rename (PASS 125).
+
+    The judge prover compiles cow_<entry>.c, which #includes the vendor's layout/cow.h (and through it
+    layout/structs.h), and then OUR unit's .c, whose .h #includes the classes.h that gen_classes wrote. C allows
+    one definition of a struct tag per translation unit, so a class the vendor also names - CowFrameNetClock is
+    the first - has to be emitted under a different tag, and the pair is published in types/tag_map.json by the
+    SAME run that wrote the header. Reading that file, rather than assuming the class name is the tag, is the
+    whole rule; an absent or unreadable map means nothing was renamed, which is exactly yesterday's behaviour.
+    """
+    global _LAYOUT_MAP125
+    if _LAYOUT_MAP125 is None:
+        try:
+            m = json.load(open(os.path.join(ROOT, 'types', 'tag_map.json'), encoding='utf-8'))
+            _LAYOUT_MAP125 = m if isinstance(m, dict) else {}
+        except Exception:                                        # noqa: BLE001
+            _LAYOUT_MAP125 = {}
+    return _LAYOUT_MAP125
+
+
+def layout_tag(cls):
+    """The struct tag that actually exists in types/classes.h for a class we typed."""
+    if not cls:
+        return cls
+    tag = layout_map().get(cls)
+    if isinstance(tag, str) and re.fullmatch(r'[A-Za-z_][A-Za-z_0-9]*', tag):
+        return tag
+    return cls
+
+
 def hand_typed_classes():
     """{class: {member name: offset}} for every struct types/gen_classes.py emitted; {} when unreadable.
 
@@ -3238,7 +3271,7 @@ def _hand_type_of(cls, typed):
         return None
     if re.match(r'^Cow[A-Z]', cls):
         return 'Pnx' + cls[3:]
-    return 'struct %s' % cls
+    return 'struct %s' % layout_tag(cls)
 
 
 def hand_cross_model(text):
@@ -3561,7 +3594,7 @@ def adopt_hand_model(entry, txt, registry=None):
         # the model names a class WE typed, and its name begins with Cow, which the classifier refuses in a
         # native unit. Declare the alias here, in the header the model already includes, so the unit reaches the
         # struct gen_classes emitted without the tell weakening or the layout being renamed.
-        typedefs.append('typedef struct %s %s;\n' % (_c120, 'Pnx' + _c120[3:]))
+        typedefs.append('typedef struct %s %s;\n' % (layout_tag(_c120), 'Pnx' + _c120[3:]))
     typedef_block = '\n'.join(typedefs)
     if not model:
         return None
@@ -3668,6 +3701,7 @@ def adopt_hand_model(entry, txt, registry=None):
            'typed_class': False, 'block_entries': False,
            'arg_types': [_ty(p) for p in argl], 'n_plain': len(argl), 'n_stack': 0,
            'n_in': 0, 'n_outs': 0, 'ret': 'void' if rtype == 'void' else 'u32'}
+    _tag_note125(entry, '', None, native, header)
     return native, header, shim, '', sig
 
 
@@ -4805,7 +4839,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # model in it, and it is what unblocks the callees nobody ever tried.
     untyped_self = self_var if (cls_name == '' and self_var) else None
 
-    types.update({self_var: ('unsigned char *' if untyped_self else 'struct %s *' % cls_name)}
+    types.update({self_var: ('unsigned char *' if untyped_self
+                             else 'struct %s *' % layout_tag(cls_name))}
                  if self_var else {})
     for pn in param_names:
         if self_var and pn == self_var:
@@ -5941,7 +5976,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 # the position the lift put it in, and skip the g-> marshalling below
                 _sd = True
                 _a.append('unsigned char *%s' % pn if untyped_self
-                            else 'struct %s *%s' % (cls_name, pn))
+                            else 'struct %s *%s' % (layout_tag(cls_name), pn))
                 continue
             if pn in ptr_params:
                 # the body proved it is an address; declare the pointer and let the shim do the
@@ -5956,10 +5991,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     _m.append('    unsigned char *%s = XI_PTR(unsigned char *, g->%s);'
                                  % (self_var, self_reg))
             else:
-                _a.append('struct %s *%s' % (cls_name, self_var))
+                _t125 = layout_tag(cls_name)
+                _a.append('struct %s *%s' % (_t125, self_var))
                 if self_reg:
                     _m.append('    struct %s *%s = XI_CAST(struct %s *, g->%s);'
-                                 % (cls_name, self_var, cls_name, self_reg))
+                                 % (_t125, self_var, _t125, self_reg))
         for v, off in stack_args_vars:
             _a.append('uint32_t %s' % v)
             _m.append('    const uint32_t %s = rd32(g->esp + 0x%xu);' % (v, off))
@@ -7706,7 +7742,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # `struct X *` (0x10057bd0, MSVC C2197 too many arguments, pass 16)
         if self_var and p == self_var and _self_declared:
             return (('XI_PTR(unsigned char *, %s)' % p) if untyped_self
-                    else 'XI_CAST(struct %s *, %s)' % (cls_name, p))
+                    else 'XI_CAST(struct %s *, %s)' % (layout_tag(cls_name), p))
         return ('XI_PTR(uint32_t *, %s)' % p) if p in ptr_params else p
 
     _argv = ', '.join((['pnx_entry'] if block_entries else [])
@@ -7788,6 +7824,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return None, None, None, ('the rewritten body declares %s only inside a comment and uses it in '
                                   'code (a pass consumed a comment marker and the text after it)'
                                   % ', '.join(_swallowed))
+    _tag_note125(entry, cls, hazards, native, header)
     return native, header, shim, '', sig
 
 
@@ -8020,6 +8057,30 @@ def find_call_sites(text):
 CALL0 = re.compile(r'\b(cow_stdcall|cow_cdecl|cow_thiscall|cow_thiscall_cdecl)\(\s*g\s*,\s*'
                    r'COW_IMG\(\s*0x([0-9a-fA-F]+)u?\s*\)\s*,\s*0u?\s*\)')
 REGISTRY = os.path.join(ROOT, 'notes', 'native_registry.json')
+
+
+def _tag_note125(entry, cls, hazards, *texts):
+    """Record, per unit, that it names a struct tag types/gen_classes.py had to rename (PASS 125).
+
+    Claimed only where the rendered text really contains the tag - the header as well as the body, because the
+    tag reaches a unit through the alias it declares (`typedef struct PnxCowFrameNetClock PnxFrameNetClock;`),
+    not through the statements. Both hazard lists are written: the ordinary path flushes `hazards` into
+    UNIT_HAZARDS long before the final assembly, and the hand-written-model path never had such a list at all.
+    """
+    for _c, _t in sorted(layout_map().items()):
+        if _c == _t:
+            continue
+        if not any(re.search(r'(?<![\w.])struct\s+%s\b' % re.escape(_t), x or '') for x in texts):
+            continue
+        _txt = ('names the class %s as `struct %s`: types/gen_classes.py emits that tag because the vendor '
+                'declares `struct %s` in a header that shares the judge prover translation unit '
+                '(cow_<entry>.c includes layout/cow.h and this unit includes classes.h) and C allows one '
+                'definition of a tag; types/tag_map.json is the pair this unit was rendered against'
+                % (_c, _t, _c))
+        if hazards is not None and _txt not in hazards:
+            hazards.append(_txt)
+        if (entry, cls, _txt) not in UNIT_HAZARDS:
+            UNIT_HAZARDS.append((entry, cls, _txt))
 
 
 def load_registry():
