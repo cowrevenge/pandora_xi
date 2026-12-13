@@ -5426,6 +5426,59 @@ or a slot` (58); `touches [sp0], the return address` (50); the reverse tail-retu
 `callee_never_writes_reg('eax')` plus the shim-seeded `out_eax` before `return *out_eax` is more than a guess.
 
 <!-- PANDORA-PASS-96:END -->
+<!-- PANDORA-PASS-97:BEGIN -->
+
+## Pass 97 - `self` decides the object only when it is an unbound name in the code (+37 native)
+
+**Why this class.** After pass 96 the largest live mechanism whose refusal said nothing was
+**ambiguous this pointer (49 not-installed rows)**, whose recorded reason was literally
+
+    ambiguous this pointer ()
+
+an empty cause. A refusal that cannot say why is not a decision, it is a shrug - and the goal's own rule
+that unknowns are listed, never guessed, applies to the refusal text before it applies to the code.
+
+**What the 49 rows actually were.** build/selflines_97.py read the lifted body of every one of them instead
+of trusting the label. **8** refuse because of lifted **prose** - the machine-lifted comment says
+`ecx is the object/self` and the rule was matching the word anywhere in the body. **43** declare it as an
+ordinary local:
+
+    const uint32_t self = rd32(COW_IMG(0x106218FCu));
+
+a *bound* self: the object was loaded from a named global, so there is no ambiguity at all - the candidate
+is that value. Only an **unbound** `self` (mentioned, never declared, never supplied) is honest evidence that
+the object is genuinely missing. This is pass 17's lesson about register lookups - match the assignment, not
+the mention - applied one level up, to the decision itself rather than to a single register.
+
+**The change.** The rule blanks comments and strings before it looks for the word, so prose cannot decide
+anything; it treats a declared local as bound; and it only refuses when `self` is mentioned and unbound, at
+which point the refusal finally **names the reason**.
+
+**Controls (seven arms, all pass).** Population 49; **asked 49, ships clean 37, and all 37 only because of
+the rule**, 0 regressions; the **shape arm inspects what the rule changed in 45 rows - 39 declare `self` as
+a local and 6 have no `self` at all, 0 defects** (a row where the word only ever appeared in prose is exactly
+as it should be); the **predicate arm asks the shipping decision function**, confirming 2 rows are still
+refused and *every one of them with a cause in the string*, plus 10 of the first 10 confirmed refused with the
+rule off - the arm has to be able to say no; can-fail 59 rows that shipped clean with the rule off stayed
+byte-identical, 0 moved; **40 installed gold units byte-identical**; 20 compile attempts at x64 and x86,
+0 failed.
+
+**Release and residue.** 37 units released from the 49 asked; **8 withdrawn at the gate**, all with the
+same honest verdict - `not native: sp0 slot` - i.e. the self rule let them past the object decision and the
+classifier then found a stack slot still modelled through esp. Those 8 are **listed with the vendor lift as
+their reference** (notes/PASS97A_LISTED.csv), not shipped, and they are the first named item for the next
+pass.
+
+**Next, in order.** the eight `sp0 slot` rows (this class's own residue, so it comes before a new class per
+the goal's rule); the two rows withdrawn at pass 96 whose generated headers collide with the host C library
+(`fseek_10313d30`, `ftell_10313de9` - `conflicting types`); `in_fcw/out_fcw` (34) on callee 0x102e2005, which
+needs the per-unit fcw model measured on the **rewritten** body; `esp used beyond a push or a slot` (58);
+`touches [sp0], the return address` (50); `a tail call leaves N register output(s)` (21, pass 88's residue);
+the reverse tail-return direction (22), which still needs `callee_never_writes_reg('eax')` plus the
+shim-seeded `out_eax` before `return *out_eax` is more than a guess.
+
+<!-- PANDORA-PASS-97:END -->
+
 
 
 
