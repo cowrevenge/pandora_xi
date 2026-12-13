@@ -404288,6 +404288,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1031b1c5": {
+  "arg_types": [
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_fload_withFB_1031b1c5_1031b1c5.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_fload_withFB_1031b1c5",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1031b208": {
   "arg_types": [
    "uint32_t",
@@ -405380,6 +405399,30 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1031df9e": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_fload_1031df9e_1031df9e.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 3,
+  "name": "free_fload_1031df9e",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1031e10a": {
   "arg_types": [],
   "block_entries": false,
@@ -405603,6 +405646,75 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "1031e596": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "free_fdiv_sti_core_1031e596_1031e596.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_fdiv_sti_core_1031e596",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1031e7d1": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "free_safe_fdivr_1031e7d1_1031e7d1.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_safe_fdivr_1031e7d1",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1031e9ec": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": true,
+  "header": "free_adj_fprem_1031e9ec_1031e9ec.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_adj_fprem_1031e9ec",
+  "ret": "f64",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "1031ed6b": {
   "arg_types": [
