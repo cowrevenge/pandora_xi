@@ -54,8 +54,8 @@ moved; **40 installed gold units byte-identical**; 14 compile attempts at x64 an
 failed.
 
 **Two instrument slips, both mine, both fixed in the instrument before the rule was believed.** The patch
-script opened its replacement block with `'''` and closed it with `"""` (caught by the script's own
-`compile()` gate, nothing written); and the shape arm walked all 20,060 registry entries per row and had a
+script opened its replacement block with one triple-quote spelling and closed it with the other (caught by
+the script's own `compile()` gate, nothing written); and the shape arm walked all 20,060 registry entries per row and had a
 dead `CLAUSE.search((rev or '') and '' or '')` line left from an earlier draft - it now indexes callee names
 once, the fix pass 93 had already taught me.
 

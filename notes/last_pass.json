@@ -1,35 +1,35 @@
 {
-  "class": "pass 93 the tail-call positional family (110 live rows): the callee own adapter statement names the word, and because the call is a jmp it is read from this unit own frame",
-  "native_delta": 14,
+  "class": "pass 94 the bridge over-supply class (147 live rows): pass 52 left-to-right reading applied to the bridge path, trimmed only where the callee own header agrees",
+  "native_delta": 68,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 39,
-  "units_released": 14,
-  "withdrawn": 0,
+  "rows_asked": 105,
+  "units_released": 68,
+  "withdrawn": 11,
   "measured": {
-    "ships_clean": 14,
-    "only_because_of_rule": 14,
+    "ships_clean": 49,
+    "only_because_of_rule": 49,
     "regressions": 0,
     "gold_byte_identical": "40/40",
-    "compile_attempts": "12 at x64 and x86, 0 failed",
+    "compile_attempts": "14 at x64 and x86, 0 failed",
     "can_fail": "59 identical, 0 moved",
-    "shape": "14 changed rows, 25 frame reads, each justified by the callee text"
+    "predicate": "20 rows the guards exclude stayed refused and identical"
   },
   "board": {
-    "native": 20001,
+    "native": 20069,
     "universe": 21505,
-    "native_pct": 93.0,
+    "native_pct": 93.3,
     "judged_gold": 4846,
-    "dll": "LINKED (20,789 objects)",
+    "dll": "LINKED (20,864 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20179
+    "units_on_disk": 20247
   },
-  "findings": "The class was missing a route, not values. A cow_tailcall site carries no push list (a jmp), so the pool gate refused it, while the callee lifted adapter states where each declared parameter lives (arg1 = rd32(sp0 + 0x4u), and the lift spells it as a sum: rd32((uint32_t)(sp0 + 4u + 0x4u))). A jmp does not touch esp, so those words are still in THIS unit frame - pass 78 reads exactly that, but only for a bridge and only for a name spelled arg_0xN. Added the offset reader (one admitted shape, fail closed, cached), the tail-call naming in fill_reg_tail with the frame span moved with the access, and two wiring fixes: the direct path never passed tail_frame, and pass 91 gate did not admit cow_tailcall although a jmp is exactly the case where the site cannot carry the words. 14 of 14 ships attributable, 0 regressions, 40 gold byte-identical. Four instrument bugs of mine were caught before the rule was believed: a non-capturing group whose IndexError my own except swallowed (predicate arm), an indentation slip that unbound need (can-fail arm), a shape arm blaming the units own push bookkeeping for the rule (fixed to inspect callee argument lists), and a joined docstring stopped by the patch scripts compile gate.",
-  "choices": "Read the offset from the callee own adapter statement instead of inferring it from the parameter POSITION, and admit one narrow shape with everything else returning None, so an unusual expression keeps the honest refusal. Keep the frame buffer bookkeeping with the invented access rather than letting it compile into an overrun. Delegate at two gates rather than naming values in the gates, so fill_reg_tail keeps the right of refusal with its own reason. Vendor read only; every release gated at both widths; native and judged separate.",
-  "next": "Tail-call return shape (10 rows: callee u32 vs unit void is a call with the value discarded; the reverse needs pass 88 callee_never_writes_reg plus the shim-seeded out_eax - two rules); tail register outputs the callee does not declare (8); esp used beyond a push or a slot (58); an indirect bridge with a LITERAL target (55); touches [sp0] (50); ambiguous this pointer (42); in_fcw/out_fcw (34).",
-  "recorded_at": "2026-12-14 00:55 JST",
-  "recorded_at_commit": "31fbf03c"
+  "findings": "The bridge path refused the over-supply direction that pass 52 already answers for the call helpers, although the vendor states the same left-to-right order for the helper list. Applied the trim with three guards: surplus within OVERSUPPLY_MAX (45 of 147 rows are mis-read sites beyond it), the callee own generated header must declare exactly the counted number of plain parameters (10 rows disagree and keep refusing), and the drop comes only off the end of the pushed words, never the head that carries the object and the entry selector. 49 of 49 ships attributable, 0 regressions, 40 gold byte-identical, and the arm that mattered most asked 20 rows the guards EXCLUDE to stay refused with identical text, so the widening cannot leak. Two instrument slips of mine (a mismatched triple-quote closed by the patch compile gate, and a shape arm walking 20,060 registry entries per row plus a dead clause line) were fixed in the instrument, not argued around.",
+  "choices": "Reuse pass 52 established reading instead of inventing a bridge-specific rule, and require the callee header to agree with the registry counter before trimming, because without that the guard is arithmetic dressed as evidence. Keep the under-supply twin refused (it is a different claim and is priced separately). Judge-semantics question deferred honestly: the tail call where the callee returns a value and this unit returns void is NOT shipped until the judge code says whether eax is compared against a void contract. Vendor read only; every release gated at both widths; withdrawn rows listed not shipped; native and judged reported separately.",
+  "next": "Tail-call return shape (38 rows; 16 need the void-contract comparison semantics read from the judge code, 22 need out_eax plus the never-writes-eax proof or stay refused); bridge callee parameter arg_0x4 is neither a register slot (28); in_fcw/out_fcw (34) on callee 0x102e2005; esp used beyond a push or a slot (58); touches [sp0] (50); ambiguous this pointer (42) which records no cause at all and must first be made to say why.",
+  "recorded_at": "2026-12-14 01:10 JST",
+  "recorded_at_commit": "7a73b233"
 }
