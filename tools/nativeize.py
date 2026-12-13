@@ -4666,6 +4666,29 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             changed = True
         if not changed:
             break
+    # PASS 70: an indirect bridge that SURVIVED is a fact worth naming. Before this, those rows reached
+    # the census as a shape with no cause, which is the unusable bucket this file's own comment at the
+    # gate already complains about; the target expression goes in so the next pass can plan against it
+    # instead of re-deriving it from vendor text.
+    for _m70 in re.finditer(r'\bcow_bridge_indirect\s*\(', out):
+        _i70 = _m70.end() - 1
+        _d70, _j70 = 0, _i70
+        while _j70 < len(out):
+            if out[_j70] == '(':
+                _d70 += 1
+            elif out[_j70] == ')':
+                _d70 -= 1
+                if _d70 == 0:
+                    break
+            _j70 += 1
+        if _j70 >= len(out):
+            continue
+        _a70 = split_args(out[_i70 + 1:_j70])
+        _tt70 = re.sub(r'\s+', ' ', _a70[1].strip())[:60] if len(_a70) > 1 else '?'
+        problems.append('an indirect bridge to a target this pass cannot name (%s): a native unit must '
+                        'call a function the compiler can see, so only a literal target becomes a real '
+                        'call' % _tt70)
+
     out = CALL0.sub(call0_sub, out)
 
     # COW_IMG is a BOUNDARY in the harness (layout/cow.h:31: (CowAddr)((uint32_t)(va) + RD)). A load
@@ -5641,8 +5664,16 @@ def find_bridge_sites(text):
     push count, the push array and the cleanup. Scanned with balanced parentheses so a nested call
     or an array literal inside an argument does not end the scan early.
     """
-    for m in re.finditer(r'\bcow_bridge_(tail_)?([0-9a-f]{8})\s*\(', text):
-        is_tail, tgt = bool(m.group(1)), int(m.group(2), 16)
+    for m in re.finditer(r'\bcow_bridge_(?:(tail_)?([0-9a-f]{8})|(indirect))\s*\(', text):
+        is_tail = bool(m.group(1))
+        # PASS 70: the indirect bridge carries its target in ARGUMENT 1 instead of in the name, and the
+        # vendor declares nine arguments where the named bridges declare eight (layout/lifted_bridges.h:
+        # cow_bridge_indirect(g, target, retaddr, npush, args, ecx_in, edx_in, eax_in, cleanup)). The
+        # matcher used to know only the named form, so an indirect call was never yielded, never reached
+        # bridge_sub, and left no cause behind - 237 rows sat in the census as `guest plumbing` with an
+        # empty cause list.
+        indirect = bool(m.group(3))
+        tgt = None if indirect else int(m.group(2), 16)
         i = m.end() - 1
         depth = 0
         j = i
@@ -5658,6 +5689,36 @@ def find_bridge_sites(text):
             continue
         args = split_args(text[i + 1:j])
         if not args or args[0].strip() != 'g':
+            continue
+        if indirect:
+            # PASS 70: a native unit has to call a function the compiler can NAME, so only a literal
+            # target is taken - including the recompiler's own spellings COW_IMG(0x..) and
+            # COW_IMG(COW_ADDR_LIFT_<hex>), which are literals wearing a hat. A vtable or register load
+            # is left in place by hunk C, which records the reason. The remaining arguments are read
+            # exactly as the named form reads its last seven, including the push-array spelling both
+            # the vendor and our own earlier pass produce, and the count/array agreement test: if the
+            # declared push count disagrees with the array we mis-read it, so we do not call it.
+            if len(args) != 9:
+                continue
+            _t = args[1].strip()
+            _mh = re.search(r'COW_ADDR_LIFT_([0-9a-fA-F]+)', _t)
+            if _mh:
+                tgt = int(_mh.group(1), 16)
+            else:
+                if not re.fullmatch(r'(?:COW_IMG\(\s*)?0[xX][0-9a-fA-F]+[uU]?(?:\s*\))?', _t):
+                    continue
+                tgt = int(re.search(r'0[xX][0-9a-fA-F]+', _t).group(0), 16)
+            npush, arr, cleanup = args[3].strip(), args[4].strip(), args[8].strip()
+            ma = re.fullmatch(r'\(\s*(?:const\s+)?(?:CowU32|uint32_t)\s*\[\s*\]\s*\)'
+                              r'\s*\{\s*(.*?)\s*\}', arr, re.S)
+            if not ma:
+                continue
+            inner = ma.group(1).strip()
+            vals = [] if inner in ('0u', '0', '') else split_args(inner)
+            n_cnt = const_int(re.sub(r'\bu\b', '', npush))
+            if n_cnt is not None and n_cnt != len(vals):
+                continue
+            yield tgt, vals, [a.strip() for a in args[5:8]], False, m.start(), j + 1
             continue
         if is_tail:
             # (g, ecx, edx, eax) - the tail bridge carries only forwarded registers
