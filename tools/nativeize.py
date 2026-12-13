@@ -1000,6 +1000,40 @@ def assign_cross(out, ptr_names):
     return out, n
 
 
+def assign_cross_init(out, ptr_names):
+    """pass 74: cross `int_local = pointer_name [+-] constant;` DECLARED as an int.
+
+    pass 53's assign_cross takes the assignment form with a right side of EXACTLY one name. This takes the
+    declaration form, where the statement's own integer type spelling is the evidence for the left side, and
+    one name optionally plus or minus one constant on the right. The lift writes these itself: an address
+    held in a 32-bit register, `uint32_t A = self + 0xaa0u;`, which stops being an int once `self` is typed
+    as a struct pointer.
+
+    The crossing goes on the BASE, in the spelling the name-wrapping pass above already recognises
+    (`(uint32_t)(uintptr_t)(self)`), so it is not wrapped a second time downstream and the use site
+    (`XI_PTR(...)`, `xi_ld32`) still reads a uint32_t.
+    """
+    if not out or not ptr_names:
+        return out, 0
+    names = {n for n in ptr_names if n and re.match(r'^[A-Za-z_]\w*$', n)}
+    if not names:
+        return out, 0
+    n = 0
+
+    def _sub(m):
+        nonlocal n
+        typ, lhs, base, off = m.group(1), m.group(2), m.group(3), m.group(4) or ''
+        if lhs not in names and base in names and '(uintptr_t)' not in m.group(0):
+            n += 1
+            return '%s %s = (uint32_t)(uintptr_t)(%s)%s;' % (typ, lhs, base, off)
+        return m.group(0)
+
+    out = re.sub(r'\b((?:const\s+)?(?:u?int(?:8|16|32|64)_t|unsigned(?:\s+int)?|size_t))\s+'
+                 r'([A-Za-z_]\w*)\s*=\s*([A-Za-z_]\w*)(\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?\s*;',
+                 _sub, out)
+    return out, n
+
+
 def callee_params(header_name, fname):
     """The declared parameter names of a generated unit, read from the header we wrote for it.
 
@@ -4749,6 +4783,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # unioned again because this runs after those passes and the body has changed since.
     _ac_names = set(_ptr_arg_names or ()) | star_declared_names(out)
     out, _ac_n = assign_cross(out, _ac_names)
+    # pass 74: the DECLARATION sibling of the crossing above, so `uint32_t A = self + 0x10u;` from the lift
+    # does not become a pointer-to-integer error the moment the class is typed. Same name set, same position:
+    # after every other body rewrite, so the pointer names are the ones the call paths settled on.
+    out, _aci_n = assign_cross_init(out, _ac_names)
+    if _aci_n:
+        hazards.append('crosses %d pointer-to-integer DECLARATION(s) (int_local = declared_pointer [+-] '
+                       'constant): the lift holds a guest ADDRESS in a 32-bit register, and typing the class '
+                       'makes that initializer a pointer, so the base is crossed through uintptr_t in the '
+                       'spelling the name-wrapping pass uses; a host address above 4 GB would not survive the '
+                       '32-bit register, which is the pointer-width claim (types/HAZARDS.csv)'
+                       % _aci_n)
     if _ac_n:
         hazards.append('crosses %d pointer-to-integer ASSIGNMENT(s) (int_local = declared_pointer): the '
                        'guest had a 32-bit register holding an address, so the machine\'s `mov` becomes a '
