@@ -1,0 +1,26 @@
+Pass 125 rule: emit a struct tag the judge prover translation unit does not already declare
+
+The judge prover compiles cow_<entry>.c, which includes the vendor layout/cow.h (and through it
+layout/structs.h, guest.h, calls.h) and then OUR unit's .c, whose .h includes the classes.h we generate.
+When pass 120 typed CowFrameNetClock it became the first class whose tag the vendor also declares, so that
+one TU held two definitions of struct CowFrameNetClock and MSVC raised C2011 struct type redefinition -
+which the prover books against the ROW as link_error or compile_blocked. Nothing in our own gates could see
+it: check32 and the compile gate compile classes.h alone, where the collision does not exist. That is why
+judged gold had not moved all session.
+
+tools/gen_classes.py now reads the struct tags the vendor declares in the four header directories that
+share that TU (vendor is read only, comments blanked so a mention is not mistaken for a definition) and,
+for a class whose name is already one, emits struct Pnx<Name> instead. It publishes the class to tag map in
+types/tag_map.json - written by the same run that writes classes.h, so the pair cannot drift - and prints
+what it renamed. tools/nativeize.py consults that map through layout_tag() at every one of the seven places
+it spells struct <class> into a generated unit, so a unit always names the tag that exists. The rename
+hazard is recorded by _tag_note125 immediately before each return, against the finished native AND header
+text, on both the ordinary and the hand-written-model path - and only if the text really names it.
+
+Measured before shipping, the census agreed with the compiler: 54 vendor-visible tags, exactly one collision,
+CowFrameNetClock - the same tag the log named. Seven-arm control PASS: population, attributable (the three
+affected units do not even render with the rule silenced, so the rule is what ships them), shape (no dead
+tag left in the text, alias declared against the emitted tag, hazard and text agree in both directions),
+predicate (renames the colliding class, says NO for an ordinary class, for the empty string, for None and
+for a malformed map entry), can-fail, no-drift (25 installed gold plus 60 wider installed units render
+byte-identical), compile (x64 and x86). The layout gates still pass: check32 x86 asserts ok, x64 compiles.

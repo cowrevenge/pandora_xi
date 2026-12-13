@@ -120,8 +120,17 @@ def native_files_for(entry):
     return _NATIVE_INDEX.get(entry, [])
 
 
+LAST_COPIED = []
+
+
 def assemble(entries):
-    """Build the scratch tree: shim + native sources + classes.h + xi_native.h + their layout/bridges."""
+    """Build the scratch tree: shim + native sources + classes.h + xi_native.h + their layout/bridges.
+
+    LAST_COPIED records every generated unit source it puts in the tree, so run() can compile the set the tree
+    actually holds. The copy follows includes; the compile list used to follow only the registry's call graph,
+    and the difference was booked as link_error against the row.
+    """
+    del LAST_COPIED[:]
     shutil.rmtree(TREE, ignore_errors=True)
     os.makedirs(os.path.join(TREE, 'layout'), exist_ok=True)
     shutil.copytree(os.path.join(VENDOR_WORKING, 'layout'), os.path.join(TREE, 'layout'),
@@ -156,6 +165,8 @@ def assemble(entries):
         for path in native_files_for(e):
             shutil.copy(path, TREE)
             if path.endswith('.c'):
+                LAST_COPIED.append(path)
+            if path.endswith('.c'):
                 for h in re.findall(r'#include\s+"([\w.]+\.h)"',
                                     open(path, encoding='utf-8', errors='replace').read()):
                     want.append(h)
@@ -173,6 +184,8 @@ def assemble(entries):
                     # copy unconditionally (see callee_closure above): a header that survives from an
                     # earlier generation of the unit is a wrong input, not a cache hit
                     shutil.copy(p, TREE)
+                    if p.endswith('.c'):
+                        LAST_COPIED.append(p)
                     if p.endswith('.c'):
                         for h2 in re.findall(r'#include\s+"([\w.]+\.h)"',
                                              open(p, encoding='utf-8', errors='replace').read()):
@@ -209,6 +222,89 @@ def assemble(entries):
     return n > 0
 
 
+def link_closure(entries, copied, cap=400, rounds=4):
+    """The .c files the prover must compile for this chunk: the entries' callees PLUS any copied unit the
+    chunk really calls.
+
+    assemble() copies more than callee_closure() returns - it also follows `#include "x.h"` into that unit's
+    own .c. Those files sit in the tree and were never compiled, so a call to one of them linked as LNK2019
+    and the row was booked `error / link_error` by our harness rather than by the unit. Adding every copied
+    file would be wrong in the other direction: two objects defining the same shared-step helper is LNK2005
+    (measured once already), which turns a good verdict into a bad one. So a copied unit is admitted only when
+    some source in the compiled set references its exported name and no source in that set defines it, and the
+    decision iterates because admitting one unit can expose the need for another.
+    """
+    reg = _registry() or {}
+    base, seen = [], set()
+    own = set()                        # the entries' own units: the shim already includes them
+    own_names = set()
+    for e in entries:
+        for p in callee_closure(e):
+            if p.endswith('.c') and p not in seen:
+                seen.add(p)
+                base.append(p)
+        for p in native_files_for(e):
+            if p.endswith('.c'):
+                own.add(os.path.basename(p))
+                nm = (reg.get(e) or {}).get('name')
+                if nm:
+                    own_names.add(nm)
+                seen.add(p)            # never admitted as an extra source, whatever the graph says
+    compiled = list(base)
+
+    def _texts(paths):
+        out = []
+        for p in paths:
+            try:
+                out.append(open(p, encoding='utf-8', errors='replace').read())
+            except OSError:
+                continue
+        return out
+
+    call = re.compile(r'(?<![\w.])([A-Za-z_]\w*)\s*\(')
+    by_name = {}
+    for p in copied:
+        m = re.search(r'_([0-9a-f]{8})\.c$', os.path.basename(p))
+        if not m:
+            continue
+        nm = (reg.get(m.group(1)) or {}).get('name')
+        if nm:
+            by_name.setdefault(nm, p)
+    added = []
+    for _round in range(rounds):
+        if not by_name or len(compiled) >= cap:
+            break
+        srcs = _texts(compiled + added)
+        referenced, defined = set(), set()
+        for t in srcs:
+            referenced |= set(call.findall(t))
+        for p in compiled + added:
+            m = re.search(r'_([0-9a-f]{8})\.c$', os.path.basename(p))
+            nm = (reg.get(m.group(1)) or {}).get('name') if m else None
+            if nm:
+                defined.add(nm)
+        # the chunk's own functions are defined by cow_<entry>.c, which #includes our unit: without this an
+        # entry is admitted a second time as an extra source and the link dies on LNK2005 already defined
+        defined |= own_names
+        grew = False
+        for nm, p in sorted(by_name.items()):
+            if p in seen or nm not in referenced or nm in defined:
+                continue
+            if os.path.basename(p) in own:
+                continue
+            seen.add(p)
+            added.append(p)
+            grew = True
+            if len(compiled) + len(added) >= cap:
+                break
+        if not grew:
+            break
+    if added:
+        print('  link_closure: +%d copied unit(s) the call graph needs and the compile list lacked'
+              % len(added))
+    return (base + added)[:cap]
+
+
 def run(entries):
     if not os.path.isdir(VENDOR_WORKING):
         print('no vendor working clone at %s' % VENDOR_WORKING)
@@ -225,16 +321,7 @@ def run(entries):
     # callee's .c is in the set it compiles. assemble() copies it into the tree (so the header
     # resolves), but the prover builds its source list from the entries plus EXTRA_SRCS, so the
     # copy alone still links as LNK2019 'unresolved external'. Name them here.
-    _extras, _seen = [], set()
-    for e in entries:
-        for p in callee_closure(e):
-            if p.endswith('.c') and p not in _seen:
-                _seen.add(p)
-                _extras.append(p)
-            if len(_extras) >= 300:
-                break
-        if len(_extras) >= 300:
-            break
+    _extras = link_closure(entries, LAST_COPIED)
     if _extras:
         env['COW_LIFT_EXTRA_SRCS'] = 'layout/calls.c,' + ','.join(_extras)
     cmd = [sys.executable, PROVER, '--entries', ','.join(entries),

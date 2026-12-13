@@ -1,0 +1,27 @@
+{
+ "population": true,
+ "attributable": [
+  true,
+  []
+ ],
+ "shape": [
+  true,
+  []
+ ],
+ "predicate": [
+  true,
+  []
+ ],
+ "can-fail": [
+  true,
+  []
+ ],
+ "no-drift": [
+  true,
+  []
+ ],
+ "compile": [
+  true,
+  []
+ ]
+}

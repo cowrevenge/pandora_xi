@@ -1,0 +1,12 @@
+{
+ "collide": [
+  "CowFrameNetClock"
+ ],
+ "render": {
+  "CowFrameNetClock": [
+   "src\\native\\free\\cow_net_clock_ms_accum_100dc090.h",
+   "src\\native\\free\\cow_net_clock_ms_since_frame_100dc040.h",
+   "src\\native\\free\\cow_net_clock_seconds_100dc080.h"
+  ]
+ }
+}

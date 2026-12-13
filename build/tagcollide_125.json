@@ -1,0 +1,76 @@
+{
+ "code_refs": {
+  "CowFrameNetClock": [
+   "src\\native\\free\\cow_net_clock_ms_accum_100dc090.h",
+   "src\\native\\free\\cow_net_clock_ms_since_frame_100dc040.h",
+   "src\\native\\free\\cow_net_clock_seconds_100dc080.h"
+  ]
+ },
+ "collisions": [
+  "CowFrameNetClock"
+ ],
+ "comment_only": {
+  "CowFrameNetClock": [
+   "src\\native\\free\\cow_net_clock_ms_accum_100dc090.c",
+   "src\\native\\free\\cow_net_clock_seconds_100dc080.c",
+   "src\\native\\free\\cow_net_clock_stand_up_100dbe50.c"
+  ]
+ },
+ "tu_headers": 18,
+ "vendor_tags": [
+  "CowByteObj_00",
+  "CowByteObj_01",
+  "CowByteObj_02",
+  "CowByteObj_04",
+  "CowByteObj_07",
+  "CowByteObj_09",
+  "CowByteObj_0e",
+  "CowByteObj_47",
+  "CowByteObj_54",
+  "CowByteObj_5a",
+  "CowByteObj_75",
+  "CowByteObj_76",
+  "CowByteObj_77",
+  "CowCountedObj",
+  "CowExceptionRecord",
+  "CowFloatObj_08",
+  "CowFloatObj_24",
+  "CowFloatObj_2c",
+  "CowFrameNetClock",
+  "CowImeWindowOwner",
+  "CowSehUnwindRequest",
+  "CowSehUnwindSave",
+  "CowUiIdleGate",
+  "CowUiModeObject",
+  "CowUiSecondGate",
+  "CowWordObj_00",
+  "CowWordObj_04",
+  "CowWordObj_08",
+  "CowWordObj_0c",
+  "CowWordObj_10",
+  "CowWordObj_14",
+  "CowWordObj_18",
+  "CowWordObj_1c",
+  "CowWordObj_20",
+  "CowWordObj_24",
+  "CowWordObj_28",
+  "CowWordObj_2c",
+  "CowWordObj_30",
+  "CowWordObj_34",
+  "CowWordObj_38",
+  "CowWordObj_40",
+  "CowWordObj_48",
+  "CowWordObj_50",
+  "CowWordObj_54",
+  "CowWordObj_68",
+  "CowWordObj_70",
+  "CowWordObj_74",
+  "CowWordObj_7c",
+  "GThread",
+  "GtSaved",
+  "Guest",
+  "RtEntry",
+  "RtModule",
+  "RtPatch"
+ ]
+}
