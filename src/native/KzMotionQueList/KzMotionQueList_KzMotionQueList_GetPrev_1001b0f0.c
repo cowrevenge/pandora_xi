@@ -1,0 +1,73 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001b0f0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KzMotionQueList_KzMotionQueList_GetPrev_1001b0f0.h"
+#include "ErrorReport_NoOpVarargsB_10017d30.h"
+#include "KzMotionQueList_read_members_for_GetPrev_1001b1c0.h"
+
+void KzMotionQueList_KzMotionQueList_GetPrev(uint32_t pnx_entry, struct KzMotionQueList *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x1001b0fcu: eax = in_eax; self = XI_CAST(struct KzMotionQueList *, in_ecx); edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b0fc;
+    case 0x1001b10fu: eax = in_eax; self = XI_CAST(struct KzMotionQueList *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b10f;
+    case 0x1001b119u: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b119;
+    case 0x1001b12cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1001b12c;
+    default: break;
+    }
+E_1001b0f0:
+    if (arg1 != (self->start))
+    {
+        eax = (self->start);
+        goto L_1001b10f;
+    }
+E_1001b0fc:
+    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+    self->start = (uint32_t)(t1);
+;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (24))))(arg1, 1u);
+    *out_esi = in_esi;
+    return;
+L_1001b10f: ;
+E_1001b10f:
+    *out_eax = eax;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t2 = (KzMotionQueList_read_members_for_GetPrev(XI_PTRP(uint32_t *, self), arg1, &pnx_callee_eax), 0u);
+    t3 = in_ecx;
+    t4 = machine_edx;
+    if (t2 == 0u)
+    {
+        eax = t2;
+        ecx = t3;
+        edx = t4;
+        goto L_1001b12c;
+    }
+    eax = t2;
+E_1001b119:
+    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+    xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(t5));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (24))))(arg1, 1u);
+    *out_esi = in_esi;
+    return;
+L_1001b12c: ;
+E_1001b12c:
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    (ErrorReport_NoOpVarargsB(), 0u);
+    *out_esi = in_esi;
+    return;
+}
