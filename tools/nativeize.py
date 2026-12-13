@@ -2336,6 +2336,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     #     so it is recorded as a hazard and the judge - not this regex - decides;
     #   * [sp0] itself is the return address: refuse.
     callee_headers = set()                   # native units we call for real: their headers must be in
+    # PASS 73: headers the MODEL needs (pnx_simd.h for the vector register file) are not callee headers,
+    # and mixing them would have made the 'calls N native unit(s) for real' hazard a lie.
+    extra_headers = set()
+    vec_state = [False, []]                    # used the vector file; slot 2 holds notes to append to
+                                               # hazards LATER - hazards is bound further down this
+                                               # function than the model fires, so appending there is
+                                               # an UnboundLocalError (the probe caught it on all 180)
     frame_args = {}                          # offset -> [param name, ctype, written?]
     frame_alias = {}                          # offset -> True when the guest used the word both ways
     # decided here, not at the class lookup below, because the frame pass needs it and runs first:
@@ -3053,12 +3060,34 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         in_regs[pname] = r
         rest = re.sub(r'g->%s\b' % r, pname, rest)
     if re.search(r'\bg->(?:mm|xmm)\b', rest):
-        # SIMD state is real guest state we have not modelled; name it instead of hiding it in a
-        # generic bucket the next pass cannot plan against (the same rule FLOAT_RULE.md applies to an
-        # unmodelled x87 opcode)
+        # PASS 73: the vector register file is MODELLED as locals of this unit. The lifts never inline a
+        # vector instruction - they call one helper per instruction over g->mm / g->xmm, and the vendor
+        # declares those helpers as plain C on values (runtime/simd.h), so what a native unit lacks is
+        # the FILE, not the semantics. tools/gen_pnx_simd.py renders our own header from that file
+        # read-only (same bodies, type renamed, its memory section replaced by pnx_ld*/pnx_st* because
+        # the classifier counts the vendor's wr64 as a guest tell).
         _simd = sorted({m for m in re.findall(r'\bg->(mm|xmm)\b', rest)})
-        return None, None, None, ('SIMD state not modelled: g->%s (runtime/simd.h); the lift needs '
-                                  'MMX/SSE registers a native unit does not have' % '/'.join(_simd))
+        rest = re.sub(r'\bg->mm\s*\[', 'pnx_mm[', rest)
+        rest = re.sub(r'\bg->xmm\s*\[', 'pnx_xmm[', rest)
+        if re.search(r'\bg->(?:mm|xmm)\b', rest):
+            # a use this pass does not rewrite (the bare register, a field of it we did not expect):
+            # refuse exactly as before rather than half-model a unit
+            return None, None, None, ('SIMD register used in a form this pass does not model: g->%s '
+                                      '(only subscripted mm/xmm are locals so far)' % '/'.join(_simd))
+        # the three vector memory forms the accessor path does not know. wr64 is left ALONE: that one
+        # the existing accessor path already turns into xi_st64, so the only place a vector line and
+        # the ordinary memory model overlap stays on the model that is already judged.
+        rest = re.sub(r'\brd64\s*\(', 'pnx_ld64(', rest)
+        rest = re.sub(r'\brd128\s*\(', 'pnx_ld128(', rest)
+        rest = re.sub(r'\bwr128\s*\(', 'pnx_st128(', rest)
+        vec_state[0] = True
+        extra_headers.add('pnx_simd.h')
+        vec_state[1].append('models the guest vector register file (%s) as %s locals of this unit and calls '
+                       'the generated pnx_simd.h helpers, which are the vendor bodies (runtime/simd.h) '
+                       'on values; the guest keeps these registers in the Guest struct across calls and '
+                       'no convention saves them, so a callee that uses them sees a different file - the '
+                       'judge decides that claim'
+                       % ('/'.join(_simd), 'pnx_mm[8]/pnx_xmm[8]'))
     if re.search(r'\bg->', rest):
         return None, None, None, 'reads g-> outside the bindings'
     # a register the binding pass never saw (a Ghidra lift that just names `esi`): declare it as a
@@ -5259,6 +5288,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        '    memset(pnx_frame, 0, sizeof pnx_frame);\n'
                        '    unsigned char *const pnx_sp0 = pnx_frame + %d;\n'
                        % (_hi - _lo, -_lo)) + native_body
+    if vec_state[0]:
+        for _v73 in vec_state[1]:
+            hazards.append(_v73)
+        # PASS 73: the register file, declared where the frame buffer is declared and zeroed the same
+        # way. Eight MMX slots of 64 bits and eight SSE slots of the generated 16-byte lane union, so
+        # the helper calls the lift already wrote take and return exactly the types they were written
+        # for.
+        native_body = ('    uint64_t pnx_mm[8];\n'
+                       '    PnxXmm pnx_xmm[8];\n'
+                       '    memset(pnx_mm, 0, sizeof pnx_mm);\n'
+                       '    memset(pnx_xmm, 0, sizeof pnx_xmm);\n') + native_body
     rtype = 'void' if ret_kind == 'void' else 'uint32_t'
     if rtype == 'void':
         # PASS 61b: the old blanket rewrite dropped the WHOLE statement, so `return f(x);` became
@@ -5303,7 +5343,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                            'and the judge decides' % (n_tail, _rv))
     else:
         fallback = ''
-    _inc = ''.join('#include "%s"\n' % h for h in sorted(callee_headers))
+    _inc = ''.join('#include "%s"\n' % h
+                   for h in sorted(callee_headers | extra_headers))
     if callee_headers:
         hazards.append('calls %d native unit(s) for real and includes their headers'
                        % len(callee_headers))
