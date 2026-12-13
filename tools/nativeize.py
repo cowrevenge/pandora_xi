@@ -2637,11 +2637,28 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         self_var, self_reg = 'self', None
         self_from_param = True
     else:
+        # PASS 97: `self` decides the object only when it is an unbound name in the CODE. The lifted
+        # comment blocks describe the calling convention in English ("ecx is the object/self", and comments
+        # that quote `cow_thiscall(g, target, self, nargs, ...)`) and the units often declare `self` as an
+        # ordinary local (`const uint32_t self = rd32(COW_IMG(0x106218FCu));`), none of which is evidence
+        # that the CALLER owes an object. This is the same lesson pass 17 recorded for register lookups -
+        # "the lifted comment blocks are English prose" - applied to the decision about `self` instead of
+        # only to the lookup. Blanked text is used for both tests; a `self` used without ever being
+        # declared still refuses, so the rule fails closed.
+        _plain97 = re.sub(r'/\*.*?\*/', ' ', body, flags=re.S)
+        _plain97 = re.sub(r'//[^\n]*', ' ', _plain97)
+        _plain97 = re.sub(r'"(?:\\.|[^"\\])*"', '""', _plain97)
+        _mentions97 = re.search(r'\bself\b', _plain97)
+        _declared97 = re.search(r'(?:const\s+)?(?:uint32_t|CowU32|unsigned(?:\s+int)?|int)\s+self\s*=',
+                                _plain97)
+        _unbound_self97 = bool(_mentions97) and not _declared97
         ecx_only = [c for c in cand if c[1] == 'ecx']
-        if len(ecx_only) == 1 and not re.search(r'\bself\b', body):
+        if len(ecx_only) == 1 and not _mentions97:
             self_var, self_reg = ecx_only[0]
-        elif re.search(r'\bself\b', body):
-            return None, None, None, 'ambiguous this pointer (%s)' % ','.join(n for n, _r in cand)
+        elif _unbound_self97:
+            return None, None, None, ('ambiguous this pointer (%s): unbound self, no candidate (it is used '
+                                      'in the code and never declared, and nothing here names the object)'
+                                      % ','.join(n for n, _r in cand))
         else:
             self_var, self_reg = None, None      # no object: a free function of this class
     for name, reg in cand:
