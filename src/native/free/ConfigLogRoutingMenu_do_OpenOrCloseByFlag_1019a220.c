@@ -1,0 +1,29 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019a220.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ConfigLogRoutingMenu_do_OpenOrCloseByFlag_1019a220.h"
+#include "CTkDrawMessageWindow_fn_10162f30_10162f30.h"
+
+void ConfigLogRoutingMenu_do_OpenOrCloseByFlag(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    switch(param_1) {
+      case 0xb9:
+      case 0xba:
+        (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 0, in_ebx, in_ecx, in_edx, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebx), 0u);
+        (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x1062193cu)), 1, in_ebx, in_ecx, in_edx, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebx), 0u);
+        ((uint32_t (*)(void))(uintptr_t)0x10162e90u)();
+        *out_eax = (uint32_t)(1); return;
+      case 0xbb:
+      case 0xbc:
+        (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x10621940u)), 0, in_ebx, in_ecx, in_edx, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebx), 0u);
+        (CTkDrawMessageWindow_fn_10162f30(0u, 0u, (XI_GLOBAL(uint32_t, 0x10621940u)), 1, in_ebx, in_ecx, in_edx, in_ebx, in_edx, &pnx_callee_eax, &pnx_callee_ebx), 0u);
+        ((uint32_t (*)(void))(uintptr_t)0x10162e90u)();
+      }
+      *out_eax = (uint32_t)(1); return;
+/* COW_LIFTED END */
+}

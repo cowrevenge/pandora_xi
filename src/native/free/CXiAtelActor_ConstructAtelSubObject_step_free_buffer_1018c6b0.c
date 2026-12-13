@@ -1,0 +1,48 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c6b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CXiAtelActor_ConstructAtelSubObject_step_free_buffer_1018c6b0.h"
+#include "CMoSchedularTask_Interpret_step_ctor_shared_step_1018d0d0.h"
+#include "CXiMainToCalc_MakeResult_i_1018d130.h"
+#include "CXiMainToCalc_ctor_1018c760.h"
+#include "CXiSchStatus_free_buffer_1018d100.h"
+#include "Mem_AllocDefault_1002c890.h"
+
+void CXiAtelActor_ConstructAtelSubObject_step_free_buffer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    uint32_t uVar2;
+    iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (12));
+      if (iVar1 != 0) {
+        (CXiSchStatus_free_buffer(in_edi, 0u, 0u), 0u);
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(in_edi);
+        xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
+      }
+      iVar1 = (Mem_AllocDefault(104u, 0u, 0u, &pnx_callee_edx), 0u);
+      if (iVar1 == 0) {
+        uVar2 = 0;
+      }
+      else {
+        uVar2 = (CMoSchedularTask_Interpret_step_ctor_shared_step(in_ecx, &pnx_callee_eax), 0u);
+      }
+      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(uVar2));
+      (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, 0u), in_ecx, 64u, in_edi, in_edx, in_esi, in_esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
+      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (112)) != 0) {
+        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (112))) + (120))));
+        uVar2 = CXiMainToCalc_ctor(0u, 0u, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (8)), in_ecx);
+        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (4), (uint32_t)(uVar2));
+      }
+      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (12), (uint32_t)(param_3));
+      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (16), (uint32_t)(param_4));
+      xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (24), (uint32_t)(0));
+      xi_st16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (30), (uint16_t)(param_5));
+      xi_st8(XI_PTR(unsigned char *, param_1) + (2), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (2)) | 1));
+      return;
+/* COW_LIFTED END */
+}
