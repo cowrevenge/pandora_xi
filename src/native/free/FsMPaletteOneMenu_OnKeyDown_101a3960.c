@@ -1,0 +1,157 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a3960.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsMPaletteOneMenu_OnKeyDown_101a3960.h"
+#include "FsMPaletteOneMenu_SetAnime_101a3cf0.h"
+#include "FsMPaletteOneMenu_menu_mcr_pall_101a3350.h"
+#include "FsMPalette_close_palette_menu_101a3390.h"
+#include "FsMacroContainer_runMacro_101a3300.h"
+#include "FsMacroContainer_setPage_relative_101a2a50.h"
+#include "FsMacroEditTwo_SetAnime_101a2a70.h"
+
+void FsMPaletteOneMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x101a3972u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a3972;
+    case 0x101a3979u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a3979;
+    case 0x101a3996u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a3996;
+    case 0x101a39c3u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a39c3;
+    case 0x101a39cau: eax = in_eax; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a39ca;
+    case 0x101a39e8u: eax = in_eax; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a39e8;
+    case 0x101a39efu: eax = in_eax; in_edx = machine_edx; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a39ef;
+    case 0x101a3a09u: eax = in_eax; edx = machine_edx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101a3a09;
+    default: break;
+    }
+E_101a3960:
+    if ((uint32_t)(int16_t)arg_0x4 - 1u > 5u)
+    {
+        eax = (uint32_t)(int16_t)arg_0x4 - 1u;
+        edx = in_edx;
+        goto L_101a3a09;
+    }
+    eax = (uint32_t)(int16_t)arg_0x4 - 1u;
+E_101a3972:
+    t1 = xi_ld32(XI_PTR(unsigned char *, 0x101a3a10u + eax * 4u));
+    switch (t1 - XI_RD)
+    {
+    case 0x101a3979u: goto L_101a3979;
+    case 0x101a3996u: goto L_101a3996;
+    case 0x101a39c3u: goto L_101a39c3;
+    case 0x101a39e8u: goto L_101a39e8;
+    case 0x101a3a09u: edx = in_edx; goto L_101a3a09;
+    default: XI_TRAP(0x101a3972u, "switch");
+    }
+    return;
+L_101a3979: ;
+E_101a3979:
+    t18 = (eax & 0xffffff00u) | (uint8_t)(arg_0x8 - 1u);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t19 = (FsMacroContainer_runMacro(XI_CAST(unsigned char *, xi_ld32(self + (36))), 1u, t18, 0u, &pnx_callee_ebx), 0u);
+    t20 = machine_edx;
+    *out_edx = t20;
+    t21 = (FsMPaletteOneMenu_menu_mcr_pall(XI_CAST(uint32_t *, xi_ld32(self + (36))), t19, machine_edx), 0u);
+    t22 = machine_edx;
+    *out_esi = in_esi;
+    *out_edx = t22;
+    return;
+L_101a3996: ;
+E_101a3996:
+    t14 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (uint8_t)(arg_0x8 - 1u));
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t15 = (FsMPalette_close_palette_menu(XI_CAST(unsigned char *, xi_ld32(self + (36))), 1u, t14, eax, (uint32_t)(uintptr_t)(xi_ld32(self + (36))), &pnx_callee_eax), 0u);
+    t16 = machine_edx;
+    t17 = (XI_GLOBAL(uint32_t, 0x1057847cu));
+    arg_0x8 = (uint32_t)(2u);
+    arg_0x4 = (uint32_t)(0u);
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    *out_esi = in_esi;
+    *out_edx = t16;
+    return;
+L_101a39c3: ;
+E_101a39c3:
+    if (xi_ld8(self + (40)) == 0u)
+    {
+        eax = (eax & 0xffffff00u) | xi_ld8(self + (40));
+        edx = in_edx;
+        goto L_101a3a09;
+    }
+    eax = (eax & 0xffffff00u) | xi_ld8(self + (40));
+E_101a39ca:
+    *out_eax = eax;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t8 = (FsMacroEditTwo_SetAnime(XI_CAST(unsigned char *, xi_ld32(self + (32))), 2u, &pnx_callee_edx), 0u);
+    t9 = machine_edx;
+    *out_edx = t9;
+    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a3d00u)(1u);
+    t11 = machine_edx;
+    *out_edx = t11;
+    t12 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_SetAnime((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+    t13 = machine_edx;
+    *out_esi = in_esi;
+    *out_edx = t13;
+    return;
+L_101a39e8: ;
+E_101a39e8:
+    if (xi_ld8(self + (40)) == 0u)
+    {
+        eax = (eax & 0xffffff00u) | xi_ld8(self + (40));
+        edx = in_edx;
+    }
+    else
+    {
+        eax = (eax & 0xffffff00u) | xi_ld8(self + (40));
+E_101a39ef:
+        *out_eax = eax;
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        t2 = (FsMacroContainer_setPage_relative(XI_CAST(unsigned char *, xi_ld32(self + (32))), 2u, &pnx_callee_edx), 0u);
+        t3 = machine_edx;
+        *out_edx = t3;
+        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a3d00u)(1u);
+        t5 = machine_edx;
+        *out_edx = t5;
+    t6 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_SetAnime((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+        t7 = machine_edx;
+        eax = t6;
+        edx = t7;
+    }
+L_101a3a09: ;
+E_101a3a09:
+    *out_esi = in_esi;
+    *out_edx = edx;
+    return;
+}

@@ -1,0 +1,37 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d9770.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch_101d9770.h"
+#include "YkWndAuctionMainSubA_do_OpenSearch_101d8800.h"
+#include "YkWndSearchList_CloseSearch_1020b3a0.h"
+
+void YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 36;
+uint32_t edx;
+    uint32_t t1;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x101d977cu: edx = machine_edx; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_101d977c;
+    case 0x101d9795u: edx = machine_edx; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_101d9795;
+    default: break;
+    }
+E_101d9770:
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    (YkWndSearchList_CloseSearch(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t1 = machine_edx;
+    edx = t1;
+E_101d977c:
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    (YkWndAuctionMainSubA_do_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066342cu))), arg1, 0xffffffffu, arg2, 2u, (XI_GLOBAL(uint32_t, 0x1066342cu)), edx), 0u);
+E_101d9795:
+    XI_GLOBAL(uint32_t, 0x106633fau) = (uint8_t)((uint8_t)(((arg2 & 0xffffff00u) | (uint8_t)-((uint8_t)arg2 != 0u)) & arg3));
+;
+    *out_ebx = in_ebx;
+    return;
+}

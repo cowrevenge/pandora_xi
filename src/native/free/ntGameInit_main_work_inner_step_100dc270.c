@@ -1,0 +1,66 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dc270.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ntGameInit_main_work_inner_step_100dc270.h"
+#include "ntGameEnd_shared_step_100dc2d0.h"
+#include "ntGameInit_main_work_inner_step_inner_step_100dc3b0.h"
+
+uint32_t ntGameInit_main_work_inner_step(uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    if ((XI_GLOBAL(uint32_t, 0x104ae8acu)) == 0u)
+    {
+        edx = in_edx;
+    }
+    else
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x104ae8acu));
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+        ntGameEnd_shared_step(0u, in_eax, 0u, in_ecx, edi, in_edx, 0u, in_eax, 0u, edi, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_esi);
+        t1 = machine_edx;
+        edx = t1;
+    }
+    XI_GLOBAL(uint32_t, 0x104ae8acu) = (uint32_t)(0x10492e18u);
+;
+    edi = 0x10492e18u;
+    eax = 0u;
+    ecx = 0x6bf2u;
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    t2 = (XI_GLOBAL(uint32_t, 0x104ae8acu)) + 0x1afc0u;
+    *out_eax = t2;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t3 = ntGameInit_main_work_inner_step_inner_step(0u, t2, in_df, in_eax, ecx, edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t4 = in_ecx;
+    t5 = machine_edx;
+    if ((uint8_t)t3 != 0u)
+    {
+        eax = t3;
+        goto L_100dc2b3;
+    }
+    eax = t3;
+    ecx = t4;
+    edx = t5;
+    *out_eax = eax;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    t6 = ntGameEnd_shared_step(0u, in_eax, 0u, in_ecx, edi, edx, 0u, in_eax, 0u, edi, edx, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_esi);
+    return t6 & 0xffffff00u;
+L_100dc2b3: ;
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
+}
