@@ -5131,9 +5131,39 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                            'slots (%s), because the callee declares them and the bridge pushed only '
                            '%d word(s)' % (tgt, need, ', '.join(pool[:need])[:1600], len(values)))
         elif need < 0:
-            problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
-                            % (tgt, declared, len(head) + len(supplied)))
-            return None
+            # PASS 94: the OVER-supply side of the bridge arithmetic used to be a refusal, although this
+            # path has the same left-to-right list pass 52 read for the call helpers (vendor
+            # layout/cow_call.h: the LAST one pushed in the assembly is the FIRST argument), the same
+            # callee, and a header that says exactly which of the carried values are its parameters. So
+            # the leading `declared` values are the arguments and the tail is words the guest pushed that
+            # this callee does not read as parameters - a reading of the callee, not a trim. Three guards
+            # keep it honest: the surplus must be inside OVERSUPPLY_MAX (a huge surplus is a mis-read
+            # site, and it stays the refusal), the callee's own header must AGREE with the registry
+            # counter on how many plain parameters it has (in_/machine_/out_ positions and the block-entry
+            # selector are not ours to hand, so they are excluded from the count), and the drop comes off
+            # the END of the pushed words - never from the head, which carries the object and the entry
+            # selector the callee must receive.
+            _keep94 = declared - len(head)
+            _surplus94 = len(supplied) - _keep94
+            _hdr94 = callee_params(ent.get('header'), ent.get('name'))
+            _plain94 = None if _hdr94 is None else [
+                p for p in _hdr94
+                if not (p.startswith(('in_', 'machine_', 'out_')) or p == 'pnx_entry')]
+            if (_keep94 < 0 or _surplus94 <= 0 or _surplus94 > OVERSUPPLY_MAX
+                    or _plain94 is None or len(_plain94) != declared):
+                problems.append('bridge target 0x%x declares %d input(s), the bridge hands %d'
+                                % (tgt, declared, len(head) + len(supplied)))
+                return None
+            _drop94 = supplied[_keep94:]
+            supplied = supplied[:_keep94]
+            hazards.append(
+                '0x%x: the bridge carries %d pushed word(s) plus %d head parameter(s) but %s declares %d '
+                'input(s), and its own header declares exactly %d plain parameter(s), so the native call '
+                'passes the leading %d and drops the trailing %d (%s) as words this callee does not read '
+                'as parameters; who pops them is the C compiler, as it already is for cow_call_regs'
+                % (tgt, len(supplied) + len(_drop94), len(head),
+                   ent.get('name') or ('0x%08x' % tgt), declared, len(_plain94),
+                   _keep94, len(_drop94), ', '.join(v[:24] for v in _drop94)[:150]))
         else:
             supplied = head + supplied
         _at = ent.get('arg_types') or []
