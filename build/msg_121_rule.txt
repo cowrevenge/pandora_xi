@@ -1,0 +1,21 @@
+Pass 121 rule: an address expression may be built from our own vocabulary; 7 arms PASS
+
+The station that types an address expression (tools/nativeize.py:3890-3983) admits a call only when its name is
+on a hand-typed frozenset of five macros, while src/native/include/xi_native.h - the only header a native unit
+may include - defines 45 static-inline helpers of our own that the 20,681 installed units already call and that
+tools/build.py's classifier tolerates. Same defect as pass 116, second station: two authorities in this tree
+disagree about what counts as ours, and the stricter one sits on the admission gate.
+
+xi_pure_helper_calls() now reads the admitted names OUT OF THE HEADER (store and x87-stack family excluded by
+name and by body: no xi_st call, no g->, no rt_, no guest call, no write through a pointer), so the list cannot
+drift from the file that defines it; if the header is unreadable the set is empty, which is today's behaviour
+and not a guess. address_allows_ternary() is the second switch: the rewriter renders a variable shift as
+(v & 0x1fu) < 0x20u ? v : 0x1fu, and the predicate refused ? and : outright as "a different claim" even though
+every value in it is a register the guest already had. They are admitted only inside parentheses, so a label or
+a bitfield can never read as one.
+
+Measured on a COPY before shipping (build/look_addr_121.py renders each row four ways - base, helpers, ternary,
+both): 11 of the 12 rows blamed "address expression we cannot type" become native, 4 carried by the helper set,
+5 by the ternary, 3 needing both. The twelfth (102f2c9b) is blocked downstream by a callee that reads/writes
+machine registers, which is not this rule to decide. The first version of the instrument sabotaged the wrong
+module and reported its own NameError as a result, so both switches now live in the copy they test.

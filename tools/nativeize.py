@@ -3323,6 +3323,73 @@ def hand_cross_model(text):
     return crossed, claims, [], sorted(set(typedefs))
 
 
+_XI_PURE_CACHE = None
+_XI_PURE_PATH = os.path.join(ROOT, 'src', 'native', 'include', 'xi_native.h')
+
+
+def xi_pure_helper_calls():
+    """Names of our OWN helpers in xi_native.h that compute a value and touch nothing.
+
+    Read out of the header that DEFINES them, never typed by hand: a list I keep is a list that drifts, and the
+    drift is silent (this station is exactly such a drift - it carried five macro names and none of the value
+    helpers the same header exports). A name is admitted only if
+
+      * it is `static inline` in that header (so it compiles into the unit, no call to the guest),
+      * its name is not a store or the x87 stack (xi_st*, xi_fpush, xi_fpop; xi_ld* is already allowed),
+      * and its BODY holds no store, no `g->`, no `rt_` and no guest call - which is what makes it an
+        expression rather than a side effect.
+
+    The set is cached for the run. If the header cannot be read the set is EMPTY, which is precisely the
+    behaviour before this rule existed - a missing file degrades to today, not to a guess.
+    """
+    global _XI_PURE_CACHE
+    if _XI_PURE_CACHE is not None:
+        return _XI_PURE_CACHE
+    keep = set()
+    try:
+        with open(_XI_PURE_PATH, encoding='utf-8', errors='replace') as fh:
+            h = fh.read()
+    except Exception:                                            # noqa: BLE001
+        _XI_PURE_CACHE = frozenset()
+        return _XI_PURE_CACHE
+    for m in re.finditer(r'\bstatic\s+inline\s+[^;{()]*?\b(\w+)\s*\([^;{)]*\)\s*\{', h):
+        nm = m.group(1)
+        if nm.startswith(('xi_st', 'xi_fpush', 'xi_fpop', 'xi_ld', 'xi_fsw_g',
+                          'cow_bridge', 'cow_call', 'cow_thiscall', 'cow_cdecl',
+                          'cow_fastcall', 'cow_stdcall', 'cow_tailcall')):
+            continue
+        j = m.end()
+        k = h.find('\n}', j)
+        body = h[j:k if k > 0 else min(j + 400, len(h))]
+        if re.search(r'\b(?:rt_\w+|xi_st\w*)\s*\(', body):
+            continue
+        if re.search(r'\bg\s*->', body):
+            continue
+        if re.search(r'\bcow_(?:bridge_\w+|thiscall\w*|cdecl|stdcall|fastcall|call_regs|tailcall)\b', body):
+            continue
+        if re.search(r'\*\s*\w+\s*(?:\[[^\]]*\])?\s*(?:\+|->)?\s*=[^=]', body):
+            continue                                 # writes through a pointer: not an expression
+        keep.add(nm)
+    _XI_PURE_CACHE = frozenset(keep)
+    return _XI_PURE_CACHE
+
+
+def address_allows_ternary(ch, depth):
+    """May this operator character appear in an address expression?
+
+    `?` and `:` are the question. The rule used to refuse them as "a ternary is a different claim", but the
+    ternary in these rows is the text THIS generator writes for a variable shift
+    (`(v & 0x1fu) < 0x20u ? v : 0x1fu`), and every value in it is a register the guest already had. It is
+    admitted only INSIDE parentheses, so a label, a case, or a struct bitfield can never be read as one - and
+    every call inside it still has to clear the same fail-closed walk.
+
+    Its own function so the control can silence exactly this decision and reproduce the pre-pass refusal.
+    """
+    if ch in '?:':
+        return depth > 0
+    return True
+
+
 def adopt_hand_model(entry, txt, registry=None):
     """Adopt a hand-written typed-C model, or refuse it with the names step 1 still owes.
 
@@ -3892,7 +3959,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         'xi_ld8', 'xi_ld16', 'xi_ld32', 'xi_ld64', 'xi_ldf32', 'xi_ldf64',
         'uint8_t', 'uint16_t', 'uint32_t', 'uint64_t', 'int8_t', 'int16_t', 'int32_t', 'int64_t',
         'unsigned', 'signed', 'size_t', 'uintptr_t', 'intptr_t', 'long', 'char', 'short',
-        'float', 'double'))
+        'float', 'double')
+        + tuple(xi_pure_helper_calls()))
 
     def _arith_scan(e):
         # Is every call in this expression one of OUR pure forms, with pure arguments?
@@ -3949,6 +4017,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             if ch in '+-*/%&|^~<>=! \t\r\n.':
                 i += 1
                 continue
+            if ch in '?:':
+                if not address_allows_ternary(ch, stack):
+                    return False              # a ternary must live inside parentheses
+                i += 1
+                continue
             return False                      # an unexpected character: do not guess
         return stack == 0
 
@@ -3965,8 +4038,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         """
         if not e or not e.strip():
             return False
-        if '[' in e or '?' in e or ':' in e:
-            return False                      # a subscript or a ternary is a different claim
+        if '[' in e:
+            return False                      # a subscript is a different claim (the array is not typed)
         if not _arith_scan(e):
             return False                      # a call that is not ours, or a stray character
         # Peel the casts and the literals, but NOT our own macro names: a sum built only from
@@ -4809,8 +4882,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # the address position of a load or a store, which is the evidence; type the whole thing as
         # the address and let the one boundary macro convert it. Logged, never trusted.
         if _is_address_arith(expr):
-            hazards.append('treats %s as an address (the displacement is a value, not a constant); '
-                           'converted at the single boundary in xi_native.h' % expr[:60])
+            # PASS 121: record WHICH admission carried the expression, so a reviewer can see the claim the
+            # unit is making without re-deriving it from the regex - and so the control can check that the
+            # hazard and the emitted text agree in both directions.
+            _cl121 = []
+            if '?' in expr or ':' in expr:
+                _cl121.append('the index is a ternary our own shift model rendered')
+            _ours121 = sorted({n for n in xi_pure_helper_calls()
+                               if re.search(r'(?<![\w.])%s\s*\(' % re.escape(n), expr)})
+            if _ours121:
+                _cl121.append('every call in it is one of ours (%s)' % ', '.join(_ours121[:4]))
+            hazards.append('treats %s as an address (the displacement is a value, not a constant)%s; '
+                           'converted at the single boundary in xi_native.h'
+                           % (expr[:60], ('; ' + '; '.join(_cl121)) if _cl121 else ''))
             return 'PTR:%s' % _xiptr('unsigned char *', expr), ''
         return None, 'address expression we cannot type: %s' % expr[:220]
 

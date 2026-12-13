@@ -1,0 +1,89 @@
+{
+ "claimed": [
+  "10142e80",
+  "102cf4d0",
+  "102cfd80",
+  "102f38c8",
+  "102f4551",
+  "102fa570",
+  "102fba10",
+  "10303f65",
+  "103044f6",
+  "103046f3",
+  "103049fe"
+ ],
+ "clean": [
+  "10142e80",
+  "102cf4d0",
+  "102cfd80",
+  "102f38c8",
+  "102f4551",
+  "102fa570",
+  "102fba10",
+  "10303f65",
+  "103044f6",
+  "103046f3",
+  "103049fe"
+ ],
+ "ours": [
+  "cow_bits2d",
+  "cow_bits2f",
+  "cow_dhi",
+  "cow_dlo",
+  "cow_f2bits",
+  "cow_i64",
+  "cow_i64d",
+  "cow_muls",
+  "cow_mulu",
+  "cow_qhi",
+  "cow_qlo",
+  "xi_as_f32",
+  "xi_as_u32",
+  "xi_divs",
+  "xi_divs64",
+  "xi_divu",
+  "xi_divu64",
+  "xi_fist32",
+  "xi_fr",
+  "xi_frnd_cw",
+  "xi_fsw",
+  "xi_mods",
+  "xi_mods64",
+  "xi_modu",
+  "xi_modu64",
+  "xi_x87_quiet"
+ ],
+ "results": {
+  "attributable": [
+   true,
+   "11/11 emitting rows emit ONLY with the rule (both switches off -> refused)"
+  ],
+  "can-fail": [
+   true,
+   "25 installed gold plus 60 wider installed units are byte-identical with the rule silenced (the rule is not load-bearing for any of them)"
+  ],
+  "compile": [
+   true,
+   "0 failing compile attempt(s): []"
+  ],
+  "no-drift": [
+   true,
+   "25 installed gold render identical both ways, 0 moved []"
+  ],
+  "population": [
+   true,
+   "11 of 12 class rows render and classify clean (the rest are blocked by another station, and one of them - 102f2c9b - names a callee that reads/writes machine registers, which is not this rule to decide)"
+  ],
+  "predicate": [
+   true,
+   "0 problem(s): []"
+  ],
+  "shape": [
+   true,
+   "0 problem(s): []"
+  ]
+ },
+ "why": {
+  "102f2c9b": "callee 0x102f2730 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_ecx, in_edi, in_edx, in_esi, in_fswx, machine_eax, machine_ebx, machine_edi, machine_esi, arg_0x4, arg_0x8, arg_0xc, arg_0x10, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it reads it)"
+ }
+}
