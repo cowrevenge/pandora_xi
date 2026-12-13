@@ -5244,8 +5244,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # against calls=9 with_fallback=9 on the direct path). Same hook, same safety: it is consulted only
         # under strict_inputs and only after the caller's declared/assigned lookup failed, so nothing that
         # ships today changes its text.
+        # PASS 96: a CALL bridge has the pushed words in hand and never handed them over. `values` is the
+        # array the bridge pushes - the comment above calls it "the callee's TRAILING (stack) arguments" -
+        # and `arg_0xN` (this generator's own spelling of a callee stack argument, :2984) is named from that
+        # list by pass 58, element N/4-1, because the helper list is left-to-right in C source order (vendor
+        # layout/cow_call.h: the LAST one pushed is the FIRST argument). With None here the filler could not
+        # look, so every such position died at 'neither a register slot we model nor a call argument' even
+        # though the words were in the call site. A tail bridge keeps `[]`: a jmp leaves the caller's frame
+        # standing, and pass 78/93 read it from there. Pass 58 still refuses, with its own reason, when the
+        # site does not carry that many words - so a row that ships today cannot move.
         _conv = conv_args(ent, supplied, tgt, 'bridge',
-                          pushed=([] if is_tail else None), tail_frame=bool(is_tail),
+                          pushed=([] if is_tail else list(values)), tail_frame=bool(is_tail),
                           reg_fallback=_machine_reg_input)
         if _conv is None:
             problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
