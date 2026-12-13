@@ -1668,8 +1668,15 @@ _ESP_MEMOP = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf3
 _ESP_WRITE = re.compile(r'^\s*g->esp\s*(=|\+=|-=)\s*([^;]+);\s*(?:/\*.*\*/\s*)?$')
 _ESP_DECL = re.compile(r'^\s*(?:const\s+)?(?:uint32_t|uintptr_t|int|unsigned)\s+(\w+)\s*=\s*'
                        r'([^;]+);\s*$')
-_ESP_FRAME = re.compile(r'^\s*(?:(?:const\s+)?uint32_t\s+\w+\s*=\s*)?cow_frame\s*\(\s*g\s*,\s*'
-                        r'sp0\s*,\s*([^;]+?)\s*\)\s*;\s*$')
+# PASS 69: cow_frame's own call form and its capture. The lift writes both `cow_frame(g, sp0, N)`
+# and `const uint32_t buf = cow_frame(g, g->esp, N)` - the same move, spelled with either base, and
+# sometimes captured into a local that the very next line assigns to g->esp. Accept both bases, and
+# keep the captured name in its own group so the walk can bind it instead of meeting it as a write of
+# an unknown value.
+_ESP_FRAME = re.compile(r'^\s*(?:(?:const\s+)?(?:uint32_t|uintptr_t|int|unsigned)\s+(?P<cap>\w+)\s*=\s*)?'
+                        r'cow_frame\s*\(\s*g\s*,\s*(?:sp0|g->esp)\s*,\s*(?P<size>[^;]+?)\s*\)\s*;\s*$')
+# a line that only READS the stack pointer: a call, with no assignment to g->esp anywhere on it
+_ESP_CALREAD = re.compile(r'\bcow_[\w]*\s*\(')
 _ESP_ASSIGN = re.compile(r'^\s*(\w+)\s*=(?!=)\s*([^;]+);\s*$')
 _ESP_HEAD = re.compile(r'^(?:\} )?(?:else|if|for|while|switch|do|case\b|default\b)')
 _ESP_CAST = re.compile(r'\(\s*(?:const\s+)?(?:u?int(?:8|16|32|64)_t|uintptr_t|intptr_t|size_t|'
@@ -1767,9 +1774,24 @@ def esp_walk_lines(lines):
     env = {'sp0': 0, 'g->esp': 0}
     at, cur, brace = [], 0, 0
     cf = []
+    # PASS 69: a comment is not a statement. The per-line `/* ... */` strip below only removes a comment
+    # that OPENS AND CLOSES on its own line, so the continuation lines of a block comment reach the walk
+    # as code, and the rule at the bottom refuses any line that names g->esp without a load or a store -
+    # so a paragraph of lift prose (10152a60: 'We need to ensure g->esp is correct after the call.')
+    # defeats a walk that has nothing to say about prose. Track the block state across lines.
+    in_block = False
     for ln in lines:
         at.append(cur)
-        code = re.sub(r'/\*.*?\*/', '', ln).rstrip()
+        code = re.sub(r'/\*.*?\*/', '', ln)
+        if in_block:
+            _end = code.find('*/')
+            code = '' if _end < 0 else code[_end + 2:]
+            if _end >= 0:
+                in_block = False
+        elif '/*' in code:
+            code = code[:code.index('/*')]
+            in_block = True
+        code = code.rstrip()
         if not code.strip():
             continue
         stripped = code.strip()
@@ -1800,11 +1822,17 @@ def esp_walk_lines(lines):
             continue
         m = _ESP_FRAME.match(code)
         if m:
-            v = esp_affine(m.group(1), {'sp0': 0})
-            if v is ESP_UNKNOWN and re.search(r'\w', m.group(1)):
+            v = esp_affine(m.group('size'), {'sp0': 0})
+            if v is ESP_UNKNOWN and re.search(r'\w', m.group('size')):
                 return None
             cur = -(v if v is not ESP_UNKNOWN else 0)
             env['g->esp'] = -cur
+            if m.group('cap'):
+                # PASS 69: cow_frame RETURNS the address it moved esp to (vendor layout/cow_call.h:157),
+                # so the local that captured it names exactly this place. Binding it here is what lets
+                # the next line, `g->esp = buf`, be a move the walk can place rather than a write of an
+                # unknown value.
+                env[m.group('cap')] = cur
             continue
         m = _ESP_DECL.match(code)
         if m and _ESP_BASENAME.search(m.group(2)):
@@ -1827,7 +1855,14 @@ def esp_walk_lines(lines):
                 env.pop(name, None)              # re-assigned: no longer a frame address at all
             continue
         if re.search(r'(?<![\w.])g->esp\b', code) and not _ESP_MEMOP.search(code):
-            return None
+            # PASS 69: reading the stack pointer is not moving it. The generated bridges hand g->esp to a
+            # callee as an argument (`cow_bridge_x(g, ..., g->esi, g->edx, g->esp, 0u)`), which is the
+            # same kind of line as the guest accesses exempted above: it says where a value came from,
+            # not where esp went. Exempt only a line that CALLS a cow_ helper and does not assign to
+            # g->esp - an actual move still falls through to the refusal, unchanged.
+            if not (_ESP_CALREAD.search(code)
+                    and not re.search(r'(?<![\w.])g->esp\s*(=|\+=|-=)', code)):
+                return None
     return at
 
 
