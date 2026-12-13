@@ -5127,6 +5127,71 @@ verify before writing), `touches [sp0], the return address` 50, `ambiguous this 
 `saved_*`/`arg_0xN` families (28 + 23 + 21), and `in_fcw/out_fcw` 34 on callee 0x102e2005.
 
 <!-- PANDORA-PASS-91:END -->
+<!-- PANDORA-PASS-92:BEGIN -->
+
+## Pass 92 - the fourth register spelling: `saved_R`, admitted only where the vendor says what it holds (+105 native)
+
+**Why this class.** After pass 91, `build/panel_91.py` (re-run with `--reset`, the standing habit now) left
+1,354 not-installed rows and a top-of-list made of *register* refusals rather than one sentence - so I
+grouped them by mechanism instead of by bytes and found a family the file had already treated as a bug
+twice: `callee parameter saved_edx is neither a register slot we model nor a call argument`
+(nativeize.py:1632). `fill_reg_tail` recognises a callee's register slot under **five** spellings -
+`in_R`, `machine_R`, bare `R` (pass 18, "~30 units were filed under machine registers for a name this
+generator chose itself"), `callee_R` and `entry_R` (pass 57 B, "these two prefixes were never added to the
+test"). The sixth name that appears is `saved_R`, and it was never added either: **119 live rows** name it,
+99 of them with *every* unnameable position of that shape.
+
+**Why the evidence is different this time, and the bar is higher.** `callee_` and `entry_` are names *this
+toolchain wrote* into the callee's header, so the name is the evidence and pass 57 B accepted it on sight.
+`saved_edx` is Ghidra's vocabulary, not ours - it appears in the callee's **lifted** unit, which states
+exactly what it holds:
+
+    vendor/cow_ffxi_disassembly/src/lifted/cow_101598a0.c
+        15:  const uint32_t saved_edx = g->edx;        27:  g->edx = saved_edx;
+    vendor/cow_ffxi_disassembly/src/lifted/cow_10118220.c
+        19:  const uint32_t saved_ebx = g->ebx;       ...  46:  g->ebx = saved_ebx;
+
+That line is the whole claim: *this parameter is the caller's value of that register, and the callee hands
+it back*. So the rule is `callee_saved_reg_proved(entry, name, reg)` - read the vendor unit (read only,
+never written), require the exact statement for THIS name and THIS register, cache it because the same
+callee is asked from many sites, and **fail closed** otherwise. Only the seven GPRs qualify, which is also
+what keeps `saved_esp` out - that one is frame bookkeeping (nativeize.py:1911 `_ESP_BASENAME`), not a
+register the caller owes.
+
+**Measured.** Live-vs-reversed with installed rows excluded, on the 99-row priced population: **94 units
+ship and all 94 only because of the rule**, **0 regressions**; **40 installed gold units byte-identical**;
+can-fail 59 rows that shipped clean with the rule off kept identical text, 0 moved; 20 compile attempts at
+x64 and x86 on rule-only units, 0 failed; the shape arm refuses to believe any emitted call that passed a
+value for a `saved_R` position the shipping proof does not accept (27 positions served, 0 defects). The
+predicate arm asks the shipping proof on seven known answers, including the two vendor lines above, the
+wrong-register case, `saved_esp`, a callee with no lifted unit, and the cache returning the same answer
+twice.
+
+**Releases and the two lanes.** 105 units released: 90 from the class in one gated run (0 withdrawn),
+14 from the refreshed panel, 1 from the dependency cascade. The **dependency lane is now dry**: of the 82
+queued callees it re-asked, 1 shipped and was withdrawn (`101f9950 not native: sp0 slot`), and 20 gating
+callees have no vendor lift at all (`0x1006adb0` gates 43 rows) so they stay unreachable while the vendor
+tree is read only - the lane's remaining yield is a vendor decision, not a rule.
+
+**What pass 93 will take, priced rather than guessed.** The tail-call twin of pass 91's arity class: 110
+rows saying `callee 0xX declares N positional input(s), the cow_tailcall call supplies M`. Pass 91's
+written-before-read proof covers only 9 of them. The residue is a different fact that this file already
+owns: a tail call is a `jmp`, esp was never touched, so `[sp0+N]` at the callee's entry is still the word
+this unit's caller pushed - pass 78 reads exactly that for a bridge, but keys it on the NAME `arg_0xN`
+while these positions are named `arg1`/`param_1`, i.e. the callee's own words, whose source its adapter
+states (`const uint32_t param = rd32(sp0 + 4u);`). Asking the callee's own adapter for the offset makes
+**39 of the 110 releasable** (build/price_tailframe_92.py), and the pricing also exposed the wiring gap the
+rule needs: the direct call path passes `pushed=list(explicit)` - empty for a tail call - but never
+`tail_frame`, so an `arg_0xN` position on a tail call dies at *no pushed word behind it* even though the
+frame route exists.
+
+**Next, in order.** the tail-frame rule above (39 rows, plus the wiring); `in_fcw/out_fcw` 34 on callee
+0x102e2005 (needs the per-unit fcw model, measured on the REWRITTEN body per pass 89's lesson);
+`bridge target declares 0 input(s), the bridge hands 1` 27 and the bridge `arg_0x4` family 28; `esp used
+beyond a push or a slot` 58; `touches [sp0], the return address` 50; `ambiguous this pointer` 42.
+
+<!-- PANDORA-PASS-92:END -->
+
 
 
 
