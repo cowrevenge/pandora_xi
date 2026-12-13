@@ -1293,7 +1293,8 @@ def callee_param_proved_unused(callee, entry, name):
 
 
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
-                  callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None):
+                  callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
+                  pushed=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -1447,6 +1448,27 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             return None, ('callee reads x87 state we do not model (%s declared %s%s)'
                           % (pn, _ty.strip() or 'an unknown type',
                              '' if pn != 'pnx_fcw' else ', and it reads it'))
+        # PASS 58: `arg_0xN` is this generator's OWN spelling of a callee's stack argument
+        # (nativeize.py:2673 writes frame_args[off] = ['arg_0x%x' % off, ...]), and the words at
+        # [esp+N] at the callee's entry are exactly the ones this call site pushed. The helper list is
+        # left-to-right in C source order and vendor/cow_ffxi_disassembly/layout/cow_call.h says the
+        # LAST one pushed is the FIRST argument, so arg_0xN is element N/4-1 of that list. Read from
+        # the site, not from the caller scope, and refused when the site does not carry that many words.
+        _m58 = re.fullmatch(r'arg_0x([0-9a-f]+)', pn) if pushed is not None else None
+        if _m58:
+            _off58 = int(_m58.group(1), 16)
+            _k58 = (_off58 // 4 - 1) if (_off58 >= 4 and _off58 % 4 == 0) else None
+            if _k58 is not None and 0 <= _k58 < len(pushed):
+                vals.append(pushed[_k58])
+                notes.append('gives the callee its stack argument %s the word this call site pushed '
+                             'at [esp+0x%x]: element %d of the helper\'s list, because the LAST one '
+                             'pushed is the FIRST argument (vendor layout/cow_call.h)'
+                             % (pn, _off58, _k58))
+                continue
+            return None, ('callee parameter %s has no pushed word behind it ([esp+0x%x] needs element '
+                          '%s of the %d word(s) this site pushed)'
+                          % (pn, _off58, _k58 if _k58 is not None else 'an unaligned offset',
+                             len(pushed)))
         return None, 'callee parameter %s is neither a register slot we model nor a call argument' % pn
     # The callee DECLARED these parameters. A value that is a pointer by our own type claim must
     # cross to the integer the callee asked for, and a pointer parameter wants the boundary form -
@@ -3417,7 +3439,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return None
 
     def conv_args(ent, supplied, tgt, helper, regvals=None, selector_present=False,
-                  reg_fallback=None):
+                  reg_fallback=None, pushed=None):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
         _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
@@ -3510,7 +3532,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             vals, notes = fill_reg_tail(params[len(_out):], out, _callee_scratch, regvals,
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
                                         _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt,
-                                        strict_inputs=_aligned, reg_fallback=reg_fallback)
+                                        strict_inputs=_aligned, reg_fallback=reg_fallback,
+                                        pushed=pushed)
             if vals is None:
                 # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
                 # which parameter could not be named, so a census grouping on the clause saw 31 rows with
@@ -3809,8 +3832,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # another reason it must not stay, or the emitted signature and the shim's marshalling change
         # for a call that never happened
         _inreg_snapshot = dict(in_regs)
+        # PASS 58: `explicit` is what the helper itself carries - the words the guest pushed, in the
+        # helper's own order. Pass it untrimmed (pass 52 trims `supplied`, not this) so arg_0xN names
+        # resolve against the call site and nothing else.
         _conv = conv_args(ent, supplied, tgt, helper, regvals, selector_present=_selector_present,
-                          reg_fallback=_machine_reg_input)
+                          reg_fallback=_machine_reg_input, pushed=list(explicit))
         if _conv is None:
             for _k57 in [k for k in in_regs if k not in _inreg_snapshot]:
                 del in_regs[_k57]
