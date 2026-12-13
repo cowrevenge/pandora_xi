@@ -89027,55 +89027,63 @@
   "why": "fault",
   "blocks": "0/22",
   "clean": 0,
-  "src": "native"
+  "src": "native",
+  "verified": true
  },
  "1002c3e0": {
   "tier": "error",
   "why": "link_error",
   "blocks": null,
   "clean": null,
-  "src": "native"
+  "src": "native",
+  "verified": true
  },
  "1002c400": {
   "tier": "error",
   "why": "link_error",
   "blocks": null,
   "clean": null,
-  "src": "native"
+  "src": "native",
+  "verified": true
  },
  "1002c500": {
   "tier": "fail",
   "why": "fault",
   "blocks": "9/9",
   "clean": 26,
-  "src": "native"
+  "src": "native",
+  "verified": true
  },
  "1002c680": {
   "tier": "fail",
   "why": "fault",
   "blocks": "0/42",
   "clean": 0,
-  "src": "native"
+  "src": "native",
+  "verified": true
  },
  "1002d7f0": {
   "tier": "fail",
   "why": "eax",
   "blocks": "0/39",
   "clean": 0,
-  "src": "native"
+  "src": "native",
+  "verified": true
  },
  "1002f130": {
   "tier": "fail",
   "why": "fault",
   "blocks": "10/10",
   "clean": 60,
-  "src": "native"
+  "src": "native",
+  "verified": true
  },
  "1002f1d0": {
   "tier": "fail",
   "why": "fault",
   "blocks": "0/1887",
   "clean": 0,
-  "src": "native"
+  "src": "native",
+  "verified": true
  }
 }
