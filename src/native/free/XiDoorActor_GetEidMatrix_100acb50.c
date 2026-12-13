@@ -1,0 +1,68 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100acb50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiDoorActor_GetEidMatrix_100acb50.h"
+#include "XiDoorActor_GetDoorMatrix_100ad300.h"
+#include "XiDoorActor_GetModelNum_100ad2e0.h"
+
+uint32_t XiDoorActor_GetEidMatrix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = (uint32_t)(uintptr_t)((XiDoorActor_GetModelNum((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t2 = machine_edx;
+    if ((int32_t)arg1 <= (int32_t)t1)
+    {
+        eax = t1;
+        ecx = arg1;
+        edx = t2;
+    }
+    else
+    {
+        eax = t1;
+        edx = t2;
+        ecx = 0u;
+    }
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t3 = (uint32_t)(uintptr_t)(XiDoorActor_GetDoorMatrix((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx));
+    t4 = in_ecx;
+    t5 = machine_edx;
+    *out_ecx = t4;
+    *out_edx = t5;
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x100274b0u)(arg2);
+    t6 = in_ecx;
+    t7 = machine_edx;
+    *out_ecx = t6;
+    *out_edx = t7;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100274b0u)(arg2 + 0x10u);
+    t9 = in_ecx;
+    t10 = machine_edx;
+    *out_edx = t10;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100274b0u)(arg2 + 0x20u);
+    t12 = machine_edx;
+    *out_edx = t12;
+    return (t11 & 0xffffff00u) | 1u;
+    return eax;
+}

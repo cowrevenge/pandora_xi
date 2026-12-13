@@ -1,0 +1,110 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3040.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "AuctionMenu_CreateTaskOnce_100a3040.h"
+#include "AuctionMenu_GetSceneStateCode_100a30e0.h"
+#include "AuctionMenu_InitRecord_100a2fd0.h"
+#include "AuctionMenu_do_Constructor_100a2790.h"
+
+uint32_t AuctionMenu_CreateTaskOnce(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char pnx_frame[80];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 40;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x100a3051u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_100a3051;
+    case 0x100a3093u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_100a3093;
+    case 0x100a30a8u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_100a30a8;
+    case 0x100a30cbu: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_100a30cb;
+    case 0x100a30d1u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_100a30d1;
+    default: break;
+    }
+E_100a3040:
+    if ((XI_GLOBAL(uint32_t, 0x10487f08u)) != 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x10487f08u));
+        goto L_100a30d1;
+    }
+    eax = (XI_GLOBAL(uint32_t, 0x10487f08u));
+E_100a3051:
+    *out_ebx = 0u;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_edx = in_edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = AuctionMenu_GetSceneStateCode(eax);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    *out_edx = t3;
+    t4 = (AuctionMenu_InitRecord(0x104808b0u, 1u, 1u, t1, 0x10485178u, 0x400u, 0u), 0u);
+    t5 = in_ecx;
+    t6 = machine_edx;
+    *out_edx = t6;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-36)));
+    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xf0u, 4u);
+    t8 = machine_edx;
+    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-8)));
+    t9 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t10 = machine_edx;
+    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+;
+    if (t7 == 0u)
+    {
+        eax = t9;
+        goto L_100a30cb;
+    }
+    eax = t9;
+    edx = t10;
+    esi = t7;
+E_100a3093:
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t11 = (AuctionMenu_do_Constructor(esi, 0x104808b0u, eax, edx, &pnx_callee_eax), 0u);
+    t12 = machine_edx;
+    XI_GLOBAL(uint32_t, 0x10487f08u) = (uint32_t)(t11);
+;
+    if (t11 == 0u)
+    {
+        eax = t11;
+        goto L_100a30d1;
+    }
+    eax = t11;
+    edx = t12;
+E_100a30a8:
+    xi_st32(XI_PTR(unsigned char *, eax) + (80), (uint32_t)(0x100a3160u));
+    t13 = (XI_GLOBAL(uint32_t, 0x10487f08u));
+    xi_st32(XI_PTR(unsigned char *, t13) + (84), (uint32_t)(0x100a3130u));
+    *out_eax = t13;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t14 = ((uint32_t (*)(void))(uintptr_t)0x100a28e0u)();
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    return (t14 & 0xffffff00u) | 1u;
+L_100a30cb: ;
+E_100a30cb:
+    XI_GLOBAL(uint32_t, 0x10487f08u) = (uint32_t)(0u);
+;
+L_100a30d1: ;
+E_100a30d1:
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    return eax & 0xffffff00u;
+    return eax;
+}

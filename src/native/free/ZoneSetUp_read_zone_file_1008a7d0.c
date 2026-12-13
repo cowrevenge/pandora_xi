@@ -1,0 +1,105 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008a7d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "ZoneSetUp_read_zone_file_1008a7d0.h"
+#include "Allocator_Generic_10311bfb.h"
+#include "FileMng_ResolveOrExit_101c4af0.h"
+#include "Scene_GetTableValue_1025b580.h"
+#include "TextInputFiles_ForwardOrExit_101c4740.h"
+#include "XiAtelBuff_empty_a_wrapper_1008a890.h"
+
+uint32_t ZoneSetUp_read_zone_file(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((uint16_t)arg2 < 0x3e8u) goto L_1008a7fd;
+    if ((uint16_t)arg2 > 0x513u) goto L_1008a7fd;
+    *out_eax = in_eax;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = Scene_GetTableValue(0x6du, in_edx, in_edx, &pnx_callee_edx);
+    t2 = machine_edx;
+    eax = t1;
+    edx = t2;
+    esi = t1 + (uint16_t)arg2 - 0x3e8u;
+L_1008a835: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    t7 = (XI_GLOBAL(uint32_t, 0x10662dccu));
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t8 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t7), esi, eax, t7, edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
+    t9 = in_ecx;
+    t10 = machine_edx;
+    if (t8 != 0xffffffffu)
+    {
+        ecx = t9;
+        edx = t10;
+        edi = t8;
+        goto L_1008a84d;
+    }
+    return 0u;
+L_1008a7fd: ;
+    if ((uint16_t)arg1 < 0x100u)
+    {
+        *out_eax = in_eax;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        t5 = Scene_GetTableValue(0x6bu, in_edx, in_edx, &pnx_callee_edx);
+        t6 = machine_edx;
+        eax = t5;
+        edx = t6;
+        esi = t5 + (uint16_t)arg1;
+    }
+    else
+    {
+        *out_eax = in_eax;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        t3 = Scene_GetTableValue(0x6eu, in_edx, in_edx, &pnx_callee_edx);
+        t4 = machine_edx;
+        eax = t3;
+        edx = t4;
+        esi = t3 + (uint16_t)arg1 - 0x100u;
+    }
+    goto L_1008a835;
+L_1008a84d: ;
+    *out_eax = edi + 0x5dcu;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    t11 = Allocator_Generic(edi + 0x5dcu, machine_eax, edx, &pnx_callee_edx);
+    t12 = machine_edx;
+    *out_ebx = t11;
+    *out_edx = t12;
+    t13 = (XI_GLOBAL(uint32_t, 0x10662dccu));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    t14 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t13), esi, t11, edi, 0u, eax, t13, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    t15 = in_ecx;
+    t16 = machine_edx;
+    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+    (XiAtelBuff_empty_a_wrapper(t11, edi, t14, t16, &pnx_callee_eax), 0u);
+    XI_GLOBAL(uint32_t, 0x10487e88u) = (uint32_t)(esi);
+;
+    *out_ebx = in_ebx;
+    return t11;
+    return eax;
+}
