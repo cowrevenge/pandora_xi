@@ -1,0 +1,88 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024c6a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "JkJobChangeRoot_OnDestroyPrimitive_1024c6a0.h"
+#include "CMoResource_ReleaseChain_10071ec0.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+
+void JkJobChangeRoot_OnDestroyPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if (xi_ld32(self + (116)) == 0u)
+    {
+        edx = in_edx;
+    }
+    else
+    {
+        eax = xi_ld32(self + (116));
+        if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+        {
+            edx = in_edx;
+        }
+        else
+        {
+            if (eax == 0u)
+            {
+                edx = in_edx;
+            }
+            else
+            {
+                *out_eax = eax;
+                *out_edx = in_edx;
+                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+                t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                t2 = machine_edx;
+                *out_edx = t2;
+                ((uint32_t (*)(void))(uintptr_t)0x10071050u)();
+                t3 = machine_edx;
+                xi_st32(self + (116), (uint32_t)(0u));
+                edx = t3;
+            }
+        }
+    }
+    if ((XI_GLOBAL(uint32_t, 0x105783ecu)) != 0u)
+    {
+        eax = (XI_GLOBAL(uint32_t, 0x105783ecu));
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103718d8u, edx, 0u, &pnx_callee_edx), 0u);
+        t4 = machine_edx;
+        edx = t4;
+    }
+    t5 = (XI_GLOBAL(uint32_t, 0x106643a8u));
+    xi_st8(XI_PTR(unsigned char *, t5) + (64), (uint8_t)(0u));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388cc8u, edx, 0u, &pnx_callee_edx), 0u);
+    t6 = machine_edx;
+    t7 = (XI_GLOBAL(uint32_t, 0x10578478u));
+    xi_st8(XI_PTR(unsigned char *, t7) + (101), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, t7) + (104), (uint32_t)(0x80808080u));
+    *out_eax = t7;
+    *out_edx = t6;
+    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10210fc0u)(0u);
+    t9 = machine_edx;
+    *out_edx = t9;
+    t10 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103715f8u, edx, 0u, &pnx_callee_edx), 0u);
+    t11 = machine_edx;
+    *out_edx = t11;
+    return;
+}

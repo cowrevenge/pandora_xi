@@ -1,0 +1,112 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026e480.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "StAvatar_AllocArrays_1026e480.h"
+#include "SqChannelDefaults_InitDefaults_1027db00.h"
+#include "StAvatar_InitModel_1026e550.h"
+#include "sqMemPoolAlloc_10275da0.h"
+
+void StAvatar_AllocArrays(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    XI_GLOBAL(uint32_t, 0x1099aec8u) = (uint32_t)(arg1);
+;
+    XI_GLOBAL(uint32_t, 0x1099aeccu) = (uint32_t)(0u);
+;
+    *out_ecx = arg1 * 0xacu;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t1 = sqMemPoolAlloc(0u, 1u, arg1 * 0xacu, 0x103b17b4u, 0x487u, in_df, in_eax, in_ebp, ebx, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = in_ecx;
+    XI_GLOBAL(uint32_t, 0x1099aed0u) = (uint32_t)(t1);
+;
+    XI_GLOBAL(uint32_t, 0x1099aed4u) = (uint32_t)(arg2);
+;
+    XI_GLOBAL(uint32_t, 0x1099aed8u) = (uint32_t)(0u);
+;
+    if (arg2 != 0u)
+    {
+        ecx = t2;
+        *out_ecx = ecx;
+        *out_edx = arg2 * 0xc0u;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        t3 = sqMemPoolAlloc(0u, 1u, arg2 * 0xc0u, 0x103b17a8u, 0x494u, in_df, in_eax, in_ebp, ebx, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        t4 = in_ecx;
+        t5 = in_edx;
+        XI_GLOBAL(uint32_t, 0x1099aedcu) = (uint32_t)(t3);
+;
+        if ((int32_t)arg2 <= 0)
+        {
+            ecx = t4;
+        }
+        else
+        {
+            edx = t5;
+            ebx = 0u;
+            esi = arg2;
+L_1026e509: ;
+            t6 = ebx + (XI_GLOBAL(uint32_t, 0x1099aedcu));
+            *out_ecx = t6;
+            *out_edx = edx;
+            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+            (SqChannelDefaults_InitDefaults(XI_CAST(uint32_t *, t6)), 0u);
+            t7 = in_ecx;
+            t8 = in_edx;
+            if (esi != 1u)
+            {
+                edx = t8;
+                ebx = ebx + 0xc0u;
+                esi = esi - 1u;
+                goto L_1026e509;
+            }
+            ecx = t7;
+        }
+    }
+    else
+    {
+        ecx = t2;
+        XI_GLOBAL(uint32_t, 0x1099aedcu) = (uint32_t)(arg2);
+;
+    }
+    if ((int32_t)arg1 > 0)
+    {
+        esi = 0u;
+        edi = arg1;
+L_1026e52a: ;
+        t9 = esi + (XI_GLOBAL(uint32_t, 0x1099aed0u));
+        *out_ecx = ecx;
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+        (StAvatar_InitModel(XI_CAST(uint32_t *, t9), in_ecx, in_edx, esi, &pnx_callee_eax), 0u);
+        t10 = in_ecx;
+        if (edi != 1u)
+        {
+            ecx = t10;
+            esi = esi + 0xacu;
+            edi = edi - 1u;
+            goto L_1026e52a;
+        }
+    }
+    return;
+}

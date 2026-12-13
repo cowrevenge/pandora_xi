@@ -1,0 +1,57 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025eca0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CBaseRenderer_BeginFlush_1025eca0.h"
+#include "CBaseRenderer_WaitForReceiveToComplete_1025e6a0.h"
+
+uint32_t CBaseRenderer_BeginFlush(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if (xi_ld32(self + (20)) != 1u)
+    {
+        eax = in_eax;
+    }
+    else
+    {
+        t1 = xi_ld32(self + (92));
+        *out_eax = t1;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291fcu)))(t1);   /* kernel32.dll!ResetEvent */
+        eax = t2;
+    }
+    *out_edx = xi_ld32(self + (0));
+    t3 = xi_ld32(self + (0));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (40))))((uint32_t)(uintptr_t)(self), 0u);
+    t4 = in_edx;
+    *out_eax = xi_ld32(self + (0));
+    t5 = xi_ld32(self + (0));
+    t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (108))))((uint32_t)(uintptr_t)(self)));
+    *out_edx = xi_ld32(self + (0));
+    t7 = xi_ld32(self + (0));
+    t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (112))))((uint32_t)(uintptr_t)(self)));
+    t9 = in_edx;
+    (CBaseRenderer_WaitForReceiveToComplete(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, t9, in_esi, in_ebx, in_edi, t9, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t10 = in_edx;
+    *out_edx = t10;
+    return 0u;
+    return eax;
+}
