@@ -1069,6 +1069,36 @@ def tgt_of(expr):
 
 
 
+def compound_frame_updates(text, ff_val):
+    """Rewrite a COMPOUND assignment to a frame slot into a load-modify-store. Returns (text, count).
+
+    `(uint32_t)(uintptr_t)(pnx_sp0 + (12)) -= 4u;` is the machine adjusting one word of this unit\'s frame in
+    place. The plain form of that statement is already rendered a few lines below by `_ff` / `_ff_sub` as
+    `xi_st32(slot, value)` - the house style for a frame store - but its regex requires `=` immediately after
+    the cast, so a `-=` or `+=` falls through and the unit is listed by the guard that follows.
+
+    This is that missing sibling: the same slot shape, the same loader and storer the plain rule already
+    uses, and the stored value written as the load of the SAME slot combined with the right-hand side -
+    read the word, adjust it, write it back. Only `+` and `-` are admitted, because those are the operators
+    this class measured; anything else still reaches the guard, which is what a guard is for.
+
+    Its own function, so its control can switch exactly this decision off and reproduce the pre-pass refusal
+    with nothing else in the file perturbed.
+    """
+    if not text:
+        return text or '', 0
+    slot = r'(pnx_sp\d+\s*\+\s*\(-?\d+\))'
+    pat = re.compile(r'\(uint32_t\)\(uintptr_t\)\(%s\)\s*([-+])=\s*([^;]+);' % slot)
+
+    def _sub(m):
+        dst, op, val = m.group(1), m.group(2), m.group(3).strip()
+        mv = ff_val.match(val) if ff_val else None
+        src = 'xi_ld32(%s)' % mv.group(1) if mv else '(uint32_t)(%s)' % val
+        return 'xi_st32(%s, (uint32_t)(xi_ld32(%s) %s %s));' % (dst, dst, op, src)
+
+    return pat.subn(_sub, text)
+
+
 def bridge_plumbing_params(declared):
     """How many of a callee\'s declared parameters are its OWN x87 plumbing, not the caller\'s to hand.
 
@@ -4224,6 +4254,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     rest, _n_ff = _ff.subn(_ff_sub, rest)
     if _n_ff:
         hazards_frame.append('%d frame-to-frame word copy(ies) turned into a store' % _n_ff)
+    # PASS 119: the compound form of the statement the rule above handles. Without it `+=` / `-=` on a
+    # frame slot falls past `_ff` (whose regex demands `=` right after the cast) into the guard that lists
+    # the unit as an 'assignment to a cast', which is what 8 live rows were doing.
+    rest, _n_ffc = compound_frame_updates(rest, _ff_val)
+    if _n_ffc:
+        hazards_frame.append(
+            '%d compound frame update(s) turned into a load-modify-store: the left side is a word of this '
+            'units frame, so a compound assignment there is the machines read-adjust-write of that one '
+            'word, rendered as the store the plain assignment above already uses with the slot read back '
+            'through the loader it writes' % _n_ffc)
     # a frame substitution can leave a self-assignment whose sides are both casts: the statement
     # stores a value nobody reads, so it is deleted rather than used to condemn the whole unit
     _self_cast = re.compile(r'(?m)^[ \t]*([^;=]+?)[ \t]*=[ \t]*\1[ \t]*;[ \t]*$')
