@@ -1294,7 +1294,7 @@ def callee_param_proved_unused(callee, entry, name):
 
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
-                  pushed=None):
+                  pushed=None, tail_outs=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -1406,6 +1406,17 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             reg = pn[4:]
             if not re.fullmatch(r'[A-Za-z_]\w*', reg):
                 return None, 'callee register output %s is not a nameable slot' % pn
+            # PASS 61: a TAIL call is `return callee(...)`, so this unit never writes its own register
+            # outputs - the machine read them from the registers the callee had at its ret. The callee
+            # declares exactly those as out_<reg>, and this unit's own outputs are uint32_t *out_<reg>
+            # PARAMETERS that the shim seeds and reads back, so handing the callee our pointer makes the
+            # two sides share one word instead of guessing a value. Only for a register the caller owes.
+            if tail_outs and reg in tail_outs:
+                vals.append('out_%s' % reg)
+                notes.append('fills the callee register output %s through this unit\'s own out_%s '
+                             'parameter (a tail call returns for the unit, so the callee writes the '
+                             'word the shim reads)' % (reg, reg))
+                continue
             nm = scratch.setdefault(reg, 'pnx_callee_%s' % reg)
             vals.append('&' + nm)
             notes.append('drops the callee register output %s into %s (the call helper never '
@@ -3523,7 +3534,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return None
 
     def conv_args(ent, supplied, tgt, helper, regvals=None, selector_present=False,
-                  reg_fallback=None, pushed=None):
+                  reg_fallback=None, pushed=None, tail_outs=None):
         """Convert supplied arguments to the types the callee actually declares."""
         _at = ent.get('arg_types') or []
         _ht = callee_param_types(ent.get('header'), ent.get('name')) or []
@@ -3617,7 +3628,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                         (_ht or [None] * len(params))[len(_out):] if _ht else None,
                                         _ptr_arg_names, callee=ent, callee_entry='%08x' % tgt,
                                         strict_inputs=_aligned, reg_fallback=reg_fallback,
-                                        pushed=pushed)
+                                        pushed=pushed, tail_outs=tail_outs)
             if vals is None:
                 # the names ARE the diagnostic. [:70] cut the sentence off before the part that says
                 # which parameter could not be named, so a census grouping on the clause saw 31 rows with
@@ -3660,6 +3671,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     if not re.fullmatch(r'[A-Za-z_]\w*', _reg):
                         _conv_reason.append('its register output %s is not a nameable slot' % _pn)
                         return None
+                    if tail_outs and _reg in tail_outs:
+                        # PASS 61: same forwarding on the path where the position was already covered
+                        _out[_i] = 'out_%s' % _reg
+                        hazards.append('0x%x: the tail call fills the register output %s of this unit '
+                                       'through its own out_%s parameter' % (tgt, _reg, _reg))
+                        continue
                     _nm = _callee_scratch.setdefault(_reg, 'pnx_callee_%s' % _reg)
                     _out[_i] = '&' + _nm
                     hazards.append('0x%x: the callee writes its register output %s, so the value the '
@@ -3916,11 +3933,23 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # another reason it must not stay, or the emitted signature and the shim's marshalling change
         # for a call that never happened
         _inreg_snapshot = dict(in_regs)
+        # PASS 61: before the arguments are built, ask the callee whether it declares an out_ parameter
+        # for EVERY register this unit owes. If it does, the tail call can write our own out_ pointers
+        # (see fill_reg_tail); if one is missing, the value after its ret is unknowable and the row keeps
+        # refusing - with the registers named, so the census groups on the cause and not on the count.
+        _tail_outs = set()
+        if helper == 'cow_tailcall' and out_regs:
+            _cp61 = callee_params(ent.get('header'), ent.get('name'))
+            if _cp61 is not None:
+                _cset61 = {p for p in _cp61 if p.startswith('out_')}
+                if all(('out_%s' % _r) in _cset61 for _r in out_regs):
+                    _tail_outs = set(out_regs)
         # PASS 58: `explicit` is what the helper itself carries - the words the guest pushed, in the
         # helper's own order. Pass it untrimmed (pass 52 trims `supplied`, not this) so arg_0xN names
         # resolve against the call site and nothing else.
         _conv = conv_args(ent, supplied, tgt, helper, regvals, selector_present=_selector_present,
-                          reg_fallback=_machine_reg_input, pushed=list(explicit))
+                          reg_fallback=_machine_reg_input, pushed=list(explicit),
+                          tail_outs=_tail_outs)
         if _conv is None:
             for _k57 in [k for k in in_regs if k not in _inreg_snapshot]:
                 del in_regs[_k57]
@@ -3936,12 +3965,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # The callee returned FOR US, so this is a return and not a value we then use. Two things
             # can make that false, and both must refuse rather than ship:
             _cret = ent.get('ret') or 'u32'
-            if out_regs:
-                # our shim still expects these filled; after a jmp nobody will
+            if out_regs and not _tail_outs:
+                # our shim still expects these filled; after a jmp nobody will, UNLESS the callee
+                # declares an out_ parameter for each one (PASS 61), which is proved above
                 problems.append('a tail call to 0x%x leaves %d register output(s) for this unit to '
-                                'fill, but the callee returned for it (the guest took them from eax '
-                                'after the jmp)' % (tgt, len(out_regs)))
+                                'fill (%s), but the callee does not declare all of them as out_ '
+                                'parameters, so the value after its ret is unknowable'
+                                % (tgt, len(out_regs), ', '.join(sorted(out_regs))))
                 return None
+            if out_regs:
+                hazards.append('tail call to 0x%x fills the register output(s) (%s) of this unit by '
+                               'passing its own out_ parameters to the callee; the shim seeds each from '
+                               'the Guest at entry, so a callee that does not write one leaves the '
+                               'entry value (the guest read the register the callee had at its ret)'
+                               % (tgt, ', '.join(sorted(_tail_outs))))
             if _cret == 'void' and ret_kind == 'void':
                 if in_return:
                     # the lift already wrote `return cow_tailcall(...)`, and `return <void call>;` is
@@ -5126,7 +5163,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        % (_hi - _lo, -_lo)) + native_body
     rtype = 'void' if ret_kind == 'void' else 'uint32_t'
     if rtype == 'void':
-        native_body = re.sub(r'\breturn\s+[^;]+;', 'return;', native_body)
+        # PASS 61b: the old blanket rewrite dropped the WHOLE statement, so `return f(x);` became
+        # `return;` and a call whose side effects are the point of the function disappeared - the unit
+        # still compiled and still looked native. Keep the effect: an expression that contains a call is
+        # hoisted in front of a bare return, which is what the guest's jmp-and-return-did-for-me did.
+        # An expression with no call in it is a value being discarded, and that is what the rule did
+        # before, unchanged.
+        def _keep_call_61b(m):
+            _ex = m.group(1).strip()
+            if re.search(r'[\w)\]]\s*\(', _ex):
+                hazards.append('a void unit returned the expression %s; the call is kept in front of a '
+                               'bare return instead of dropping the statement' % _ex[:70])
+                return '%s; return;' % _ex
+            return 'return;'
+        native_body = re.sub(r'\breturn\s+([^;]+);', _keep_call_61b, native_body)
     decl = '%s %s(%s);' % (rtype, fname, ', '.join(args))
     stem = '%s_%s' % (fname, entry)      # ONE name, used by the header file, the include lines,
                                          # and the shim - three sites that must agree
