@@ -7098,6 +7098,26 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10010100": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CAppClassFactory_global_state_small_10010100.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CAppClassFactory_global_state_small",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10010120": {
   "arg_types": [
    "uint32_t *",
@@ -53539,6 +53559,43 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10064cb0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "script_preprocess_file_wrapper_10064cb0.h",
+  "n_in": 16,
+  "n_outs": 2,
+  "n_plain": 1,
+  "n_stack": 2,
+  "name": "script_preprocess_file_wrapper",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10064cd0": {
   "arg_types": [
    "uint32_t",
@@ -79321,6 +79378,33 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10086fa0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "XiAtelBuff_empty_b_wrapper_10086fa0.h",
+  "n_in": 7,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "XiAtelBuff_empty_b_wrapper",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10086fc0": {
   "arg_types": [
    "uint32_t",
@@ -81489,6 +81573,27 @@
   "n_plain": 0,
   "n_stack": 0,
   "name": "XiEvent_CodeUpdateEntityData_inner_step",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1008a7b0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "XiAtelBuff_dtor_1008a7b0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "XiAtelBuff_dtor",
   "ret": "void",
   "self": true,
   "typed_class": false,
@@ -138798,6 +138903,28 @@
   "n_stack": 0,
   "name": "gcZoneCharID",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100fc540": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "gcZoneLogOut_100fc540.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "gcZoneLogOut",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -278074,6 +278201,30 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101e15c0": {
+  "arg_types": [
+   "struct YkWndCombine *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndCombine_fn_101e15c0_101e15c0.h",
+  "n_in": 5,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YkWndCombine_fn_101e15c0",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101e15e0": {
   "arg_types": [
    "uint32_t",
@@ -337966,6 +338117,33 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "102495f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "bgm_stream_read_wave_header_102495f0.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 2,
+  "n_stack": 6,
+  "name": "bgm_stream_read_wave_header",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "10249615": {
   "arg_types": [
