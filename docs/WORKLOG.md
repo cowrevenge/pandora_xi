@@ -4944,6 +4944,56 @@ waiting on it. (3) `bridge target declares N parameter type(s) for N argument(s)
 push or a slot` 58, `ambiguous this pointer` 51, `touches [sp0]` 50, `no cow_fn_<e>(Guest*) body` 28.
 
 <!-- PANDORA-PASS-88:END -->
+<!-- PANDORA-PASS-89:BEGIN -->
+
+## Pass 89 - dependency lane (+11 native), and an x87 whitelist withdrawn at 2 of 41
+
+**Lane first, as always after a rule pass.** 100 queued callees -> 1 shipped (withdrawn again: `101f9950`,
+`not native: sp0 slot`), then 10 stale dependents -> **10 shipped, 0 withdrawn**. Total **11** native
+units. The lane is thin because the callees that remain are refused on their own merits, not unasked.
+
+**The candidate rule.** The next class was the x87 family: 41 not-installed rows naming an x87 helper or an
+untunable address expression. The mechanism was specific and cheap: `COW_IMG(0x10344cf0u) + (cow_f2bits(d5)
+& 1u) * 0x20u` refuses to type as an address, because the typer's whitelist `ARITH_PURE_CALLS`
+(nativeize.py:2689) does not contain `cow_f2bits` - even though **xi_native.h defines it** (`static inline
+uint32_t cow_f2bits(double x)`, plus bits2f/bits2d/i64d/i64/mulu/muls/qhi/qlo/dhi/dlo) and the classifier
+already admits those names into shipped native bodies via `_COW_OK`. A helper we ship ourselves is not guest
+plumbing, and the typer's own docstring says it admits 'our OWN vocabulary'.
+
+Admitted them by **reading the header at import** rather than hand-copying a second list: a name is admissible
+only if xi_native.h really declares it, so deleting the helper there removes the permission here - the
+property a hand-written list never has. Cached, because the whitelist is rebuilt inside a function on every
+call.
+
+**Withdrawn.** Measured the honest way (exec'd back out in memory, installed rows excluded): 41 asked, **2
+ship and both only because of the rule**, 0 regressions. 2 of 41 is the pass-84 bar, so it stays a patch
+script (build/patch_native_helpers_89.py) rather than a shipped rule.
+
+**Two things the failure taught, both recorded so they are not re-derived.**
+1. **A pass-84 conclusion was measured on the wrong artifact.** Pass 84 rejected the x87 control-word rule
+   because *0 of 39 caller units mention `pnx_fcw`* - but that census was taken on the **vendor** text. Of
+   the 41 rows in this class, **28 mention `pnx_fcw` in the rewritten body**. The caller may well have an fcw
+   to hand over after all, which reopens the x87 decision - this time measured on the artifact the rule acts
+   on (the rewritten unit), not the input.
+2. **What actually blocks the rest**, counted over the same 41 rows: `pnx_fcw` 28, `pnx_sp0` 7, `COW_IMG` 3,
+   `fist32` 2. So the class is not a whitelist problem at all - it is the x87/FPU state model (fcw, and the
+   integer-store forms fist/fistp), exactly what docs/FLOAT_RULE.md reserves. Next x87 attempt should start
+   from `pnx_fcw` in the *native* body and the `fist32` forms, and should measure nameability on the
+   rewritten unit.
+
+**Instrument notes (each cost a run, so they are written into the scripts).** Anchoring a module-level hunk
+on a nested `def` put column-0 code in front of an indented def and broke the file - the patch script's own
+`compile()` gate caught it before anything was written; the anchor is now a line known to sit at column 0.
+And the shared live-vs-reversed harness had pass-88 reversal probes baked in, so it reported 'the rule
+survives reversal' for a different rule's sentences - each pass now passes its own probes.
+
+**Next, in order.** (1) The x87/FPU state class, re-measured on the rewritten unit: `pnx_fcw` (28 rows) and
+`fist32` (2) - docs/FLOAT_RULE.md. (2) `bridge target declares N parameter type(s) for N argument(s)` 59.
+(3) `esp used beyond a push or a slot` 58, `ambiguous this pointer` 51, `touches [sp0]` 50, `no cow_fn body`
+28. Re-run the dependency lane after each rule pass.
+
+<!-- PANDORA-PASS-89:END -->
+
 
 
 

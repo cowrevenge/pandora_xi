@@ -1,32 +1,35 @@
 {
-  "class": "pass 88 a tail call may fill a register output the callee provably never writes, from the entry value the shim seeds",
-  "native_delta": 166,
+  "class": "pass 89 dependency lane (+11 native) and an x87 helper whitelist withdrawn at 2 of 41",
+  "native_delta": 11,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 253,
-  "units_released": 166,
-  "measured": {
-    "ships_clean": 175,
-    "only_because_of_rule": 175,
-    "regressions": 0,
-    "gold_byte_identical": "40/40"
+  "runs": {
+    "89a_callees": 1,
+    "89b_dependents": 10
   },
-  "withdrawn": 0,
+  "rule_written": true,
+  "rule_shipped": false,
+  "measured": {
+    "asked": 41,
+    "ships_clean": 2,
+    "only_because_of_rule": 2,
+    "regressions": 0
+  },
   "board": {
-    "native": 19504,
+    "native": 19515,
     "universe": 21505,
     "native_pct": 90.7,
     "judged_gold": 4846,
-    "dll": "LINKED (20,311 objects)",
+    "dll": "LINKED (20,322 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19682
+    "units_on_disk": 19693
   },
-  "findings": "260 rows refused on one sentence because pass 61 only covers a callee that declares out_R for every owed register. The residue is knowable: a tail call is a jmp, and the shim already seeds the out_ slots from the Guest at entry (stated in the file at nativeize.py:4236), so a register the callee never writes still holds our entry value. Admitted on evidence - eax via the callee return, every other register only when the callee own unit shows no out_R and no assignment to R, failing closed when the unit cannot be found. 175 rows shipped in the live-vs-reversed measure and ALL 175 only because of the rule (no stale-census padding), 0 regressions, 40 installed gold units byte-identical; the producer released 166 with 0 withdrawn. First measure run said 0 ships / 253 RAISED because the write-detection regex used %-formatting with a literal % in its class - an instrument bug, not an empty class.",
-  "choices": "Required EVERY owed register to be covered rather than shipping a half-known tail. Kept the rule separate from pass 87 residue sweep so attributable can name one rule at a time. Corrected the release count to the tree (166) rather than the commit message (175). Vendor untouched; native and judged kept as two numbers.",
-  "next": "Re-run the dependency lane (166 new units unblock callees), then the x87 helper class (47 rows, docs/FLOAT_RULE.md, with 57 argument-blocked call sites waiting on it from pass 87), then bridge target parameter types (59), esp used beyond a push or a slot (58), ambiguous this pointer (51), touches [sp0] (50), no cow_fn body (28).",
-  "recorded_at": "2026-12-13 23:13 JST",
-  "recorded_at_commit": "745a439f"
+  "findings": "The x87 class was not a whitelist problem after all. cow_f2bits and ten sibling helpers are defined in xi_native.h as static inline and already admitted into native bodies by _COW_OK, but the address typer ARITH_PURE_CALLS did not contain them, so COW_IMG(...) + (cow_f2bits(d5)&1u)*0x20u would not type. Admitting them by reading the header (drift-proof, cached) released only 2 of 41 rows, so it was withdrawn at the pass-84 bar. The real content: 28 of the 41 rows mention pnx_fcw in the REWRITTEN body and 2 name fist32 - which contradicts pass 84 reason for rejecting the fcw rule (0 of 39 mention pnx_fcw), because that count was taken on the VENDOR text rather than the artifact the rule acts on. The x87/FPU state model, not a whitelist, is the class. Instrument lessons recorded in the scripts: anchor module-level hunks on a column-0 line (a nested def broke the file and the compile gate caught it), and give each pass its own reversal probes (the shared harness carried pass-88 sentences and falsely reported the rule surviving reversal).",
+  "choices": "Withdrew the whitelist at 2 of 41 rather than ship a low-yield change to the typer, keeping the patch script for when the x87 state model lands. Committed the 11 lane units before the rule work. Reverted the file cleanly (git clean tree) so no unverified rule rides along. Vendor untouched; native and judged separate.",
+  "next": "The x87/FPU state class re-measured on the REWRITTEN unit: pnx_fcw (28 rows) and fist32 (2), per docs/FLOAT_RULE.md. Then bridge target parameter types (59), esp used beyond a push or a slot (58), ambiguous this pointer (51), touches [sp0] (50), no cow_fn body (28). Re-run the dependency lane after each rule pass.",
+  "recorded_at": "2026-12-13 23:26 JST",
+  "recorded_at_commit": "0e29ec33"
 }
