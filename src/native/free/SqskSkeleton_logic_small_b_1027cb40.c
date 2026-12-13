@@ -1,0 +1,68 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027cb40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "SqskSkeleton_logic_small_b_1027cb40.h"
+
+void SqskSkeleton_logic_small_b(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+{
+    unsigned char pnx_frame[84];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 44;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    ;
+    switch (pnx_entry)
+    {
+    case 0x1027cb4fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1027cb4f;
+    case 0x1027cb55u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1027cb55;
+    case 0x1027cb5fu: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1027cb5f;
+    case 0x1027cb67u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1027cb67;
+    case 0x1027cb6au: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1027cb6a;
+    case 0x1027cb71u: eax = in_eax; ecx = in_ecx; edx = machine_edx; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-12)); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1027cb71;
+    default: break;
+    }
+E_1027cb40:
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    edx = in_edx;
+    esi = arg1;
+L_1027cb4f: ;
+E_1027cb4f:
+    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (100));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+    ((uint32_t (*)(uint32_t))(uintptr_t)(arg3))(t1);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    ecx = t2;
+    edx = t3;
+E_1027cb55:
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (108)) != 0u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (108));
+E_1027cb5f:
+        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027cb40u)(eax, arg2, arg3);
+        t4 = in_ecx;
+        t5 = machine_edx;
+        ecx = t4;
+        edx = t5;
+E_1027cb67: ;
+    }
+E_1027cb6a:
+    if (xi_ld32(XI_PTR(unsigned char *, esi) + (112)) != 0u)
+    {
+        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (112));
+        goto L_1027cb4f;
+    }
+E_1027cb71:
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
+    return;
+}

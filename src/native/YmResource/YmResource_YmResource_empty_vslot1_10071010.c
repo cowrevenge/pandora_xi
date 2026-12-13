@@ -1,0 +1,66 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10071010.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmResource_YmResource_empty_vslot1_10071010.h"
+
+void YmResource_YmResource_empty_vslot1(struct YmResource *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 1u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) - 1u;
+        goto L_10071026;
+    }
+    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) - 1u;
+    if (eax == 3u)
+    {
+        eax = eax - 3u;
+        goto L_10071026;
+    }
+    eax = eax - 3u;
+    if (eax != 3u)
+    {
+        eax = eax - 3u;
+        edx = in_edx;
+        goto L_1007104b;
+    }
+    eax = eax - 3u;
+L_10071026: ;
+    if ((self->field_0x40) == 0u)
+    {
+        edx = in_edx;
+    }
+    else
+    {
+        eax = (eax & 0xffffff00u) | (self->field_0x40);
+        t1 = (self->field_0x3c);
+        t2 = (self->field_0x34);
+        *out_edx = t2;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)((self->field_0x38)))(t2, t1);
+        t3 = machine_edx;
+        edx = t3;
+    }
+    self->field_0x3c = (uint32_t)(0u);
+;
+    *out_eax = ((uint32_t)(uintptr_t)self->field_0x0);
+    *out_edx = edx;
+    t4 = ((uint32_t)(uintptr_t)self->field_0x0);
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))))((uint32_t)(uintptr_t)(self), 1u);
+    t6 = machine_edx;
+    eax = t5;
+    edx = t6;
+L_1007104b: ;
+    *out_edx = edx;
+    return;
+}
