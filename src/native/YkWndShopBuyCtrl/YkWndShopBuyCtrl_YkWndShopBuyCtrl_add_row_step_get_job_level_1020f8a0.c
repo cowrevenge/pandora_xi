@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020f8a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level_1020f8a0.h"
+#include "get_job_level_100f0fb0.h"
 
 uint32_t YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -112,7 +113,7 @@ E_1020f91b:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f0fb0u)(eax);
+    t5 = get_job_level(eax, eax);
     eax = t5;
 E_1020f921:
     t6 = (-((uint8_t)eax < xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (0))) & 0xffbfbfc0u) - 0x7f7f7f80u;

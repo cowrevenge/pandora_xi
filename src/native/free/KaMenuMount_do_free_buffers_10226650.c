@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMount_do_free_buffers_10226650.h"
 #include "KaListBox_SetCursor_10221b90.h"
+#include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "KaMenuMount_do_free_buffers_inner_step_10226600.h"
@@ -34,7 +35,7 @@ void KaMenuMount_do_free_buffers(uint32_t param_1, uint32_t param_2, uint32_t in
         }
         iVar4 = iVar4 + 1;
       } while (iVar4 < 0x40);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)(iVar5, 0);
+      (KaListBox_SetListCnt(XI_CAST(unsigned char *, param_1), iVar5, 0, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(1));
       if (iVar5 <= param_2) {
         param_2 = iVar5 + -1;

@@ -4,6 +4,7 @@
 #include "BuildReportAttrLine_do__copyData_1010c4d0.h"
 #include "FDtHistIter_IsDone_1010f510.h"
 #include "FDtHistIter_dtor_1010f340.h"
+#include "FDtHist_SetAttrValue_1010d5e0.h"
 #include "FDtNodeSlotIter_Slot_101124b0.h"
 #include "FaqWndMainW_GetCurrentNode_1010f350.h"
 #include "FaqWndMainW__InputCB_shared_step_10109540.h"
@@ -705,7 +706,7 @@ E_102179b9:
             xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
-            t57 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1010d5e0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)));
+            t57 = (FDtHist_SetAttrValue(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-84))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), eax, 0u, ebx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-84))), edi, edx, esi, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t58 = machine_edx;
             *out_edx = t58;
             t59 = (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);

@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ca570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBazarMessage_decode_text_line_101ca570.h"
+#include "fn_10315210_10315210.h"
+#include "menu_cnqframe_fn_1011c900_1011c900.h"
 
 uint32_t YkWndBazarMessage_decode_text_line(unsigned char *self, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -112,7 +119,7 @@ L_101ca5fc: ;
     *out_edx = edx;
     t9 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c900u)(esi);
+    t10 = (menu_cnqframe_fn_1011c900(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t11 = machine_edx;
     if ((uint8_t)t10 == 0u)
     {
@@ -130,7 +137,7 @@ L_101ca5fc: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg3));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)(arg3, ebx, xi_ld32(pnx_sp0 + (-16)));
+    t12 = fn_10315210(arg3, XI_CAST(unsigned char *, arg3), ebx, xi_ld32(pnx_sp0 + (-16)), eax, ebx, arg3, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t13 = in_ecx;
     t14 = machine_edx;
     if (t12 == 0u)

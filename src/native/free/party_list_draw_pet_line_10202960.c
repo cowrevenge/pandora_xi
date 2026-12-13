@@ -4,7 +4,9 @@
 #include "Acter_GetDwordIfIdMatch_10087610.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "CTkTarget_fn_101cb090_101cb090.h"
 #include "actor_model_is_mount_range_10098320.h"
+#include "menu_raid2_fn_10202c20_10202c20.h"
 
 uint32_t party_list_draw_pet_line(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -71,7 +73,7 @@ L_10202976: ;
 L_1020298b: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10202c20u)();
+    t6 = (menu_raid2_fn_10202c20(&pnx_callee_eax), 0u);
     t7 = in_ecx;
     if ((uint8_t)t6 == 0u)
     {
@@ -96,7 +98,7 @@ L_1020299d: ;
         *out_eax = t9;
         *out_edx = ebx + 0x1au;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb090u)(ebx + 0x1au, arg2 + 7u, t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u)));
+    t10 = (uint32_t)(uintptr_t)((CTkTarget_fn_101cb090(ebx + 0x1au, arg2 + 7u, t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u), eax, ecx, edx), 0u));
         t11 = machine_edx;
         *out_edx = t11;
         t12 = (actor_model_is_mount_range(XI_CAST(uint32_t *, esi), t10, &pnx_callee_eax), 0u);

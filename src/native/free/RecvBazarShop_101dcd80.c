@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvBazarShop_101dcd80.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
+#include "gcConfSysMesFilterLevelGet_100e48d0.h"
 
 uint32_t RecvBazarShop(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -126,7 +127,7 @@ E_101dcdfd:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-128)));
-        t13 = ((uint32_t (*)(void))(uintptr_t)0x100e48d0u)();
+        t13 = gcConfSysMesFilterLevelGet();
         t14 = machine_edx;
         if ((uint8_t)t13 >= 2u)
         {

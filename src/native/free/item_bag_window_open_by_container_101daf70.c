@@ -2,11 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_bag_window_open_by_container_101daf70.h"
 #include "TargetMenu_GetByteAE_10160c80.h"
+#include "YkMyroom_fn_100f0c50_100f0c50.h"
+#include "gcConfInvisGet_101cc0a0.h"
 #include "gm_debug_prefix_wrapper_10097b40.h"
+#include "menu_itmstora_fn_100ec470_100ec470.h"
+#include "ntGameTimeGet_101039e0.h"
+#include "player_in_mog_house_or_nomad_101cc070.h"
 
 uint32_t item_bag_window_open_by_container(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -104,7 +110,7 @@ L_101dafca: ;
     *out_edx = edx;
     t13 = (XI_GLOBAL(uint32_t, 0x105782b4u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t14 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     t15 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t13) + (24)) < t14)
     {
@@ -126,7 +132,7 @@ L_101dafe2: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x100ec470u)();
+    t16 = menu_itmstora_fn_100ec470();
     t17 = in_ecx;
     t18 = machine_edx;
     if ((uint8_t)t16 != 0u)
@@ -143,7 +149,7 @@ L_101daff5: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x100f0c50u)();
+    t19 = (YkMyroom_fn_100f0c50(ecx, edx, &pnx_callee_eax), 0u);
     t20 = in_ecx;
     t21 = machine_edx;
     if ((uint8_t)t19 == 0u)
@@ -177,7 +183,7 @@ L_101daff5: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x101cc0a0u)();
+    t25 = (gcConfInvisGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     if ((uint8_t)t25 == 0u)
@@ -208,7 +214,7 @@ L_101db03c: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cc070u)(1u);
+    t32 = player_in_mog_house_or_nomad(1u, edx, edx, &pnx_callee_edx);
     t33 = machine_edx;
     if ((uint8_t)t32 == 0u)
     {

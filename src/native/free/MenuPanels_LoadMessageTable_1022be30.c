@@ -3,6 +3,8 @@
 #include "MenuPanels_LoadMessageTable_1022be30.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "DmsgText_Assign_102579a0.h"
+#include "DmsgText_Clone_10257690.h"
+#include "DmsgText_GetDMsgTable_10257850.h"
 #include "FileMng_ResolveOrExit_101c4af0.h"
 #include "Scene_GetTableValue_1025b580.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
@@ -122,7 +124,7 @@ uint32_t cf;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t13 = ((uint32_t (*)(void))(uintptr_t)0x10257850u)();
+            t13 = (DmsgText_GetDMsgTable(&pnx_callee_eax), 0u);
             t14 = machine_edx;
             eax = t13;
             ecx = edi;

@@ -1,14 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b72f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_setCurrentWordString_101b72f0.h"
+#include "FsPhraseConstructor_fn_1018fa80_1018fa80.h"
 #include "FsPhraseConstructor_get_ptr_completionBuffer_101ad0c0.h"
 #include "FsTextInput_getCurrentCompletedWord_101b6ec0.h"
+#include "FsTextInput_getTextColor_101b7870.h"
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 #include "TextInputFiles_GetUsed_101bc9b0.h"
+#include "menu_cnqframe_fn_1011c900_1011c900.h"
 
 uint32_t FsTextInput_setCurrentWordString(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xa, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -353,7 +357,7 @@ E_101b73b6:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018fa80u)(t16, 0u);
+    t17 = FsPhraseConstructor_fn_1018fa80(t16, 0u, edx, edx, &pnx_callee_edx);
     t18 = machine_edx;
     eax = t17;
     edx = t18;
@@ -375,7 +379,7 @@ E_101b73ce:
     *out_eax = t23;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t24 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018fa80u)(t23, 0u);
+    t24 = FsPhraseConstructor_fn_1018fa80(t23, 0u, edx, edx, &pnx_callee_edx);
     t25 = machine_edx;
     eax = t24;
     edx = t25;
@@ -533,7 +537,7 @@ E_101b75d9:
     *out_eax = eax;
     *out_edx = t50;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t51 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b7870u)(t50);
+    t51 = FsTextInput_getTextColor(t50);
     t52 = machine_edx;
     eax = t51;
     edx = t52;
@@ -600,7 +604,7 @@ E_101b7658:
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = edx;
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t56 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b7870u)(t55);
+            t56 = FsTextInput_getTextColor(t55);
             t57 = in_ecx;
             t58 = machine_edx;
             eax = t56;
@@ -673,7 +677,7 @@ E_101b76e0:
     *out_eax = t63;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t64 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b7870u)(t63);
+    t64 = FsTextInput_getTextColor(t63);
     t65 = in_ecx;
     eax = t64;
     ecx = t65;
@@ -701,7 +705,7 @@ E_101b7720:
         *out_ecx = ecx;
         *out_edx = t66;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-        t67 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c900u)(t66);
+        t67 = (menu_cnqframe_fn_1011c900(t66, eax, ecx, edx, &pnx_callee_eax), 0u);
         t68 = in_ecx;
         t69 = machine_edx;
         eax = t67;
@@ -747,7 +751,7 @@ E_101b776d:
                 *out_eax = t70;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                t71 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b7870u)(t70);
+                t71 = FsTextInput_getTextColor(t70);
                 t72 = machine_edx;
                 eax = t71;
                 edx = t72;

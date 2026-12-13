@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210880.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShop_OnCalc_10210880.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
@@ -49,7 +50,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-32)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(0u, 0u);
+    t1 = CTkInspect_fn_100eb490(0u, 0u, &pnx_callee_edx);
     t2 = machine_edx;
     if (t1 == 0u)
     {

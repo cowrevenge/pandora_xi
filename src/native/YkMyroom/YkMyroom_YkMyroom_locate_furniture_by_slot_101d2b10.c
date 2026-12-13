@@ -4,6 +4,7 @@
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
 #include "YkMyroom_YkMyroom_place_furniture_by_item_101d4ba0.h"
+#include "YkMyroom_fn_100f1080_100f1080.h"
 #include "YkMyroom_locate_furniture_by_slot_inner_step_101cdd60.h"
 
 void YkMyroom_YkMyroom_locate_furniture_by_slot(uint32_t pnx_entry, struct YkMyroom *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -254,7 +255,7 @@ E_101d2c51:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-        t14 = ((uint32_t (*)(void))(uintptr_t)0x100f1080u)();
+        t14 = (YkMyroom_fn_100f1080(&pnx_callee_eax), 0u);
         t15 = in_ecx;
         t16 = in_edx;
         if (t14 == (xi_ld8(XI_PTR(unsigned char *, esi) + (17)) & 3u))

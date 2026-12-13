@@ -2,12 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInputDisplay_adjust_text_101b8850.h"
 #include "FsTextInputDisplay_FsTextInputDisplay_count_display_width_101b8c10.h"
+#include "TextInputFiles_Nop_101908d0.h"
 #include "font_find_gaiji_shape_for_char_10190830.h"
+#include "font_usgaiji_shape_find_1011cec0.h"
 
 uint32_t FsTextInputDisplay_adjust_text(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[472];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 432;
@@ -189,7 +193,7 @@ E_101b8878:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-404), xi_ld32(pnx_sp0 + (-396)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101908d0u)();
+    t1 = (TextInputFiles_Nop(), 0u);
     t2 = in_ecx;
     eax = t1;
     ecx = t2;
@@ -679,7 +683,7 @@ E_101b8a02:
         *out_ecx = t13;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (376), xi_ld32(pnx_sp0 + (-392)));
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011cec0u)(t13);
+        t14 = font_usgaiji_shape_find(t13, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
         t15 = in_ecx;
         t16 = in_edx;
         eax = t14;

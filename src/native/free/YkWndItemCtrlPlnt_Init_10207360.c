@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10207360.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlnt_Init_10207360.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 
 uint32_t YkWndItemCtrlPlnt_Init(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -68,7 +69,7 @@ L_1020737c: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(ebp, edi);
+        t8 = CTkInspect_fn_100eb490(ebp, edi, &pnx_callee_edx);
         t9 = in_ecx;
         t10 = machine_edx;
         if (t8 == 0u)

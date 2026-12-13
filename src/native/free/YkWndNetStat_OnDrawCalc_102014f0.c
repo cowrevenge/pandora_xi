@@ -2,11 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndNetStat_OnDrawCalc_102014f0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "FDtXiGetGmNoticeCount_10115250.h"
 #include "YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step_102014c0.h"
 #include "YkWndNetStat_wraps_YmSePlayGetMessage_a_102010a0.h"
+#include "gcPMsgNumberOfReceivedMail_100f6f00.h"
+#include "gcPMsgNumberOfSystemMessage_100f6f90.h"
+#include "gcPMsgNumberOfUnreadMessage_100f6f30.h"
 
 void YkWndNetStat_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -90,14 +95,14 @@ L_1020155f: ;
 L_10201566: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x100f6f30u)();
+    t11 = (gcPMsgNumberOfUnreadMessage(&pnx_callee_eax), 0u);
     t12 = machine_edx;
     *out_edx = t12;
     (YkWndNetStat_wraps_YmSePlayGetMessage_a((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t11, (uint32_t)(uintptr_t)(self + 0x1cu), edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t13 = in_ecx;
     t14 = machine_edx;
     *out_edx = t14;
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x100f6f00u)();
+    t15 = (gcPMsgNumberOfReceivedMail(&pnx_callee_eax), 0u);
     t16 = machine_edx;
     *out_edx = t16;
     ((uint32_t (*)(uint32_t))(uintptr_t)0x102010e0u)((uint16_t)t15);
@@ -105,7 +110,7 @@ L_10201566: ;
     t18 = machine_edx;
     *out_ecx = t17;
     *out_edx = t18;
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x10115250u)();
+    t19 = FDtXiGetGmNoticeCount();
     t20 = in_ecx;
     t21 = machine_edx;
     xi_st32(self + (44), (uint32_t)((uint16_t)t19));
@@ -149,7 +154,7 @@ L_10201552: ;
 L_102015a8: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t22 = ((uint32_t (*)(void))(uintptr_t)0x100f6f90u)();
+    t22 = (gcPMsgNumberOfSystemMessage(&pnx_callee_eax), 0u);
     t23 = machine_edx;
     if ((uint16_t)t22 == 0u)
     {

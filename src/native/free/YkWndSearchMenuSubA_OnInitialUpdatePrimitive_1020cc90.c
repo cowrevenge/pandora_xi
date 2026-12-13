@@ -3,6 +3,7 @@
 #include "YkWndSearchMenuSubA_OnInitialUpdatePrimitive_1020cc90.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "gcConfFlagGet_100e47c0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 void YkWndSearchMenuSubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
@@ -37,7 +38,7 @@ uint32_t eax;
     t2 = in_ecx;
     t3 = machine_edx;
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47c0u)(8u);
+    t4 = gcConfFlagGet(8u);
     t5 = machine_edx;
     if ((uint8_t)t4 != 0u)
     {

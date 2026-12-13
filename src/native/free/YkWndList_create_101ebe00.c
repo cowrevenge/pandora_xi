@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ebe00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndList_create_101ebe00.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "YkWndList_create_step_ClearWords_101ec0d0.h"
 #include "Yk_InitBase_101f67c0.h"
 
@@ -35,7 +36,7 @@ uint32_t eax;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(0x50u);
+    t3 = Allocator_Generic(0x50u, eax, edx, &pnx_callee_edx);
     t4 = machine_edx;
     if (t3 == 0u)
     {

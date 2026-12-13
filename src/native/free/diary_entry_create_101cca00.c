@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cca00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "diary_entry_create_101cca00.h"
+#include "Mem_AllocDefault_1002c890.h"
 #include "TextInputFiles_FileMngSubmitPathKind3_wrapper_101cc7f0.h"
 #include "XiFileManager_XiFileManager_forward_for_album_photo_make_filenames_101c4c90.h"
 #include "YkDiary_ctor_101cc9c0.h"
@@ -105,7 +106,7 @@ E_101cca1a:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x3f4u);
+        t4 = (Mem_AllocDefault(0x3f4u, edx, edx, &pnx_callee_edx), 0u);
         t5 = machine_edx;
         if (t4 == 0u)
         {

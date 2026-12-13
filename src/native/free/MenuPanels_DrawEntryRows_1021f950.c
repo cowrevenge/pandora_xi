@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021f950.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_DrawEntryRows_1021f950.h"
+#include "GetCameraDirection_1021fb80.h"
+#include "MenuPanels_DrawLabelledRow_1021fa90.h"
 #include "YkWindows_GetEntryFieldA_101f7200.h"
 #include "YkWindows_GetValueIfLoaded_101f71a0.h"
 #include "YkWndListItem_ctor_101f71c0.h"
@@ -127,7 +129,7 @@ E_1021f998:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t12;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
-    t13 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021fa90u)(ebp, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), t12, t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 1u), t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)));
+    t13 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), t12, t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 1u), t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, ecx, edi, edx, 0u), 0u));
     t14 = in_ecx;
     t15 = machine_edx;
     eax = t13;
@@ -159,7 +161,7 @@ E_1021f9e0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t17;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t18 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021fb80u)(ebp, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u)));
+    t18 = (uint32_t)(uintptr_t)((GetCameraDirection(ebp, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u), eax, ecx, edx), 0u));
     t19 = in_ecx;
     t20 = machine_edx;
     eax = t18;
@@ -205,7 +207,7 @@ E_1021fa34:
     *out_edx = t26;
     t27 = (XI_GLOBAL(uint32_t, 0x104e1be0u));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
-    t28 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021fa90u)(ebp, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t27, t26, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 2u), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 5u)));
+    t28 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t27, t26, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 2u), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 5u), eax, ecx, edi, edx, 0u), 0u));
     t29 = in_ecx;
     t30 = machine_edx;
     eax = t28;

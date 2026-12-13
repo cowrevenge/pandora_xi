@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x03F_shop_buy_10210a30.h"
+#include "gcShopItemList_100f8a80.h"
 
 uint32_t recv_0x03F_shop_buy(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -43,7 +44,7 @@ E_10210a30:
     *out_edx = in_edx;
     t2 = arg_0xc;
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-88)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100f8a80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), t1);
+    t3 = gcShopItemList((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), t1, eax);
     t4 = machine_edx;
     eax = t3;
     edx = t4;

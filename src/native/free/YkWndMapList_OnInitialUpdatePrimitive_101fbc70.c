@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapList_OnInitialUpdatePrimitive_101fbc70.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "get_font_by_index_101c8c30.h"
 
 void YkWndMapList_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -24,7 +25,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     eax = t1;
     ecx = 0x10382178u;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);

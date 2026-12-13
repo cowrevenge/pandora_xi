@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f1020.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItem_OnDraw_101f1020.h"
+#include "YkWindows_Return8_101effd0.h"
+#include "YkWndItem_container_string_id_101effe0.h"
 #include "gcItemSpaceNumGet_100eb8d0.h"
 
 uint32_t YkWndItem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -92,7 +94,7 @@ E_101f106d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101effd0u)();
+    t1 = (YkWindows_Return8(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = in_edx;
     arg_0x10 = (uint32_t)(t1);
@@ -119,7 +121,7 @@ E_101f108c:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101effe0u)(esi);
+            t4 = (YkWndItem_container_string_id(esi, &pnx_callee_eax), 0u);
             t5 = in_ecx;
             t6 = in_edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));

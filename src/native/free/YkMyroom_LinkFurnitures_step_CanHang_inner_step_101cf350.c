@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cf350.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_LinkFurnitures_step_CanHang_inner_step_101cf350.h"
+#include "YkFurniture_SetPosInt_compute_helper_101cce50.h"
 
 void YkMyroom_LinkFurnitures_step_CanHang_inner_step(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,7 +32,7 @@ double d4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cce50u)(arg1);
+    t1 = (YkFurniture_SetPosInt_compute_helper(arg1, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     *out_ecx = t2;

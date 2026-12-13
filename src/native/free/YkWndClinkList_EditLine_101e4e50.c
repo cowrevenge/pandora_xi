@@ -3,6 +3,7 @@
 #include "YkWndClinkList_EditLine_101e4e50.h"
 #include "YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet_101e4ca0.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "linkshell_slot_list_contains_101e4ce0.h"
 
 uint32_t YkWndClinkList_EditLine(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -81,7 +82,7 @@ E_101e4e7d:
     *out_eax = 0u;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101e4ce0u)(arg2 + 0x40u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+    t4 = linkshell_slot_list_contains(arg2 + 0x40u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), eax);
     t5 = machine_edx;
     if ((uint8_t)t4 == 0u)
     {

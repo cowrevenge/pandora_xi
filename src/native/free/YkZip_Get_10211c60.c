@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10211c60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkZip_Get_10211c60.h"
+#include "ByteSwap_ByteSwap32_1000d150.h"
 #include "YkWndMapMain_fn_101c8c50_101c8c50.h"
 #include "YkZip_checksum_10211630.h"
 #include "YkZip_clamp_length_10211490.h"
 #include "fn_10312090_10312090.h"
+#include "swap_bytes_u16_1000d0f0.h"
 
 uint32_t YkZip_Get(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -105,7 +107,7 @@ L_10211c7b: ;
         *out_ecx = ecx;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d150u)(t5);
+        t6 = (ByteSwap_ByteSwap32(t5, &pnx_callee_eax), 0u);
         t7 = in_ecx;
         t8 = machine_edx;
         xi_st32(pnx_sp0 + (-164), (uint32_t)(t6));
@@ -114,14 +116,14 @@ L_10211c7b: ;
         *out_eax = t9;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-184)));
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d0f0u)(t9);
+        t10 = swap_bytes_u16(t9);
         t11 = machine_edx;
         t12 = xi_ld32(pnx_sp0 + (-158));
         xi_st16(pnx_sp0 + (-160), (uint16_t)((uint16_t)t10));
         xi_st32(pnx_sp0 + (-192), (uint32_t)(t12));
         *out_ecx = t12;
         xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-188)));
-        t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d0f0u)(t12);
+        t13 = swap_bytes_u16(t12);
         t14 = in_ecx;
         t15 = xi_ld32(pnx_sp0 + (-156));
         xi_st16(pnx_sp0 + (-158), (uint16_t)((uint16_t)t13));
@@ -129,7 +131,7 @@ L_10211c7b: ;
         *out_ecx = t14;
         *out_edx = t15;
         xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-192)));
-        t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d0f0u)(t15);
+        t16 = swap_bytes_u16(t15);
         t17 = in_ecx;
         t18 = machine_edx;
         xi_st16(pnx_sp0 + (-156), (uint16_t)((uint16_t)t16));
@@ -138,14 +140,14 @@ L_10211c7b: ;
         *out_eax = t19;
         *out_edx = t18;
         xi_st32(pnx_sp0 + (192), xi_ld32(pnx_sp0 + (-196)));
-        t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d0f0u)(t19);
+        t20 = swap_bytes_u16(t19);
         t21 = machine_edx;
         t22 = xi_ld32(pnx_sp0 + (-152));
         xi_st16(pnx_sp0 + (-154), (uint16_t)((uint16_t)t20));
         xi_st32(pnx_sp0 + (-204), (uint32_t)(t22));
         *out_ecx = t22;
         xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-200)));
-        t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d0f0u)(t22);
+        t23 = swap_bytes_u16(t22);
         t24 = in_ecx;
         t25 = xi_ld32(pnx_sp0 + (-148));
         xi_st16(pnx_sp0 + (-152), (uint16_t)((uint16_t)t23));
@@ -153,7 +155,7 @@ L_10211c7b: ;
         *out_ecx = t24;
         *out_edx = t25;
         xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-204)));
-        t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d150u)(t25);
+        t26 = (ByteSwap_ByteSwap32(t25, &pnx_callee_eax), 0u);
         t27 = in_ecx;
         t28 = machine_edx;
         xi_st32(pnx_sp0 + (-148), (uint32_t)(t26));
@@ -162,14 +164,14 @@ L_10211c7b: ;
         *out_eax = t29;
         *out_edx = t28;
         xi_st32(pnx_sp0 + (204), xi_ld32(pnx_sp0 + (-208)));
-        t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d150u)(t29);
+        t30 = (ByteSwap_ByteSwap32(t29, &pnx_callee_eax), 0u);
         t31 = machine_edx;
         xi_st32(pnx_sp0 + (-144), (uint32_t)(t30));
         t32 = xi_ld32(pnx_sp0 + (-140));
         xi_st32(pnx_sp0 + (-216), (uint32_t)(t32));
         *out_ecx = t32;
         xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-212)));
-        t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d150u)(t32);
+        t33 = (ByteSwap_ByteSwap32(t32, &pnx_callee_eax), 0u);
         t34 = in_ecx;
         t35 = xi_ld32(pnx_sp0 + (-136));
         xi_st32(pnx_sp0 + (-220), (uint32_t)(t35));
@@ -177,7 +179,7 @@ L_10211c7b: ;
         *out_ecx = t34;
         *out_edx = t35;
         xi_st32(pnx_sp0 + (212), xi_ld32(pnx_sp0 + (-216)));
-        t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d0f0u)(t35);
+        t36 = swap_bytes_u16(t35);
         t37 = in_ecx;
         t38 = machine_edx;
         xi_st16(pnx_sp0 + (-136), (uint16_t)((uint16_t)t36));
@@ -185,7 +187,7 @@ L_10211c7b: ;
         xi_st32(pnx_sp0 + (-224), (uint32_t)(t39));
         *out_eax = t39;
         xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-220)));
-        t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d0f0u)(t39);
+        t40 = swap_bytes_u16(t39);
         xi_st16(pnx_sp0 + (-134), (uint16_t)((uint16_t)t40));
         ebx = t33;
     }

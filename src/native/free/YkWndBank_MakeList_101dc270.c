@@ -7,6 +7,7 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "item_list_row_reset_colors_101f4af0.h"
+#include "player_container_is_available_100fd6e0.h"
 
 void YkWndBank_MakeList(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -127,7 +128,7 @@ E_101dc291:
         t9 = in_ecx;
         t10 = machine_edx;
         *out_edx = t10;
-        t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fd6e0u)(t8);
+        t11 = (player_container_is_available(t8, eax, &pnx_callee_eax), 0u);
         t12 = machine_edx;
         xi_st8(self + (114), (uint8_t)((uint8_t)t11));
         eax = t11;

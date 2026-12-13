@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_free_buffers_10221a30.h"
+#include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "operator_delete_10311bf0.h"
 
 void KaListBox_free_buffers(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -46,7 +47,7 @@ uint32_t eax;
     xi_st32(self + (68), (uint32_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10221900u)(0u, 0u, 0u, 0u);
+    (KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), edx), 0u);
     t7 = machine_edx;
     *out_edx = t7;
     return;

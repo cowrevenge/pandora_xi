@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101be870.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiTextInputContext_dtor_101be870.h"
+#include "XiFileImpl_uninit_101beb70.h"
 
 void XiTextInputContext_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,7 +23,7 @@ uint32_t eax;
     uint32_t t7;
     xi_st32(self + (0), (uint32_t)(0x10337c84u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x101beb70u)();
+    XiFileImpl_uninit((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_eax);
     t1 = in_ecx;
     t2 = machine_edx;
     if (xi_ld32(self + (128)) == 0u)

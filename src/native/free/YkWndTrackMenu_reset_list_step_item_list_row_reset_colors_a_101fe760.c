@@ -3,6 +3,8 @@
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_101fe760.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "YkWndTrackMenu_do_Set_101fe580.h"
+#include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step_100e6050.h"
+#include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_GetItemDataMenber_101fe4d0.h"
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set_101fe5f0.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "menu_bluinven_fn_101fd9f0_101fd9f0.h"
@@ -162,7 +164,7 @@ E_101fe7cc:
     t10 = (uint32_t)(uintptr_t)((YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
     t11 = in_ecx;
     t12 = machine_edx;
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e6050u)(0u);
+    t13 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, &pnx_callee_eax), 0u);
     if (t13 != 0u)
     {
         ebp = t13;
@@ -201,7 +203,7 @@ E_101fe827:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101fe4d0u)(esi);
+                t16 = YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_GetItemDataMenber(esi, &pnx_callee_eax);
                 t17 = machine_edx;
                 if ((uint8_t)t16 != 0u)
                 {

@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d3dc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_FreeFurniture_101d3dc0.h"
+#include "YkFurniture_dtor_101cd900.h"
 
 void YkMyroom_FreeFurniture(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,7 +35,7 @@ L_101d3dda: ;
         edi = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x101cd900u)();
+        t1 = (YkFurniture_dtor(XI_CAST(unsigned char *, edi), eax, edi, edi, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         *out_edx = t3;

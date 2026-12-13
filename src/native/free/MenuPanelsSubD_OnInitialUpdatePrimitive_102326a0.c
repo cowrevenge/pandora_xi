@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102326a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_OnInitialUpdatePrimitive_102326a0.h"
+#include "MenuPanelsSubD_OnInitialUpdatePrimitive_step_send_0x117_unity_quest_100871a0.h"
 
 void MenuPanelsSubD_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -35,7 +36,7 @@ E_102326a5:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100871a0u)(0u);
+    t4 = MenuPanelsSubD_OnInitialUpdatePrimitive_step_send_0x117_unity_quest(0u, eax);
     t5 = machine_edx;
     eax = t4;
     edx = t5;

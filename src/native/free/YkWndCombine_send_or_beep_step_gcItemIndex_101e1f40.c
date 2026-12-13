@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e1f40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndCombine_send_or_beep_step_gcItemIndex_101e1f40.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 
 uint32_t YkWndCombine_send_or_beep_step_gcItemIndex(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -29,7 +31,7 @@ uint32_t eax;
 L_101e1f61: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(0u, loc_8);
+    t1 = CTkInspect_fn_100eb490(0u, loc_8, &pnx_callee_edx);
     t2 = in_ecx;
     if (t1 != 0u)
     {
@@ -59,7 +61,7 @@ L_101e1fbb: ;
 L_101e1fc7: ;
     ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xeu);
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x22u);
-    edi = (uint32_t)(uintptr_t)(self);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_4 = xi_ld32(pnx_sp0 + (-4));
 L_101e1fd4: ;
     if (xi_ld8(XI_PTR(unsigned char *, esi) + (-33)) == 0u)
@@ -73,7 +75,7 @@ L_101e1fd4: ;
     loc_4 = (loc_4 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(0u, loc_8);
+    t3 = CTkInspect_fn_100eb490(0u, loc_8, &pnx_callee_edx);
     t4 = in_ecx;
     if (t3 == 0u)
     {

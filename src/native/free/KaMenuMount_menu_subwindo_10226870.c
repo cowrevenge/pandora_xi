@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226870.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMount_menu_subwindo_10226870.h"
+#include "KaMenuMount_do_free_buffers_10226650.h"
 
 void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx)
 {
@@ -9,7 +10,7 @@ void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_eax, uint32_t in_eb
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x10226650u)(xi_ld32(XI_PTR(unsigned char *, param_1) + (104)));
+      (KaMenuMount_do_free_buffers(param_1, xi_ld32(XI_PTR(unsigned char *, param_1) + (104)), 0u, 0u, 0u, 0u, 0u), 0u);
       iVar1 = (XI_GLOBAL(uint32_t, 0x10578474u));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578474u))) + (40), (uint32_t)(10));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (32), (uint32_t)(0));

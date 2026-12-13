@@ -3,11 +3,14 @@
 #include "YkFurniture_TargettingColorAnm_101ce900.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "YkFurniture_CanBePut_101cebf0.h"
+#include "YkFurniture_TargettingColorAnm_101ce900.h"
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
 
 uint32_t YkFurniture_TargettingColorAnm(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -131,7 +134,7 @@ L_101ce9ac: ;
                 ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x101ce900u)(0x40u);
+                YkFurniture_TargettingColorAnm(XI_CAST(unsigned char *, ecx), 0x40u, eax, ecx, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
                 t17 = machine_edx;
                 edx = t17;
             }

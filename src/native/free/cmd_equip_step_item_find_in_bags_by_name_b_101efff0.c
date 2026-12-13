@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101efff0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_equip_step_item_find_in_bags_by_name_b_101efff0.h"
+#include "item_return_constant_indirect_101effb0.h"
+#include "item_table_lookup_indirect_101effc0.h"
 
 uint32_t cmd_equip_step_item_find_in_bags_by_name_b(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,7 +27,7 @@ uint32_t ecx;
     *out_ecx = 0u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101effb0u)();
+    t1 = (item_return_constant_indirect(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((int32_t)t1 <= 0)
@@ -41,7 +44,7 @@ L_101f0012: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101effc0u)(esi);
+    t4 = (item_table_lookup_indirect(esi, &pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     *out_ebx = arg3;
@@ -67,7 +70,7 @@ L_101f0012: ;
 L_101f003e: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101effc0u)(esi);
+    t9 = (item_table_lookup_indirect(esi, &pnx_callee_eax), 0u);
     t10 = in_ecx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t9));
     ecx = t10;

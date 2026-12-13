@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f36d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemSubI_OnDrawCalc_101f36d0.h"
+#include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YkWndItem_GetCurData_101f1120.h"
@@ -37,7 +38,7 @@ uint32_t eax;
     t3 = in_ecx;
     t4 = machine_edx;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb4f0u)(t2);
+    t5 = (CTkItemInfo_show_for_item_shared_step(t2, &pnx_callee_eax), 0u);
     t6 = machine_edx;
     if (t5 != 3u)
     {

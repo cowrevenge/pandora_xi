@@ -1,10 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102061e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyLeader1_fn_102061e0_102061e0.h"
+#include "CheckPartyType_102053a0.h"
+#include "YkWndPartyLeader1_OnInitialUpdatePrimitive_102054a0.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a_10205440.h"
+#include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo_102053d0.h"
+#include "YkWndParty_MasterCallBack_10205420.h"
+#include "YkWndParty_OnDrawCalc_102056c0.h"
 
 void YkWndPartyLeader1_fn_102061e0(struct YkWndPartyLeader1 *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,7 +47,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102053d0u)();
+    t1 = (YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(eax, 0u, edx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -74,7 +82,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x102053a0u)();
+    t11 = (CheckPartyType(eax, 0u, edx, &pnx_callee_eax), 0u);
     t12 = machine_edx;
     if ((uint8_t)t11 == 0u)
     {
@@ -109,7 +117,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10205420u)();
+    t21 = (YkWndParty_MasterCallBack(eax, 0u, edx, &pnx_callee_eax), 0u);
     t22 = machine_edx;
     if ((uint8_t)t21 == 0u)
     {
@@ -127,11 +135,11 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102054a0u)(8u, loc_c, loc_8);
+    (YkWndPartyLeader1_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 8u, loc_c, loc_8, eax, (uint32_t)(uintptr_t)(self), 0u, edx, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t23 = machine_edx;
     *out_eax = arg1;
     *out_edx = t23;
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102056c0u)(arg1);
+    t24 = (YkWndParty_OnDrawCalc(XI_PTRP(unsigned char *, self), arg1, eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t25 = machine_edx;
     *out_edx = t25;
     return;

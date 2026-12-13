@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c5f30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiTextInputContext_setString_101c5f30.h"
+#include "FsTextInput_convertToString_101b7280.h"
 
 uint32_t XiTextInputContext_setString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,7 +47,7 @@ unsigned af;
     *out_edx = in_edx;
     t3 = (XI_GLOBAL(uint32_t, 0x10662d40u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101b7280u)(arg1, t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), t1, 0u, 0u));
+    t4 = (uint32_t)(uintptr_t)((FsTextInput_convertToString(XI_CAST(unsigned char *, t3), arg1, t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), t1, 0u, 0u, edx, &pnx_callee_edx), 0u));
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(self + (924), (uint32_t)(t4));
@@ -99,7 +101,7 @@ L_101c5fb0: ;
     return 1u;
 L_101c5fd8: ;
     eax = 0x103d3c84u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_101c5fe2: ;
     t10 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
     xi_st8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - 0x103d3c84u + 0x12u), (uint8_t)((uint8_t)t10));

@@ -8,6 +8,7 @@
 #include "YkWndItemUse_get_use_count_1015b6f0.h"
 #include "YkWndItemUse_get_use_target_1015b6c0.h"
 #include "YkWndItem_GetCurData_101f1120.h"
+#include "player_can_use_item_gate_10097d50.h"
 
 void YkWndItemUse_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
@@ -225,7 +226,7 @@ L_101f2fd1: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t34 = ((uint32_t (*)(void))(uintptr_t)0x10097d50u)();
+    t34 = player_can_use_item_gate();
     t35 = machine_edx;
     if ((uint8_t)t34 == 0u)
     {

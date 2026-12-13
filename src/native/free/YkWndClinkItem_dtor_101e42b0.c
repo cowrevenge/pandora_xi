@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e42b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkItem_dtor_101e42b0.h"
+#include "YkWndClinkItem_CloseClinkItem_101e4570.h"
 
 void YkWndClinkItem_dtor(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,7 +42,7 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x103394c0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101e4570u)();
+    t1 = (uint32_t)(uintptr_t)((YkWndClinkItem_CloseClinkItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t2 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x1066352cu)) == 0u)
     {

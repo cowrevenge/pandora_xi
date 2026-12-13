@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndTrack_MakeList_101fb4b0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "GetMonsterName_1008a8e0.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndTrack_MakeList_inner_step_101fb390.h"
+#include "gcTrackingListNum_100f94b0.h"
+#include "gcTrackingList_100f9480.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 
 void YkWndTrack_MakeList(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -82,7 +85,7 @@ uint32_t eax;
     t1 = in_ecx;
     t2 = machine_edx;
     *out_edx = t2;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100f94b0u)();
+    t3 = gcTrackingListNum();
     t4 = machine_edx;
     xi_st16(self + (82), (uint16_t)((uint16_t)(t3 + 1u)));
     if ((uint16_t)(t3 + 1u) != 0u)
@@ -193,7 +196,7 @@ L_101fb527: ;
 L_101fb581: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f9480u)(eax);
+    t21 = (gcTrackingList(eax, &pnx_callee_eax), 0u);
     t22 = in_ecx;
     if (t21 == 0u)
     {
@@ -233,7 +236,7 @@ L_101fb581: ;
         *out_ecx = ecx;
         *out_edx = t27;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1008a8e0u)(t27);
+        t28 = (GetMonsterName(t27, &pnx_callee_eax), 0u);
         t29 = in_ecx;
         t30 = machine_edx;
         eax = t28;
@@ -339,7 +342,7 @@ L_101fb5f3: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1008a8e0u)(t31);
+    t32 = (GetMonsterName(t31, &pnx_callee_eax), 0u);
     t33 = in_ecx;
     t34 = machine_edx;
     eax = t32;

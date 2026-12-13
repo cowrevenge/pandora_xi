@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuRace_OnKeyDown_1020d750.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "FFWCaClrQueryRace_10107de0.h"
 
 void YkWndSearchMenuRace_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +41,7 @@ uint32_t eax;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10107de0u)(eax + 0x5cu);
+            (FFWCaClrQueryRace(XI_CAST(uint32_t *, eax + 0x5cu), &pnx_callee_eax), 0u);
             t1 = in_ecx;
             t2 = machine_edx;
             t3 = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x10385a0fu + (uint32_t)(int16_t)arg2));

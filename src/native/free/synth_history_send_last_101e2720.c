@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e2720.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "synth_history_send_last_101e2720.h"
+#include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_101e2700.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a_101e26b0.h"
 
 void synth_history_send_last(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
@@ -61,7 +62,7 @@ L_101e2738: ;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e2700u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+        t3 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, ecx, edx), 0u);
         t4 = in_edx;
         if (t3 == 0u)
         {

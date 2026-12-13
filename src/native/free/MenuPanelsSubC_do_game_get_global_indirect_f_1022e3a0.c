@@ -2,11 +2,20 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_1022e3a0.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_a_shared_step_1022f0f0.h"
+#include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_100989b0.h"
+#include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_a_10098960.h"
+#include "MenuPanelsSubC_do_game_get_global_indirect_f_shared_step_10233500.h"
 #include "MenuPanels_get_member_indirect_a_1022ee80.h"
+#include "XiAtelBuff_get_global_indirect_100987e0.h"
 #include "XiAtelBuff_test_global_indirect_100987d0.h"
+#include "game_get_global_indirect_100987f0.h"
+#include "game_get_global_indirect_f_10098a00.h"
+#include "game_get_global_indirect_g_10098a70.h"
 #include "game_test_global_indirect_d_10098a60.h"
 #include "game_test_global_indirect_e_10098a80.h"
+#include "mission_log_get_data_10098a90.h"
 #include "mission_test_global_indirect_10098aa0.h"
+#include "mission_touch_globals_indirect_10098ab0.h"
 
 uint32_t MenuPanelsSubC_do_game_get_global_indirect_f(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -159,7 +168,7 @@ E_1022e3c9:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
-    t42 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10233500u)(arg1, eax << 6u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+    t42 = (MenuPanelsSubC_do_game_get_global_indirect_f_shared_step(arg1, eax << 6u, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)))), 0u);
     xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint8_t)((xi_ld32(XI_PTR(unsigned char *, 0x1047fe08u + xi_ld32(pnx_sp0 + (-8)) * 4u)) & xi_ld32(pnx_sp0 + (-4))) != 0u));
     *out_esi = in_esi;
     return (uint8_t)xi_ld32(pnx_sp0 + (-12));
@@ -187,10 +196,10 @@ E_1022e417:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t35));
     *out_ecx = t36;
     *out_edx = t37;
-    t38 = ((uint32_t (*)(void))(uintptr_t)0x100987e0u)();
+    t38 = (XiAtelBuff_get_global_indirect(&pnx_callee_eax), 0u);
     t39 = in_ecx;
     t40 = in_edx;
-    t41 = ((uint32_t (*)(void))(uintptr_t)0x100987f0u)();
+    t41 = (game_get_global_indirect(&pnx_callee_eax), 0u);
     if (t38 != 0x145u)
     {
         eax = t41;
@@ -346,7 +355,7 @@ L_1022e599: ;
 E_1022e599:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x10098a00u)();
+    t28 = (game_get_global_indirect_f(&pnx_callee_eax), 0u);
     if ((t28 & 0xfu) <= arg1)
     {
         loc_10 = in_esi;
@@ -358,7 +367,7 @@ L_1022e5b2: ;
 E_1022e5b2:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t27 = ((uint32_t (*)(void))(uintptr_t)0x10098a00u)();
+    t27 = (game_get_global_indirect_f(&pnx_callee_eax), 0u);
     if ((t27 >> 4u & 0xfu) <= arg1)
     {
         loc_10 = in_esi;
@@ -370,7 +379,7 @@ L_1022e5ce: ;
 E_1022e5ce:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x10098a00u)();
+    t26 = (game_get_global_indirect_f(&pnx_callee_eax), 0u);
     if ((t26 >> 8u & 0xfu) <= arg1)
     {
         loc_10 = in_esi;
@@ -412,7 +421,7 @@ E_1022e609:
     t23 = in_ecx;
     t24 = in_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t22));
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10098a70u)();
+    t25 = (game_get_global_indirect_g(&pnx_callee_eax), 0u);
     eax = t25;
 L_1022e679: ;
 E_1022e679:
@@ -454,7 +463,7 @@ E_1022e638:
     t15 = in_ecx;
     t16 = in_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t14));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10098a90u)();
+    t17 = (mission_log_get_data(&pnx_callee_eax), 0u);
     eax = t17;
     goto L_1022e679;
 L_1022e64c: ;
@@ -491,7 +500,7 @@ E_1022e667:
     t8 = in_ecx;
     t9 = in_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t7));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10098ab0u)();
+    t10 = (mission_touch_globals_indirect(&pnx_callee_eax), 0u);
     eax = t10;
     goto L_1022e679;
     return eax;

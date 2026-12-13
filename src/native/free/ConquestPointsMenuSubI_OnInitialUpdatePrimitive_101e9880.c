@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConquestPointsMenuSubI_OnInitialUpdatePrimitive_101e9880.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
+#include "get_font_by_index_101c8c30.h"
 
 void ConquestPointsMenuSubI_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -44,7 +45,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     eax = t1;
     ecx = 0x5bcu;
 L_101e9896: ;

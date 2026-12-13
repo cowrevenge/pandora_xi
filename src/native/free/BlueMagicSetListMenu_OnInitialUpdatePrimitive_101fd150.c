@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "BlueMagicSetListMenu_OnInitialUpdatePrimitive_101fd150.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "get_font_by_index_101c8c30.h"
 
 void BlueMagicSetListMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -70,7 +71,7 @@ E_101fd16d:
     xi_st16(self + (44), (uint16_t)((uint16_t)(t10 + 0x28u)));
     xi_st16(self + (46), (uint16_t)((uint16_t)(t11 + 0x38u)));
     *out_edx = (t9 & 0xffff0000u) | (uint16_t)(t11 + 0x38u);
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(0x11u);
+    t12 = (get_font_by_index(0x11u, &pnx_callee_eax), 0u);
     t13 = machine_edx;
     xi_st32(self + (32), (uint32_t)(t12));
     if (t12 != 0u)

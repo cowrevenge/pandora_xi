@@ -5,6 +5,7 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_1020f860.h"
+#include "gcShopItemList_100f8a80.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 
 void YkWndShopBuyCtrl_MakeList(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -260,7 +261,7 @@ E_1020f9f5:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100f8a80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), ebp);
+    t14 = gcShopItemList((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), ebp, eax);
     t15 = in_ecx;
     t16 = machine_edx;
     if ((uint8_t)t14 == 0u)

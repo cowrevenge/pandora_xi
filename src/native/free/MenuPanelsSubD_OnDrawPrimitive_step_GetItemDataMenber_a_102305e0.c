@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102305e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_102305e0.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a_10230510.h"
 
 void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -132,7 +134,7 @@ E_10230682:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10230510u)(ebp, edi);
+    t5 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a(ebp, edi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st16(self + (8), (uint16_t)((uint16_t)t5));

@@ -4,6 +4,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "YkWndMessageList_YkWndMessageList_free_lists_10200780.h"
 
 void YkWndMessageList_YkWndMessageList_Close(struct YkWndMessageList *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -79,7 +80,7 @@ L_10200cbb: ;
     self->field_0x45 = (uint8_t)(0x18u);
 ;
     *out_edx = t10;
-    ((uint32_t (*)(void))(uintptr_t)0x10200780u)();
+    (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
     t11 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0u)
     {

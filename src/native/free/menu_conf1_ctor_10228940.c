@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "KaListBox_ctor_102217c0.h"
 #include "NetCellFont_ClearWords_10126320.h"
+#include "cig_dat_filename_10228b10.h"
 
 void menu_conf1_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -150,7 +151,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10228b10u)();
+    t21 = cig_dat_filename(XI_CAST(unsigned char *, eax), edx, edx, &pnx_callee_edx);
     t22 = machine_edx;
     XI_GLOBAL(uint32_t, 0x106671ccu) = (uint32_t)(t21);
 ;

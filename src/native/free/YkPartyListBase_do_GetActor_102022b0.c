@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkPartyListBase_do_GetActor_102022b0.h"
 #include "CTkTarget_get_name_color_101505a0.h"
+#include "KaMenuBuff_fn_10193890_10193890.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
 void YkPartyListBase_do_GetActor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -42,7 +43,7 @@ uint32_t eax;
     t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10202350u)(arg1, arg2, t6);
     t9 = in_ecx;
     t10 = machine_edx;
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10193890u)(7u);
+    t11 = (KaMenuBuff_fn_10193890(7u, eax, 0u, 0u), 0u);
     if ((uint8_t)t11 == 0u)
     {
         eax = t11;

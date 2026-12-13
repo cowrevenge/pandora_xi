@@ -4,14 +4,20 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
+#include "KmItem_fn_100fc160_100fc160.h"
+#include "YkWndClinkItem_MakeList_inner_step_101e3b10.h"
+#include "YkWndClinkItem_build_rows_101e3a20.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
+#include "item_container_is_accessible_101cb7a0.h"
 #include "item_list_row_reset_colors_101f4af0.h"
+#include "linkshell_item_icon_by_kind_101e3ac0.h"
 
 void YkWndClinkItem_MakeList(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -331,7 +337,7 @@ E_101e3c00:
     *out_ecx = t15;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e3ac0u)(t15);
+    t16 = linkshell_item_icon_by_kind(t15);
     t17 = in_ecx;
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t16));
@@ -352,7 +358,7 @@ E_101e3c1b:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t19 = KmItem_fn_100fc160();
     t20 = in_ecx;
     t21 = machine_edx;
     if ((t19 & 0x200000u) != 0u)
@@ -367,7 +373,7 @@ E_101e3c27:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t22 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t22 = KmItem_fn_100fc160();
     t23 = machine_edx;
     if ((t22 >> 8u & 8u) != 0u)
     {
@@ -419,7 +425,7 @@ E_101e3c73:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101e3b10u)(esi, edi);
+    t27 = YkWndClinkItem_MakeList_inner_step(esi, edi, eax, &pnx_callee_edx);
     t28 = machine_edx;
     if ((uint8_t)t27 == 0u)
     {
@@ -511,7 +517,7 @@ E_101e3d34:
     *out_edx = edx;
     t38 = xi_ld8(XI_PTR(unsigned char *, ebp) + (0));
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t39 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb7a0u)(t37, t38);
+    t39 = item_container_is_accessible(t37, t38);
     t40 = in_ecx;
     t41 = machine_edx;
     if (t39 != 0u)
@@ -642,7 +648,7 @@ E_101e3d6b:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
     t44 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t45 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101e3a20u)(t43, t42, t44);
+    t45 = YkWndClinkItem_build_rows(t43, t42, t44, ebx, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
     t46 = machine_edx;
     if ((uint8_t)t45 == 0u)
     {

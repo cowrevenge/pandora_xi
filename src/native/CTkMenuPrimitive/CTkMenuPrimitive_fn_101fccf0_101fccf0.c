@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuPrimitive_fn_101fccf0_101fccf0.h"
 #include "YkWndList_SetLine_101f6700.h"
+#include "get_font_by_index_101c8c30.h"
+#include "menu_maplist_fn_101fcd60_101fcd60.h"
 
 void CTkMenuPrimitive_fn_101fccf0(uint32_t pnx_entry, struct CTkMenuPrimitive *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -32,7 +37,7 @@ uint32_t eax;
     }
 E_101fccf0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101fcd60u)();
+    t1 = (menu_maplist_fn_101fcd60(XI_PTRP(struct menu_maplist *, self), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -46,7 +51,7 @@ E_101fccf8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
+    t4 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;

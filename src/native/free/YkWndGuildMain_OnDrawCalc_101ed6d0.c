@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ed6d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndGuildMain_OnDrawCalc_101ed6d0.h"
+#include "gcZoneActIndex_100fc2e0.h"
 
 void YkWndGuildMain_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,7 +21,7 @@ double d3;
     uint32_t t8;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100fc2e0u)();
+    t1 = (gcZoneActIndex(&pnx_callee_eax), 0u);
     t2 = machine_edx;
     if ((uint16_t)t1 == 0u)
     {

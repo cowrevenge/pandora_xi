@@ -3,11 +3,13 @@
 #include "YkWndItemCtrlPlntSubC_update_cursor_help_10208f00.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
+#include "YkWndItemCtrlPlntSubC_update_cursor_help_shared_step_101ec2f0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
 void YkWndItemCtrlPlntSubC_update_cursor_help(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -69,7 +71,7 @@ L_10208f47: ;
         xi_st32(XI_PTR(unsigned char *, t3) + (48), (uint32_t)(0x10208d90u));
         xi_st32(XI_PTR(unsigned char *, t3) + (56), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101ec2f0u)(eax);
+        (YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), eax, &pnx_callee_edx), 0u);
 L_10208f8a: ;
         if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066442cu))) + (8)) == 0u)
         {

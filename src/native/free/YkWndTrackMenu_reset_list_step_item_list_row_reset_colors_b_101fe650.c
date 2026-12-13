@@ -3,6 +3,7 @@
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b_101fe650.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "YkWndTrackMenu_do_Set_101fe580.h"
+#include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step_100e6050.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -146,7 +147,7 @@ E_101fe6c2:
 E_101fe6c5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e6050u)(0u);
+    t12 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, &pnx_callee_eax), 0u);
     if (t12 != 0u)
     {
         ebp = t12;

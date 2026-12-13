@@ -1,7 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_link_open_group_search_101e5c50.h"
+#include "FFWCaInitQueryGroupInfo_10103f60.h"
+#include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
+#include "menu_link_open_group_search_store_members_helper_10107660.h"
+#include "menu_link_open_group_search_store_members_helper_a_10107670.h"
 
 void menu_link_open_group_search(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -70,7 +74,7 @@ E_101e5c6c:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x100e1af0u)();
+        t4 = (gcCacheGetQueryGrpInfoArea(ecx, edx), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         if (t4 == 0u)
@@ -88,7 +92,7 @@ E_101e5c77:
             xi_st32(pnx_sp0 + (-12), (uint32_t)(esi));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10103f60u)(esi);
+            (FFWCaInitQueryGroupInfo(XI_CAST(uint32_t *, esi)), 0u);
             t7 = machine_edx;
             if ((uint8_t)arg1 == 1u)
             {
@@ -109,7 +113,7 @@ E_101e5c8d:
             *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
             t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10107670u)(esi, t8);
+            t9 = (menu_link_open_group_search_store_members_helper_a(XI_CAST(uint32_t *, esi), t8), 0u);
             t10 = machine_edx;
             eax = t9;
             edx = t10;
@@ -140,7 +144,7 @@ E_101e5c9c:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10107660u)(esi, xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
+    t11 = (menu_link_open_group_search_store_members_helper(XI_CAST(uint32_t *, esi), xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), 0u);
     t12 = machine_edx;
     eax = t11;
     edx = t12;

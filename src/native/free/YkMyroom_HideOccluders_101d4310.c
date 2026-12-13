@@ -4,11 +4,13 @@
 #include "YkFurniture_GetX_101ceac0.h"
 #include "YkFurniture_GetY_101cead0.h"
 #include "YkFurniture_GetZ_101ceae0.h"
+#include "YkFurniture_SetColor_101cea80.h"
 #include "YkMyroom_fn_101d5e00_101d5e00.h"
 
 void YkMyroom_HideOccluders(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -133,7 +135,7 @@ L_101d4431: ;
                     loc_8 = t25;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x101cea80u)(0x20202020u);
+                    (YkFurniture_SetColor(XI_CAST(unsigned char *, ebp), 0x20202020u, eax, ebp, machine_edx, machine_edx, &pnx_callee_edx), 0u);
                     t27 = machine_edx;
                     eax = loc_8;
                     edx = t27;
@@ -142,7 +144,7 @@ L_101d4431: ;
                 {
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cea80u)(0x20202020u);
+                    t28 = (YkFurniture_SetColor(XI_CAST(unsigned char *, eax), 0x20202020u, eax, eax, machine_edx, machine_edx, &pnx_callee_edx), 0u);
                     t29 = machine_edx;
                     eax = t28;
                     edx = t29;
@@ -204,7 +206,7 @@ L_101d43a2: ;
                     loc_4 = t14;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x101cea80u)(0x20202020u);
+                    (YkFurniture_SetColor(XI_CAST(unsigned char *, ecx), 0x20202020u, eax, ecx, machine_edx, machine_edx, &pnx_callee_edx), 0u);
                     t16 = machine_edx;
                     eax = loc_4;
                     edx = t16;
@@ -213,7 +215,7 @@ L_101d43a2: ;
                 {
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cea80u)(0x20202020u);
+                    t17 = (YkFurniture_SetColor(XI_CAST(unsigned char *, eax), 0x20202020u, eax, eax, machine_edx, machine_edx, &pnx_callee_edx), 0u);
                     t18 = machine_edx;
                     eax = t17;
                     edx = t18;
@@ -260,14 +262,14 @@ L_101d43a2: ;
                 edx = t38;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                t39 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cea80u)(0x80808080u);
+                t39 = (YkFurniture_SetColor(XI_CAST(unsigned char *, eax), 0x80808080u, eax, eax, machine_edx, machine_edx, &pnx_callee_edx), 0u);
                 t40 = machine_edx;
                 eax = t39;
                 edx = t40;
             }
         }
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101cea80u)(0x80808080u);
+        (YkFurniture_SetColor(XI_CAST(unsigned char *, ebx), 0x80808080u, eax, ebx, machine_edx, machine_edx, &pnx_callee_edx), 0u);
     }
     return;
 L_101d439a: ;

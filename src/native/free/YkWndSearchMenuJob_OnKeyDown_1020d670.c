@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuJob_OnKeyDown_1020d670.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "FFWCaClrQueryJob_10107cc0.h"
+#include "FFWCaSetQueryJob_10107c90.h"
 
 void YkWndSearchMenuJob_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -40,13 +43,13 @@ uint32_t eax;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10107cc0u)(eax + 0x5cu);
+            t1 = (FFWCaClrQueryJob(XI_CAST(uint32_t *, eax + 0x5cu), &pnx_callee_eax), 0u);
             t2 = in_ecx;
             t3 = machine_edx;
             t4 = (t1 & 0xffff0000u) | (uint8_t)arg2;
             *out_edx = t3;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10107c90u)(eax + 0x5cu, t4);
+            t5 = FFWCaSetQueryJob(eax + 0x5cu, t4);
             t6 = machine_edx;
             *out_edx = t6;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));

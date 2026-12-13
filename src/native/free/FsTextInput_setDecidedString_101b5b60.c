@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_setDecidedString_101b5b60.h"
 #include "FsPhraseConstructor_clear_101abbf0.h"
+#include "TextInputFiles_Nop_101908d0.h"
 
 uint32_t FsTextInput_setDecidedString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -48,7 +49,7 @@ unsigned af;
 L_101b5ba1: ;
     *out_eax = in_eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x101908d0u)();
+    t4 = (TextInputFiles_Nop(), 0u);
     eax = t4;
 L_101b5bae: ;
     return 0xffffffffu;

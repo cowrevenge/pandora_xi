@@ -3,12 +3,16 @@
 #include "screenshot_write_jpeg_101d1100.h"
 #include "Camera_GetWord10_10015600.h"
 #include "Camera_GetWord12_10015610.h"
+#include "JpegScreenshot_WriteWithFileMngB_101d1180.h"
 #include "Mem_AllocDefault_1002c890.h"
+#include "YkJpeg_YkJpeg_CaptureAndEncode_101d1060.h"
 #include "YkJpeg_YkJpeg_ctor_101d08c0.h"
+#include "YkJpeg_YkJpeg_ctor_alt_101d08d0.h"
 
 void screenshot_write_jpeg(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -26,12 +30,12 @@ void screenshot_write_jpeg(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, u
       if (this != (uint32_t)0x0) {
         iVar5 = (YkJpeg_YkJpeg_ctor(this, 0u, 0u, &pnx_callee_eax), 0u);
         if (iVar5 != 0) {
-          cVar1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101d1060u)(iVar5, (uint32_t)uVar3, (uint32_t)uVar4);
+          cVar1 = YkJpeg_YkJpeg_CaptureAndEncode(XI_CAST(struct YkJpeg *, in_ecx), iVar5, (uint32_t)uVar3, (uint32_t)uVar4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
           uVar2 = 0;
           if (cVar1 != '\0') {
-            uVar2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d1180u)(iVar5, param_1);
+            uVar2 = JpegScreenshot_WriteWithFileMngB(iVar5, param_1, &pnx_callee_eax);
           }
-          ((uint32_t (*)(void))(uintptr_t)0x101d08d0u)();
+          (YkJpeg_YkJpeg_ctor_alt(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u), 0u);
           ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8b0u)(iVar5);
         }
       }

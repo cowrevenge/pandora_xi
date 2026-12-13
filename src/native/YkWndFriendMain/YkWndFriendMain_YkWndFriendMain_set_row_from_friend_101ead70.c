@@ -2,9 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMain_YkWndFriendMain_set_row_from_friend_101ead70.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "gcFriendHandleIdGet_100e7610.h"
+#include "gcFriendHandleNameGet_100e7650.h"
+#include "gcFriendHandleNoGet_100e7630.h"
+#include "gcFriendOrderGet_100e7680.h"
 
 void YkWndFriendMain_YkWndFriendMain_set_row_from_friend(struct YkWndFriendMain *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +45,7 @@ uint32_t t1;
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7610u)(arg3);
+    t4 = (gcFriendHandleIdGet(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg2) + (40), (uint32_t)(t4));
@@ -47,19 +53,19 @@ uint32_t t1;
     *out_ecx = t5;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7630u)(arg3);
+    t7 = gcFriendHandleNoGet(XI_CAST(unsigned char *, arg3), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, arg2) + (32), (uint8_t)((uint8_t)t7));
     *out_ecx = t8;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7680u)(arg3);
+    t10 = (gcFriendOrderGet(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     xi_st16(XI_PTR(unsigned char *, arg2) + (48), (uint16_t)((uint16_t)t10));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7650u)(arg3);
+    t13 = (gcFriendHandleNameGet(arg3, &pnx_callee_eax), 0u);
     xi_st32(XI_PTR(unsigned char *, arg2) + (16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))));
     t14 = xi_ld32(XI_PTR(unsigned char *, t13) + (4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (20), (uint32_t)(t14));

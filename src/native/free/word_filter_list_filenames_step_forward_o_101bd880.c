@@ -8,6 +8,7 @@
 #include "iswspace_10312bee.h"
 #include "word_filter_list_filenames_step_forward_o_inner_step_101be140.h"
 #include "word_filter_list_filenames_step_forward_o_inner_step_a_101be130.h"
+#include "word_filter_list_filenames_step_forward_o_shared_step_101be0b0.h"
 #include "word_filter_list_filenames_step_forward_o_shared_step_a_101be030.h"
 
 uint32_t word_filter_list_filenames_step_forward_o(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -1135,7 +1136,7 @@ E_101bde64:
     t67 = xi_ld32(pnx_sp0 + (-16124));
     t68 = xi_ld32(pnx_sp0 + (-16136));
     xi_st32(pnx_sp0 + (16156), xi_ld32(pnx_sp0 + (-16156)));
-    t69 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101be0b0u)(t66);
+    t69 = (word_filter_list_filenames_step_forward_o_shared_step(t66, &pnx_callee_eax), 0u);
     t70 = in_ecx;
     eax = t69;
     ecx = t70;

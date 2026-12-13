@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_101e27d0.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_inner_step_101e2320.h"
+#include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_101e2700.h"
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a_101e26b0.h"
 
 void SynthFavoriteToggleMenu_update_cursor_help_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -61,7 +62,7 @@ L_101e27e7: ;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e2700u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+        t3 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), eax, ecx, edx), 0u);
         t4 = in_edx;
         xi_st32(pnx_sp0 + (-128), (uint32_t)(arg1));
         (SynthFavoriteToggleMenu_update_cursor_help_inner_step_inner_step(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg1, 0u, 0u), 0u);

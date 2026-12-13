@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204f40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_recruitlist_show_message_wrapper_a_10204f40.h"
+#include "YkWndParty_wraps_gcConfSet2_10204c50.h"
 
 void cmd_recruitlist_show_message_wrapper_a(uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -46,7 +47,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10204c50u)(t4);
+    t5 = (YkWndParty_wraps_gcConfSet2(t4, eax, ecx, edx), 0u);
     t6 = machine_edx;
     *out_edx = t6;
     return;

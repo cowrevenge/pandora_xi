@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPlant6_OnKeyDown_10207040.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "KoPlantCheck_10206830.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
 void YkWndPlant6_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -80,7 +82,7 @@ L_1020709c: ;
 L_102070b3: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10206830u)();
+    t12 = (KoPlantCheck(in_ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     *out_edx = t13;
     return;

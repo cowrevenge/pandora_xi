@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225b00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbilitySelSubA_OnKeyDown_inner_step_10225b00.h"
+#include "menu_abisortw_fn_10225370_10225370.h"
 
 void KaMenuAbilitySelSubA_OnKeyDown_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,7 +18,7 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10225370u)(t1);
+    t2 = (menu_abisortw_fn_10225370(t1, edx, edx, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x1066716eu)) == 0u) goto L_10225b27;
     eax = (t2 & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1066716eu));

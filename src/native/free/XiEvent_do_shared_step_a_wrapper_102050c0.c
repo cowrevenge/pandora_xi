@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102050c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_do_shared_step_a_wrapper_102050c0.h"
+#include "XiEvent_do_shared_step_a_100e99b0.h"
 #include "XiEvent_do_shared_step_a_wrapper_inner_step_100e8eb0.h"
 
 void XiEvent_do_shared_step_a_wrapper(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -51,7 +52,7 @@ uint32_t eax;
             t7 = machine_edx;
             *out_edx = t7;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-            t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e99b0u)(t1, t5);
+            t8 = XiEvent_do_shared_step_a(t1, t5, 0u, &pnx_callee_eax);
             t9 = machine_edx;
             eax = t8;
             edx = t9;

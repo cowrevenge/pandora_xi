@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10209920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubD_OnDrawPrimitive_step_draw_string_10209920.h"
+#include "draw_string_101c9780.h"
+#include "get_font_by_index_101c8c30.h"
 
 void YkWndItemCtrlPlntSubD_OnDrawPrimitive_step_draw_string(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,12 +25,12 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     if (t1 != 0u)
     {
         esi = t1;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9780u)(arg1 + 0x20u, arg2 + 5u, arg3 + 4u, 0x80808080u);
+        (draw_string(arg1 + 0x20u, arg2 + 5u, arg3 + 4u, 0x80808080u, 0u, edx), 0u);
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(arg1 + 0x3au, arg2 + 0x12u, 0x80808080u, 0u, 0u);
         t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0)) + (xi_ld8(XI_PTR(unsigned char *, arg4) + (5)) >> 5u) * 4u + 0x71cu));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(arg1 + 0x68u, arg2 + 0x12u, 0x80808080u, 0u, 0u);

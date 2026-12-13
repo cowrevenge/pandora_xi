@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e1600.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndCombineSkill_OnInitialUpdatePrimitive_101e1600.h"
+#include "get_font_by_index_101c8c30.h"
 
 void YkWndCombineSkill_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -36,7 +38,7 @@ uint32_t eax;
     t4 = xi_ld32(pnx_sp0 + (-6));
     xi_st16(self + (24), (uint16_t)((uint16_t)(t4 + 4u)));
     *out_eax = t4 + 4u;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t5 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebx));
     eax = t5;
     ecx = 0x1037f25cu;

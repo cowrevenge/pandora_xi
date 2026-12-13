@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MogLayout1Menu_OnInitialUpdatePrimitive_101f44f0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "menu_phase_mode_set_101236e0.h"
 
 void MogLayout1Menu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -20,7 +21,7 @@ uint32_t eax;
     xi_st32(self + (20), (uint32_t)(0x42u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101236e0u)(0x3eu);
+    (menu_phase_mode_set(0x3eu), 0u);
     t1 = machine_edx;
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u))) + (12)) + 0x18u)) <= 1u)
     {

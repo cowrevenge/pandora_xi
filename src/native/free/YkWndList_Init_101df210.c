@@ -3,6 +3,7 @@
 #include "YkWndList_Init_101df210.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "NetCellFont_ClearWords_10126320.h"
+#include "NetCellFont_GetTableByteForTens_10101bc0.h"
 #include "YkCommon_Construct_101c7f80.h"
 #include "YkWndList_SetLine_101f6700.h"
 #include "Yk_InitBase_101f67c0.h"
@@ -228,7 +229,7 @@ L_101df36a: ;
     *out_eax = t22;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10101bc0u)(t22);
+    t23 = NetCellFont_GetTableByteForTens(t22);
     t24 = machine_edx;
     xi_st8(XI_PTRP(unsigned char *, esi + (uint32_t)(uintptr_t)(self) + 0x69u), (uint8_t)((uint8_t)t23));
     t25 = xi_ld32(XI_PTR(unsigned char *, 0x1037f1e8u + esi * 4u));

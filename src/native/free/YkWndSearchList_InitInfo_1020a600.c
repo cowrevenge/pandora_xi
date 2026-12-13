@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchList_InitInfo_1020a600.h"
 #include "FFWCaInitQueryExInfo_10103f20.h"
+#include "FFWCaSetQueryDefaultZone_101070f0.h"
+#include "YkWndSearchList_InitInfo_shared_step_10107b00.h"
 #include "YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id_1020a680.h"
 
 void YkWndSearchList_InitInfo(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
@@ -51,7 +53,7 @@ uint32_t eax;
     *out_edx = t6;
     t7 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101070f0u)(t6);
+    t8 = FFWCaSetQueryDefaultZone(t6);
     t9 = in_ecx;
     t10 = machine_edx;
     if ((t8 & 2u) == 0u)
@@ -77,7 +79,7 @@ L_1020a65a: ;
     t12 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));
     t13 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10107b00u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), t12));
+    t14 = (uint32_t)(uintptr_t)(YkWndSearchList_InitInfo_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), t12));
     eax = t14;
 L_1020a670: ;
     *out_edi = in_edi;

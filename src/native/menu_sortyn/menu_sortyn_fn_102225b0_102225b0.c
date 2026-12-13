@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102225b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_sortyn_fn_102225b0_102225b0.h"
+#include "YmTask_dtor_forward_helper_inner_step_inner_step_1022f540.h"
+#include "YmTask_dtor_forward_helper_inner_step_inner_step_c_102294d0.h"
+#include "YmTask_dtor_forward_helper_inner_step_inner_step_d_10222ad0.h"
+#include "YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper_102277e0.h"
 
 void menu_sortyn_fn_102225b0(struct menu_sortyn *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +32,7 @@ uint32_t ecx;
     uint32_t t8;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1022f540u)();
+    t1 = (YmTask_dtor_forward_helper_inner_step_inner_step(in_eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     *out_ecx = t2;
@@ -34,7 +40,7 @@ uint32_t ecx;
     t5 = in_ecx;
     t6 = machine_edx;
     *out_ecx = t5;
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x102294d0u)();
+    t7 = (YmTask_dtor_forward_helper_inner_step_inner_step_c(in_eax, &pnx_callee_eax), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     *out_ecx = t8;
@@ -42,10 +48,10 @@ uint32_t ecx;
     t11 = in_ecx;
     t12 = machine_edx;
     *out_ecx = t11;
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10222ad0u)();
+    t13 = (YmTask_dtor_forward_helper_inner_step_inner_step_d(in_eax, in_ecx, t12, t12, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t14 = in_ecx;
     t15 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x102277e0u)();
+    (YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(in_eax, in_ecx, t15, in_eax, t15, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t16 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x10666ea4u)) != 0u)
     {

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f93d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_request_map_markers_101f93d0.h"
+#include "send_0x114_map_markers_wrapper_10099680.h"
 
 void YkWndMapMain_request_map_markers(uint32_t *param_1, uint32_t in_edx)
 {
@@ -21,7 +22,7 @@ void YkWndMapMain_request_map_markers(uint32_t *param_1, uint32_t in_edx)
           xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
           puVar2 = puVar2 + 4u * (uint32_t)(1);
         }
-        ((uint32_t (*)(void))(uintptr_t)0x10099680u)();
+        send_0x114_map_markers_wrapper();
         if ((int16_t)(*(uint16_t *)((char *)(param_1) + 260u)) == 6) {
           *(uint32_t *)((char *)(param_1) + 184u) = (uint32_t)(0xffffffff);
 ;

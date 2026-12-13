@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10220c20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Camera_GetWrappedYaw_10220c20.h"
+#include "camera_manager_get_current_camera_10015250.h"
 
 uint32_t Camera_GetWrappedYaw(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,7 +40,7 @@ E_10220c20:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -56,7 +58,7 @@ E_10220c32:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t4 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t5 = machine_edx;
         eax = t4;
         edx = t5;

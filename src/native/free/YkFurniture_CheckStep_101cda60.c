@@ -1,13 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cda60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkFurniture_CheckStep_101cda60.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "XiActor_Hide_100859d0.h"
 #include "XiModelActor_ctor_P10YmResource_100c41b0.h"
+#include "XiSkeletonActor_fn_101cce00_101cce00.h"
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
 #include "YkFurniture_YkFurniture_info_is_wall_mounted_101cec10.h"
 #include "YkMyroom_YkMyroom_GetPlantModelNo_101d5ec0.h"
+#include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
+#include "fn_10026e90_10026e90.h"
 
 uint32_t YkFurniture_CheckStep(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -168,7 +172,7 @@ E_101cda75:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t4));
         *out_eax = t3;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(t4, t3);
+        t5 = CTkInspect_fn_100eb490(t4, t3, &pnx_callee_edx);
         if (t5 == 0u)
         {
             eax = t5;
@@ -321,7 +325,7 @@ E_101cdbbb:
                         *out_eax = eax;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                        t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cce00u)(eax);
+                        t30 = (XiSkeletonActor_fn_101cce00(eax, &pnx_callee_eax), 0u);
                         t31 = machine_edx;
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(t30));
                         xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
@@ -383,7 +387,7 @@ E_101cdc17:
                         *out_eax = eax;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                        t43 = ((uint32_t (*)(void))(uintptr_t)0x101d5fe0u)();
+                        t43 = (YkMyroom_YkMyroom_IsRent(&pnx_callee_eax), 0u);
                         t44 = machine_edx;
                         if ((uint8_t)t43 == 0u)
                         {
@@ -443,7 +447,7 @@ E_101cdc3e:
                             xi_stf32(pnx_sp0 + (-12), (float)((float)(double)(float)d58));
                             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
                             *out_edx = t60;
-                            t61 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t59, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+                            t61 = (fn_10026e90(t59, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_edx), 0u);
                             t62 = machine_edx;
                             *out_edx = t62;
                             t63 = xi_ld32(self + (100));
@@ -453,7 +457,7 @@ E_101cdc3e:
                             xi_st32(pnx_sp0 + (-36), (uint32_t)(t64 + 0x44u));
                             xi_st32(pnx_sp0 + (-40), (uint32_t)(t63 + 0x44u));
                             *out_eax = t64 + 0x44u;
-                            t67 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t63 + 0x44u, t64 + 0x44u);
+                            t67 = (fn_10026e90(t63 + 0x44u, t64 + 0x44u, &pnx_callee_edx), 0u);
                             d68 = (double)xi_ldf32(XI_PTR(unsigned char *, t63) + (68));
                             if ((xi_fsw(d68, (double)(XI_GLOBAL(uint32_t, 0x10337e24u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
                             {

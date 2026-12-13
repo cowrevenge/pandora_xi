@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020ea30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone_1020ea30.h"
+#include "FFWCaSetQueryDefaultZone_101070f0.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndSearchMenuZone_CloseWindow_1020f230.h"
 #include "menu_arealist_fn_1020f250_1020f250.h"
 #include "menu_arealist_fn_1020f260_1020f260.h"
+#include "menu_arealist_menu_arealist_shared_step_c_100fc6e0.h"
 
 void menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -113,13 +115,13 @@ E_1020ea30:
     if (xi_ld16(XI_PTR(unsigned char *, arg_0x4) + (0)) == 0u)
     {
         eax = arg_0x4;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
         eax = arg_0x4;
 E_1020ea42:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_4 = eax;
 L_1020ea49: ;
@@ -167,7 +169,7 @@ E_1020ea74:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101070f0u)(ebp);
+                t8 = FFWCaSetQueryDefaultZone(ebp);
                 t9 = in_ecx;
                 t10 = machine_edx;
                 if ((t8 & 2u) == 0u)
@@ -185,7 +187,7 @@ E_1020ea85:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101070f0u)(ebp);
+                    t11 = FFWCaSetQueryDefaultZone(ebp);
                     t12 = in_ecx;
                     t13 = machine_edx;
                     if (!(t11 & 1u))

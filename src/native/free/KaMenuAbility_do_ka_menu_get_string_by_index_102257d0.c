@@ -1,8 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102257d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbility_do_ka_menu_get_string_by_index_102257d0.h"
+#include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_a_10225430.h"
+#include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_b_102253e0.h"
 #include "XiAtelMess_expand_entry_text_wrapper_10225560.h"
+#include "call_Menu_GetTableEntry_stub_10220fb0.h"
 #include "menu_abisortw_fn_10225680_10225680.h"
+#include "menu_sortyn_fn_102225f0_102225f0.h"
+#include "mojishadow_10129f00.h"
 
 void KaMenuAbility_do_ka_menu_get_string_by_index(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -75,7 +80,7 @@ uint32_t eax;
                 t3 = machine_edx;
                 *out_ecx = t2;
                 *out_edx = t3;
-                t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102253e0u)(t1);
+                t4 = (KaMenuAbilitySelSubA_OnKeyDown_shared_step_b(t1, eax, ecx, edx, &pnx_callee_eax), 0u);
                 t5 = in_ecx;
                 t6 = machine_edx;
                 if ((uint8_t)t4 == 0u)
@@ -90,7 +95,7 @@ uint32_t eax;
                     edx = t6;
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102225f0u)(1u);
+                    t7 = (menu_sortyn_fn_102225f0(1u, &pnx_callee_eax), 0u);
                     eax = t7;
                     ebp = t7;
                 }
@@ -103,7 +108,7 @@ uint32_t eax;
                 t11 = machine_edx;
                 *out_ecx = t10;
                 *out_edx = t11;
-                t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10225430u)(t9);
+                t12 = (KaMenuAbilitySelSubA_OnKeyDown_shared_step_a(t9, eax, ecx, edx, &pnx_callee_eax), 0u);
                 t13 = in_ecx;
                 t14 = machine_edx;
                 if ((uint8_t)t12 == 0u)
@@ -121,7 +126,7 @@ uint32_t eax;
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102225f0u)(1u);
+                    t15 = (menu_sortyn_fn_102225f0(1u, &pnx_callee_eax), 0u);
                     t16 = in_ecx;
                     t17 = machine_edx;
                     eax = t15;
@@ -138,7 +143,7 @@ uint32_t eax;
                             *out_eax = eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                            t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102225f0u)(3u);
+                            t18 = (menu_sortyn_fn_102225f0(3u, &pnx_callee_eax), 0u);
                             t19 = machine_edx;
                             eax = t18;
                             edx = t19;
@@ -167,7 +172,7 @@ uint32_t eax;
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(arg3 + 0x12u, arg4, eax, 0u, ebp);
+                    t23 = (mojishadow(arg3 + 0x12u, arg4, eax, 0u, ebp, ecx, edx), 0u);
                     t24 = in_ecx;
                     t25 = machine_edx;
                     eax = t23;
@@ -177,7 +182,7 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t26 = ((uint32_t (*)(void))(uintptr_t)0x10220fb0u)();
+                t26 = (call_Menu_GetTableEntry_stub(eax, ecx, edx), 0u);
                 t27 = machine_edx;
                 if (t26 == 0u)
                 {

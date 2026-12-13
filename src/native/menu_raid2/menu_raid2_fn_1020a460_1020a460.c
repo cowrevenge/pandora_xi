@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_raid2_fn_1020a460_1020a460.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "operator_delete_10311bf0.h"
 
 void menu_raid2_fn_1020a460(struct menu_raid2 *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -51,7 +52,7 @@ uint32_t eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+                operator_delete(eax, eax);
                 t4 = in_ecx;
                 t5 = machine_edx;
                 xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(0u));
@@ -67,7 +68,7 @@ uint32_t eax;
                 eax = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+                t6 = operator_delete(eax, eax);
                 xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(0u));
                 eax = t6;
             }

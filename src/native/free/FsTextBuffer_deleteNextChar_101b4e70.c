@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b4e70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextBuffer_deleteNextChar_101b4e70.h"
+#include "menu_cnqframe_fn_1011c900_1011c900.h"
 
 uint32_t FsTextBuffer_deleteNextChar(unsigned char *self, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,7 +45,7 @@ L_101b4ea6: ;
     if ((int32_t)eax < 2) goto L_101b4ee7;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)0x1011c900u)((uint32_t)(uintptr_t)(edx + (uint32_t)(uintptr_t)(self))));
+    t1 = (uint32_t)(uintptr_t)((menu_cnqframe_fn_1011c900((uint32_t)(uintptr_t)(edx + (uint32_t)(uintptr_t)(self)), eax, ecx, edx, &pnx_callee_eax), 0u));
     if ((uint8_t)t1 != 0u) goto L_101b4ee7;
     t2 = xi_ld32(self + (452)) - xi_ld32(self + (456)) - 2u;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (456)));

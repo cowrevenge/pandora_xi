@@ -4,6 +4,7 @@
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "party_is_leader_or_solo_10201690.h"
 
 void YkWndParty_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -38,7 +39,7 @@ uint32_t eax;
     uint32_t t9;
     if (xi_ld32(self + (20)) == 0xffffffffu)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -135,7 +136,7 @@ L_1020571f: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10201690u)();
+        t16 = (party_is_leader_or_solo(ecx, edx, &pnx_callee_eax), 0u);
         t17 = machine_edx;
         if (t16 != xi_ld32(self + (28)))
         {

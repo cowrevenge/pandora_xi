@@ -3,6 +3,7 @@
 #include "YkWndBazarSellCtrl_MakeList_101de860.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "item_list_row_reset_colors_101f4af0.h"
@@ -123,7 +124,7 @@ E_101de860:
     xi_st16(self + (6), (uint16_t)(0u));
     *out_ecx = t3;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t5 = KmItem_fn_100fc160();
     t6 = in_ecx;
     t7 = machine_edx;
     if ((t5 & 0x200000u) != 0u)
@@ -139,7 +140,7 @@ E_101de87d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t8 = KmItem_fn_100fc160();
     t9 = in_ecx;
     t10 = machine_edx;
     if ((t8 >> 8u & 8u) == 0u)

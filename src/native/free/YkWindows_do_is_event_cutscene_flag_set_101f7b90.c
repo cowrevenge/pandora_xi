@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWindows_do_is_event_cutscene_flag_set_101f7b90.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
+#include "YkWndMapMain_YkWndMapMain_Open_wrapper_101fb140.h"
 
 void YkWindows_do_is_event_cutscene_flag_set(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
@@ -59,7 +61,7 @@ uint32_t eax;
                 *out_eax = t3;
                 *out_edx = loc_4;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101fb140u)(t3, loc_4, loc_8);
+                t4 = (YkWndMapMain_YkWndMapMain_Open_wrapper(XI_CAST(struct YkWndMapMain *, ecx), t3, loc_4, loc_8, edx, &pnx_callee_eax), 0u);
                 t5 = machine_edx;
                 eax = t4;
                 edx = t5;

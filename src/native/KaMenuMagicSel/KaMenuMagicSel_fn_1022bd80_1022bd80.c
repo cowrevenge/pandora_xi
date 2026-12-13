@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMagicSel_fn_1022bd80_1022bd80.h"
 #include "KaComDataBuf_dtor_1021e6d0.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t KaMenuMagicSel_fn_1022bd80(struct KaMenuMagicSel *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -31,7 +32,7 @@ uint32_t eax;
         edx = t3;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+        operator_delete((uint32_t)(uintptr_t)(self), eax);
         t4 = machine_edx;
         edx = t4;
     }

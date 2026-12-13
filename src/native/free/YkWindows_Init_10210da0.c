@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWindows_Init_10210da0.h"
 #include "NetCellFont_ClearWords_10126320.h"
+#include "YkWindows_ResetState_10210d60.h"
 
 void YkWindows_Init(uint32_t param_1, uint32_t *param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -15,7 +16,7 @@ void YkWindows_Init(uint32_t param_1, uint32_t *param_2, uint32_t param_3, uint3
       xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033bc30u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
-      ((uint32_t (*)(void))(uintptr_t)0x10210d60u)();
+      (YkWindows_ResetState(XI_CAST(unsigned char *, param_1)), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)((*(uint32_t *)((char *)(param_2) + 0u))));
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)((*(uint32_t *)((char *)(param_2) + 4u))));
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)((*(uint32_t *)((char *)(param_2) + 8u))));

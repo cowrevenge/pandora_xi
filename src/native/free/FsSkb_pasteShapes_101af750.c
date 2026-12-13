@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101af750.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsSkb_pasteShapes_101af750.h"
+#include "FsSkb_FsSkb_pasteShapes_inner_step_101aec30.h"
 #include "FsSkb_FsSkb_paste_shape_item_101af6f0.h"
 
 void FsSkb_pasteShapes(unsigned char *self, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0xc)
@@ -26,7 +27,7 @@ uint32_t eax;
     uint32_t t9;
     if ((int32_t)arg_0x4 >= (int32_t)arg2)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -42,7 +43,7 @@ L_101af77a: ;
         t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (0));
         arg_0xc = (uint32_t)(t3);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101aec30u)(t2);
+        t5 = FsSkb_FsSkb_pasteShapes_inner_step(t2);
         if ((uint8_t)t5 == 0u)
         {
             ecx = loc_4;

@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqHelp_SyncSlots_1021c380.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "FaqHelp_CopyRecordCtor_1021bc30.h"
 #include "NetCellFont_FindOrRemove_100ebf80.h"
+#include "NetCellFont_RemoveRecord_100ec060.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -98,7 +100,7 @@ E_1021c3b3:
         *out_edx = edx;
         t1 = xi_ld32(self + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(t1, loc_c);
+        t2 = CTkInspect_fn_100eb490(t1, loc_c, &pnx_callee_edx);
         t3 = machine_edx;
         if (t2 == 0u)
         {
@@ -224,7 +226,7 @@ E_1021c421:
                 *out_ebp = ebp;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100ec060u)(xi_ld32(self + (0)), ebp);
+                (NetCellFont_RemoveRecord((uint32_t)(uintptr_t)(xi_ld32(self + (0))), ebp, eax, ecx, edx), 0u);
                 t14 = machine_edx;
                 edx = t14;
             }

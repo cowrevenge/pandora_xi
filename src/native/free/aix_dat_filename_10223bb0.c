@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "aix_dat_filename_10223bb0.h"
 #include "FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v_101b9f20.h"
+#include "KaComDataBuf_Init_1021e500.h"
 
 uint32_t aix_dat_filename(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -18,7 +19,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021e500u)((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u), 0xb00u));
+    t1 = (uint32_t)(uintptr_t)((KaComDataBuf_Init((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u), 0xb00u), 0u));
     t2 = machine_edx;
     xi_st32(self + (5984), (uint32_t)(0u));
     if ((XI_GLOBAL(uint32_t, 0x10662db0u)) != 0u)

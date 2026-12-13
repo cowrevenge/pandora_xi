@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10203a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyList_RecvGroupSolicitReq_10203a50.h"
+#include "YkWndPartyList_RecvGroupSolicitReq_shared_step_101cc590.h"
 #include "config_get_value_10193850.h"
+#include "party_solicit_play_sound_10038070.h"
 
 uint32_t YkWndPartyList_RecvGroupSolicitReq(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[276];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 236;
@@ -81,7 +86,7 @@ L_10203a69: ;
         *out_ecx = t6;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-208), xi_ld32(pnx_sp0 + (-164)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cc590u)(t6);
+        t7 = (YkWndPartyList_RecvGroupSolicitReq_shared_step(t6, &pnx_callee_eax), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         eax = t7;
@@ -180,7 +185,7 @@ L_10203b32: ;
     xi_st32(pnx_sp0 + (-172), (uint32_t)(t21));
     *out_edx = t23;
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-168)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10038070u)(t21);
+    t24 = (party_solicit_play_sound(t21, ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
     t25 = machine_edx;
     eax = t24;
     edx = t25;

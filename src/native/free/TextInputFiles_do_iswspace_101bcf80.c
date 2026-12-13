@@ -5,6 +5,7 @@
 #include "TextInputFiles_do_wcsstr_a_101bd1e0.h"
 #include "fulllog_menu_tell_or_target_selected_shared_step_1011dee0.h"
 #include "iswspace_10312bee.h"
+#include "word_filter_list_filenames_step_forward_o_shared_step_101be0b0.h"
 #include "word_filter_list_filenames_step_forward_o_shared_step_a_101be030.h"
 
 uint32_t TextInputFiles_do_iswspace(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -157,7 +158,7 @@ L_101bd03e: ;
             *out_eax = t7;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8280), xi_ld32(pnx_sp0 + (-8280)));
-            t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101be0b0u)(t7);
+            t8 = (word_filter_list_filenames_step_forward_o_shared_step(t7, &pnx_callee_eax), 0u);
             t9 = in_edx;
             xi_st16(XI_PTR(unsigned char *, edi * 2u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8224))), (uint16_t)((uint16_t)t8));
             eax = t8;
@@ -223,7 +224,7 @@ L_101bd093: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (8280), xi_ld32(pnx_sp0 + (-8280)));
-                t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101be0b0u)(t18);
+                t19 = (word_filter_list_filenames_step_forward_o_shared_step(t18, &pnx_callee_eax), 0u);
                 t20 = in_edx;
                 t21 = xi_ld16(XI_PTR(unsigned char *, edi * 2u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8192))));
                 xi_st16(XI_PTR(unsigned char *, esi * 2u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-6144))), (uint16_t)((uint16_t)t19));

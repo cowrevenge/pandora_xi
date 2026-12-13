@@ -3,6 +3,7 @@
 #include "MenuPanels_DrawActorPanelFigures_1021f480.h"
 #include "draw_string_101c9780.h"
 #include "fn_10312031_10312031.h"
+#include "get_font_by_index_101c8c30.h"
 
 void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -307,7 +308,7 @@ E_1021f5d3:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (172), xi_ld32(pnx_sp0 + (-180)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
+    t14 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-160), (uint32_t)(t14));
     if (t14 == 0u)
@@ -689,7 +690,7 @@ E_1021f898:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        t48 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+        t48 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
         t49 = machine_edx;
         xi_st32(pnx_sp0 + (-160), (uint32_t)(t48));
         if (t48 == 0u)

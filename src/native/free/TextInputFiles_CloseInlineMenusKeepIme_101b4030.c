@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_CloseInlineMenusKeepIme_101b4030.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "FsTextInput_closeTextInput_101b5a80.h"
 
 void TextInputFiles_CloseInlineMenusKeepIme(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -133,7 +135,7 @@ E_101b409c:
 E_101b40ab:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x101b5a80u)();
+    t18 = (uint32_t)(uintptr_t)((FsTextInput_closeTextInput(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t19 = machine_edx;
     eax = t18;
     edx = t19;

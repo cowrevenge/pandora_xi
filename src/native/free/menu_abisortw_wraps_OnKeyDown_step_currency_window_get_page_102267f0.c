@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102267f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_102267f0.h"
+#include "KaListBox_SetCursor_10221b90.h"
+#include "KaMenuMount_do_free_buffers_10226650.h"
 #include "currency_window_get_page_10221db0.h"
 #include "menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_inner_step_10226d00.h"
 
 void menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -55,12 +58,12 @@ L_10226824: ;
     t3 = (uint32_t)(uintptr_t)((currency_window_get_page((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
                     t4 = in_edx;
                     *out_edx = t4;
-                    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10226650u)(edi);
+    t5 = (uint32_t)(uintptr_t)((KaMenuMount_do_free_buffers((uint32_t)(uintptr_t)(self), edi, eax, (uint32_t)(uintptr_t)(self), edi, edx, 0u), 0u));
                     t6 = in_edx;
                     *out_edx = t6;
                     t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10221e10u)(t3);
                     t8 = in_edx;
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x10221b90u)(edi);
+                    (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), edi, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
                 }
             }
         }

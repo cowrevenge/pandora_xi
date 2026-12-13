@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102174f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqSystem_create_window_102174f0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "menu_windowps_ctor_10216570.h"
 
 void FaqSystem_create_window(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,7 +23,7 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(0x34u);
+    t1 = Allocator_Generic(0x34u, eax, edx, &pnx_callee_edx);
     t2 = machine_edx;
     if (t1 == 0u)
     {

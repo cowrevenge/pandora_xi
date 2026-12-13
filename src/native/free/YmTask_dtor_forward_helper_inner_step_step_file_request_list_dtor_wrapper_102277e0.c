@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper_102277e0.h"
 #include "YmTask_wraps_shared_step_102281d0.h"
+#include "file_request_list_dtor_wrapper_10227190.h"
 #include "operator_delete_10311bf0.h"
 
 void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -65,7 +66,7 @@ uint32_t eax;
         esi = (XI_GLOBAL(uint32_t, 0x106671b4u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x10227190u)();
+        t9 = (file_request_list_dtor_wrapper(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t10 = in_ecx;
         t11 = machine_edx;
         operator_delete(esi, machine_eax);

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021b3b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqWndTextBox_FaqWndTextBox_wraps_mojishadow_1021b3b0.h"
+#include "mojishadow_10129f00.h"
 
 void FaqWndTextBox_FaqWndTextBox_wraps_mojishadow(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3)
 {
@@ -14,7 +15,7 @@ uint32_t eax;
         if ((int32_t)(arg3 + 0xeu) < (int32_t)(eax + xi_ld16(XI_PTR(unsigned char *, arg5) + (10))))
         {
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(arg2, arg3, arg4, 0u, 0x80808080u);
+            (mojishadow(arg2, arg3, arg4, 0u, 0x80808080u, 0u, 0u), 0u);
         }
     }
     return;

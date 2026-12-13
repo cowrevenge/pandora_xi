@@ -1,14 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c8da0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_draw_cursor_model_101c8da0.h"
+#include "Gfx_NdcToScreen_100278e0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 #include "KzObject_GetPos_10027cf0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "XiSkeletonActor_fn_10026e30_10026e30.h"
+#include "app_get_view_matrix_10015220.h"
 #include "matrix44_set_identity_100279b0.h"
+#include "project_world_to_screen_100276f0.h"
 
 void YkMyroom_draw_cursor_model(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[312];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 272;
@@ -79,7 +87,7 @@ double d28;
     t12 = in_ecx;
     t13 = machine_edx;
     *out_edx = t13;
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t14 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-212), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-216), (uint32_t)(2u));
@@ -98,18 +106,18 @@ double d28;
     xi_st32(pnx_sp0 + (-224), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-228), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026e30u)((uint32_t)(uintptr_t)(pnx_sp0 + (-208)), 0u, 0u, 0u, 0x3f800000u);
+    (XiSkeletonActor_fn_10026e30(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))), 0u, 0u, 0u, 0x3f800000u), 0u);
     t19 = in_ecx;
     xi_st32(pnx_sp0 + (-232), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))));
     xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208));
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-228)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100276f0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)));
+    t20 = (project_world_to_screen((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t21 = machine_edx;
     xi_st32(pnx_sp0 + (-240), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))));
     xi_st32(pnx_sp0 + (228), xi_ld32(pnx_sp0 + (-236)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100278e0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)));
+    t22 = (Gfx_NdcToScreen((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     xi_st32(pnx_sp0 + (-212), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-216), (uint32_t)(2u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
@@ -135,11 +143,11 @@ double d28;
     t32 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
     xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)((uint16_t)t32));
     *out_edx = arg3;
-    t33 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t33 = (MathVector_Nop(), 0u);
     t34 = machine_edx;
     *out_edx = t34;
-    t35 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t35 = (MathVector_Nop(), 0u);
     t36 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     return;
 }

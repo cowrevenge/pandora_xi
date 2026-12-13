@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkJpeg_YkJpeg_CaptureAndEncode_101d1060.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "YkCommon_BeginCapture_101cb770.h"
 #include "YkJpeg_YkJpeg_EncodeChecked_101d0600.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t YkJpeg_YkJpeg_CaptureAndEncode(struct YkJpeg *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
@@ -46,7 +48,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb770u)(esi, arg2, arg3);
+        t5 = YkCommon_BeginCapture(0u, esi, arg2, arg3, eax, &pnx_callee_eax);
         t6 = machine_edx;
         *out_ebx = in_ebx & 0xffffff00u;
         *out_edx = t6;
@@ -54,7 +56,7 @@ uint32_t eax;
         t7 = YkJpeg_YkJpeg_EncodeChecked(XI_CAST(struct YkJpeg *, arg1), arg2, arg3, esi, 0x5au, edx, &pnx_callee_eax, &pnx_callee_edx);
         t8 = in_ecx;
         t9 = machine_edx;
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(esi);
+        t10 = operator_delete(esi, eax);
         eax = t10;
         ebx = (in_ebx & 0xffffff00u) | t7 == 0u;
     }

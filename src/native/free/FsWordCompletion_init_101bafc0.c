@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCompletion_init_101bafc0.h"
 #include "FsWordCategory_init_101ba5c0.h"
+#include "FsWordCompletion_unload_101bb9e0.h"
 
 void FsWordCompletion_init(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,7 +24,7 @@ uint32_t eax;
     uint32_t t6;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101bb9e0u)();
+    t1 = (uint32_t)(uintptr_t)(FsWordCompletion_unload((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx));
     t2 = machine_edx;
     xi_st32(self + (516), (uint32_t)(0u));
     eax = t1;

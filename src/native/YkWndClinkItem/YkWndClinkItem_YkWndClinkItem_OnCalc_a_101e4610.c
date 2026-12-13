@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkItem_YkWndClinkItem_OnCalc_a_101e4610.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "YkWndClinkItem_OnCalc_101e35f0.h"
 #include "YkWndClinkItem_do_gcGroupComlinkActiveGet_101e3370.h"
 
 void YkWndClinkItem_YkWndClinkItem_OnCalc_a(struct YkWndClinkItem *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -34,7 +35,7 @@ uint32_t eax;
     t2 = machine_edx;
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = t2;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101e35f0u)();
+    t3 = (YkWndClinkItem_OnCalc(XI_PTRP(unsigned char *, self), edx), 0u);
     t4 = machine_edx;
     if ((uint8_t)arg1 == 0u)
     {

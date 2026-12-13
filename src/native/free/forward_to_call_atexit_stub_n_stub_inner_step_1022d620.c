@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022d620.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "forward_to_call_atexit_stub_n_stub_inner_step_1022d620.h"
+#include "forward_do_Clear_1022ee40.h"
 
 void forward_to_call_atexit_stub_n_stub_inner_step(uint32_t in_eax, uint32_t in_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -12,7 +14,7 @@ void forward_to_call_atexit_stub_n_stub_inner_step(uint32_t in_eax, uint32_t in_
     this = 0x10667a90u;
       iVar1 = 0xf;
       do {
-        ((uint32_t (*)(void))(uintptr_t)0x1022ee40u)();
+        (forward_do_Clear(this, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
         this = this + 0x94;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

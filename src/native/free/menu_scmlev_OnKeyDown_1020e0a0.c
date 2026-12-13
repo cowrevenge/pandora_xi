@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020e0a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_scmlev_OnKeyDown_1020e0a0.h"
+#include "CTkMenuCtrlData_SetCursol_wrapper_1020df20.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndSearchMenuName_NameEditCallBack_1020df60.h"
 #include "menu_scmlev_OnKeyDown_inner_step_1020dec0.h"
+#include "menu_scmlev_OnKeyDown_inner_step_a_10107910.h"
+#include "menu_scmlev_OnKeyDown_shared_step_101078c0.h"
 
 void menu_scmlev_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -148,7 +151,7 @@ E_1020e0ec:
 E_1020e0fe:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020df20u)(1u);
+    t30 = (CTkMenuCtrlData_SetCursol_wrapper(XI_CAST(unsigned char *, ecx), 1u, eax, in_edx), 0u);
     t31 = in_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -160,7 +163,7 @@ E_1020e109:
 E_1020e113:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020df20u)(0u);
+    t32 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetCursol_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, in_edx), 0u));
     t33 = in_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -194,7 +197,7 @@ E_1020e146:
     t22 = ((((uint32_t)(int16_t)arg1 - 1u & 0xffff0000u) | (uint16_t)arg2) & 0xffffff00u) | (uint8_t)((uint8_t)arg2 - 1u);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020df20u)(t22);
+    t23 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetCursol_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, t22, in_edx), 0u));
     t24 = in_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -206,7 +209,7 @@ E_1020e152:
     *out_ecx = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10107910u)(edx + 0x5cu);
+    t9 = (menu_scmlev_OnKeyDown_inner_step_a(XI_CAST(uint32_t *, edx + 0x5cu), &pnx_callee_eax), 0u);
     t10 = in_ecx;
     t11 = in_edx;
     t12 = (t9 & 0xffffff00u) | xi_ld8(self + (26));
@@ -215,7 +218,7 @@ E_1020e152:
     *out_eax = t12;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101078c0u)(edx + 0x5cu, t13, t12);
+    t14 = menu_scmlev_OnKeyDown_shared_step(edx + 0x5cu, t13, t12);
     t15 = in_edx;
     *out_edx = t15;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));

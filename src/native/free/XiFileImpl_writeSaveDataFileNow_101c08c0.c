@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c08c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_writeSaveDataFileNow_101c08c0.h"
+#include "XiFileImpl__convertToOpenMode_101c3fb0.h"
 
 uint32_t XiFileImpl_writeSaveDataFileNow(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[388];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 348;
@@ -60,7 +62,7 @@ E_101c094c:
     *out_eax = arg5;
     *out_edx = arg4;
     xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-300)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c3fb0u)(arg5);
+    t2 = (XiFileImpl__convertToOpenMode(arg5, &pnx_callee_eax), 0u);
     t3 = in_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));

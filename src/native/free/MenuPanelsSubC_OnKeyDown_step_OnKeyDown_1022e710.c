@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubC_OnKeyDown_step_OnKeyDown_1022e710.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
+#include "KaListBox_SetCursor_10221b90.h"
 #include "MenuPanelsSubC_OnDrawPrimitive_shared_step_1022df70.h"
 
 void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -68,7 +69,7 @@ E_1022e740:
             *out_eax = eax;
             *out_edx = edx + 1u;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10221b90u)(edx + 1u);
+    t7 = (uint32_t)(uintptr_t)((KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx + 1u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
             t8 = in_ecx;
             t9 = in_edx;
             eax = t7;

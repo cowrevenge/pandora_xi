@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7ad0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_guide01_OnKeyDown_step_GetItemDataMenber_step_Open_wrapper_101f7ad0.h"
+#include "YkWndMapMain_YkWndMapMain_Open_wrapper_101fb140.h"
 
 uint32_t menu_guide01_OnKeyDown_step_GetItemDataMenber_step_Open_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,7 +41,7 @@ L_101f7b1f: ;
             t1 = eax * 3u + (uint8_t)arg3;
             *out_eax = t1;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101fb140u)(t1, arg2, arg3);
+            t2 = (YkWndMapMain_YkWndMapMain_Open_wrapper(XI_CAST(struct YkWndMapMain *, ecx), t1, arg2, arg3, 0u, &pnx_callee_eax), 0u);
             eax = t2;
         }
     }

@@ -3,6 +3,7 @@
 #include "YkWndAuctionMainSubA_OnInitialUpdatePrimitive_101d9080.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "YkWndAuctionItem_MakeListOwn_shared_step_101d7280.h"
 #include "YkWndAuctionItem_update_selection_101d7df0.h"
 
 void YkWndAuctionMainSubA_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -86,7 +87,7 @@ E_101d90ab:
         *out_edx = edx;
         t5 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d7280u)(t4);
+        t6 = YkWndAuctionItem_MakeListOwn_shared_step(t4);
         t7 = machine_edx;
         if (xi_ld32(XI_PTR(unsigned char *, edi) + (28)) == t6)
         {

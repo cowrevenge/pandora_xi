@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e4690.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkItem_OnDestroy_101e4690.h"
+#include "YkWndClinkItem_CloseClinkItem_101e4570.h"
+#include "YkWndClinkItem_OnDestroy_inner_step_10087cd0.h"
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 
 uint32_t YkWndClinkItem_OnDestroy(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -46,7 +50,7 @@ E_101e469b:
         t2 = in_ecx;
         t3 = machine_edx;
         *out_edx = t3;
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10087cd0u)(t1);
+        t4 = (YkWndClinkItem_OnDestroy_inner_step(t1, &pnx_callee_eax), 0u);
         t5 = machine_edx;
         if (xi_ld32(self + (108)) == 0u)
         {
@@ -75,7 +79,7 @@ E_101e46b5:
 E_101e46c7:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x101e4570u)();
+    t9 = (uint32_t)(uintptr_t)((YkWndClinkItem_CloseClinkItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, edx, &pnx_callee_edx, &pnx_callee_esi), 0u));
         eax = t9;
     }
 E_101e46ce:

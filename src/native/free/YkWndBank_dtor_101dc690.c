@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBank_dtor_101dc690.h"
 #include "YkWndBank_free_list_101dc1d0.h"
+#include "operator_delete_10311bf0.h"
 
 void YkWndBank_dtor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -39,7 +40,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        operator_delete(eax, eax);
         t3 = in_ecx;
         t4 = machine_edx;
         XI_GLOBAL(uint32_t, 0x1066346cu) = (uint32_t)(0u);
@@ -53,7 +54,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        operator_delete(eax, eax);
         t5 = in_ecx;
         t6 = machine_edx;
         XI_GLOBAL(uint32_t, 0x10663470u) = (uint32_t)(0u);
@@ -71,7 +72,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        t7 = operator_delete(eax, eax);
         t8 = machine_edx;
         XI_GLOBAL(uint32_t, 0x10663474u) = (uint32_t)(0u);
 ;

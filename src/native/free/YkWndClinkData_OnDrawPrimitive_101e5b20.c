@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5b20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkData_OnDrawPrimitive_101e5b20.h"
+#include "CTkChat_OnDrawPrimitive_shared_step_a_101cb860.h"
 #include "CTkItemData_IsLoaded_1015bd70.h"
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
+#include "item_container_is_accessible_101cb7a0.h"
 
 void YkWndClinkData_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -255,7 +257,7 @@ E_101e580d:
     *out_edx = edx;
     t46 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t47 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb7a0u)(t45, t46);
+    t47 = item_container_is_accessible(t45, t46);
     t48 = in_ecx;
     t49 = machine_edx;
     if (t47 == 0u)
@@ -321,7 +323,7 @@ E_101e587b:
     *out_edx = t61;
     t62 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-60)));
-    t63 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb860u)(t61, xi_ld8(XI_PTR(unsigned char *, esi) + (0)));
+    t63 = CTkChat_OnDrawPrimitive_shared_step_a(t61, xi_ld8(XI_PTR(unsigned char *, esi) + (0)), eax);
     t64 = machine_edx;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t63));
     *out_edx = t64;
@@ -394,7 +396,7 @@ E_101e59c5:
     *out_eax = ((t14 & 0xfu) * 0xdu << 0x10u) + 0x380000u;
     *out_edx = t19;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-60)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb860u)(t19, t18);
+    t20 = CTkChat_OnDrawPrimitive_shared_step_a(t19, t18, eax);
     t21 = machine_edx;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t20));
     *out_edx = t21;

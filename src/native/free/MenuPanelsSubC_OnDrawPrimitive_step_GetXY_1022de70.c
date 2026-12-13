@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubC_OnDrawPrimitive_step_GetXY_1022de70.h"
 #include "KaListBox_GetXY_10221be0.h"
+#include "mojishadow_10129f00.h"
 
 void MenuPanelsSubC_OnDrawPrimitive_step_GetXY(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
 {
@@ -35,7 +36,7 @@ E_1022de87:
     t3 = xi_ld32(pnx_sp0 + (-4)) + 0x3cu;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t3, t2, t1, 0u, 0x80808080u);
+    (mojishadow(t3, t2, t1, 0u, 0x80808080u, 0u, 0u), 0u);
 E_1022deae:
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     return;

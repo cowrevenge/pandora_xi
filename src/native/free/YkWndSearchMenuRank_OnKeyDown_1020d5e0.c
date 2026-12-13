@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuRank_OnKeyDown_1020d5e0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "FFWCaClrQueryRank_101079a0.h"
 #include "FFWCaSetQueryRank_101079f0.h"
 
 void YkWndSearchMenuRank_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -43,7 +44,7 @@ uint32_t eax;
             t2 = machine_edx;
             *out_edx = t2;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101079a0u)(eax + 0x5cu, arg2, arg2);
+            t3 = FFWCaClrQueryRank(eax + 0x5cu, arg2, arg2);
             t4 = machine_edx;
             *out_edx = t4;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));

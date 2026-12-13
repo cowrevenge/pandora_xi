@@ -5,6 +5,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkInputCtrl_SetTargetMyroomCallBack_101594d0.h"
 #include "FurnitureLocatedInfo_ctor_101cece0.h"
+#include "Mem_AllocDefault_1002c890.h"
 #include "NetCellFont_ClearWords_10126320.h"
 #include "XiAtelBuff_SetName_1008a140.h"
 #include "YkMyroom_ctor_step_ClearWords_101d6be0.h"
@@ -102,7 +103,7 @@ E_101d2cc0:
     xi_st32(self + (0), (uint32_t)(0x103384a4u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x2acu);
+    t1 = (Mem_AllocDefault(0x2acu, edx, edx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     eax = t1;
     edx = t2;

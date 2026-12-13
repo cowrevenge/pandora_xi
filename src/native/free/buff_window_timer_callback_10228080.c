@@ -4,6 +4,8 @@
 #include "buff_window_icon_callback_read_members_helper_a_10227100.h"
 #include "buff_window_icon_callback_shared_step_10227930.h"
 #include "config_get_value_10193850.h"
+#include "draw_string_centred_101c97b0.h"
+#include "ntGameTimeGet_101039e0.h"
 
 void buff_window_timer_callback(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -89,7 +91,7 @@ E_1022809b:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+        t4 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
         t5 = machine_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(arg5));
         *out_ebx = arg1;

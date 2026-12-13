@@ -6,13 +6,17 @@
 #include "YkFurniture_CanHang_101cebe0.h"
 #include "YkFurniture_GetXSize_101ceaf0.h"
 #include "YkFurniture_GetZSize_101ceb40.h"
+#include "YkFurniture_SetPosInt_compute_helper_101cce50.h"
+#include "YkFurniture_SetPosInt_shared_step_101cce90.h"
 #include "YkFurniture_YkFurniture_get_first_actor_model_101cd9d0.h"
 #include "YkFurniture_YkFurniture_get_fourth_actor_model_101cda30.h"
 #include "YkFurniture_YkFurniture_get_second_actor_model_101cda00.h"
+#include "fn_10026e90_10026e90.h"
 
 void YkFurniture_SetPosInt(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -92,7 +96,7 @@ double d11;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cce50u)(eax);
+        t8 = (YkFurniture_SetPosInt_compute_helper(eax, &pnx_callee_eax), 0u);
         t9 = in_ecx;
         t10 = machine_edx;
         *out_ecx = t9;
@@ -148,7 +152,7 @@ double d11;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cce90u)(eax);
+        t4 = (YkFurniture_SetPosInt_shared_step(eax, &pnx_callee_eax), 0u);
         t5 = xi_ld32(XI_PTR(unsigned char *, arg2 * 0x10u + t4));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t5));
         t6 = xi_ld32(XI_PTR(unsigned char *, arg2 * 0x10u + t4 + 4u));
@@ -195,7 +199,7 @@ L_101cded7: ;
         d47 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) - (double)(XI_GLOBAL(uint32_t, 0x1032b15cu)));
         xi_stf32(pnx_sp0 + (-12), (float)((float)d47));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(eax + 0x34u, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+        (fn_10026e90(eax + 0x34u, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_edx), 0u);
         t48 = xi_ld32(pnx_sp0 + (-16));
         t49 = xi_ld32(self + (100));
         xi_st32(XI_PTR(unsigned char *, t49) + (1844), (uint32_t)(t48));

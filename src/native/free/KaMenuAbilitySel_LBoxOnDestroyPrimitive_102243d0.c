@@ -3,6 +3,7 @@
 #include "KaMenuAbilitySel_LBoxOnDestroyPrimitive_102243d0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "KaHelpMes_ClearHelpMes_102211b0.h"
 #include "menu_abisortw_fn_10224120_10224120.h"
 
 void KaMenuAbilitySel_LBoxOnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -34,7 +35,7 @@ uint32_t eax;
     *out_eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
     *out_edx = t1;
     t2 = (XI_GLOBAL(uint32_t, 0x105781f8u));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102211b0u)(2u);
+    t3 = (KaHelpMes_ClearHelpMes(t2 + 0x20u, 2u, edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10150d40u)(2u);

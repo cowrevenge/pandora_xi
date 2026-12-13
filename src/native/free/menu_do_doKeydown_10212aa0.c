@@ -4,11 +4,15 @@
 #include "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
+#include "FaqTopicMenu_close_10216620.h"
+#include "HelpGuideMenu_open_10233b80.h"
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "game_do_ResetLoadMes_10216500.h"
+#include "menu_do_doKeydown_inner_step_a_102146a0.h"
 #include "menu_do_doKeydown_inner_step_b_10214660.h"
 #include "menu_do_doKeydown_inner_step_d_102145c0.h"
 #include "menu_do_doKeydown_inner_step_f_10214530.h"
@@ -18,6 +22,7 @@ void menu_do_doKeydown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, u
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
@@ -339,7 +344,7 @@ E_10212b5b:
     if ((uint16_t)arg2 == 0u) goto L_10213155;
 E_10212b66:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10216620u)();
+    (FaqTopicMenu_close(eax, edx), 0u);
 E_10212b6e:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -367,7 +372,7 @@ E_10212b8b:
     edx = t33;
 E_10212b90:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10216620u)();
+    (FaqTopicMenu_close(eax, edx), 0u);
 E_10212b98:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -438,7 +443,7 @@ E_10212bef:
 E_10212c08:
     *out_ebx = 0u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10233b80u)();
+    (HelpGuideMenu_open(eax, edx), 0u);
 E_10212c0d:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -454,7 +459,7 @@ E_10212c12:
     edx = t46;
 E_10212c17:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10216500u)();
+    (game_do_ResetLoadMes(0u, eax, ecx, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_10212c1e:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -1011,7 +1016,7 @@ E_10213113:
     xi_st8(self + (344), (uint8_t)(0u));
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102146a0u)(t3, 0u);
+    (menu_do_doKeydown_inner_step_a((unsigned char *)(uintptr_t)(uintptr_t)(self), t3, 0u), 0u);
 E_10213125:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

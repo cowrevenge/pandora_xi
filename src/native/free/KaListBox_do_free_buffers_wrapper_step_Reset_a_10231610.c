@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10231610.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_do_free_buffers_wrapper_step_Reset_a_10231610.h"
+#include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "MenuPanels_Reset_10230410.h"
@@ -20,7 +21,7 @@ void KaListBox_do_free_buffers_wrapper_step_Reset_a(uint32_t *param_1, uint32_t 
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x10231650u);
 ;
       (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u), 0u);
-      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)(1u, 0u);
+      (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

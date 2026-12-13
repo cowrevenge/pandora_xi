@@ -3,6 +3,7 @@
 #include "YkWndItem_OnCalc_101f27a0.h"
 #include "CTkItemInfo_fn_1013cb60_1013cb60.h"
 #include "CTkItemInfo_fn_1013cb80_1013cb80.h"
+#include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "YkWndItem_GetCurData_101f1120.h"
@@ -240,7 +241,7 @@ E_101f285b:
                     *out_edx = edx;
                     t18 = xi_ld32(self + (92));
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
-                    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb4f0u)(esi);
+                    t19 = (CTkItemInfo_show_for_item_shared_step(esi, &pnx_callee_eax), 0u);
                     t20 = in_edx;
                     xi_st32(pnx_sp0 + (-40), (uint32_t)(t19));
                     t21 = (t20 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (2));
@@ -550,7 +551,7 @@ E_101f29f2:
     t37 = xi_ld8(XI_PTR(unsigned char *, esi) + (2));
     t38 = xi_ld16(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t39 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb4f0u)(esi);
+    t39 = (CTkItemInfo_show_for_item_shared_step(esi, &pnx_callee_eax), 0u);
     eax = t39;
     ebx = t37;
     ebp = t38;

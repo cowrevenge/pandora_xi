@@ -3,6 +3,7 @@
 #include "YkWndCombine_do_GetSlotForEntry_101e2040.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
+#include "item_info_format_imbue_puzzle_line_shared_step_b_100fe320.h"
 
 uint32_t YkWndCombine_do_GetSlotForEntry(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -137,13 +138,13 @@ L_101e2073: ;
 E_101e2073:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u));
-    ebx = (uint32_t)(uintptr_t)(self);
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     esi = in_esi;
     loc_4c = in_ebx;
     loc_50 = in_ebp;
     loc_54 = in_esi;
     loc_58 = in_edi;
-    loc_44 = (uint32_t)(uintptr_t)(self);
+    loc_44 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_40 = 1u;
     loc_48 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u);
 L_101e2088: ;
@@ -205,7 +206,7 @@ E_101e20eb:
     *out_ecx = ecx;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fe320u)(t8, edi, ebp);
+    t9 = (item_info_format_imbue_puzzle_line_shared_step_b(t8, edi, ebp, eax, ecx, edx), 0u);
     t10 = in_ecx;
     t11 = in_edx;
     if ((uint8_t)t9 != 0u)

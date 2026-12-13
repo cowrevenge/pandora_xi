@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMain_YkWndFriendMain_GetFFxiInfo_101eaec0.h"
 #include "NT_NT_SYS_getWorldNameForKita_100db7b0.h"
+#include "YkWndFriendMain_fn_100e78d0_100e78d0.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "gcFriendFfxiCharName_100e7950.h"
+#include "gcFriendFfxiCharPublicCheck_100e79a0.h"
 #include "gcFriendFfxiCharValidCheck_100e7900.h"
+#include "gcFriendFfxiWorldNoGet_100e78a0.h"
 
 void YkWndFriendMain_YkWndFriendMain_GetFFxiInfo(uint32_t pnx_entry, struct YkWndFriendMain *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -72,14 +76,14 @@ E_101eaec0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e78d0u)(arg3);
+    t1 = (YkWndFriendMain_fn_100e78d0(arg3, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st16(XI_PTR(unsigned char *, arg2) + (50), (uint16_t)((uint16_t)t1));
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e78a0u)(arg3);
+    t4 = (gcFriendFfxiWorldNoGet(arg3, &pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st16(XI_PTR(unsigned char *, arg2) + (52), (uint16_t)((uint16_t)t4));
@@ -117,7 +121,7 @@ E_101eaf22:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e79a0u)(arg3);
+    t13 = gcFriendFfxiCharPublicCheck(arg3);
     t14 = machine_edx;
     esi = arg3 + 0xb0u;
     edi = arg2 + 0x38u;
@@ -167,7 +171,7 @@ E_101eaf79:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7950u)(arg3);
+    t20 = (gcFriendFfxiCharName(arg3, &pnx_callee_eax), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     if (t20 != 0u)
@@ -178,7 +182,7 @@ E_101eaf79:
 E_101eaf86:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7950u)(arg3);
+        t23 = (gcFriendFfxiCharName(arg3, &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, arg2) + (60), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (0))));
         t24 = xi_ld32(XI_PTR(unsigned char *, t23) + (4));
         xi_st32(XI_PTR(unsigned char *, arg2) + (64), (uint32_t)(t24));

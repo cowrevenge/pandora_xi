@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set_101fe5f0.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "get_font_by_index_101c8c30.h"
 
 void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -24,7 +26,7 @@ uint32_t t1;
     t1 = xi_ld32(self + (4));
     t2 = xi_ld32(self + (12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(4u);
+    t3 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
     t4 = t2 + t1 * 0x54u;
     t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (636));
     *out_eax = t5;

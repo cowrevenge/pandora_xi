@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndYesno_OnDestroyPrimitive_10211280.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWindows_ResetState_10210d60.h"
 
 void YkWndYesno_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -28,7 +29,7 @@ uint32_t eax;
         eax = (in_eax & 0xffffff00u) | t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(void))(uintptr_t)0x10210d60u)();
+        (YkWindows_ResetState((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);
         t2 = machine_edx;
         edx = t2;
     }

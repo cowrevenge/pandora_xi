@@ -3,10 +3,13 @@
 #include "KaComDataBuf_Exec_1021eb10.h"
 #include "KaComDataBuf_ReqSearch_1021eae0.h"
 #include "KaComDataBuf_ctor_1021ea60.h"
+#include "Mem_AllocDefault_1002c890.h"
+#include "MenuPanels_RotateBytesByBitCount_1021e870.h"
 
 void KaComDataBuf_Exec(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -139,7 +142,7 @@ E_1021eb83:
 E_1021eb88:
                     *out_ecx = ecx;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-                    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1021e870u)(ebp, eax - 4u);
+                    (MenuPanels_RotateBytesByBitCount(ebp, eax - 4u), 0u);
                     t2 = in_ecx;
                     t3 = xi_ld32(self + (24));
                     xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) + t3), (uint8_t)(1u));
@@ -154,7 +157,7 @@ E_1021eba3:
 E_1021ebac:
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x7cu);
+                t4 = (Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx), 0u);
                 if (t4 == 0u) goto L_1021ebe5;
                 eax = t4;
 E_1021ebba:

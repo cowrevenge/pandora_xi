@@ -3,6 +3,7 @@
 #include "YkWndMessageReply_menu_mes_rcv_102001d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndMessageReply1_OnKeyDown_shared_step_100f7590.h"
+#include "gcFriendServUpdateStart_100e7a20.h"
 
 void YkWndMessageReply_menu_mes_rcv(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -42,7 +43,7 @@ uint32_t eax;
         t3 = machine_edx;
         *out_edx = t3;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7a20u)(0u);
+        t4 = (gcFriendServUpdateStart(0u), 0u);
         t5 = machine_edx;
         if ((int32_t)t4 < 0)
         {

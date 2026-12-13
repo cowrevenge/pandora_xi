@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10232090.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_10232090.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_10230a80.h"
+#include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_b_102308a0.h"
 #include "MenuPanelsSubD_do_GetItemDataMenber_10230930.h"
 #include "fn_10312031_10312031.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
@@ -210,7 +212,7 @@ E_10232142:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (420), xi_ld32(pnx_sp0 + (-420)));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10230a80u)(arg1);
+        t8 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step(arg1, &pnx_callee_eax), 0u);
         t9 = in_ecx;
         t10 = machine_edx;
         xi_st32(pnx_sp0 + (-400), (uint32_t)(t8));
@@ -279,7 +281,7 @@ E_10232189:
                 *out_ecx = arg1;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (412), xi_ld32(pnx_sp0 + (-420)));
-                t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102308a0u)(arg1);
+                t17 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_b(arg1, eax);
                 t18 = in_ecx;
                 t19 = machine_edx;
                 if ((uint8_t)t17 != 0u)

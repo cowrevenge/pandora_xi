@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e9010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndConquestData_DrawData_101e9010.h"
+#include "YkCommon_DrawFractionItem1A_101cb040.h"
 
 void YkWndConquestData_DrawData(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -76,7 +78,7 @@ E_101e9077:
     t5 = xi_ld32(XI_PTRP(unsigned char *, arg3 * 4u + (uint32_t)(uintptr_t)(self) + 0x58u));
     *out_edi = arg2 + 0xdu;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb040u)(arg1 + 0x14u, arg2 + 0xdu, t5, 1u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t5, 1u, ecx, &pnx_callee_ecx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -91,7 +93,7 @@ E_101e908d:
     t6 = xi_ld32(self + (100));
     *out_edi = arg2 + 0xdu;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb040u)(arg1 + 0x14u, arg2 + 0xdu, t6, 1u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t6, 1u, ecx, &pnx_callee_ecx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -104,7 +106,7 @@ E_101e90a9:
     t7 = xi_ld32(XI_PTRP(unsigned char *, arg3 * 4u + (uint32_t)(uintptr_t)(self) + 0x58u));
     *out_edi = arg2 + 0xdu;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb040u)(arg1 + 0x14u, arg2 + 0xdu, t7, 0u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t7, 0u, ecx, &pnx_callee_ecx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -115,7 +117,7 @@ E_101e90bf:
     t8 = xi_ld32(self + (100));
     *out_edi = arg2 + 0xdu;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb040u)(arg1 + 0x14u, arg2 + 0xdu, t8, 0u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t8, 0u, ecx, &pnx_callee_ecx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

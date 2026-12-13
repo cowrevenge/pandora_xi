@@ -5,6 +5,8 @@
 #include "MogLayout2Menu_wraps_CanBePut_101ce130.h"
 #include "YkMyroom_SetFurnitureInitedFlag_101d30f0.h"
 #include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
+#include "menu_phase_mode_set_101236e0.h"
+#include "mog_locker_get_lease_word_100eb960.h"
 
 void MogLayout2Menu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -35,12 +37,12 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101236e0u)(0x3eu);
+    (menu_phase_mode_set(0x3eu), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb960u)(2u);
+    t3 = (mog_locker_get_lease_word(2u, &pnx_callee_eax), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));

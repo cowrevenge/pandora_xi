@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyJoin_OnKeyDown_102063d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkPartyListBase_ClearInvite_102031e0.h"
 
 void YkWndPartyJoin_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -43,7 +44,7 @@ L_102063f8: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x102031e0u)();
+    t3 = (YkPartyListBase_ClearInvite(), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     t5 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103853ecu, edx, 0u, &pnx_callee_edx), 0u);

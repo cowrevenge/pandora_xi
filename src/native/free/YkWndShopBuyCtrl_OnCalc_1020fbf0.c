@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020fbf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShopBuyCtrl_OnCalc_1020fbf0.h"
+#include "gcShopItemList_100f8a80.h"
 
 void YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -71,7 +72,7 @@ E_1020fc13:
     *out_eax = edx * 8u - edx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100f8a80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), t1);
+    t2 = gcShopItemList((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), t1, eax);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

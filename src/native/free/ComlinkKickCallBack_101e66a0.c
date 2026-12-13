@@ -3,6 +3,7 @@
 #include "ComlinkKickCallBack_101e66a0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
+#include "operator_delete_10311bf0.h"
 
 void ComlinkKickCallBack(unsigned char *self, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -25,7 +26,7 @@ uint32_t eax;
     uint32_t t9;
     if ((uint8_t)arg2 == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -66,7 +67,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        t7 = operator_delete(eax, eax);
         t8 = machine_edx;
         XI_GLOBAL(uint32_t, 0x1066355cu) = (uint32_t)(0u);
 ;

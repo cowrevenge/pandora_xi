@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiTextInputContext_fn_101c5ec0_101c5ec0.h"
 #include "FsTextInput_convertToString_101b7280.h"
+#include "XiTextInputManager_copyString_101c6960.h"
 
 uint32_t XiTextInputContext_fn_101c5ec0(struct XiTextInputContext *self, uint32_t in_df, uint32_t *out_eax)
 {
@@ -26,7 +27,7 @@ unsigned af;
     {
         t1 = (self->m_maxString) + 1u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101c6960u)((uint32_t)(uintptr_t)(self + 0x12u), t1);
+        (XiTextInputManager_copyString(XI_CAST(unsigned char *, (self->m_textManager)), (uint32_t)(uintptr_t)(self + 0x12u), t1, edi, 0u, &pnx_callee_edx), 0u);
         t2 = (self->m_maxString) + 1u;
         edi = (uint32_t)(uintptr_t)(self) + 0x12u;
         eax = 0u;

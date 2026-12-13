@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndTrackMenu_free_buffers_101fea40.h"
 #include "file_buffer_free_101c8230.h"
+#include "operator_delete_10311bf0.h"
 
 void YkWndTrackMenu_free_buffers(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -32,7 +33,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        t1 = operator_delete(eax, eax);
         t2 = machine_edx;
         xi_st32(self + (12), (uint32_t)(0u));
         eax = t1;
@@ -48,7 +49,7 @@ uint32_t eax;
         t4 = in_ecx;
         t5 = machine_edx;
         *out_edx = t5;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+        operator_delete(edi, eax);
         t6 = machine_edx;
         xi_st32(self + (20), (uint32_t)(0u));
         edx = t6;

@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndCombine_IsSelected_shared_step_101e1a70.h"
 #include "YkWndCombine_Recv_inner_step_shared_step_101e1c90.h"
+#include "YkWndCombine_do_DatEntryCtor_101e2490.h"
 
 void YkWndCombine_IsSelected_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -58,7 +61,7 @@ E_101e1a8c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-44)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e2490u)(esi);
+    t1 = YkWndCombine_do_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), esi, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {

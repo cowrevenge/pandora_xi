@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_SetPlayer_101f8ea0.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "YkWndMapMain_set_actor_marker_101f8fb0.h"
 #include "gcTrackingPosGet_100f94d0.h"
 
 void YkWndMapMain_SetPlayer(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
@@ -36,7 +37,7 @@ uint32_t eax;
     uint32_t t9;
     if (arg_0x4 == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = (in_ebx & 0xffffff00u) | arg_0x4;
     }
@@ -70,7 +71,7 @@ uint32_t eax;
         }
         t7 = xi_ld32(self + (252));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f8fb0u)(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu));
+        (YkWndMapMain_set_actor_marker(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t8 = (uint32_t)(int16_t)xi_ld16(self + (1658)) - (uint32_t)(int16_t)xi_ld16(self + (28));
         t9 = xi_ld16(self + (30));
         t10 = xi_ld16(self + (1658));

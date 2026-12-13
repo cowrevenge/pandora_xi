@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f2ff0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemUse_DeleteCallBackLast_101f2ff0.h"
+#include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
 void YkWndItemUse_DeleteCallBackLast(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,7 +27,7 @@ uint32_t eax;
             {
                 *out_edx = in_edx;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-                t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb4f0u)(arg1);
+                t1 = (CTkItemInfo_show_for_item_shared_step(arg1, &pnx_callee_eax), 0u);
                 t2 = machine_edx;
                 if (t1 == 0x12u)
                 {

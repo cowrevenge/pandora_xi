@@ -4,6 +4,8 @@
 #include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "get_font_by_index_101c8c30.h"
+#include "menu_tskill2_fn_101e0730_101e0730.h"
 #include "menu_tskill2_fn_101e1200_101e1200.h"
 
 void YkWndCombine_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -127,7 +129,7 @@ E_101e12e0:
     t5 = (t3 & 0xffff0000u) | xi_ld16(self + (32));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
     *out_edx = t4;
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e0730u)(t5);
+    t6 = (menu_tskill2_fn_101e0730(t5, &pnx_callee_eax), 0u);
     t7 = machine_edx;
     if ((int32_t)t6 < 0)
     {
@@ -207,7 +209,7 @@ E_101e139b:
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(2u));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+                t19 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
                 if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t19) + (0))) + (2060)) == 0u)
                 {
                     eax = t19;
@@ -378,7 +380,7 @@ E_101e14c9:
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(2u));
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                    t44 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+                    t44 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
                     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t44) + (0))) + (2060)) == 0u)
                     {
                         edx = xi_ld32(XI_PTR(unsigned char *, t44) + (0));

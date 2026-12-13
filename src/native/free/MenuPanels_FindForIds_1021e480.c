@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021e480.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_FindForIds_1021e480.h"
+#include "MenuPanels_FindByName_1021e3b0.h"
+#include "YkMyroom_SetJobChange_1025b5c0.h"
 
 uint32_t MenuPanels_FindForIds(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -26,7 +28,7 @@ uint32_t eax;
     else
     {
         eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebp = 0u;
         esi = arg2;
@@ -36,7 +38,7 @@ L_1021e49a: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)((uint32_t)(int16_t)eax);
+        t1 = YkMyroom_SetJobChange((uint32_t)(int16_t)eax);
         t2 = in_ecx;
         t3 = machine_edx;
         *out_ecx = t2;

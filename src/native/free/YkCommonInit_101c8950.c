@@ -3,6 +3,7 @@
 #include "YkCommonInit_101c8950.h"
 #include "ShapeMng_FindShape_10120450.h"
 #include "YkCommon_LoadMenuShapeFile_101cc620.h"
+#include "YkMyroom_SetJobChange_1025b5c0.h"
 
 void YkCommonInit(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -140,7 +141,7 @@ E_101c89ab:
     XI_GLOBAL(uint32_t, 0x10662e5cu) = (uint32_t)(t10);
 ;
     *out_edx = t12;
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(0u);
+    t13 = YkMyroom_SetJobChange(0u);
     t14 = machine_edx;
     *out_edx = t14;
     t15 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), t13, eax, 0u, 0u, 0x104e1bf8u, edi, edx, 0u, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);

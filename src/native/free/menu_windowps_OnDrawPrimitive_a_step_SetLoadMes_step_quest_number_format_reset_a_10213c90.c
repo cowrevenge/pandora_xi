@@ -3,6 +3,7 @@
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a_10213c90.h"
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a_10214040.h"
+#include "pol_viewer_api_slot_698_wrapper_wrapper_10216050.h"
 #include "quest_number_format_reset_10212100.h"
 
 uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
@@ -26,7 +27,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (320));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10216050u)(t1, 1u);
+    t2 = (pol_viewer_api_slot_698_wrapper_wrapper(t1, 1u, ecx, edx, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     if ((int32_t)t2 <= 0)
     {

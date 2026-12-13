@@ -4,6 +4,9 @@
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
+#include "FFWCaSetQueryDefaultZone_101070f0.h"
+#include "gcConfFlagGet_100e47c0.h"
+#include "get_font_by_index_101c8c30.h"
 
 void YkWndPartySolo1_OnCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -57,12 +60,12 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47c0u)(2u);
+    t4 = gcConfFlagGet(2u);
     t5 = machine_edx;
     if ((uint8_t)t4 == 0u)
     {
@@ -96,7 +99,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47c0u)(6u);
+        t14 = gcConfFlagGet(6u);
         t15 = machine_edx;
         if ((uint8_t)t14 == 0u)
         {
@@ -130,7 +133,7 @@ uint32_t eax;
     t20 = in_ecx;
     t21 = machine_edx;
     *out_edx = t21;
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47c0u)(0xbu);
+    t22 = gcConfFlagGet(0xbu);
     t23 = machine_edx;
     if ((uint8_t)t22 == 0u)
     {
@@ -167,7 +170,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101070f0u)(t30);
+    t31 = FFWCaSetQueryDefaultZone(t30);
     t32 = machine_edx;
     if ((t31 & 8u) != 0u)
     {

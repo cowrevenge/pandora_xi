@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d6c90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MyRoom_StartWithCallbackOnce_101d6c90.h"
+#include "menu_roomlist_fn_101d6cc0_101d6cc0.h"
 
 uint32_t MyRoom_StartWithCallbackOnce(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
 {
@@ -32,7 +33,7 @@ E_101d6c9a:
 L_101d6ca0: ;
 E_101d6ca0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x101d6cc0u)();
+    (menu_roomlist_fn_101d6cc0((struct menu_roomlist *)(uintptr_t)(uintptr_t)(self), 0u), 0u);
 E_101d6ca7:
     t1 = xi_ld32(self + (0));
     xi_st32(self + (20), (uint32_t)(arg1));

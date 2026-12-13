@@ -1,6 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204cd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndParty_InfoCallBack_10204cd0.h"
+#include "FFWCaInitQueryGroupInfo_10103f60.h"
+#include "FFWCaSetAllianceID_10107650.h"
+#include "FFWCaSetPartyID_10107640.h"
+#include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
 
 void YkWndParty_InfoCallBack(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -54,7 +58,7 @@ E_10204cda:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x100e1af0u)();
+        t1 = (gcCacheGetQueryGrpInfoArea(ecx, edx), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         if (t1 == 0u)
@@ -73,7 +77,7 @@ E_10204ce5:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103f60u)(esi);
+            t4 = (FFWCaInitQueryGroupInfo(XI_CAST(uint32_t *, esi)), 0u);
             t5 = in_ecx;
             t6 = machine_edx;
             if ((uint8_t)arg1 != 5u)
@@ -84,7 +88,7 @@ E_10204d03:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10107640u)(esi, arg2);
+                t9 = (FFWCaSetPartyID(XI_CAST(uint32_t *, esi), arg2), 0u);
                 t10 = machine_edx;
                 eax = t9;
                 edx = t10;
@@ -97,7 +101,7 @@ E_10204cf6:
                 *out_eax = arg2;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10107650u)(esi, arg2);
+                t7 = (FFWCaSetAllianceID(XI_CAST(uint32_t *, esi), arg2), 0u);
                 t8 = machine_edx;
                 eax = t7;
                 edx = t8;

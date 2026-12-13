@@ -3,9 +3,11 @@
 #include "KaMenuMagicSortSubA_make_spell_list_101dfe30.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
+#include "CheckUse_i_shared_step_a_100fcbc0.h"
 #include "KaMenuMagicSortSubA_make_spell_list_step_get_entry_101df1a0.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "get_font_by_index_101c8c30.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -123,7 +125,7 @@ uint32_t eax;
 E_101dfe30:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(4u);
+    t1 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     t3 = (XI_GLOBAL(uint32_t, 0x10667a7cu));
     ((uint32_t (*)(void))(uintptr_t)0x1022c030u)();
@@ -330,7 +332,7 @@ E_101e003e:
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                        t42 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcbc0u)(t41, 0x1000u, eax);
+                        t42 = CheckUse_i_shared_step_a(t41, 0x1000u, eax, eax);
                         t43 = in_ecx;
                         t44 = machine_edx;
                         if (ebx != (uint8_t)t42)

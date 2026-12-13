@@ -3,8 +3,11 @@
 #include "quest_window_set_page2_1022fa10.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot_101188e0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
+#include "menu_button_rect_get_10117020.h"
+#include "menu_button_rect_set_10117070.h"
 
 void quest_window_set_page2(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -66,7 +69,7 @@ uint32_t t1;
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)(2u, 0u);
+    t9 = (uint32_t)(uintptr_t)((KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, t8, 0u, t8, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t10 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
     t11 = xi_ld32(self + (8));
@@ -83,13 +86,13 @@ uint32_t t1;
     *out_edi = t12;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = t13;
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10117020u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t14 = (menu_button_rect_get(XI_CAST(unsigned char *, t12), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_edx), 0u);
     t15 = machine_edx;
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0x64u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st16(pnx_sp0 + (-2), (uint16_t)(0x76u));
     *out_edx = t15;
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10117070u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t16 = (menu_button_rect_set(XI_CAST(unsigned char *, t12), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_edx), 0u);
     t17 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(2u));
     *out_edi = t12;
@@ -97,14 +100,14 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     *out_edi = t12;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10117020u)((uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
+    (menu_button_rect_get(XI_CAST(unsigned char *, t18), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_edx), 0u);
     t19 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0x82u));
     xi_st16(pnx_sp0 + (-2), (uint16_t)(0x94u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = t19;
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10117070u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t20 = (menu_button_rect_set(XI_CAST(unsigned char *, t18), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_edx), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(2u));

@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10224a80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DrawAbilityList_10224a80.h"
+#include "DrawAbilityList_do_config_flag_get_10220d40.h"
 #include "menu_abisortw_fn_10224120_10224120.h"
+#include "menu_sortyn_fn_102225f0_102225f0.h"
 
 void DrawAbilityList(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -89,7 +91,7 @@ E_10224aac:
             *out_ecx = esi * 0x30u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102225f0u)(2u);
+            t3 = (menu_sortyn_fn_102225f0(2u, &pnx_callee_eax), 0u);
             t4 = in_ecx;
             t5 = machine_edx;
             if (arg6 == t3)
@@ -117,7 +119,7 @@ E_10224ae2:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102225f0u)(loc_14);
+                t9 = (menu_sortyn_fn_102225f0(loc_14, &pnx_callee_eax), 0u);
                 t10 = machine_edx;
                 edx = t10;
                 ebx = t9;
@@ -151,7 +153,7 @@ E_10224b02:
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102225f0u)(3u);
+                        t11 = (menu_sortyn_fn_102225f0(3u, &pnx_callee_eax), 0u);
                         t12 = in_ecx;
                         t13 = machine_edx;
                         eax = t11;
@@ -178,7 +180,7 @@ E_10224b0e:
             *out_eax = t19;
             *out_edx = t18;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
-            t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10220d40u)(t20, t19);
+            t21 = (DrawAbilityList_do_config_flag_get(t20, t19, eax, ecx, edx), 0u);
             t22 = machine_edx;
             if (t21 == 0u)
             {

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b1570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPs2TextInput__insertSJIS_101b1570.h"
+#include "FsPs2TextInput_sjis_is_hiragana_101b17d0.h"
+#include "FsSjisToAscii_101b4450.h"
 #include "config_get_value_10193850.h"
 
 void FsPs2TextInput__insertSJIS(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -243,7 +245,7 @@ E_101b168c:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b17d0u)(ebp);
+        t16 = (FsPs2TextInput_sjis_is_hiragana(ebp, &pnx_callee_eax), 0u);
         t17 = in_ecx;
         t18 = machine_edx;
         eax = t16;

@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_FindRecordIdByText_10222e20.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "send_0x01C_command_data_req_100fc9c0.h"
 
 uint32_t MenuPanels_FindRecordIdByText(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -116,7 +119,7 @@ E_10222e20:
     if (arg1 == 0u)
     {
         eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebp = 0u;
         loc_c = 0xffffffffu;
@@ -128,7 +131,7 @@ E_10222e41:
         if ((uint8_t)t1 == 0u)
         {
             eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
             ebp = 0u;
             loc_c = 0xffffffffu;
@@ -139,7 +142,7 @@ E_10222e4a:
             if ((XI_GLOBAL(uint32_t, 0x1066714cu)) == 0u)
             {
                 eax = (XI_GLOBAL(uint32_t, 0x1066714cu));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = in_edx;
                 ebp = 0u;
                 loc_c = 0xffffffffu;
@@ -449,7 +452,7 @@ E_10223013:
             t31 = (eax & 0xffff0000u) | (XI_GLOBAL(uint32_t, 0x10485f7au));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc9c0u)(t31, 1u, 0u);
+            send_0x01C_command_data_req(XI_CAST(unsigned char *, t31), 1u, 0u, ecx, &pnx_callee_eax, &pnx_callee_ecx);
 E_10223023: ;
         }
     }

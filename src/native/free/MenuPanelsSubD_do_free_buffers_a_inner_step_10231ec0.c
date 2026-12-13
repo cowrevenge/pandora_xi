@@ -3,6 +3,7 @@
 #include "MenuPanelsSubD_do_free_buffers_a_inner_step_10231ec0.h"
 #include "MenuPanelsSubC_OnDrawPrimitive_forward_helper_1022f140.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_a_shared_step_1022f0f0.h"
+#include "MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step_102333f0.h"
 #include "MenuPanelsSubD_do_free_buffers_a_shared_step_10231f50.h"
 
 uint32_t MenuPanelsSubD_do_free_buffers_a_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -63,7 +64,7 @@ E_10231ec0:
 E_10231eef:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102333f0u)(eax, xi_ld32(pnx_sp0 + (-28)), 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)));
+    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(eax, xi_ld32(pnx_sp0 + (-28)), 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4))), 0u);
 E_10231ef5:
     if ((xi_ld32(XI_PTR(unsigned char *, 0x1047fb48u + xi_ld32(pnx_sp0 + (-4)) * 4u)) & arg_0x4) != 0u) goto L_10231f11;
 E_10231f09:

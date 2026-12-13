@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_IsEquipment_wrapper_101cc3a0.h"
 #include "CTkEquip_IsEquipment_10131f10.h"
+#include "CTkEquip_IsEquipment_wrapper_shared_step_100febe0.h"
 
 uint32_t CTkEquip_IsEquipment_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -38,7 +40,7 @@ L_101cc3ad: ;
 L_101cc3c7: ;
     t5 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100febe0u)(t5, arg1 + 0x10u);
+    t6 = (CTkEquip_IsEquipment_wrapper_shared_step(t5, arg1 + 0x10u, &pnx_callee_eax), 0u);
     return (t6 & 0xffffff00u) | (uint8_t)t6 != 0u;
     return eax;
 }

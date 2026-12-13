@@ -1,14 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021de90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_ConstructWithBase_1021de90.h"
+#include "CBaseVideoRenderer_ctor_1025fd70.h"
 
 void MenuPanels_ConstructWithBase(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025fd70u)(272129712u, 0u, in_eax, in_edi);
+    CBaseVideoRenderer_ctor(XI_CAST(unsigned char *, param_1), 272129712u, 0u, in_eax, in_edi, 0u, 0u, 0u, &pnx_callee_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033be90u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x1033be54u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x1033be40u));

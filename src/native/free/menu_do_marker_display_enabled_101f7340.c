@@ -4,6 +4,7 @@
 #include "CheckFloorNumber_101811d0.h"
 #include "KaMenuEvitem_fn_10087650_10087650.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "YkWindows_GetEntryCode_101f7480.h"
 #include "Yk_FindEntryIndex_101f7430.h"
 
 uint32_t menu_do_marker_display_enabled(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -108,7 +109,7 @@ L_101f73f4: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101f7480u)(eax);
+    t19 = YkWindows_GetEntryCode(eax);
     t20 = in_ecx;
     t21 = machine_edx;
     if (t19 == 0x180u)

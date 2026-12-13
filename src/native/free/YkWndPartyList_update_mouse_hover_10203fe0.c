@@ -4,9 +4,11 @@
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuMng_IsActiveBlink_1015edd0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "menu_raid2_fn_10202c20_10202c20.h"
 
 void YkWndPartyList_update_mouse_hover(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -80,7 +82,7 @@ E_10203fe0:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)(self));
     *out_edx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-52)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10202c20u)();
+    t1 = (menu_raid2_fn_10202c20(&pnx_callee_eax), 0u);
     t2 = in_edx;
     if ((uint8_t)t1 == 0u)
     {

@@ -2,11 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr_10215120.h"
 #include "fn_10312090_10312090.h"
+#include "fn_10315210_10315210.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr_inner_step_10212160.h"
+#include "pol_viewer_api_slot_a28_wrapper_10216090.h"
 
 uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[8380];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 8340;
@@ -175,7 +180,7 @@ E_102151fa:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8292), xi_ld32(pnx_sp0 + (-8292)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8004)), 0xau, in_edi);
+    t5 = fn_10315210((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8004)), XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8004))), 0xau, in_edi, eax, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8004)), edx, 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = in_edx;
     if (t5 == 0u)
     {
@@ -233,7 +238,7 @@ E_1021527a:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8004));
     xi_st32(pnx_sp0 + (8296), xi_ld32(pnx_sp0 + (-8292)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8004)), 0xau, xi_ld32(pnx_sp0 + (-8296)));
+    t12 = fn_10315210(ecx, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8004))), 0xau, xi_ld32(pnx_sp0 + (-8296)), eax, 0u, ecx, edx, 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t13 = in_edx;
     if (t12 != 0u)
     {
@@ -312,7 +317,7 @@ E_10215348:
     *out_eax = 0u;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (8292), xi_ld32(pnx_sp0 + (-8292)));
-    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10216090u)(0u);
+    t27 = (pol_viewer_api_slot_a28_wrapper(0u, eax, ecx, edx), 0u);
     t28 = in_ecx;
     if (t27 == 0u)
     {

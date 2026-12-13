@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuEvitem_lock_list_1022a7b0.h"
 #include "KaListBox_DisableDrawButton_10221c90.h"
+#include "KaListBox_DisableDrawScroll_10221c50.h"
 
 void KaMenuEvitem_lock_list(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
 {
@@ -10,7 +11,7 @@ void KaMenuEvitem_lock_list(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (KaListBox_DisableDrawButton(XI_CAST(unsigned char *, param_1)), 0u);
-      ((uint32_t (*)(void))(uintptr_t)0x10221c50u)();
+      (KaListBox_DisableDrawScroll(XI_CAST(uint32_t *, in_esi), 0u, 0u, 0u), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (144), (uint32_t)(3));
       return;
 /* COW_LIFTED END */

@@ -3,9 +3,12 @@
 #include "YkWndPartyLeader1_fn_10205cc0_10205cc0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#include "FsConfig_setConfigValue_10193830.h"
+#include "party_solicit_play_sound_10038070.h"
 
 void YkWndPartyLeader1_fn_10205cc0(uint32_t pnx_entry, struct YkWndPartyLeader1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -91,12 +94,12 @@ E_10205d06:
     *out_eax = t5;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10038070u)(t5);
+    t6 = (party_solicit_play_sound(t5, ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     t8 = (self->field_0x14);
     *out_edx = t7;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193830u)(0xc7u, t8);
+    t9 = (FsConfig_setConfigValue(0xc7u, t8, t6, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t10 = machine_edx;
     eax = t9;
     edx = t10;

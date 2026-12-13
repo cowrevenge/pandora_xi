@@ -3,6 +3,8 @@
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_102088b0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
+#include "CheckUse_i_shared_step_a_100fcbc0.h"
+#include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_inner_step_102079d0.h"
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_shared_step_10207990.h"
 #include "YkWndListItem_Set_101f4b20.h"
@@ -278,7 +280,7 @@ E_1020897c:
     *out_ecx = t12;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcc50u)(t12, 0x1202u, ebx);
+    t13 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t12, 0x1202u, ebx, eax, ecx, esi, of, pf, sf, zf, eax, &pnx_callee_esi);
     t14 = in_ecx;
     t15 = machine_edx;
     if ((uint8_t)t13 == 0u)
@@ -456,7 +458,7 @@ E_10208a81:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcbc0u)(t20, 0x1200u, esi);
+                t21 = CheckUse_i_shared_step_a(t20, 0x1200u, esi, eax);
                 t22 = in_ecx;
                 t23 = machine_edx;
                 if (xi_ld32(pnx_sp0 + (-16)) != (uint8_t)t21)

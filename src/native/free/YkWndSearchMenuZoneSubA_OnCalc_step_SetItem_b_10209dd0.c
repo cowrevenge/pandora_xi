@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step_100a3500.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 #include "xiGetTime_100dbe10.h"
@@ -228,7 +229,7 @@ E_10209e78:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a3500u)(esi);
+        t18 = YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(esi);
         t19 = in_ecx;
         t20 = machine_edx;
         if (t18 == 0u)

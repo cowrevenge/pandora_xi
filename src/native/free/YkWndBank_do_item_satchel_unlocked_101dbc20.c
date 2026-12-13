@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dbc20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBank_do_item_satchel_unlocked_101dbc20.h"
+#include "menu_itmstora_fn_100ec470_100ec470.h"
+#include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
 uint32_t YkWndBank_do_item_satchel_unlocked(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -178,7 +181,7 @@ L_101dbcae: ;
 E_101dbcae:
     *out_eax = arg1 - 4u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x100ec470u)();
+    t23 = menu_itmstora_fn_100ec470();
     eax = t23;
 L_101dbd20: ;
 E_101dbd20:
@@ -211,7 +214,7 @@ E_101dbcbf:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     t19 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f97a0u)(t19);
+    t20 = (menu_roomlist_fn_100f97a0(t19, eax, ecx, edx, &pnx_callee_eax), 0u);
     eax = t20;
     zf = t20 == 0u;
     goto L_101dbd22;

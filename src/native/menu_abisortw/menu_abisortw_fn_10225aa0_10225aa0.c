@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_abisortw_fn_10225aa0_10225aa0.h"
+#include "menu_abisortw_fn_10225370_10225370.h"
 
 void menu_abisortw_fn_10225aa0(struct menu_abisortw *self, uint32_t in_ecx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,7 +21,7 @@ uint32_t eax;
     t1 = (self->field_0x30);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10225370u)(t1);
+    (menu_abisortw_fn_10225370(t1, 0u, 0u, &pnx_callee_edx), 0u);
     t2 = in_ecx;
     if ((int32_t)t1 < 0) goto L_10225af5;
     ecx = t2;

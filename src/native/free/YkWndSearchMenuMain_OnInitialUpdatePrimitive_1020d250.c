@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuMain_OnInitialUpdatePrimitive_1020d250.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "gcFrinedNumGet_100e6b10.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
+#include "player_get_search_comment_kind_100fc9a0.h"
 
 void YkWndSearchMenuMain_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -45,7 +47,7 @@ uint32_t eax;
     uint32_t t9;
     if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -69,7 +71,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x100e6b10u)();
+    t6 = (gcFrinedNumGet(&pnx_callee_eax), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     if ((uint16_t)t6 != 0u)
@@ -138,7 +140,7 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x100fc9a0u)();
+    t24 = (player_get_search_comment_kind(&pnx_callee_eax), 0u);
     t25 = machine_edx;
     if ((uint8_t)t24 != 0u)
     {

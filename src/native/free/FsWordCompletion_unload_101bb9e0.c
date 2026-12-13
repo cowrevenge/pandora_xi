@@ -3,6 +3,7 @@
 #include "FsWordCompletion_unload_101bb9e0.h"
 #include "FsWordCompletion__clearAllData_101bc720.h"
 #include "FsWordCompletion_free_buffer_101bca30.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t FsWordCompletion_unload(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -49,7 +50,7 @@ uint32_t eax;
             t2 = in_ecx;
             t3 = machine_edx;
             *out_edx = t3;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+            operator_delete(edi, eax);
             t4 = machine_edx;
             edx = t4;
         }
@@ -74,7 +75,7 @@ uint32_t eax;
         t8 = in_ecx;
         t9 = machine_edx;
         *out_edx = t9;
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+        t10 = operator_delete(edi, eax);
         t11 = machine_edx;
         xi_st32(self + (528), (uint32_t)(0u));
         xi_st32(self + (536), (uint32_t)(0xffffffffu));
@@ -92,7 +93,7 @@ uint32_t eax;
         t12 = (FsWordCompletion_free_buffer(edi, eax, edx), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
-        t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+        t15 = operator_delete(edi, eax);
         xi_st32(self + (524), (uint32_t)(0u));
         xi_st32(self + (532), (uint32_t)(0xffffffffu));
         eax = t15;

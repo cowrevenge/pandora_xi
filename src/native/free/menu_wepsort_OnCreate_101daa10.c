@@ -3,13 +3,18 @@
 #include "menu_wepsort_OnCreate_101daa10.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWndAuctionItem_Open_101d8140.h"
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_101d76f0.h"
+#include "YkWndAuctionMarket_OnKeyDown_shared_step_b_10104170.h"
+#include "YkWndAuctionMarket_set_query_inner_step_shared_step_a_101040e0.h"
 #include "YmSePlayBeep_10037c50.h"
 
 void menu_wepsort_OnCreate(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
@@ -118,7 +123,7 @@ L_101dab81: ;
 E_101dab81:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d8140u)(0u, 0u);
+    t30 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10663428u)), in_edx, esi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t31 = in_edx;
     *out_edx = t31;
     (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037ee64u, edx, esi, &pnx_callee_edx), 0u);
@@ -137,7 +142,7 @@ E_101daa67:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10104170u)(eax, 5u, 0xffffffffu);
+    t18 = YkWndAuctionMarket_OnKeyDown_shared_step_b(eax, 5u, 0xffffffffu, esi);
     t19 = in_edx;
     if ((XI_GLOBAL(uint32_t, 0x10663448u)) == 0u)
     {
@@ -167,7 +172,7 @@ E_101daa8b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10104170u)(eax, 6u, 0u);
+    t16 = YkWndAuctionMarket_OnKeyDown_shared_step_b(eax, 6u, 0u, esi);
     t17 = in_edx;
     if ((XI_GLOBAL(uint32_t, 0x10663448u)) == 0u)
     {
@@ -186,7 +191,7 @@ E_101daaaf:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10104170u)(eax, 2u, 0xffffffffu);
+    t14 = YkWndAuctionMarket_OnKeyDown_shared_step_b(eax, 2u, 0xffffffffu, esi);
     t15 = in_edx;
     if ((XI_GLOBAL(uint32_t, 0x10663448u)) == 0u)
     {
@@ -219,7 +224,7 @@ E_101daae6:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101040e0u)(eax, 4u, t10, 0u, 0u);
+    t11 = (YkWndAuctionMarket_set_query_inner_step_shared_step_a(eax, 4u, t10, 0u, 0u, &pnx_callee_eax), 0u);
     t12 = in_edx;
     if ((XI_GLOBAL(uint32_t, 0x10663448u)) == 0u)
     {
@@ -260,7 +265,7 @@ E_101dab41:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101040e0u)(eax, 3u, t4, 0u, 0u);
+    t5 = (YkWndAuctionMarket_set_query_inner_step_shared_step_a(eax, 3u, t4, 0u, 0u, &pnx_callee_eax), 0u);
     t6 = in_edx;
     if ((XI_GLOBAL(uint32_t, 0x10663448u)) == 0u)
     {

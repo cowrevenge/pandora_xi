@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step_100a3500.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -169,7 +170,7 @@ L_1020a024: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a3500u)(ebx);
+        t18 = YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(ebx);
         t19 = machine_edx;
         if (t18 == 0u)
         {

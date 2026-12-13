@@ -7,6 +7,7 @@
 #include "YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet_101e4ca0.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
+#include "linkshell_slot_list_contains_101e4ce0.h"
 
 void menu_link_update_member_buttons(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -66,7 +67,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi + 0x40u));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101e4ce0u)(edi + 0x40u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t8 = linkshell_slot_list_contains(edi + 0x40u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax);
     if ((uint8_t)t8 == 0u) goto L_101e688e;
     eax = t8;
     if (xi_ld8(XI_PTR(unsigned char *, edi + (uint8_t)xi_ld32(pnx_sp0 + (-8)) + 0x3cu)) != 1u)

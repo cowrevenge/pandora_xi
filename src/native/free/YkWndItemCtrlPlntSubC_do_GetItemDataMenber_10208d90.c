@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10208d90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubC_do_GetItemDataMenber_10208d90.h"
+#include "CTkItemDataMenber_GetKansi_10159f20.h"
+#include "CTkTitle_fn_1025c110_1025c110.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "TextInputFiles_GetLength_1018d480.h"
 #include "XiString_c_str_1018d470.h"
@@ -12,6 +14,7 @@ uint32_t YkWndItemCtrlPlntSubC_do_GetItemDataMenber(uint32_t arg4, uint32_t arg5
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -87,7 +90,7 @@ uint32_t cf;
             xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140))));
             *out_ebx = ebx;
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10159f20u)((uint32_t)(uintptr_t)(pnx_sp0 + (-140)), t4);
+            (CTkItemDataMenber_GetKansi(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), t4, cf, eax, ebx, edx, zf, ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
             t5 = machine_edx;
             *out_edx = t5;
             t6 = (TextInputFiles_GetLength(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140))), &pnx_callee_eax), 0u);
@@ -108,7 +111,7 @@ uint32_t cf;
                 xi_st32(pnx_sp0 + (-172), (uint32_t)(0x80u));
                 xi_st32(pnx_sp0 + (-176), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
                 xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-156)));
-                t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025c110u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), 0x80u, t8, xi_ld32(pnx_sp0 + (-164)), xi_ld32(pnx_sp0 + (-160)));
+                t11 = CTkTitle_fn_1025c110(XI_CAST(struct CTkTitle *, t9), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), 0x80u, t8, in_eax, t9, t10, t10, &pnx_callee_ecx, &pnx_callee_edx);
                 t12 = machine_edx;
                 xi_st32(pnx_sp0 + (-180), (uint32_t)(0x80808080u));
                 xi_st32(pnx_sp0 + (-184), (uint32_t)(0u));

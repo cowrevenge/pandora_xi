@@ -4,6 +4,8 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "gcGuildGetList_100eb160.h"
+#include "gcGuildMaxList_100eb1b0.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -87,7 +89,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));
     *out_ecx = t3;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb1b0u)(0u);
+    t5 = (gcGuildMaxList(0u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st16(self + (6), (uint16_t)((uint16_t)t5));
@@ -211,7 +213,7 @@ L_101ec9cb: ;
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52));
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100eb160u)(0u, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)));
+    t21 = gcGuildGetList(0u, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)), edx, edx, &pnx_callee_edx);
     t22 = machine_edx;
     if (t21 != 0u)
     {

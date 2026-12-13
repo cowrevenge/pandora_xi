@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102087c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_a_102087c0.h"
+#include "CheckUse_i_shared_step_a_100fcbc0.h"
+#include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
 void YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -52,7 +54,7 @@ uint32_t eax;
     }
 E_102087c0:
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebp = 0x2001u;
 L_102087cb: ;
@@ -107,7 +109,7 @@ E_1020880f:
                 *out_eax = eax;
                 *out_edx = t9;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcbc0u)(t9, 0x1200u, 1u);
+                t10 = CheckUse_i_shared_step_a(t9, 0x1200u, 1u, eax);
                 t11 = machine_edx;
                 if (esi != (uint8_t)t10)
                 {

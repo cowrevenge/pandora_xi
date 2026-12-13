@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7b40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWindows_do_EnableDraw_101f7b40.h"
+#include "KaListBox_EnableDrawScroll_10221c60.h"
 
 void YkWindows_do_EnableDraw(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -33,7 +34,7 @@ uint32_t eax;
         t2 = machine_edx;
         *out_edx = t2;
         t3 = (XI_GLOBAL(uint32_t, 0x10668ed8u));
-        ((uint32_t (*)(void))(uintptr_t)0x10221c60u)();
+        (KaListBox_EnableDrawScroll(XI_CAST(uint32_t *, t3), eax, t3, edx), 0u);
         t4 = in_ecx;
         t5 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)

@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMain_GetPolStatus_101eae00.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "gcFriendStatusGet_100e76c0.h"
 
 void YkWndFriendMain_GetPolStatus(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -14,7 +16,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e76c0u)(arg3);
+    t1 = (gcFriendStatusGet(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), 0u);
     xi_st32(XI_PTR(unsigned char *, arg2) + (104), (uint32_t)((uint8_t)t1));
     if ((uint8_t)t1 > 4u) goto L_101eae44;
     eax = (uint8_t)t1;

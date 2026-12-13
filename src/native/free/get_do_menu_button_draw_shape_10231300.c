@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10231300.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "get_do_menu_button_draw_shape_10231300.h"
+#include "get_font_by_index_101c8c30.h"
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_do_menu_button_rect_get_a_10117150.h"
 
@@ -16,7 +17,7 @@ uint32_t esi;
     uint32_t t3;
     uint32_t t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     if (t1 != 0u)
     {
         esi = t1;

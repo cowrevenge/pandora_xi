@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnDrawPrimitive_18FsTextInputDisplayFv_101b7fd0.h"
 #include "CTkChat_OnDrawPrimitive_shared_step_100a3740.h"
+#include "CTkChat_OnDrawPrimitive_shared_step_a_101cb860.h"
+#include "CTkChat_draw_chat_mode_label_100a3800.h"
 #include "CTkItemData_IsLoaded_1015bd70.h"
 #include "FsTextInputDisplay__closeModeTag_101b8cb0.h"
 #include "FsTextInputDisplay__filterSpecialCharacters_101b8d70.h"
+#include "FsTextInputDisplay__findMode_101b8c80.h"
+#include "FsTextInput_reset_draw_colors_10190810.h"
+#include "TextInputFiles_Nop_101908d0.h"
 
 void OnDrawPrimitive_18FsTextInputDisplayFv(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -88,7 +93,7 @@ uint32_t eax;
         ecx = t1;
         xi_st32(pnx_sp0 + (-2492), (uint32_t)(0x1037c8b0u));
         xi_st32(pnx_sp0 + (-2524), xi_ld32(pnx_sp0 + (-2492)));
-        ((uint32_t (*)(void))(uintptr_t)0x101908d0u)();
+        (TextInputFiles_Nop(), 0u);
         ebp = 0x64u;
         edi = 0x64u;
     }
@@ -140,7 +145,7 @@ uint32_t eax;
     t8 = in_edx;
     xi_st32(pnx_sp0 + (-2492), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (2488), xi_ld32(pnx_sp0 + (-2492)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10190810u)();
+    t9 = (FsTextInput_reset_draw_colors(), 0u);
     xi_st32(pnx_sp0 + (-2492), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-2496), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2408))));
     xi_st32(pnx_sp0 + (-2500), (uint32_t)(0x20u));
@@ -152,7 +157,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-2492), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2440))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2440));
     *out_edx = t10;
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b8c80u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2440)));
+    t11 = (FsTextInputDisplay__findMode((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2440)), edx, edx, &pnx_callee_edx), 0u);
     t12 = in_edx;
     if (t11 == xi_ld32(self + (44)))
     {
@@ -271,7 +276,7 @@ L_101b8165: ;
     *out_eax = t28;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2460));
     xi_st32(pnx_sp0 + (2468), xi_ld32(pnx_sp0 + (-2488)));
-    t29 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a3800u)(t28, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2460)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2444)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2448)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2472)));
+    t29 = (CTkChat_draw_chat_mode_label(t28, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2460)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2444)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2448)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2472))), eax, ecx, edx, &pnx_callee_eax), 0u);
     t30 = in_edx;
     if (t29 == 0u)
     {
@@ -321,7 +326,7 @@ L_101b81da: ;
     *out_eax = t40;
     *out_edx = t39;
     xi_st32(pnx_sp0 + (2468), xi_ld32(pnx_sp0 + (-2512)));
-    t42 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb860u)(t41, t40);
+    t42 = CTkChat_OnDrawPrimitive_shared_step_a(t41, t40, eax);
     t43 = in_edx;
     xi_st32(pnx_sp0 + (-2516), (uint32_t)(t42));
     t44 = (XI_GLOBAL(uint32_t, 0x10621808u));

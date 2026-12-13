@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102256f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbility_set_list_count_and_cursor_102256f0.h"
+#include "KaListBox_SetCursor_10221b90.h"
+#include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
+#include "KaMenuAbility_set_list_count_and_cursor_inner_step_102256c0.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 
 void KaMenuAbility_set_list_count_and_cursor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -77,7 +80,7 @@ E_1022574b:
                 *out_eax = arg1;
                 *out_edx = t5;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
-                t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102256c0u)(t5, arg1);
+                t7 = (KaMenuAbility_set_list_count_and_cursor_inner_step(t5, arg1, &pnx_callee_eax), 0u);
                 t8 = machine_edx;
                 if ((uint8_t)t7 == 0u)
                 {
@@ -118,9 +121,9 @@ E_10225792:
 E_1022579d:
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-24)));
-                t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10221a80u)(edi, 0u);
+    t9 = (uint32_t)(uintptr_t)((KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, eax, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
                 xi_st32(self + (88), (uint32_t)(1u));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10221b90u)(arg2);
+                (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
             }
         }
     }

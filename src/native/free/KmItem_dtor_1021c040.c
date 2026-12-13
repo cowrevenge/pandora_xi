@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021c040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KmItem_dtor_1021c040.h"
+#include "KmItemBase_dtor_1021d260.h"
 
 void KmItem_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -26,7 +27,7 @@ L_1021c058: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x1021d260u)();
+    t3 = (KmItemBase_dtor(), 0u);
     t4 = machine_edx;
     if (edi != 1u)
     {

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqWndMainW_drawAnchor_10218340.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
+#include "FaqWndMainW_FaqWndMainW_touch_globals_for_drawAnchor_10218540.h"
 
 uint32_t FaqWndMainW_drawAnchor(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -245,7 +246,7 @@ E_102184ac:
 E_102184b8:
     *out_eax = 1u;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10218540u)();
+    t14 = (FaqWndMainW_FaqWndMainW_touch_globals_for_drawAnchor(), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

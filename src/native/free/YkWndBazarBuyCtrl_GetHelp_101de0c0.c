@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101de0c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBazarBuyCtrl_GetHelp_101de0c0.h"
+#include "menu_itemctrl_fn_100e0350_100e0350.h"
 
 uint32_t YkWndBazarBuyCtrl_GetHelp(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -32,7 +34,7 @@ E_101de0c0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100e0350u)();
+    t1 = (menu_itemctrl_fn_100e0350(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     q4 = (int64_t)cow_muls(0x51eb851fu, (uint16_t)t1);

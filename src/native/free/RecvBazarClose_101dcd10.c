@@ -1,8 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dcd10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvBazarClose_101dcd10.h"
+#include "CTkInspect_StopBazar_101338e0.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "YkWndShop_Close_10210840.h"
+#include "gcConfSysMesFilterLevelGet_100e48d0.h"
 
 uint32_t RecvBazarClose(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -61,11 +63,11 @@ E_101dcd2e:
     *out_edx = edx;
     t3 = (XI_GLOBAL(uint32_t, 0x105781b8u));
     xi_st32(pnx_sp0 + (256), xi_ld32(pnx_sp0 + (-256)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x101338e0u)();
+    t4 = (CTkInspect_StopBazar(), 0u);
     t5 = in_ecx;
     t6 = in_edx;
     *out_edx = t6;
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x100e48d0u)();
+    t7 = gcConfSysMesFilterLevelGet();
     t8 = in_edx;
     if ((uint8_t)t7 >= 2u)
     {

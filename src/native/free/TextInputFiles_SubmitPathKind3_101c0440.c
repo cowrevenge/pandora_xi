@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c0440.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_SubmitPathKind3_101c0440.h"
+#include "XiFileImpl__convertToOpenMode_101c3fb0.h"
 
 uint32_t TextInputFiles_SubmitPathKind3(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[640];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 600;
@@ -55,7 +57,7 @@ L_101c04c7: ;
     xi_st32(pnx_sp0 + (-560), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-276), (uint32_t)(arg3));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c3fb0u)(arg4);
+    t3 = (XiFileImpl__convertToOpenMode(arg4, &pnx_callee_eax), 0u);
     xi_st32(pnx_sp0 + (-560), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548))));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(t3));
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019f960u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548)));

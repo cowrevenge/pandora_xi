@@ -2,12 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_statpup_OnDrawCalc_10207a40.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "CheckUse_i_shared_step_a_100fcbc0.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
+#include "YkWndItemCtrlPlntSubC_update_cursor_help_shared_step_101ec2f0.h"
 #include "menu_statpup_OnDrawCalc_inner_step_100fcf60.h"
+#include "menu_statpup_OnDrawCalc_read_members_helper_10207980.h"
+#include "menu_statpup_OnDrawCalc_shared_step_10207960.h"
 
 void menu_statpup_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -89,7 +94,7 @@ uint32_t cf;
     else
     {
         eax = xi_ld32(self + (24));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = eax - 0x2100u;
         esi = 2u;
@@ -102,7 +107,7 @@ L_10207a5d: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-28)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcbc0u)(t1, 0x1200u, esi);
+        t2 = CheckUse_i_shared_step_a(t1, 0x1200u, esi, eax);
         t3 = in_ecx;
         t4 = machine_edx;
         if (ebx == (uint8_t)t2)
@@ -143,7 +148,7 @@ L_10207a91: ;
             t9 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76));
             t10 = xi_ld32(self + (8));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10207980u)(0u);
+            t11 = menu_statpup_OnDrawCalc_read_members_helper(0u);
             t12 = machine_edx;
             if (t12 == t11)
             {
@@ -156,7 +161,7 @@ L_10207a91: ;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10207980u)(1u);
+            t13 = menu_statpup_OnDrawCalc_read_members_helper(1u);
             t14 = machine_edx;
             if (t14 != t13) goto L_10207b2b;
             edx = t14;
@@ -164,7 +169,7 @@ L_10207add: ;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(2u));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10207980u)(2u);
+            t15 = menu_statpup_OnDrawCalc_read_members_helper(2u);
             t16 = machine_edx;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t15));
             ((uint32_t (*)(uint32_t))(uintptr_t)0x10118e90u)(t15);
@@ -175,7 +180,7 @@ L_10207b2b: ;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = t19;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10207960u)(t19);
+        t20 = menu_statpup_OnDrawCalc_shared_step(t19);
         t21 = in_ecx;
         t22 = machine_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t20));
@@ -184,7 +189,7 @@ L_10207b2b: ;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t23));
         *out_edi = (uint32_t)(uintptr_t)(self);
         *out_edx = t22;
-        t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcbc0u)(t23, 0x1200u, t20);
+        t24 = CheckUse_i_shared_step_a(t23, 0x1200u, t20, eax);
         t25 = machine_edx;
         if ((int32_t)(uint8_t)t24 <= 0)
         {
@@ -209,7 +214,7 @@ L_10207b6a: ;
             xi_st32(XI_PTR(unsigned char *, t26) + (48), (uint32_t)(0x10208d90u));
             xi_st32(XI_PTR(unsigned char *, t26) + (56), (uint32_t)(eax));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101ec2f0u)(eax);
+            t27 = (YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), eax, &pnx_callee_edx), 0u);
             eax = t27;
         }
         if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))) + (8)) == 0u)
@@ -289,7 +294,7 @@ L_10207c21: ;
     *out_ecx = ecx;
     *out_edx = t37;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t38 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcbc0u)(t37, 0x1200u, esi);
+    t38 = CheckUse_i_shared_step_a(t37, 0x1200u, esi, eax);
     t39 = in_ecx;
     t40 = machine_edx;
     if ((uint8_t)t38 == 0u)
@@ -376,7 +381,7 @@ L_10207a80: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10207980u)(esi);
+    t5 = menu_statpup_OnDrawCalc_read_members_helper(esi);
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
     *out_edx = t6;
@@ -388,7 +393,7 @@ L_10207a80: ;
 L_10207af0: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10207980u)(1u);
+    t17 = menu_statpup_OnDrawCalc_read_members_helper(1u);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (97), (uint8_t)(0u));
     eax = t17;
 L_10207b00: ;
@@ -404,7 +409,7 @@ L_10207b00: ;
 L_10207b13: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10207980u)(0u);
+    t18 = menu_statpup_OnDrawCalc_read_members_helper(0u);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (97), (uint8_t)(0u));
     eax = t18;
     goto L_10207b00;

@@ -8,6 +8,7 @@
 #include "YkWndList_GetCurPos_101f7100.h"
 #include "YmSePlayBeep_10037c50.h"
 #include "YmSePlayWindowSelect_10037e90.h"
+#include "blu_equip_set_spells_100fcf80.h"
 
 uint32_t menu_persona_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -164,7 +165,7 @@ L_101dfb2b: ;
     t24 = (t23 & 0xffffff00u) | xi_ld8(self + (92));
     *out_esi = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fcf80u)(t24, 0x1000u, t21, t20);
+    blu_equip_set_spells(t24, 0x1000u, t21, t20, 0u, eax, 0u, 0u, 0u);
     t25 = (XI_GLOBAL(uint32_t, 0x106634a8u));
     xi_st32(XI_PTR(unsigned char *, t25) + (16), (uint32_t)(0xffffffffu));
     t26 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))) + (8));

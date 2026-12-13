@@ -3,6 +3,7 @@
 #include "menu_do_GetCurData_101e68a0.h"
 #include "YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet_101e4ca0.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
+#include "linkshell_slot_list_contains_101e4ce0.h"
 
 uint32_t menu_do_GetCurData(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -68,7 +69,7 @@ E_101e68d5:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(esi + 0x40u));
     *out_eax = t5;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101e4ce0u)(esi + 0x40u, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)));
+    t6 = linkshell_slot_list_contains(esi + 0x40u, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-5)), eax);
     if ((uint8_t)t6 == 0u)
     {
         eax = t6;

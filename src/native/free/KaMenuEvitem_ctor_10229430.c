@@ -3,6 +3,7 @@
 #include "KaMenuEvitem_ctor_10229430.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "KaListBox_ctor_102217c0.h"
+#include "KaMenuBuffInit_10229670.h"
 #include "MenuPanels_FindForIds_1021e480.h"
 
 void KaMenuEvitem_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -47,7 +48,7 @@ uint32_t eax;
         edx = t3;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10229670u)();
+        t4 = (KaMenuBuffInit(eax, eax, edx, esi, &pnx_callee_eax), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         XI_GLOBAL(uint32_t, 0x106671d4u) = (uint32_t)(t4);

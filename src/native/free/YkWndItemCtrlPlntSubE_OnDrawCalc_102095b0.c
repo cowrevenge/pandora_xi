@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102095b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubE_OnDrawCalc_102095b0.h"
+#include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 #include "gcItemStackSet_100ec080.h"
 
 void YkWndItemCtrlPlntSubE_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -27,12 +28,12 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10014d60u)();
+    t1 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(self + (36), (uint32_t)(xi_ld32(self + (36)) - t1));
     *out_edx = t3;
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10014d60u)();
+    t4 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
     t5 = machine_edx;
     xi_st16(self + (30), (uint16_t)((uint16_t)(xi_ld16(self + (30)) - (uint16_t)t4)));
     if ((int16_t)xi_ld16(self + (30)) >= 0)

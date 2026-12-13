@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020fee0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShop_add_sell_item_1020fee0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "YkWndShop_clear_sell_slots_1020fea0.h"
 #include "YkWndShop_set_sell_item_1020fe70.h"
 
@@ -26,7 +27,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(0u, arg1);
+    t1 = CTkInspect_fn_100eb490(0u, arg1, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 0u)

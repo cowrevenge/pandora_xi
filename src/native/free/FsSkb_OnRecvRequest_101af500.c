@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101af500.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsSkb_OnRecvRequest_101af500.h"
+#include "FsSkb_Close_101aeb80.h"
+#include "FsSkb_FsSkb_is_window_open_101aebb0.h"
 #include "FsTextInput_isDialog_101b5c70.h"
 
 void FsSkb_OnRecvRequest(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -33,7 +35,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101aebb0u)();
+    t1 = (FsSkb_FsSkb_is_window_open(0u, edx), 0u);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -58,7 +60,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x101aeb80u)();
+    t5 = (FsSkb_Close(), 0u);
     t6 = machine_edx;
     *out_edx = t6;
     return;
@@ -67,7 +69,7 @@ L_101af53e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x101aeb80u)();
+    t7 = (FsSkb_Close(), 0u);
     t8 = machine_edx;
     *out_edx = t8;
     return;

@@ -4,6 +4,7 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "YkWndShop_Close_10210840.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "gcGuildMaxList_100eb1b0.h"
 
 void YkWndGuildMain_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -73,7 +74,7 @@ L_101ed763: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb1b0u)(1u);
+    t5 = (gcGuildMaxList(1u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     if ((int32_t)t5 > 0)
@@ -124,7 +125,7 @@ L_101ed7c3: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb1b0u)(0u);
+    t16 = (gcGuildMaxList(0u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     if ((int32_t)t16 > 0)

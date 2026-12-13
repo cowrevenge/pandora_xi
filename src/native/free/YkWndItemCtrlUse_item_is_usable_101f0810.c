@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlUse_item_is_usable_101f0810.h"
 #include "CTkEquip_IsEquipment_10131f10.h"
+#include "CTkEquip_IsEquipment_wrapper_shared_step_100febe0.h"
 #include "KmItem_fn_101cc3e0_101cc3e0.h"
 #include "YkWndItemUse_get_use_target_1015b6c0.h"
 
 uint32_t YkWndItemCtrlUse_item_is_usable(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -57,7 +59,7 @@ L_101f0822: ;
     t6 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100febe0u)(t6, arg1 + 0x10u);
+    t7 = (CTkEquip_IsEquipment_wrapper_shared_step(t6, arg1 + 0x10u, &pnx_callee_eax), 0u);
     t8 = machine_edx;
     *out_edx = t8;
     return (-((uint8_t)t7 != 0u) & 0x3050u) - 0x7fbfbfc0u;

@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cd900.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkFurniture_dtor_101cd900.h"
+#include "XiDancerActor_fn_100ab320_100ab320.h"
+#include "XiDancerActor_fn_100ab550_100ab550.h"
+#include "XiModelActor_fn_100c3e70_100c3e70.h"
 #include "YkFurniture_YkFurniture_get_first_actor_model_101cd9d0.h"
 #include "YkFurniture_YkFurniture_get_fourth_actor_model_101cda30.h"
 #include "YkFurniture_YkFurniture_get_second_actor_model_101cda00.h"
@@ -8,6 +11,7 @@
 void YkFurniture_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -59,7 +63,7 @@ uint32_t eax;
         t5 = machine_edx;
         *out_edi = 0u;
         *out_edx = t5;
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ab550u)(t3);
+        t6 = (XiDancerActor_fn_100ab550(t3, ecx, edx, edx, &pnx_callee_edx), 0u);
         t7 = machine_edx;
         xi_st16(self + (90), (uint16_t)(0u));
         eax = t6;
@@ -85,7 +89,7 @@ uint32_t eax;
         t12 = machine_edx;
         *out_edi = 0u;
         *out_edx = t12;
-        t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100c3e70u)(t10);
+        t13 = (XiModelActor_fn_100c3e70(t10, ecx, edx, edx, &pnx_callee_edx), 0u);
         t14 = machine_edx;
         xi_st16(self + (84), (uint16_t)(0u));
         eax = t13;
@@ -111,7 +115,7 @@ uint32_t eax;
         t19 = machine_edx;
         *out_edi = 0u;
         *out_edx = t19;
-        t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ab320u)(t17);
+        t20 = (XiDancerActor_fn_100ab320(t17, ecx, edx, edx, &pnx_callee_edx), 0u);
         t21 = machine_edx;
         xi_st16(self + (86), (uint16_t)(0u));
         eax = t20;

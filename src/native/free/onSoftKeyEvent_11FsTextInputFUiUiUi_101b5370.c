@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b5370.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "onSoftKeyEvent_11FsTextInputFUiUiUi_101b5370.h"
+#include "TextInputFiles_Nop_101908d0.h"
 
 void onSoftKeyEvent_11FsTextInputFUiUiUi(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -26,7 +27,7 @@ L_101b538a: ;
     *out_eax = arg1 - 2u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x101908d0u)();
+    t2 = (TextInputFiles_Nop(), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

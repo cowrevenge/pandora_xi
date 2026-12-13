@@ -2,10 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMenuSlim_OnInitialUpdatePrimitive_1020ce40.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "gcFrinedNumGet_100e6b10.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
+#include "player_get_search_comment_kind_100fc9a0.h"
+#include "search_filter_has_job_1020cdd0.h"
 #include "search_filter_has_level_1020cdf0.h"
 #include "search_filter_has_name_1020cdc0.h"
+#include "search_filter_has_nation_1020ce20.h"
 #include "search_filter_has_race_1020ce10.h"
+#include "search_filter_has_rank_1020ce30.h"
 
 void YkWndSearchMenuSlim_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -96,7 +101,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100e6b10u)();
+    t1 = (gcFrinedNumGet(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint16_t)t1 != 0u)
@@ -178,7 +183,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t22 = ((uint32_t (*)(void))(uintptr_t)0x100fc9a0u)();
+    t22 = (player_get_search_comment_kind(&pnx_callee_eax), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     if ((uint8_t)t22 != 0u)
@@ -263,7 +268,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t45 = ((uint32_t (*)(void))(uintptr_t)0x1020cdd0u)();
+    t45 = search_filter_has_job();
     t46 = in_ecx;
     t47 = machine_edx;
     if ((uint8_t)t45 != 0u)
@@ -306,7 +311,7 @@ L_1020cf02: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t55 = ((uint32_t (*)(void))(uintptr_t)0x1020ce20u)();
+    t55 = (search_filter_has_nation(&pnx_callee_eax), 0u);
     t56 = in_ecx;
     t57 = machine_edx;
     if ((uint8_t)t55 != 0u)
@@ -351,7 +356,7 @@ L_1020cf2c: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t67 = ((uint32_t (*)(void))(uintptr_t)0x1020ce30u)();
+    t67 = (search_filter_has_rank(&pnx_callee_eax), 0u);
     t68 = machine_edx;
     if ((uint8_t)t67 == 0u)
     {
