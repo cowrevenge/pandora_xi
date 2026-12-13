@@ -1,0 +1,2 @@
+entry,reason,evidence,vendor_lift_reference
+1023db40,compile,D:\Projects\Working\cowrevenge\pandora_xi\src\native\free\LobbyThread_menu_ptcbgwin_step_SYS_getChrStatus_1023db40.c:22:48: error: a parameter list without types is only allowed in a function definition | D:\Projects\Working\cowrevenge\pandora_xi\src\native\free\LobbyThread_menu_ptcbgwin_step_SYS_ge,vendor/cow_ffxi_disassembly/src/lifted/cow_1023db40.c
