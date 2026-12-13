@@ -3,7 +3,9 @@
 #include "KzObject_GetElem_1002c400.h"
 #include "KzModelHd_SendTexture_1002a8b0.h"
 #include "KzObject_fn_1002a750_1002a750.h"
+#include "Vec3_MulInPlace_10027310.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
+#include "vec3_add_inplace_10026f20.h"
 
 uint32_t KzObject_GetElem(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -79,11 +81,11 @@ L_1002c43b: ;
     xi_stf32(pnx_sp0 + (-8), (float)((float)d7));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027310u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    t8 = (Vec3_MulInPlace(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-52)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)));
+    t9 = (vec3_add_inplace(XI_CAST(uint32_t *, arg3), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)))), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-36));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));

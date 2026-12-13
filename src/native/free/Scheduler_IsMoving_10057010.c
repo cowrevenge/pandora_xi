@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10057010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Scheduler_IsMoving_10057010.h"
+#include "YmSchedulerTask_IsCasterKindOf_10062770.h"
+#include "YmSchedulerTask_IsTargetKindOf_100627d0.h"
 
 uint32_t Scheduler_IsMoving(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -53,7 +56,7 @@ E_1005704e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10062770u)();
+    t1 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, esi), edx, edx, &pnx_callee_edx);
     t2 = in_edx;
     if (t1 != arg1)
     {
@@ -65,7 +68,7 @@ E_1005704e:
 E_10057059:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100627d0u)();
+    t3 = YmSchedulerTask_IsTargetKindOf(XI_CAST(unsigned char *, esi), edx, edx, &pnx_callee_edx);
     if (t3 == arg2)
     {
         eax = t3;

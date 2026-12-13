@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002f1d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Model_SkinVerticesCpu_1002f1d0.h"
+#include "KzOSM_fn_1000d680_1000d680.h"
 #include "KzObject_SetPos_10028230.h"
 #include "Mat4_TransformNormal_100282c0.h"
+#include "Model_SkinVerticesCpu_inner_step_10030fb0.h"
+#include "cpu_has_simd_flag_1000d6b0.h"
 
 void Model_SkinVerticesCpu(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -480,7 +483,7 @@ E_1002f1d0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-124), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1000d680u)();
+    t1 = KzOSM_fn_1000d680();
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u) goto L_1002f1ed;
@@ -490,7 +493,7 @@ E_1002f1d0:
 E_1002f1dc:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x1000d6b0u)();
+    t4 = cpu_has_simd_flag();
     if ((uint8_t)t4 != 0u) goto L_1002f1ed;
 E_1002f1e5:
     esi = xi_ld32(pnx_sp0 + (-4));
@@ -538,7 +541,7 @@ E_1002f241:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-112)));
     t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (28))))(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)));
     t13 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x10030fb0u)();
+    (Model_SkinVerticesCpu_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045b774u))), (XI_GLOBAL(uint32_t, 0x1045b774u)), t13, t13, &pnx_callee_edx), 0u);
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-108));
     *out_edi = in_edi;
@@ -879,7 +882,7 @@ E_1002f293:
         loc_64 = in_ebx;
         loc_68 = in_ebp;
         loc_70 = in_edi;
-    loc_5c = (uint32_t)(uintptr_t)(self);
+    loc_5c = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_58 = t14;
         loc_54 = t15;
         loc_48 = t16;
@@ -898,7 +901,7 @@ E_1002f2d8:
         loc_64 = in_ebx;
         loc_68 = in_ebp;
         loc_70 = in_edi;
-    loc_5c = (uint32_t)(uintptr_t)(self);
+    loc_5c = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_48 = loc_2c;
         loc_3c = 0u;
         loc_38 = 0u;
@@ -1583,13 +1586,13 @@ E_100303b0:
     if ((uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) == 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1045b618u));
-    ebp = (uint32_t)(uintptr_t)(self);
+    ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         esi = xi_ld32(self + (94));
         loc_3c = in_ebx;
         loc_40 = in_ebp;
         loc_44 = in_esi;
         loc_48 = in_edi;
-    loc_24 = (uint32_t)(uintptr_t)(self);
+    loc_24 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_10 = t225;
         loc_20 = t226;
         loc_c = t227;
@@ -1612,12 +1615,12 @@ E_1003041c:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(loc_1c - edi));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(loc_28 - edi));
         ebx = 0u;
-    ebp = (uint32_t)(uintptr_t)(self);
+    ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_3c = in_ebx;
         loc_40 = in_ebp;
         loc_44 = in_esi;
         loc_48 = in_edi;
-    loc_24 = (uint32_t)(uintptr_t)(self);
+    loc_24 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_18 = 0u;
         loc_28 = loc_28 - edi;
         loc_30 = eax - edi;

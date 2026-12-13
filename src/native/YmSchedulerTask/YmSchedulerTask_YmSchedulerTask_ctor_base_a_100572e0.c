@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSchedulerTask_YmSchedulerTask_ctor_base_a_100572e0.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
 #include "CMoOtTask_Clear_10055640.h"
 #include "CMoTask_Constructor_10074740.h"
+#include "YmSchedulerTask_IsCasterKindOf_10062770.h"
+#include "YmSchedulerTask_IsTargetKindOf_100627d0.h"
 #include "YmSchedulerTask_fn_100573b0_100573b0.h"
 
 uint32_t YmSchedulerTask_YmSchedulerTask_ctor_base_a(struct YmSchedulerTask *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -79,16 +83,16 @@ L_1005730b: ;
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100573e0u)(eax, 0u, ecx);
     t6 = machine_edx;
     *out_edx = t6;
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x100627d0u)();
+    t7 = YmSchedulerTask_IsTargetKindOf(XI_CAST(unsigned char *, arg1), edx, edx, &pnx_callee_edx);
     t8 = machine_edx;
     *out_edx = t8;
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10062770u)();
+    t9 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, arg1), edx, edx, &pnx_callee_edx);
     t10 = machine_edx;
     *out_edx = t10;
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(t9);
+    t11 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), t9, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     *out_edx = t12;
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(t7);
+    t13 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), t7, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t14 = machine_edx;
     t15 = xi_ld8(XI_PTR(unsigned char *, arg1) + (324));
     self->field_0x144 = (uint8_t)((uint8_t)t15);

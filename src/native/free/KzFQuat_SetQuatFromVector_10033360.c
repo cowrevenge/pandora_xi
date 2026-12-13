@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzFQuat_SetQuatFromVector_10033360.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
+#include "sceVu0InnerProduct_10027530.h"
+#include "sceVu0OuterProduct_10027550.h"
 
 void KzFQuat_SetQuatFromVector(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
@@ -61,7 +65,7 @@ E_10033360:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-24)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027530u)(t2, t1);
+    t3 = sceVu0InnerProduct(t2, t1, &pnx_callee_st, &pnx_callee_top, 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     d6 = xi_fpop(pnx_st, pnx_top);
@@ -119,7 +123,7 @@ E_100333b9:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027550u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ebx, edi);
+    t14 = (sceVu0OuterProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), ebx, edi, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     eax = t14;
     edx = t15;

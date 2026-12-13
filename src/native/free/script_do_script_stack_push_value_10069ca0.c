@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_do_script_stack_push_value_10069ca0.h"
 #include "script_do_script_stack_push_value_inner_step_10068360.h"
+#include "script_stack_push_value_10069d00.h"
 #include "script_value_free_owned_string_100683d0.h"
 
 void script_do_script_stack_push_value(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -24,7 +25,7 @@ uint32_t t1;
     t2 = in_edx;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10069d00u)(t1);
+    t3 = (script_stack_push_value(XI_CAST(unsigned char *, t2), t1, 0u), 0u);
     t4 = in_edx;
     *out_edx = t4;
     t5 = (script_value_free_owned_string((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, 0u), 0u);

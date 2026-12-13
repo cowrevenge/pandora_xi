@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10031070.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOsmTask_CYyOsmTask_wraps_Nop_10031070.h"
+#include "MathVector_Nop_100279a0.h"
 
 void CYyOsmTask_CYyOsmTask_wraps_Nop(struct CYyOsmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -23,7 +24,7 @@ L_10031086: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t1 = (MathVector_Nop(), 0u);
     t2 = machine_edx;
     if (edi != 1u)
     {

@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10062e20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_LoadAndExecute_10062e20.h"
+#include "Scheduler_Execute_10056c70.h"
 #include "SqsSePlay_10072290.h"
 
 void YmScheduler_LoadAndExecute(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -43,7 +45,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));
         t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10056c70u)(arg3, arg4, arg5, 0u);
+        t6 = Scheduler_Execute(XI_CAST(unsigned char *, t5), arg3, arg4, arg5, 0u, t5, in_edx, &pnx_callee_eax, &pnx_callee_edx);
         eax = t6;
     }
     return;

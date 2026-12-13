@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDX_ctor_alt_step_Nop_10069dd0.h"
 #include "MoDX_ClearByteTables_10069ea0.h"
+#include "MoDX_Nop_10069e90.h"
 
 void CMoDX_ctor_alt_step_Nop(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -132,7 +133,7 @@ E_10069e5a:
     *out_eax = t12;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10069e90u)();
+    t13 = (MoDX_Nop(), 0u);
     t14 = machine_edx;
     eax = t13;
     edx = t14;

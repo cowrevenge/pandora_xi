@@ -4,8 +4,11 @@
 #include "Mat4_InvertOrthonormal_100283c0.h"
 #include "Mat4_TransformNormalInPlace_10028290.h"
 #include "Mat4_TransformNormal_100282c0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
+#include "vec3_scale_inplace_100272b0.h"
 
 uint32_t Skel_do_D3DXMatrixLookAtLH(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -83,7 +86,7 @@ double d10;
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x40000000u));
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100272b0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x40000000u);
+    (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))), 0x40000000u), 0u);
     t5 = in_edx;
     t6 = xi_ld32(XI_PTR(unsigned char *, arg4) + (4));
     xi_st32(pnx_sp0 + (-128), (uint32_t)(t6));
@@ -194,7 +197,7 @@ double d10;
     *out_edx = t22;
     t23 = (YmCameraManager_fn_100274b0(arg1, t20, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t24 = in_edx;
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t25 = (MathVector_Nop(), 0u);
     return (t25 & 0xffffff00u) | 1u;
 L_1003512f: ;
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg3));
@@ -202,10 +205,10 @@ L_1003512f: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)(arg1, arg3);
+    t26 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), arg3, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t27 = in_edx;
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0x3f800000u));
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t28 = (MathVector_Nop(), 0u);
     return t28 & 0xffffff00u;
     return eax;
 }

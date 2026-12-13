@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043b00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnMove__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_10043b00.h"
+#include "XiDoorActor_SetDoorAngle_100acdb0.h"
 
 uint32_t OnMove__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -59,7 +62,7 @@ L_10043b34: ;
     t11 = xi_ld32(self + (124));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t11));
     *out_edx = t11;
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100acdb0u)(t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    t12 = (XiDoorActor_SetDoorAngle(XI_CAST(unsigned char *, t10), t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t13 = in_edx;
     *out_edx = t13;
     return t12 & 0xffffff00u;

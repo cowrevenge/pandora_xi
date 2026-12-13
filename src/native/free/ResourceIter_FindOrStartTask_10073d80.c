@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10073d80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ResourceIter_FindOrStartTask_10073d80.h"
+#include "CMoTask_Constructor_10074740.h"
 #include "ResourceLoadTask_Start_10072c30.h"
 
 void ResourceIter_FindOrStartTask(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -104,7 +105,7 @@ L_10073dbe: ;
                 edx = t9;
                 esi = t6;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t10 = ((uint32_t (*)(void))(uintptr_t)0x10074740u)();
+                t10 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
                 t11 = machine_edx;
                 xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c908u));
                 xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));

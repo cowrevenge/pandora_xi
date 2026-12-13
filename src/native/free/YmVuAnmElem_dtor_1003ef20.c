@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmVuAnmElem_dtor_1003ef20.h"
 #include "CMoDisintegrateProgElem_ScalarDeletingDtor_shared_step_10063c60.h"
+#include "YmTask_YmTask_forward_to_DynVB_ReturnBuffersToPool_10043e40.h"
 #include "YmTask_fn_10043f00_10043f00.h"
 
 void YmVuAnmElem_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -51,7 +52,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10043e40u)();
+    t7 = (uint32_t)(uintptr_t)((YmTask_YmTask_forward_to_DynVB_ReturnBuffersToPool((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), edx), 0u));
     t8 = machine_edx;
     *out_edx = t8;
     t9 = (uint32_t)(uintptr_t)((CMoDisintegrateProgElem_ScalarDeletingDtor_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), eax, edx), 0u));

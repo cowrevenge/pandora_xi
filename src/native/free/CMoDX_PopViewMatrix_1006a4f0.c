@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a4f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDX_PopViewMatrix_1006a4f0.h"
+#include "CMoDX_SetViewMatrix_1006a520.h"
 
 void CMoDX_PopViewMatrix(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
 {
@@ -11,7 +12,7 @@ void CMoDX_PopViewMatrix(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (3748)) != 0) {
         iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (3748)) + -1;
         xi_st32(XI_PTR(unsigned char *, param_1) + (3748), (uint32_t)(iVar1));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1006a520u)(iVar1 * 0x40 + 0x910 + param_1);
+        (CMoDX_SetViewMatrix(param_1, iVar1 * 0x40 + 0x910 + param_1, 0u, 0u, 0u), 0u);
       }
       return;
 /* COW_LIFTED END */

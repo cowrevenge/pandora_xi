@@ -2,7 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Shadow_SmoothLightDirection_10033ea0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "Vec3_Set_10026e50.h"
+#include "Vec3_SubInPlace_100270a0.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
+#include "vec3_add_inplace_10026f20.h"
+#include "vec3_normalize_copy_10027510.h"
+#include "vec3_scale_inplace_100272b0.h"
 
 void Shadow_SmoothLightDirection(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -103,7 +108,7 @@ double d1;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100270a0u)(esi, (uint32_t)(uintptr_t)(self + 0x20u));
+    (Vec3_SubInPlace(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(uintptr_t)(self + 0x20u)), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     t9 = arg_0x4;
@@ -113,14 +118,14 @@ double d1;
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100272b0u)(esi, t9);
+    t10 = (vec3_scale_inplace(XI_CAST(uint32_t *, esi), t9), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u));
     *out_edx = t12;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-    t13 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), esi));
+    t13 = (uint32_t)(uintptr_t)((vec3_add_inplace((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), XI_CAST(uint32_t *, esi)), 0u));
     t14 = machine_edx;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
@@ -146,7 +151,7 @@ double d1;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-20)));
-        t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026e50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), 0u, 0xbf800000u, 0u);
+        t27 = (Vec3_Set(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), 0u, 0xbf800000u, 0u), 0u);
         t28 = in_ecx;
         t29 = machine_edx;
         eax = t27;
@@ -208,7 +213,7 @@ L_10033f86: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100270a0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), (uint32_t)(uintptr_t)(self + 0x14u));
+    (Vec3_SubInPlace(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (uint32_t *)(uintptr_t)(uintptr_t)(self + 0x14u)), 0u);
     t34 = in_ecx;
     t35 = arg_0x4;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t35));
@@ -216,14 +221,14 @@ L_10033f86: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = t35;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100272b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t35);
+    t36 = (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), t35), 0u);
     t37 = machine_edx;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = t37;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    t38 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    t38 = (uint32_t)(uintptr_t)((vec3_add_inplace((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u));
     t39 = in_ecx;
     t40 = machine_edx;
     d41 = (double)xi_ldf32(self + (20));

@@ -1,11 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_open_by_dvd_pos_load_step_dtor_10055040.h"
+#include "CMoPathObject_ctor_10055780.h"
 #include "SqsSePlay_10072290.h"
+#include "YmSpline_dtor_100634a0.h"
 
 void XiZone_open_by_dvd_pos_load_step_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -52,13 +58,13 @@ E_1005504b:
         *out_eax = in_eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x100634a0u)();
+        t1 = (YmSpline_dtor(XI_CAST(uint32_t *, edi + 0x54u), eax, edi + 0x54u, edx), 0u);
         t2 = machine_edx;
         *out_edx = t2;
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x100634a0u)();
+        t3 = (YmSpline_dtor(XI_CAST(uint32_t *, edi + 0x2cu), eax, edi + 0x2cu, edx), 0u);
         t4 = machine_edx;
         *out_edx = t4;
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x100634a0u)();
+        t5 = (YmSpline_dtor(XI_CAST(uint32_t *, edi + 4u), eax, edi + 4u, edx), 0u);
         t6 = in_ecx;
         t7 = machine_edx;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(edi));
@@ -112,7 +118,7 @@ E_100550bf:
 E_100550c5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10055780u)();
+    t15 = CMoPathObject_ctor(XI_CAST(unsigned char *, eax + 0x70u), 0u, 0u, eax + 0x70u, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(self + (20), (uint32_t)(t15));
     xi_st32(self + (8), (uint32_t)(0u));
     d16 = (double)xi_ldf32(XI_PTR(unsigned char *, t15) + (12));

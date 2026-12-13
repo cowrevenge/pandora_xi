@@ -4,10 +4,13 @@
 #include "BoneShadow_FromQuat_10032fe0.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_SetScale_10027b30.h"
+#include "KzObject_fn_10027340_10027340.h"
 #include "Mat4_PreMultiply_10027e90.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "Vec3_MulInPlace_10027310.h"
 
 void skeleton_pose_compose(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -234,7 +237,7 @@ E_1003484c:
         *out_eax = t6;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (-104), xi_ld32(pnx_sp0 + (-88)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)(t6, t5, t4);
+        t7 = (KzObject_fn_10027340(XI_CAST(uint32_t *, t6), XI_CAST(uint32_t *, t5), XI_CAST(uint32_t *, t4)), 0u);
         t8 = machine_edx;
         eax = t7;
         edx = t8;
@@ -280,7 +283,7 @@ E_10034899:
 E_100348b0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     t14 = machine_edx;
     edx = t14;
     ebx = ebx + 0x1eu;
@@ -375,7 +378,7 @@ E_10034950:
             xi_st32(pnx_sp0 + (-100), (uint32_t)(edi));
             *out_eax = edi - 0xcu;
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)(edi, t19, edi - 0xcu);
+            t20 = (KzObject_fn_10027340(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, t19), XI_CAST(uint32_t *, edi - 0xcu)), 0u);
             eax = t20;
             ebx = t19;
 E_10034968:
@@ -390,7 +393,7 @@ E_1003497d:
             xi_st32(pnx_sp0 + (-100), (uint32_t)(t22));
             *out_edx = t22;
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)(t22, edi - 0x18u, ebx);
+            (KzObject_fn_10027340(XI_CAST(uint32_t *, t22), XI_CAST(uint32_t *, edi - 0x18u), XI_CAST(uint32_t *, ebx)), 0u);
             t23 = machine_edx;
             edx = t23;
 E_10034992:
@@ -468,7 +471,7 @@ E_100349fb:
             *out_ecx = t29;
             t30 = xi_ld8(XI_PTR(unsigned char *, esi) + (-2));
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027310u)(t29, t28);
+            t31 = (Vec3_MulInPlace(XI_CAST(uint32_t *, t29), XI_CAST(uint32_t *, t28)), 0u);
             t32 = in_ecx;
             eax = t31;
             ecx = t32;
@@ -518,7 +521,7 @@ E_10034aac:
             xi_st32(pnx_sp0 + (-100), (uint32_t)(t43));
             *out_eax = t43;
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            t44 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)(t43, t41, t42);
+            t44 = (KzObject_fn_10027340(XI_CAST(uint32_t *, t43), XI_CAST(uint32_t *, t41), XI_CAST(uint32_t *, t42)), 0u);
             eax = t44;
             edi = ebp * 0x34u;
 E_10034adc:
@@ -537,7 +540,7 @@ E_10034af9:
             *out_edx = (XI_GLOBAL(uint32_t, 0x1045ec20u));
             t49 = (XI_GLOBAL(uint32_t, 0x1045ec20u));
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)(t48, t47, t46);
+            (KzObject_fn_10027340(XI_CAST(uint32_t *, t48), XI_CAST(uint32_t *, t47), XI_CAST(uint32_t *, t46)), 0u);
             t50 = machine_edx;
             edx = t50;
 E_10034b15:

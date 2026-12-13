@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006aa30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Batch_DrawPrimitives_1006aa30.h"
+#include "Gfx_CalcFVFStride_1006a560.h"
 
 uint32_t Batch_DrawPrimitives(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -78,7 +80,7 @@ E_1006aa51:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (3772));
         t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (3772));
         t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (3772))) + (0));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006a560u)(t5);
+        t8 = (Gfx_CalcFVFStride(t5, &pnx_callee_eax), 0u);
         t9 = machine_edx;
         t10 = xi_ld32(self + (4));
         ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (332))))(t10, t9, 0u, t10, t8);
@@ -112,7 +114,7 @@ E_1006aabf:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (3772));
         t18 = xi_ld32(XI_PTR(unsigned char *, arg1) + (3772));
         t19 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (3772))) + (0));
-        t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006a560u)(t17);
+        t20 = (Gfx_CalcFVFStride(t17, &pnx_callee_eax), 0u);
         t21 = machine_edx;
         t22 = xi_ld32(self + (8));
         t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (332))))(t22, t21, 0u, t22, t20);

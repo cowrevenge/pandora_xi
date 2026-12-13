@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ChimeTask_OnMove_100381d0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "CYySoundElem_IsHandleInFrameList_100367f0.h"
 
 uint32_t ChimeTask_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -69,7 +70,7 @@ E_100381f8:
     *out_ecx = t6;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100367f0u)(t6);
+    t7 = CYySoundElem_IsHandleInFrameList(t6, eax);
     t8 = in_ecx;
     t9 = machine_edx;
     if ((uint8_t)t7 == 0u)

@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10056c70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Scheduler_Execute_10056c70.h"
+#include "Scheduler_CreateTask_10056ce0.h"
 #include "YmResource_AddRef_10071e90.h"
 
 uint32_t Scheduler_Execute(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,7 +24,7 @@ uint32_t eax;
     (YmResource_AddRef((uint32_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     *out_eax = arg3;
     *out_edx = arg1;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10056ce0u)(arg1, arg2, arg4, arg3);
+    t1 = (uint32_t)(uintptr_t)(Scheduler_CreateTask(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg4, arg3, (uint32_t)(uintptr_t)(self), edi, edx, esi, edi, edx, esi, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = in_edx;
     if (arg4 == 0u)
     {

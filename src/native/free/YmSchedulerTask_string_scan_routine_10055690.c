@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSchedulerTask_string_scan_routine_10055690.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "operator_delete_10311bf0.h"
 
 void YmSchedulerTask_string_scan_routine(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -35,7 +36,7 @@ unsigned af;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        operator_delete(eax, eax);
         t1 = in_ecx;
         t2 = machine_edx;
         ecx = t1;

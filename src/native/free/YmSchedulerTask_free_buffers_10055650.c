@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055650.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSchedulerTask_free_buffers_10055650.h"
+#include "CXiSchStatus_Destructor_1018c620.h"
 #include "operator_delete_10311bf0.h"
 
 void YmSchedulerTask_free_buffers(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,7 +24,7 @@ uint32_t eax;
     uint32_t t7;
     if (xi_ld32(self + (4)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -53,7 +56,7 @@ uint32_t eax;
         esi = xi_ld32(self + (0));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x1018c620u)();
+        t5 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, esi), eax, esi, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t6 = in_ecx;
         t7 = machine_edx;
         operator_delete(esi, in_eax);

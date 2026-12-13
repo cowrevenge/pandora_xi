@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100634b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSpline_AllocTable_100634b0.h"
+#include "YmSpline_ReleaseTable_10063550.h"
 
 void YmSpline_AllocTable(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -11,7 +15,7 @@ void YmSpline_AllocTable(uint32_t param_1, uint32_t param_2, uint32_t param_3, u
     int iVar2;
     uint32_t puVar3;
     int iVar4;
-    ((uint32_t (*)(void))(uintptr_t)0x10063550u)();
+    (YmSpline_ReleaseTable(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       iVar4 = param_2 + (uint32_t)((char)param_4 != '\0');
       xi_st8(XI_PTR(unsigned char *, param_1) + (36), (uint8_t)((char)param_4));
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(iVar4));

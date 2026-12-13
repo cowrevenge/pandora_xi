@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_10064510_10064510.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "fn_100644a0_100644a0.h"
 #include "fn_103128b2_103128b2.h"
 #include "operator_delete_10311bf0.h"
 #include "script_eval_logical_expression_shared_step_b_10064440.h"
@@ -318,7 +319,7 @@ E_1006459f:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100644a0u)(edx);
+    t16 = (fn_100644a0(edx, eax, ecx, edx), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     eax = t16;

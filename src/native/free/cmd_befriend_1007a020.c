@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007a020.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_befriend_1007a020.h"
+#include "FFWCaClrQueryZone_10107b40.h"
 #include "FFWCaInitQueryInfo_10103ec0.h"
 #include "FFWCaSetQueryName_10107690.h"
 #include "fn_10312090_10312090.h"
@@ -57,7 +58,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
     *out_edx = t9;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-124)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10107b40u)((uint32_t)(uintptr_t)(pnx_sp0 + (-104)));
+    (FFWCaClrQueryZone(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))), &pnx_callee_eax), 0u);
     t10 = machine_edx;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0x1047d340u));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));

@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003afe0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyTexMng_do_AllocDefault_1003afe0.h"
+#include "Mem_AllocDefault_1002c890.h"
 #include "texture_object_ctor_10039920.h"
 
 uint32_t CYyTexMng_do_AllocDefault(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,7 +18,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x48u);
+    t1 = (Mem_AllocDefault(0x48u, edx, edx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     if (t1 == 0u)
     {

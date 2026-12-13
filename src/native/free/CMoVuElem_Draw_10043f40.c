@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043f40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoVuElem_Draw_10043f40.h"
+#include "DynVBCtor_ReturnZero_10043de0.h"
+#include "Gfx_CalcFVFStride_1006a560.h"
 
 void CMoVuElem_Draw(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +31,7 @@ uint32_t ebx;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10043de0u)();
+    t1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
     if (xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t1 * 0x20u + 4u)) != 0u)
     {
         ebx = t1;
@@ -59,7 +62,7 @@ uint32_t ebx;
             t7 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
             t8 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0));
             t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
-            t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006a560u)(arg4);
+            t10 = (Gfx_CalcFVFStride(arg4, &pnx_callee_eax), 0u);
             t11 = in_edx;
             t12 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
             ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (332))))(t12, t9, 0u, t12, t10);

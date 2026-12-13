@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10035d90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoTask_CreateMode1_10035d90.h"
+#include "CMoTask_CtorByMode_10035a00.h"
 
 void CMoTask_CreateMode1(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -45,7 +46,7 @@ E_10035d90:
         esi = t1;
 E_10035db3:
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10035a00u)(arg1, arg2, 1u);
+        t5 = CMoTask_CtorByMode(XI_CAST(unsigned char *, esi), arg1, arg2, 1u, arg2, edx, edx);
         t6 = machine_edx;
         if (t5 == 0u)
         {

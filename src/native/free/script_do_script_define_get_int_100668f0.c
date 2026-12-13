@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100668f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_do_script_define_get_int_100668f0.h"
+#include "fn_100644a0_100644a0.h"
 #include "fn_103128b2_103128b2.h"
 #include "script_define_get_int_100643f0.h"
 #include "script_eval_logical_expression_shared_step_a_100660a0.h"
@@ -107,7 +108,7 @@ L_10066946: ;
     edx = t12;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100644a0u)(arg2);
+    t13 = (fn_100644a0(arg2, eax, ecx, edx), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t13));
     xi_st8(XI_PTR(unsigned char *, arg1) + (4), (uint8_t)(1u));
     *out_esi = xi_ld32(pnx_sp0 + (-36));

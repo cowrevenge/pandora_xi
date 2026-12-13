@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10034330.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "skeleton_pose_bind_10034330.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
 uint32_t skeleton_pose_bind(unsigned char *self, uint32_t in_ebx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +34,7 @@ L_10034354: ;
     t1 = xi_ld32(self + (4));
     *out_eax = t1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(t1);
+    t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), 0u);
     XI_GLOBAL(uint32_t, 0x1045ec24u) = (uint32_t)(t2);
 ;
     t3 = xi_ld16(XI_PTR(unsigned char *, t2) + (50));

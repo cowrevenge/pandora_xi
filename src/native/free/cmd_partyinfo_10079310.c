@@ -3,9 +3,11 @@
 #include "cmd_partyinfo_10079310.h"
 #include "RegisterConfigCallback_10193910.h"
 #include "cmd_do_strncmp_10077ba0.h"
+#include "cmd_parse_on_off_10079170.h"
 
 uint32_t cmd_partyinfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
@@ -73,7 +75,7 @@ E_10079336:
     *out_edx = t4;
     t5 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10079170u)(t4);
+    t6 = (cmd_parse_on_off(t4, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     eax = t6;

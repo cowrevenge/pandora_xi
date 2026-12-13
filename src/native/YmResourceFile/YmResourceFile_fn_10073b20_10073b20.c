@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10073b20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_fn_10073b20_10073b20.h"
+#include "CMoResource_Destroy_100721f0.h"
 #include "YmResource_YmResource_GetRootParent_10072240.h"
 
 void YmResourceFile_fn_10073b20(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -105,7 +107,7 @@ E_10073b62:
 E_10073b68:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            t3 = ((uint32_t (*)(void))(uintptr_t)0x100721f0u)();
+            t3 = (CMoResource_Destroy(XI_CAST(unsigned char *, ecx), eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t4 = in_edx;
             if (esi != 0u)
             {
@@ -123,7 +125,7 @@ L_10073b76: ;
 E_10073b76:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x100721f0u)();
+        t5 = (CMoResource_Destroy(XI_CAST(unsigned char *, ecx), eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t6 = in_edx;
         eax = t5;
         edx = t6;

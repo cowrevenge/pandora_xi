@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Skel_ComposeFromBone_10034b80.h"
 #include "BoneShadow_FromQuat_10032fe0.h"
+#include "KzObject_fn_10027340_10027340.h"
 
 void Skel_ComposeFromBone(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -69,7 +70,7 @@ E_10034bc1:
 E_10034bd6:
             t6 = 0x1045f058u + esi * 0x34u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)(ebp, t6, ebp - 0xcu);
+            (KzObject_fn_10027340(XI_CAST(uint32_t *, ebp), XI_CAST(uint32_t *, t6), XI_CAST(uint32_t *, ebp - 0xcu)), 0u);
         }
 E_10034bf1:
         t7 = edi + (XI_GLOBAL(uint32_t, 0x1045ec20u));
@@ -79,7 +80,7 @@ E_10034bf1:
         t9 = edi + (XI_GLOBAL(uint32_t, 0x1045ec20u)) + 0x30u;
         *out_edx = (XI_GLOBAL(uint32_t, 0x1045ec20u));
         t10 = (XI_GLOBAL(uint32_t, 0x1045ec20u));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)(t9, ebp - 0x18u, t8);
+        (KzObject_fn_10027340(XI_CAST(uint32_t *, t9), XI_CAST(uint32_t *, ebp - 0x18u), XI_CAST(uint32_t *, t8)), 0u);
         t11 = in_edx;
         t12 = esi * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
         ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(t12);

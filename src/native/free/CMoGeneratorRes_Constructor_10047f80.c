@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoGeneratorRes_Constructor_10047f80.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoResource_ConstructBase_10071d80.h"
 
 void CMoGeneratorRes_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -11,7 +12,7 @@ void CMoGeneratorRes_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     uint32_t puVar2;
-    ((uint32_t (*)(void))(uintptr_t)0x10071d80u)();
+    (CMoResource_ConstructBase(param_1, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
       (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x30), 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0x1032b140u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032b114u));

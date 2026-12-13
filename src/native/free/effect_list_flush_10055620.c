@@ -2,19 +2,22 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "effect_list_flush_10055620.h"
 #include "OtLink_RelinkEntries_100554b0.h"
+#include "YmElem_fn_10046380_10046380.h"
+#include "effect_list_walk_10055520.h"
 
 uint32_t effect_list_flush(uint32_t in_eax)
 {
+    uint32_t pnx_callee_edx = 0u;
 uint32_t ecx;
 
     /* 10055620: call 0x10046380 */
-    ((uint32_t (*)(void))(uintptr_t)0x10046380u)();
+    (YmElem_fn_10046380(0u, ecx, 0u, 0u, 0u, &pnx_callee_edx), 0u);
 
     /* 10055625: mov ecx, dword ptr [0x1047bc94] */
     ecx = (XI_GLOBAL(uint32_t, 0x1047bc94u));
 
     /* 1005562b: call 0x10055520 */
-    ((uint32_t (*)(void))(uintptr_t)0x10055520u)();
+    (effect_list_walk(XI_CAST(unsigned char *, ecx), ecx, 0u, 0u, &pnx_callee_edx), 0u);
 
     /* 10055630: mov ecx, dword ptr [0x1047bc94] */
     ecx = (XI_GLOBAL(uint32_t, 0x1047bc94u));

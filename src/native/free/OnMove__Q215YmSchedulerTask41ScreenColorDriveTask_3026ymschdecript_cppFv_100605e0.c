@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100605e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_100605e0.h"
+#include "OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step_10015050.h"
+#include "camera_manager_set_scheduler_caster_10014ef0.h"
+#include "camera_manager_set_scheduler_target_10014f20.h"
 
 uint32_t OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -101,7 +104,7 @@ double d13;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015050u)(loc_8);
+    t22 = (OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(loc_8), 0u);
     t23 = in_ecx;
     eax = t22;
     ecx = t23;
@@ -128,7 +131,7 @@ L_100606b5: ;
     t30 = xi_ld32(self + (68));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10015050u)(t30);
+    (OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(t30), 0u);
     t31 = in_edx;
     *out_eax = xi_ld32(self + (0));
     *out_edx = t31;
@@ -141,7 +144,7 @@ L_1006069c: ;
     *out_eax = loc_8;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10014ef0u)(loc_8);
+    t24 = (camera_manager_set_scheduler_caster(loc_8), 0u);
     t25 = in_ecx;
     eax = t24;
     ecx = t25;
@@ -150,7 +153,7 @@ L_100606a8: ;
     *out_eax = eax;
     *out_ecx = loc_8;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10014f20u)(loc_8);
+    t26 = (camera_manager_set_scheduler_target(loc_8), 0u);
     t27 = in_ecx;
     eax = t26;
     ecx = t27;
@@ -159,7 +162,7 @@ L_10060702: ;
     t35 = xi_ld32(self + (68));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10014ef0u)(t35);
+    (camera_manager_set_scheduler_caster(t35), 0u);
     t36 = in_edx;
     *out_eax = xi_ld32(self + (0));
     *out_edx = t36;
@@ -172,7 +175,7 @@ L_1006071e: ;
     t40 = xi_ld32(self + (68));
     *out_edx = t40;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10014f20u)(t40);
+    (camera_manager_set_scheduler_target(t40), 0u);
     t41 = in_edx;
     edx = t41;
 L_1006072a: ;

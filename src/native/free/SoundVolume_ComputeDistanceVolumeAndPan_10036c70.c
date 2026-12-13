@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SoundVolume_ComputeDistanceVolumeAndPan_10036c70.h"
 #include "KzObject_SetPos_10028230.h"
+#include "app_get_view_matrix_10015220.h"
+#include "camera_manager_get_current_camera_10015250.h"
+#include "camera_manager_get_distance_100152c0.h"
+#include "sceVu0InnerProduct_10027530.h"
 
 uint32_t SoundVolume_ComputeDistanceVolumeAndPan(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -139,7 +144,7 @@ E_10036c70:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -206,7 +211,7 @@ E_10036cfc:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t12 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t13 = in_ecx;
     t14 = machine_edx;
     eax = t12;
@@ -221,7 +226,7 @@ E_10036d01:
     t16 = arg_0xc;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t17 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     eax = t17;
@@ -235,7 +240,7 @@ E_10036d13:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t21 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t22 = in_ecx;
     eax = t21;
     ecx = t22;
@@ -271,7 +276,7 @@ E_10036d4e:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027530u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    t25 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), &pnx_callee_st, &pnx_callee_top, 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     d28 = xi_fpop(pnx_st, pnx_top);
@@ -316,7 +321,7 @@ E_10036dea:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
 
-    t39 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t39 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t40 = machine_edx;
     eax = t39;
     edx = t40;
@@ -400,7 +405,7 @@ E_10036e69:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t51 = ((uint32_t (*)(void))(uintptr_t)0x100152c0u)();
+    t51 = camera_manager_get_distance(&pnx_callee_st, &pnx_callee_top, 0u);
     d52 = xi_fpop(pnx_st, pnx_top);
     eax = t51;
     x0 = d52;

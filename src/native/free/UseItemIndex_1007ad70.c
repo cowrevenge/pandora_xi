@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "UseItemIndex_1007ad70.h"
 #include "CTkEquip_IsEquipment_wrapper_101cc3a0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "CTkMyRoom_OnDrawCalc_get_global_helper_101cc1b0.h"
 
@@ -168,7 +169,7 @@ E_101f0294:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(arg1, ebx);
+    t7 = CTkInspect_fn_100eb490(arg1, ebx, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     eax = t7;

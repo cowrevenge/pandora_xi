@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006bf80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Rand_UniformTimes_1006bf80.h"
+#include "RandAndHeader_Next_1006be20.h"
 
 uint32_t Rand_UniformTimes(uint32_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,7 +21,7 @@ double d1;
     return eax;
 L_1006bf9e: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1006be20u)();
+    t2 = RandAndHeader_Next(&pnx_callee_edx);
     t3 = xi_divu(t2, 0x186a0u);
     t4 = xi_modu(t2, 0x186a0u);
     *out_edx = t4;

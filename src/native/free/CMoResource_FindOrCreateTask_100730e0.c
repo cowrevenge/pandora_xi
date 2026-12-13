@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100730e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoResource_FindOrCreateTask_100730e0.h"
+#include "CMoTask_Constructor_10074740.h"
 #include "ResourceLoadTask_Start_10072c30.h"
 #include "YmResourceFile_FindFile_10072270.h"
 
@@ -166,7 +167,7 @@ E_1007317e:
         esi = t9;
 E_10073150:
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t13 = ((uint32_t (*)(void))(uintptr_t)0x10074740u)();
+        t13 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
         t14 = in_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c908u));
         xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));

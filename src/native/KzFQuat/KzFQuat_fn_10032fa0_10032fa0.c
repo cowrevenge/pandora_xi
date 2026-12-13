@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzFQuat_fn_10032fa0_10032fa0.h"
 #include "BoneShadow_FromQuat_10032fe0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 
 void KzFQuat_fn_10032fa0(struct KzFQuat *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -32,6 +33,6 @@ uint32_t t1;
     *out_edx = t3;
     t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
     t5 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     return;
 }

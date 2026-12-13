@@ -2,8 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Lobby_release_resources_100446a0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
+#include "CMoTask_Release_10074ab0.h"
 #include "Env_FindNextKey_compute_helper_100742a0.h"
+#include "Generator_ClearSubobjectOrSetFlag_10053890.h"
 #include "ResourceIter_FindNext_100745c0.h"
+#include "YmResourceFile_fn_10073b20_10073b20.h"
 #include "YmResource_AddRef_10071e90.h"
 
 void Lobby_release_resources(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
@@ -201,7 +204,7 @@ E_10044745:
             *out_of = 0u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10073b20u)(t19);
+            (YmResourceFile_fn_10073b20(0u, t19, eax, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t20 = machine_edx;
             edx = t20;
             goto L_100446e6;
@@ -271,7 +274,7 @@ E_10044756:
     t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100538e0u)(0u);
     t22 = machine_edx;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(1u));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10053890u)(1u);
+    t23 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 1u, t21, t22, t22, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
     *out_edx = t24;
@@ -289,7 +292,7 @@ E_10044756:
 L_100447ce: ;
 E_100447ce:
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    ((uint32_t (*)(void))(uintptr_t)0x10074ab0u)();
+    CMoTask_Release(XI_CAST(unsigned char *, ecx), eax, &pnx_callee_eax);
     edx = xi_ld32(pnx_sp0 + (-36));
     goto L_100447a1;
 L_100447d9: ;

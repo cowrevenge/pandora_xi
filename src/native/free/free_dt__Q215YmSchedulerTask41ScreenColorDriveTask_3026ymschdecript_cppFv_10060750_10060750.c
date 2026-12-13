@@ -2,6 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750_10060750.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step_10015050.h"
+#include "camera_manager_set_scheduler_caster_10014ef0.h"
+#include "camera_manager_set_scheduler_target_10014f20.h"
 
 uint32_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -70,7 +73,7 @@ E_10060773:
     *out_eax = t2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015050u)(t2);
+    t3 = (OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(t2), 0u);
     t4 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047bf30u) = (uint32_t)(0u);
 ;
@@ -117,7 +120,7 @@ E_10060790:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10014ef0u)(t5);
+    t6 = (camera_manager_set_scheduler_caster(t5), 0u);
     t7 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047bf2cu) = (uint32_t)(0u);
 ;
@@ -136,7 +139,7 @@ E_100607ad:
     *out_eax = eax;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10014f20u)(t8);
+    t9 = (camera_manager_set_scheduler_target(t8), 0u);
     t10 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047bf28u) = (uint32_t)(0u);
 ;

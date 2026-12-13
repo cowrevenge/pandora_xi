@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100367c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYySoundElem_IsTimerPositive_100367c0.h"
+#include "CYySoundElem_IsHandleInFrameList_100367f0.h"
 
 uint32_t CYySoundElem_IsTimerPositive(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
 {
@@ -19,7 +20,7 @@ L_100367d8: ;
     t2 = xi_ld32(self + (480));
     *out_eax = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100367f0u)(t2);
+    t3 = CYySoundElem_IsHandleInFrameList(t2, eax);
     return t3;
     return eax;
 }

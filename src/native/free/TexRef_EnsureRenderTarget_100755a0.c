@@ -4,10 +4,12 @@
 #include "App_InitScene_shared_step_a_1000ad70.h"
 #include "CAcc_ctor_1000cfb0.h"
 #include "CMoDX_CreateTexture_1006a150.h"
+#include "Mem_AllocDefault_1002c890.h"
 
 void TexRef_EnsureRenderTarget(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -78,7 +80,7 @@ L_100755c6: ;
 E_100755c6:
     if ((XI_GLOBAL(uint32_t, 0x1047d150u)) == xi_ld16(XI_PTR(unsigned char *, eax) + (38)))
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_8 = in_esi;
         goto L_1007568c;
     }
@@ -108,7 +110,7 @@ L_100755ee: ;
 E_100755ee:
     if (xi_ld32(self + (0)) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_8 = in_esi;
     }
     else
@@ -118,7 +120,7 @@ E_100755f7:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x10u);
+        t5 = (Mem_AllocDefault(0x10u, edx, edx, &pnx_callee_edx), 0u);
         t6 = machine_edx;
         if (t5 == 0u)
         {

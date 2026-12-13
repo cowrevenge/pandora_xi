@@ -4,6 +4,7 @@
 #include "CMoSchedularTask_Interpret_forward_helper_shared_step_100699a0.h"
 #include "ScriptMacro_AssignTyped_10068590.h"
 #include "ScriptMacro_SetDwordValue_100684f0.h"
+#include "operator_delete_10311bf0.h"
 #include "script_value_assign_float_10068500.h"
 #include "script_value_assign_int_10068510.h"
 #include "script_value_assign_string_10068520.h"
@@ -63,7 +64,7 @@ unsigned af;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(xi_ld32(self + (0))));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(xi_ld32(self + (0)));
+        operator_delete((uint32_t)(uintptr_t)(xi_ld32(self + (0))), eax);
         t1 = machine_edx;
         xi_st32(self + (4), (uint32_t)(0u));
         edx = t1;

@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10056ef0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Scheduler_Kill_10056ef0.h"
+#include "YmSchedulerTask_IsCasterKindOf_10062770.h"
+#include "YmSchedulerTask_IsTargetKindOf_100627d0.h"
 
 void Scheduler_Kill(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,7 +44,7 @@ L_10056f1c: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10062770u)();
+    t1 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, esi), edx, edx, &pnx_callee_edx);
     t2 = machine_edx;
     if (t1 != arg1)
     {
@@ -52,7 +55,7 @@ L_10056f1c: ;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100627d0u)();
+    t3 = YmSchedulerTask_IsTargetKindOf(XI_CAST(unsigned char *, esi), edx, edx, &pnx_callee_edx);
     t4 = machine_edx;
     if (t3 == arg2)
     {

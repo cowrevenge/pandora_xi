@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10074740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoTask_Constructor_10074740.h"
+#include "YmTask_fn_100749f0_100749f0.h"
 
 uint32_t CMoTask_Constructor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -25,7 +26,7 @@ uint32_t eax;
         t1 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
         t2 = machine_edx;
         *out_edx = t2;
-        ((uint32_t (*)(void))(uintptr_t)0x100749f0u)();
+        (YmTask_fn_100749f0((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
         t3 = machine_edx;
         edx = t3;
     }

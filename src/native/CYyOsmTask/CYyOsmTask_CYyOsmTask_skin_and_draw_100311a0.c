@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100311a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOsmTask_CYyOsmTask_skin_and_draw_100311a0.h"
+#include "KzOSM_fn_1000d680_1000d680.h"
 #include "KzObject_SetPos_10028230.h"
 #include "Mat4_TransformNormal_100282c0.h"
 
@@ -496,7 +497,7 @@ E_100311aa:
     xi_st32(pnx_sp0 + (-65668), (uint32_t)(in_edi));
     *out_eax = 0x10074u;
     xi_st32(pnx_sp0 + (-65692), xi_ld32(pnx_sp0 + (-65668)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1000d680u)();
+    t1 = KzOSM_fn_1000d680();
     eax = t1;
 E_100311bd:
     xi_st8(pnx_sp0 + (-65621), (uint8_t)((uint8_t)eax));

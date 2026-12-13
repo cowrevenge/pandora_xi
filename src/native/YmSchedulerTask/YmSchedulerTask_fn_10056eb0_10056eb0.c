@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10056eb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSchedulerTask_fn_10056eb0_10056eb0.h"
+#include "CMoTask_Release_10074ab0.h"
 
 void YmSchedulerTask_fn_10056eb0(uint32_t pnx_entry, struct YmSchedulerTask *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -58,7 +60,7 @@ E_10056ee1:
 L_10056ee6: ;
 E_10056ee6:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10074ab0u)();
+    CMoTask_Release(XI_CAST(unsigned char *, ecx), eax, &pnx_callee_eax);
     t1 = machine_edx;
     edx = t1;
     goto L_10056eb9;

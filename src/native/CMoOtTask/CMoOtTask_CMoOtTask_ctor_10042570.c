@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoOtTask_CMoOtTask_ctor_10042570.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoOtTask_CMoOtTask_ctor_step_SetCaster_10042530.h"
 #include "YmElem_fn_10055570_10055570.h"
 
 void CMoOtTask_CMoOtTask_ctor(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -64,7 +65,7 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032ae64u));
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10042530u)(arg1, arg2);
+    t8 = (CMoOtTask_CMoOtTask_ctor_step_SetCaster(esi, arg1, arg2, edx, esi), 0u);
     t9 = machine_edx;
     *out_edx = t9;
     return;
@@ -72,7 +73,7 @@ L_100425d4: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10042530u)(arg1, arg2);
+    t10 = (CMoOtTask_CMoOtTask_ctor_step_SetCaster(0u, arg1, arg2, edx, esi), 0u);
     t11 = machine_edx;
     eax = t10;
     edx = t11;

@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007adc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_ITEM_1007adc0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
+#include "YkWndItemUse_wraps_SetFields78D0_101f3570.h"
+#include "item_find_in_bags_by_name_101efd00.h"
 
 uint32_t cmdf_COM_ITEM(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -468,7 +472,7 @@ L_1007b055: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t95 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(edi, esi);
+    t95 = CTkInspect_fn_100eb490(edi, esi, &pnx_callee_edx);
     t96 = machine_edx;
     if (t95 == 0u)
     {
@@ -479,14 +483,14 @@ L_1007b055: ;
     edx = t96;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101f3570u)(xi_ld16(XI_PTR(unsigned char *, eax) + (0)));
+    (YkWndItemUse_wraps_SetFields78D0(xi_ld16(XI_PTR(unsigned char *, eax) + (0))), 0u);
     t97 = machine_edx;
     *out_edx = t97;
     return arg3;
 L_1007b081: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101f3570u)(0xffffffffu);
+    (YkWndItemUse_wraps_SetFields78D0(0xffffffffu), 0u);
     t98 = machine_edx;
     edx = t98;
 L_1007b08b: ;

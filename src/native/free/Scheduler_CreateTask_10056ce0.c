@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10056ce0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Scheduler_CreateTask_10056ce0.h"
+#include "AfterimageTask_SetCaster_10062830.h"
+#include "AfterimageTask_SetTarget_10062880.h"
+#include "YmSchedulerTask_YmSchedulerTask_ctor_base_10057270.h"
 
 uint32_t Scheduler_CreateTask(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -57,7 +62,7 @@ E_10056d1f:
         esi = t1;
 E_10056d09:
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10057270u)((uint32_t)(uintptr_t)(self), arg4, arg3));
+    t4 = (uint32_t)(uintptr_t)((YmSchedulerTask_YmSchedulerTask_ctor_base(esi, (uint32_t)(uintptr_t)(self), arg4, arg3, arg3, edx, &pnx_callee_eax), 0u));
         t5 = machine_edx;
         edx = t5;
         esi = t4;
@@ -82,7 +87,7 @@ E_10056d4e:
 E_10056d59:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10062830u)(arg1);
+        (AfterimageTask_SetCaster(XI_CAST(unsigned char *, esi), arg1, edx, edx, &pnx_callee_edx), 0u);
         t8 = machine_edx;
         edx = t8;
     }
@@ -92,7 +97,7 @@ E_10056d61:
 E_10056d69:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10062880u)(arg2);
+        (AfterimageTask_SetTarget(XI_CAST(unsigned char *, esi), arg2, edx, edx, &pnx_callee_edx), 0u);
         t9 = machine_edx;
         edx = t9;
     }

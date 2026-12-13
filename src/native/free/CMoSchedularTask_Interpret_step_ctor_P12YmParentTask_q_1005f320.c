@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_q_1005f320.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
 
 uint32_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_q(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,9 +30,9 @@ uint32_t t1;
     xi_st32(self + (52), (uint32_t)(0x1032b9d0u));
     xi_st8(self + (120), (uint8_t)(1u));
     *out_edx = t4;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(arg2);
+    t5 = (uint32_t)(uintptr_t)((CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), arg2, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t6 = machine_edx;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(arg2);
+    (CMoAttachments_SetTarget((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), arg2, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

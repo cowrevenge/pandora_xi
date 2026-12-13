@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a450.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoD3mLightmapElem_pop_world_matrix_1006a450.h"
+#include "CMoDX_SetWorldMatrix_1006a480.h"
 
 void CMoD3mLightmapElem_pop_world_matrix(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
 {
@@ -11,7 +12,7 @@ void CMoD3mLightmapElem_pop_world_matrix(uint32_t param_1, uint32_t in_eax, uint
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (3744)) != 0) {
         iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (3744)) + -1;
         xi_st32(XI_PTR(unsigned char *, param_1) + (3744), (uint32_t)(iVar1));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1006a480u)(iVar1 * 0x40 + 0x710 + param_1);
+        (CMoDX_SetWorldMatrix(param_1, iVar1 * 0x40 + 0x710 + param_1, 0u, 0u, 0u), 0u);
       }
       return;
 /* COW_LIFTED END */

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10032e70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzFQuat___ml_10032e70.h"
+#include "MathVector_Nop_100279a0.h"
 
 void KzFQuat___ml(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, float arg_0x4, float arg_0x8, float arg_0xc, float arg_0x14, float arg_0x18, float arg_0x1c, float arg_0x24, float arg_0x28, float arg_0x2c, float arg_0x40, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -73,7 +74,7 @@ E_10032e8b:
     d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 - (double)arg_0x14) * d5);
     xi_stf32(self + (8), (float)((float)d7));
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
 E_10032ed3:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -123,7 +124,7 @@ E_10032f09:
     t22 = xi_ld32(pnx_sp0 + (-8));
     t23 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     ebx = t21;
     ebp = t22;
     esi = t23;

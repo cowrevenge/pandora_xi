@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043e50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DynVB_Create_10043e50.h"
+#include "Gfx_CalcFVFStride_1006a560.h"
 #include "VBPool_FindMatch_1006b1d0.h"
+#include "YmTask_fn_10043f00_10043f00.h"
 
 void DynVB_Create(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,7 +31,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(void))(uintptr_t)0x10043f00u)();
+    (YmTask_fn_10043f00((struct YmTask *)(uintptr_t)(uintptr_t)(self), eax, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     xi_st8(self + (68), (uint8_t)(1u));
@@ -41,7 +45,7 @@ L_10043e75: ;
     xi_st32(XI_PTR(unsigned char *, ebx) + (24), (uint32_t)(arg1));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006a560u)(arg2);
+    t3 = (Gfx_CalcFVFStride(arg2, &pnx_callee_eax), 0u);
     t4 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, ebx) + (28), (uint32_t)(t3));
     *out_ebx = ebx;

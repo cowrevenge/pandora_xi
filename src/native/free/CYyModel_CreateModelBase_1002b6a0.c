@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyModel_CreateModelBase_1002b6a0.h"
 #include "CYyModel_AppendBase_1002b630.h"
+#include "Mem_AllocDefault_1002c890.h"
 
 uint32_t CYyModel_CreateModelBase(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,7 +18,7 @@ uint32_t eax;
     uint32_t t4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0xc8u);
+    t1 = (Mem_AllocDefault(0xc8u, edx, edx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     if (t1 == 0u) goto L_1002b6c1;
     eax = t1;

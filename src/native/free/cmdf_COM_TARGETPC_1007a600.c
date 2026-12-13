@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007a600.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_TARGETPC_1007a600.h"
+#include "CXiActor_FindNearestToTarget_Mode0_10083ec0.h"
 #include "YkMyroom_fn_101cbdf0_101cbdf0.h"
 
 uint32_t cmdf_COM_TARGETPC(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -34,7 +35,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10083ec0u)(0xffffffffu, 0u);
+        t4 = (CXiActor_FindNearestToTarget_Mode0(0xffffffffu, 0u, eax, ecx, edx), 0u);
         t5 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
         {

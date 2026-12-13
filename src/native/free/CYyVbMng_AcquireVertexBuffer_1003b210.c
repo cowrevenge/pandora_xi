@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyVbMng_AcquireVertexBuffer_1003b210.h"
 #include "CYyVb_Constructor_1003b450.h"
+#include "Mem_AllocDefault_1002c890.h"
 
 uint32_t CYyVbMng_AcquireVertexBuffer(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -212,7 +214,7 @@ E_1003b319:
 E_1003b33c:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x20u);
+    t8 = (Mem_AllocDefault(0x20u, edx, edx, &pnx_callee_edx), 0u);
     if (t8 == 0u) goto L_1003b39e;
     eax = t8;
 E_1003b34a:

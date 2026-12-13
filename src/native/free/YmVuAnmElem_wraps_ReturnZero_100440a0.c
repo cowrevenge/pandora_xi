@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100440a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmVuAnmElem_wraps_ReturnZero_100440a0.h"
+#include "DynVBCtor_ReturnZero_10043de0.h"
 
 uint32_t YmVuAnmElem_wraps_ReturnZero(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -29,7 +31,7 @@ E_100440a0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-8)));
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10043de0u)();
+    t1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     eax = t1;
     ecx = t2;

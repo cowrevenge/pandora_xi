@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_i_10060f80.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
 
 void CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_i(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -16,8 +19,8 @@ void CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_i(uint32_t param_1, ui
       xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(param_4));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032bc3cu));
       xi_st32(XI_PTR(unsigned char *, this_00) + (0), (uint32_t)(0x1032bc68u));
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(param_3);
-      ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(param_3);
+      (CMoAttachments_SetCaster(XI_CAST(unsigned char *, this_00), param_3, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CMoAttachments_SetTarget(XI_CAST(unsigned char *, this_00), param_3, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

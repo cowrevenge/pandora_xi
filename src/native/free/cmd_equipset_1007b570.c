@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007b570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_equipset_1007b570.h"
+#include "equipset_number_is_valid_101a7ad0.h"
+#include "fn_10313979_10313979.h"
 
 uint32_t cmd_equipset(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,12 +59,12 @@ L_1007b58c: ;
     *out_edx = t3;
     t4 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313979u)(t3, 0u, 0xau);
+    t5 = (fn_10313979(t3, 0u, 0xau, eax, ecx, edx), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a7ad0u)(t5);
+    t8 = equipset_number_is_valid(t5, edx, edx, &pnx_callee_edx);
     t9 = machine_edx;
     if ((uint8_t)t8 != 0u)
     {

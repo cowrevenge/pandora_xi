@@ -3,6 +3,8 @@
 #include "XiSkeletonActor_CollisionMouseCursor_step_CallPartIndex_1002c680.h"
 #include "KzObject_fn_1002c600_1002c600.h"
 #include "Mat4_PreMultiply_10027e90.h"
+#include "MathVector_Nop_100279a0.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "vec3_scale_to_100272e0.h"
 
 uint32_t XiSkeletonActor_CollisionMouseCursor_step_CallPartIndex(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, float arg_0x48, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
@@ -48,7 +50,7 @@ double d7;
     edx = t2;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t3 = (MathVector_Nop(), 0u);
     return t3 & 0xffffff00u;
 L_1002c69e: ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(eax));
@@ -76,7 +78,7 @@ L_1002c69e: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t9 = (vec3_scale_to(XI_CAST(uint32_t *, arg2), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (60))), cow_f2bits(d8)), 0u);
     t10 = machine_edx;
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t11 = (MathVector_Nop(), 0u);
     return (t11 & 0xffffff00u) | 1u;
 L_1002c6e3: ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (60))));
@@ -84,9 +86,9 @@ L_1002c6e3: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (60));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)(arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (60)));
+    t12 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (60)), eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t13 = machine_edx;
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t14 = (MathVector_Nop(), 0u);
     return (t14 & 0xffffff00u) | 1u;
     return eax;
 }

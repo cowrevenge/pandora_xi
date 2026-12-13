@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSchedularTask_Interpret_step_Constructor_10060b30.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
 #include "CMoTask_Constructor_10074740.h"
 
 uint32_t CMoSchedularTask_Interpret_step_Constructor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -26,9 +28,9 @@ uint32_t t1;
     xi_stf32(self + (116), (float)((float)(double)(int32_t)arg2));
     xi_st32(self + (52), (uint32_t)(0x1032bbacu));
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(arg1);
+    t4 = (uint32_t)(uintptr_t)((CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), arg1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t5 = machine_edx;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(arg1);
+    (CMoAttachments_SetTarget((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34u), arg1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     xi_st32(self + (120), (uint32_t)(arg3));
     return (uint32_t)(uintptr_t)(self);
     return 0u;

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002a830.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzObject_KzObject_get_bone_matrix_1002a830.h"
+#include "KzObject_fn_1002a890_1002a890.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Skel_GetRecordAt_100351f0.h"
 
@@ -39,7 +41,7 @@ uint32_t eax;
     edx = t3;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t4 = (MathVector_Nop(), 0u);
     return t4 & 0xffffff00u;
 L_1002a862: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg2));
@@ -47,9 +49,9 @@ L_1002a862: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1002a890u)(eax, arg2);
+    t5 = (KzObject_fn_1002a890(eax, arg2, eax, 0u, edx), 0u);
     t6 = machine_edx;
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t7 = (MathVector_Nop(), 0u);
     return (t7 & 0xffffff00u) | 1u;
     return eax;
 }

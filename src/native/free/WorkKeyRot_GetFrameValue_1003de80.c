@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003de80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "WorkKeyRot_GetFrameValue_1003de80.h"
+#include "ElemCurve_EvaluateWithFlag34_100544d0.h"
 #include "free_CIfmod_103138fa_103138fa.h"
 
 uint32_t WorkKeyRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -61,7 +64,7 @@ E_1003dea9:
         *out_edx = t8;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-        t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100544d0u)(t8, t7);
+        t9 = (ElemCurve_EvaluateWithFlag34(XI_CAST(unsigned char *, eax), t8, t7, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         t10 = in_ecx;
         t11 = in_edx;
         d12 = xi_fpop(pnx_st, pnx_top);

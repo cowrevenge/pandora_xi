@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100378b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmMusicServer_PlayNow_100378b0.h"
+#include "SqsMusicPlay_100382a0.h"
 
 void YmMusicServer_PlayNow(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -84,7 +85,7 @@ double d14;
     t10 = machine_edx;
     *out_ecx = t9;
     *out_edx = t10;
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100382a0u)(arg1, t8);
+    t11 = (SqsMusicPlay(arg1, t8, eax, ecx, edx), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0u)

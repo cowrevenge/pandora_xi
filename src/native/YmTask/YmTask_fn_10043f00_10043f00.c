@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043f00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_fn_10043f00_10043f00.h"
+#include "VBPool_Insert_1006b120.h"
 
 void YmTask_fn_10043f00(struct YmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -26,7 +27,7 @@ L_10043f0a: ;
         *out_esi = esi;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006b120u)(esi);
+        t1 = VBPool_Insert(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bff8u))), esi, 0u);
         t2 = machine_edx;
         if ((uint8_t)t1 != 0u)
         {

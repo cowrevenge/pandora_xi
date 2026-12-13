@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10073cd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF_10073cd0.h"
+#include "CMoTask_Constructor_10074740.h"
 #include "ResourceLoadTask_Start_10072c30.h"
+#include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
 void YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -36,7 +38,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12));
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10073ba0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), arg2, arg3);
+    t1 = (YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), arg2, arg3, eax, ecx), 0u);
     t2 = in_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) != 0u)
     {
@@ -90,7 +92,7 @@ uint32_t eax;
             edx = t10;
             esi = t7;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t11 = ((uint32_t (*)(void))(uintptr_t)0x10074740u)();
+            t11 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
             t12 = in_edx;
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c908u));
             xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));

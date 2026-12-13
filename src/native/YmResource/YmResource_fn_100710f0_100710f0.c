@@ -2,11 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResource_fn_100710f0_100710f0.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
 #include "CMoTask_InitVariant12_10070f40.h"
 
 void YmResource_fn_100710f0(uint32_t pnx_entry, struct YmResource *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -69,10 +72,10 @@ E_1007113c:
     t8 = machine_edx;
     *out_eax = arg3;
     *out_edx = t8;
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(arg3);
+    t9 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x44u), arg3, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     *out_edx = t10;
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(arg4);
+    t11 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x44u), arg4, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

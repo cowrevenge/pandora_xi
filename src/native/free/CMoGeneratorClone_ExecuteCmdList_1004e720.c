@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1004e720.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoGeneratorClone_ExecuteCmdList_1004e720.h"
+#include "Generator_ClearSubobjectOrSetFlag_10053890.h"
+#include "Scheduler_Execute_10056c70.h"
 #include "YmGenerater_IsNever_100539e0.h"
+#include "YmGenerater_create_kill_task_10053370.h"
 
 void CMoGeneratorClone_ExecuteCmdList(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -103,12 +107,12 @@ E_1004e720:
     esi = xi_ld32(self + (236));
     loc_8 = t1;
 E_1004e74a:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_c = in_ebx;
     loc_10 = in_ebp;
     loc_14 = in_esi;
     loc_18 = in_edi;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1004e754: ;
 E_1004e754:
     if ((uint8_t)xi_ld32(XI_PTR(unsigned char *, esi) + (0)) - 1u > 5u) goto L_1004e891;
@@ -265,7 +269,7 @@ E_1004e834:
             xi_st32(XI_PTR(unsigned char *, edi) + (204), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-            t17 = ((uint32_t (*)(void))(uintptr_t)0x10053370u)();
+            t17 = (YmGenerater_create_kill_task(XI_CAST(unsigned char *, edi), edi, edx, edx, &pnx_callee_edx), 0u);
             t18 = in_edx;
             eax = t17;
             edx = t18;
@@ -284,7 +288,7 @@ E_1004e858:
             xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10053890u)(0u);
+            (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
 E_1004e861:
             xi_st16(XI_PTR(unsigned char *, edi) + (214), (uint16_t)((uint16_t)ebp));
             loc_c = xi_ld32(pnx_sp0 + (-12));
@@ -329,7 +333,7 @@ E_1004e889:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10056c70u)(eax, xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)));
+        Scheduler_Execute(XI_CAST(unsigned char *, ebp), eax, xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), eax, in_edx, &pnx_callee_eax, &pnx_callee_edx);
         loc_c = xi_ld32(pnx_sp0 + (-12));
         loc_10 = xi_ld32(pnx_sp0 + (-16));
         loc_14 = xi_ld32(pnx_sp0 + (-20));

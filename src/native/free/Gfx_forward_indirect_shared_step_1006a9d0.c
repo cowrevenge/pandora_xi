@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a9d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_forward_indirect_shared_step_1006a9d0.h"
+#include "operator_delete_10311bf0.h"
 
 void Gfx_forward_indirect_shared_step(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -19,14 +20,14 @@ uint32_t eax;
     uint32_t t7;
     if (xi_ld32(self + (24)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
     {
         if (xi_ld32(self + (28)) == 0u)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -35,7 +36,7 @@ uint32_t eax;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+            operator_delete(eax, eax);
             t1 = in_ecx;
             t2 = machine_edx;
             xi_st32(self + (28), (uint32_t)(0u));

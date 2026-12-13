@@ -3,6 +3,7 @@
 #include "sa_task_init_100394d0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CYyThreadPool_Construct_100395d0.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "ThreadPool_CreateSuspendedThread_10039670.h"
 
 void sa_task_init(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -38,7 +39,7 @@ E_100394d0:
     if ((int32_t)xi_ld32(self + (8)) <= 8) goto L_100394ec;
 E_100394da:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
@@ -76,7 +77,7 @@ E_100394fa:
 L_10039507: ;
 E_10039507:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
