@@ -2168,6 +2168,25 @@ struct ChimeTask {
     uint8_t field_0x3c;
 } PANDORA_PACKED;
 
+/* class CowFrameNetClock | fields=11 | size=88 | size_source=derived(partial) | parent=- | name_sources=code,vendor:structs.h | class_source=vendor:structs.h */
+struct CowFrameNetClock {
+    uint32_t tick_last;
+    uint32_t frame_ms_copy;
+    uint32_t ms_since_frame;
+    uint32_t seconds;
+    uint32_t ms_accum;
+    char pad_14[4];
+    uint32_t field_0x18;
+    char pad_1c[36];
+    uint8_t field_0x40;
+    char pad_41[9];
+    uint8_t field_0x4a;
+    char pad_4b[1];
+    uint32_t tick_wrap_count;
+    uint32_t tick_ms;
+    uint32_t marked_alive;
+} PANDORA_PACKED;
+
 /* class FDtCondition | fields=6 | size=64 | size_source=ps2 FDtCondition | parent=- | name_sources=code | class_source=name:prefix */
 struct FDtCondition {
     char pad_0[4];

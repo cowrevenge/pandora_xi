@@ -1,0 +1,192 @@
+{
+ "100dc040": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "100dc080": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "100dc090": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "100dc210": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "101b3f70": {
+  "adopted": false,
+  "fired": [
+   [
+    160064,
+    "return None                                   # the adapter "
+   ]
+  ],
+  "why": ""
+ },
+ "101b40d0": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "101b4140": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "101b41a0": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "101b41f0": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "10247960": {
+  "adopted": false,
+  "fired": [
+   [
+    160045,
+    "return None                                   # a guest mode"
+   ]
+  ],
+  "why": ""
+ },
+ "102480e0": {
+  "adopted": false,
+  "fired": [
+   [
+    160045,
+    "return None                                   # a guest mode"
+   ]
+  ],
+  "why": ""
+ },
+ "102a2740": {
+  "adopted": false,
+  "fired": [
+   [
+    160045,
+    "return None                                   # a guest mode"
+   ]
+  ],
+  "why": ""
+ },
+ "102d7c47": {
+  "adopted": false,
+  "fired": [
+   [
+    160064,
+    "return None                                   # the adapter "
+   ]
+  ],
+  "why": ""
+ },
+ "102d8019": {
+  "adopted": false,
+  "fired": [
+   [
+    160064,
+    "return None                                   # the adapter "
+   ]
+  ],
+  "why": ""
+ },
+ "102d8161": {
+  "adopted": false,
+  "fired": [
+   [
+    160064,
+    "return None                                   # the adapter "
+   ]
+  ],
+  "why": ""
+ },
+ "102da1d8": {
+  "adopted": false,
+  "fired": [
+   [
+    160064,
+    "return None                                   # the adapter "
+   ]
+  ],
+  "why": ""
+ },
+ "102e7f5a": {
+  "adopted": false,
+  "fired": [
+   [
+    160064,
+    "return None                                   # the adapter "
+   ]
+  ],
+  "why": ""
+ },
+ "10306a9d": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ },
+ "103165a8": {
+  "adopted": false,
+  "fired": [
+   [
+    160067,
+    "return None                                   # a guest tell"
+   ]
+  ],
+  "why": ""
+ }
+}

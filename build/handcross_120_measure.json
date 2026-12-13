@@ -1,0 +1,2025 @@
+{
+ "101b3f70": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_GET_COMP_STRING_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_call_ime_release_context(hwnd, himc, COW_IMG(COW_ADDR_IME_RELEASE_RETURN_COMPOSITION),"
+   }
+  ]
+ },
+ "101b40d0": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "COW_IMG",
+    "text": "const uint32_t himc = cow_call_ime_get_context_at(hwnd, COW_IMG(COW_ADDR_IME_D0_GET_CONTEXT_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "const uint32_t status = cow_call_ime_get_open_status_at(himc, COW_IMG(COW_ADDR_IME_D0_GET_OPEN_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_D0_GET_CONV_RETURN), frame_esp + 8u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_call_ime_release_context(hwnd, himc, COW_IMG(COW_ADDR_IME_D0_RELEASE_RETURN),"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t sentence = rd32(frame_esp + 4u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_D0_RELEASE_RETURN_CLOSED),"
+   }
+  ]
+ },
+ "101b4140": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "COW_IMG",
+    "text": "const uint32_t himc = cow_call_ime_get_context_at(hwnd, COW_IMG(COW_ADDR_IME_40_GET_CONTEXT_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "const uint32_t status = cow_call_ime_get_open_status_at(himc, COW_IMG(COW_ADDR_IME_40_GET_OPEN_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_40_GET_CONV_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_40_RELEASE_RETURN),"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t conversion = rd32(frame_esp + 4u);"
+   }
+  ]
+ },
+ "101b41a0": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_RELEASE_RETURN_OPEN), hwnd);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_RELEASE_RETURN_CLOSED), status);"
+   }
+  ]
+ },
+ "101b41f0": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "COW_IMG",
+    "text": "const uint32_t himc = cow_call_ime_get_context_at(hwnd, COW_IMG(COW_ADDR_IME_F0_GET_CONTEXT_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "const uint32_t status = cow_call_ime_get_open_status_at(himc, COW_IMG(COW_ADDR_IME_F0_GET_OPEN_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_F0_RELEASE_RETURN_CLOSED), status);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_F0_GET_CONV_RETURN),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_IME_F0_RELEASE_RETURN_OPEN),"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t conversion = rd32(frame_esp + 4u);"
+   }
+  ]
+ },
+ "10247960": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "Guest*",
+    "text": "static uint32_t new_bytes(Guest* g, uint32_t n) { return cow_cdecl(g, COW_IMG(CRT_NEW), 1, n); }"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "static uint32_t new_bytes(Guest* g, uint32_t n) { return cow_cdecl(g, COW_IMG(CRT_NEW), 1, n); }"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "static uint32_t new_bytes(Guest* g, uint32_t n) { return cow_cdecl(g, COW_IMG(CRT_NEW), 1, n); }"
+   },
+   {
+    "at": "Guest*",
+    "text": "static void delete_bytes(Guest* g, uint32_t p) { cow_cdecl(g, COW_IMG(CRT_DELETE), 1, p); }"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "static void delete_bytes(Guest* g, uint32_t p) { cow_cdecl(g, COW_IMG(CRT_DELETE), 1, p); }"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "static void delete_bytes(Guest* g, uint32_t p) { cow_cdecl(g, COW_IMG(CRT_DELETE), 1, p); }"
+   },
+   {
+    "at": "Guest*",
+    "text": "static uint32_t dsb(Guest* g, uint32_t stream, uint32_t method, unsigned nargs, uint32_t a, uint32_t b,"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t self = rd32(stream + S_BUFFER);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t vtbl = rd32(self);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t fn = rd32(vtbl + method);"
+   },
+   {
+    "at": "g->",
+    "text": "g->edx = vtbl;"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 0: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 1, self);"
+   },
+   {
+    "at": "g->",
+    "text": "case 0: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 1, self);"
+   },
+   {
+    "at": "g->",
+    "text": "case 0: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 1, self);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 1: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 2, self, a);"
+   },
+   {
+    "at": "g->",
+    "text": "case 1: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 2, self, a);"
+   },
+   {
+    "at": "g->",
+    "text": "case 1: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 2, self, a);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 2: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 3, self, a, b);"
+   },
+   {
+    "at": "g->",
+    "text": "case 2: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 3, self, a, b);"
+   },
+   {
+    "at": "g->",
+    "text": "case 2: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 3, self, a, b);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 3: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 4, self, a, b, c);"
+   },
+   {
+    "at": "g->",
+    "text": "case 3: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 4, self, a, b, c);"
+   },
+   {
+    "at": "g->",
+    "text": "case 3: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 4, self, a, b, c);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 4: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 5, self, a, b, c, d);"
+   },
+   {
+    "at": "g->",
+    "text": "case 4: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 5, self, a, b, c, d);"
+   },
+   {
+    "at": "g->",
+    "text": "case 4: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 5, self, a, b, c, d);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "default: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 8, self, a, b, c, d, e, f, h);"
+   },
+   {
+    "at": "g->",
+    "text": "default: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 8, self, a, b, c, d, e, f, h);"
+   },
+   {
+    "at": "g->",
+    "text": "default: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 8, self, a, b, c, d, e, f, h);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(dst + i, rd32(src + i));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(dst + i, rd32(src + i));"
+   },
+   {
+    "at": "wr8(",
+    "text": "wr8(dst + i, rd8(src + i));"
+   },
+   {
+    "at": "rd8(",
+    "text": "wr8(dst + i, rd8(src + i));"
+   },
+   {
+    "at": "Guest*",
+    "text": "static uint32_t cow_sound_stream_thread(Guest* g, uint32_t sp0, uint32_t start)"
+   },
+   {
+    "at": "sp0",
+    "text": "static uint32_t cow_sound_stream_thread(Guest* g, uint32_t sp0, uint32_t start)"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t frame = sp0 - 0x30u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x08u, ptr2 = sp0 - 0x0cu, bytes2 = sp0 - 0x10u, bytes1 = sp0 - 0x14u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x08u, ptr2 = sp0 - 0x0cu, bytes2 = sp0 - 0x10u, bytes1 = sp0 - 0x14u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x08u, ptr2 = sp0 - 0x0cu, bytes2 = sp0 - 0x10u, bytes1 = sp0 - 0x14u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x08u, ptr2 = sp0 - 0x0cu, bytes2 = sp0 - 0x10u, bytes1 = sp0 - 0x14u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t play_cursor = sp0 - 0x14u, write_cursor = sp0 - 0x10u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t play_cursor = sp0 - 0x14u, write_cursor = sp0 - 0x10u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t pan_word = sp0 - 0x1cu, volume_word = sp0 - 0x18u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t pan_word = sp0 - 0x1cu, volume_word = sp0 - 0x18u;"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t stream = rd32(start + 8u);"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 0u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CODEC_HANDLE, 0u);"
+   },
+   {
+    "at": "cow_thiscall",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0x0u, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0x4u, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0x8u, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0xcu, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) == 0u)"
+   },
+   {
+    "at": "rd8(",
+    "text": "const uint32_t per_channel = cow_divu(g, 0x60000u, rd8(stream + S_CHANNELS));"
+   },
+   {
+    "at": "rd8(",
+    "text": "want = ((uint32_t)(rd8(stream + S_CHANNELS) >> 1) + 1u) * per_channel;"
+   },
+   {
+    "at": "rd32(",
+    "text": "else if (rd32(stream + S_CODEC) == 3u)"
+   },
+   {
+    "at": "rd8(",
+    "text": "switch (rd8(stream + S_CHANNELS))"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 1: wr32(stream + S_CODEC_BLOCK, 0x130u); wr32(stream + S_CODEC_PARAM, 0x69u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 1: wr32(stream + S_CODEC_BLOCK, 0x130u); wr32(stream + S_CODEC_PARAM, 0x69u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 1: wr32(stream + S_CODEC_BLOCK, 0x130u); wr32(stream + S_CODEC_PARAM, 0x69u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 2: wr32(stream + S_CODEC_BLOCK, 0xc0u); wr32(stream + S_CODEC_CHANNELS, 2u); wr32(stream + S_CODEC_PARAM, 0x42u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 2: wr32(stream + S_CODEC_BLOCK, 0xc0u); wr32(stream + S_CODEC_CHANNELS, 2u); wr32(stream + S_CODEC_PARAM, 0x42u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 2: wr32(stream + S_CODEC_BLOCK, 0xc0u); wr32(stream + S_CODEC_CHANNELS, 2u); wr32(stream + S_CODEC_PARAM, 0x42u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "default: wr32(stream + S_CODEC_BLOCK, 0x180u); wr32(stream + S_CODEC_PARAM, 0x84u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "default: wr32(stream + S_CODEC_BLOCK, 0x180u); wr32(stream + S_CODEC_PARAM, 0x84u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "default: wr32(stream + S_CODEC_BLOCK, 0x180u); wr32(stream + S_CODEC_PARAM, 0x84u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "rd8(",
+    "text": "blocks = (cow_divs(g, RING_BYTES, rd8(stream + S_BLOCK_ALIGN)) >> 11) + 8u;"
+   },
+   {
+    "at": "rd32(",
+    "text": "want = rd32(stream + S_CODEC_BLOCK) * blocks;"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_OPEN), 1, stream + S_CODEC_HANDLE) < 0)"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_OPEN), 1, stream + S_CODEC_HANDLE) < 0)"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "else if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_CONFIGURE), 3, rd32(stream + S_CODEC_HANDLE),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "else if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_CONFIGURE), 3, rd32(stream + S_CODEC_HANDLE),"
+   },
+   {
+    "at": "rd32(",
+    "text": "else if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_CONFIGURE), 3, rd32(stream + S_CODEC_HANDLE),"
+   },
+   {
+    "at": "rd32(",
+    "text": "rd32(stream + S_CODEC_CHANNELS), rd32(stream + S_CODEC_PARAM)) < 0)"
+   },
+   {
+    "at": "rd32(",
+    "text": "rd32(stream + S_CODEC_CHANNELS), rd32(stream + S_CODEC_PARAM)) < 0)"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_ATTACH), 2, rd32(stream + S_CODEC_HANDLE), stream + S_CODEC_STATE);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_ATTACH), 2, rd32(stream + S_CODEC_HANDLE), stream + S_CODEC_STATE);"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_ATTACH), 2, rd32(stream + S_CODEC_HANDLE), stream + S_CODEC_STATE);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CODEC_POS, 0u);"
+   },
+   {
+    "at": "cow_thiscall",
+    "text": "cow_thiscall(g, COW_IMG(SND_REWIND), lock, 1, rd32(stream + S_REWIND_ARG));"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_thiscall(g, COW_IMG(SND_REWIND), lock, 1, rd32(stream + S_REWIND_ARG));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_thiscall(g, COW_IMG(SND_REWIND), lock, 1, rd32(stream + S_REWIND_ARG));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_STATE, 0xffffffffu);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, RING_BYTES);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, RING_BYTES);"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(ptr2) != 0u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(pan_word, 0x40u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(volume_word, (uint32_t)((int32_t)rd32(stream + S_VOLUME) >> 12));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(volume_word, (uint32_t)((int32_t)rd32(stream + S_VOLUME) >> 12));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(volume_word, (uint32_t)((int32_t)(rd32(COW_IMG(SND_VOLUME_TABLE) + (uint32_t)(int32_t)(int16_t)rd16(stream + S_PAN) * 4u) *"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(volume_word, (uint32_t)((int32_t)(rd32(COW_IMG(SND_VOLUME_TABLE) + (uint32_t)(int32_t)(int16_t)rd16(stream + S_PAN) * 4u) *"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(volume_word, (uint32_t)((int32_t)(rd32(COW_IMG(SND_VOLUME_TABLE) + (uint32_t)(int32_t)(int16_t)rd16(stream + S_PAN) * 4u) *"
+   },
+   {
+    "at": "rd16(",
+    "text": "wr32(volume_word, (uint32_t)((int32_t)(rd32(COW_IMG(SND_VOLUME_TABLE) + (uint32_t)(int32_t)(int16_t)rd16(stream + S_PAN) * 4u) *"
+   },
+   {
+    "at": "rd32(",
+    "text": "((int32_t)rd32(stream + S_VOLUME) >> 12)) >> 12));"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_SET_VOLUME_PAN), 2, pan_word, volume_word);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_SET_VOLUME_PAN), 2, pan_word, volume_word);"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame - 8u;"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_VOLUME), 2, rd32(stream + S_BUFFER), rd32(volume_word));"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_VOLUME), 2, rd32(stream + S_BUFFER), rd32(volume_word));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_VOLUME), 2, rd32(stream + S_BUFFER), rd32(volume_word));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_VOLUME), 2, rd32(stream + S_BUFFER), rd32(volume_word));"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_STATE, 0xffffffffu);"
+   },
+   {
+    "at": "rd32(",
+    "text": "while ((int32_t)rd32(stream + S_STATE) >= 0)"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 1u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 1u);"
+   },
+   {
+    "at": "cow_stdcall",
+    "text": "cow_stdcall(g, rd32(COW_IMG(IAT_SLEEP)), 1, 1u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_stdcall(g, rd32(COW_IMG(IAT_SLEEP)), 1, 1u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_stdcall(g, rd32(COW_IMG(IAT_SLEEP)), 1, 1u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_STATE) < 0)"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 2u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 2u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "played = unwrap((int32_t)(rd32(play_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "played = unwrap((int32_t)(rd32(play_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "written = unwrap((int32_t)(rd32(write_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "written = unwrap((int32_t)(rd32(write_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "int32_t pos = (int32_t)(rd32(play_cursor) - BLOCK_BYTES);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)pos);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)pos);"
+   },
+   {
+    "at": "rd32(",
+    "text": "pos = (int32_t)rd32(stream + S_WRITE_POS) / (int32_t)BLOCK_BYTES;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)pos);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)(pos * (int32_t)BLOCK_BYTES));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 3u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 3u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_STATE, 0xffffffffu);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) == 0u)"
+   },
+   {
+    "at": "rd8(",
+    "text": "const uint32_t channels = rd8(stream + S_CHANNELS);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + cow_divs(g, frames, rd8(stream + S_BLOCK_ALIGN)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + cow_divs(g, frames, rd8(stream + S_BLOCK_ALIGN)));"
+   },
+   {
+    "at": "rd8(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + cow_divs(g, frames, rd8(stream + S_BLOCK_ALIGN)));"
+   },
+   {
+    "at": "rd8(",
+    "text": "const int32_t per = (int32_t)((uint32_t)(rd8(stream + S_BITS) >> 3) * rd8(stream + S_BLOCK_ALIGN));"
+   },
+   {
+    "at": "rd8(",
+    "text": "const int32_t per = (int32_t)((uint32_t)(rd8(stream + S_BITS) >> 3) * rd8(stream + S_BLOCK_ALIGN));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + (uint32_t)samples);"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + (uint32_t)samples);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) == 3u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "decoded = rd32(stream + S_CODEC_BLOCK) * (uint32_t)(samples / 1024 + 8);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, chunk);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, chunk);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 4u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 4u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t hr = dsb(g, stream, DSB_LOCK, 7, rd32(stream + S_WRITE_POS), chunk, ptr1, bytes1, ptr2, bytes2, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(ptr2) != 0u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)(((int32_t)rd32(stream + S_WRITE_POS) + (int32_t)chunk) % (int32_t)RING_BYTES));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)(((int32_t)rd32(stream + S_WRITE_POS) + (int32_t)chunk) % (int32_t)RING_BYTES));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_STATE, 0xffffffffu);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_SOURCE_POS) >= (int32_t)rd32(stream + S_LOOP_END))"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_SOURCE_POS) >= (int32_t)rd32(stream + S_LOOP_END))"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_LOOP_START) < 0)"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC_HANDLE) != 0u)"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_CLOSE), 1, stream + S_CODEC_HANDLE);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_CLOSE), 1, stream + S_CODEC_HANDLE);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_STATE, 0xffffffffu);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 0xffffffffu);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(COW_IMG(SND_PROGRESS), 0xffffffffu);"
+   },
+   {
+    "at": "cow_thiscall",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(start + 0xcu, 0u);"
+   }
+  ]
+ },
+ "102480e0": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "Guest*",
+    "text": "static uint32_t new_bytes(Guest* g, uint32_t n) { return cow_cdecl(g, COW_IMG(CRT_NEW), 1, n); }"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "static uint32_t new_bytes(Guest* g, uint32_t n) { return cow_cdecl(g, COW_IMG(CRT_NEW), 1, n); }"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "static uint32_t new_bytes(Guest* g, uint32_t n) { return cow_cdecl(g, COW_IMG(CRT_NEW), 1, n); }"
+   },
+   {
+    "at": "Guest*",
+    "text": "static void delete_bytes(Guest* g, uint32_t p) { cow_cdecl(g, COW_IMG(CRT_DELETE), 1, p); }"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "static void delete_bytes(Guest* g, uint32_t p) { cow_cdecl(g, COW_IMG(CRT_DELETE), 1, p); }"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "static void delete_bytes(Guest* g, uint32_t p) { cow_cdecl(g, COW_IMG(CRT_DELETE), 1, p); }"
+   },
+   {
+    "at": "Guest*",
+    "text": "static uint32_t dsb(Guest* g, uint32_t stream, uint32_t method, unsigned nargs, uint32_t a, uint32_t b,"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t self = rd32(stream + S_BUFFER);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t vtbl = rd32(self);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t fn = rd32(vtbl + method);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 0: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 1, self);"
+   },
+   {
+    "at": "g->",
+    "text": "case 0: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 1, self);"
+   },
+   {
+    "at": "g->",
+    "text": "case 0: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 1, self);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 1: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 2, self, a);"
+   },
+   {
+    "at": "g->",
+    "text": "case 1: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 2, self, a);"
+   },
+   {
+    "at": "g->",
+    "text": "case 1: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 2, self, a);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 2: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 3, self, a, b);"
+   },
+   {
+    "at": "g->",
+    "text": "case 2: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 3, self, a, b);"
+   },
+   {
+    "at": "g->",
+    "text": "case 2: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 3, self, a, b);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 3: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 4, self, a, b, c);"
+   },
+   {
+    "at": "g->",
+    "text": "case 3: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 4, self, a, b, c);"
+   },
+   {
+    "at": "g->",
+    "text": "case 3: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 4, self, a, b, c);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "case 4: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 5, self, a, b, c, d);"
+   },
+   {
+    "at": "g->",
+    "text": "case 4: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 5, self, a, b, c, d);"
+   },
+   {
+    "at": "g->",
+    "text": "case 4: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 5, self, a, b, c, d);"
+   },
+   {
+    "at": "cow_call_regs",
+    "text": "default: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 8, self, a, b, c, d, e, f, h);"
+   },
+   {
+    "at": "g->",
+    "text": "default: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 8, self, a, b, c, d, e, f, h);"
+   },
+   {
+    "at": "g->",
+    "text": "default: return cow_call_regs(g, fn, g->eax, vtbl, g->edx, 0, 8, self, a, b, c, d, e, f, h);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(dst + i, rd32(src + i));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(dst + i, rd32(src + i));"
+   },
+   {
+    "at": "wr8(",
+    "text": "wr8(dst + i, rd8(src + i));"
+   },
+   {
+    "at": "rd8(",
+    "text": "wr8(dst + i, rd8(src + i));"
+   },
+   {
+    "at": "Guest*",
+    "text": "static uint32_t sound_stream_thread_second(Guest* g, uint32_t sp0, uint32_t start)"
+   },
+   {
+    "at": "sp0",
+    "text": "static uint32_t sound_stream_thread_second(Guest* g, uint32_t sp0, uint32_t start)"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t frame = sp0 - 0x34u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x0cu, ptr2 = sp0 - 0x10u, bytes2 = sp0 - 0x14u, bytes1 = sp0 - 0x18u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x0cu, ptr2 = sp0 - 0x10u, bytes2 = sp0 - 0x14u, bytes1 = sp0 - 0x18u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x0cu, ptr2 = sp0 - 0x10u, bytes2 = sp0 - 0x14u, bytes1 = sp0 - 0x18u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t ptr1 = sp0 - 0x0cu, ptr2 = sp0 - 0x10u, bytes2 = sp0 - 0x14u, bytes1 = sp0 - 0x18u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t play_cursor = sp0 - 0x18u, write_cursor = sp0 - 0x14u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t play_cursor = sp0 - 0x18u, write_cursor = sp0 - 0x14u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t level_a = sp0 - 0x20u, level_b = sp0 - 0x1cu;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t level_a = sp0 - 0x20u, level_b = sp0 - 0x1cu;"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t stream = rd32(start + T_STREAM);"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CODEC_HANDLE, 0u);"
+   },
+   {
+    "at": "cow_thiscall",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0x0u, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0x4u, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0x8u, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CLEAR16 + 0xcu, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) == 0u)"
+   },
+   {
+    "at": "rd8(",
+    "text": "const uint32_t per_channel = cow_divu(g, 0x6000u, rd8(stream + S_CHANNELS));"
+   },
+   {
+    "at": "rd8(",
+    "text": "want = ((uint32_t)(rd8(stream + S_CHANNELS) >> 1) + 1u) * per_channel;"
+   },
+   {
+    "at": "rd32(",
+    "text": "else if (rd32(stream + S_CODEC) == 3u)"
+   },
+   {
+    "at": "rd8(",
+    "text": "switch (rd8(stream + S_CHANNELS))"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 1: wr32(stream + S_CODEC_BLOCK, 0x130u); wr32(stream + S_CODEC_PARAM, 0x69u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 1: wr32(stream + S_CODEC_BLOCK, 0x130u); wr32(stream + S_CODEC_PARAM, 0x69u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 1: wr32(stream + S_CODEC_BLOCK, 0x130u); wr32(stream + S_CODEC_PARAM, 0x69u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 2: wr32(stream + S_CODEC_BLOCK, 0xc0u); wr32(stream + S_CODEC_CHANNELS, 2u); wr32(stream + S_CODEC_PARAM, 0x42u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 2: wr32(stream + S_CODEC_BLOCK, 0xc0u); wr32(stream + S_CODEC_CHANNELS, 2u); wr32(stream + S_CODEC_PARAM, 0x42u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "case 2: wr32(stream + S_CODEC_BLOCK, 0xc0u); wr32(stream + S_CODEC_CHANNELS, 2u); wr32(stream + S_CODEC_PARAM, 0x42u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "default: wr32(stream + S_CODEC_BLOCK, 0x180u); wr32(stream + S_CODEC_PARAM, 0x84u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "default: wr32(stream + S_CODEC_BLOCK, 0x180u); wr32(stream + S_CODEC_PARAM, 0x84u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "wr32(",
+    "text": "default: wr32(stream + S_CODEC_BLOCK, 0x180u); wr32(stream + S_CODEC_PARAM, 0x84u); wr32(stream + S_CODEC_CHANNELS, 1u); break;"
+   },
+   {
+    "at": "rd8(",
+    "text": "blocks = (cow_divs(g, BLOCK_BYTES, rd8(stream + S_BLOCK_ALIGN)) >> 11) + 8u;"
+   },
+   {
+    "at": "rd32(",
+    "text": "want = rd32(stream + S_CODEC_BLOCK) * blocks;"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_OPEN), 1, stream + S_CODEC_HANDLE) < 0)"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_OPEN), 1, stream + S_CODEC_HANDLE) < 0)"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "else if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_CONFIGURE), 3, rd32(stream + S_CODEC_HANDLE),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "else if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_CONFIGURE), 3, rd32(stream + S_CODEC_HANDLE),"
+   },
+   {
+    "at": "rd32(",
+    "text": "else if ((int32_t)cow_cdecl(g, COW_IMG(CODEC_CONFIGURE), 3, rd32(stream + S_CODEC_HANDLE),"
+   },
+   {
+    "at": "rd32(",
+    "text": "rd32(stream + S_CODEC_CHANNELS), rd32(stream + S_CODEC_PARAM)) < 0)"
+   },
+   {
+    "at": "rd32(",
+    "text": "rd32(stream + S_CODEC_CHANNELS), rd32(stream + S_CODEC_PARAM)) < 0)"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_ATTACH), 2, rd32(stream + S_CODEC_HANDLE), stream + S_CODEC_STATE);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_ATTACH), 2, rd32(stream + S_CODEC_HANDLE), stream + S_CODEC_STATE);"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_ATTACH), 2, rd32(stream + S_CODEC_HANDLE), stream + S_CODEC_STATE);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_CODEC_POS, 0u);"
+   },
+   {
+    "at": "cow_thiscall",
+    "text": "cow_thiscall(g, COW_IMG(SND_REWIND), lock, 1, rd32(stream + S_REWIND_ARG));"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_thiscall(g, COW_IMG(SND_REWIND), lock, 1, rd32(stream + S_REWIND_ARG));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_thiscall(g, COW_IMG(SND_REWIND), lock, 1, rd32(stream + S_REWIND_ARG));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(start + T_RUN, 0u);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, BLOCK_BYTES);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, BLOCK_BYTES);"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(ptr2) != 0u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(level_a, (uint32_t)((int32_t)rd32(stream + S_LEVEL_A) >> 12));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(level_a, (uint32_t)((int32_t)rd32(stream + S_LEVEL_A) >> 12));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(level_b, (uint32_t)((int32_t)rd32(stream + S_LEVEL_B) >> 12));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(level_b, (uint32_t)((int32_t)rd32(stream + S_LEVEL_B) >> 12));"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_SET_VOLUME_PAN), 2, level_a, level_b);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_SET_VOLUME_PAN), 2, level_a, level_b);"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame - 8u;"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_A), 2, rd32(stream + S_BUFFER), rd32(level_a));"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_A), 2, rd32(stream + S_BUFFER), rd32(level_a));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_A), 2, rd32(stream + S_BUFFER), rd32(level_a));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_A), 2, rd32(stream + S_BUFFER), rd32(level_a));"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame - 0x10u;"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_B), 2, rd32(stream + S_BUFFER), rd32(level_b));"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_B), 2, rd32(stream + S_BUFFER), rd32(level_b));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_B), 2, rd32(stream + S_BUFFER), rd32(level_b));"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_cdecl(g, COW_IMG(SND_APPLY_B), 2, rd32(stream + S_BUFFER), rd32(level_b));"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, BLOCK_BYTES);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(start + T_RUN, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(start + T_RUN, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) == 3u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "back = (RING_BYTES - rd32(stream + S_WRITE_POS)) >> 11;"
+   },
+   {
+    "at": "rd32(",
+    "text": "back = cow_divu(g, RING_BYTES - rd32(stream + S_WRITE_POS), (uint32_t)rd8(stream + S_CHANNELS) * 2u);"
+   },
+   {
+    "at": "rd8(",
+    "text": "back = cow_divu(g, RING_BYTES - rd32(stream + S_WRITE_POS), (uint32_t)rd8(stream + S_CHANNELS) * 2u);"
+   },
+   {
+    "at": "rd8(",
+    "text": "back = cow_divu(g, back, rd8(stream + S_BLOCK_ALIGN));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) - back);"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) - back);"
+   },
+   {
+    "at": "rd32(",
+    "text": "while (rd32(start + T_RUN) != 0u)"
+   },
+   {
+    "at": "cow_stdcall",
+    "text": "cow_stdcall(g, rd32(COW_IMG(IAT_SLEEP)), 1, 1u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "cow_stdcall(g, rd32(COW_IMG(IAT_SLEEP)), 1, 1u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_stdcall(g, rd32(COW_IMG(IAT_SLEEP)), 1, 1u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(start + T_RUN) == 0u)"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_TICKS, rd32(stream + S_TICKS) + 1u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_TICKS, rd32(stream + S_TICKS) + 1u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "played = unwrap((int32_t)(rd32(play_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "played = unwrap((int32_t)(rd32(play_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "written = unwrap((int32_t)(rd32(write_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "written = unwrap((int32_t)(rd32(write_cursor) - rd32(stream + S_WRITE_POS)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "int32_t pos = (int32_t)(rd32(play_cursor) - BLOCK_BYTES);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)pos);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)pos);"
+   },
+   {
+    "at": "rd32(",
+    "text": "pos = (int32_t)rd32(stream + S_WRITE_POS) / (int32_t)BLOCK_BYTES;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)pos);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)(pos * (int32_t)BLOCK_BYTES));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(start + T_RUN, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) == 0u)"
+   },
+   {
+    "at": "rd8(",
+    "text": "const uint32_t channels = rd8(stream + S_CHANNELS);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + cow_divs(g, frames, rd8(stream + S_BLOCK_ALIGN)));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + cow_divs(g, frames, rd8(stream + S_BLOCK_ALIGN)));"
+   },
+   {
+    "at": "rd8(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + cow_divs(g, frames, rd8(stream + S_BLOCK_ALIGN)));"
+   },
+   {
+    "at": "rd8(",
+    "text": "decoded = ((uint32_t)(rd8(stream + S_CHANNELS) >> 1) + 1u) * frames;"
+   },
+   {
+    "at": "rd8(",
+    "text": "const int32_t per = (int32_t)((uint32_t)(rd8(stream + S_BITS) >> 3) * rd8(stream + S_BLOCK_ALIGN));"
+   },
+   {
+    "at": "rd8(",
+    "text": "const int32_t per = (int32_t)((uint32_t)(rd8(stream + S_BITS) >> 3) * rd8(stream + S_BLOCK_ALIGN));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + (uint32_t)samples);"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_SOURCE_POS) + (uint32_t)samples);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) == 3u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "decoded = rd32(stream + S_CODEC_BLOCK) * (uint32_t)(samples / 1024 + 8);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, chunk);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_DECODE), 4, stream, source, ring, chunk);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t hr = dsb(g, stream, DSB_LOCK, 7, rd32(stream + S_WRITE_POS), chunk, ptr1, bytes1, ptr2, bytes2, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr1), ring, rd32(bytes1));"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(ptr2) != 0u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "guest_copy(rd32(ptr2), ring + rd32(bytes1), rd32(bytes2));"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "dsb(g, stream, DSB_UNLOCK, 4, rd32(ptr1), rd32(bytes1), rd32(ptr2), rd32(bytes2), 0, 0, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)(((int32_t)rd32(stream + S_WRITE_POS) + (int32_t)chunk) % (int32_t)RING_BYTES));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_WRITE_POS, (uint32_t)(((int32_t)rd32(stream + S_WRITE_POS) + (int32_t)chunk) % (int32_t)RING_BYTES));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(start + T_RUN, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_SOURCE_POS) >= (int32_t)rd32(stream + S_LOOP_END))"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_SOURCE_POS) >= (int32_t)rd32(stream + S_LOOP_END))"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_LOOP_START) >= 0)"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(stream + S_SOURCE_POS, rd32(stream + S_LOOP_START) - rd32(stream + S_LOOP_END) + rd32(stream + S_SOURCE_POS));"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC) != 3u)"
+   },
+   {
+    "at": "rd8(",
+    "text": "per = (int32_t)((uint32_t)(rd8(stream + S_BITS) >> 3) * rd8(stream + S_BLOCK_ALIGN));"
+   },
+   {
+    "at": "rd8(",
+    "text": "per = (int32_t)((uint32_t)(rd8(stream + S_BITS) >> 3) * rd8(stream + S_BLOCK_ALIGN));"
+   },
+   {
+    "at": "rd32(",
+    "text": "limit = (int32_t)cow_divs(g, TAIL_BYTES, (uint32_t)per) + (int32_t)rd32(stream + S_LOOP_END);"
+   },
+   {
+    "at": "rd32(",
+    "text": "if ((int32_t)rd32(stream + S_SOURCE_POS) >= limit)"
+   },
+   {
+    "at": "rd32(",
+    "text": "if (rd32(stream + S_CODEC_HANDLE) != 0u)"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_CLOSE), 1, stream + S_CODEC_HANDLE);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(CODEC_CLOSE), 1, stream + S_CODEC_HANDLE);"
+   },
+   {
+    "at": "rd32(",
+    "text": "old_done = rd32(stream + S_DONE_B);"
+   },
+   {
+    "at": "g->",
+    "text": "g->edx = old_done;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_DONE_A, 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_DONE_B, 0xffffffffu);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(stream + S_THREAD, 0u);"
+   },
+   {
+    "at": "cow_thiscall",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_thiscall(g, COW_IMG(SND_LOCK_ENTER), lock, 0);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "cow_cdecl(g, COW_IMG(SND_REPORT_END), 2, 0u, old_done);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "cow_cdecl(g, COW_IMG(SND_REPORT_END), 2, 0u, old_done);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(start + T_RUN, 0u);"
+   }
+  ]
+ },
+ "102a2740": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "Guest*",
+    "text": "static uint32_t call_at(Guest* g, uint32_t base, uint32_t target, unsigned nargs, uint32_t a, uint32_t b, uint32_t c)"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = base;"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "case 0: return cow_cdecl(g, COW_IMG(target), 0);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "case 0: return cow_cdecl(g, COW_IMG(target), 0);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "case 1: return cow_cdecl(g, COW_IMG(target), 1, a);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "case 1: return cow_cdecl(g, COW_IMG(target), 1, a);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "case 2: return cow_cdecl(g, COW_IMG(target), 2, a, b);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "case 2: return cow_cdecl(g, COW_IMG(target), 2, a, b);"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "default: return cow_cdecl(g, COW_IMG(target), 3, a, b, c);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "default: return cow_cdecl(g, COW_IMG(target), 3, a, b, c);"
+   },
+   {
+    "at": "Guest*",
+    "text": "static uint32_t cow_sqgx_draw_model_part(Guest* g, uint32_t sp0, uint32_t model, uint32_t part_index)"
+   },
+   {
+    "at": "sp0",
+    "text": "static uint32_t cow_sqgx_draw_model_part(Guest* g, uint32_t sp0, uint32_t model, uint32_t part_index)"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t frame = sp0 - 0x30u;"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t part = rd32(model + 0x40u) + part_index * 48u;"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t material_off = rd32(part) * 12u;"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t material = rd32(rd32(model + 0x24u) + material_off);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t material = rd32(rd32(model + 0x24u) + material_off);"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t part_color = sp0 - 0x20u;"
+   },
+   {
+    "at": "sp0",
+    "text": "const uint32_t white = sp0 - 0x10u;"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(part_color + 0x0u, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(part_color + 0x0u, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(part_color + 0x4u, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(part_color + 0x4u, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(part_color + 0x8u, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(part_color + 0x8u, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(part_color + 0xcu, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(part_color + 0xcu, rd32(part + 0x1cu));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(white + 0x0u, 0x3f800000u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(white + 0x4u, 0x3f800000u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(white + 0x8u, 0x3f800000u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(white + 0xcu, 0x3f800000u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(sp0 + 4u, rd32(rd32(COW_IMG(SQGX_CONFIG)) + 0x89cu));"
+   },
+   {
+    "at": "sp0",
+    "text": "wr32(sp0 + 4u, rd32(rd32(COW_IMG(SQGX_CONFIG)) + 0x89cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(sp0 + 4u, rd32(rd32(COW_IMG(SQGX_CONFIG)) + 0x89cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "wr32(sp0 + 4u, rd32(rd32(COW_IMG(SQGX_CONFIG)) + 0x89cu));"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(sp0 + 4u, rd32(rd32(COW_IMG(SQGX_CONFIG)) + 0x89cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "target = rd32(COW_IMG(SQGX_SHARED_TARGET));"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "target = rd32(COW_IMG(SQGX_SHARED_TARGET));"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t w = rd32(model + 0x30u);"
+   },
+   {
+    "at": "g->",
+    "text": "g->esp = frame;"
+   },
+   {
+    "at": "cow_cdecl",
+    "text": "target = cow_cdecl(g, COW_IMG(SQGX_TEXTURE_ACQUIRE), 5, w, w, 4u, 0u, 1u);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "target = cow_cdecl(g, COW_IMG(SQGX_TEXTURE_ACQUIRE), 5, w, w, 4u, 0u, 1u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(COW_IMG(SQGX_SHARED_TARGET), target);"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "wr32(COW_IMG(SQGX_SHARED_TARGET), target);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(part + 0xcu, target);"
+   },
+   {
+    "at": "rd32(",
+    "text": "call_at(g, frame - 0x04u, SQGX_BIND_TEXTURE, 2, rd32(part + 0xcu), 0u, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t page = rd32(rd32(model + 0x18u) + rd32(model + 0x1cu) * 12u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t page = rd32(rd32(model + 0x18u) + rd32(model + 0x1cu) * 12u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t page = rd32(rd32(model + 0x18u) + rd32(model + 0x1cu) * 12u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "call_at(g, frame - 0x14u, SQGX_BIND_PAGES, 3, rd32(material + 0x24u), rd32(page + 0x18u), rd32(page + 0x1cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "call_at(g, frame - 0x14u, SQGX_BIND_PAGES, 3, rd32(material + 0x24u), rd32(page + 0x18u), rd32(page + 0x1cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "call_at(g, frame - 0x14u, SQGX_BIND_PAGES, 3, rd32(material + 0x24u), rd32(page + 0x18u), rd32(page + 0x1cu));"
+   },
+   {
+    "at": "rd32(",
+    "text": "call_at(g, frame - 0x20u, SQGX_SET_MATERIAL, 1, rd32(rd32(model + 0x24u) + material_off + 4u), 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "call_at(g, frame - 0x20u, SQGX_SET_MATERIAL, 1, rd32(rd32(model + 0x24u) + material_off + 4u), 0, 0);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(sp0 + 8u, 0u);"
+   },
+   {
+    "at": "sp0",
+    "text": "wr32(sp0 + 8u, 0u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "for (i = 0u; (int32_t)i < (int32_t)rd32(part + 4u); )"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t v = rd32(rd32(part + 8u) + i * 4u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t v = rd32(rd32(part + 8u) + i * 4u);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t mesh = rd32(rd32(model + 0x48u) + page_off + 0x28u) + mesh_off;"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t mesh = rd32(rd32(model + 0x48u) + page_off + 0x28u) + mesh_off;"
+   },
+   {
+    "at": "rd8(",
+    "text": "if (rd8(mesh + 0x1du) != 0u)"
+   },
+   {
+    "at": "rd32(",
+    "text": "call_at(g, frame, SQGX_SUBMESH_BEGIN, 1, rd32(mesh + 4u), 0, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "rd32(rd32(rd32(model + 0x48u) + page_off + 0x28u) + mesh_off), 4u, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "rd32(rd32(rd32(model + 0x48u) + page_off + 0x28u) + mesh_off), 4u, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "rd32(rd32(rd32(model + 0x48u) + page_off + 0x28u) + mesh_off), 4u, 0);"
+   },
+   {
+    "at": "rd32(",
+    "text": "i = rd32(sp0 + 8u);"
+   },
+   {
+    "at": "sp0",
+    "text": "i = rd32(sp0 + 8u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(sp0 + 8u, i);"
+   },
+   {
+    "at": "sp0",
+    "text": "wr32(sp0 + 8u, i);"
+   },
+   {
+    "at": "rd32(",
+    "text": "r = call_at(g, frame - 0x08u, SQGX_BIND_TEXTURE, 2, rd32(sp0 + 4u), 1u, 0);"
+   },
+   {
+    "at": "sp0",
+    "text": "r = call_at(g, frame - 0x08u, SQGX_BIND_TEXTURE, 2, rd32(sp0 + 4u), 1u, 0);"
+   }
+  ]
+ },
+ "102d7c47": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": []
+ },
+ "102d8019": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "rdf32(",
+    "text": "double sum = cow_fmul_m((double)rdf32(axis_at), vector_at);"
+   },
+   {
+    "at": "rdf32(",
+    "text": "sum = cow_fadd_r(sum, cow_fmul_m((double)rdf32((uint32_t)(axis_at + 4u * (unsigned)component)),"
+   }
+  ]
+ },
+ "102d8161": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "rdf32(",
+    "text": "double sum = fr_cw(fcw, cow_fmul_m((double)rdf32((uint32_t)(axis_at + 4u * (unsigned)order[0])),"
+   },
+   {
+    "at": "rdf32(",
+    "text": "fr_cw(fcw, cow_fmul_m((double)rdf32((uint32_t)(axis_at + 4u * (unsigned)k)),"
+   }
+  ]
+ },
+ "102da1d8": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": []
+ },
+ "102e7f5a": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": []
+ },
+ "10306a9d": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "rd32(",
+    "text": "static uint32_t box_get(uint32_t box, int field) { return rd32(box + 4u * (uint32_t)field); }"
+   },
+   {
+    "at": "wr32(",
+    "text": "static void box_set(uint32_t box, int field, uint32_t v) { wr32(box + 4u * (uint32_t)field, v); }"
+   },
+   {
+    "at": "rd32(",
+    "text": "return rd32(histogram + (uint32_t)c0 * 4u) + (((uint32_t)c1 << 5) + (uint32_t)c2) * 2u;"
+   },
+   {
+    "at": "rd16(",
+    "text": "return rd16(cell(histogram, c0, c1, c2)) != 0u;"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t histogram = rd32(rd32(cinfo + JPEG_CQUANTIZE) + JPEG_HISTOGRAM);"
+   },
+   {
+    "at": "rd32(",
+    "text": "const uint32_t histogram = rd32(rd32(cinfo + JPEG_CQUANTIZE) + JPEG_HISTOGRAM);"
+   }
+  ]
+ },
+ "103165a8": {
+  "adopted": false,
+  "detail": "returned None (fell through to the ordinary refusal)",
+  "tells": [
+   {
+    "at": "wr32(",
+    "text": "wr32(request_addr + (uint32_t)offsetof(CowSehUnwindRequest, target_frame), target_frame);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(request_addr + (uint32_t)offsetof(CowSehUnwindRequest, target_ip),"
+   },
+   {
+    "at": "COW_IMG",
+    "text": "COW_IMG(COW_ADDR_SEH_UNWIND_RESUME));"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(request_addr + (uint32_t)offsetof(CowSehUnwindRequest, exception_record), 0u);"
+   },
+   {
+    "at": "wr32(",
+    "text": "wr32(request_addr + (uint32_t)offsetof(CowSehUnwindRequest, return_value), 0u);"
+   }
+  ]
+ }
+}

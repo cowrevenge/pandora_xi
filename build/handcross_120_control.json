@@ -1,0 +1,60 @@
+{
+ "claimed": [
+  "100dc040",
+  "100dc080",
+  "100dc090"
+ ],
+ "clean": [
+  "100dc040",
+  "100dc080",
+  "100dc090"
+ ],
+ "results": {
+  "attributable": [
+   true,
+   "3/3 adopting rows adopt ONLY with the rule"
+  ],
+  "can-fail": [
+   true,
+   "25 installed gold identical both ways, plus 60 wider installed units unmoved (the rule is not load-bearing for any of them)"
+  ],
+  "compile": [
+   true,
+   "0 failing compile attempt(s): []"
+  ],
+  "no-drift": [
+   true,
+   "25 installed gold render identical both ways, 0 moved []"
+  ],
+  "population": [
+   true,
+   "3 of 19 class rows adopt and classify clean"
+  ],
+  "predicate": [
+   true,
+   "0 problem(s): []"
+  ],
+  "shape": [
+   true,
+   "0 problem(s): []"
+  ]
+ },
+ "why": {
+  "100dc210": "no cow_fn_<e>(Guest*) body",
+  "101b3f70": "no cow_fn_<e>(Guest*) body",
+  "101b40d0": "no cow_fn_<e>(Guest*) body",
+  "101b4140": "no cow_fn_<e>(Guest*) body",
+  "101b41a0": "no cow_fn_<e>(Guest*) body",
+  "101b41f0": "no cow_fn_<e>(Guest*) body",
+  "10247960": "no cow_fn_<e>(Guest*) body",
+  "102480e0": "no cow_fn_<e>(Guest*) body",
+  "102a2740": "no cow_fn_<e>(Guest*) body",
+  "102d7c47": "no cow_fn_<e>(Guest*) body",
+  "102d8019": "no cow_fn_<e>(Guest*) body",
+  "102d8161": "no cow_fn_<e>(Guest*) body",
+  "102da1d8": "no cow_fn_<e>(Guest*) body",
+  "102e7f5a": "no cow_fn_<e>(Guest*) body",
+  "10306a9d": "no cow_fn_<e>(Guest*) body",
+  "103165a8": "no cow_fn_<e>(Guest*) body"
+ }
+}

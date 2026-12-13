@@ -5888,3 +5888,14 @@ CYyVbMng,0x0,4,pointer,,,,,3,1003b080,name:prefix|oracle,vtable0|load:wr32|carri
 CYyVbMng,0x4,4,int,,,,,2,1003b080,name:prefix|oracle,addr|arith(+-~)|load:rd32|wr32|carried,2,4
 CYyVbMng,0x8,4,pointer,,,,,3,1003b080,name:prefix|oracle,addr|load:rd32|wr32|carried,2,4
 CYyVbMng,0x1c,4,int,,,,,1,1003b4a0,oracle,addr|arith(+~)|load:rd32|wr32|carried,1,4
+CowFrameNetClock,0x00,4,int,,tick_last,vendor:structs.h,,3,100dbe50,vendor:structs.h,store:f_100dbe50@0x100dbe8a|store:f_100dbf20@0x100dbf3d|load:f_100dbf20@0x100dbf30,0,4
+CowFrameNetClock,0x04,4,int,,frame_ms_copy,vendor:structs.h,,3,100dbeb0,vendor:structs.h,copy:[clock+0x10]->here@0x100dbedd-0x100dbe80,0,4
+CowFrameNetClock,0x08,4,int,,ms_since_frame,vendor:structs.h,,3,100dc040,vendor:structs.h,store:f_100dbeb0@0x100dbed5|load:f_100dbfe0@0x100dbffa|return:f_100dc040@0x100dc045|xi-on-anything host/frame.c:293,0,4
+CowFrameNetClock,0x0c,4,int,,seconds,vendor:structs.h,,3,100dc080,vendor:structs.h,inc:f_100dbf20@0x100dbfb1|set:f_100dbe30@0x100dbe42|return:f_100dc080,0,4
+CowFrameNetClock,0x10,4,int,,ms_accum,vendor:structs.h,,3,100dc090,vendor:structs.h,add:f_100dbf20@0x100dbf9a|sub-1000-loop@0x100dbfa9-0x100dbfbf|zero:f_100dbe30@0x100dbe44,0,4
+CowFrameNetClock,0x18,4,int,,,code,,2,100dbfe0,vendor:structs.h,indexed word of sample[10]@0x100dbffe-0x100dc004 (array head; no array member in classes.h),0,4
+CowFrameNetClock,0x40,1,int,,,code,,2,100dbfe0,vendor:structs.h,indexed byte of sample_taken[10]@0x100dbff2/0x100dc01e (array head),0,1
+CowFrameNetClock,0x4a,1,int,,,code,,1,100dbe50,vendor:structs.h,opaque_4a[2]; no conversion has read these two bytes,0,1
+CowFrameNetClock,0x4c,4,int,,tick_wrap_count,vendor:structs.h,,3,100dc210,vendor:structs.h,inc+store:f_100dc210@0x100dc233-0x100dc234|clear:f_100dc1f0|return:f_100dc250,0,4
+CowFrameNetClock,0x50,4,int,,tick_ms,vendor:structs.h,,3,100dc210,vendor:structs.h,load:f_100dc210@0x100dc21b|store@0x100dc222|store@0x100dc23d|return:f_100dc260,0,4
+CowFrameNetClock,0x54,4,int,,marked_alive,vendor:structs.h,,3,100dbeb0,vendor:structs.h,set1:f_100dbeb0@0x100dbee8|clear:f_100dbe50|return:f_100dc050,0,4

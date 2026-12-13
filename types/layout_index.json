@@ -6395,6 +6395,63 @@
    "name": "field_0x3c"
   }
  },
+ "CowFrameNetClock": {
+  "0x0": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "tick_last"
+  },
+  "0x10": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "ms_accum"
+  },
+  "0x18": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x18"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "frame_ms_copy"
+  },
+  "0x40": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x40"
+  },
+  "0x4a": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4a"
+  },
+  "0x4c": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "tick_wrap_count"
+  },
+  "0x50": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "tick_ms"
+  },
+  "0x54": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "marked_alive"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "ms_since_frame"
+  },
+  "0xc": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "seconds"
+  }
+ },
  "FDtCondition": {
   "0x18": {
    "c_type": "uint32_t",
