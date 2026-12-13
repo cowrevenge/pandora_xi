@@ -1459,12 +1459,21 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                     # refused before), so there is no shipped verdict to preserve here and no reason to
                     # hand the callee a pointer we invented - it dereferences it and the row comes back
                     # blocks=0/N clean=0. Refuse, and name the register that is missing.
+                    # PASS 85: separate the two causes. `getattr(reg_fallback, 'why', '')` is empty
+                    # when no hook was passed at all, which made 631 of 631 rows in this class report 'no
+                    # reason recorded' and hid the fact that the bridge path simply never consulted it. A
+                    # refusal with no cause is a defect on its own, so say which of the two it was.
+                    if reg_fallback is None:
+                        _why85 = ('this call path passes no machine-input hook, so the caller\'s own '
+                                  'in_/machine_ parameter for it was never considered')
+                    else:
+                        _why85 = (getattr(reg_fallback, 'why', '')
+                                  or 'the hook was called and recorded no reason (a defect in the hook)')
                     return None, ('callee register input %s has no value the caller can name '
                                           '(%s), and this call was enabled by aligning the block-entry '
                                           'selector, so 0u would be invented state rather than '
                                           'preserved behaviour'
-                                          % (pn, getattr(reg_fallback, 'why', '')
-                                             or 'no reason recorded'))
+                                          % (pn, _why85))
                 vals.append('0u')
                 notes.append('gives the callee 0u for its register input %s (the call helper never '
                              'modelled it, so the caller has no such value)' % reg)
@@ -4851,8 +4860,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        % (tgt, ent['name'], len(values), ' as a tail call' if is_tail else ''))
         # PASS 78: tell conv_args this is a tail bridge so it can name the callee's stack words from our own
         # frame. A CALL bridge keeps pushed=None and behaves exactly as before - new evidence only ADDS.
+        # PASS 85: the bridge path was the ONLY conv_args caller not handed the machine-input hook, so a
+        # bridge whose callee declares in_<reg> refused even when this unit already holds that register as
+        # its own in_/machine_ parameter (build/diagnose_hook_85.py measured calls=1 with_fallback=0 here
+        # against calls=9 with_fallback=9 on the direct path). Same hook, same safety: it is consulted only
+        # under strict_inputs and only after the caller's declared/assigned lookup failed, so nothing that
+        # ships today changes its text.
         _conv = conv_args(ent, supplied, tgt, 'bridge',
-                          pushed=([] if is_tail else None), tail_frame=bool(is_tail))
+                          pushed=([] if is_tail else None), tail_frame=bool(is_tail),
+                          reg_fallback=_machine_reg_input)
         if _conv is None:
             problems.append('bridge target 0x%x reads/writes machine registers (n_in %s, n_outs %s)'
                             ': %s'
