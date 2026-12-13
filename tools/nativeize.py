@@ -3925,6 +3925,35 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     def callN_sub(helper, tgt, tail, tail_semi=True, in_return=False):
         # `tail_semi` is only consulted by the cow_tailcall branch: it says whether the guest's
         # ';' follows the call, which is what makes a `return` we write here a legal statement.
+        if isinstance(tgt, str):
+            # PASS 82: a COMPUTED target. There is no registry entry to consult and no constant to name,
+            # so this is the same compromise the file already makes for a non-native constant address just
+            # below (raw_helper_plan, pass 34) and for an indirect bridge (bridge_sub, pass 80): call it
+            # through a function pointer, and record what did not travel instead of inventing it.
+            _pl82 = raw_helper_plan(helper, tail)
+            if _pl82 is None:
+                return None
+            _exp82, _drop82 = _pl82
+            _x82, _nc82 = [], 0
+            for _a82 in _exp82:
+                if forward_is_ptr(_a82, out) and '(uintptr_t)' not in _a82:
+                    _x82.append('(uint32_t)(uintptr_t)(%s)' % _a82)
+                    _nc82 += 1
+                else:
+                    _x82.append(_a82)
+            _proto82 = ', '.join(['uint32_t'] * len(_x82)) or 'void'
+            _show82 = ' '.join(tgt.split())[:80]
+            hazards.append(
+                'indirect %s to a COMPUTED target (%s) became a call through a function pointer, the form '
+                'this file already uses for a non-native constant address and for an indirect bridge. The '
+                'value is a real pointer in the 32-bit judge build; what the guest also put in the registers '
+                'this helper fills - %s - does NOT travel through a C call and was dropped rather than '
+                'invented, so the judge decides the row. %s'
+                % (helper, _show82, ', '.join(_drop82)[:120],
+                   ('%d argument(s) crossed to integers.' % _nc82) if _nc82
+                   else 'no argument needed a crossing'))
+            return '((uint32_t (*)(%s))(uintptr_t)(%s))(%s)' % (
+                _proto82, tgt, ', '.join(_x82))
         ent = registry.get('%08x' % tgt)
         if not ent:
             # Pass 34: the cdecl family already answers this with a raw-address call over the constant and a
@@ -6029,6 +6058,57 @@ def find_bridge_sites(text):
             yield tgt, vals, [a.strip() for a in args[4:7]], False, m.start(), j + 1
 
 
+def call_site_indirect_plan(helper, args, body=None):
+    """Accept a positional guest-call helper whose TARGET is a run-time value, or None to refuse it.
+
+    THE RELATIONSHIP THAT MATTERS: pass 49 already renders a call through a runtime target, and it does
+    it BETTER - indirect_helper_plan (nativeize.py:867) splits the site into arguments to pass plus
+    register values to forward, so the callee still gets ecx/edx/eax. My first version here fired first
+    (find_call_sites runs in an earlier position) and PREEMPTED it, emitting a one-argument call where
+    pass 49 emitted a two-argument one - can-fail caught it on 10001000/100014a0/100016c0, which the rule
+    should never have touched. So this plan ASKS pass 49 and stands down whenever pass 49 claims the site:
+    the rule below is the RESIDUE, not a competing path.
+
+    The caller has already checked args[0] is the guest pointer. Returning the value list here means
+    find_call_sites yields the site only if the plan that will render it agrees - a site yielded and then
+    refused downstream leaves the tell in the body and the unit unshipped, which is how a pass quietly
+    releases nothing while its census looks improved.
+
+    Refused on purpose:
+      - cow_tailcall: a jmp, not a call. Its outputs are the registers the guest left behind; through a C
+        function pointer those are gone, and a tail whose result we dropped silently is worse than a
+        refused unit.
+      - a LITERAL target: the literal path owns constants. If one survived, we mis-read the pushes, and
+        pretending it is "an unnameable target" would ship the mis-read (the lesson of pass 80 hunk E).
+      - anything pass 49 handles (see above).
+      - any target or argument still carrying guest plumbing: the crossing must be provable in the body.
+    """
+    if helper == 'cow_tailcall' or helper == 'cow_thiscall_tail':
+        return None
+    if len(args) < 3:
+        return None
+    tgt = args[1].strip()
+    if not tgt:
+        return None
+    if re.fullmatch(r'(?:COW_IMG\(\s*)?(?:0[xX][0-9a-fA-F]+|[0-9]+)[uU]?(?:\s*\))?', tgt):
+        return None                      # literal: the literal path's business
+    if _PLUMB.search(tgt):
+        return None
+    rest = args[2:]
+    if not rest:
+        return None
+    for _a in rest:
+        if _PLUMB.search(_a):
+            return None
+    # pass 49 owns a target it can name as a local/global, and forwards the register slots while doing it
+    try:
+        if indirect_helper_plan(helper, tgt, rest, body) is not None:
+            return None
+    except Exception:                                            # noqa: BLE001
+        return None                      # if its predicate cannot be asked, do not compete with it
+    return rest
+
+
 def find_call_sites(text):
     """Every positional guest-call helper with a CONSTANT target -> (helper, target, args, span).
 
@@ -6065,12 +6145,18 @@ def find_call_sites(text):
             if not args or args[0].strip() != 'g':
                 continue
             mt = re.fullmatch(r'COW_IMG\(\s*0x([0-9a-fA-F]+)u?\s*\)', args[1].strip())
-            if not mt:
-                continue                       # an indirect target is the next pass
-            # args[2:] is (self,) + count + explicit values; drop the argument COUNT, which is the
-            # helper's own bookkeeping and not a value
-            rest = args[2:]
-            yield helper, int(mt.group(1), 16), rest, m.start(), j + 1
+            if mt:
+                # args[2:] is (self,) + count + explicit values; drop the argument COUNT, which is the
+                # helper's own bookkeeping and not a value
+                yield helper, int(mt.group(1), 16), args[2:], m.start(), j + 1
+                continue
+            # PASS 82: the indirect target find_call_sites used to drop here ("an indirect target is the
+            # next pass"). Yielded as the EXPRESSION, and only if the plan that will render it agrees;
+            # callN_sub turns a string target into a call through a function pointer.
+            _plan82 = call_site_indirect_plan(helper, args, text)
+            if _plan82 is None:
+                continue
+            yield helper, args[1].strip(), _plan82, m.start(), j + 1
 
 
 CALL0 = re.compile(r'\b(cow_stdcall|cow_cdecl|cow_thiscall|cow_thiscall_cdecl)\(\s*g\s*,\s*'
