@@ -93,11 +93,13 @@ and not yet judged.
 
 def main():
     text = io.open(PATH, encoding='utf-8', newline='').read()
+    # BLOCK carries both markers, so the replace path must not keep the OLD END as well - the first
+    # version of this writer counted BEGIN once and END twice and died on its own assert.
+    inner = BLOCK.split(BEGIN, 1)[1].split(END, 1)[0]
     if BEGIN in text and END in text:
         pre, rest = text.split(BEGIN, 1)
         _old, post = rest.split(END, 1)
-        post = END + post
-        new = pre + BLOCK.strip('\n') + '\n' + post.lstrip('\n')
+        new = pre + BEGIN + inner + END + post
         print('replaced existing section')
     else:
         new = text.rstrip('\n') + '\n\n' + BLOCK.strip('\n') + '\n'

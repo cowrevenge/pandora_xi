@@ -3230,14 +3230,16 @@ AND every address they name is now installed - a selected re-ask rather than a s
 of pass 56 (a blanket re-ask shipped 20 of 300; this selection shipped 515 of 681 asked). Waves, each
 committed and pushed: callees 31 kept (1 listed: 0x101a0730 still holds an `sp0` slot, so the classifier is
 right to call it not native) + 41 dependents, then 205, then 308, then 2 - **587 units in
-build/released_59.json**, all gated at x64 and x86 plus the classifier, with 2 units withdrawn-and-listed in
-notes/PASS59_LISTED.csv against their vendor lifts.
+build/released_59.json**, all gated at x64 and x86 plus the classifier, with 3 units withdrawn-and-listed in
+notes/PASS59_LISTED.csv against their vendor lifts (all three for the same reason: they still hold an `sp0`
+slot, which the classifier is right to refuse).
 
 ### What is left, priced for the next pass rather than guessed at
 
-Re-running the scan after the harvest says the lane is **empty: 0 sole-gating callees transpile clean**, and
-the row count with only-wait clauses fell from 570 to 8 while 562 rows still name a callee that has not
-shipped. So this class no longer yields to installation; what remains of it is gated on the rules below,
+Re-running the scan after the harvest says the lane is **empty: 0 sole-gating callees transpile clean**. Of
+the 570 census rows whose clauses are ALL waits, 562 still name a callee that has not shipped, and the last
+4 were asked (2 of them shipped). So this class no longer yields to installation; what remains of it is
+gated on the rules below,
 each with the rows it holds (from build/price_callees_59.py's honest-wait census):
 
 | what still refuses the callee | rows gated |
