@@ -1785,6 +1785,43 @@ def callee_param_frame_offset(entry, name):
     return out
 
 
+def reverse_tail_eax_proof(callee, callee_entry, unit_ret):
+    """Can a VOID callee still supply the value this unit has to return? ('declared'|'never-written', why) or (None, '').
+
+    A tail is a jmp, so what this unit returns is the guests eax AFTER the callees ret. When the callee
+    declares void it hands us none of those 32 bits directly - which is why this direction was refused - but two
+    authorities already in this file say what that word is, and they are the same two pass 113 had to be taught
+    to union:
+
+      'declared'       the callee declares `out_eax`: the tail-output path passes THIS UNITS OWN parameter to it
+                       (out_regs becomes `uint32_t *out_eax` at :5293, seeded and copied back by the shim at
+                       :6985), so after the jmp the value is in a word we hold;
+      'never-written'  callee_never_writes_reg proves the callee does not touch eax at all, so the register
+                       keeps the value it had at this site - the one the shim seeded from the Guest at entry, or
+                       the one this unit stored itself through `g->eax = X` (the rewrite renders that as
+                       `*out_eax = X`).
+
+    Fail closed in every other case: no callee, no header, a callee that is not the void direction, or a callee
+    that writes eax without declaring where. This is its own function so its control can switch EXACTLY this
+    decision off and reproduce the pre-pass refusal, with nothing else in the file perturbed.
+    """
+    if not isinstance(callee, dict) or unit_ret == 'void':
+        return None, ''
+    if (callee.get('ret') or 'u32') != 'void':
+        return None, ''                      # the ordinary direction - not this rules to answer
+    ps = callee_params(callee.get('header'), callee.get('name'))
+    if ps is None:
+        return None, ''                      # nothing says what it declares, so nothing is proved
+    if 'out_eax' in set(ps):
+        return 'declared', ('it declares out_eax, so it writes the word we hand it: the tail-output path '
+                            'passes this units own parameter, which the shim seeds and copies back')
+    if callee_never_writes_reg(callee, callee_entry, 'eax'):
+        return 'never-written', ('it provably never writes eax (no out_ parameter, no assignment in its own '
+                                 'unit), so the register keeps the value it had at this site: the one the shim '
+                                 'seeded from the Guest at entry, or the one this unit stored through *out_eax')
+    return None, ''
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False):
@@ -5054,6 +5091,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # PASS 88: registers the callee provably does not write. Defined here so every later branch of
         # this function sees the same value whether or not the tail path ran.
         _tail_survive = set()
+        # PASS 115: the reverse direction pass 95 named and left unpriced ("Admitting it needs a
+        # register-survival proof plus the shim-seeded out_eax, which is a different rule"). Take the decision
+        # BEFORE the pass-61/113 block: that block reads out_regs to decide which pointers to hand over, so if
+        # eax is to be written by a callee that declares out_eax, it has to be owed by then. Placement is part
+        # of the rule - pass 112 wrote a correct rule in the wrong station and it fired on nothing.
+        _rev115 = None
+        _rev115why = ''
+        if helper == 'cow_tailcall':
+            _rev115, _rev115why = reverse_tail_eax_proof(ent, '%08x' % tgt, ret_kind)
+            if _rev115:
+                # declare the word on this unit: out_regs is the set the signature loop turns into
+                # `uint32_t *out_<reg>` (:5293) and the shim into a seeded, copied-back local (:6985)
+                out_regs.add('eax')
         if helper == 'cow_tailcall' and out_regs:
             _cp61 = callee_params(ent.get('header'), ent.get('name'))
             if _cp61 is not None:
@@ -5192,6 +5242,21 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # promises, because the guest read that from eax after the callee's ret - and a native
             # unit has no such register left to read. Shipping it would look fine until a judge state
             # noticed, which is the definition of a guess.
+            if _rev115:
+                hazards.append(
+                    'tail call to 0x%x (%s): the callee returns void but this unit must return %s, and eax '
+                    'after its ret is still known - %s. So the native form is the call followed by '
+                    '`return *out_eax`, with out_eax declared on this unit for exactly that reason. A tail is '
+                    'a jmp, so nothing else could supply the value; if this proof ever stops holding the row '
+                    'falls back to the refusal this comment replaces' % (tgt, ent['name'], ret_kind, _rev115why))
+                # ONE form for both placements, deliberately not keyed on `in_return`. Where the lift already
+                # wrote `return cow_tailcall(...)`, this files own splice-time guard (:5604, which re-checks
+                # the LIVE text) drops my `return` and the lifts stays, so both contexts end up reading
+                # `return (f(), *out_eax);`. The flag alone was not enough: on two of the 26 rows (103277d0,
+                # 10328070) a station handed in_return=False for a span whose emitted line plainly began with
+                # a return, and x64 then said `returning void from a function with incompatible result type` -
+                # which is why the comma expression is parenthesised and the return is left to the guard.
+                return 'return (%s, *out_eax)' % _call
             problems.append('a tail call to 0x%x cannot give this unit what it must return (the '
                             'callee returns %s, this unit returns %s)' % (tgt, _cret, ret_kind))
             return None

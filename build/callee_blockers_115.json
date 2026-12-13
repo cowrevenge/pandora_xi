@@ -1,0 +1,239 @@
+{
+ "reasons": {
+  "offset NxX not typed on CTkMenuMng": 3,
+  "callee NxX declares N input(s), the call site supplies N (cow_thiscall_cdecl)": 1,
+  "class YyMcb not typed": 2,
+  "an indirect bridge with a LITERAL target (COW_IMG(NxXu)) survived: the site disagrees with the callee by more ": 4,
+  "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl": 1,
+  "caller word spN+NxX used as both double and uintN_t": 1,
+  "callee NxX not native yet (cow_thiscall_cdecl)": 2,
+  "g->esp used beyond a push or a slot (the walk could not place it either)": 2,
+  "no cow_fn_<e>(Guest*) body": 3,
+  "parentheses do not balance after the rewrite (open N, close N) - a call rewrite consumed the wrong span, so th": 1,
+  "callee NxX reads/writes machine registers (n_in N, n_outs N): the callee declares arg_NxX, out_edx and callee ": 1,
+  "callee NxX reads/writes machine registers (n_in N, n_outs N): the callee declares argN, in_eax, in_ecx, in_edx": 1,
+  "callee NxX not native yet (cow_cdecl)": 2,
+  "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ouble dN; dN = frnd(g, ar": 1,
+  "callee NxX not native yet (cow_call_regs)": 2,
+  "bridge target NxX not native yet": 1,
+  "callee NxX reads/writes machine registers (n_in N, n_outs N): the callee declares spN and callee parameter spN": 1,
+  "bridge target NxX declares N input(s), the bridge hands N": 1,
+  "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[(pnx_spN +": 1,
+  "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[spN + (-N)": 1,
+  "a tail call to NxX leaves N register output(s) for this unit to fill (eax, ecx, edx, esi), but the callee does": 1,
+  "the body reads the register esi with nothing declaring it before the use (a pass removed or never emitted its ": 1,
+  "writes [spN], the return address": 1,
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru": 1,
+  "bridge target NxX reads/writes machine registers (n_in N, n_outs N): the callee declares eax, edx, in_edx, r, ": 1,
+  "guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[": 1,
+  "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ c": 1,
+  "xN N-bit access not modelled (rdfN/wrfN): there is no N-bit long double on the xN target (docs/FLOAT_RULE.md r": 2
+ },
+ "detail": [
+  [
+   "101601d0",
+   "refused",
+   "offset 0x82 not typed on CTkMenuMng"
+  ],
+  [
+   "100d9b20",
+   "refused",
+   "callee 0x1018fc40 declares 1 input(s), the call site supplies 12 (cow_thiscall_cdecl)"
+  ],
+  [
+   "100384b0",
+   "refused",
+   "class YyMcb not typed"
+  ],
+  [
+   "10080dc0",
+   "refused",
+   "an indirect bridge with a LITERAL target (COW_IMG(0x10076830u)) survived: the site disagrees with the callee by more than the over-supply bound, so th"
+  ],
+  [
+   "102abee0",
+   "refused",
+   "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl(g, param_2, 4u, ebp, ebx, edi, param_3)"
+  ],
+  [
+   "1015f3e0",
+   "refused",
+   "offset 0xaa not typed on CTkMenuMng"
+  ],
+  [
+   "1031f6a5",
+   "refused",
+   "caller word sp0+0x4 used as both double and uint32_t"
+  ],
+  [
+   "10316efb",
+   "refused",
+   "callee 0x10321ee0 not native yet (cow_thiscall_cdecl)"
+  ],
+  [
+   "1000fa80",
+   "refused",
+   "g->esp used beyond a push or a slot (the walk could not place it either)"
+  ],
+  [
+   "102d8019",
+   "refused",
+   "no cow_fn_<e>(Guest*) body"
+  ],
+  [
+   "10067cd0",
+   "refused",
+   "parentheses do not balance after the rewrite (open 68, close 69) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped "
+  ],
+  [
+   "1031454a",
+   "refused",
+   "callee 0x1031f64b reads/writes machine registers (n_in 0, n_outs 1): the callee declares arg_0xa, out_edx and callee parameter arg_0xa has no pushed w"
+  ],
+  [
+   "1019fd50",
+   "refused",
+   "callee 0x101a03d0 reads/writes machine registers (n_in 6, n_outs 3): the callee declares arg2, in_eax, in_ecx, in_edx, in_esi, machine_edx, machine_es"
+  ],
+  [
+   "10291c80",
+   "refused",
+   "callee 0x10291c80 not native yet (cow_cdecl)"
+  ],
+  [
+   "10321ee0",
+   "refused",
+   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ouble d1; d1 = frnd(g, arg_0x4); xi_fpush(pnx_st, pnx_top, d1); r"
+  ],
+  [
+   "10325a60",
+   "refused",
+   "callee 0x103266a5 not native yet (cow_call_regs)"
+  ],
+  [
+   "1015dd50",
+   "refused",
+   "bridge target 0x101185c0 not native yet"
+  ],
+  [
+   "1015fa00",
+   "refused",
+   "callee 0x1015e7e0 reads/writes machine registers (n_in 0, n_outs 0): the callee declares sp0 and callee parameter sp0 is neither a register slot we mo"
+  ],
+  [
+   "10029450",
+   "refused",
+   "bridge target 0x10312031 declares 4 input(s), the bridge hands 6"
+  ],
+  [
+   "100295a0",
+   "refused",
+   "class YyMcb not typed"
+  ],
+  [
+   "10184c90",
+   "refused",
+   "an indirect bridge with a LITERAL target (COW_IMG(0x10177420u)) survived: the site disagrees with the callee by more than the over-supply bound, so th"
+  ],
+  [
+   "10184fe0",
+   "refused",
+   "an indirect bridge with a LITERAL target (COW_IMG(0x10177420u)) survived: the site disagrees with the callee by more than the over-supply bound, so th"
+  ],
+  [
+   "10185ca0",
+   "refused",
+   "an indirect bridge with a LITERAL target (COW_IMG(0x10177420u)) survived: the site disagrees with the callee by more than the over-supply bound, so th"
+  ],
+  [
+   "1004a870",
+   "refused",
+   "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[(pnx_sp0 + (-20))); cow_thiscall(g, xi_ld32(XI_PTR"
+  ],
+  [
+   "1004e630",
+   "refused",
+   "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[sp0 + (-16))); t6 = cow_thiscall(g, xi_ld32(XI_PTR"
+  ],
+  [
+   "101e4470",
+   "refused",
+   "a tail call to 0x1015e350 leaves 4 register output(s) for this unit to fill (eax, ecx, edx, esi), but the callee does not declare all of them as out_ "
+  ],
+  [
+   "100d7450",
+   "refused",
+   "the body reads the register esi with nothing declaring it before the use (a pass removed or never emitted its declaration)"
+  ],
+  [
+   "100dc080",
+   "refused",
+   "no cow_fn_<e>(Guest*) body"
+  ],
+  [
+   "100dc090",
+   "refused",
+   "no cow_fn_<e>(Guest*) body"
+  ],
+  [
+   "100e8440",
+   "refused",
+   "callee 0x100fc3b0 not native yet (cow_cdecl)"
+  ],
+  [
+   "1015af60",
+   "refused",
+   "writes [sp0], the return address"
+  ],
+  [
+   "101185c0",
+   "refused",
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in"
+  ],
+  [
+   "101a0750",
+   "refused",
+   "bridge target 0x101be670 reads/writes machine registers (n_in 4, n_outs 2): the callee declares eax, edx, in_edx, r, out_eax, out_edx and callee param"
+  ],
+  [
+   "10123970",
+   "refused",
+   "guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[t_edx = edx; return cow_tailcall(g, arg_"
+  ],
+  [
+   "10160250",
+   "refused",
+   "offset 0x82 not typed on CTkMenuMng"
+  ],
+  [
+   "10252400",
+   "refused",
+   "callee 0x100384b0 not native yet (cow_call_regs)"
+  ],
+  [
+   "1027ddb0",
+   "refused",
+   "callee 0x10316efb not native yet (cow_thiscall_cdecl)"
+  ],
+  [
+   "102ef28c",
+   "refused",
+   "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32"
+  ],
+  [
+   "1031383d",
+   "refused",
+   "x87 80-bit access not modelled (rdf80/wrf80): there is no 80-bit long double on the x64 target (docs/FLOAT_RULE.md rule 5)"
+  ],
+  [
+   "10316e4d",
+   "refused",
+   "x87 80-bit access not modelled (rdf80/wrf80): there is no 80-bit long double on the x64 target (docs/FLOAT_RULE.md rule 5)"
+  ],
+  [
+   "103266a5",
+   "refused",
+   "g->esp used beyond a push or a slot (the walk could not place it either)"
+  ]
+ ]
+}
