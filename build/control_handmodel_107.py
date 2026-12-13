@@ -214,10 +214,17 @@ for e in adopted:
     d = os.path.join(ROOT, 'build', 'c107', e)
     shutil.rmtree(d, ignore_errors=True)
     os.makedirs(d, exist_ok=True)
-    stem = 'cow_%s' % e
-    open(os.path.join(d, '%s.h' % stem), 'w', encoding='utf-8', newline='\n').write(r[1])
+    # the header's FILE NAME is what the unit includes, and the rule reports it in its registry signature; the
+    # arm must trust that, not re-guess a stem (an old `cow_<e>.h` guess made this arm fail on rows the
+    # producer ships fine)
+    hdr_name = (r[4] or {}).get('header') if len(r) > 4 and isinstance(r[4], dict) else None
+    hdr_name = hdr_name or re.search(r'#include\s+"([^"]+)"', r[0]).group(1)
+    stem = os.path.splitext(hdr_name)[0]
+    open(os.path.join(d, hdr_name), 'w', encoding='utf-8', newline='\n').write(r[1])
     open(os.path.join(d, '%s.c' % stem), 'w', encoding='utf-8', newline='\n').write(r[0])
-    for inc in set(re.findall(r'#include\s+"([^"]+)"', r[0])):
+    for inc in set(re.findall(r'#include\s+"([^"]+)"', r[0] + r[1])):
+        if inc == hdr_name:
+            continue
         s = NZ._header_index().get(os.path.basename(inc))
         if s and os.path.exists(s):
             shutil.copy2(s, os.path.join(d, os.path.basename(inc)))

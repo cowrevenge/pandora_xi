@@ -1,25 +1,21 @@
 {
  "ship": [
   "100dbe30",
+  "100dbe50",
   "100dbf00",
+  "100dc060",
+  "100dc150",
+  "102d7ef1",
   "102d8be9"
  ],
  "refuse": [
   [
    "100083b0",
-   "hand-written model, 5 name(s) still to type in types/fields.csv: COW_COUNTED_FLAGS_ACTIVE, CowCountedObj, CowCounter, cow_counted_obj_h, o"
-  ],
-  [
-   "100dbe50",
-   "hand-written model, 1 name(s) still to type in types/fields.csv: COW_ADDR_FRAME_NET_CLOCK_OBJ"
+   "hand-written model, 4 name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h, o"
   ],
   [
    "100dc040",
    "no cow_fn_<e>(Guest*) body"
-  ],
-  [
-   "100dc060",
-   "hand-written model, 1 name(s) still to type in types/fields.csv: COW_NET_CLOCK_MS_PER_SECOND"
   ],
   [
    "100dc080",
@@ -28,10 +24,6 @@
   [
    "100dc090",
    "no cow_fn_<e>(Guest*) body"
-  ],
-  [
-   "100dc150",
-   "hand-written model, 1 name(s) still to type in types/fields.csv: COW_NET_CLOCK_SAMPLES"
   ],
   [
    "100dc210",
@@ -72,10 +64,6 @@
   [
    "102d7c47",
    "no cow_fn_<e>(Guest*) body"
-  ],
-  [
-   "102d7ef1",
-   "hand-written model, 1 name(s) still to type in types/fields.csv: RT_INLINE"
   ],
   [
    "102d8019",
