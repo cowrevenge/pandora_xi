@@ -2713,19 +2713,30 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         #    buffer is not the guest stack and does not share its alignment, which is a hazard the
         #    judge is entitled to reject.
         for m in reversed(list(re.finditer(
-                r'^\s*const\s+uint32_t\s+(\w+)\s*=\s*\(\s*(?:sp0|g->esp)\s*-\s*'
-                r'(0x[0-9a-f]+|\d+)u?\s*\)\s*&\s*~\s*(0x[0-9a-f]+|\d+)u?\s*;\s*$',
+                r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=\s*\(\s*(?:sp0|g->esp)\s*-\s*'
+                r'(0x[0-9a-f]+|\d+)u?\s*\)\s*&\s*(~)?\s*(0x[0-9a-f]+|\d+)u?\s*;\s*$',
                 text, flags=re.M))):
-            a, mask = const_int(m.group(2)), const_int(m.group(3))
+            a, mask = const_int(m.group(2)), const_int(m.group(4))
             if a is None or mask is None:
                 continue
+            if m.group(3):
+                keep = ~mask
+            else:
+                # PASS 66: the lift writes the mask POSITIVE, `uint32_t sp1 = (sp0 - 0x4u) &
+                # 0xfffffff8u`, rise's aligned rebase of esp after its saves. It is a constant
+                # displacement out of sp0 only when the mask clears a run of low bits, i.e. it is
+                # ~(a-1) for a power of two; any other mask depends on the guest address itself and
+                # is left to the refusal below, unchanged.
+                keep = mask - (1 << 32) if mask >= (1 << 31) else mask
+                if keep == 0 or (~keep) & (~keep + 1):
+                    continue
             base = _esp_at[min(text.count('\n', 0, m.start()), len(_esp_at) - 1)]
-            off = (base - a) & ~mask
+            off = (base - a) & keep
             frame_ptr[m.group(1)] = off
             frame_used[0] = True
-            hazards_frame.append('aligned frame pointer %s = (sp0-0x%x) & ~0x%x: the native buffer '
+            hazards_frame.append('aligned frame pointer %s = (sp0-0x%x) & %s0x%x: the native buffer '
                                  'is not the guest stack, so the alignment is ours, not the games'
-                                 % (m.group(1), a, mask))
+                                 % (m.group(1), a, '~' if m.group(3) else '', mask))
             text = (text[:m.start()]
                     + '    const unsigned char *%s = pnx_sp0 + (%d);' % (m.group(1), off)
                     + text[m.end():])
@@ -2890,11 +2901,27 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     disp = 0 if not dtxt else const_int(dtxt)
                     if disp is None:
                         return m.group(0)
-                    off = (0 if which == 'sp0' else base_esp)
+                    if which == 'sp0':
+                        off = 0
+                    elif which == 'g->esp':
+                        off = base_esp
+                    else:
+                        # PASS 66: a name rule 2 bound (the rebased sp1) is this same buffer at a
+                        # constant displacement, so a use of it as a VALUE folds the way sp0 does -
+                        # that is what the g->esp writes, the g->ebp writes and the (void) casts in
+                        # these units need to survive the guard. A name rule 2 did NOT bind returns
+                        # the line untouched, so this arm can only help what the rule already bound.
+                        off = frame_ptr.get(which)
+                        if off is None:
+                            return m.group(0)
+                        hazards_frame.append(
+                            'uses the rebased frame address %s as a VALUE (the guest kept the '
+                            'aligned stack pointer in a 32-bit register)' % which)
                     off += disp if sign != '-' else -disp
                     return '(uint32_t)(uintptr_t)(pnx_sp0 + (%d))' % off
 
-                ln2 = re.sub(r'(?<![\w.>])(sp0|g->esp)(?:\s*([-+])\s*(0x[0-9a-fA-F]+|\d+)u?)?',
+                ln2 = re.sub(r'(?<![\w.>])(sp0|sp1|g->esp)'
+                             r'(?:\s*([-+])\s*(0x[0-9a-fA-F]+|\d+)u?)?',
                              sub, ln)
                 if ln2 != ln:
                     frame_used[0] = True
