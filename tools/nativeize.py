@@ -4649,12 +4649,41 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             pool = pool[1:]              # ecx was the object; edx and eax may still be parameters
         need = declared - len(head) - len(supplied)
         if need > 0:
+            take = list(pool[:need])
+            _from_frame = []
             if need > len(pool):
-                problems.append('bridge target 0x%x declares %d input(s): the bridge pushes %d and '
-                                'has %d register slot(s) left to give' % (tgt, declared,
-                                                                          len(supplied), len(pool)))
-                return None
-            supplied = head + pool[:need] + supplied
+                # PASS 77: a TAIL bridge is a jmp, so the machine never touched esp and the words the callee
+                # reads at [sp0+4], [sp0+8], ... are the words OUR caller pushed for US, still sitting in our
+                # frame. Only is_tail gets this: for a call bridge the pushes are the bridge's own, so a
+                # missing word is a mis-reading and the original sentence below still says exactly that.
+                if not is_tail:
+                    problems.append('bridge target 0x%x declares %d input(s): the bridge pushes %d and '
+                                    'has %d register slot(s) left to give' % (tgt, declared,
+                                                                              len(supplied), len(pool)))
+                    return None
+                _short = need - len(pool)
+                if _short > n_stack:
+                    problems.append('tail bridge target 0x%x needs %d word(s) past its register slots but '
+                                    'declares only %d stack input(s), so the guest had nowhere to put them '
+                                    'either' % (tgt, _short, n_stack))
+                    return None
+                for _k in range(1, _short + 1):
+                    _off = 4 * _k
+                    _from_frame.append('xi_ld32(pnx_sp0 + (%d))' % _off)
+                    # the buffer is sized from the ACCESSES (see nativeize.py:5366), and this access is being
+                    # invented here, so the span and the used flag have to be set from here too - otherwise the
+                    # call compiles and reads past the end of pnx_frame at runtime
+                    if _off + 4 > frame_span[1]:
+                        frame_span[1] = _off + 4
+                    if _off < frame_span[0]:
+                        frame_span[0] = _off
+                    frame_used[0] = True
+                hazards.append(
+                    'tail bridge to 0x%x: %d of the callee\'s stack input(s) read from THIS unit\'s own '
+                    'frame at [sp0+4k] (%s), because a tail call is a jmp and esp was never touched - the '
+                    'words the original caller pushed are still the words the callee sees'
+                    % (tgt, len(_from_frame), ', '.join(_from_frame)[:200]))
+            supplied = head + take + _from_frame + supplied
             hazards.append('bridge target 0x%x: %d parameter(s) taken from the forwarded register '
                            'slots (%s), because the callee declares them and the bridge pushed only '
                            '%d word(s)' % (tgt, need, ', '.join(pool[:need])[:1600], len(values)))
