@@ -32,7 +32,7 @@ is the judge's own constants:
 
     vendor/cow_ffxi_disassembly/tools/cow/judge2.py:95
         # (eax bits nobody reads, edx nobody reads) for each kind of return value
-        RET_KINDS = {"void": (0xFFFFFFFF, 1), "u32": (0x00000000, 1), ...}
+        RET_KINDS = {{"void": (0xFFFFFFFF, 1), "u32": (0x00000000, 1), ...}}
 
 For a `void` contract **every bit of eax is unread** - the judge does not look, which is the same thing the
 guest did: nobody reads the eax of a void call. So discarding the value the callee produced is faithful, and

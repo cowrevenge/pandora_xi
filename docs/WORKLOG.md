@@ -5319,6 +5319,59 @@ callee 0x102e2005, `esp used beyond a push or a slot` (58), `touches [sp0], the 
 same defect shape pass 85 found in the register hook, so the first job there is to make it say why).
 
 <!-- PANDORA-PASS-94:END -->
+<!-- PANDORA-PASS-95:BEGIN -->
+
+## Pass 95 - a value-returning tail callee from a void-contract unit: the judge's own table decides (+18 native)
+
+**Why this class.** After pass 94, the tail-call family was the largest mechanism left that was one decision
+wide: 41 live rows refuse with `a tail call to 0xX cannot give this unit what it must return (the callee
+returns A, this unit returns B)`. The branch (nativeize.py:4558+) ships the two matching cases - void/void
+becomes `f(...); return`, value/value becomes `return f(...)` - and refuses both mismatches. **19 of them are
+the direction where the refusal is wrong**, and the authority that says so is not my reading of the guest, it
+is the judge's own constants:
+
+    vendor/cow_ffxi_disassembly/tools/cow/judge2.py:95
+        # (eax bits nobody reads, edx nobody reads) for each kind of return value
+        RET_KINDS = {"void": (0xFFFFFFFF, 1), "u32": (0x00000000, 1), ...}
+
+For a `void` contract **every bit of eax is unread** - the judge does not look, which is the same thing the
+guest did: nobody reads the eax of a void call. So discarding the value the callee produced is faithful, and
+the native form is the shape the void/void case already ships on. The other direction stays refused, for the
+same reason in reverse: `RET_KINDS["u32"]` compares all 32 bits of eax, and a callee that declares void hands
+us none of them - a constant there is exactly the guess the code's own comment has always called it.
+
+**Guards, including one the file already knew.** `cow_tailcall` only; this unit's contract verified void from
+its **own** `COW_CONTRACT ret=` line (19 rows pass, the rest disagree and keep refusing); the callee's return
+must be an **integer** kind - `f32`/`f64` are excluded because a float value travels in `st(0)`, which the
+judge table's own comment says is *always compared*; and the register-output check above still owns that
+risk. My first version also forgot `in_return`: the lift writes `return cow_tailcall(...)`, so the emitted
+form there is just the call - `return f(x); return;` in a void function is what C99 6.8.6.4 forbids. The
+void/void branch already had that split; the new one now mirrors it.
+
+**Controls (seven arms, all pass).** **17 units ship and all 17 only because of the rule**, 0 regressions;
+shape inspected 17 changed rows and found the call-then-return shape in all of them (after fixing my own
+line-anchored regex, which missed a legal multi-line argument list); **the predicate arm asks the judge
+module itself** (`judge2.RET_KINDS['void'] == (0xFFFFFFFF, 1)`, `['u32'] == (0, 1)`) so if that table ever
+changes the control fails instead of the units, and reads the admissible return kinds back out of the
+shipping file rather than trusting a copy, plus confirms 6 rows really are refused with the rule off;
+can-fail 59 rows that shipped clean with the rule off kept identical text, 0 moved; **40 installed gold units
+byte-identical**; 24 compile attempts at x64 and x86 on rule-only units, 0 failed.
+
+**Lane and panel.** The dependency lane is dry again (71 queued callees released 0; 20 gating callees have no
+vendor lift, so with the vendor read only that lane waits on a vendor decision). One row came out of the
+re-ask queue. The panel was re-run after the release, and the 11 rows it says could ship are the chronic
+`sp0 slot` / one-width-compile disagreements, withdrawn at the gate and listed.
+
+**Next, in order.** The reverse direction (22 rows) becomes admissible only with two proofs on the table -
+pass 88's `callee_never_writes_reg` for eax plus this unit's own shim-seeded `out_eax` - which is its own
+rule, not an extension of this one; then `a tail call leaves N register output(s) ... the callee does not
+declare all of them as out_ parameters` (21, pass 88's residue), `in_fcw/out_fcw` (34) on callee 0x102e2005,
+the bridge `arg_0x4 is neither a register slot` family (28 + 11), `ambiguous this pointer` (42 - whose
+refusal records no cause at all, so the first job there is to make it say why), `esp used beyond a push or a
+slot` (58) and `touches [sp0], the return address` (50).
+
+<!-- PANDORA-PASS-95:END -->
+
 
 
 
