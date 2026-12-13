@@ -1,0 +1,244 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230bd0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaListBox_KaListBox_do_roe_get_timed_record_id_10230bd0.h"
+#include "KaListBox_SetCursor_10221b90.h"
+#include "KaListBox_SetListCnt_10221a80.h"
+#include "KaMenuMagicSel_fn_10221900_10221900.h"
+#include "quest_window_update_buttons_touch_globals_helper_10087160.h"
+#include "roe_get_timed_record_id_100990c0.h"
+#include "roe_touch_globals_indirect_100990d0.h"
+
+void KaListBox_KaListBox_do_roe_get_timed_record_id(struct KaListBox *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    if ((self->field_0x8e) == 0u)
+    {
+        eax = (in_eax & 0xffffff00u) | (self->field_0x8e);
+        *out_eax = eax;
+        *out_ecx = (uint32_t)(uintptr_t)(self);
+        *out_edx = in_edx;
+        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        t1 = quest_window_update_buttons_touch_globals_helper();
+        t2 = in_ecx;
+        t3 = machine_edx;
+        if ((uint8_t)t1 != 0u)
+        {
+            ecx = t2;
+            edx = t3;
+            if ((self->field_0x64) == 0u)
+            {
+                eax = 0x104804e0u;
+                esi = 0u;
+L_10230c01: ;
+                if ((xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xfffu) != 0u)
+                {
+                    esi = esi + 1u;
+                }
+                if ((int32_t)(eax + 4u) < (int32_t)0x10480588u)
+                {
+                    eax = eax + 4u;
+                    goto L_10230c01;
+                }
+                eax = eax + 4u;
+                *out_eax = eax;
+                *out_ecx = ecx;
+                *out_edx = edx;
+                xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+                t4 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+                t5 = in_ecx;
+                t6 = machine_edx;
+                if ((uint16_t)t4 == 0u)
+                {
+                    eax = t4;
+                    ecx = t5;
+                    edx = t6;
+                }
+                else
+                {
+                    eax = t4;
+                    ecx = t5;
+                    edx = t6;
+                    esi = esi + 1u;
+                }
+                *out_eax = eax;
+                *out_edx = edx;
+                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+                t7 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
+                t8 = machine_edx;
+                if ((uint16_t)t7 == 0u)
+                {
+                    eax = t7;
+                    edx = t8;
+                }
+                else
+                {
+                    eax = t7;
+                    edx = t8;
+                    esi = esi + 1u;
+                }
+                *out_eax = eax;
+                *out_edx = edx;
+                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+                t9 = (KaMenuMagicSel_fn_10221900(0u, esi, 0u, 8u, ecx, edx), 0u);
+                t10 = machine_edx;
+                *out_edx = t10;
+                t11 = (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), esi, 0u, eax, (uint32_t)(uintptr_t)(self), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                t12 = in_ecx;
+                t13 = machine_edx;
+                *out_ecx = t12;
+                *out_edx = t13;
+                t14 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+                t15 = in_ecx;
+                t16 = machine_edx;
+                if ((uint16_t)t14 == 0u)
+                {
+                    eax = t14;
+                    ecx = t15;
+                    edx = t16;
+                    esi = 0u;
+                }
+                else
+                {
+                    ecx = t15;
+                    edx = t16;
+                    if ((int32_t)(uintptr_t)(self->field_0x44) <= 0)
+                    {
+                        eax = (self->field_0x44);
+                        esi = 0u;
+                    }
+                    else
+                    {
+                        eax = (self->field_0x44);
+                        if ((self->field_0x20) == 0u)
+                        {
+                            esi = 0u;
+                        }
+                        else
+                        {
+                            ebx = (self->field_0x20);
+                            *out_eax = eax;
+                            *out_ecx = ecx;
+                            *out_edx = edx;
+                            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+                            t17 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+                            t18 = in_ecx;
+                            t19 = machine_edx;
+                            t20 = (uint16_t)t17 + 0xe000u;
+                            xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(t20));
+                            eax = t20;
+                            ecx = t18;
+                            edx = t19;
+                            esi = 1u;
+                        }
+                    }
+                }
+                *out_eax = eax;
+                *out_ecx = ecx;
+                *out_edx = edx;
+                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+                t21 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
+                t22 = in_ecx;
+                t23 = machine_edx;
+                if ((uint16_t)t21 == 0u)
+                {
+                    eax = t21;
+                }
+                else
+                {
+                    eax = t21;
+                    ecx = t22;
+                    edx = t23;
+                    if ((int32_t)esi >= 0)
+                    {
+                        if ((int32_t)esi < (int32_t)(uintptr_t)(self->field_0x44))
+                        {
+                            if (esi * 8u + (self->field_0x20) == 0u)
+                            {
+                                eax = (self->field_0x20);
+                            }
+                            else
+                            {
+                                eax = (self->field_0x20);
+                                ebx = esi * 8u + (self->field_0x20);
+                                *out_eax = eax;
+                                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+                                t24 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
+                                t25 = (uint16_t)t24 + 0xe000u;
+                                xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(t25));
+                                eax = t25;
+                                esi = esi + 1u;
+                            }
+                        }
+                    }
+                }
+                edx = 0x104804e0u;
+L_10230ca8: ;
+                if ((xi_ld32(XI_PTR(unsigned char *, edx) + (0)) & 0xfffu) != 0u)
+                {
+                    ecx = xi_ld32(XI_PTR(unsigned char *, edx) + (0)) & 0xfffu;
+                    if ((int32_t)esi >= 0)
+                    {
+                        if ((int32_t)esi < (int32_t)(uintptr_t)(self->field_0x44))
+                        {
+                            if (esi * 8u + (self->field_0x20) == 0u)
+                            {
+                                eax = esi * 8u + (self->field_0x20);
+                            }
+                            else
+                            {
+                                eax = esi * 8u + (self->field_0x20);
+                                xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(ecx + 0xe000u));
+                                esi = esi + 1u;
+                            }
+                        }
+                    }
+                }
+                if ((int32_t)(edx + 4u) < (int32_t)0x10480558u)
+                {
+                    edx = edx + 4u;
+                    goto L_10230ca8;
+                }
+                edx = edx + 4u;
+                self->field_0x8e = (uint8_t)(1u);
+;
+                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+                (KaListBox_SetCursor(XI_PTRP(unsigned char *, self), arg1, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            }
+        }
+    }
+    return;
+}

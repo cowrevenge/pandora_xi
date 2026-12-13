@@ -1,0 +1,95 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b5aa0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsTextInput_FsTextInput_closeSoftkey_101b5aa0.h"
+#include "CTkMenuMng_IsDrawWindow_1015ec50.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "FsCSKLogic_closeCSK_10190b50.h"
+#include "FsSkb_Close_101aeb80.h"
+#include "config_get_value_10193850.h"
+
+void FsTextInput_FsTextInput_closeSoftkey(struct FsTextInput *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_edx = in_edx;
+    t1 = ((uint32_t)(uintptr_t)self->field_0x0);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    t2 = (config_get_value(3u, in_eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
+    t3 = machine_edx;
+    *out_edx = t3;
+    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (60))))((uint32_t)(uintptr_t)(self), t2);
+    t5 = machine_edx;
+    if ((self->field_0xf0ec) != 0u)
+    {
+        eax = (t4 & 0xffffff00u) | (self->field_0xf0ec);
+        edx = t5;
+        goto L_101b5ad6;
+    }
+    eax = (t4 & 0xffffff00u) | (self->field_0xf0ec);
+    edx = t5;
+    if ((self->field_0xf0f4) != 1u) goto L_101b5ad6;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t6 = (FsCSKLogic_closeCSK(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1066269cu))), edx), 0u);
+    t7 = machine_edx;
+    eax = t6;
+    edx = t7;
+L_101b5ae1: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t10 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 0x10621838u), 0x103798ccu, 0x10621838u, 0u, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t11 = machine_edx;
+    if ((uint8_t)t10 != 0u)
+    {
+        eax = t10;
+        edx = t11;
+    }
+    else
+    {
+        eax = t10;
+        edx = t11;
+        *out_eax = eax;
+        *out_edx = edx;
+        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        t12 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103798e0u, edx, 0u, &pnx_callee_edx), 0u);
+        t13 = machine_edx;
+        eax = t12;
+        edx = t13;
+    }
+    self->field_0xf100 = (uint8_t)(0u);
+;
+    *out_edx = edx;
+    return;
+L_101b5ad6: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    t8 = (FsSkb_Close(), 0u);
+    t9 = machine_edx;
+    eax = t8;
+    edx = t9;
+    goto L_101b5ae1;
+}
