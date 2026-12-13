@@ -9706,6 +9706,38 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10015ab0": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "App_RunWithCOM_10015ab0.h",
+  "n_in": 9,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "App_RunWithCOM",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10015b80": {
   "arg_types": [
    "unsigned char *",
@@ -285409,6 +285441,29 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "101f3230": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndItemUse_UseCancelCallBack_101f3230.h",
+  "n_in": 7,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkWndItemUse_UseCancelCallBack",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101f32a0": {
   "arg_types": [
    "uint32_t",
@@ -294571,6 +294626,41 @@
   "name": "menu_raid2_fn_10203680",
   "ret": "u32",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "102036f0": {
+  "arg_types": [
+   "uint32_t",
+   "struct menu_raid2 *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "menu_raid2_fn_102036f0_102036f0.h",
+  "n_in": 10,
+  "n_outs": 6,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "menu_raid2_fn_102036f0",
+  "ret": "void",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },
@@ -377106,6 +377196,35 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10287300": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqmdDMBMaterialSave_10287300.h",
+  "n_in": 7,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "sqmdDMBMaterialSave",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10287540": {
   "arg_types": [
    "unsigned char *",
@@ -377132,6 +377251,36 @@
   "n_plain": 0,
   "n_stack": 3,
   "name": "sqmdDMBAnisoSave",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10287640": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqmdDMBMatrixSave_10287640.h",
+  "n_in": 8,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "sqmdDMBMatrixSave",
   "ret": "u32",
   "self": true,
   "typed_class": false,
@@ -418077,6 +418226,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102e55b1": {
+  "arg_types": [
+   "unsigned char *",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CD3DXCodecYUV_Commit_102e55b1.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CD3DXCodecYUV_Commit",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102e579d": {
   "arg_types": [
    "uint32_t",
@@ -418827,6 +418995,25 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102e60ef": {
+  "arg_types": [
+   "unsigned char *",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CD3DXCodecDXT_QuantizeColorKey_102e60ef.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CD3DXCodecDXT_QuantizeColorKey",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102e61f0": {
   "arg_types": [
