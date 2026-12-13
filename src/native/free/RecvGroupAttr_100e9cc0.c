@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e9cc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvGroupAttr_100e9cc0.h"
+#include "RecvGroupAttr_shared_step_100e9a70.h"
 
 uint32_t RecvGroupAttr(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -142,7 +143,7 @@ L_100e9d46: ;
     *out_eax = (((eax & 0xffff0000u) | t12 | t15 | t18) & 0xffffff00u) | (((t20 ^ t21) & 1u) ^ t21);
     *out_edx = ((edx | t14 | t17) & 0xffffff00u) | (uint8_t)(((t22 ^ t21) & 2u) ^ ((t20 ^ t21) & 1u) ^ t21);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x100e9a70u)();
+    t23 = RecvGroupAttr_shared_step(0u, eax, 0u, 0u, edi, esi);
     t24 = machine_edx;
     *out_edx = t24;
     return (t23 & 0xffffff00u) | 1u;

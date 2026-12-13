@@ -2,7 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_SysMove_10082c80.h"
 #include "CXiActor_IsInModelSlotTable_10085490.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "camera_manager_get_current_camera_10015250.h"
+#include "vec3_sub_10027120.h"
 
 void XiActor_SysMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -82,7 +85,7 @@ E_10082c80:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-36)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -94,7 +97,7 @@ E_10082c94:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax + 0x44u);
+    t4 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), eax + 0x44u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -162,7 +165,7 @@ E_10082cde:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+        t17 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), XI_CAST(uint32_t *, eax), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
         t18 = machine_edx;
         eax = t17;
         edx = t18;

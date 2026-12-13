@@ -1,10 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dd590.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "net_cipher_encrypt_100dd590.h"
+#include "MD5Final_100ddf60.h"
+#include "MD5Init_100dde90.h"
+#include "MD5Update_100ddec0.h"
 #include "huffman_encode_buffer_100df7c0.h"
+#include "net_cipher_encrypt_shared_step_100df780.h"
 
 uint32_t net_cipher_encrypt(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[212];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 172;
@@ -70,7 +78,7 @@ L_100dd5dd: ;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(arg5 - 0x1cu));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg4 + 0x1cu));
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-120)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100df780u)(arg4 + 0x1cu, arg5 - 0x1cu, arg6);
+    t3 = (net_cipher_encrypt_shared_step(arg4 + 0x1cu, arg5 - 0x1cu, arg6, &pnx_callee_eax), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-108));
     *out_esi = xi_ld32(pnx_sp0 + (-116));
     *out_edi = xi_ld32(pnx_sp0 + (-120));
@@ -86,18 +94,18 @@ L_100dd651: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100dde90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)));
+    t5 = (MD5Init(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)))), 0u);
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg1 + 0x1cu));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104));
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-124)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ddec0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)), arg1 + 0x1cu, ebx);
+    t7 = (MD5Update((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)), arg1 + 0x1cu, ebx, 0u, ebx, edi, edx, esi, &pnx_callee_edx), 0u);
     t8 = in_ecx;
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-136)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100ddf60u)((uint32_t)(uintptr_t)(pnx_sp0 + (-104)));
+    (MD5Final((uint32_t)(uintptr_t)(pnx_sp0 + (-104)), edi, edx, esi, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t9 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(XI_PTR(unsigned char *, arg1 + ebx + 0x1cu), (uint32_t)(t9));
     t10 = xi_ld32(pnx_sp0 + (-12));

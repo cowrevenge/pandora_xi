@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtCheckInFieldCB_10114dc0.h"
 #include "GNString__copyData_101092c0.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 
 void FDtCheckInFieldCB(uint32_t arg4, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -20,7 +21,7 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t1 = KmItem_fn_100fc160();
     t2 = machine_edx;
     if (!(t1 >> 8u & 1u))
     {

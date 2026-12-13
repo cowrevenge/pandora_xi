@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007d6a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_invite_1007d6a0.h"
+#include "gcConfSet2_100e46a0.h"
+#include "gcConfSet_100e4520.h"
+#include "party_is_leader_or_solo_10201690.h"
 
 uint32_t cmd_invite(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -55,7 +59,7 @@ E_1007d6a0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10201690u)();
+    t1 = (party_is_leader_or_solo(ecx, edx, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -76,7 +80,7 @@ E_1007d6bf:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e4520u)(2u);
+    t4 = gcConfSet(2u, edx);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -120,7 +124,7 @@ E_1007d6f7:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(2u, 1u);
+    t7 = gcConfSet2(2u, 1u, &pnx_callee_eax);
     t8 = machine_edx;
     eax = t7;
     edx = t8;
@@ -153,7 +157,7 @@ E_1007d720:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(2u, eax);
+    t9 = gcConfSet2(2u, eax, &pnx_callee_eax);
     t10 = machine_edx;
     eax = t9;
     edx = t10;

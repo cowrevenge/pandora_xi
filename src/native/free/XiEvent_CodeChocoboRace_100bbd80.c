@@ -1,10 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bbd80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeChocoboRace_100bbd80.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "XiEvent_CodeChocoboRace_inner_step_100f9850.h"
+#include "XiEvent_CodeChocoboRace_inner_step_a_100f9820.h"
+#include "XiEvent_CodeChocoboRace_inner_step_b_100f97f0.h"
+#include "XiEvent_CodeChocoboRace_inner_step_c_100f97c0.h"
 #include "XiEvent_getwork_100af4b0.h"
 
 void XiEvent_CodeChocoboRace(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -104,7 +110,7 @@ E_100bbdb8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f97c0u)(0u);
+    t26 = (XiEvent_CodeChocoboRace_inner_step_c(0u, &pnx_callee_eax), 0u);
     t27 = in_edx;
     if (t26 == 0u)
     {
@@ -144,7 +150,7 @@ E_100bbde3:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        t30 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        t30 = (ErrorReport_NoOpVarargsA(), 0u);
         t31 = in_edx;
         eax = t30;
         edx = t31;
@@ -166,7 +172,7 @@ E_100bbdfe:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f97f0u)(0u);
+    t17 = (XiEvent_CodeChocoboRace_inner_step_b(0u, &pnx_callee_eax), 0u);
     t18 = in_edx;
     if (t17 == 0u)
     {
@@ -222,7 +228,7 @@ E_100bbea2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    t24 = (ErrorReport_NoOpVarargsA(), 0u);
     t25 = in_edx;
     eax = t24;
     edx = t25;
@@ -256,7 +262,7 @@ E_100bbe5a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f9820u)(0u);
+    t10 = (XiEvent_CodeChocoboRace_inner_step_a(0u, &pnx_callee_eax), 0u);
     t11 = in_edx;
     if (t10 == 0u)
     {
@@ -317,7 +323,7 @@ E_100bbec0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f9850u)(0u);
+    t3 = (XiEvent_CodeChocoboRace_inner_step(0u, &pnx_callee_eax), 0u);
     t4 = in_edx;
     if (t3 == 0u)
     {
@@ -349,7 +355,7 @@ E_100bbede:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    t8 = (ErrorReport_NoOpVarargsA(), 0u);
     t9 = in_edx;
     eax = t8;
     edx = t9;

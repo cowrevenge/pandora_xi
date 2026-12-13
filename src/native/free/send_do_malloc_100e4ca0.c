@@ -3,6 +3,7 @@
 #include "send_do_malloc_100e4ca0.h"
 #include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
+#include "ntGameTimeGet_101039e0.h"
 
 uint32_t send_do_malloc(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -186,7 +187,7 @@ E_100e4ed9:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t21 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     t22 = machine_edx;
     eax = t21;
     edx = t22;

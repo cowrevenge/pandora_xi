@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeLOADROOM_100b8660.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiZone_IsReadingExtData_1018ba60.h"
+#include "XiZone_OpenIndoorNoSend_1018baa0.h"
 
 void XiEvent_CodeLOADROOM(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -37,7 +39,7 @@ uint32_t eax;
     }
 E_100b8660:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1018ba60u)();
+    t1 = (XiZone_IsReadingExtData(eax, edx), 0u);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -101,7 +103,7 @@ E_100b86eb:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
     t8 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t9 = in_edx;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1018baa0u)(t8);
+    (XiZone_OpenIndoorNoSend(t8, eax, ecx, edx), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
 L_100b8708: ;
 E_100b8708:

@@ -5,6 +5,7 @@
 #include "GNString_Find_10109830.h"
 #include "GNString_GetAt_10109570.h"
 #include "GNString_SubString_10109430.h"
+#include "GNString__shareData_10109260.h"
 #include "GNString_fn_10109110_10109110.h"
 #include "NetCellFont_Release_101090a0.h"
 
@@ -504,7 +505,7 @@ E_1010a9c4:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10109260u)(eax);
+        t28 = GNString__shareData(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t29 = machine_edx;
         eax = t28;
         edx = t29;
@@ -596,7 +597,7 @@ E_1010aa4b:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10109260u)(eax);
+        t42 = GNString__shareData(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t43 = machine_edx;
         eax = t42;
         edx = t43;
@@ -739,7 +740,7 @@ E_1010ab21:
     *out_edx = arg3;
     t59 = xi_ld32(pnx_sp0 + (-32));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10109260u)(arg3);
+    GNString__shareData(XI_CAST(unsigned char *, t59 + 0x20u), arg3, t59 + 0x20u, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t60 = machine_edx;
     edx = t60;
     esi = t59;

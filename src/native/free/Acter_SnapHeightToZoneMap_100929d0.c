@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_SnapHeightToZoneMap_100929d0.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
+#include "fn_10026e90_10026e90.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 void Acter_SnapHeightToZoneMap(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -135,7 +136,7 @@ L_10092a07: ;
         *out_eax = eax;
         *out_ecx = t14;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t15 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)));
+    t15 = (uint32_t)(uintptr_t)((fn_10026e90(t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx), 0u));
         t16 = in_ecx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
         t17 = xi_ld32(self + (160)) + 0x5fcu;
@@ -144,7 +145,7 @@ L_10092a07: ;
         *out_edx = t17;
         t18 = xi_ld32(self + (160));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t17, (uint32_t)(uintptr_t)(self + 4u));
+        (fn_10026e90(t17, (uint32_t)(uintptr_t)(self + 4u), &pnx_callee_edx), 0u);
         t19 = in_ecx;
         t20 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, t18) + (1544), (uint32_t)(0x3f800000u));
@@ -154,7 +155,7 @@ L_10092a07: ;
         *out_eax = t21;
         *out_edx = t20;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-    t22 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t21, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)));
+    t22 = (uint32_t)(uintptr_t)((fn_10026e90(t21, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_edx), 0u));
         t23 = machine_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
         *out_edx = t23;
@@ -164,7 +165,7 @@ L_10092a07: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
         t26 = xi_ld32(self + (160)) + 0xc4u;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t26));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t26, (uint32_t)(uintptr_t)(self + 4u));
+        (fn_10026e90(t26, (uint32_t)(uintptr_t)(self + 4u), &pnx_callee_edx), 0u);
     }
 L_10092b14: ;
     return;

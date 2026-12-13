@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ab2a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDancerActor_XiDancerActor_allocate_furniture_actor_100ab2a0.h"
+#include "XiDancerActor_XiDancerActor_ctor_with_model_100ab360.h"
 
 uint32_t XiDancerActor_XiDancerActor_allocate_furniture_actor(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -32,7 +34,7 @@ E_100ab2a0:
 E_100ab2c6:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ab360u)(arg1, arg2, arg3, arg4);
+    t3 = (XiDancerActor_XiDancerActor_ctor_with_model(esi, arg1, arg2, arg3, arg4, 0u, esi, 0u, &pnx_callee_eax), 0u);
     *out_esi = in_esi;
     return t3;
 L_100ab2e3: ;

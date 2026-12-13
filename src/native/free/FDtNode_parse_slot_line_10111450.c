@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtNode_parse_slot_line_10111450.h"
 #include "FDtCondition_ParseDeclaration_shared_step_101093f0.h"
+#include "fn_103128b2_103128b2.h"
 
 uint32_t FDtNode_parse_slot_line(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -55,7 +56,7 @@ L_101114a3: ;
     *out_eax = eax + 4u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103128b2u)(eax + 4u);
+    t9 = (fn_103128b2(eax + 4u), 0u);
     t10 = machine_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101114d0u)(t9, arg2);

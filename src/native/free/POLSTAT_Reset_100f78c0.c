@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f78c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "POLSTAT_Reset_100f78c0.h"
+#include "POL_HANDLE_OpenLevelGet_100f1670.h"
+#include "POL_STATUS_ActiveContentsGet_100f1950.h"
 
 uint32_t POLSTAT_Reset(uint32_t pnx_entry, uint32_t in_eax, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -83,7 +87,7 @@ E_100f790f:
     xi_st32(XI_PTR(unsigned char *, t16) + (12), (uint32_t)(t15));
     *out_eax = t16;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x100f1950u)();
+    t17 = (POL_STATUS_ActiveContentsGet(eax, 0u, 0u, &pnx_callee_eax), 0u);
     eax = t17;
 E_100f7928:
     t18 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -93,7 +97,7 @@ E_100f7928:
     xi_st32(XI_PTR(unsigned char *, t20) + (20), (uint32_t)(t19));
     *out_eax = t20;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x100f1670u)();
+    t21 = POL_HANDLE_OpenLevelGet(0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t21;
 E_100f7941:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(eax));

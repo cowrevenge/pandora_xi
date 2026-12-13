@@ -2,10 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendUpdate_100e63e0.h"
 #include "FFWCaAddQueryId_10107610.h"
+#include "FFWCaInitQueryIdInfo_10103f50.h"
+#include "NetCellFont_ClearBit0Slot_100e6370.h"
+#include "gcCacheGetQueryIdInfoArea_100e1ad0.h"
 #include "gcCacheSubmitQueryByIdList_100e6650.h"
+#include "gcFriendChrUpdateTimingCheck_100e6790.h"
 
 uint32_t gcFriendUpdate(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -115,7 +120,7 @@ E_100e63f8:
         if (arg_0x4 == 0u)
         {
             eax = (eax & 0xffffff00u) | arg_0x4;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
             loc_10 = xi_ld32(pnx_sp0 + (-16)) & 0xffffffu;
             goto L_100e641e;
@@ -127,7 +132,7 @@ E_100e640f:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x100e6790u)();
+        t2 = (gcFriendChrUpdateTimingCheck(eax, ecx, edx, &pnx_callee_eax), 0u);
         t3 = in_ecx;
         t4 = machine_edx;
         eax = t2;
@@ -237,7 +242,7 @@ E_100e6508:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e6370u)(ebp);
+                t17 = NetCellFont_ClearBit0Slot(ebp);
                 t18 = in_ecx;
                 t19 = machine_edx;
                 eax = t17;
@@ -281,14 +286,14 @@ E_100e6560:
                                 *out_edi = 0u;
                                 *out_eax = eax;
                                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                                t20 = ((uint32_t (*)(void))(uintptr_t)0x100e1ad0u)();
+                                t20 = (gcCacheGetQueryIdInfoArea(ecx, edx), 0u);
                                 eax = t20;
 E_100e6565:
                                 t21 = (XI_GLOBAL(uint32_t, 0x104df770u));
                                 xi_st32(XI_PTR(unsigned char *, t21) + (324), (uint32_t)(eax));
                                 t22 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (324));
                                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                                ((uint32_t (*)(uint32_t))(uintptr_t)0x10103f50u)(t22);
+                                (FFWCaInitQueryIdInfo(XI_CAST(uint32_t *, t22)), 0u);
 E_100e6582: ;
                             }
 E_100e6585:
@@ -387,7 +392,7 @@ E_100e65f0:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t29 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e6370u)(ebp);
+    t29 = NetCellFont_ClearBit0Slot(ebp);
     t30 = in_ecx;
     t31 = machine_edx;
     eax = t29;

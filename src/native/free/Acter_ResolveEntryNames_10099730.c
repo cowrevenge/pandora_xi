@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10099730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_ResolveEntryNames_10099730.h"
+#include "Acter_ResolveEntryNames_shared_step_100935c0.h"
 
 void Acter_ResolveEntryNames(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,7 +26,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = 0u;
 L_10099735: ;
@@ -66,7 +70,7 @@ L_10099735: ;
                         *out_ecx = t5;
                         *out_edx = t6;
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100935c0u)(edi, t7, t6, t5, 0x18u);
+                        (Acter_ResolveEntryNames_shared_step(edi, t7, t6, t5, 0x18u, 0u, 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                         t8 = in_ecx;
                         t9 = machine_edx;
                         ecx = t8;

@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e84c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcGmPrintSend_100e84c0.h"
+#include "enQueFreeNum_100dddf0.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t gcGmPrintSend(uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[604];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +41,7 @@ unsigned af;
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (-508), (uint32_t)(eax + 0x10u));
     xi_st32(pnx_sp0 + (-536), xi_ld32(pnx_sp0 + (-504)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100dddf0u)(eax + 0x10u);
+    t1 = (enQueFreeNum(XI_CAST(uint32_t *, eax + 0x10u), &pnx_callee_eax), 0u);
     if ((int32_t)t1 < 10)
     {
         eax = t1;

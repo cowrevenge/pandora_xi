@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f02b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntGameInit_do_gcLoginCliinitProc_begin_zone_100f02b0.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 #include "NetCellFont_TickSecondCounters_shared_step_100f04f0.h"
 #include "NetCellFont_UpdateSession_100f9d50.h"
 #include "gcLoginCliinitProcStart_shared_step_10103970.h"
@@ -132,7 +133,7 @@ L_100f03b0: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t5 = KmItem_fn_100fc160();
     t6 = in_ecx;
     t7 = machine_edx;
     if ((t5 & 8u) == 0u)

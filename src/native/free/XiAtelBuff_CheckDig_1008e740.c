@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008e740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_CheckDig_1008e740.h"
+#include "XiSkeletonActor_IsIdleMotion_100d65b0.h"
 
 void XiAtelBuff_CheckDig(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,7 +54,7 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100d65b0u)(1u);
+    t2 = XiSkeletonActor_IsIdleMotion(XI_CAST(unsigned char *, xi_ld32(self + (160))), 1u, 0u, 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = machine_edx;
     if ((uint8_t)t2 == 0u) goto L_1008e867;
     edx = t3;

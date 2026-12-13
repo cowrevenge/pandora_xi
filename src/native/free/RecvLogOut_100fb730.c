@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fb730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvLogOut_100fb730.h"
+#include "XiErrDispose_100182e0.h"
+#include "enQueSet_100ddd20.h"
+#include "gcZoneFlgOrSet_100fc180.h"
 
 uint32_t RecvLogOut(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -80,13 +84,13 @@ E_100fb749:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x40u);
+    t1 = gcZoneFlgOrSet(0x40u, eax, ecx, edx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     *out_ecx = t2;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(4u);
+    t4 = gcZoneFlgOrSet(4u, eax, ecx, edx, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -116,7 +120,7 @@ E_100fb7e8:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ddd20u)(eax, 8u, 0u);
+        (enQueSet(eax, 8u, 0u, &pnx_callee_edx), 0u);
         t26 = in_ecx;
         t27 = machine_edx;
         ecx = t26;
@@ -165,7 +169,7 @@ E_100fb778:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(0xfa2u);
+        t10 = (XiErrDispose(0xfa2u, eax, ecx, edx), 0u);
         t11 = in_ecx;
         t12 = machine_edx;
         eax = t10;
@@ -180,7 +184,7 @@ E_100fb76c:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(0xfa6u);
+        t7 = (XiErrDispose(0xfa6u, eax, ecx, edx), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         eax = t7;
@@ -202,7 +206,7 @@ E_100fb784:
     *out_eax = t15;
     *out_edx = t16;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(1u);
+    t18 = gcZoneFlgOrSet(1u, eax, ecx, edx, &pnx_callee_edx);
     t19 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t19;
@@ -213,7 +217,7 @@ E_100fb7cc:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(4u);
+    t20 = gcZoneFlgOrSet(4u, eax, ecx, edx, &pnx_callee_edx);
     t21 = in_ecx;
     t22 = machine_edx;
     eax = t20;

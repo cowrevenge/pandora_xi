@@ -1,11 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c2bf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_XiAtelMess_convert_text_by_language_100c2bf0.h"
+#include "XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead_1025bf70.h"
+#include "XiAtelMess_fn_1025bfd0_1025bfd0.h"
+#include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t XiAtelMess_XiAtelMess_convert_text_by_language(struct XiAtelMess *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -104,13 +110,13 @@ L_100c2c26: ;
 L_100c2c39: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025bfd0u)(edi, 2u, esi);
+    t27 = XiAtelMess_fn_1025bfd0(edi, 2u, esi, 0u, machine_eax, in_ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t28 = in_ecx;
     t29 = machine_edx;
     *out_ecx = t28;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(esi);
+    t30 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t31 = in_ecx;
     t32 = machine_edx;
     eax = t30;
@@ -123,13 +129,13 @@ L_100c2c39: ;
 L_100c2c53: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025bfd0u)(edi, 2u, esi);
+    t21 = XiAtelMess_fn_1025bfd0(edi, 2u, esi, 0u, machine_eax, in_ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t22 = in_ecx;
     t23 = machine_edx;
     *out_ecx = t22;
     *out_edx = t23;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(esi);
+    t24 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t25 = in_ecx;
     t26 = machine_edx;
     eax = t24;
@@ -142,13 +148,13 @@ L_100c2c6b: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025bf70u)(edi, 2u, esi);
+    t15 = (XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(edi, 2u, 0u, edx), 0u);
     t16 = in_ecx;
     t17 = machine_edx;
     *out_ecx = t16;
     *out_edx = t17;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(esi);
+    t18 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     eax = t18;
@@ -166,7 +172,7 @@ L_100c2c83: ;
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025bf70u)(loc_1c, 2u, loc_14);
+        t8 = (XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(loc_1c, 2u, 0u, edx), 0u);
         t9 = in_ecx;
         t10 = machine_edx;
         eax = t8;
@@ -179,7 +185,7 @@ L_100c2c83: ;
         loc_1c = edi;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1025bfd0u)(loc_1c, 2u, loc_14);
+        t5 = XiAtelMess_fn_1025bfd0(loc_1c, 2u, loc_14, 0u, machine_eax, in_ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t6 = in_ecx;
         t7 = machine_edx;
         eax = t5;
@@ -189,7 +195,7 @@ L_100c2c83: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(esi);
+    t11 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     t14 = arg_0xc + 1u;
@@ -204,7 +210,7 @@ L_100c2cb6: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(esi);
+    t33 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t34 = in_ecx;
     t35 = machine_edx;
     *out_ecx = t34;

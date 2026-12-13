@@ -3,6 +3,7 @@
 #include "gcFriendPibFileReadCallBack_100e7da0.h"
 #include "NetCellFont_AcquireIfFree_100f1280.h"
 #include "NetCellFont_InitEntry_100f1340.h"
+#include "XiErrDispose_100182e0.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "gcFriendPolDbTableRelease_100e7ea0.h"
 
@@ -179,7 +180,7 @@ E_100e7e4b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(0x7d3u);
+    t19 = (XiErrDispose(0x7d3u, eax, ecx, edx), 0u);
     t20 = machine_edx;
     eax = t19;
     edx = t20;

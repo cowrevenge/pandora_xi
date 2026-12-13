@@ -1,11 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d99b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NT_do_get_instance_100d99b0.h"
+#include "App_SetGlobalAndClearCamera_set_global_helper_10016400.h"
+#include "CApp_get_instance_10016410.h"
+#include "Camera_ClearByte0A_10014ce0.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 #include "NT_wraps_ntGameInit_do_ntTimeNowGet_100d9990.h"
+#include "gcZoneFlgOrSet_100fc180.h"
 
 uint32_t NT_do_get_instance(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -69,7 +75,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10016410u)();
+    t4 = (CApp_get_instance(&pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 != 0u)
@@ -85,12 +91,12 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x400u);
+    t7 = gcZoneFlgOrSet(0x400u, eax, ecx, edx, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(1u);
+    t10 = gcZoneFlgOrSet(1u, eax, ecx, edx, &pnx_callee_edx);
     t11 = machine_edx;
     xi_st32(self + (4), (uint32_t)(0u));
     *out_edx = t11;
@@ -100,7 +106,7 @@ L_100d99ef: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t12 = KmItem_fn_100fc160();
     t13 = in_ecx;
     t14 = machine_edx;
     if ((t12 >> 8u & 2u) == 0u)
@@ -117,7 +123,7 @@ L_100d99ef: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t15 = KmItem_fn_100fc160();
     t16 = in_ecx;
     t17 = machine_edx;
     if ((t15 >> 8u & 4u) == 0u)
@@ -134,7 +140,7 @@ L_100d9a03: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t18 = KmItem_fn_100fc160();
     t19 = in_ecx;
     t20 = machine_edx;
     if ((t18 >> 8u & 0x20u) == 0u)
@@ -150,7 +156,7 @@ L_100d9a03: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t21 = KmItem_fn_100fc160();
     t22 = in_ecx;
     t23 = machine_edx;
     if ((t21 >> 8u & 0x40u) != 0u)
@@ -168,11 +174,11 @@ L_100d9a17: ;
     *out_ecx = ecx;
     *out_edx = t24;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10016400u)(1u);
+    t25 = (App_SetGlobalAndClearCamera_set_global_helper(1u), 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     *out_edx = t27;
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x10014ce0u)();
+    t28 = (Camera_ClearByte0A(), 0u);
     t29 = machine_edx;
     eax = t28;
     edx = t29;

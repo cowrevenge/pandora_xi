@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bbf80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeUnknownC2_100bbf80.h"
+#include "XiEvent_CodeUnknownC2_inner_step_100e98b0.h"
 #include "XiEvent_getwork_100af4b0.h"
 
 void XiEvent_CodeUnknownC2(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -48,7 +50,7 @@ L_100bbfb0: ;
     t5 = in_edx;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e98b0u)(0u, t3, in_esi);
+    t6 = XiEvent_CodeUnknownC2_inner_step(0u, t3, in_esi, eax, ecx, edx, 0u, &pnx_callee_esi);
     t7 = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
     ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(4u, t6);

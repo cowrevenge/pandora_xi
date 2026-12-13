@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneChangeSet_100fc580.h"
+#include "enQueSet_100ddd20.h"
+#include "gcZoneFlgOrSet_100fc180.h"
 
 uint32_t gcZoneChangeSet(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -99,12 +102,12 @@ L_100fc5a2: ;
     *out_ecx = t21;
     *out_edx = t22;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ddd20u)(esi, 0x1cu, 0u);
+    t23 = (enQueSet(esi, 0x1cu, 0u, &pnx_callee_edx), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     *out_edx = t25;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(2u);
+    t26 = gcZoneFlgOrSet(2u, eax, 0u, edx, &pnx_callee_edx);
     t27 = machine_edx;
     *out_edx = t27;
     return (t26 & 0xffffff00u) | 1u;

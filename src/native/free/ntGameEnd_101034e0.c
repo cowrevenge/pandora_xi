@@ -3,13 +3,19 @@
 #include "ntGameEnd_101034e0.h"
 #include "call_WSACleanup_100d93d0.h"
 #include "gcMainEnd_100f0450.h"
+#include "ntGameEnd_inner_step_100dbcb0.h"
+#include "ntGameEnd_return_false_helper_100ed710.h"
+#include "ntGameEnd_shared_step_100dc2d0.h"
 #include "ntTimeEnd_100dbfd0.h"
 
 uint32_t ntGameEnd(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,7 +47,7 @@ uint32_t eax;
     t1 = in_ecx;
     t2 = machine_edx;
     *out_ecx = t1;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100dc2d0u)();
+    t3 = ntGameEnd_shared_step(0u, in_eax, 0u, in_ecx, 0u, t2, 0u, in_eax, 0u, 0u, t2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_esi);
     t4 = in_ecx;
     t5 = machine_edx;
     if ((uint8_t)t3 != 1u)
@@ -52,7 +58,7 @@ uint32_t eax;
     ecx = t4;
     edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x100dbcb0u)();
+    t6 = ntGameEnd_inner_step(XI_CAST(unsigned char *, ecx), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = machine_edx;
     if ((uint8_t)t6 != 1u)
@@ -91,7 +97,7 @@ L_10103512: ;
     return eax & 0xffffff00u;
 L_10103515: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x100ed710u)();
+    t15 = (ntGameEnd_return_false_helper(&pnx_callee_eax), 0u);
     return (t15 & 0xffffff00u) | 1u;
     return eax;
 }

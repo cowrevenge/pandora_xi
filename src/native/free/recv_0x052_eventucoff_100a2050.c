@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2050.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x052_eventucoff_100a2050.h"
+#include "EventTargetCancel_100875c0.h"
 
 uint32_t recv_0x052_eventucoff(uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -49,7 +50,7 @@ L_100a206a: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100875c0u)();
+    t3 = (EventTargetCancel(eax, edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;

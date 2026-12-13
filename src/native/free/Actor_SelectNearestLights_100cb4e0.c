@@ -4,11 +4,13 @@
 #include "ActorHandle_ResolveObject_10081600.h"
 #include "Actor_SelectNearestLights_shared_step_10039410.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "KzObject_fn_10027340_10027340.h"
 #include "XiZone_XiZone_GetAmbient_1018b9e0.h"
 #include "XiZone_XiZone_GetFog_1018ba20.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "vec3_add_scalar_10027020.h"
 #include "vec3_scale_inplace_100272b0.h"
+#include "vec3_sub_10027120.h"
 
 void Actor_SelectNearestLights(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -398,14 +400,14 @@ E_100cb5d1:
         xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), edi, eax);
+        (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, eax)), 0u);
 E_100cb5dd:
         xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
         xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-        t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+        t18 = (KzObject_fn_10027340(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
         eax = t18;
 E_100cb5f1:
         d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-24)) + (double)xi_ldf32(pnx_sp0 + (-28))) + (double)xi_ldf32(pnx_sp0 + (-32)));
@@ -656,7 +658,7 @@ E_100cb85c:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-            t48 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)(esi, eax, xi_ld32(pnx_sp0 + (-112)));
+            t48 = (vec3_sub(XI_CAST(uint32_t *, esi), XI_CAST(uint32_t *, eax), XI_CAST(uint32_t *, xi_ld32(pnx_sp0 + (-112)))), 0u);
             t49 = in_ecx;
             t50 = in_edx;
             eax = t48;
@@ -678,7 +680,7 @@ E_100cb869:
             xi_st32(pnx_sp0 + (-132), (uint32_t)(esi - 0x3cu));
             *out_eax = t53;
             xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-124)));
-            t54 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100272b0u)(esi - 0x3cu, t53);
+            t54 = (vec3_scale_inplace(XI_CAST(uint32_t *, esi - 0x3cu), t53), 0u);
             eax = t54;
 E_100cb877:
             loc_60 = xi_ld32(pnx_sp0 + (-96));
@@ -1140,7 +1142,7 @@ E_100cbb36:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     *out_edx = t100;
     xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-108)));
-    t105 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100272b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), t103);
+    t105 = (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), t103), 0u);
     t106 = in_ecx;
     t107 = in_edx;
     eax = t105;

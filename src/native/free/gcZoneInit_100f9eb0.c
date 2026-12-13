@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9eb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneInit_100f9eb0.h"
+#include "enQueSpecialSet_100dddc0.h"
 #include "fn_10312090_10312090.h"
+#include "gcZoneInit_inner_step_100fca00.h"
+#include "gcZoneInit_inner_step_a_100f91e0.h"
+#include "gcZoneInit_step_sqInetGetSafeUdpPort_100dc430.h"
 
 uint32_t gcZoneInit(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -225,7 +230,7 @@ E_100f9fe6:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100dddc0u)(edi, 0xcu);
+    t26 = (enQueSpecialSet(edi, 0xcu, eax, &pnx_callee_eax), 0u);
     t27 = in_ecx;
     t28 = in_edx;
     eax = t26;
@@ -237,7 +242,7 @@ E_100f9ff5:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t29 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100dddc0u)(edi, 0xf2u);
+    t29 = (enQueSpecialSet(edi, 0xf2u, eax, &pnx_callee_eax), 0u);
     t30 = in_ecx;
     eax = t29;
     ecx = t30;
@@ -280,7 +285,7 @@ E_100fa025:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t37 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f91e0u)(edi, edi, 0x3e8u);
+    t37 = (gcZoneInit_inner_step_a(edi, XI_CAST(uint32_t *, edi), 0x3e8u), 0u);
     t38 = in_ecx;
     t39 = in_edx;
     eax = t37;
@@ -289,7 +294,7 @@ E_100fa025:
 E_100fa031:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fca00u)(esi + 0x4638u);
+    t40 = (gcZoneInit_inner_step(XI_CAST(uint32_t *, esi + 0x4638u)), 0u);
     eax = t40;
 E_100fa03d:
     *out_ebx = in_ebx;

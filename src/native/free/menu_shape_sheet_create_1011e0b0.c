@@ -5,15 +5,18 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "menu_do_GetHeadPosition_1011e2f0.h"
 #include "menu_shape_sheet_create_step_ClearWords_1011e2d0.h"
+#include "menu_shape_sheet_load_1011e360.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t menu_shape_sheet_create(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -260,7 +263,7 @@ E_1011e1aa:
     t28 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(self + (32))));
     t29 = xi_ld32(self + (32));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011e360u)(ebp);
+    t30 = menu_shape_sheet_load(XI_CAST(unsigned char *, t28), ebp, 0u, eax, ebp, 0u, t28, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t31 = in_ecx;
     t32 = machine_edx;
     eax = t30;

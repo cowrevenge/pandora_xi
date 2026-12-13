@@ -5,7 +5,10 @@
 #include "Acter_IsEvent_10087060.h"
 #include "Acter_UpdateActionState_10095e90.h"
 #include "Acter_get_update_budget_10095d80.h"
+#include "Acter_is_door_or_lift_kind_10096200.h"
+#include "Acter_is_idle_visible_100961d0.h"
 #include "Acter_rebuild_object_if_flagged_10095da0.h"
+#include "Acter_update_mog_garden_object_10096040.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 #include "XiModelActor_XiModelActor_is_model_loaded_100c4400.h"
@@ -381,7 +384,7 @@ E_100959fe:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100961d0u)(esi);
+    t21 = Acter_is_idle_visible(esi);
     t22 = in_ecx;
     t23 = machine_edx;
     if ((uint8_t)t21 != 1u)
@@ -397,7 +400,7 @@ E_10095a0b:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10096200u)(esi);
+    t24 = Acter_is_door_or_lift_kind(esi);
     t25 = in_ecx;
     t26 = machine_edx;
     if ((uint8_t)t24 != 1u)
@@ -456,7 +459,7 @@ E_10095aad:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t44 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100961d0u)(esi);
+        t44 = Acter_is_idle_visible(esi);
         t45 = in_ecx;
         t46 = machine_edx;
         if ((uint8_t)t44 == 0u)
@@ -473,7 +476,7 @@ E_10095aba:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t47 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10096200u)(esi);
+        t47 = Acter_is_door_or_lift_kind(esi);
         t48 = in_ecx;
         t49 = machine_edx;
         if ((uint8_t)t47 != 0u)
@@ -568,7 +571,7 @@ E_10095b47:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t68 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10096200u)(esi);
+        t68 = Acter_is_door_or_lift_kind(esi);
         t69 = machine_edx;
         if ((uint8_t)t68 != 0u)
         {

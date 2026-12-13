@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101273c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_BuildRecord_101273c0.h"
+#include "CTkMsgWinData_fn_101284f0_101284f0.h"
 #include "CTkMsgWinData_fn_10129cd0_10129cd0.h"
 #include "CTkMsgWinData_fn_10129d00_10129d00.h"
 #include "xiGetTime_100dbe10.h"
@@ -254,7 +255,7 @@ E_10127706:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288));
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-304)));
-    t40 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101284f0u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x80u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288)), 0x20u);
+    t40 = CTkMsgWinData_fn_101284f0(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x80u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288)), 0x20u, 0u);
     t41 = in_edx;
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-288));
     edi = arg2 + 0x18u;

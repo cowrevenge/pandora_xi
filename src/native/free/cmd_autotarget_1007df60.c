@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007df60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_autotarget_1007df60.h"
+#include "gcConfFlagGet_100e47c0.h"
+#include "gcConfSet2_100e46a0.h"
 
 uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[176];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 136;
@@ -51,7 +54,7 @@ E_1007df60:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(5u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-108), xi_ld32(pnx_sp0 + (-92)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47c0u)(5u);
+    t1 = gcConfFlagGet(5u);
     t2 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x1047d490u)) == 2u) goto L_1007dfcb;
     eax = t1;
@@ -120,7 +123,7 @@ E_1007dfef:
     xi_st32(pnx_sp0 + (-100), (uint32_t)(5u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(5u, eax);
+    gcConfSet2(5u, eax, &pnx_callee_eax);
     t6 = machine_edx;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     eax = 0u;
@@ -164,7 +167,7 @@ E_1007e03d:
     xi_st32(pnx_sp0 + (-100), (uint32_t)(5u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-92)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(5u, 1u);
+    gcConfSet2(5u, 1u, &pnx_callee_eax);
     t8 = machine_edx;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     eax = 0u;

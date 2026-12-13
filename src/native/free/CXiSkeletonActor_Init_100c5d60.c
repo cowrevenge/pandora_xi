@@ -3,6 +3,7 @@
 #include "CXiSkeletonActor_Init_100c5d60.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiActorHandle_SetActor_100814f0.h"
+#include "fn_10026e90_10026e90.h"
 
 void CXiSkeletonActor_Init(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -171,7 +172,7 @@ E_100c5d60:
     xi_st32(self + (1576), (uint32_t)(t13));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t14 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu)));
+    t14 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x61cu), &pnx_callee_edx), 0u));
     d15 = (double)xi_ldf32(self + (68));
     if ((xi_fsw(d15, (double)(XI_GLOBAL(uint32_t, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
@@ -253,7 +254,7 @@ E_100c5f53:
     xi_st32(self + (1544), (uint32_t)(t28));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t29 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu)));
+    t29 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), &pnx_callee_edx), 0u));
     d30 = (double)xi_ldf32(self + (68));
     if ((xi_fsw(d30, (double)(XI_GLOBAL(uint32_t, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {

@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtHist_DispSlot_1010f140.h"
 #include "FDtHistIter_IsDone_1010f510.h"
+#include "FDtHistIter_ctor_P7FDtHistQ215FDtNodeSlotIter_1010f3a0.h"
 #include "FDtHistIter_dtor_1010f340.h"
 #include "FDtNodeSlotIter_Slot_101124b0.h"
 
 uint32_t FDtHist_DispSlot(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -44,7 +47,7 @@ E_1010f140:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(uintptr_t)(self));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-36)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1010f3a0u)((uint32_t)(uintptr_t)(self), 2u, 1u, 0u));
+    t1 = (uint32_t)(uintptr_t)(FDtHistIter_ctor_P7FDtHistQ215FDtNodeSlotIter(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), (uint32_t)(uintptr_t)(self), 2u, 1u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), edx, edx, &pnx_callee_ebx, &pnx_callee_edx));
     t2 = machine_edx;
     *out_edx = t2;
     t3 = (FDtHistIter_IsDone(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), machine_edx), 0u);

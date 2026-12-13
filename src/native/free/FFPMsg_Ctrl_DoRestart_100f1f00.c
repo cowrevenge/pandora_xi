@@ -5,6 +5,8 @@
 #include "FFMsg_MsgOperation_ctor_100f29e0.h"
 #include "FFPMsg_Ctrl_ScanMessage_100f25f0.h"
 #include "gcFriendRefGet_100e6c40.h"
+#include "gcFriendSttsFlgMsgClear_100e63c0.h"
+#include "gcFrinedNumGet_100e6b10.h"
 
 uint32_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -213,7 +215,7 @@ E_100f1f86:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-                t18 = ((uint32_t (*)(void))(uintptr_t)0x100e6b10u)();
+                t18 = (gcFrinedNumGet(&pnx_callee_eax), 0u);
                 t19 = in_ecx;
                 t20 = machine_edx;
                 if ((int16_t)t18 <= 0)
@@ -254,7 +256,7 @@ E_100f1fa1:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e63c0u)(eax);
+                    t24 = (gcFriendSttsFlgMsgClear(XI_CAST(uint32_t *, eax)), 0u);
                     t25 = in_ecx;
                     t26 = machine_edx;
                     eax = t24;

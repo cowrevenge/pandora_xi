@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ae2d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_EventMessReadCallBack_100ae2d0_100ae2d0.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "operator_delete_10311bf0.h"
 
 void free_EventMessReadCallBack_100ae2d0(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -20,12 +22,12 @@ uint32_t ecx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     *out_eax = arg1;
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(arg1);
+    t3 = operator_delete(arg1, 0u);
     t4 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)(0xffu));
     *out_edx = t4;
@@ -43,7 +45,7 @@ L_100ae2f9: ;
     xi_st8(XI_PTR(unsigned char *, arg2 + t5 + 1u), (uint8_t)(0u));
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(arg1);
+    operator_delete(arg1, 0u);
     t6 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)(1u));
     XI_GLOBAL(uint32_t, 0x10489908u) = (uint32_t)(t5);

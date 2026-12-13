@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9940.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_100f9940.h"
+#include "FDtXi_clear_work_area_101133a0.h"
 #include "NetCellFont_TickSecondCounters_shared_step_100f04f0.h"
 #include "fn_100da4f0_100da4f0.h"
 #include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_inner_step_a_100df420.h"
@@ -98,7 +99,7 @@ L_100f99fd: ;
     t13 = ((uint32_t (*)(void))(uintptr_t)0x100f9b20u)();
     t14 = in_ecx;
     t15 = machine_edx;
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x101133a0u)();
+    t16 = (FDtXi_clear_work_area(), 0u);
     return (t16 & 0xffffff00u) | 1u;
     return eax;
 }

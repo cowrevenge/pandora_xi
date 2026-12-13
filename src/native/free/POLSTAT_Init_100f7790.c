@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "POLSTAT_Init_100f7790.h"
 #include "NetCellFont_AllocRecord_100f1300.h"
+#include "POL_ComClear_100f10c0.h"
+#include "POL_HANDLE_OpenLevelGet_100f1670.h"
+#include "POL_STATUS_ActiveContentsGet_100f1950.h"
 
 uint32_t POLSTAT_Init(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -109,7 +113,7 @@ E_100f7803:
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (48));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f10c0u)(t5);
+    t6 = (POL_ComClear(XI_CAST(uint32_t *, t5)), 0u);
     eax = t6;
 E_100f780c:
     *out_edi = in_edi;
@@ -161,7 +165,7 @@ E_100f7861:
     xi_st32(XI_PTR(unsigned char *, t23) + (16), (uint32_t)(0xffffffffu));
     *out_eax = 0xffffffffu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x100f1950u)();
+    t24 = (POL_STATUS_ActiveContentsGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     eax = t24;
 E_100f788f:
     t25 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -171,7 +175,7 @@ E_100f788f:
     xi_st32(XI_PTR(unsigned char *, t27) + (20), (uint32_t)(t26));
     *out_eax = t27;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x100f1670u)();
+    t28 = POL_HANDLE_OpenLevelGet(0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     eax = t28;
 E_100f78a8:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(eax));

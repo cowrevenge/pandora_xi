@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101316a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlEquip_select_slot_for_item_101316a0.h"
+#include "CTkEquipBase_moveCursor_10131810.h"
+#include "equip_slot_index_from_id_10131680.h"
 
 void YkWndItemCtrlEquip_select_slot_for_item(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -63,7 +67,7 @@ L_1013171f: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(t1);
+    t2 = equip_slot_index_from_id(t1, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = in_edx;
     if ((int16_t)t2 < 0)
@@ -104,7 +108,7 @@ L_10131754: ;
     t5 = (ecx & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, 0x1036f744u + edi));
     *out_edi = edi;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(t5, 0u);
+    (CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), t5, 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
 L_10131766: ;
     *out_edi = in_edi;
     return;

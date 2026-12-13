@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100df8a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "huffman_do_send_0x04E_auc_100df8a0.h"
+#include "RecvClose_100df930.h"
+#include "send_0x04E_auc_100df8e0.h"
 
 uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -14,7 +16,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100df8e0u)(1u);
+    t1 = send_0x04E_auc(1u, 0u);
     t2 = machine_edx;
     if (t1 == 0u)
     {
@@ -33,7 +35,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100df930u)(eax, 0u);
+    t3 = (RecvClose(eax, 0u, 0u, edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;

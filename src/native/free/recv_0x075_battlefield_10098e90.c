@@ -7,6 +7,7 @@
 #include "recv_0x075_battlefield_inner_step_c_10087930.h"
 #include "recv_0x075_battlefield_inner_step_d_10087910.h"
 #include "recv_0x075_battlefield_inner_step_e_100878d0.h"
+#include "recv_0x075_battlefield_inner_step_f_100878b0.h"
 
 uint32_t recv_0x075_battlefield(unsigned char *self, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -53,7 +54,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100878b0u)(t1);
+    t2 = (recv_0x075_battlefield_inner_step_f(t1), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     if (!(xi_ld8(XI_PTR(unsigned char *, arg3) + (36)) & 1u))

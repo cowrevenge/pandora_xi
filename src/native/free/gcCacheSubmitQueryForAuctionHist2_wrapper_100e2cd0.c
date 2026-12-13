@@ -1,14 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e2cd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcCacheSubmitQueryForAuctionHist2_wrapper_100e2cd0.h"
+#include "gcCacheSubmitQueryForAuctionHist2_100e2c30.h"
 
 void gcCacheSubmitQueryForAuctionHist2_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_ecx, uint32_t in_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e2c30u)(param_1, param_2, param_3, param_4, param_5, 0x14);
+    gcCacheSubmitQueryForAuctionHist2(param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

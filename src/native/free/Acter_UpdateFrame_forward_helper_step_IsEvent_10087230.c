@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10087230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_UpdateFrame_forward_helper_step_IsEvent_10087230.h"
+#include "Acter_IsEvent_10087060.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 void Acter_UpdateFrame_forward_helper_step_IsEvent(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -35,7 +36,7 @@ uint32_t eax;
             eax = xi_ld32(XI_PTR(unsigned char *, esi) + (288)) >> 9u;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = ((uint32_t (*)(void))(uintptr_t)0x10087060u)();
+            t4 = (Acter_IsEvent(eax, ecx, edx), 0u);
             if ((uint8_t)t4 == 0u)
             {
                 if ((int32_t)(((XI_GLOBAL(uint32_t, 0x104807ecu)) >> 3u & 1u) - 1u) >= 0)

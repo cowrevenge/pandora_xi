@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc680.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneSubMapChangeSet_100fc680.h"
+#include "enQueSet_100ddd20.h"
 
 uint32_t gcZoneSubMapChangeSet(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -42,7 +44,7 @@ L_100fc6a1: ;
     xi_st16(XI_PTR(unsigned char *, eax) + (6), (uint16_t)((uint16_t)arg2));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ddd20u)(eax, 8u, 0u);
+    t4 = (enQueSet(eax, 8u, 0u, &pnx_callee_edx), 0u);
     return (t4 & 0xffffff00u) | 1u;
     return eax;
 }

@@ -2,11 +2,26 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_clock_1007cba0.h"
 #include "KaCompass_toggle_clock_1021ee40.h"
+#include "YkGetTimeString_101c8fd0.h"
+#include "compass_set_time_1021ee50.h"
+#include "fn_10312031_10312031.h"
+#include "ntGameDayWeekGet_10103ae0.h"
+#include "ntGameHourGet_10103b10.h"
+#include "ntGameMinGet_10103b30.h"
+#include "ntGameMoonGet_10103b60.h"
+#include "ntGameMoonPerGet_10103ba0.h"
+#include "ntGameTimeGet_101039e0.h"
 #include "xiGetTime_100dbe10.h"
 
 uint32_t cmd_clock(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[1652];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1612;
@@ -151,7 +166,7 @@ E_1007cbbe:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1548), xi_ld32(pnx_sp0 + (-1552)));
 
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103b30u)(eax);
+    t4 = (ntGameMinGet(eax, &pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -177,7 +192,7 @@ E_1007cbcd:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1552), xi_ld32(pnx_sp0 + (-1556)));
 
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103b10u)(eax);
+    t10 = ntGameHourGet(eax, &pnx_callee_edx);
     t11 = in_ecx;
     t12 = machine_edx;
     eax = t10;
@@ -206,7 +221,7 @@ E_1007cbea:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1556), xi_ld32(pnx_sp0 + (-1576)));
 
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t16 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     eax = t16;
@@ -245,7 +260,7 @@ E_1007cbfe:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1548), xi_ld32(pnx_sp0 + (-1552)));
 
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103b60u)(eax);
+    t25 = ntGameMoonGet(eax);
     t26 = in_ecx;
     t27 = machine_edx;
     eax = t25;
@@ -283,7 +298,7 @@ E_1007cc1a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1552), xi_ld32(pnx_sp0 + (-1560)));
 
-    t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103ae0u)(eax);
+    t33 = (ntGameDayWeekGet(eax, &pnx_callee_eax), 0u);
     t34 = in_ecx;
     t35 = machine_edx;
     eax = t33;
@@ -373,7 +388,7 @@ E_1007cc63:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1548), xi_ld32(pnx_sp0 + (-1548)));
 
-    t53 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101c8fd0u)(eax, 1u);
+    t53 = YkGetTimeString(eax, 1u, 0u, 0u, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t54 = in_ecx;
     t55 = machine_edx;
     eax = t53;
@@ -478,7 +493,7 @@ E_1007cd1c:
         *out_edx = 0u;
         xi_st32(pnx_sp0 + (1548), xi_ld32(pnx_sp0 + (-1548)));
 
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1021ee50u)(loc_610);
+        (compass_set_time(loc_610, eax, ecx, edx), 0u);
         t66 = machine_edx;
         edx = t66;
 E_1007cd21: ;

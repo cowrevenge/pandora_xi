@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fdbf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "module_do_ntTimeNowGetMSec_100fdbf0.h"
+#include "net_cipher_encrypt_shared_step_100df780.h"
 
 uint32_t module_do_ntTimeNowGetMSec(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -208,7 +210,7 @@ L_100fdcce: ;
 E_100fdcce:
     *out_eax = arg6;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100df780u)(ebx, ecx, arg6);
+    t13 = (net_cipher_encrypt_shared_step(ebx, ecx, arg6, &pnx_callee_eax), 0u);
     eax = t13;
 E_100fdcda:
     if (eax + loc_8 + 4u >= xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af4u))) + (1096)) - 0x31u) goto L_100fdd84;

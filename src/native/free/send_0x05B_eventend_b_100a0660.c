@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0660.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x05B_eventend_b_100a0660.h"
+#include "net_get_pending_tag_buffer_100a0570.h"
+#include "net_get_pending_tag_count_100a0580.h"
 
 uint32_t send_0x05B_eventend_b(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,7 +41,7 @@ uint32_t eax;
     *out_edx = t3;
     t4 = (XI_GLOBAL(uint32_t, 0x10485f7cu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100a0580u)();
+    t5 = (net_get_pending_tag_count(&pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = in_edx;
     xi_st16(XI_PTR(unsigned char *, t6) + (18), (uint16_t)((uint16_t)t5));
@@ -50,7 +53,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x100a0570u)();
+        t8 = (net_get_pending_tag_buffer(&pnx_callee_eax), 0u);
         t9 = in_ecx;
         t10 = in_edx;
         xi_st32(XI_PTR(unsigned char *, t9) + (8), (uint32_t)(t8));

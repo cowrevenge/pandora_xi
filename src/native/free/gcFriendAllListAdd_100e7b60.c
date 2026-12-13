@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e7b60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendAllListAdd_100e7b60.h"
+#include "POL_FRIEND_AddBlack_100f1730.h"
+#include "POL_FRIEND_AddNormal_100f16f0.h"
+#include "XiErrDispose_100182e0.h"
 
 uint32_t gcFriendAllListAdd(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -35,7 +39,7 @@ E_100e7b69:
     *out_ecx = arg2;
     *out_edx = arg4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f16f0u)(0xffffffffu, arg2, arg3, arg4, arg5, arg6);
+    t1 = (POL_FRIEND_AddNormal(0xffffffffu, arg2, arg3, arg4, arg5, arg6, eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = in_edx;
     eax = t1;
@@ -48,7 +52,7 @@ E_100e7bbf:
 L_100e7bc3: ;
 E_100e7bc3:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(esi);
+    (XiErrDispose(esi, eax, ecx, edx), 0u);
 L_100e7bcc: ;
 E_100e7bcc:
     *out_esi = in_esi;
@@ -59,7 +63,7 @@ E_100e7b90:
     *out_ecx = arg4;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f1730u)(0xffffffffu, arg2, arg3, arg4, arg5, arg6);
+    t4 = (POL_FRIEND_AddBlack(0xffffffffu, arg2, arg3, arg4, arg5, arg6, eax, ecx, edx, &pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = in_edx;
     if ((int32_t)t4 < 0)

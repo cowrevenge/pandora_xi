@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10105930.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_10105930.h"
+#include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_inner_step_100fc6d0.h"
 
 uint32_t FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -24,7 +26,7 @@ uint32_t eax;
         edi = 0u;
         goto L_1010596a;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0x10331d78u;
 L_1010594c: ;
@@ -60,7 +62,7 @@ L_10105977: ;
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     if ((int32_t)eax >= 384) goto L_1010596a;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100fc6d0u)();
+    t5 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_inner_step(&pnx_callee_eax), 0u);
     if (t5 == 0u)
     {
         eax = t5;

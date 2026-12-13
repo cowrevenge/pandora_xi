@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d8410.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_IsDirectionLock_c_100d8410.h"
+#include "XiSkeletonActor_IsDirectionLock_c_inner_step_100d8450.h"
 
 uint32_t XiSkeletonActor_IsDirectionLock_c(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -27,7 +30,7 @@ uint32_t t1;
         t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))))(t4, t4, 0x32u);
         t6 = in_ecx;
         t7 = machine_edx;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100d8450u)(arg1);
+        (XiSkeletonActor_IsDirectionLock_c_inner_step(XI_CAST(unsigned char *, t6), arg1, in_eax, t6, t7, t7, &pnx_callee_eax, &pnx_callee_edx), 0u);
     }
     return 0u;
     return 0u;

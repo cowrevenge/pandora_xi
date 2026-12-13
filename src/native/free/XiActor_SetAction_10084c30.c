@@ -3,6 +3,7 @@
 #include "XiActor_SetAction_10084c30.h"
 #include "CMoResource_FindInScope_10072430.h"
 #include "Scheduler_Execute_10056c70.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "YmResource_fn_10071060_10071060.h"
 
 uint32_t XiActor_SetAction(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -66,7 +67,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t6));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(t6);
+    t7 = (YmResourceFile_fn_10072fb0(t6, &pnx_callee_eax), 0u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t7));
@@ -91,7 +92,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+    t10 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
     t11 = machine_edx;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));

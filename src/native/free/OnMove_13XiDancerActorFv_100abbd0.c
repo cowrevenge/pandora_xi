@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100abbd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnMove_13XiDancerActorFv_100abbd0.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
 void OnMove_13XiDancerActorFv(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -47,7 +50,7 @@ E_100abbe7:
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)(self + 0x34u), esi + 4u);
+            VCalibrate2_fn_10026eb0((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x34u), esi + 4u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
             t1 = in_ecx;
             t2 = machine_edx;
             ecx = t1;
@@ -56,7 +59,7 @@ E_100abbf4:
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u);
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), esi + 0x14u));
+    t3 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10026eb0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), esi + 0x14u, eax, edx, &pnx_callee_eax, &pnx_callee_edx));
             t4 = machine_edx;
             eax = t3;
             edx = t4;

@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009f990.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x030_effect_1009f990.h"
+#include "RecvEffect_1009f430.h"
 #include "spell_id_is_valid_10086fc0.h"
 
 uint32_t recv_0x030_effect(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,7 +59,7 @@ L_1009f9aa: ;
             t6 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (12));
             t7 = (t6 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (10));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1009f430u)(eax, t7, t6, t5);
+            (RecvEffect(XI_CAST(unsigned char *, ecx), eax, t7, t6, t5, ecx, t7, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t8 = machine_edx;
             if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) * 4u))) + (288)) >> 1u & 1u)
             {

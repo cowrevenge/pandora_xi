@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_groundtargetst_1007ec90.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
+#include "FsConfig_setConfigValue_10193830.h"
 #include "config_get_value_10193850.h"
 #include "fn_103128b2_103128b2.h"
 
@@ -111,7 +112,7 @@ E_1007ecc4:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (516), xi_ld32(pnx_sp0 + (-516)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193830u)(0xc4u, esi);
+        t4 = (FsConfig_setConfigValue(0xc4u, esi, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         xi_st32(pnx_sp0 + (-520), (uint32_t)(esi));

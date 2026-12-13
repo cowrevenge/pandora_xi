@@ -7,6 +7,7 @@
 #include "recv_0x067_pet_sync_inner_step_a_100f98a0.h"
 #include "recv_0x067_pet_sync_inner_step_b_100f9780.h"
 #include "recv_0x067_pet_sync_inner_step_c_100f9740.h"
+#include "recv_0x067_pet_sync_inner_step_d_100f9620.h"
 
 uint32_t recv_0x067_pet_sync(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -164,7 +165,7 @@ L_1009cfcc: ;
                     t10 = xi_ld32(XI_PTR(unsigned char *, arg3) + (32));
                     *out_ecx = t9;
                     *out_edx = t10;
-                    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100f9620u)(arg1, t10);
+                    t11 = (recv_0x067_pet_sync_inner_step_d(arg1, t10), 0u);
                     t12 = in_ecx;
                     t13 = machine_edx;
                     t14 = (t11 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (36));

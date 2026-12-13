@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10111a60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtSelectionNode_AddSlot_10111a60.h"
+#include "FDtDataSet_fn_101085e0_101085e0.h"
+#include "FDtNode_createSlot_10110680.h"
 #include "GNString_fn_10109110_10109110.h"
 #include "NetCellFont_Release_101090a0.h"
 
@@ -63,7 +65,7 @@ E_10111a60:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101085e0u)(0x5cu);
+    t1 = (FDtDataSet_fn_101085e0(0x5cu, in_eax, in_ecx, in_edx), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -92,7 +94,7 @@ E_10111a7e:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t7));
         *out_eax = t7;
         *out_edx = t6;
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10110680u)(t7, t5);
+        t8 = (FDtNode_createSlot(edi, t7, t5, eax, edx, 0u, &pnx_callee_eax), 0u);
         t9 = in_ecx;
         t10 = machine_edx;
         eax = t8;
@@ -128,7 +130,7 @@ E_10111ab7:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(0xcu));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101085e0u)(0xcu);
+        t14 = (FDtDataSet_fn_101085e0(0xcu, in_eax, in_ecx, edx), 0u);
         if (t14 == 0u)
         {
 E_10111ad7:

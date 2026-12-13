@@ -2,21 +2,23 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_LinkTail_10081ac0.h"
 #include "CXiActor_LinkIntoDrawList_10081ae0.h"
+#include "XiActor_GetTail_10085220.h"
 #include "XiActor_Link_P7XiActor_10081b30.h"
 
 uint32_t XiActor_LinkTail(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t esi = 0u;
 uint32_t r;
 
     /* 10081ac0: push esi
        10081ac1: mov esi, ecx
        The pushed esi is dead after the function returns, so only the value is kept. */
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     /* 10081ac3: call 0x10085220
        ecx is still the original `this` on entry, matching the original register state. */
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    r = ((uint32_t (*)(void))(uintptr_t)0x10085220u)();
+    r = (XiActor_GetTail(&pnx_callee_eax), 0u);
 
     /* 10081ac8: test eax, eax
        10081aca: je 0x10081ad6 */

@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10081a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorBase_ReleaseQueued_10081a30.h"
+#include "XiActor_GetHead_10085240.h"
 
 uint32_t ActorBase_ReleaseQueued(uint32_t edx, uint32_t in_eax, uint32_t obj)
 {
-((uint32_t (*)(void))(uintptr_t)0x10085240u)();
+    uint32_t pnx_callee_eax = 0u;
+(XiActor_GetHead(0u, 0u, edx, &pnx_callee_eax), 0u);
 
     while (obj != 0u)
     {
@@ -13,7 +15,7 @@ uint32_t ActorBase_ReleaseQueued(uint32_t edx, uint32_t in_eax, uint32_t obj)
 
         ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(target))(obj, 1u);
 
-        ((uint32_t (*)(void))(uintptr_t)0x10085240u)();
+        (XiActor_GetHead(0u, 0u, edx, &pnx_callee_eax), 0u);
         obj = in_eax;
     }
 

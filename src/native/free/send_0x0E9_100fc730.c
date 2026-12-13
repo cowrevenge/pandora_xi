@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x0E9_100fc730.h"
+#include "enQueSet_100ddd20.h"
 
 uint32_t send_0x0E9(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +34,7 @@ L_100fc748: ;
     *out_eax = eax;
     *out_edx = (edx & 0xffff0000u) | (uint16_t)arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ddd20u)(eax, 0xcu, 0u);
+    t3 = (enQueSet(eax, 0xcu, 0u, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;

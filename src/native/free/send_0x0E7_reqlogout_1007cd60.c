@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007cd60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x0E7_reqlogout_1007cd60.h"
+#include "KmItem_fn_100fc160_100fc160.h"
+#include "cmd_parse_on_off_10079170.h"
+#include "gcZoneFlgOrSet_100fc180.h"
 
 uint32_t send_0x0E7_reqlogout(uint32_t pnx_entry, uint32_t arg4, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -218,7 +223,7 @@ E_1007cdfa:
         *out_ecx = t8;
         *out_edx = t7;
         t9 = (XI_GLOBAL(uint32_t, 0x103551e0u));
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10079170u)(t8);
+        t10 = (cmd_parse_on_off(t8, &pnx_callee_eax), 0u);
         t11 = in_ecx;
         t12 = machine_edx;
         xi_st16(XI_PTR(unsigned char *, esi) + (4), (uint16_t)((uint16_t)t10));
@@ -232,7 +237,7 @@ E_1007ced2:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t41 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+            t41 = KmItem_fn_100fc160();
             t42 = in_ecx;
             t43 = machine_edx;
             if ((t41 & 0x10000u) != 0u)
@@ -250,7 +255,7 @@ E_1007cede:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t44 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+            t44 = KmItem_fn_100fc160();
             t45 = in_ecx;
             t46 = machine_edx;
             if ((t44 & 0x80000u) != 0u)
@@ -267,7 +272,7 @@ E_1007ceea:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t47 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+            t47 = KmItem_fn_100fc160();
             t48 = in_ecx;
             t49 = machine_edx;
             if ((int8_t)(t47 >> 8u) < 0)
@@ -283,7 +288,7 @@ E_1007cef3:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x8000u);
+            gcZoneFlgOrSet(0x8000u, eax, ecx, edx, &pnx_callee_edx);
             t50 = in_ecx;
             t51 = machine_edx;
             ecx = t50;
@@ -317,7 +322,7 @@ E_1007ce20:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t13 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+            t13 = KmItem_fn_100fc160();
             t14 = in_ecx;
             t15 = machine_edx;
             if ((t13 & 0x100000u) != 0u)
@@ -335,7 +340,7 @@ E_1007ce2c:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t16 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+            t16 = KmItem_fn_100fc160();
             t17 = in_ecx;
             t18 = machine_edx;
             if ((t16 & 0x80000u) != 0u)
@@ -352,7 +357,7 @@ E_1007ce38:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t19 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+            t19 = KmItem_fn_100fc160();
             t20 = in_ecx;
             t21 = machine_edx;
             if ((int8_t)(t19 >> 8u) < 0)
@@ -369,7 +374,7 @@ E_1007ce41:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x80000u);
+            gcZoneFlgOrSet(0x80000u, eax, ecx, edx, &pnx_callee_edx);
             t23 = in_ecx;
             t24 = machine_edx;
             ecx = t23;
@@ -427,7 +432,7 @@ E_1007ce56:
     *out_ecx = t27;
     *out_edx = t28;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x100000u);
+    gcZoneFlgOrSet(0x100000u, eax, ecx, edx, &pnx_callee_edx);
     t29 = in_ecx;
     t30 = machine_edx;
     ecx = t29;
@@ -438,7 +443,7 @@ E_1007ce77:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t31 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t31 = KmItem_fn_100fc160();
     t32 = in_ecx;
     if ((t31 & 0x80000u) != 0u)
     {
@@ -466,7 +471,7 @@ E_1007ce90:
         *out_ecx = ecx;
         *out_edx = edx | 8u;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x80000u);
+        gcZoneFlgOrSet(0x80000u, eax, ecx, edx, &pnx_callee_edx);
         t33 = in_ecx;
         t34 = machine_edx;
         ecx = t33;
@@ -487,7 +492,7 @@ E_1007ceff:
     *out_ecx = t54;
     *out_edx = t55;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x10000u);
+    gcZoneFlgOrSet(0x10000u, eax, ecx, edx, &pnx_callee_edx);
     t56 = in_ecx;
     t57 = machine_edx;
     ecx = t56;
@@ -499,7 +504,7 @@ E_1007cf20:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t58 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t58 = KmItem_fn_100fc160();
     t59 = in_ecx;
     t60 = machine_edx;
     if ((int8_t)(t58 >> 8u) < 0)
@@ -527,7 +532,7 @@ E_1007cf2e:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x8000u);
+        gcZoneFlgOrSet(0x8000u, eax, ecx, edx, &pnx_callee_edx);
         t61 = in_ecx;
         t62 = machine_edx;
         ecx = t61;

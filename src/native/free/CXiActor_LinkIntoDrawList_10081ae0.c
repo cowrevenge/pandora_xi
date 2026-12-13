@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10081ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiActor_LinkIntoDrawList_10081ae0.h"
+#include "Actor_CountAll_10082bf0.h"
 
 void CXiActor_LinkIntoDrawList(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -18,7 +20,7 @@ void CXiActor_LinkIntoDrawList(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
 ;
         XI_GLOBAL(uint32_t, 0x1047d578u) = (uint32_t)(uintptr_t)(param_1);
 ;
-        uVar1 = ((uint32_t (*)(void))(uintptr_t)0x10082bf0u)();
+        uVar1 = Actor_CountAll(0u, 0u, &pnx_callee_edx);
         *(uint32_t *)((char *)(param_1) + 116u) = (uint32_t)(uVar1);
 ;
         *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 136u)) | 2);

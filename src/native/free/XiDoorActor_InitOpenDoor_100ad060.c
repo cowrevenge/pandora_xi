@@ -1,13 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ad060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDoorActor_InitOpenDoor_100ad060.h"
+#include "Scheduler_Execute_10056c70.h"
 #include "SqsSePlay_10072290.h"
 #include "VCalibrate2_fn_1017ac40_1017ac40.h"
+#include "XiDoorActor_ActivateEntModel_100acd30.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 #include "YmScheduler_CalcTotalFrame_10056ae0.h"
 
 void XiDoorActor_InitOpenDoor(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -53,7 +56,7 @@ uint32_t eax;
     t2 = machine_edx;
     if ((uint32_t)(uintptr_t)(self) == 0u)
     {
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = t2;
         goto L_100ad121;
     }
@@ -78,7 +81,7 @@ uint32_t eax;
     *out_edx = edx;
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10056c70u)((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u));
+    t6 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, t5), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, eax, machine_edx, &pnx_callee_eax, &pnx_callee_edx));
     t7 = machine_edx;
     *out_edx = t7;
     (YmScheduler_CalcTotalFrame(XI_CAST(unsigned char *, t5)), 0u);
@@ -88,7 +91,7 @@ uint32_t eax;
     xi_st32(self + (2172), (uint32_t)(t9));
     *out_eax = t9;
     *out_edx = t8;
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100acd30u)(1u);
+    t10 = (uint32_t)(uintptr_t)((XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u));
     t11 = machine_edx;
     xi_st8(self + (2168), (uint8_t)(1u));
     if ((uint8_t)arg1 != 0u)

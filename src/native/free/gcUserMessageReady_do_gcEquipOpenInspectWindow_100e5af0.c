@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e5af0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcUserMessageReady_do_gcEquipOpenInspectWindow_100e5af0.h"
+#include "gcEquipOpenInspectWindow_10134650.h"
 
 uint32_t gcUserMessageReady_do_gcEquipOpenInspectWindow(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -130,7 +131,7 @@ E_100e5b3e:
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-104)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x10134650u)();
+        t1 = (gcEquipOpenInspectWindow(eax, ecx, edx), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         eax = t1;

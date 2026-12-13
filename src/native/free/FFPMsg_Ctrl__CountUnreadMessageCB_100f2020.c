@@ -4,9 +4,12 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "FFMsg_MsgOperation_ctor_100f29e0.h"
 #include "gcFriendRefGet_100e6c40.h"
+#include "gcFriendSttsFlgMsgSet_100e63b0.h"
+#include "gcFrinedNumGet_100e6b10.h"
 
 uint32_t FFPMsg_Ctrl__CountUnreadMessageCB(uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -63,7 +66,7 @@ L_100f2056: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100e6b10u)();
+    t1 = (gcFrinedNumGet(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((int16_t)t1 <= 0)
@@ -136,7 +139,7 @@ L_100f206c: ;
                             *out_ecx = ecx;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                            t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e63b0u)(esi);
+                            t7 = (gcFriendSttsFlgMsgSet(XI_CAST(uint32_t *, esi)), 0u);
                             t8 = in_ecx;
                             t9 = machine_edx;
                             eax = t7;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef5b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginZoneProc_100ef5b0.h"
+#include "NetCellFont_UpdateSession_100f9d50.h"
 
 void gcLoginZoneProc(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -11,7 +12,7 @@ void gcLoginZoneProc(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
     if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      ((uint32_t (*)(void))(uintptr_t)0x100f9d50u)();
+      (NetCellFont_UpdateSession(0u, 0u, 0u), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

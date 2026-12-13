@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a1820.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_FindFirstMatchingKinds_wrapper_100a1820.h"
+#include "YkMyroom_fn_100a0080_100a0080.h"
 
 uint32_t Acter_FindFirstMatchingKinds_wrapper(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -16,7 +17,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100a0080u)();
+    t1 = (YkMyroom_fn_100a0080(eax, ecx, edx), 0u);
     t2 = machine_edx;
     if ((uint32_t)(int16_t)t1 == 0u)
     {

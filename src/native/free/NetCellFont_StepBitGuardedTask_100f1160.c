@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f1160.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_StepBitGuardedTask_100f1160.h"
+#include "PolComBusyCheck_100f13b0.h"
+#include "PolComBusyClear_100f13f0.h"
+#include "PolComBusySet_100f13d0.h"
+#include "XiErrDispose_100182e0.h"
 #include "XiErrReport_100182c0.h"
 
 uint32_t NetCellFont_StepBitGuardedTask(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -57,7 +62,7 @@ L_100f117e: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f13b0u)(t7);
+    t8 = (PolComBusyCheck(t7, &pnx_callee_eax), 0u);
     t9 = machine_edx;
     if ((uint8_t)t8 != 0u)
     {
@@ -70,7 +75,7 @@ L_100f117e: ;
     *out_ecx = t10;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100f13d0u)(t10);
+    (PolComBusySet(t10), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) + 1u;
@@ -106,7 +111,7 @@ L_100f1246: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100f13f0u)(t20);
+    (PolComBusyClear(t20), 0u);
 L_100f125b: ;
     return edi;
 L_100f11cb: ;
@@ -140,7 +145,7 @@ L_100f123a: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(loc_10);
+    t18 = (XiErrDispose(loc_10, eax, ecx, edx), 0u);
     t19 = in_ecx;
     eax = t18;
     ecx = t19;

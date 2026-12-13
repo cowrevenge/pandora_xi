@@ -2,11 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SjisFontTextSizeGetStrHSpace_1011d460.h"
 #include "XiString_c_str_1018d470.h"
+#include "XiString_ctor_from_cstr_len_1018d330.h"
 #include "XiString_dtor_1018d250.h"
+#include "fn_10315210_10315210.h"
 
 uint32_t SjisFontTextSizeGetStrHSpace(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -67,7 +73,7 @@ L_1011d48b: ;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-24)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)(esi, 0xau, in_edi);
+        t3 = fn_10315210(ecx, XI_CAST(unsigned char *, esi), 0xau, in_edi, eax, ebx, ecx, edx, esi, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t4 = in_ecx;
         t5 = machine_edx;
         if (t3 != 0u)
@@ -97,7 +103,7 @@ L_1011d48b: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018d330u)(esi, edi);
+        XiString_ctor_from_cstr_len(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), esi, edi, eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edi, edx, esi, edx, &pnx_callee_eax);
         t7 = machine_edx;
         *out_edx = t7;
         t8 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), &pnx_callee_eax), 0u);

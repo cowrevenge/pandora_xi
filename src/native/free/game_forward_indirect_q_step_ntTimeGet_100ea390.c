@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ea390.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_forward_indirect_q_step_ntTimeGet_100ea390.h"
+#include "RecvGroupAttr_shared_step_100e9a70.h"
 
 uint32_t game_forward_indirect_q_step_ntTimeGet(uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -174,7 +175,7 @@ L_100ea3d9: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t31 = ((uint32_t (*)(void))(uintptr_t)0x100e9a70u)();
+    t31 = RecvGroupAttr_shared_step(0u, eax, 0u, 0u, 0u, esi);
     t32 = in_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

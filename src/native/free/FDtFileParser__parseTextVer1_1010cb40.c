@@ -1,12 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010cb40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtFileParser__parseTextVer1_1010cb40.h"
+#include "GNString_Empty_101094d0.h"
+#include "GNString_assign_substring_10109340.h"
 #include "std_string_assign_cstr_101093b0.h"
 
 uint32_t FDtFileParser__parseTextVer1(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -64,7 +69,7 @@ L_1010cb8e: ;
 L_1010cb9e: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10109340u)(edx, ecx);
+    t5 = GNString_assign_substring(XI_CAST(unsigned char *, arg1 + 0x8e0u), edx, ecx, 0u, edx, edx, &pnx_callee_edx);
     t6 = in_edx;
     eax = t5;
     edx = t6;
@@ -104,7 +109,7 @@ L_1010cbe6: ;
     loc_8 = esi + 1u;
     esi = esi + 1u;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101094d0u)(0u);
+    t4 = (GNString_Empty(0u, XI_CAST(unsigned char *, arg1 + 0x8e0u), 0u, eax, arg1 + 0x8e0u, edi, in_edx, esi, eax, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     if ((int32_t)edi <= 0)
     {
         ecx = edi;

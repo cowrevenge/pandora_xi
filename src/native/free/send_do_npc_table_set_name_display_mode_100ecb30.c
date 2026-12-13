@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ecb30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_do_npc_table_set_name_display_mode_100ecb30.h"
+#include "LootPointClear_100ecf50.h"
 #include "XiEvent_CodeEntityRenderFlagsMulti_shared_step_1008aba0.h"
 #include "XiEvent_CodeEntityRenderFlagsMulti_shared_step_a_1008ab70.h"
 #include "XiEvent_CodeEntityRenderFlagsMulti_shared_step_b_1008ab20.h"
@@ -257,7 +258,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = t47;
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-    t48 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ecf50u)(t47);
+    t48 = (LootPointClear(t47), 0u);
     t49 = machine_edx;
     *out_ebx = in_ebx;
     *out_edx = t49;

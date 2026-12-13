@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e8690.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "POL_do_strstr_100e8690.h"
+#include "fn_10311ef0_10311ef0.h"
 
 uint32_t POL_do_strstr(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -76,7 +81,7 @@ E_100e8690:
     t2 = ~ecx - 1u;
     *out_ecx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(t1, arg1);
+    t3 = fn_10311ef0(0u, t1, arg1, t1, in_ecx, edi, in_edx, esi, t1, in_edx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t4 = in_ecx;
     t5 = machine_edx;
     eax = t3;
@@ -118,7 +123,7 @@ E_100e86f6:
 E_100e86fb:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(eax + 1u, arg1);
+    t6 = fn_10311ef0(0u, eax + 1u, arg1, eax + 1u, in_ecx, edi, edx, esi, eax + 1u, edx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t7 = in_ecx;
     t8 = machine_edx;
     eax = t6;

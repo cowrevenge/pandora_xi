@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011d940.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "font_decode_char_1011d940.h"
+#include "Sjis_ToJisIndex_1011c940.h"
+#include "char_is_double_byte_lead_1011da80.h"
 
 uint32_t font_decode_char(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,7 +20,7 @@ uint32_t ecx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(arg1);
+    t1 = (char_is_double_byte_lead(arg1, 0u, ecx, edx, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 1u)

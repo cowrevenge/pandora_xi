@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007cab0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_playtime_1007cab0.h"
+#include "gcZonePlayTimeGet_100fc770.h"
+#include "seconds_to_days_10103c50.h"
+#include "seconds_to_hours_of_day_10103c60.h"
+#include "seconds_to_minutes_of_hour_10103c80.h"
 
 uint32_t cmd_playtime(uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[632];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 592;
@@ -42,7 +47,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-520));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-564), xi_ld32(pnx_sp0 + (-520)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc770u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-520)));
+    t1 = gcZonePlayTimeGet((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-520)));
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -58,7 +63,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-528), (uint32_t)(t3));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-524)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103c50u)(t3);
+        t4 = seconds_to_days(t3);
         t5 = xi_ld32(pnx_sp0 + (-520));
         if (t4 != 0u)
         {
@@ -73,14 +78,14 @@ uint32_t eax;
             *out_eax = t15;
             *out_edx = t16;
             xi_st32(pnx_sp0 + (524), xi_ld32(pnx_sp0 + (-532)));
-            t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103c80u)(ecx);
+            t17 = (seconds_to_minutes_of_hour(ecx, &pnx_callee_eax), 0u);
             t18 = machine_edx;
             xi_st32(pnx_sp0 + (-536), (uint32_t)(t17));
             t19 = xi_ld32(pnx_sp0 + (-520));
             xi_st32(pnx_sp0 + (-540), (uint32_t)(t19));
             *out_ecx = t19;
             xi_st32(pnx_sp0 + (532), xi_ld32(pnx_sp0 + (-536)));
-            t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103c60u)(t19);
+            t20 = (seconds_to_hours_of_day(t19, &pnx_callee_eax), 0u);
             t21 = in_ecx;
             xi_st32(pnx_sp0 + (-540), (uint32_t)(t20));
             xi_st32(pnx_sp0 + (-544), (uint32_t)(esi));
@@ -105,7 +110,7 @@ uint32_t eax;
             *out_eax = t6;
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-528)));
-            t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103c80u)(ecx);
+            t8 = (seconds_to_minutes_of_hour(ecx, &pnx_callee_eax), 0u);
             t9 = in_ecx;
             xi_st32(pnx_sp0 + (-532), (uint32_t)(t8));
             t10 = xi_ld32(pnx_sp0 + (-520));
@@ -113,7 +118,7 @@ uint32_t eax;
             *out_ecx = t9;
             *out_edx = t10;
             xi_st32(pnx_sp0 + (528), xi_ld32(pnx_sp0 + (-532)));
-            t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103c60u)(t10);
+            t11 = (seconds_to_hours_of_day(t10, &pnx_callee_eax), 0u);
             t12 = in_ecx;
             t13 = machine_edx;
             xi_st32(pnx_sp0 + (-536), (uint32_t)(t11));

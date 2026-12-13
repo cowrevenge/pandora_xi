@@ -2,12 +2,20 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_SetStatusMotion_1008c6c0.h"
 #include "CXiActor_IsInModelSlotTable_10085490.h"
+#include "XiAtelBuff_MotionSetChg_1008a1a0.h"
+#include "XiSkeletonActor_IsIdleMotion_100d65b0.h"
 #include "XiSkeletonActor_XiSkeletonActor_ShowWeapon_wrapper_100d5ef0.h"
 
 uint32_t XiAtelBuff_SetStatusMotion(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -378,7 +386,7 @@ E_1008c853:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t38 = ((uint32_t (*)(void))(uintptr_t)0x1008a1a0u)();
+    t38 = (uint32_t)(uintptr_t)((XiAtelBuff_MotionSetChg((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u));
         t39 = machine_edx;
         eax = t38;
         edx = t39;
@@ -570,7 +578,7 @@ E_1008ca4e:
 E_1008ca5a:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t51 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100d65b0u)(1u);
+    t51 = XiSkeletonActor_IsIdleMotion(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if ((uint8_t)t51 != 0u) goto L_1008ca73;
     eax = t51;
 E_1008ca65:

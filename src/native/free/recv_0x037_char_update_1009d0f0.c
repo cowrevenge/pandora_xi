@@ -7,11 +7,13 @@
 #include "ZoneSetUp_shared_step_a_1008aa30.h"
 #include "ZoneSetUp_shared_step_b_1008a9e0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
+#include "ntGameTimeGet_101039e0.h"
 #include "recv_0x00D_char_pc_update_shared_step_1009ace0.h"
 #include "recv_do_ReleaseSlotA8_1009ad20.h"
 
 uint32_t recv_0x037_char_update(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -522,7 +524,7 @@ E_1009d97d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    t118 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t118 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     t119 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (64)) <= t118)
     {

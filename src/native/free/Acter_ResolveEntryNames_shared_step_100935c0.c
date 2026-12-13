@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100935c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_ResolveEntryNames_shared_step_100935c0.h"
+#include "YkWndListItem_DrawColor_shared_step_a_10142070.h"
 
 void Acter_ResolveEntryNames_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -55,7 +56,7 @@ unsigned af;
         *out_ecx = ecx;
         *out_edx = arg5;
         xi_st32(pnx_sp0 + (-156), xi_ld32(pnx_sp0 + (-144)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10142070u)(0u, arg2);
+        t1 = YkWndListItem_DrawColor_shared_step_a(0u, arg2);
         t2 = in_ecx;
         t3 = in_edx;
         ecx = t2;
@@ -75,7 +76,7 @@ unsigned af;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-144)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10142070u)(1u, arg3);
+        t4 = YkWndListItem_DrawColor_shared_step_a(1u, arg3);
         t5 = in_ecx;
         t6 = in_edx;
         eax = t4;

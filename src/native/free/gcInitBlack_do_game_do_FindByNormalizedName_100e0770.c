@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcInitBlack_do_game_do_FindByNormalizedName_100e0770.h"
 #include "game_do_FindByNormalizedName_100e0800.h"
+#include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 
 uint32_t gcInitBlack_do_game_do_FindByNormalizedName(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -85,7 +86,7 @@ L_100e0798: ;
 E_100e0798:
     *out_edx = arg3 + 4u;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100e0680u)(arg3 + 4u);
+    (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, arg3 + 4u), eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     edx = t2;
     goto L_100e07a1;

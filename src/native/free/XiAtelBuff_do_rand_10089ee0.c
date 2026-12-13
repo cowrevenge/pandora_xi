@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10089ee0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_do_rand_10089ee0.h"
+#include "rand_103149e0.h"
 
 void XiAtelBuff_do_rand(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -35,7 +37,7 @@ E_10089ee0:
 E_10089ee9:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x103149e0u)();
+    t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, &pnx_callee_edx));
     t2 = xi_divs(t1, 0x33u);
     t3 = xi_mods(t1, 0x33u);
     if (t3 != 0u)
@@ -54,7 +56,7 @@ E_10089efd:
 E_10089f02:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x103149e0u)();
+    t4 = rand(XI_CAST(unsigned char *, 0x33u), edx, edx, &pnx_callee_edx);
     t5 = xi_divs(t4, 0x33u);
     t6 = xi_mods(t4, 0x33u);
     if (t6 != 0u)

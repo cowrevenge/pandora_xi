@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f7700.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPolMessageProc_100f7700.h"
+#include "FFPMsg_Ctrl_DoProc_100f1d20.h"
 
 void gcPolMessageProc(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -11,7 +14,7 @@ void gcPolMessageProc(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) == 0) {
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      ((uint32_t (*)(void))(uintptr_t)0x100f1d20u)();
+      FFPMsg_Ctrl_DoProc(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

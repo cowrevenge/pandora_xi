@@ -5,6 +5,7 @@
 #include "ResourceIter_FindNext_100745c0.h"
 #include "Scheduler_Execute_10056c70.h"
 #include "YmSchedulerTask_YmSchedulerTask_call_helper_10056e50.h"
+#include "YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open_10056e80.h"
 
 void XiModelActor_XiModelActor_find_model_resource(struct XiModelActor *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -65,7 +66,7 @@ L_100c46f4: ;
             edx = t6;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            t7 = ((uint32_t (*)(void))(uintptr_t)0x10056e80u)();
+            t7 = (YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(esi, eax, esi, edx, &pnx_callee_eax), 0u);
             t8 = machine_edx;
             if ((uint8_t)t7 != 0u)
             {

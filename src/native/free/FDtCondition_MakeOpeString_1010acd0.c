@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010acd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtCondition_MakeOpeString_1010acd0.h"
+#include "GNString_ctor_RC8GNString_101091b0.h"
 #include "GNString_fn_10109110_10109110.h"
+#include "NetCellFont_Release_101090a0.h"
 #include "std_string_assign_cstr_101093b0.h"
 
 uint32_t FDtCondition_MakeOpeString(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -87,9 +90,9 @@ L_1010ad49: ;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101091b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)));
+    t5 = (GNString_ctor_RC8GNString(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, arg1, edx, &pnx_callee_eax), 0u);
     t6 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x101090a0u)();
+    (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return arg1;
 L_1010ad1f: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x1036bf04u));

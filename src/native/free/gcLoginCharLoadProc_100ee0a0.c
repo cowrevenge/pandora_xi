@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCharLoadProc_100ee0a0.h"
 #include "gcLoginSetInfoMationString_100f0000.h"
+#include "sqPlayOnlineLoadCharacterListCheck_1030ffd6.h"
 
 uint32_t gcLoginCharLoadProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -117,7 +118,7 @@ E_100ee105:
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (79528));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1030ffd6u)(t2);
+    t3 = (sqPlayOnlineLoadCharacterListCheck(XI_CAST(unsigned char *, t2), edx), 0u);
     eax = t3;
 E_100ee111:
     if (eax == 0u) goto L_100ee101;

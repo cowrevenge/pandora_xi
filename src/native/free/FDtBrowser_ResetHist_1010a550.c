@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "FDtDataSet_FDtDataSet_GetNode_1010b690.h"
 #include "FDtHist_ctor_1010d110.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t FDtBrowser_ResetHist(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -41,7 +42,7 @@ uint32_t eax;
         t2 = in_ecx;
         t3 = machine_edx;
         *out_edx = t3;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+        operator_delete(edi, eax);
         t4 = machine_edx;
         edx = t4;
     }

@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_XiSkeletonActor_place_object_in_view_100cd3d0.h"
 #include "KzObject_SetPos_10028230.h"
+#include "app_get_view_matrix_10015220.h"
 
 uint32_t XiSkeletonActor_XiSkeletonActor_place_object_in_view(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -58,7 +60,7 @@ E_100cd3d8:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t4 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t5 = in_edx;
     eax = t4;
     edx = t5;

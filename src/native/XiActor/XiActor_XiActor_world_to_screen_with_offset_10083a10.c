@@ -2,11 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_XiActor_world_to_screen_with_offset_10083a10.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "CXiActor_ComputeDrawState_10083430.h"
 #include "KzObject_SetPos_10028230.h"
+#include "MathVector_Length3_10027600.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
 #include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
+#include "app_get_view_matrix_10015220.h"
 
 uint32_t XiActor_XiActor_world_to_screen_with_offset(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -113,7 +117,7 @@ E_10083a1f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-116)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t4 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -248,7 +252,7 @@ E_10083acb:
                     *out_eax = eax;
                     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
                     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-                    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10027600u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)));
+                    t28 = MathVector_Length3((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), &pnx_callee_st, &pnx_callee_top, 0u);
                     t29 = machine_edx;
                     d30 = xi_fpop(pnx_st, pnx_top);
                     eax = t28;
@@ -327,7 +331,7 @@ E_10083b26:
 E_10083b27:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-116)));
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     t38 = machine_edx;
     edx = t38;
 E_10083b30:

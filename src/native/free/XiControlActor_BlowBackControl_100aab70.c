@@ -3,6 +3,11 @@
 #include "XiControlActor_BlowBackControl_100aab70.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "XiActor_SubLockStatus_10083310.h"
+#include "XiControlActor_XiControlActor_project_onto_plane_100aab30.h"
+#include "sceVu0InnerProduct_10027530.h"
+#include "vec3_add_inplace_10026f20.h"
+#include "vec3_scale_to_100272e0.h"
+#include "vec3_sub_10027120.h"
 
 void XiControlActor_BlowBackControl(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -156,7 +161,7 @@ E_100aacb0:
             xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(arg1, (uint32_t)(uintptr_t)(self + 0x130u));
+            (vec3_add_inplace(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)(self + 0x130u)), 0u);
             t24 = in_ecx;
             ecx = t24;
 L_100aacba: ;
@@ -168,7 +173,7 @@ E_100aacba:
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
             *out_edx = t25;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t26 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100272e0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), t25));
+    t26 = (uint32_t)(uintptr_t)((vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), t25), 0u));
             t27 = machine_edx;
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u));
@@ -176,7 +181,7 @@ E_100aacba:
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
             *out_edx = t27;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-    t28 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    t28 = (uint32_t)(uintptr_t)((vec3_sub((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u));
             t29 = in_ecx;
             t30 = machine_edx;
             d31 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-16)) - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
@@ -267,7 +272,7 @@ E_100aac1d:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t13 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u)));
+    t13 = (uint32_t)(uintptr_t)((vec3_add_inplace(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u)), 0u));
             t14 = in_ecx;
             t15 = machine_edx;
             eax = t13;
@@ -297,7 +302,7 @@ E_100aacfc:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t32 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027530u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u)));
+    t32 = (uint32_t)(uintptr_t)(sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), &pnx_callee_st, &pnx_callee_top, 0u));
     d33 = xi_fpop(pnx_st, pnx_top);
     if (!(d33 < (double)(XI_GLOBAL(uint32_t, 0x1032e83cu))))
     {

@@ -3,6 +3,8 @@
 #include "CXiSkeletonActor_OcclusionClip_100ccf50.h"
 #include "KzObject_fn_1002c270_1002c270.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
+#include "app_get_bg_height_10015690.h"
+#include "app_get_bg_width_10015680.h"
 #include "occlusion_query_entry_1006c280.h"
 
 void CXiSkeletonActor_OcclusionClip(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -92,7 +94,7 @@ double d16;
     t11 = (XI_GLOBAL(uint32_t, 0x10456d50u));
     t12 = (XI_GLOBAL(uint32_t, 0x10456d58u));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-48)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10015690u)();
+    t13 = (app_get_bg_height(&pnx_callee_eax), 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t14));
@@ -102,7 +104,7 @@ double d16;
     *out_eax = (uint16_t)t13;
     *out_ecx = t14;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10015680u)();
+    t17 = (app_get_bg_width(&pnx_callee_eax), 0u);
     t18 = in_ecx;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t18));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint16_t)t17));

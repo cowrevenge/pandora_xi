@@ -5,6 +5,7 @@
 #include "CTkObList_GetNext_10126520.h"
 #include "CTkObList_RemoveAll_101265d0.h"
 #include "CTkObList_dtor_10126370.h"
+#include "CTkObject_dtor_10126330.h"
 #include "operator_delete_10311bf0.h"
 
 void CTkMenuCtrlData_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -99,7 +100,7 @@ L_10117499: ;
         t6 = machine_edx;
         *out_ecx = esi;
         *out_edx = t6;
-        t7 = ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+        t7 = (CTkObject_dtor(), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         eax = t7;
@@ -151,7 +152,7 @@ L_101174c2: ;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
     t21 = (uint32_t)(uintptr_t)((CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), edx), 0u));
     t22 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+    (CTkObject_dtor(), 0u);
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));

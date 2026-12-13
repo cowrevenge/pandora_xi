@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bb9c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeGetCameraPos_100bb9c0.h"
+#include "camera_manager_get_current_camera_10015250.h"
 
 void XiEvent_CodeGetCameraPos(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -66,7 +68,7 @@ double d13;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t2 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = in_edx;
     *out_edx = t4;
@@ -80,7 +82,7 @@ double d13;
     t9 = in_edx;
     *out_ecx = t8;
     *out_edx = t9;
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t10 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t11 = in_ecx;
     t12 = in_edx;
     *out_edx = t12;
@@ -94,7 +96,7 @@ double d13;
     t17 = in_edx;
     *out_ecx = t16;
     *out_edx = t17;
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t18 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t19 = in_ecx;
     t20 = in_edx;
     eax = t18;
@@ -115,7 +117,7 @@ L_100bba1b: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t21 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t22 = in_ecx;
     t23 = in_edx;
     *out_edx = t23;
@@ -129,7 +131,7 @@ L_100bba1b: ;
     t28 = in_edx;
     *out_ecx = t27;
     *out_edx = t28;
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t29 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t30 = in_ecx;
     t31 = in_edx;
     *out_edx = t31;
@@ -143,7 +145,7 @@ L_100bba1b: ;
     t36 = in_edx;
     *out_ecx = t35;
     *out_edx = t36;
-    t37 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t37 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t38 = in_ecx;
     t39 = in_edx;
     eax = t37;

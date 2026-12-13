@@ -1,10 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100daf30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NT_SYS_Proc_100daf30.h"
+#include "App_SetGlobalAndClearCamera_10017670.h"
+#include "CApp_get_instance_10016410.h"
+#include "KmItem_fn_100fc160_100fc160.h"
+#include "NetCellFont_IsInitialized_100dc2c0.h"
+#include "POLSTAT_OnlineStatGet_100f7a80.h"
+#include "gcConfSet2_100e46a0.h"
 #include "gcPolMessageTerm_100f76d0.h"
+#include "gcZoneBackUpPos_100f9d70.h"
+#include "gcZoneFlgOrSet_100fc180.h"
+#include "nt_sys_is_initialized_100dbca0.h"
 
 uint32_t NT_SYS_Proc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -181,7 +192,7 @@ E_100daf83:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t68 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t68 = KmItem_fn_100fc160();
     t69 = in_ecx;
     t70 = machine_edx;
     if ((t68 >> 8u & 2u) == 0u)
@@ -199,7 +210,7 @@ E_100daf8d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t71 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t71 = KmItem_fn_100fc160();
     t72 = in_ecx;
     t73 = machine_edx;
     if ((t71 >> 8u & 4u) == 0u) goto L_100dafb3;
@@ -212,7 +223,7 @@ E_100daf97:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t74 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t74 = KmItem_fn_100fc160();
     t75 = in_ecx;
     t76 = machine_edx;
     if ((t74 >> 8u & 0x20u) == 0u)
@@ -226,7 +237,7 @@ E_100daf97:
 E_100dafa5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t77 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t77 = KmItem_fn_100fc160();
     if ((t77 >> 8u & 0x40u) != 0u)
     {
         eax = t77;
@@ -333,7 +344,7 @@ E_100db036:
     t39 = xi_ld32(self + (8)) + 1u;
     xi_st32(self + (8), (uint32_t)(t39));
     *out_eax = t39;
-    t40 = ((uint32_t (*)(void))(uintptr_t)0x10017670u)();
+    t40 = (App_SetGlobalAndClearCamera(eax, ecx, edx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return (t40 & 0xffffff00u) | (uint8_t)t36;
@@ -343,7 +354,7 @@ E_100db051:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10016410u)();
+    t2 = (CApp_get_instance(&pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 != 0u)
@@ -361,19 +372,19 @@ E_100db05a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x400u);
+    t5 = gcZoneFlgOrSet(0x400u, eax, ecx, edx, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     *out_ecx = t6;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(0x4000u);
+    t8 = gcZoneFlgOrSet(0x4000u, eax, ecx, edx, &pnx_callee_edx);
     t9 = in_ecx;
     t10 = machine_edx;
     *out_ecx = t9;
     *out_edx = t10;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc180u)(1u);
+    t11 = gcZoneFlgOrSet(1u, eax, ecx, edx, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     *out_ecx = t12;
@@ -384,7 +395,7 @@ E_100db05a:
     t16 = machine_edx;
     *out_ecx = t15;
     *out_edx = t16;
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x100f7a80u)();
+    t17 = (POLSTAT_OnlineStatGet(&pnx_callee_eax), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     if (t17 != 1u)
@@ -408,7 +419,7 @@ E_100db08c:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(1u, loc_10);
+    t20 = gcConfSet2(1u, loc_10, &pnx_callee_eax);
     t21 = in_ecx;
     t22 = machine_edx;
     xi_st32(self + (8), (uint32_t)(0u));
@@ -457,7 +468,7 @@ E_100db0c1:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x100dbca0u)();
+    t26 = nt_sys_is_initialized();
     t27 = in_ecx;
     t28 = machine_edx;
     if ((uint8_t)t26 != 1u)
@@ -473,7 +484,7 @@ E_100db0ca:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x100dc2c0u)();
+    t29 = NetCellFont_IsInitialized();
     t30 = in_ecx;
     t31 = machine_edx;
     if ((uint8_t)t29 != 1u)
@@ -489,7 +500,7 @@ E_100db0d3:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t32 = ((uint32_t (*)(void))(uintptr_t)0x100f9d70u)();
+    t32 = gcZoneBackUpPos();
     t33 = in_ecx;
     t34 = machine_edx;
     if ((uint8_t)t32 == 1u)

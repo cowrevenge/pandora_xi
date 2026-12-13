@@ -2,10 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_do_GetNextBlock_10108b00.h"
 #include "NetCellFont_GetNextBlock_10108870.h"
+#include "debug_hex_dump_with_address_10108b50.h"
 
 void NetCellFont_do_GetNextBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -25,7 +32,7 @@ uint32_t eax;
         goto L_10108b32;
     }
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u);
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = 0u;
     edi = 0x14u;
 L_10108b13: ;
@@ -62,7 +69,7 @@ L_10108b32: ;
     {
         *out_ebx = ebx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10108b50u)(arg1);
+        (debug_hex_dump_with_address((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0u, 0u, 0u, arg1, 0u, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, 0u, 0u, 0u, 0u, 0u, arg1, 0u, ebx, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
     *out_ebx = in_ebx;
     return;

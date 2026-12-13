@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10114500.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXiErrorReportCtrl_ReportLastError_10114500.h"
+#include "FDtReportError_1010feb0.h"
 #include "XiFileManager_getSysFileSize_101c4b40.h"
 #include "XiFileManager_sysFileExists_101c4c70.h"
 #include "fn_10312031_10312031.h"
@@ -200,7 +201,7 @@ E_101145f3:
                         *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                         t13 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-                        t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010feb0u)(t12, t13);
+                        t14 = (FDtReportError(t12, t13, eax, ecx, edx), 0u);
                         t15 = in_ecx;
                         t16 = in_edx;
                         if (esi != 1u)

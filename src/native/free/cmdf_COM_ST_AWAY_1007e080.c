@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007e080.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_ST_AWAY_1007e080.h"
+#include "POLSTAT_OnlineStatSet_100f7a90.h"
+#include "gcConfSet2_100e46a0.h"
 
 uint32_t cmdf_COM_ST_AWAY(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -22,7 +25,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-84)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(1u, 1u);
+    t1 = gcConfSet2(1u, 1u, &pnx_callee_eax);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)
@@ -37,7 +40,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-92), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100f7a90u)(1u);
+    POLSTAT_OnlineStatSet(1u, eax, ecx, edx);
     t4 = machine_edx;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     eax = 0u;

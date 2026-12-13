@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007f3e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_blockaid_1007f3e0.h"
+#include "gcZoneCharID_100fc510.h"
+#include "send_0x01A_action_wrapper_100780a0.h"
 
 uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -52,7 +55,7 @@ unsigned af;
 E_1007f3e0:
     *out_edx = in_edx;
 
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100fc510u)();
+    t1 = gcZoneCharID(&pnx_callee_edx);
     t2 = machine_edx;
     eax = t1;
     edx = t2;
@@ -97,7 +100,7 @@ E_1007f422:
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100780a0u)(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), t4, 0x18u, edx, edx);
+    (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), t4, 0x18u, edx, edx, ecx, edx), 0u);
     t5 = machine_edx;
     edx = t5;
 E_1007f432:
@@ -139,7 +142,7 @@ E_1007f461:
     t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100780a0u)(t7, t6, 0x18u, loc_14, loc_10);
+    (send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, ecx, edx), 0u);
     t8 = machine_edx;
     edx = t8;
 E_1007f46f:

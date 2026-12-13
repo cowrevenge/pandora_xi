@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiAtelBuff_CheckId_1008b380.h"
+#include "XiAtelMess_fn_100e8df0_100e8df0.h"
+#include "gcZoneActIndex_100fc2e0.h"
+#include "gcZoneCharID_100fc510.h"
 
 uint32_t XiEvent_GetActorIndex(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -92,13 +96,13 @@ E_100afb23:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x100fc510u)();
+    t16 = gcZoneCharID(&pnx_callee_edx);
     t17 = in_ecx;
     t18 = machine_edx;
     t19 = xi_ld32(XI_PTR(unsigned char *, t16) + (4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t19));
     *out_eax = t19;
-    t20 = ((uint32_t (*)(void))(uintptr_t)0x100fc2e0u)();
+    t20 = (gcZoneActIndex(&pnx_callee_eax), 0u);
     eax = t20;
 L_100afbd8: ;
 E_100afbd8:
@@ -185,7 +189,7 @@ E_100afb8b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e8df0u)(eax);
+    t2 = (XiAtelMess_fn_100e8df0(eax, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

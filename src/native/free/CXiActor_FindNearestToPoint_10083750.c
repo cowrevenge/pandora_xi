@@ -2,10 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiActor_FindNearestToPoint_10083750.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "CXiActor_ComputeDrawState_10083430.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
+#include "app_get_projection_matrix_10015270.h"
+#include "app_get_view_matrix_10015220.h"
+#include "camera_manager_get_current_camera_10015250.h"
 
 uint32_t CXiActor_FindNearestToPoint(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -102,7 +108,7 @@ E_10083750:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-160), xi_ld32(pnx_sp0 + (-124)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 != 0u)
@@ -125,21 +131,21 @@ E_10083760:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-128)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t4 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t4 + 0x44u));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108));
     *out_edx = t6;
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108)), t4 + 0x44u);
+    t7 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-108))), t4 + 0x44u, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t8 = machine_edx;
     *out_edx = t8;
     t9 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_eax), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     *out_edx = t11;
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t12 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t12));
     *out_edx = t13;
@@ -147,7 +153,7 @@ E_10083760:
     t15 = in_ecx;
     t16 = machine_edx;
     *out_edx = t16;
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10015270u)();
+    t17 = (app_get_projection_matrix(&pnx_callee_eax), 0u);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t17));
     *out_edx = t18;
@@ -368,7 +374,7 @@ E_100838d1:
     }
 E_100838d3:
     xi_st32(pnx_sp0 + (136), xi_ld32(pnx_sp0 + (-128)));
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-128));
     *out_edi = edi;

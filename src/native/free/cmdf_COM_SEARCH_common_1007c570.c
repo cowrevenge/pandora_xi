@@ -1,10 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007c570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_SEARCH_common_1007c570.h"
+#include "YkWndSearchList_InitInfo_1020a600.h"
+#include "YkWndSearchList_fn_100e3200_100e3200.h"
+#include "YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step_100f9900.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
 uint32_t cmdf_COM_SEARCH_common(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -98,14 +104,14 @@ E_1007c5b1:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-56)));
-            t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f9900u)(ecx);
+            t2 = YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step(ecx);
             t3 = in_ecx;
             t4 = machine_edx;
             xi_st32(pnx_sp0 + (-64), (uint32_t)((uint8_t)t2));
             *out_eax = (uint8_t)t2;
             *out_edx = t4;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
-            t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e3200u)((uint8_t)t2);
+            t5 = (YkWndSearchList_fn_100e3200((uint8_t)t2, &pnx_callee_eax), 0u);
             t6 = machine_edx;
             xi_st32(pnx_sp0 + (-68), (uint32_t)(1u));
             xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));
@@ -176,7 +182,7 @@ E_1007c631:
 E_1007c63b:
             xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1020a600u)(0u);
+            (YkWndSearchList_InitInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 0u, (XI_GLOBAL(uint32_t, 0x10664494u)), edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
             xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
             xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44))));
             xi_st32(pnx_sp0 + (-68), (uint32_t)(0x10u));

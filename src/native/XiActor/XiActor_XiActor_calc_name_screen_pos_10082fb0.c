@@ -3,8 +3,12 @@
 #include "XiActor_XiActor_calc_name_screen_pos_10082fb0.h"
 #include "KzObject_SetPosFromVec_10028200.h"
 #include "Mat4_TransformCoordInPlace_10028320.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "app_get_projection_matrix_10015270.h"
+#include "app_get_view_matrix_10015220.h"
 
 uint32_t XiActor_XiActor_calc_name_screen_pos(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -96,7 +100,7 @@ E_10082fbd:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), arg1);
+    t3 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))), arg1, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t4 = in_ecx;
     t5 = machine_edx;
     eax = t3;
@@ -107,7 +111,7 @@ E_10082fcc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t6 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t7 = machine_edx;
     eax = t6;
     edx = t7;
@@ -142,7 +146,7 @@ E_10082ff4:
 E_10083007:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t14 = (MathVector_Nop(), 0u);
     eax = t14;
 E_10083010:
     *out_esi = xi_ld32(pnx_sp0 + (-84));
@@ -155,7 +159,7 @@ E_10083019:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), arg1);
+    t15 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))), arg1, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t16 = in_ecx;
     t17 = machine_edx;
     eax = t15;
@@ -165,7 +169,7 @@ E_10083024:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10015270u)();
+    t18 = (app_get_projection_matrix(&pnx_callee_eax), 0u);
     t19 = machine_edx;
     eax = t18;
     edx = t19;
@@ -198,7 +202,7 @@ E_10083044:
 E_10083055:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t25 = (MathVector_Nop(), 0u);
     eax = t25;
 E_1008305e:
     *out_esi = xi_ld32(pnx_sp0 + (-84));
@@ -244,7 +248,7 @@ E_1008309d:
     xi_st32(XI_PTR(unsigned char *, arg2) + (12), (uint32_t)(0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t37 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t37 = (MathVector_Nop(), 0u);
     eax = t37;
 E_100830b0:
     *out_esi = xi_ld32(pnx_sp0 + (-84));

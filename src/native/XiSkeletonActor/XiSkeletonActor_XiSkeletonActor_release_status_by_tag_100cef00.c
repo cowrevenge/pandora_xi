@@ -3,6 +3,7 @@
 #include "XiSkeletonActor_XiSkeletonActor_release_status_by_tag_100cef00.h"
 #include "CXiSchStatus_Destructor_1018c620.h"
 #include "Scheduler_Execute_10056c70.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t XiSkeletonActor_XiSkeletonActor_release_status_by_tag(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -109,7 +110,7 @@ L_100cef6e: ;
     *out_eax = eax;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+    t8 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
     t9 = in_edx;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));

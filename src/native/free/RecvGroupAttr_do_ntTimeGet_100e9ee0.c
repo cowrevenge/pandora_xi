@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e9ee0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvGroupAttr_do_ntTimeGet_100e9ee0.h"
+#include "RecvGroupAttr_shared_step_100e9a70.h"
+#include "game_do_ntTimeGet_100ea140.h"
 
 uint32_t RecvGroupAttr_do_ntTimeGet(unsigned char *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -59,7 +61,7 @@ uint32_t eax;
     t2 = arg_0xc + 8u;
     t3 = arg_0xc;
     arg_0xc = (uint32_t)(0x14u);
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = t3;
     esi = t2;
     loc_4 = t2;
@@ -99,7 +101,7 @@ L_100ea00c: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ea140u)(t18);
+        t19 = (game_do_ntTimeGet(t18), 0u);
         t20 = in_edx;
         t21 = xi_ld32(XI_PTR(unsigned char *, t19) + (52));
         xi_st8(XI_PTR(unsigned char *, t19) + (1), (uint8_t)(0u));
@@ -193,7 +195,7 @@ L_100ea12a: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t37 = ((uint32_t (*)(void))(uintptr_t)0x100e9a70u)();
+    t37 = RecvGroupAttr_shared_step(0u, eax, ebp, ebx, edi, esi);
     t38 = in_edx;
     *out_edx = t38;
     return (t37 & 0xffffff00u) | 1u;

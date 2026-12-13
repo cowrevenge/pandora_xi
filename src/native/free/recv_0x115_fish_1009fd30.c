@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009fd30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x115_fish_1009fd30.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t recv_0x115_fish(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -50,14 +52,14 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(8u);
+    t1 = Allocator_Generic(8u, eax, edx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     XI_GLOBAL(uint32_t, 0x10487ee4u) = (uint32_t)(t1);
 ;
     *out_edx = t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(0x38u);
+    t4 = Allocator_Generic(0x38u, eax, edx, &pnx_callee_edx);
     t5 = machine_edx;
     t6 = (XI_GLOBAL(uint32_t, 0x10487ee4u));
     XI_GLOBAL(uint32_t, 0x10487ee8u) = (uint32_t)(t4);

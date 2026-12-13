@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlEquip_OnKey_101306f0.h"
 #include "CTkEquip_CloseEquip_101332d0.h"
+#include "CTkEquip_SetEquip_10132b90.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step_10130be0.h"
@@ -12,6 +13,7 @@
 void YkWndItemCtrlEquip_OnKey(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -246,7 +248,7 @@ L_1013090e: ;
         *out_ebx = (uint32_t)(int16_t)arg1;
         *out_edx = arg4;
         t48 = (XI_GLOBAL(uint32_t, 0x105781a8u));
-        t49 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10132b90u)(arg4);
+        t49 = CTkEquip_SetEquip(XI_CAST(unsigned char *, t48), arg4, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
         t50 = in_ecx;
         t51 = machine_edx;
         if ((uint8_t)t49 != 0u)

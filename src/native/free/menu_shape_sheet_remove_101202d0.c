@@ -5,12 +5,19 @@
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 #include "CTkObList_RemoveItem_10126620.h"
+#include "menu_do_GetHeadPosition_a_1011dff0.h"
+#include "menu_shape_sheet_remove_step_GetHeadPosition_101203f0.h"
 #include "operator_delete_10311bf0.h"
 
 void menu_shape_sheet_remove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -86,7 +93,7 @@ E_101202d0:
     *out_eax = arg1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101203f0u)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
+    t1 = (uint32_t)(uintptr_t)(menu_shape_sheet_remove_step_GetHeadPosition((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     if (t1 == 0u)
@@ -105,10 +112,10 @@ E_101202d0:
 E_101202f7:
         xi_st32(pnx_sp0 + (-24), (uint32_t)(in_ebx));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(in_ebp));
-    edi = (uint32_t)(uintptr_t)(self);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_10 = in_esi;
         loc_14 = in_edi;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_18 = in_ebx;
         loc_1c = in_ebp;
 L_101202ff: ;
@@ -242,7 +249,7 @@ E_101203b2:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t17 = ((uint32_t (*)(void))(uintptr_t)0x1011dff0u)();
+                t17 = (menu_do_GetHeadPosition_a(XI_CAST(unsigned char *, esi), eax, ebp, ebx, esi, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t18 = in_ecx;
                 t19 = machine_edx;
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
@@ -256,7 +263,7 @@ E_101203c2:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         t21 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101203f0u)(t21);
+        t22 = menu_shape_sheet_remove_step_GetHeadPosition(XI_CAST(unsigned char *, edi), t21, eax, ebp, ebx, edi, edi, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t23 = machine_edx;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t22));
         if (t22 != 0u)

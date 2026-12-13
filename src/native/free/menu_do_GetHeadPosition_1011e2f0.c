@@ -5,6 +5,8 @@
 #include "CTkObList_GetNext_10126520.h"
 #include "CTkObList_RemoveAll_101265d0.h"
 #include "CTkObList_dtor_10126370.h"
+#include "CTkObject_dtor_10126330.h"
+#include "operator_delete_10311bf0.h"
 
 void menu_do_GetHeadPosition(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -79,12 +81,12 @@ L_1011e309: ;
             *out_ecx = edi;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t7 = ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+            t7 = (CTkObject_dtor(), 0u);
             t8 = in_ecx;
             t9 = machine_edx;
             xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
             *out_edx = t9;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+            operator_delete(edi, eax);
             t10 = machine_edx;
             edx = t10;
         }
@@ -105,7 +107,7 @@ L_1011e309: ;
     *out_edx = t12;
     t13 = (uint32_t)(uintptr_t)((CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), edx), 0u));
     t14 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+    (CTkObject_dtor(), 0u);
     *out_ebx = ebx;
     *out_edi = edi;
     return;

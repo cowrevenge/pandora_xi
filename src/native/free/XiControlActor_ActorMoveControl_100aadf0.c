@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_ActorMoveControl_100aadf0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "vec3_add_inplace_10026f20.h"
 
 void XiControlActor_ActorMoveControl(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -67,7 +68,7 @@ L_100aae3c: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u)));
+    t7 = (uint32_t)(uintptr_t)((vec3_add_inplace(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u)), 0u));
     t8 = in_ecx;
     t9 = machine_edx;
     d10 = (double)(float)xi_fr(pnx_fcw, loc_4_f - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
@@ -109,7 +110,7 @@ L_100aaea0: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t12 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026f20u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u)));
+    t12 = (uint32_t)(uintptr_t)((vec3_add_inplace(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u)), 0u));
         t13 = in_ecx;
         t14 = machine_edx;
         d15 = (double)(float)xi_fr(pnx_fcw, loc_4_f - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));

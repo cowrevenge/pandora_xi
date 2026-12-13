@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcHnCreateProc_100eef80.h"
 #include "gcLoginSetInfoMationString_100f0000.h"
+#include "sqPlayOnlineStoreHandleNameListCheck_10310018.h"
 
 uint32_t gcHnCreateProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -54,7 +55,7 @@ E_100eef9d:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t2 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10310018u)(t1);
+    t3 = (sqPlayOnlineStoreHandleNameListCheck(XI_CAST(unsigned char *, t1), 0u), 0u);
     if (t3 == 0u) goto L_100ef017;
     eax = t3;
     sf = (int32_t)t3 < 0;

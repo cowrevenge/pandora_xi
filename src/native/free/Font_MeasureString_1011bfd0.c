@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011bfd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Font_MeasureString_1011bfd0.h"
+#include "char_is_double_byte_lead_1011da80.h"
 #include "font_char_advance_1011d840.h"
 
 uint32_t Font_MeasureString(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -83,7 +85,7 @@ E_1011bff1:
     *out_eax = eax;
     *out_ecx = edi + esi;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(edi + esi);
+    t3 = (char_is_double_byte_lead(edi + esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t4 = in_ecx;
     eax = t3;
     ecx = t4;

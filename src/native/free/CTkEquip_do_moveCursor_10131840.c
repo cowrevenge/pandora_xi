@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10131840.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_do_moveCursor_10131840.h"
+#include "CTkEquipBase_moveCursor_10131810.h"
 
 void CTkEquip_do_moveCursor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -91,7 +94,7 @@ E_1013186d:
 E_1013186f:
     *out_eax = eax + 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax + 1u, 1u);
+    t8 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax + 1u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     eax = t8;
 E_10131878:
     return;
@@ -99,7 +102,7 @@ L_1013187b: ;
 E_1013187b:
     *out_eax = eax - 3u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax - 3u, 1u);
+    t9 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax - 3u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     eax = t9;
 E_10131886:
     return;
@@ -122,7 +125,7 @@ E_101318a0:
 E_101318a5:
     *out_eax = eax - 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax - 1u, 1u);
+    t6 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax - 1u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     eax = t6;
 E_101318ae:
     return;
@@ -130,7 +133,7 @@ L_101318b1: ;
 E_101318b1:
     *out_eax = eax + 3u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax + 3u, 1u);
+    t7 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax + 3u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     eax = t7;
 E_101318bc:
     return;
@@ -147,7 +150,7 @@ E_101318cc:
 E_101318d2:
     *out_eax = eax + 0xcu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax + 0xcu, 1u);
+    t4 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax + 0xcu, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     eax = t4;
 E_101318dd:
     return;
@@ -158,7 +161,7 @@ L_101318e6: ;
 E_101318e6:
     *out_eax = eax - 4u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax - 4u, 1u);
+    t5 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax - 4u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     eax = t5;
 E_101318f1:
     return;
@@ -177,7 +180,7 @@ E_10131901:
 E_10131907:
     *out_eax = eax - 0xcu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax - 0xcu, 1u);
+    t2 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax - 0xcu, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     eax = t2;
 E_10131912:
     return;
@@ -188,7 +191,7 @@ E_10131915:
 E_1013191b:
         *out_eax = eax + 4u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131810u)(eax + 4u, 1u);
+    t3 = (uint32_t)(uintptr_t)((CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax + 4u, 1u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
         eax = t3;
     }
 L_10131926: ;

@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e3130.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a_100e3130.h"
+#include "FsReadingPages_close_wrapper_100da5c0.h"
+#include "game_touch_globals_indirect_a_100da5b0.h"
 
 uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(unsigned char *self, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -23,7 +26,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100da5b0u)();
+    t1 = (game_touch_globals_indirect_a(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((int32_t)t1 <= 0)
@@ -42,7 +45,7 @@ L_100e3147: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100da5c0u)(edi);
+        t4 = (FsReadingPages_close_wrapper(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         if (t4 == 0u)

@@ -5,10 +5,16 @@
 #include "CTkObList_GetNext_10126520.h"
 #include "CTkObList_RemoveAll_101265d0.h"
 #include "CTkObList_dtor_10126370.h"
+#include "CTkObject_dtor_10126330.h"
+#include "menu_do_GetHeadPosition_1011e2f0.h"
+#include "operator_delete_10311bf0.h"
 
 void menu_do_GetHeadPosition_a(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -85,12 +91,12 @@ L_1011e009: ;
         *out_ecx = edi;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t7 = ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+        t7 = (CTkObject_dtor(), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
         *out_edx = t9;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+        operator_delete(edi, eax);
         t10 = machine_edx;
         edx = t10;
     }
@@ -127,12 +133,12 @@ L_1011e04c: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t14 = ((uint32_t (*)(void))(uintptr_t)0x1011e2f0u)();
+        t14 = (menu_do_GetHeadPosition(XI_CAST(unsigned char *, edi), eax, 0u, ebx, edi, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
         t15 = in_ecx;
         t16 = machine_edx;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
         *out_ecx = t15;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+        operator_delete(edi, eax);
         t17 = in_ecx;
         t18 = xi_ld32(self + (32));
         xi_st32(XI_PTR(unsigned char *, ebx * 4u + t18), (uint32_t)(0u));
@@ -157,7 +163,7 @@ L_1011e07b: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        t19 = operator_delete(eax, eax);
         t20 = machine_edx;
         xi_st32(self + (32), (uint32_t)(0u));
         eax = t19;
@@ -168,7 +174,7 @@ L_1011e07b: ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
     t21 = (uint32_t)(uintptr_t)((CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), edx), 0u));
     t22 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+    (CTkObject_dtor(), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));

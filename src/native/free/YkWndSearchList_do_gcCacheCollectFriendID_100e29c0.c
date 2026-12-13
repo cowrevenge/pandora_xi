@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e29c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchList_do_gcCacheCollectFriendID_100e29c0.h"
+#include "NetCellFont_ClearMatching_100e1c00.h"
 #include "gcCacheCollectFriendID_100e3070.h"
+#include "gcCacheSubmitQueryByAuctionItem2_do_xiGetTime_100e1c30.h"
+#include "gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a_100e3130.h"
 
 uint32_t YkWndSearchList_do_gcCacheCollectFriendID(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -56,7 +59,7 @@ uint32_t eax;
     if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0x1000000u) != 0u)
     {
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e3130u)(0u, arg1 + 0x390u);
+        t3 = gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(XI_CAST(unsigned char *, 0u), arg1 + 0x390u, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
         xi_st16(XI_PTR(unsigned char *, arg1) + (908), (uint16_t)((uint16_t)t3));
         if ((uint16_t)t3 > 0x40u)
         {
@@ -83,12 +86,12 @@ uint32_t eax;
     loc_10 = edi;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e1c00u)(loc_10, arg1);
+    t7 = (NetCellFont_ClearMatching(loc_10, arg1), 0u);
     return (t7 & 0xffffff00u) | 1u;
 L_100e2a7c: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e1c00u)(loc_10, arg1);
+    t8 = (NetCellFont_ClearMatching(loc_10, arg1), 0u);
     eax = t8;
 L_100e2a84: ;
     return eax & 0xffffff00u;

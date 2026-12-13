@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec630.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_do_gcZoneFlgClear_100ec630.h"
+#include "item_do_gcZoneFlg_100ec5d0.h"
 
 uint32_t item_do_gcZoneFlgClear(uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_edx)
 {
@@ -50,7 +51,7 @@ uint32_t eax;
     *out_ebx = arg3;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100ec5d0u)(t7);
+    t8 = (item_do_gcZoneFlg(t7, eax, ecx, 0u), 0u);
     t9 = in_edx;
     *out_ebx = in_ebx;
     *out_edx = t9;

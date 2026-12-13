@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeHideHud_100b79c0.h"
 #include "CTkSpoolMsgBase_PresetEventMessageMode_10136870.h"
+#include "XiEvent_getwork_100af4b0.h"
 
 void XiEvent_CodeHideHud(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -26,11 +27,11 @@ uint32_t t1;
     t1 = (XI_GLOBAL(uint32_t, 0x104e2150u));
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2150u))) + (48));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(3u);
+    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
     t4 = machine_edx;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(1u);
+    t5 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
     t6 = machine_edx;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
@@ -38,11 +39,11 @@ uint32_t t1;
     t8 = machine_edx;
     *out_edx = t8;
     t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2154u))) + (48));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(3u);
+    t10 = (uint32_t)(uintptr_t)((XiEvent_getwork(3u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
     t11 = machine_edx;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(1u);
+    t12 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (uint32_t)(uintptr_t)(self), 0u), 0u));
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
     (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t9), 1u, t12, t10), 0u);

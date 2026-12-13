@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b0910.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeDeliveryBox_100b0910.h"
+#include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 #include "XiEvent_getwork_100af4b0.h"
 
 void XiEvent_CodeDeliveryBox(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -75,7 +77,7 @@ L_100b0962: ;
     t6 = xi_ld16(self + (600));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10014d60u)();
+    t7 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
     t8 = xi_ld16(self + (600));
     d9 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t6 * 0x20u + 0x3cu)) - (double)(int32_t)t7);
     xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t8 * 0x20u + 0x3cu), (uint32_t)((float)d9));

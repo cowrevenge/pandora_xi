@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011f300.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Cell_DrawQuadBlended_1011f300.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
 
 void Cell_DrawQuadBlended(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -136,7 +137,7 @@ uint32_t eax;
         {
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c3a4u));
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-            ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+            (ErrorReport_NoOpVarargsA(), 0u);
             ebx = in_ebx & 0xffffff00u;
         }
         else
@@ -145,7 +146,7 @@ uint32_t eax;
             {
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c3c0u));
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+                (ErrorReport_NoOpVarargsA(), 0u);
                 ebx = in_ebx & 0xffffff00u;
             }
             else
@@ -158,7 +159,7 @@ uint32_t eax;
                 {
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c3dcu));
                     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+                    (ErrorReport_NoOpVarargsA(), 0u);
                     ebx = in_ebx & 0xffffff00u;
                 }
             }
@@ -299,7 +300,7 @@ L_1011f3c8: ;
     {
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c388u));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
         ebx = in_ebx & 0xffffff00u;
     }
     goto L_1011f869;
@@ -385,7 +386,7 @@ L_1011f45f: ;
     {
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c36cu));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
         ebx = in_ebx & 0xffffff00u;
     }
     goto L_1011f869;
@@ -518,7 +519,7 @@ L_1011f547: ;
 L_1011f5b3: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c34cu));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     ebx = in_ebx & 0xffffff00u;
     goto L_1011f869;
 L_1011f5c5: ;
@@ -595,7 +596,7 @@ L_1011f671: ;
     {
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c314u));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
         ebx = in_ebx & 0xffffff00u;
     }
     else
@@ -608,7 +609,7 @@ L_1011f671: ;
         {
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c330u));
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-            ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+            (ErrorReport_NoOpVarargsA(), 0u);
             ebx = in_ebx & 0xffffff00u;
         }
     }
@@ -624,7 +625,7 @@ L_1011f6ac: ;
     {
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c2d8u));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
         ebx = in_ebx & 0xffffff00u;
     }
     goto L_1011f869;
@@ -797,7 +798,7 @@ L_1011f993: ;
     {
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c29cu));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
         ebx = in_ebx & 0xffffff00u;
     }
     goto L_1011f869;
@@ -845,7 +846,7 @@ L_1011fa31: ;
     {
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c238u));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
         ebx = in_ebx & 0xffffff00u;
     }
     else
@@ -854,7 +855,7 @@ L_1011fa31: ;
         {
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c25cu));
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-            ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+            (ErrorReport_NoOpVarargsA(), 0u);
             ebx = in_ebx & 0xffffff00u;
         }
         else
@@ -867,7 +868,7 @@ L_1011fa31: ;
             {
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1036c27cu));
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+                (ErrorReport_NoOpVarargsA(), 0u);
                 ebx = in_ebx & 0xffffff00u;
             }
         }

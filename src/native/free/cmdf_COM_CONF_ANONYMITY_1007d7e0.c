@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007d7e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_CONF_ANONYMITY_1007d7e0.h"
+#include "gcConfSet2_100e46a0.h"
+#include "gcConfSet_100e4520.h"
 
 uint32_t cmdf_COM_CONF_ANONYMITY(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -49,7 +52,7 @@ E_1007d7ec:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e4520u)(0u);
+    t1 = gcConfSet(0u, edx);
     t2 = machine_edx;
     eax = t1;
     edx = t2;
@@ -92,7 +95,7 @@ E_1007d824:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(eax, 1u);
+    t4 = gcConfSet2(eax, 1u, &pnx_callee_eax);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -124,7 +127,7 @@ E_1007d84c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(eax, eax);
+    t6 = gcConfSet2(eax, eax, &pnx_callee_eax);
     t7 = machine_edx;
     if ((uint8_t)t6 == 1u)
     {

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085c90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiAtelActor_UnlinkCasterAttachments_10085c90.h"
+#include "YmAttachments_YmAttachments_OnDeleteCaster_1003b750.h"
 
 void CXiAtelActor_UnlinkCasterAttachments(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -51,7 +53,7 @@ E_10085cb7:
     xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(t1));
     xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b750u)(0u);
+    (YmAttachments_YmAttachments_OnDeleteCaster(XI_CAST(struct YmAttachments *, arg1), 0u, in_edx, in_edx, &pnx_callee_edx), 0u);
     *out_esi = in_esi;
     return;
 L_10085cd1: ;
@@ -60,7 +62,7 @@ E_10085cd1:
     xi_st32(self + (104), (uint32_t)(t2));
     xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b750u)(0u);
+    (YmAttachments_YmAttachments_OnDeleteCaster(XI_CAST(struct YmAttachments *, arg1), 0u, in_edx, in_edx, &pnx_callee_edx), 0u);
 L_10085ce7: ;
 E_10085ce7:
     *out_esi = in_esi;

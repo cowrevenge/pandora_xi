@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e4520.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcConfSet_100e4520.h"
+#include "gcConfSet2_100e46a0.h"
 
 uint32_t gcConfSet(uint32_t arg1, uint32_t in_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -44,32 +46,32 @@ uint32_t eax;
 L_100e4541: ;
     t12 = (eax & 0xffffff00u) | (~xi_ld8(XI_PTR(unsigned char *, eax) + (184280)) >> 2u & 1u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(0u, t12);
+    t13 = gcConfSet2(0u, t12, &pnx_callee_eax);
     return t13;
 L_100e455a: ;
     t10 = (arg1 & 0xffffff00u) | (~xi_ld8(XI_PTR(unsigned char *, eax) + (184280)) >> 1u & 1u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(1u, t10);
+    t11 = gcConfSet2(1u, t10, &pnx_callee_eax);
     return t11;
 L_100e4573: ;
     t8 = (in_edx & 0xffffff00u) | (~xi_ld8(XI_PTR(unsigned char *, eax) + (184280)) & 1u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(2u, t8);
+    t9 = gcConfSet2(2u, t8, &pnx_callee_eax);
     return t9;
 L_100e458a: ;
     t6 = (eax & 0xffffff00u) | (~xi_ld8(XI_PTR(unsigned char *, eax) + (184281)) >> 6u & 1u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(5u, t6);
+    t7 = gcConfSet2(5u, t6, &pnx_callee_eax);
     return t7;
 L_100e45a3: ;
     t4 = (arg1 & 0xffffff00u) | (uint8_t)~xi_ld8(XI_PTR(unsigned char *, eax) + (184281)) >> 7u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(6u, t4);
+    t5 = gcConfSet2(6u, t4, &pnx_callee_eax);
     return t5;
 L_100e45ba: ;
     t2 = (in_edx & 0xffffff00u) | (~xi_ld8(XI_PTR(unsigned char *, eax) + (184283)) >> 5u & 1u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(0xbu, t2);
+    t3 = gcConfSet2(0xbu, t2, &pnx_callee_eax);
     return t3;
 L_100e45d4: ;
     return eax & 0xffffff00u;

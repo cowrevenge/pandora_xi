@@ -1,8 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126970.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEventCtrl_RemoveData_10126970.h"
+#include "CTkObList_GetAt_10126460.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
+#include "CTkObject_dtor_10126330.h"
 #include "operator_delete_10311bf0.h"
 
 void CTkEventCtrl_RemoveData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -93,7 +95,7 @@ L_101269bf: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10126460u)(eax);
+    t14 = (CTkObList_GetAt(eax, &pnx_callee_eax), 0u);
     xi_st32(self + (28), (uint32_t)(t14));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
@@ -119,7 +121,7 @@ L_101269a3: ;
         *out_ecx = arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t7 = ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+        t7 = (CTkObject_dtor(), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));

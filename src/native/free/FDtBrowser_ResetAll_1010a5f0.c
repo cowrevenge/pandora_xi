@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010a5f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtBrowser_ResetAll_1010a5f0.h"
+#include "FDtDataSet_fn_1010c950_1010c950.h"
 #include "operator_delete_10311bf0.h"
 
 void FDtBrowser_ResetAll(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax)
@@ -36,7 +37,7 @@ uint32_t eax;
     }
     xi_st32(self + (2288), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1010c950u)();
+    (FDtDataSet_fn_1010c950((struct FDtDataSet *)(uintptr_t)(uintptr_t)(self)), 0u);
     xi_st32(self + (2280), (uint32_t)(0u));
     xi_st32(self + (2284), (uint32_t)(arg1));
     return;

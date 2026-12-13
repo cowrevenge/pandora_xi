@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100da5c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsReadingPages_close_wrapper_100da5c0.h"
+#include "FsReadingPages_close_1018df70.h"
 
 void FsReadingPages_close_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
@@ -11,7 +12,7 @@ void FsReadingPages_close_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in
     if ((XI_GLOBAL(uint32_t, 0x10662690u)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018df70u)(param_1, 1);
+      uVar1 = FsReadingPages_close(XI_CAST(unsigned char *, in_ecx), param_1, 1);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

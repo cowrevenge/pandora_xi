@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3c20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiLiftActor_XiLiftActor_compose_lift_matrix_100c3c20.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
 #include "XiLiftActor_SetLiftMatrix_100c3c80.h"
@@ -43,7 +44,7 @@ uint32_t t1;
     t6 = (XiLiftActor_SetLiftMatrix(XI_PTRP(uint32_t *, self), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), 0u, (uint32_t)(uintptr_t)(self), 0u), 0u);
     t7 = machine_edx;
     *out_edx = t7;
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t8 = (MathVector_Nop(), 0u);
     t9 = machine_edx;
     *out_edx = t9;
     return;

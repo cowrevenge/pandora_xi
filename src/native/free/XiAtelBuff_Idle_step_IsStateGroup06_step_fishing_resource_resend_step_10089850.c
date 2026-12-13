@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_10089850.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step_10089f40.h"
 #include "XiAtelBuff_do_rand_10089ee0.h"
 #include "XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_10089fc0.h"
 #include "XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_a_10089fa0.h"
 #include "XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_b_10089f50.h"
+#include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 #include "rand_103149e0.h"
 
 uint32_t XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -392,7 +394,7 @@ E_10089873:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10014d60u)();
+    t2 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;
@@ -676,7 +678,7 @@ E_10089a08:
 E_10089a28:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t120 = ((uint32_t (*)(void))(uintptr_t)0x10089f40u)();
+    t120 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step(&pnx_callee_eax), 0u);
     eax = t120;
 E_10089a2f:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(eax));
@@ -738,7 +740,7 @@ E_10089ab0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t133 = ((uint32_t (*)(void))(uintptr_t)0x10089f40u)();
+    t133 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step(&pnx_callee_eax), 0u);
     t134 = in_ecx;
     t135 = machine_edx;
     eax = t133;
@@ -992,7 +994,7 @@ E_10089d70:
     *out_eax = eax;
     t39 = xi_ld32(XI_PTR(unsigned char *, ecx) + (24));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t40 = ((uint32_t (*)(void))(uintptr_t)0x10089f40u)();
+    t40 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step(&pnx_callee_eax), 0u);
     eax = t40;
     edi = t39;
 E_10089d7a:
@@ -1009,7 +1011,7 @@ E_10089d80:
 ;
     *out_eax = t42;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t43 = ((uint32_t (*)(void))(uintptr_t)0x10089f40u)();
+    t43 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step(&pnx_callee_eax), 0u);
     eax = t43;
 E_10089d9a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(eax));
@@ -1059,7 +1061,7 @@ E_10089db0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t46 = ((uint32_t (*)(void))(uintptr_t)0x10089f40u)();
+    t46 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step(&pnx_callee_eax), 0u);
     t47 = in_ecx;
     t48 = machine_edx;
     eax = t46;
@@ -1093,7 +1095,7 @@ E_10089ddd:
     *out_eax = t52;
     *out_edx = t51;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t53 = ((uint32_t (*)(void))(uintptr_t)0x10089f40u)();
+    t53 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step(&pnx_callee_eax), 0u);
     t54 = machine_edx;
     eax = t53;
     edx = t54;

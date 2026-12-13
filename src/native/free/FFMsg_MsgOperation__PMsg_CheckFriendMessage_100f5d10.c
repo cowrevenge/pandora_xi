@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_CheckFriendMessage_100f5d10.h"
 #include "gcFriendRefGet_100e6c40.h"
+#include "gcFriendSttsFlgMsgClear_100e63c0.h"
+#include "gcFriendSttsFlgMsgSet_100e63b0.h"
+#include "gcFrinedNumGet_100e6b10.h"
 
 uint32_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 144;
@@ -106,7 +110,7 @@ E_100f5d1f:
         t3 = in_edx;
         *out_ecx = t2;
         *out_edx = t3;
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x100e6b10u)();
+        t4 = (gcFrinedNumGet(&pnx_callee_eax), 0u);
         t5 = in_ecx;
         t6 = in_edx;
         if ((int16_t)t4 <= 0)
@@ -148,7 +152,7 @@ E_100f5d60:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-            t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e63c0u)(eax);
+            t10 = (gcFriendSttsFlgMsgClear(XI_CAST(uint32_t *, eax)), 0u);
             t11 = in_ecx;
             t12 = in_edx;
             eax = t10;
@@ -212,7 +216,7 @@ E_100f5dad:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-        t19 = ((uint32_t (*)(void))(uintptr_t)0x100e6b10u)();
+        t19 = (gcFrinedNumGet(&pnx_callee_eax), 0u);
         t20 = in_ecx;
         t21 = in_edx;
         if ((int16_t)t19 <= 0)
@@ -291,7 +295,7 @@ E_100f5e0e:
                                 *out_ecx = ecx;
                                 *out_edx = edx;
                                 xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-                                t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e63b0u)(esi);
+                                t25 = (gcFriendSttsFlgMsgSet(XI_CAST(uint32_t *, esi)), 0u);
                                 t26 = in_ecx;
                                 t27 = in_edx;
                                 eax = t25;

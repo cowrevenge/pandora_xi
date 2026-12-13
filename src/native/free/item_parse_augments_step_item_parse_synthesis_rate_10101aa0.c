@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10101aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_parse_augments_step_item_parse_synthesis_rate_10101aa0.h"
+#include "item_parse_augments_inner_step_d_shared_step_100ff980.h"
+#include "item_parse_synthesis_rate_10101a00.h"
 
 uint32_t item_parse_augments_step_item_parse_synthesis_rate(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -35,7 +38,7 @@ L_10101ad3: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10101a00u)(arg2);
+    t1 = (item_parse_synthesis_rate(XI_CAST(uint32_t *, arg2), &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((int32_t)t1 <= 0)
@@ -68,7 +71,7 @@ L_10101ad3: ;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ff980u)(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)));
+        t6 = (item_parse_augments_inner_step_d_shared_step(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), 0u);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0x79du));
@@ -83,7 +86,7 @@ L_10101ad3: ;
         xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-52)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ff980u)(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)));
+        (item_parse_augments_inner_step_d_shared_step(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-4))), 0u);
         xi_st32(pnx_sp0 + (-68), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-72), (uint32_t)(1u));
         t8 = xi_ld8(XI_PTR(unsigned char *, arg2) + (5)) + 0x79du;

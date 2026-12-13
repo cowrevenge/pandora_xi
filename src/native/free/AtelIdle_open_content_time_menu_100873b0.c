@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100873b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AtelIdle_open_content_time_menu_100873b0.h"
+#include "AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk_10139f40.h"
 #include "AtelIdle_wraps_GetMaskedFlagByte_10087870.h"
 #include "AtelIdle_wraps_GetMaskedFlagByte_a_10087850.h"
 #include "AtelIdle_wraps_GetMaskedFlagByte_b_10087690.h"
+#include "AtelIdle_wraps_ResetHelpAndTitle_thunk_10139fb0.h"
 #include "CTkMenu_destroy_own_window_1012c8e0.h"
+#include "CountTimerMenu_open_1012c8c0.h"
 #include "content_flag_clear_100876e0.h"
 #include "content_flag_test_100876d0.h"
 #include "content_flags_get_if_active_100876b0.h"
@@ -12,6 +15,7 @@
 void AtelIdle_open_content_time_menu(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -112,7 +116,7 @@ uint32_t eax;
             *out_edx = edx;
             t10 = (XI_GLOBAL(uint32_t, 0x10578184u));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1012c8c0u)(1u);
+            t11 = (CountTimerMenu_open(XI_CAST(uint32_t *, t10), 1u, edx), 0u);
             t12 = in_ecx;
             t13 = machine_edx;
             eax = t11;
@@ -166,7 +170,7 @@ L_100873f7: ;
     *out_edx = t31;
     t32 = (XI_GLOBAL(uint32_t, 0x105781fcu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10139f40u)(0u, t30, t27);
+    t33 = (AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, edx, &pnx_callee_edx), 0u);
     t34 = in_ecx;
     t35 = machine_edx;
     (content_flag_clear(4u), 0u);
@@ -191,7 +195,7 @@ L_10087453: ;
     *out_edx = edx;
     t36 = (XI_GLOBAL(uint32_t, 0x105781fcu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t37 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10139fb0u)(0u);
+    t37 = (AtelIdle_wraps_ResetHelpAndTitle_thunk(t36, 0u, t36, edx), 0u);
     t38 = in_ecx;
     t39 = machine_edx;
     (content_flag_clear(4u), 0u);

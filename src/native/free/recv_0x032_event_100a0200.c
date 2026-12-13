@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x032_event_100a0200.h"
 #include "EventLock_10123e60.h"
+#include "InitEvent_100aed00.h"
 
 uint32_t recv_0x032_event(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t arg_0xd, uint32_t arg_0xe, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -83,7 +88,7 @@ L_100a024e: ;
     *out_eax = t11;
     *out_ecx = t12;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aed00u)(t13, t12, t11, t10);
+    t14 = (InitEvent(t13, t12, t11, t10, 0u, 0u, 0u, ecx, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t15 = in_ecx;
     t16 = xi_ld16(XI_PTR(unsigned char *, t7) + (10));
     XI_GLOBAL(uint32_t, 0x10485f7cu) = (uint16_t)((uint16_t)t16);

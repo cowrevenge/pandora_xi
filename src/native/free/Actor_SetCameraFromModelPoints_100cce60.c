@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100cce60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Actor_SetCameraFromModelPoints_100cce60.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "YmDB_SetProjection_10015290.h"
+#include "camera_manager_get_current_camera_10015250.h"
 
 void Actor_SetCameraFromModelPoints(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -63,25 +68,25 @@ double d19;
     t7 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (464))))((uint32_t)(uintptr_t)(self), 0x1cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
         t8 = in_ecx;
         t9 = in_edx;
-        t10 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t10 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96))));
         xi_st32(pnx_sp0 + (-116), (uint32_t)(t10 + 0x8cu));
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
         *out_edx = t10 + 0x8cu;
-        t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)(t10 + 0x8cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)));
+        t11 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, t10 + 0x8cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t12 = in_ecx;
         t13 = in_edx;
         xi_st8(XI_PTR(unsigned char *, t10) + (136), (uint8_t)(1u));
         *out_edx = t13;
         xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-116)));
-        t14 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t14 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t15 = in_edx;
         xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
         xi_st32(pnx_sp0 + (-124), (uint32_t)(t14 + 0x98u));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
         *out_ecx = t14 + 0x98u;
         *out_edx = t15;
-        t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)(t14 + 0x98u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)));
+        t16 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, t14 + 0x98u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t17 = in_ecx;
         t18 = in_edx;
         xi_st8(XI_PTR(unsigned char *, t14) + (137), (uint8_t)(1u));
@@ -91,7 +96,7 @@ double d19;
         xi_stf32(pnx_sp0 + (-100), (float)((float)d20));
         *out_ecx = t17;
         xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-124)));
-        t21 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t21 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t22 = in_ecx;
         t23 = xi_ld32(pnx_sp0 + (-104));
         xi_st8(XI_PTR(unsigned char *, t21) + (138), (uint8_t)(1u));
@@ -100,10 +105,10 @@ double d19;
         xi_st32(pnx_sp0 + (-128), (uint32_t)(t24));
         *out_eax = t24;
         *out_edx = t23;
-        t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015290u)(t24);
+        t25 = (YmDB_SetProjection(t24, 0u, 0u, 0u), 0u);
         t26 = in_edx;
         xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-108)));
-        ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+        (MathVector_Nop(), 0u);
     }
     return;
 }

@@ -3,11 +3,13 @@
 #include "XiEvent_CodeMusicControl_100b6e30.h"
 #include "XiEvent_CodeMusicControl_shared_step_10246710.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "YmMusicServer_PlayNow_100378b0.h"
 #include "YmMusicServer_Volume_10037a30.h"
 
 void XiEvent_CodeMusicControl(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -206,7 +208,7 @@ E_100b6f59:
             {
 E_100b6f5d:
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x100378b0u)(edi);
+                (YmMusicServer_PlayNow(edi, in_ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             }
         }
     }

@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010f910.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXiTerminate_free_data_set_1010f910.h"
+#include "FDtDataSet_empty_a_1010fed0.h"
+#include "FDtHistPathIter_wraps_free_10110070.h"
+#include "FDtHistPathIter_wraps_free_a_10110000.h"
 #include "operator_delete_10311bf0.h"
 
 void FDtXiTerminate_free_data_set(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -131,11 +136,11 @@ E_1010f95f:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t3 = ((uint32_t (*)(void))(uintptr_t)0x1010fed0u)();
+            t3 = (FDtDataSet_empty_a(), 0u);
             t4 = machine_edx;
             *out_ecx = edi;
             *out_edx = t4;
-            t5 = ((uint32_t (*)(void))(uintptr_t)0x1010fed0u)();
+            t5 = (FDtDataSet_empty_a(), 0u);
             t6 = in_ecx;
             t7 = machine_edx;
             t8 = operator_delete(edi, in_eax);
@@ -159,7 +164,7 @@ E_1010f984:
             *out_ebp = ebp;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10110070u)(1u);
+            t11 = FDtHistPathIter_wraps_free(XI_CAST(unsigned char *, ecx), 1u, eax, ecx, edx, edx, &pnx_callee_eax);
             t12 = in_ecx;
             t13 = machine_edx;
             eax = t11;
@@ -220,7 +225,7 @@ E_1010f9cc:
         *out_ebp = ebp;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t19 = ((uint32_t (*)(void))(uintptr_t)0x10110000u)();
+        t19 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, esi), esi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t20 = in_ecx;
         t21 = machine_edx;
         *out_ecx = t20;
@@ -260,7 +265,7 @@ E_1010f9f8:
         *out_ebp = ebp;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t27 = ((uint32_t (*)(void))(uintptr_t)0x10110000u)();
+        t27 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, edi), edi, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t28 = in_ecx;
         t29 = machine_edx;
         *out_ecx = t28;

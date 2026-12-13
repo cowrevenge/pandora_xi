@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012e5f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDelivery_OnInitialUpdatePrimitive_1012e5f0.h"
+#include "CTkStringDlg_SetMode_1014f250.h"
 
 void CTkDelivery_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -34,7 +35,7 @@ uint32_t eax;
         *out_eax = 0xffffffffu;
         *out_edx = 1u;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014f250u)(1u);
+        t1 = (CTkStringDlg_SetMode(XI_CAST(uint32_t *, ecx), 1u, eax, edx), 0u);
         t2 = in_edx;
         eax = t1;
         edx = t2;

@@ -3,11 +3,13 @@
 #include "XiDoorActor_GetTargetableBBX_100ad320.h"
 #include "CXiSkeletonActor_do_GetTargetableElemPos_10028370.h"
 #include "Mat4_TransformCoordInPlace_10028320.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiDoorActor_GetTargetableBBX_inner_step_10026f70.h"
 
 uint32_t XiDoorActor_GetTargetableBBX(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
@@ -222,7 +224,7 @@ E_100ad3d9:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), eax + 0x4cu);
+    t19 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), eax + 0x4cu, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t20 = machine_edx;
     eax = t19;
     edx = t20;
@@ -251,7 +253,7 @@ E_100ad42c:
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t26);
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), t26, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t27 = machine_edx;
     edx = t27;
 E_100ad441:

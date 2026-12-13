@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100af800.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_set_work_100af800.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "XiEvent_eventgetcode_100afa90.h"
 
 void XiEvent_set_work(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -47,7 +48,7 @@ uint32_t eax;
     if ((int32_t)eax >= 2048) goto L_100af85e;
     if ((int32_t)eax < 64) goto L_100af837;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     return;
 L_100af837: ;
     t4 = xi_ld32(self + (608));
@@ -78,7 +79,7 @@ L_100af85e: ;
     return;
 L_100af898: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     return;
 L_100af8aa: ;
     if ((int32_t)eax >= 4608) goto L_100af8f6;
@@ -99,7 +100,7 @@ L_100af8aa: ;
     return;
 L_100af8e4: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     return;
 L_100af8f6: ;
     if ((int32_t)eax >= 6144) goto L_100af942;
@@ -120,10 +121,10 @@ L_100af8f6: ;
     return;
 L_100af930: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     return;
 L_100af942: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     return;
 }

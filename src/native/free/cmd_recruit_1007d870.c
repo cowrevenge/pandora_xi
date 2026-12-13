@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_recruit_1007d870.h"
 #include "cmd_recruit_get_global_helper_102031c0.h"
+#include "gcConfSet2_100e46a0.h"
+#include "gcConfSet_100e4520.h"
 
 uint32_t cmd_recruit(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -54,7 +56,7 @@ L_1007d885: ;
     if ((XI_GLOBAL(uint32_t, 0x1047d490u)) == 2u) goto L_1007d8a4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e4520u)(0xbu);
+    t4 = gcConfSet(0xbu, edx);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -88,7 +90,7 @@ L_1007d8a4: ;
     if (eax != 0u) goto L_1007d8d5;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(0xbu, 1u);
+    t7 = gcConfSet2(0xbu, 1u, &pnx_callee_eax);
     t8 = machine_edx;
     eax = t7;
     edx = t8;
@@ -115,7 +117,7 @@ L_1007d8d5: ;
     if (eax != 0u) goto L_1007d89d;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(0xbu, eax);
+    t9 = gcConfSet2(0xbu, eax, &pnx_callee_eax);
     t10 = machine_edx;
     if ((uint8_t)t9 == 1u)
     {

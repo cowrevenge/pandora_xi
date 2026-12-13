@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012ce60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkChat_OnDrawCalc_1012ce60.h"
+#include "CTkChat_SetChatMode_1012cc20.h"
 
 void CTkChat_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -36,7 +37,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1012cc20u)(t4);
+    t5 = (CTkChat_SetChatMode(t4), 0u);
     t6 = machine_edx;
     *out_edx = t6;
     return;

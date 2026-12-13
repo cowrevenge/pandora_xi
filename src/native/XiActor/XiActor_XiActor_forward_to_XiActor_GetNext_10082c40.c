@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10082c40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_XiActor_forward_to_XiActor_GetNext_10082c40.h"
+#include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
 
 uint32_t XiActor_XiActor_forward_to_XiActor_GetNext(struct XiActor *self, uint32_t eax, uint32_t ecx, uint32_t entry_esi, uint32_t esi, uint32_t in_eax, uint32_t tail_self, uint32_t *out_esi)
@@ -19,7 +20,7 @@ uint32_t XiActor_XiActor_forward_to_XiActor_GetNext(struct XiActor *self, uint32
          * ecx is whatever the first call left in ecx.
          * Target has no stack args and bare ret => rt_return pops 0.
          */
-        ((uint32_t (*)(void))(uintptr_t)0x10085240u)();
+        (XiActor_GetHead(0u, 0u, 0u, &pnx_callee_eax), 0u);
         return in_eax;
     }
 

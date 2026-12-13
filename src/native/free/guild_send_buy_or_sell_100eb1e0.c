@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eb1e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "guild_send_buy_or_sell_100eb1e0.h"
+#include "gcGuildGetList_shared_step_100eaeb0.h"
 
 uint32_t guild_send_buy_or_sell(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -12,7 +14,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eaeb0u)(arg1);
+    t1 = gcGuildGetList_shared_step(arg1, &pnx_callee_edx);
     if (t1 != 0u)
     {
         eax = t1;

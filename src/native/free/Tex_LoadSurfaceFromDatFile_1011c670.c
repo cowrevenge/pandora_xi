@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Tex_LoadSurfaceFromDatFile_1011c670.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "D3DXLoadSurfaceFromFileInMemory_102d447d.h"
 #include "FileMng_ResolveOrExit_101c4af0.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 #include "operator_delete_10311bf0.h"
@@ -9,6 +10,9 @@
 uint32_t Tex_LoadSurfaceFromDatFile(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[152];
@@ -123,7 +127,7 @@ L_1011c693: ;
                 xi_st32(pnx_sp0 + (-80), (uint32_t)(arg1));
                 *out_ecx = t10;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
-                t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102d447du)(arg1, 0u, 0u, edi, esi, 0u, 1u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)));
+                t11 = D3DXLoadSurfaceFromFileInMemory(arg1, 0u, 0u, edi, esi, 0u, 1u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), 0u, 0u, ebx, ecx, edi, edx, esi, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t12 = in_ecx;
                 t13 = machine_edx;
                 if (t11 != 0u)

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_update_event_position_10092f90.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
+#include "fn_10026e90_10026e90.h"
 
 void XiEvent_update_event_position(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -162,18 +163,18 @@ E_10092fcc:
             t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608)) + 0x140u;
             t2 = xi_ld32(self + (160)) + 0x34u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t2, t1);
+            (fn_10026e90(t2, t1, &pnx_callee_edx), 0u);
             t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608)) + 0x140u;
             t4 = xi_ld32(self + (160)) + 0x5fcu;
             t5 = xi_ld32(self + (160));
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t4, t3);
+            (fn_10026e90(t4, t3, &pnx_callee_edx), 0u);
             xi_st32(XI_PTR(unsigned char *, t5) + (1544), (uint32_t)(0x3f800000u));
             t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608)) + 0x140u;
             t7 = xi_ld32(self + (160)) + 0x5c4u;
             *out_edx = t7;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t7, t6);
+            (fn_10026e90(t7, t6, &pnx_callee_edx), 0u);
             t8 = in_edx;
             t9 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608)) + 0x140u;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
@@ -181,14 +182,14 @@ E_10092fcc:
             t10 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608)) + 0x140u;
             t11 = xi_ld32(self + (160)) + 0xc4u;
             *out_ecx = t11;
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t11, t10);
+            (fn_10026e90(t11, t10, &pnx_callee_edx), 0u);
             t12 = in_ecx;
             t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (212))) + (608)) + 0x150u;
             t14 = xi_ld32(self + (160)) + 0x44u;
             *out_eax = t13;
             t15 = xi_ld32(self + (160));
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t14, t13);
+            t16 = (fn_10026e90(t14, t13, &pnx_callee_edx), 0u);
             if ((xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, t14) + (0)), (double)(XI_GLOBAL(uint32_t, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
             {
                 eax = xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, t14) + (0)), (double)(XI_GLOBAL(uint32_t, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
@@ -288,7 +289,7 @@ E_10093155:
 E_1009317f:
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                t33 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(edi + 0x61cu, ebx);
+                t33 = (fn_10026e90(edi + 0x61cu, ebx, &pnx_callee_edx), 0u);
                 d34 = (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (1564));
                 if ((xi_fsw(d34, (double)(XI_GLOBAL(uint32_t, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
                 {
@@ -389,7 +390,7 @@ E_10093263:
             *out_eax = t56;
             t59 = xi_ld32(self + (160));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-            t60 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t58, t57);
+            t60 = (fn_10026e90(t58, t57, &pnx_callee_edx), 0u);
             if ((xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, t58) + (0)), (double)(XI_GLOBAL(uint32_t, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
             {
                 eax = xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, t58) + (0)), (double)(XI_GLOBAL(uint32_t, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u;

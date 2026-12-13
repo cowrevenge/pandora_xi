@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10131440.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwNumLabel_DrawNumber_10131440.h"
+#include "FFwTextLabel_DrawString_10131340.h"
 
 void FFwNumLabel_DrawNumber(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -103,7 +109,7 @@ L_10131503: ;
     t9 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (uint8_t)esi - 0x20u;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t9));
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10131340u)(t9, arg2);
+    (FFwTextLabel_DrawString((unsigned char *)(uintptr_t)(uintptr_t)(self), t9, arg2, 0u, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_101314e4: ;
     if ((uint8_t)ebx != 0u)

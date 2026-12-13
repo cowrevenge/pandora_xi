@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007c2f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmdf_COM_SIT_1007c2f0.h"
+#include "cmd_parse_on_off_10079170.h"
 #include "player_is_camping_flag_100882c0.h"
 
 uint32_t cmdf_COM_SIT(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -91,7 +93,7 @@ L_1007c352: ;
             *out_edx = edx;
             t8 = (XI_GLOBAL(uint32_t, 0x103551e0u));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10079170u)(t7);
+            t9 = (cmd_parse_on_off(t7, &pnx_callee_eax), 0u);
             t10 = in_ecx;
             t11 = machine_edx;
             xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t9));

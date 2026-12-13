@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100df4d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "huffman_do_bitstream_get_bit_100df4d0.h"
+#include "bitstream_get_bit_100df680.h"
 
 uint32_t huffman_do_bitstream_get_bit(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0xc, uint32_t arg_0x10)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -71,7 +73,7 @@ L_100df548: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edx));
         xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
         xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100df680u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edx);
+        t6 = (bitstream_get_bit((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edx, &pnx_callee_eax), 0u);
         if ((uint8_t)t6 != 0u) goto L_100df569;
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
         {

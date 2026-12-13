@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100af180.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GetActorNum_FUiPUiPUs_100af180.h"
+#include "XiAtelMess_fn_100e8df0_100e8df0.h"
+#include "gcZoneActIndex_100fc2e0.h"
+#include "gcZoneCharID_100fc510.h"
 
 uint32_t GetActorNum_FUiPUiPUs(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -71,12 +76,12 @@ E_100af1a2:
     *out_eax = arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x100fc510u)();
+    t12 = gcZoneCharID(&pnx_callee_edx);
     t13 = in_edx;
     t14 = xi_ld32(XI_PTR(unsigned char *, t12) + (4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t14));
     *out_eax = t14;
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x100fc2e0u)();
+    t15 = (gcZoneActIndex(&pnx_callee_eax), 0u);
     xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)((uint16_t)t15));
     return (t15 & 0xffffff00u) | 1u;
 L_100af1bf: ;
@@ -129,14 +134,14 @@ L_100af21e: ;
 E_100af21e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e8df0u)(eax);
+    t3 = (XiAtelMess_fn_100e8df0(eax, &pnx_callee_eax), 0u);
     eax = t3;
     goto L_100af224;
 L_100af1f1: ;
 E_100af1f1:
     *out_eax = arg1 + 0x44u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e8df0u)(arg1 + 0x44u);
+    t2 = (XiAtelMess_fn_100e8df0(arg1 + 0x44u, &pnx_callee_eax), 0u);
     eax = t2;
     goto L_100af1fa;
 L_100af204: ;

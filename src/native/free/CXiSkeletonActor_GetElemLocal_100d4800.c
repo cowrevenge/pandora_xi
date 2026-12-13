@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_GetElemLocal_100d4800.h"
 #include "KzObject_GetElemLocal_1002c3e0.h"
+#include "Vec3_SubInPlace_100270a0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiSkeletonActor_CXiSkeletonActor_GetModelElem_1002c5c0.h"
 #include "XiSkeletonActor_fn_10026e30_10026e30.h"
+#include "fn_10026e90_10026e90.h"
 
 uint32_t CXiSkeletonActor_GetElemLocal(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -103,7 +105,7 @@ E_100d4800:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)(t1, (uint32_t)(uintptr_t)(self + 0x678u));
+    (fn_10026e90(t1, (uint32_t)(uintptr_t)(self + 0x678u), &pnx_callee_edx), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x3f800000u));
@@ -130,7 +132,7 @@ E_100d4800:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x678u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t1));
     xi_st8(pnx_sp0 + (-17), (uint8_t)((uint8_t)t7));
-    t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100270a0u)(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x678u)));
+    t10 = (uint32_t)(uintptr_t)((Vec3_SubInPlace(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x678u)), 0u));
     t11 = xi_ld32(self + (0));
     arg_0x8 = (uint32_t)(0u);
     *out_edx = t11;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0d50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcCacheProc_100e0d50.h"
+#include "Entry_ResetFields_100e13c0.h"
 #include "xiGetTime_100dbe10.h"
 
 uint32_t gcCacheProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -247,7 +248,7 @@ L_100e0dfe: ;
 E_100e0dfe:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-28)));
-    t35 = ((uint32_t (*)(void))(uintptr_t)0x100e13c0u)();
+    t35 = (Entry_ResetFields(XI_CAST(unsigned char *, esi)), 0u);
     t36 = machine_edx;
     if (edi != 1u)
     {
@@ -423,7 +424,7 @@ L_100e0fc7: ;
 E_100e0fc7:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-28)));
-    t30 = ((uint32_t (*)(void))(uintptr_t)0x100e13c0u)();
+    t30 = (Entry_ResetFields(XI_CAST(unsigned char *, esi)), 0u);
     t31 = machine_edx;
     if (edi != 1u)
     {
@@ -449,7 +450,7 @@ L_100e0ff0: ;
 E_100e0ff0:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x100e13c0u)();
+    t26 = (Entry_ResetFields(XI_CAST(unsigned char *, esi)), 0u);
     t27 = machine_edx;
     if (edi != 1u)
     {

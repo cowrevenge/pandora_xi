@@ -3,6 +3,7 @@
 #include "gcFriendPfbFileReadCallBack_100e8090.h"
 #include "NetCellFont_AcquireIfFree_100f1280.h"
 #include "NetCellFont_InitEntry_100f1340.h"
+#include "XiErrDispose_100182e0.h"
 #include "gcFriendPolDbFormRelease_100e8160.h"
 
 uint32_t gcFriendPfbFileReadCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -168,7 +169,7 @@ E_100e813a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(0x7d3u);
+    t19 = (XiErrDispose(0x7d3u, eax, ecx, edx), 0u);
     t20 = machine_edx;
     eax = t19;
     edx = t20;

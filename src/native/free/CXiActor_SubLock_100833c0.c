@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100833c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiActor_SubLock_100833c0.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "XiActor_GetActorLockFlag_100833f0.h"
 
 void CXiActor_SubLock(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -33,7 +34,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    t4 = (ErrorReport_NoOpVarargsA(), 0u);
     t5 = machine_edx;
     *out_edx = t5;
     return;

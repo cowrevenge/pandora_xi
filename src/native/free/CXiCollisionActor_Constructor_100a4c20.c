@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a4c20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiCollisionActor_Constructor_100a4c20.h"
+#include "XiSkeletonActor_fn_10026e30_10026e30.h"
 
 uint32_t CXiCollisionActor_Constructor(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -34,7 +35,7 @@ uint32_t t1;
     xi_st32(self + (1512), (uint32_t)(t5));
     *out_ecx = 0x78u;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u);
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026e30u)((uint32_t)(uintptr_t)(self + 0x160u), 0u, 0xbf800000u, 0u, 0x3f800000u);
+    (XiSkeletonActor_fn_10026e30((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x160u), 0u, 0xbf800000u, 0u, 0x3f800000u), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     t8 = xi_ld32(self + (1480));

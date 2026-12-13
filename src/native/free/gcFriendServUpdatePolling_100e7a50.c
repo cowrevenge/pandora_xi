@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendServUpdatePolling_100e7a50.h"
 #include "NetCellFont_InitEntry_100f1340.h"
+#include "POL_ComIdleCreateType_100f1510.h"
 
 uint32_t gcFriendServUpdatePolling(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -73,7 +74,7 @@ L_100e7ab8: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1510u)(2u);
+    t5 = (POL_ComIdleCreateType(2u, eax, ecx, edx), 0u);
     t6 = in_ecx;
     t7 = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));

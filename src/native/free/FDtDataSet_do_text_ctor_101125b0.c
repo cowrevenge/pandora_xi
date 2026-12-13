@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtDataSet_do_text_ctor_101125b0.h"
 #include "FDtDataSet_do_Empty_1010c590.h"
+#include "FDtDataSet_do_text_ctor_101125b0.h"
 #include "GNString_GetAt_10109570.h"
 #include "GNString__copyData_101092c0.h"
 #include "GNString_ctor_PCUc_10109120.h"
@@ -11,8 +12,12 @@
 uint32_t FDtDataSet_do_text_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[516];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 476;
@@ -137,7 +142,7 @@ E_101125c9:
     loc_1a4 = in_ebp;
     loc_1a8 = in_esi;
     loc_1ac = in_edi;
-    loc_18c = (uint32_t)(uintptr_t)(self);
+    loc_18c = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_101125d5: ;
 E_101125d5:
     *out_eax = eax;
@@ -169,7 +174,7 @@ E_101125e2:
     edx = t6;
 E_101125ee:
     if (eax == 0u) goto L_101126f9;
-    edi = (uint32_t)(uintptr_t)(self);
+    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_101125f6: ;
 E_101125f6:
     xi_st32(pnx_sp0 + (-432), (uint32_t)(0x23u));
@@ -297,7 +302,7 @@ E_101126c3:
     *out_eax = eax;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (428), xi_ld32(pnx_sp0 + (-428)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101125b0u)(arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-404)));
+    t30 = FDtDataSet_do_text_ctor(0u, XI_CAST(unsigned char *, eax), arg1, arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-404)), eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t31 = machine_edx;
     eax = t30;
     edx = t31;

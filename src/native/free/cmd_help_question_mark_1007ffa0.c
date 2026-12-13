@@ -5,6 +5,7 @@
 #include "cmd_ver_print_block_100800a0.h"
 #include "cmd_ver_print_matching_lines_10080140.h"
 #include "fn_10313560_10313560.h"
+#include "showHelpText_10080210.h"
 
 uint32_t cmd_help_question_mark(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -162,7 +163,7 @@ E_10080058:
 E_1008005e:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(int16_t)eax));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10080210u)((uint32_t)(int16_t)eax);
+    (showHelpText((uint32_t)(int16_t)eax, in_eax, in_ecx, edi, (uint32_t)(int16_t)eax, esi, (uint32_t)(int16_t)eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t9 = in_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = in_edi;

@@ -3,6 +3,7 @@
 #include "XiControlActor_ChangeVectorLengthByDirection_100a8000.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
+#include "sceVu0InnerProduct_10027530.h"
 
 void XiControlActor_ChangeVectorLengthByDirection(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -47,7 +48,7 @@ double d17;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027530u)(t1, t1);
+    t2 = sceVu0InnerProduct(t1, t1, &pnx_callee_st, &pnx_callee_top, 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     d5 = xi_fpop(pnx_st, pnx_top);

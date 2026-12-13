@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2610.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x11D_partyreq_100a2610.h"
+#include "YkWndPartyList_RecvGroupSolicitReq_shared_step_101cc590.h"
 #include "YkWndSearchList_wraps_AddMsg_shared_step_1018de60.h"
+#include "recv_0x11D_partyreq_step_ntGameTimeGet_1018dd40.h"
 
 uint32_t recv_0x11D_partyreq(unsigned char *self, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[268];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 228;
@@ -27,7 +30,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-160), (uint32_t)(in_esi));
     if (xi_ld8(XI_PTR(unsigned char *, arg3) + (10)) & 1u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -37,7 +40,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-200), xi_ld32(pnx_sp0 + (-160)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101cc590u)(t1);
+        (YkWndPartyList_RecvGroupSolicitReq_shared_step(t1, &pnx_callee_eax), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         ecx = t2;
@@ -108,7 +111,7 @@ L_100a269d: ;
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg3 + 0xcu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018dd40u)(arg3 + 0xcu);
+    t8 = (recv_0x11D_partyreq_step_ntGameTimeGet(ecx, arg3 + 0xcu, eax, ecx, edx, &pnx_callee_eax), 0u);
     t9 = machine_edx;
     if (t8 == 0u)
     {

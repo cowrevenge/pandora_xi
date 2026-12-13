@@ -1,10 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101092c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GNString__copyData_101092c0.h"
+#include "GNString_Empty_101094d0.h"
 #include "GNString_set__rec_const_10109100.h"
 
 uint32_t GNString__copyData(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +42,7 @@ unsigned af;
     unsigned zf;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101094d0u)(0u);
+    t1 = (uint32_t)(uintptr_t)((GNString_Empty(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_eax, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, in_eax, edi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
     if (arg1 == 0u)

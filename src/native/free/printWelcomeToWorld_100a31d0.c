@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a31d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "printWelcomeToWorld_100a31d0.h"
+#include "NT_NT_SYS_getWorldName_100db7a0.h"
 
 void printWelcomeToWorld(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -43,7 +44,7 @@ E_100a31ef:
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-284), xi_ld32(pnx_sp0 + (-260)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100db7a0u)(t2);
+        t3 = (NT_NT_SYS_getWorldName(t2, eax, ecx, edx), 0u);
         t4 = in_ecx;
         t5 = machine_edx;
         if (t3 != 0u)

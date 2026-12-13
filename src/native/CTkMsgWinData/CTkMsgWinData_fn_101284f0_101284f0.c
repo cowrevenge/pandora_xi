@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101284f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMsgWinData_fn_101284f0_101284f0.h"
+#include "char_is_double_byte_lead_1011da80.h"
 
 uint32_t CTkMsgWinData_fn_101284f0(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t param4, uint32_t param5, uint32_t ebp)
 {
+    uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
 
     /* 101284f1: mov ebp, [esp+0xc]  -> second stack argument */
@@ -92,7 +94,7 @@ uint32_t eax;
                     uint32_t len;
                     uint32_t val;
 
-                    len = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(in);
+                    len = (char_is_double_byte_lead(in, eax, 0u, 0u, &pnx_callee_eax), 0u);
                     val = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011d940u)(in);
 
                     xi_st16(XI_PTR(unsigned char *, out) + (0), (uint16_t)((uint16_t)val));

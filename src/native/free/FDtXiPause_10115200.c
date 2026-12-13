@@ -2,11 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXiPause_10115200.h"
 #include "FDtXi_FDtXi_return_zero_10114110.h"
+#include "FDtXi_clear_work_area_101133a0.h"
 
 uint32_t FDtXiPause()
 {
     uint32_t pnx_callee_eax = 0u;
-((uint32_t (*)(void))(uintptr_t)0x101133a0u)();
+(FDtXi_clear_work_area(), 0u);
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x104E1B6Cu));
     if (ecx == 0u)

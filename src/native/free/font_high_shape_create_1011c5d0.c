@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011c5d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "font_high_shape_create_1011c5d0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "TexBase_CopyName16_100397a0.h"
 
 uint32_t font_high_shape_create(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t ebp0, uint32_t ebx0, uint32_t edi0, uint32_t esi0, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -13,7 +14,7 @@ const uint32_t product = (uint32_t)((int32_t)arg1 * (int32_t)arg2);
     *out_ebp = arg1;
     *out_edi = size;
 
-    const uint32_t ptr = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(size);
+    const uint32_t ptr = Allocator_Generic(size, 0u, 0u, &pnx_callee_edx);
 
     *out_ebx = ebx0;
     *out_ebp = ebp0;

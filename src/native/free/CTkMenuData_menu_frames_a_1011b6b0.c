@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuData_menu_frames_a_1011b6b0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "fn_103128b2_103128b2.h"
 #include "fn_10312980_10312980.h"
 
@@ -207,7 +208,7 @@ E_1011b76f:
             *out_ebx = ebx;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-20)));
-            t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(eax);
+            t16 = YkMyroom_SetJobChange(eax);
             t17 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(XI_PTR(unsigned char *, t17) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t16) + (0))));
             t18 = xi_ld32(XI_PTR(unsigned char *, t16) + (4));
@@ -242,7 +243,7 @@ E_1011b7a6:
             *out_ebx = ebx;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(1u);
+            t25 = YkMyroom_SetJobChange(1u);
             t26 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(XI_PTR(unsigned char *, t26) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (0))));
             t27 = xi_ld32(XI_PTR(unsigned char *, t25) + (4));
@@ -277,7 +278,7 @@ E_1011b7de:
             *out_ebx = ebx;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-            t34 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(5u);
+            t34 = YkMyroom_SetJobChange(5u);
             t35 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             xi_st32(XI_PTR(unsigned char *, t35) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (0))));
             t36 = xi_ld32(XI_PTR(unsigned char *, t34) + (4));

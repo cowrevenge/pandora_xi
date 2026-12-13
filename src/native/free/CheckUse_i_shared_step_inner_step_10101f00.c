@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10101f00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CheckUse_i_shared_step_inner_step_10101f00.h"
+#include "CheckUse_i_shared_step_inner_step_inner_step_10102030.h"
 
 uint32_t CheckUse_i_shared_step_inner_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -38,7 +39,7 @@ L_10101f0c: ;
         goto L_10102028;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)arg1, 0x96u);
+    t1 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x96u, eax, ecx, edx);
     return t1;
 L_10101f49: ;
     if ((uint8_t)arg7 == 0u) goto L_10101f7d;
@@ -61,7 +62,7 @@ L_10101f49: ;
             *out_ecx = ((uint8_t)arg2 - 2u & 0xffffff00u) | 1u;
             *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg11;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)arg1, 0xc8u);
+            t2 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0xc8u, eax, ecx, edx);
             t3 = in_ecx;
             t4 = machine_edx;
             eax = t2;
@@ -73,12 +74,12 @@ L_10101f49: ;
 L_10101fcd: ;
     if ((uint8_t)edx == 0u) goto L_10101fe2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)eax, 0x32u);
+    t9 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)eax, 0x32u, eax, ecx, edx);
     return t9;
 L_10101f7d: ;
     if ((uint8_t)arg5 == 0u) goto L_10101f96;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)arg1, 0x5au);
+    t5 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x5au, eax, ecx, edx);
     return t5;
 L_10101f96: ;
     ecx = ((uint8_t)arg2 - 2u & 0xffffff00u) | (uint8_t)arg6;
@@ -90,7 +91,7 @@ L_10102014: ;
     else
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)arg1, 0x78u);
+        t12 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x78u, eax, ecx, edx);
         eax = t12;
     }
 L_10102028: ;
@@ -116,7 +117,7 @@ L_10101f9c: ;
             *out_ecx = ((uint8_t)arg2 - 1u & 0xffffff00u) | 1u;
             *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg9;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)arg1, 0xc8u);
+            t6 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0xc8u, eax, ecx, edx);
             t7 = in_ecx;
             t8 = machine_edx;
             eax = t6;
@@ -129,12 +130,12 @@ L_10101f9c: ;
 L_10101fe2: ;
     if ((uint8_t)ecx == 0u) goto L_10102028;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)eax, 0x5au);
+    t10 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)eax, 0x5au, eax, ecx, edx);
     return t10;
 L_10101ff7: ;
     if ((uint8_t)arg5 == 0u) goto L_10102010;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10102030u)((uint16_t)arg1, 0x5au);
+    t11 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x5au, eax, ecx, edx);
     return t11;
 L_10102010: ;
     ecx = ((uint8_t)arg2 - 1u & 0xffffff00u) | (uint8_t)arg7;

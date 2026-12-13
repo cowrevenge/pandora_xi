@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011c1f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmDrawString_report_bad_cell_1011c1f0.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
 
 void YmDrawString_report_bad_cell(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -64,21 +65,21 @@ uint32_t ecx;
         if (arg4 == 0u)
         {
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+            (ErrorReport_NoOpVarargsA(), 0u);
         }
         else
         {
             if (arg4 == 1u)
             {
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+                (ErrorReport_NoOpVarargsA(), 0u);
             }
             else
             {
                 if (arg4 == 2u)
                 {
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+                    (ErrorReport_NoOpVarargsA(), 0u);
                 }
             }
         }
@@ -99,7 +100,7 @@ L_1011c2bd: ;
     if (arg4 == 2u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
     }
     goto L_1011c5b6;
 L_1011c2e6: ;
@@ -121,12 +122,12 @@ L_1011c2ed: ;
     if (arg4 == 2u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
     }
     goto L_1011c5b6;
 L_1011c316: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     goto L_1011c5b6;
 L_1011c328: ;
     if (arg3 == 0u) goto L_1011c3f8;
@@ -159,21 +160,21 @@ L_1011c3af: ;
     if (arg4 == 0u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
     }
     else
     {
         if (arg4 == 1u)
         {
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+            (ErrorReport_NoOpVarargsA(), 0u);
         }
         else
         {
             if (arg4 == 2u)
             {
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+                (ErrorReport_NoOpVarargsA(), 0u);
             }
         }
     }
@@ -184,7 +185,7 @@ L_1011c3f8: ;
     if (arg4 == 2u)
     {
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
     }
     goto L_1011c5b6;
 L_1011c41d: ;
@@ -225,7 +226,7 @@ L_1011c4bd: ;
     goto L_1011c5a4;
 L_1011c4dc: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     goto L_1011c5b6;
 L_1011c4ee: ;
     if (arg4 == 0u) goto L_1011c52f;
@@ -233,7 +234,7 @@ L_1011c4ee: ;
     if (arg4 == 2u)
     {
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
     }
     goto L_1011c5b6;
 L_1011c513: ;
@@ -252,21 +253,21 @@ L_1011c564: ;
     if (arg4 == 0u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        (ErrorReport_NoOpVarargsA(), 0u);
     }
     else
     {
         if (arg4 == 1u)
         {
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+            (ErrorReport_NoOpVarargsA(), 0u);
         }
         else
         {
             if (arg4 == 2u)
             {
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+                (ErrorReport_NoOpVarargsA(), 0u);
             }
         }
     }

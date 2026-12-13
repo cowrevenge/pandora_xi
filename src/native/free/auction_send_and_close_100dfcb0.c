@@ -1,6 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dfcb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "auction_send_and_close_100dfcb0.h"
+#include "RecvClose_100df930.h"
+#include "auction_send_and_close_shared_step_100dfa80.h"
+#include "send_0x04E_auc_100df8e0.h"
 
 uint32_t auction_send_and_close(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -32,7 +35,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100df8e0u)(0x10u);
+    t1 = send_0x04E_auc(0x10u, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -48,12 +51,12 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100dfa80u)(arg1);
+    t4 = (auction_send_and_close_shared_step(arg1), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, esi) + (5), (uint8_t)((uint8_t)arg1));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100df930u)(esi, 0u);
+    t7 = (RecvClose(esi, 0u, ecx, edx), 0u);
     return (t7 & 0xffffff00u) | 1u;
 L_100dfce8: ;
     return eax & 0xffffff00u;

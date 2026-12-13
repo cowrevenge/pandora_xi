@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXiReportXiError_10114f10.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "FDtReportError_1010feb0.h"
 #include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "operator_delete_10311bf0.h"
@@ -132,7 +133,7 @@ E_10114f31:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010feb0u)(arg1, eax);
+            t5 = (FDtReportError(arg1, eax, eax, ecx, edx), 0u);
             t6 = in_ecx;
             t7 = machine_edx;
             eax = t5;

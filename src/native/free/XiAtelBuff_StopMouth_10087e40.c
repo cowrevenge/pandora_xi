@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10087e40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_StopMouth_10087e40.h"
+#include "CYyObject_IsKindOf_1002c8f0.h"
 #include "XiSkeletonActor_XiSkeletonActor_SpeakStop_100ce160.h"
 
 void XiAtelBuff_StopMouth(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
@@ -12,7 +13,7 @@ void XiAtelBuff_StopMouth(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if (((*(uint32_t *)((char *)(param_1) + 288u)) & 0x200) != 0) {
-        cVar1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8f0u)(271781564u);
+        cVar1 = CYyObject_IsKindOf(XI_CAST(unsigned char *, in_ecx), 271781564u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         if (cVar1 != '\0') {
           (XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, in_ecx), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         }

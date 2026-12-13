@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeLoadExtraZone_100b5a90.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiZone_ResetState_1018b620.h"
 
 void XiEvent_CodeLoadExtraZone(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -85,7 +88,7 @@ E_100b5ad5:
         *out_ebx = 1u;
         *out_edi = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(void))(uintptr_t)0x1018b620u)();
+        (XiZone_ResetState(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (XI_GLOBAL(uint32_t, 0x1065cb04u)), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
 E_100b5b00:
     XI_GLOBAL(uint32_t, 0x10489918u) = (uint32_t)(0u);

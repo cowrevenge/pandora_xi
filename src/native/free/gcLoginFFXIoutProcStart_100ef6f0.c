@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginFFXIoutProcStart_100ef6f0.h"
 #include "NetCellFont_AcquireIfFree_100f1280.h"
+#include "NetCellFont_InitEntry_100f1340.h"
 
 uint32_t gcLoginFFXIoutProcStart(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -37,7 +38,7 @@ uint32_t edx;
         t6 = machine_edx;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f1340u)(t4, 0xffffffffu, 0u, 0u);
+        (NetCellFont_InitEntry(t4, 0xffffffffu, 0u, 0u, &pnx_callee_eax), 0u);
         t7 = machine_edx;
         edx = t7;
     }

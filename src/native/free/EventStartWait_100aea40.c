@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100aea40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EventStartWait_100aea40.h"
+#include "EventStartWait_get_global_helper_100aec60.h"
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
+#include "XiEvent_GetGlobalDword_100ae350.h"
 
 uint32_t EventStartWait(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -63,7 +65,7 @@ L_100aea56: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x100aec60u)();
+    t2 = EventStartWait_get_global_helper();
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 != 0xffffffffu)
@@ -90,7 +92,7 @@ L_100aea72: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x100ae350u)();
+    t7 = XiEvent_GetGlobalDword();
     t8 = in_ecx;
     t9 = machine_edx;
     if (t7 != 0xffffffffu)
@@ -115,7 +117,7 @@ L_100aea99: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x100ae350u)();
+    t12 = XiEvent_GetGlobalDword();
     t13 = in_ecx;
     t14 = machine_edx;
     if (t12 != 1u)
@@ -144,7 +146,7 @@ L_100aea99: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t20 = ((uint32_t (*)(void))(uintptr_t)0x100aec60u)();
+    t20 = EventStartWait_get_global_helper();
     t21 = in_ecx;
     t22 = machine_edx;
     if (t20 == 0u)
@@ -159,7 +161,7 @@ L_100aea99: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x100ae350u)();
+    t23 = XiEvent_GetGlobalDword();
     t24 = in_ecx;
     t25 = machine_edx;
     if (t23 == 0u)

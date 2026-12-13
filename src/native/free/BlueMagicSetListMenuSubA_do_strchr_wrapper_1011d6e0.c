@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "BlueMagicSetListMenuSubA_do_strchr_wrapper_1011d6e0.h"
 #include "XiString_c_str_1018d470.h"
+#include "XiString_ctor_from_cstr_len_1018d330.h"
 #include "XiString_dtor_1018d250.h"
 #include "fn_1011d350_1011d350.h"
 
@@ -167,7 +168,7 @@ E_1011d797:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-40)));
-            t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018d330u)(edi, esi);
+            t13 = XiString_ctor_from_cstr_len(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), edi, esi, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, edx, esi, edx, &pnx_callee_eax);
             t14 = machine_edx;
             xi_st32(pnx_sp0 + (-44), (uint32_t)(0x80808080u));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
@@ -193,7 +194,7 @@ E_1011d768:
             *out_eax = eax;
             *out_edx = esi - 1u;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-40)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018d330u)(edi, esi - 1u);
+            t6 = XiString_ctor_from_cstr_len(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), edi, esi - 1u, eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), edi, edx, esi, edx, &pnx_callee_eax);
             t7 = machine_edx;
             xi_st32(pnx_sp0 + (-44), (uint32_t)(0x80808080u));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));

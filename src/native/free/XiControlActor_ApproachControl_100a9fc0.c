@@ -2,10 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_ApproachControl_100a9fc0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "XiSkeletonActor_GetAttackReach_100d4b90.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
+#include "fn_10026e90_10026e90.h"
+#include "sceVu0InnerProduct_10027530.h"
+#include "vec3_sub_10027120.h"
 
 void XiControlActor_ApproachControl(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[144];
@@ -140,7 +147,7 @@ E_100aa005:
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), t7);
+    t8 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), XI_CAST(uint32_t *, t7)), 0u);
     eax = t8;
     edi = t7;
 E_100aa019:
@@ -149,7 +156,7 @@ E_100aa019:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-64)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027530u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
+    t9 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), &pnx_callee_st, &pnx_callee_top, 0u);
     t10 = machine_edx;
     d11 = xi_fpop(pnx_st, pnx_top);
     eax = t9;
@@ -159,7 +166,7 @@ E_100aa028:
     arg_0x4 = xi_as_u32((float)((float)xi_fr(pnx_fcw, sqrt(x0))));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(void))(uintptr_t)0x100d4b90u)();
+    XiSkeletonActor_GetAttackReach((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     d14 = xi_fpop(pnx_st, pnx_top);
@@ -189,7 +196,7 @@ E_100aa04a:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u);
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
-    t22 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u), edi));
+    t22 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5c4u), edi, &pnx_callee_edx), 0u));
     t23 = in_ecx;
     eax = t22;
     ecx = t23;
@@ -198,7 +205,7 @@ E_100aa07f:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-64)));
-    t24 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026e90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), edi));
+    t24 = (uint32_t)(uintptr_t)((fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), edi, &pnx_callee_edx), 0u));
     eax = t24;
 E_100aa08c:
     xi_st32(self + (1544), (uint32_t)(0x3f800000u));
@@ -220,7 +227,7 @@ E_100aa0ad:
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), t26);
+    t27 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), XI_CAST(uint32_t *, t26)), 0u);
     eax = t27;
     edi = t26;
 E_100aa0c1:
@@ -229,7 +236,7 @@ E_100aa0c1:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-64)));
-    t28 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10027530u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
+    t28 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), &pnx_callee_st, &pnx_callee_top, 0u);
     t29 = machine_edx;
     d30 = xi_fpop(pnx_st, pnx_top);
     eax = t28;
@@ -240,7 +247,7 @@ E_100aa0d0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-52)));
-    t31 = ((uint32_t (*)(void))(uintptr_t)0x100d4b90u)();
+    t31 = (uint32_t)(uintptr_t)(XiSkeletonActor_GetAttackReach((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx));
     t32 = in_ecx;
     t33 = machine_edx;
     d34 = xi_fpop(pnx_st, pnx_top);
@@ -318,7 +325,7 @@ E_100aa179:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe4u));
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10026eb0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(self + 0xe4u));
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), (uint32_t)(uintptr_t)(self + 0xe4u), eax, edx, &pnx_callee_eax, &pnx_callee_edx);
 E_100aa1aa:
     t48 = xi_ld32(pnx_sp0 + (-16));
     t49 = xi_ld32(pnx_sp0 + (-8));

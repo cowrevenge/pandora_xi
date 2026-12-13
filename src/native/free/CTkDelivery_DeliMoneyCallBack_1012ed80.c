@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDelivery_DeliMoneyCallBack_1012ed80.h"
 #include "CTkDelivery_MoveToDelivery_1012f380.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
 void CTkDelivery_DeliMoneyCallBack(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -21,7 +22,7 @@ uint32_t eax;
     if ((int32_t)arg1 <= 0) goto L_1012eda5;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(0u, 0u);
+    t1 = CTkInspect_fn_100eb490(0u, 0u, &pnx_callee_edx);
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     t3 = CTkDelivery_MoveToDelivery(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578198u))), t1, arg1, 0u);

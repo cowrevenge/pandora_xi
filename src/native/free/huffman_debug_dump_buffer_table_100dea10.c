@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dea10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "huffman_debug_dump_buffer_table_100dea10.h"
+#include "bitstream_get_bit_100df680.h"
 #include "bitstream_put_bit_100df6a0.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
@@ -8,6 +9,7 @@
 
 uint32_t huffman_debug_dump_buffer_table(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -409,7 +411,7 @@ E_100deca7:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12284), xi_ld32(pnx_sp0 + (-12284)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100df680u)(t24, esi);
+    t25 = (bitstream_get_bit(t24, esi, &pnx_callee_eax), 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     xi_st32(pnx_sp0 + (-12296), (uint32_t)((uint32_t)(int8_t)t25));

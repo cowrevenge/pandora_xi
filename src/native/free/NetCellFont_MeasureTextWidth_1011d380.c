@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011d380.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_MeasureTextWidth_1011d380.h"
+#include "font_usgaiji_shape_find_1011cec0.h"
+#include "menu_cnqframe_fn_1011c900_1011c900.h"
 
 uint32_t NetCellFont_MeasureTextWidth(unsigned char *self, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,12 +40,12 @@ L_1011d394: ;
     arg_0x4 = (uint32_t)(0u);
     if ((uint8_t)t1 == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         esi = 0u;
         loc_4 = 0u;
         goto L_1011d41e;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0u;
     loc_4 = 0u;
@@ -59,7 +64,7 @@ L_1011d3af: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c900u)(edi);
+        t2 = (menu_cnqframe_fn_1011c900(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
         t3 = in_ecx;
         t4 = machine_edx;
         if ((uint8_t)t2 == 0u)
@@ -68,7 +73,7 @@ L_1011d3af: ;
             t8 = xi_ld8(XI_PTR(unsigned char *, ebx + esi + 1u)) | xi_ld8(XI_PTR(unsigned char *, edi) + (0)) << 8u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011cec0u)(t8);
+            t9 = font_usgaiji_shape_find(t8, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
             t10 = machine_edx;
             eax = t9;
             ecx = t9 + arg_0x4;
@@ -83,7 +88,7 @@ L_1011d3af: ;
             t5 = (eax & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, edi) + (0));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011cec0u)(t5);
+            t6 = font_usgaiji_shape_find(t5, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
             t7 = machine_edx;
             eax = t6;
             ecx = t6 + arg_0x4;

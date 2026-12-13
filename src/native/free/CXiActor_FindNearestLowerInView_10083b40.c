@@ -2,11 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiActor_FindNearestLowerInView_10083b40.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "CXiActor_ComputeDrawState_10083430.h"
 #include "KzObject_SetPos_10028230.h"
+#include "MathVector_Length3_10027600.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
 #include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
+#include "app_get_view_matrix_10015220.h"
+#include "camera_manager_get_distance_100152c0.h"
 
 uint32_t CXiActor_FindNearestLowerInView(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -135,7 +140,7 @@ E_10083b4f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t4 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -198,7 +203,7 @@ E_10083bac:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-120)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100152c0u)();
+    t14 = camera_manager_get_distance(&pnx_callee_st, &pnx_callee_top, 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     d17 = xi_fpop(pnx_st, pnx_top);
@@ -299,7 +304,7 @@ E_10083c34:
                 *out_ecx = ecx;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
                 xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-                t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10027600u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)));
+                t33 = MathVector_Length3((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), &pnx_callee_st, &pnx_callee_top, 0u);
                 t34 = in_ecx;
                 t35 = machine_edx;
                 d36 = xi_fpop(pnx_st, pnx_top);
@@ -350,7 +355,7 @@ E_10083c9c:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-                    t41 = ((uint32_t (*)(void))(uintptr_t)0x100152c0u)();
+                    t41 = camera_manager_get_distance(&pnx_callee_st, &pnx_callee_top, 0u);
                     t42 = machine_edx;
                     d43 = xi_fpop(pnx_st, pnx_top);
                     eax = t41;
@@ -408,7 +413,7 @@ E_10083ce7:
     }
 E_10083ce8:
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-120)));
-    ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    (MathVector_Nop(), 0u);
 E_10083cf1:
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-116));

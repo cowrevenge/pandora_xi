@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtXi_FDtXi_free_global_buffers_10114070.h"
 #include "fn_10312eed_10312eed.h"
+#include "operator_delete_10311bf0.h"
 
 void FDtXi_FDtXi_free_global_buffers(struct FDtXi *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
 {
@@ -60,7 +61,7 @@ L_1011409b: ;
                 edx = t4;
             }
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)));
+            operator_delete(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), eax);
         }
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
     }

@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GetEmuKeydata_10123700.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
+#include "Cell_TestAny1DOr9D_10120bb0.h"
+#include "Cell_TestAny2AOr36_10120be0.h"
+#include "Cell_TestAny38Or0B8_10120b80.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
 #include "FsTextInput_isInputOn_101b5c90.h"
+#include "FsTextInput_setSetting_101b7ee0.h"
 
 uint32_t GetEmuKeydata(uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -92,22 +96,22 @@ L_10123759: ;
     t9 = machine_edx;
     *out_ecx = t8;
     *out_edx = t9;
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10120bb0u)();
+    t10 = (Cell_TestAny1DOr9D(eax, edx, &pnx_callee_eax), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     *out_ecx = t11;
     *out_edx = t12;
     t13 = xi_ld32(pnx_sp0 + (-12));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10120b80u)();
+    t14 = (Cell_TestAny38Or0B8(eax, edx, &pnx_callee_eax), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     *out_ecx = t15;
     *out_edx = t16;
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10120be0u)();
+    t17 = (Cell_TestAny2AOr36(eax, edx, &pnx_callee_eax), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     *out_edx = t19;
-    t20 = ((uint32_t (*)(void))(uintptr_t)0x101b7ee0u)();
+    t20 = (FsTextInput_setSetting(&pnx_callee_eax), 0u);
     t21 = machine_edx;
     if (((XI_GLOBAL(uint32_t, 0x1036e0f8u)) | (XI_GLOBAL(uint32_t, 0x1036e0fcu))) == 0u)
     {

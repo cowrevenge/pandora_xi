@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDancerActor_CXiDancerActor_ApplyStateBlock_100ab9a0.h"
 #include "Acter_CopySixDwordsTo7C_10093430.h"
+#include "CopyPair_CopyReturnZ_100abc70.h"
 #include "XiDancerActor_CXiDancerActor_SetPosition_100ab830.h"
 
 void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct XiDancerActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edx)
@@ -46,13 +47,13 @@ uint32_t eax;
     t3 = machine_edx;
     *out_eax = arg1 + 4u;
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100abc70u)(arg1 + 4u, arg2);
+    t4 = (CopyPair_CopyReturnZ(XI_CAST(uint32_t *, arg1 + 4u), XI_CAST(uint32_t *, arg2)), 0u);
     t5 = machine_edx;
     *out_edx = t5;
     t6 = (XiDancerActor_CXiDancerActor_SetPosition((uint32_t)(uintptr_t)(self), arg2, eax, (uint32_t)(uintptr_t)(self), edx), 0u);
     t7 = machine_edx;
     *out_edx = t7;
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100abc70u)(arg1 + 0x14u, arg3);
+    t8 = (CopyPair_CopyReturnZ(XI_CAST(uint32_t *, arg1 + 0x14u), XI_CAST(uint32_t *, arg3)), 0u);
     t9 = machine_edx;
     *out_edx = t9;
     ((uint32_t (*)(uint32_t))(uintptr_t)0x100ab880u)(arg3);

@@ -3,9 +3,11 @@
 #include "XiModelActor_create_furniture_100c3ec0.h"
 #include "Acter_CopySixDwordsTo7C_10093430.h"
 #include "Mem_AllocDefault_1002c890.h"
+#include "XiModelActor_ctor_P10YmResource_100c41b0.h"
 
 void XiModelActor_create_furniture(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -15,7 +17,7 @@ void XiModelActor_create_furniture(uint32_t param_1, uint32_t param_2, uint32_t 
     uint32_t uVar2;
     uint32_t uVar3;
     uint32_t local_4;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100c41b0u)(in_eax);
+    (XiModelActor_ctor_P10YmResource(param_1, in_eax, 0u, 0u, 0u, &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103306a0u));
       uVar3 = 0x3ff;
       iVar1 = (XI_GLOBAL(uint32_t, 0x10481aecu));

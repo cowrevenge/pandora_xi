@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ad130.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDoorActor_InitCloseDoor_100ad130.h"
+#include "Scheduler_Execute_10056c70.h"
 #include "VCalibrate2_fn_1017ac40_1017ac40.h"
+#include "XiDoorActor_ActivateEntModel_100acd30.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 #include "YmScheduler_CalcTotalFrame_10056ae0.h"
 
 void XiDoorActor_InitCloseDoor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,7 +51,7 @@ uint32_t eax;
     ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10072290u)((uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 1u, t1);
     if ((uint32_t)(uintptr_t)(self) == 0u)
     {
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_100ad1d3;
     }
 L_100ad17b: ;
@@ -74,7 +77,7 @@ L_100ad17b: ;
         *out_edx = edx;
         t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10056c70u)((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u));
+    t5 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, t4), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, eax, in_edx, &pnx_callee_eax, &pnx_callee_edx));
         t6 = in_edx;
         *out_edx = t6;
         (YmScheduler_CalcTotalFrame(XI_CAST(unsigned char *, t4)), 0u);
@@ -83,7 +86,7 @@ L_100ad17b: ;
         t8 = xi_ld32(XI_PTR(unsigned char *, t4) + (124));
         xi_st32(self + (2172), (uint32_t)(t8));
         *out_edx = t7;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100acd30u)(0u);
+        (XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u);
         t9 = in_edx;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
         t10 = xi_ld32(self + (2156));
@@ -97,7 +100,7 @@ L_100ad1d3: ;
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     return;
 L_100ad177: ;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_8 = in_esi;
     loc_c = in_edi;
     goto L_100ad17b;

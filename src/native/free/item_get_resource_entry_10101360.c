@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10101360.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_get_resource_entry_10101360.h"
+#include "item_get_resource_entry_get_global_helper_10101350.h"
+#include "item_get_resource_entry_shared_step_10101470.h"
 
 uint32_t item_get_resource_entry(uint32_t arg1, uint32_t in_ecx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +31,7 @@ uint32_t eax;
     uint32_t t9;
     *out_ecx = 0u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10101350u)();
+    t1 = (item_get_resource_entry_get_global_helper(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (4)) & 3u;
     t4 = arg_0x8;
@@ -74,7 +79,7 @@ L_10101417: ;
         *out_esi = esi;
         *out_eax = t9;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10101470u)(arg1, esi, t9, ecx);
+        t10 = item_get_resource_entry_shared_step(arg1, esi, t9, ecx, 0u, ebp, 0u, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_esi);
         t11 = arg_0x8;
         xi_st32(XI_PTR(unsigned char *, t11) + (0), (uint32_t)(t10));
         arg_0x8 = (uint32_t)(t11 + 4u);

@@ -3,10 +3,14 @@
 #include "gcUserMessageSetWithType_100e5980.h"
 #include "fn_10312090_10312090.h"
 #include "gcCacheGetInstallTimeSize_100e32c0.h"
+#include "gcUserMessageReady_100e57c0.h"
+#include "ntSysGetCliExCode_100da550.h"
+#include "ntSysGetSrvExCode_100da530.h"
 
 uint32_t gcUserMessageSetWithType(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,7 +52,7 @@ uint32_t eax;
         goto L_100e5a77;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100e57c0u)();
+    t1 = gcUserMessageReady(0u, ecx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -108,13 +112,13 @@ uint32_t eax;
     xi_st8(XI_PTR(unsigned char *, ebx) + (139), (uint8_t)((uint8_t)t17));
     *out_ecx = t18;
     *out_edx = t19;
-    t20 = ((uint32_t (*)(void))(uintptr_t)0x100da530u)();
+    t20 = (ntSysGetSrvExCode(&pnx_callee_eax), 0u);
     t21 = in_ecx;
     t22 = in_edx;
     xi_st32(XI_PTR(unsigned char *, ebx) + (140), (uint32_t)(t20));
     *out_ecx = t21;
     *out_edx = t22;
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x100da550u)();
+    t23 = (ntSysGetCliExCode(&pnx_callee_eax), 0u);
     t24 = in_ecx;
     t25 = in_edx;
     xi_st32(XI_PTR(unsigned char *, ebx) + (144), (uint32_t)(t23));

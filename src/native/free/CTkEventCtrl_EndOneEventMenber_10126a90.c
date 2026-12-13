@@ -1,12 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126a90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEventCtrl_EndOneEventMenber_10126a90.h"
+#include "CTkEventCtrl_RemoveData_10126970.h"
 #include "CTkMsgWinData_RemoveEventFlg_10129290.h"
+#include "CTkSpoolMsgBase_SpoolMsg_10136670.h"
 
 void CTkEventCtrl_EndOneEventMenber(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -49,7 +56,7 @@ uint32_t eax;
 E_10126a90:
     if (xi_ld32(self + (28)) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_10126b4c;
     }
     eax = xi_ld32(self + (28));
@@ -109,7 +116,7 @@ E_10126afc:
 E_10126aff:
     t9 = (ecx & 0xffffff00u) | xi_ld8(self + (52));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10136670u)(eax, t9, loc_4);
+    (CTkSpoolMsgBase_SpoolMsg(XI_CAST(unsigned char *, xi_ld32(self + (48))), eax, t9, loc_4, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (48))), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_10126b1e: ;
 E_10126b1e:
     if (xi_ld32(self + (32)) - 0x31u > 7u) goto L_10126b4c;
@@ -127,8 +134,8 @@ L_10126b13: ;
 E_10126b13:
     t10 = xi_ld32(self + (28));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10126970u)(t10);
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    (CTkEventCtrl_RemoveData((unsigned char *)(uintptr_t)(uintptr_t)(self), t10, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     goto L_10126b1e;
 L_10126b38: ;
 E_10126b38:

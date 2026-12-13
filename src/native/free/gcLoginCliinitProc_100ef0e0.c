@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef0e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcLoginCliinitProc_100ef0e0.h"
+#include "NetCellFont_ResetCounter_100edea0.h"
 #include "NetCellFont_UpdateSession_100f9d50.h"
+#include "XiErrDispose_100182e0.h"
+#include "net_connection_timeout_poll_100edeb0.h"
 
 uint32_t gcLoginCliinitProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -59,7 +62,7 @@ E_100ef0e0:
     if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x104df770u));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_48 = in_esi;
         goto L_100ef174;
@@ -71,7 +74,7 @@ E_100ef147:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-72)));
-    ((uint32_t (*)(void))(uintptr_t)0x100edea0u)();
+    (NetCellFont_ResetCounter(), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     ecx = t1;
@@ -108,7 +111,7 @@ E_100ef174:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0xbb9u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100182e0u)(0xbb9u);
+    t9 = (XiErrDispose(0xbb9u, eax, ecx, edx), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-72));
     return 0xffffffffu;
 L_100ef14e: ;
@@ -117,7 +120,7 @@ E_100ef14e:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100edeb0u)();
+    t3 = net_connection_timeout_poll();
     t4 = in_ecx;
     t5 = machine_edx;
     if (t3 != 0u)

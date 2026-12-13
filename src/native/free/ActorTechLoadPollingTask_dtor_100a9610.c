@@ -5,6 +5,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
 #include "CXiSchStatus_GetTargetAtelBuf_1018c8c0.h"
+#include "CXiSchStatus_Release_1018cea0.h"
 #include "XiAtelBuff_SubLockStatus_100a4160.h"
 #include "operator_delete_10311bf0.h"
 
@@ -163,7 +164,7 @@ E_100a9667:
 E_100a9681:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x1018cea0u)();
+    t15 = (CXiSchStatus_Release((uint32_t)(uintptr_t)(xi_ld32(self + (52))), eax, (uint32_t)(uintptr_t)(xi_ld32(self + (52))), machine_edx, esi), 0u);
     t16 = machine_edx;
     t17 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, t16), 0u));
     t18 = in_ecx;

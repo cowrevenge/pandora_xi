@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_open_mapframe_menu_100b2570.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "XiEvent_open_map_for_actor_101f78e0.h"
 
 void XiEvent_open_mapframe_menu(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -39,7 +42,7 @@ L_100b25af: ;
             edx = t1;
         }
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f78e0u)(arg1, arg2, arg3, arg4, arg5);
+        XiEvent_open_map_for_actor(arg1, arg2, arg3, arg4, arg5, 0u, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x104882b4u) = (uint8_t)((uint8_t)arg1);
 ;
         XI_GLOBAL(uint32_t, 0x104896e6u) = (uint16_t)((uint16_t)arg2);

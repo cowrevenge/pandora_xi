@@ -3,6 +3,7 @@
 #include "CXiControlActor_UseMagic_SchStatus_100a9230.h"
 #include "ActorHandle_Constructor_100814a0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CMoResource_FindOrCreateTask_100730e0.h"
 #include "CMoTask_Constructor_10074740.h"
 #include "CXiSchStatus_Destructor_1018c620.h"
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
@@ -12,6 +13,7 @@
 #include "XiActor_SetCastMagicID_10085450.h"
 #include "XiAtelBuff_AddLockStatus_100a4140.h"
 #include "XiControlActor_XiControlActor_get_magic_caster_100a96b0.h"
+#include "XiControlActor_fn_100a8cf0_100a8cf0.h"
 #include "YmResource_fn_100710f0_100710f0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -208,7 +210,7 @@ E_100a9276:
     *out_ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
     *out_edx = t12;
     t14 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a8cf0u)(t13);
+    t15 = (XiControlActor_fn_100a8cf0(t13, &pnx_callee_eax), 0u);
     t16 = in_ecx;
     t17 = machine_edx;
     arg_0x4 = (uint32_t)(t15);
@@ -526,7 +528,7 @@ E_100a94ba:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t51 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100730e0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), eax + ebx);
+    t51 = CMoResource_FindOrCreateTask(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), eax + ebx, eax, ecx, edi, edx, esi, edi, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t52 = machine_edx;
     t53 = xi_ld32(XI_PTR(unsigned char *, t51) + (0));
     arg_0x4 = (uint32_t)(t53);

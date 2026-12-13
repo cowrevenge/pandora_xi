@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007c220.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x0E8_camp_1007c220.h"
+#include "KmItem_fn_100fc160_100fc160.h"
+#include "cmd_parse_on_off_10079170.h"
 #include "player_is_camping_flag_100882c0.h"
 
 uint32_t send_0x0E8_camp(uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -84,7 +87,7 @@ L_1007c287: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+        t5 = KmItem_fn_100fc160();
         t6 = in_ecx;
         t7 = machine_edx;
         if ((t5 & 0x80000u) == 0u)
@@ -129,7 +132,7 @@ L_1007c287: ;
             *out_edx = edx;
             t15 = (XI_GLOBAL(uint32_t, 0x103551e0u));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10079170u)(t14);
+            t16 = (cmd_parse_on_off(t14, &pnx_callee_eax), 0u);
             t17 = in_ecx;
             t18 = machine_edx;
             xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t16));

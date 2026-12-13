@@ -1,19 +1,25 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100cd040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_ComputeCameraFade_100cd040.h"
+#include "CXiControlActor_GetSpeed_100aaef0.h"
 #include "CXiSkeletonActor_ComputeCameraFade_inner_step_10087890.h"
 #include "CXiSkeletonActor_ComputeCameraFade_test_member_helper_10087ad0.h"
 #include "Entity_GetIndexedPtr_10097a40.h"
+#include "KzObject_fn_10027340_10027340.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_XiActor_clear_flag_10085ab0.h"
 #include "XiActor_XiActor_set_flag_10085ac0.h"
 #include "XiAtelBuff_fn_100956c0_100956c0.h"
+#include "camera_manager_get_current_camera_10015250.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
+#include "vec3_sub_10027120.h"
 
 uint32_t CXiSkeletonActor_ComputeCameraFade(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 128;
@@ -203,7 +209,7 @@ E_100cd04c:
     *out_eax = eax;
     t5 = xi_ld32(self + (112));
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)0x100aaef0u)((uint32_t)(uintptr_t)(self)));
+    t6 = (uint32_t)(uintptr_t)(CXiControlActor_GetSpeed((uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax));
     d7 = xi_fpop(pnx_st, pnx_top);
     eax = t6;
     esi = t5;
@@ -248,14 +254,14 @@ E_100cd0ba:
 E_100cd0cb:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t14 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     eax = t14;
 E_100cd0d0:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(eax + 0x44u));
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax + 0x44u);
+    (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, eax + 0x44u)), 0u);
 E_100cd0e3:
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
@@ -264,7 +270,7 @@ E_100cd0e3:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-80)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)));
+    t15 = (KzObject_fn_10027340(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)))), 0u);
     t16 = in_ecx;
     t17 = machine_edx;
     eax = t15;
@@ -274,7 +280,7 @@ E_100cd0f7:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-68)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t18 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t19 = machine_edx;
     eax = t18;
     edx = t19;
@@ -524,7 +530,7 @@ E_100cd25e:
                                 xi_st32(pnx_sp0 + (-80), (uint32_t)(eax));
                                 xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
                                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-                                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027120u)((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), eax, xi_ld32(pnx_sp0 + (-76)));
+                                (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), XI_CAST(uint32_t *, eax), XI_CAST(uint32_t *, xi_ld32(pnx_sp0 + (-76)))), 0u);
 E_100cd269:
                                 xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
                                 xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
@@ -532,7 +538,7 @@ E_100cd269:
                                 *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
                                 *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
                                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-84)));
-                                t49 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027340u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)));
+                                t49 = (KzObject_fn_10027340(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)))), 0u);
                                 t50 = in_ecx;
                                 eax = t49;
                                 ecx = t50;

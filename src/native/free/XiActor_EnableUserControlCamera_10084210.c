@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_EnableUserControlCamera_10084210.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "YmDB_SetProjection_10015290.h"
+#include "camera_manager_get_current_camera_10015250.h"
 #include "config_get_value_10193850.h"
 
 void XiActor_EnableUserControlCamera(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -65,7 +67,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         *out_edx = t7;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t8 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t9 = machine_edx;
         *out_edx = t9;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
@@ -74,7 +76,7 @@ uint32_t eax;
         t12 = machine_edx;
         *out_ecx = t11;
         *out_edx = t12;
-        t13 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t13 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t14 = in_ecx;
         t15 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, t13) + (164), (uint32_t)(0u));
@@ -93,7 +95,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x438c0000u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015290u)(0x438c0000u);
+    t16 = (YmDB_SetProjection(0x438c0000u, eax, ecx, edx), 0u);
     return;
 L_1008429f: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x49u));
@@ -105,6 +107,6 @@ L_1008429f: ;
     xi_stf32(pnx_sp0 + (-20), (float)((float)(double)(float)(double)(int32_t)t17));
     t19 = cow_f2bits((double)(float)(double)(int32_t)t17);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t19));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10015290u)(t19);
+    t20 = (YmDB_SetProjection(t19, eax, ecx, edx), 0u);
     return;
 }

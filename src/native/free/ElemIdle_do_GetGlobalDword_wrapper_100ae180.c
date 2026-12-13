@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ElemIdle_do_GetGlobalDword_wrapper_100ae180.h"
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
+#include "XiEvent_GetGlobalDword_100ae350.h"
+#include "XiEvent_GetGlobalDword_wrapper_100ae360.h"
 
 uint32_t ElemIdle_do_GetGlobalDword_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -36,7 +38,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x100ae360u)();
+    (XiEvent_GetGlobalDword_wrapper(eax, ecx, edx), 0u);
     t1 = in_ecx;
     t2 = machine_edx;
     *out_eax = arg1;
@@ -53,7 +55,7 @@ L_100ae199: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x100ae350u)();
+    t6 = XiEvent_GetGlobalDword();
     t7 = in_ecx;
     t8 = machine_edx;
     if (t6 == 0xffffffffu)
@@ -69,7 +71,7 @@ L_100ae199: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100ae350u)();
+    t9 = XiEvent_GetGlobalDword();
     t10 = in_ecx;
     t11 = machine_edx;
     if (t9 == 1u)
@@ -84,7 +86,7 @@ L_100ae199: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x100ae350u)();
+    t12 = XiEvent_GetGlobalDword();
     t13 = in_ecx;
     t14 = machine_edx;
     if (t12 == 2u)

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012f8e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDelivery_PhaseSetRequest_1012f8e0.h"
+#include "menu_keytops3_fn_10130360_10130360.h"
 
 void CTkDelivery_PhaseSetRequest(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_eax, uint32_t *out_eax)
 {
@@ -64,7 +65,7 @@ L_1012f8fc: ;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10130360u)(edi);
+    t6 = (menu_keytops3_fn_10130360(edi), 0u);
     if ((uint8_t)ebx != 0u) goto L_1012f97c;
     eax = (t6 & 0xffffff00u) | 1u;
     goto L_1012f94c;

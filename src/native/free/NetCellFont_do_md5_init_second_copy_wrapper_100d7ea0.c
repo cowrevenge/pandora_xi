@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d7ea0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_do_md5_init_second_copy_wrapper_100d7ea0.h"
+#include "NetCellFont_do_md5_init_second_copy_100d7ed0.h"
 
 void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,6 +32,6 @@ unsigned af;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t1 = ~ecx - 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100d7ed0u)(arg1, arg2, arg3, t1);
+    (NetCellFont_do_md5_init_second_copy(arg1, arg2, arg3, t1, 0u, 0u, edi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return;
 }

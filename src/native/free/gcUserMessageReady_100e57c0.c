@@ -3,6 +3,10 @@
 #include "gcUserMessageReady_100e57c0.h"
 #include "fn_10312090_10312090.h"
 #include "gcCacheGetInstallTimeSize_100e32c0.h"
+#include "gcMainGetActivityCount_100f0630.h"
+#include "gcMainIncActivityCounter_100f0610.h"
+#include "ntSysGetCliExCode_100da550.h"
+#include "ntSysGetSrvExCode_100da530.h"
 
 uint32_t gcUserMessageReady(uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -65,7 +69,7 @@ uint32_t eax;
         ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (105804));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x100f0630u)();
+        t1 = (gcMainGetActivityCount(&pnx_callee_eax), 0u);
         t2 = machine_edx;
         if (t1 != 0u)
         {
@@ -144,13 +148,13 @@ uint32_t eax;
             xi_st8(XI_PTR(unsigned char *, ebx) + (139), (uint8_t)((uint8_t)t21));
             *out_ecx = t22;
             *out_edx = t23;
-            t24 = ((uint32_t (*)(void))(uintptr_t)0x100da530u)();
+            t24 = (ntSysGetSrvExCode(&pnx_callee_eax), 0u);
             t25 = in_ecx;
             t26 = machine_edx;
             xi_st32(XI_PTR(unsigned char *, ebx) + (140), (uint32_t)(t24));
             *out_ecx = t25;
             *out_edx = t26;
-            t27 = ((uint32_t (*)(void))(uintptr_t)0x100da550u)();
+            t27 = (ntSysGetCliExCode(&pnx_callee_eax), 0u);
             t28 = in_ecx;
             t29 = machine_edx;
             xi_st32(XI_PTR(unsigned char *, ebx) + (144), (uint32_t)(t27));
@@ -165,11 +169,11 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(void))(uintptr_t)0x100f0610u)();
+        gcMainIncActivityCounter();
         t32 = in_ecx;
         t33 = machine_edx;
         *out_ecx = t32;
-        t34 = ((uint32_t (*)(void))(uintptr_t)0x100f0630u)();
+        t34 = (gcMainGetActivityCount(&pnx_callee_eax), 0u);
         t35 = in_ecx;
         t36 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(XI_PTR(unsigned char *, t36) + (105804), (uint32_t)(t34));

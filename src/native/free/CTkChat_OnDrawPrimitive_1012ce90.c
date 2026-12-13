@@ -3,7 +3,10 @@
 #include "CTkChat_OnDrawPrimitive_1012ce90.h"
 #include "CTkChat_OnDrawPrimitive_call_helper_helper_100a3610.h"
 #include "CTkChat_OnDrawPrimitive_shared_step_100a3740.h"
+#include "CTkChat_OnDrawPrimitive_shared_step_a_101cb860.h"
+#include "CTkChat_draw_chat_mode_label_100a3800.h"
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
+#include "CTkItemData_IsLoaded_1015bd70.h"
 #include "FsAcquaintanceContainer_fn_1018d9f0_1018d9f0.h"
 #include "FsAcquaintanceContainer_getTellPerson_1018d950.h"
 
@@ -118,7 +121,7 @@ uint32_t eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
     t1 = xi_ld32(pnx_sp0 + (-8));
     t2 = xi_ld32(pnx_sp0 + (-6));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a3800u)(1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)));
+    t3 = (CTkChat_draw_chat_mode_label(1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), eax, ecx, edx, &pnx_callee_eax), 0u);
     t4 = machine_edx;
     if (t3 != 0u)
     {
@@ -160,11 +163,11 @@ uint32_t eax;
             *out_eax = ((t10 & 0xfu) * 0xdu << 0x10u) + 0x380000u;
             *out_edx = t15;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-68)));
-            t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb860u)(t15, t14);
+            t16 = CTkChat_OnDrawPrimitive_shared_step_a(t15, t14, eax);
             t17 = machine_edx;
             xi_st32(pnx_sp0 + (-72), (uint32_t)(t16));
             xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-44)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015bd70u)(t16, xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), 0x3f000000u, 0u, xi_ld32(pnx_sp0 + (-52)), 0u);
+            (CTkItemData_IsLoaded(t16, xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), 0x3f000000u, 0u, xi_ld32(pnx_sp0 + (-52)), 0u, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edx), 0u);
         }
         else
         {
@@ -187,7 +190,7 @@ uint32_t eax;
     t18 = xi_ld32(pnx_sp0 + (-8));
     t19 = xi_ld32(pnx_sp0 + (-6));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-44)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a3800u)(2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)));
+    t20 = (CTkChat_draw_chat_mode_label(2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), eax, ecx, edx, &pnx_callee_eax), 0u);
     t21 = machine_edx;
     if (t20 == 0u)
     {
@@ -233,12 +236,12 @@ uint32_t eax;
             *out_eax = ((t28 & 0xfu) * 0xdu << 0x10u) + 0x380000u;
             *out_edx = t33;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-68)));
-            t34 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb860u)(t33, t32);
+            t34 = CTkChat_OnDrawPrimitive_shared_step_a(t33, t32, eax);
             t35 = machine_edx;
             xi_st32(pnx_sp0 + (-72), (uint32_t)(t34));
             *out_edx = t35;
             xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-44)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015bd70u)(t34, xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), 0x3f000000u, 0u, xi_ld32(pnx_sp0 + (-52)), 0u);
+            (CTkItemData_IsLoaded(t34, xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), 0x3f000000u, 0u, xi_ld32(pnx_sp0 + (-52)), 0u, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edx), 0u);
             t36 = machine_edx;
             edx = t36;
         }

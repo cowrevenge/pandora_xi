@@ -3,11 +3,14 @@
 #include "Cell_ResolveTextureList_10120070.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
+#include "SjisFontDrawInRectHSpace_1011e6d0.h"
 
 void Cell_ResolveTextureList(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -64,7 +67,7 @@ L_10120088: ;
         edx = t5;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x1011e6d0u)();
+        t6 = SjisFontDrawInRectHSpace(XI_CAST(unsigned char *, eax), eax, 0u, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
         t7 = machine_edx;
         eax = t6;
         edx = t7;

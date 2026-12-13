@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc7f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneSendClientGameStatus_100fc7f0.h"
+#include "enQueSet_100ddd20.h"
+#include "ntGameGetStatus_10103820.h"
 
 uint32_t gcZoneSendClientGameStatus(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -44,11 +47,11 @@ L_100fc812: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10103820u)(esi + 4u, 0x20u);
+    t4 = (ntGameGetStatus(esi + 4u, 0x20u), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ddd20u)(esi, 0x24u, 0u);
+    t7 = (enQueSet(esi, 0x24u, 0u, &pnx_callee_edx), 0u);
     return (t7 & 0xffffff00u) | 1u;
     return eax;
 }

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkChat_OnDrawPrimitive_shared_step_100a3740.h"
 #include "CTkChat_OnDrawPrimitive_call_helper_helper_100a3610.h"
+#include "XiAtelMess_format_braced_shared_step_100a36f0.h"
 
 uint32_t CTkChat_OnDrawPrimitive_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -27,7 +28,7 @@ uint32_t eax;
     t3 = machine_edx;
     *out_eax = arg1;
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a36f0u)(t1, arg1, arg2);
+    t4 = (XiAtelMess_format_braced_shared_step(t1, arg1, arg2), 0u);
     t5 = machine_edx;
     if (arg2 == 0u)
     {

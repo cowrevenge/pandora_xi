@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f0450.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcMainEnd_100f0450.h"
+#include "FDtXiTerminate_10114e30.h"
+#include "XiSkeletonActor_IsDirectionLock_c_wrapper_100e1770.h"
 #include "gcLoginProcBreak_100edef0.h"
 #include "gcPolMessageTerm_100f76d0.h"
 
 uint32_t gcMainEnd(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,11 +36,11 @@ uint32_t eax;
     eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (79516));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e1770u)(t1);
+    t2 = (uint32_t)(uintptr_t)((XiSkeletonActor_IsDirectionLock_c_wrapper(XI_CAST(uint32_t *, t1), in_eax, (uint32_t)(uintptr_t)(self), in_edx, &pnx_callee_eax), 0u));
     t3 = in_ecx;
     t4 = machine_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10114e30u)();
+    t5 = (FDtXiTerminate(XI_CAST(unsigned char *, t3), eax, t3, t4, eax, t4, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     *out_ecx = t6;

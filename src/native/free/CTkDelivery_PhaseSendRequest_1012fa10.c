@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012fa10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDelivery_PhaseSendRequest_1012fa10.h"
+#include "SendReqPost_send_100f7d10.h"
 
 void CTkDelivery_PhaseSendRequest(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,7 +43,7 @@ L_1012fa6c: ;
 L_1012fa32: ;
     *out_edx = in_edx & 0xffffff00u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100f7d10u)(2u, esi);
+    t1 = (SendReqPost_send(2u, esi, ecx, edx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {

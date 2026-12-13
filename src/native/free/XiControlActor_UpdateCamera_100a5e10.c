@@ -2,9 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_UpdateCamera_100a5e10.h"
 #include "Camera_SetPosition_1001e760.h"
+#include "XiControlActor_UpdateView_100a5ef0.h"
+#include "camera_manager_get_current_camera_10015250.h"
+#include "control_stick_vector_set_1025e0b0.h"
+#include "vec3_add_10026fa0.h"
 
 void XiControlActor_UpdateCamera(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -81,13 +88,13 @@ E_100a5e39:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-32)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t2 = machine_edx;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
     t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10021110u)(arg1);
     t4 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x100a5ef0u)();
+    (XiControlActor_UpdateView(XI_CAST(unsigned char *, arg1), arg1, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     *out_esi = in_esi;
     return;
 L_100a5e52: ;
@@ -132,23 +139,23 @@ E_100a5e6e:
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025e0b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)));
+            t13 = (control_stick_vector_set((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), eax, ecx, edx), 0u);
             t14 = in_ecx;
             t15 = machine_edx;
             *out_ecx = t14;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-            t16 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+            t16 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
             t17 = in_ecx;
             xi_st32(pnx_sp0 + (-36), (uint32_t)(t16 + 0x50u));
             xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
-            t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026fa0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), t16 + 0x50u);
+            t18 = (vec3_add(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), XI_CAST(uint32_t *, t16 + 0x50u)), 0u);
             t19 = machine_edx;
             xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
             *out_edx = t19;
-            t20 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+            t20 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
             t21 = machine_edx;
             *out_edx = t21;
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
@@ -165,12 +172,12 @@ E_100a5ea4:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t25 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
     t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001ee60u)(arg1);
     t28 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x100a5ef0u)();
+    (XiControlActor_UpdateView(XI_CAST(unsigned char *, arg1), arg1, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     loc_1c = xi_ld32(pnx_sp0 + (-28));
 L_100a5eb8: ;
 E_100a5eb8:

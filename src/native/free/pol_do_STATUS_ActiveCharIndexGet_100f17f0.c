@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f17f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "pol_do_STATUS_ActiveCharIndexGet_100f17f0.h"
+#include "POL_compute_indirect_100f1530.h"
+#include "pol_do_STATUS_ActiveCharIndexGet_inner_step_100f1560.h"
+#include "pol_do_STATUS_ActiveCharIndexGet_inner_step_a_100f1540.h"
 
 uint32_t pol_do_STATUS_ActiveCharIndexGet(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -73,7 +77,7 @@ E_100f180a:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-104)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1530u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)));
+    t6 = POL_compute_indirect((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)));
     t7 = in_ecx;
     t8 = machine_edx;
     eax = t6;
@@ -90,7 +94,7 @@ E_100f1822:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104));
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-104)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1540u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)));
+    t9 = (pol_do_STATUS_ActiveCharIndexGet_inner_step_a(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))), &pnx_callee_eax), 0u);
     t10 = machine_edx;
     eax = t9;
     edx = t10;
@@ -112,7 +116,7 @@ E_100f183a:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (104), xi_ld32(pnx_sp0 + (-124)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f1560u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104)));
+    t12 = (pol_do_STATUS_ActiveCharIndexGet_inner_step(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))), &pnx_callee_eax), 0u);
     t13 = in_ecx;
     t14 = machine_edx;
     eax = t12;

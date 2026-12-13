@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10101c60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_CeilDiv10Max10_wrapper_a_10101c60.h"
+#include "NetCellFont_CeilDiv10Max10_10101bf0.h"
 
 void NetCellFont_CeilDiv10Max10_wrapper_a(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t arg_0x4)
 {
@@ -19,12 +20,12 @@ uint32_t ecx;
     arg_0x4 = (uint32_t)((uint8_t)arg2);
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10101bf0u)(t1);
+    NetCellFont_CeilDiv10Max10(t1);
     return;
 L_10101c80: ;
     arg_0x4 = (uint32_t)((uint8_t)(((ecx & 0xffffff00u) | (uint8_t)(((uint8_t)arg3 != 0x10u) - 1u)) & arg4));
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10101bf0u)(t2);
+    NetCellFont_CeilDiv10Max10(t2);
     return;
 }

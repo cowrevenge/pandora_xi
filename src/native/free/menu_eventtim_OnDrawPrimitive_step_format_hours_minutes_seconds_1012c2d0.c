@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012c2d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds_1012c2d0.h"
+#include "YkCommon_MeasureText_101c9550.h"
+#include "draw_string_101c9780.h"
 
 void menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -55,6 +57,6 @@ double d1;
         ecx = (uint32_t)((int32_t)t10 >> 1u);
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c9780u)(eax, arg2 + 9u, edi, 0x80808080u);
+    (draw_string(eax, arg2 + 9u, edi, 0x80808080u, ecx, edx), 0u);
     return;
 }

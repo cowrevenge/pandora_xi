@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0b90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "event_do_IsStateGroup3F_100a0b90.h"
+#include "event_do_IsStateGroup3F_inner_step_100a0d40.h"
+#include "event_do_IsStateGroup3F_inner_step_a_100a0d00.h"
+#include "event_do_IsStateGroup3F_inner_step_b_100a0ce0.h"
+#include "event_do_LoadItemDataNow_NOICON_100a0d80.h"
 
 uint32_t event_do_IsStateGroup3F(uint32_t pnx_entry, uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -109,7 +114,7 @@ E_100a0c02:
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(edx));
                 *out_eax = arg4;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a0d40u)(edx, arg4, arg6);
+                t5 = (event_do_IsStateGroup3F_inner_step(edx, arg4, arg6, &pnx_callee_eax), 0u);
                 eax = t5;
             }
         }
@@ -122,7 +127,7 @@ E_100a0be4:
             xi_st32(pnx_sp0 + (-24), (uint32_t)(edx));
             *out_eax = arg4;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a0d00u)(edx, arg4, arg6);
+            t4 = (event_do_IsStateGroup3F_inner_step_a(edx, arg4, arg6, &pnx_callee_eax), 0u);
             eax = t4;
         }
 E_100a0c2f:
@@ -187,7 +192,7 @@ E_100a0c8d:
                             xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
                             *out_eax = eax;
                             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                            t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a0ce0u)(esi);
+                            t10 = event_do_IsStateGroup3F_inner_step_b(esi);
                             if ((uint8_t)t10 != 1u)
                             {
                                 loc_4 = xi_ld32(pnx_sp0 + (-4));

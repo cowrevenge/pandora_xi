@@ -1,7 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e7380.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendSearch_100e7380.h"
+#include "free_strnicmp_wrapper_100e7580_100e7580.h"
+#include "gcFriendActiveCharContentsCheckFfxi_100e7870.h"
+#include "gcFriendActiveCheck_100e7810.h"
+#include "gcFriendFfxiCharPublicCheck_100e79a0.h"
 #include "gcFriendFfxiCharValidCheck_100e7900.h"
+#include "gcFriendRealCheck_100e76a0.h"
+#include "gcFriendSearch_inner_step_100e75b0.h"
+#include "gcFriendSearch_inner_step_a_100e7240.h"
+#include "gcFriendSearch_inner_step_b_100e71d0.h"
+#include "gcFriendSearch_inner_step_c_100e71b0.h"
+#include "gcFriendSearch_inner_step_d_100e7140.h"
+#include "gcFriendValidCheck_100e75f0.h"
 
 uint32_t gcFriendSearch(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -59,7 +70,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (968), (uint16_t)(0u));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = in_ebx;
     ebp = 0u;
@@ -71,7 +82,7 @@ L_100e739f: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e75f0u)(t1);
+    t2 = gcFriendValidCheck(t1);
     t3 = in_ecx;
     t4 = machine_edx;
     if ((uint8_t)t2 == 0u)
@@ -86,7 +97,7 @@ L_100e739f: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e76a0u)(edi);
+    t5 = (gcFriendRealCheck(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     if ((uint8_t)t5 == 0u)
@@ -100,7 +111,7 @@ L_100e739f: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7810u)(edi);
+    t8 = (gcFriendActiveCheck(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     if ((uint8_t)t8 == 0u)
@@ -114,7 +125,7 @@ L_100e739f: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e7870u)(edi);
+    t11 = (gcFriendActiveCharContentsCheckFfxi(edi, &pnx_callee_eax), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     if ((uint8_t)t11 == 0u)
@@ -150,7 +161,7 @@ L_100e739f: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e79a0u)(edi);
+    t17 = gcFriendFfxiCharPublicCheck(edi);
     t18 = in_ecx;
     t19 = machine_edx;
     if ((uint8_t)t17 == 0u)
@@ -173,7 +184,7 @@ L_100e739f: ;
     *out_ecx = esi + 0x1c8u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e71d0u)(edi, esi + 0x1c8u);
+    t20 = (gcFriendSearch_inner_step_b(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     if (t20 != 0u)
@@ -190,7 +201,7 @@ L_100e7449: ;
     *out_ecx = ecx;
     *out_edx = esi + 0x1c8u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e7240u)(edi, esi + 0x1c8u);
+    t23 = (gcFriendSearch_inner_step_a(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     if (t23 != 0u)
@@ -207,7 +218,7 @@ L_100e7466: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e75b0u)(edi, esi + 0x1c8u, esi + 0x2c8u);
+    t26 = (gcFriendSearch_inner_step(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), XI_CAST(uint32_t *, esi + 0x2c8u), &pnx_callee_eax), 0u);
     t27 = in_ecx;
     t28 = machine_edx;
     if (t26 != 0u)
@@ -230,7 +241,7 @@ L_100e7490: ;
     *out_ecx = esi + 0x1c8u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t29 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e71b0u)(edi, esi + 0x1c8u);
+    t29 = (gcFriendSearch_inner_step_c(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
     t30 = in_ecx;
     t31 = machine_edx;
     if (t29 != 0u)
@@ -247,7 +258,7 @@ L_100e74b3: ;
     *out_ecx = ecx;
     *out_edx = esi + 0x1c8u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t32 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e7140u)(edi, esi + 0x1c8u);
+    t32 = (gcFriendSearch_inner_step_d(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, esi + 0x1c8u), &pnx_callee_eax), 0u);
     t33 = in_ecx;
     t34 = machine_edx;
     if (t32 != 0u)
@@ -265,7 +276,7 @@ L_100e74cc: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-    t35 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e7580u)(edi, esi + 0x1c8u, in_edi, in_esi, in_ebp);
+    t35 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, ecx), 0u);
     t36 = in_ecx;
     t37 = machine_edx;
     if (t35 != 0u)
@@ -301,7 +312,7 @@ L_100e74fc: ;
     *out_eax = eax + 0x1c8u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t38 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e7580u)(edi, eax + 0x1c8u, in_edi, in_esi, in_ebp);
+    t38 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, ecx), 0u);
     t39 = in_ecx;
     t40 = machine_edx;
     if (t38 != 0u)

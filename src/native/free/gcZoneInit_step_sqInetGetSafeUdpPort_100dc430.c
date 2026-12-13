@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dc430.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneInit_step_sqInetGetSafeUdpPort_100dc430.h"
+#include "sqInetGetSafeUdpPort_10311245.h"
 
 uint32_t gcZoneInit_step_sqInetGetSafeUdpPort(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -170,7 +171,7 @@ E_100dc4a5:
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t2));
     *out_ecx = t3;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311245u)(0u);
+    t5 = (sqInetGetSafeUdpPort(XI_CAST(unsigned char *, 0u), edx), 0u);
     t6 = in_ecx;
     t7 = in_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t5));

@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100990e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x111_roe_activelog_100990e0.h"
+#include "recv_0x111_roe_activelog_inner_step_10087180.h"
+#include "roe_get_timed_record_id_100990c0.h"
 
 uint32_t recv_0x111_roe_activelog(uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -58,7 +61,7 @@ L_100990ec: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100990c0u)();
+    t5 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = in_edx;
     if ((uint16_t)t5 == 0u)
@@ -73,7 +76,7 @@ L_100990ec: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x100990c0u)();
+        t8 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
         t9 = in_ecx;
         t10 = in_edx;
         if ((uint16_t)t8 == (XI_GLOBAL(uint32_t, 0x10487eecu)))
@@ -89,7 +92,7 @@ L_100990ec: ;
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10087180u)(1u);
+            (recv_0x111_roe_activelog_inner_step(1u), 0u);
             t11 = in_ecx;
             t12 = in_edx;
             ecx = t11;
@@ -98,7 +101,7 @@ L_100990ec: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x100990c0u)();
+    t13 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
     t14 = in_edx;
     XI_GLOBAL(uint32_t, 0x10487eecu) = (uint16_t)((uint16_t)t13);
 ;

@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100830c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiActor_NameCalc_100830c0.h"
+#include "XiActor_XiActor_calc_name_screen_pos_10082fb0.h"
+#include "app_get_frame_count_10014d50.h"
 
 uint32_t CXiActor_NameCalc(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -101,7 +104,7 @@ L_1008315e: ;
     {
         t11 = xi_ld8(XI_PTR(unsigned char *, arg4) + (3));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t12 = ((uint32_t (*)(void))(uintptr_t)0x10014d50u)();
+        t12 = (app_get_frame_count(&pnx_callee_eax), 0u);
         t13 = xi_divs(t12 << 4u, 0x168u);
         t14 = xi_mods(t12 << 4u, 0x168u);
         xi_st8(XI_PTR(unsigned char *, arg4) + (3), (uint8_t)(0u));

@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiActor_AddTimerTask_10084e70.h"
 #include "CMoAttachments_Construct_1003b540.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
 #include "CMoTask_Constructor_10074740.h"
 
 uint32_t CXiActor_AddTimerTask(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -65,10 +67,10 @@ E_10084e96:
         xi_stf32(XI_PTR(unsigned char *, esi) + (116), (uint32_t)((float)(double)(int64_t)cow_i64(arg1, 0u)));
         *out_eax = arg1;
         *out_edx = t7;
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b7b0u)(arg3);
+        t8 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t9 = machine_edx;
         *out_edx = t9;
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b830u)(arg3);
+        t10 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t11 = machine_edx;
         eax = t10;
         edx = t11;

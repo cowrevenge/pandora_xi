@@ -5,6 +5,7 @@
 #include "CTkDrawCtrlButton_SetResourceData_10119a50.h"
 #include "CTkDrawCtrlCursol_LocateCalc_10119e30.h"
 #include "CTkDrawCtrlCursol_SetResourceData_10119e20.h"
+#include "CTkDrawCtrlCursol_ShapeCalc_10119f20.h"
 #include "CTkDrawCtrlCursol_ctor_10119da0.h"
 #include "CTkDrawCtrlFrame_SetResourceData_101193d0.h"
 #include "CTkDrawCtrlFrame_ctor_10119300.h"
@@ -15,7 +16,10 @@
 void CTkMenuCtrlData_SetResourceData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -272,7 +276,7 @@ L_1011808e: ;
     t52 = (CTkDrawCtrlCursol_LocateCalc(XI_CAST(unsigned char *, edi), t51, edx, &pnx_callee_edx), 0u);
     t53 = machine_edx;
     *out_edx = t53;
-    t54 = ((uint32_t (*)(void))(uintptr_t)0x10119f20u)();
+    t54 = (CTkDrawCtrlCursol_ShapeCalc(XI_CAST(unsigned char *, edi), t52, edi, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t55 = machine_edx;
     *out_edx = t55;
     t56 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10126480u)(edi);

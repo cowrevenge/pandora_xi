@@ -2,6 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMouse_fn_10125f70_10125f70.h"
+#include "Cell_TestAny1DOr9D_10120bb0.h"
+#include "Cell_TestAny2AOr36_10120be0.h"
+#include "Cell_TestAny38Or0B8_10120b80.h"
+#include "Cell_TestFlagAny2AOr36Kind4_10123e20.h"
+#include "Cursor_TestAny1DOr9D_10123dc0.h"
+#include "Cursor_TestAnyB8Or38_10123df0.h"
+#include "FsKeyboard_is_plain_key_down_10123380.h"
 #include "FsTextInput_isInputOn_101b5c90.h"
 #include "input_get_action_block_flag_10123ee0.h"
 
@@ -222,7 +229,7 @@ L_10123b6c: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t9 = ((uint32_t (*)(void))(uintptr_t)0x10123dc0u)();
+                t9 = (Cursor_TestAny1DOr9D(eax, edx, &pnx_callee_eax), 0u);
                 t10 = in_ecx;
                 t11 = machine_edx;
                 if ((uint8_t)t9 != 0u)
@@ -240,7 +247,7 @@ L_10123b6c: ;
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t12 = ((uint32_t (*)(void))(uintptr_t)0x10123df0u)();
+                    t12 = (Cursor_TestAnyB8Or38(eax, edx, &pnx_callee_eax), 0u);
                     t13 = in_ecx;
                     t14 = machine_edx;
                     if ((uint8_t)t12 != 0u)
@@ -266,7 +273,7 @@ L_10123b6c: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t15 = ((uint32_t (*)(void))(uintptr_t)0x10123e20u)();
+                t15 = (Cell_TestFlagAny2AOr36Kind4(eax, ecx, edx, &pnx_callee_eax), 0u);
                 t16 = in_ecx;
                 t17 = machine_edx;
                 if ((uint8_t)t15 == 0u)
@@ -293,7 +300,7 @@ L_10123b6c: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t18 = ((uint32_t (*)(void))(uintptr_t)0x10123dc0u)();
+                t18 = (Cursor_TestAny1DOr9D(eax, edx, &pnx_callee_eax), 0u);
                 t19 = in_ecx;
                 t20 = machine_edx;
                 if ((uint8_t)t18 == 0u)
@@ -320,7 +327,7 @@ L_10123b6c: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t21 = ((uint32_t (*)(void))(uintptr_t)0x10123df0u)();
+                t21 = (Cursor_TestAnyB8Or38(eax, edx, &pnx_callee_eax), 0u);
                 t22 = in_ecx;
                 t23 = machine_edx;
                 if ((uint8_t)t21 == 0u)
@@ -347,7 +354,7 @@ L_10123b6c: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t24 = ((uint32_t (*)(void))(uintptr_t)0x10123dc0u)();
+                t24 = (Cursor_TestAny1DOr9D(eax, edx, &pnx_callee_eax), 0u);
                 t25 = in_ecx;
                 t26 = machine_edx;
                 if ((uint8_t)t24 == 0u)
@@ -365,7 +372,7 @@ L_10123b6c: ;
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t27 = ((uint32_t (*)(void))(uintptr_t)0x10123df0u)();
+                    t27 = (Cursor_TestAnyB8Or38(eax, edx, &pnx_callee_eax), 0u);
                     t28 = in_ecx;
                     t29 = machine_edx;
                     if ((uint8_t)t27 == 0u)
@@ -391,7 +398,7 @@ L_10123b6c: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t30 = ((uint32_t (*)(void))(uintptr_t)0x10123dc0u)();
+                t30 = (Cursor_TestAny1DOr9D(eax, edx, &pnx_callee_eax), 0u);
                 t31 = in_ecx;
                 t32 = machine_edx;
                 if ((uint8_t)t30 != 0u)
@@ -408,7 +415,7 @@ L_10123b6c: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t33 = ((uint32_t (*)(void))(uintptr_t)0x10123df0u)();
+                t33 = (Cursor_TestAnyB8Or38(eax, edx, &pnx_callee_eax), 0u);
                 t34 = in_ecx;
                 t35 = machine_edx;
                 if ((uint8_t)t33 == 0u)
@@ -449,7 +456,7 @@ L_10123c1a: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t39 = ((uint32_t (*)(void))(uintptr_t)0x10123e20u)();
+        t39 = (Cell_TestFlagAny2AOr36Kind4(eax, ecx, edx, &pnx_callee_eax), 0u);
         t40 = in_ecx;
         t41 = machine_edx;
         if ((uint8_t)t39 == 0u)
@@ -480,7 +487,7 @@ L_10123c35: ;
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t50 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123380u)(0x38u, 5u);
+                        t50 = FsKeyboard_is_plain_key_down(0x38u, 5u, edx, edx, &pnx_callee_edx);
                         t51 = in_ecx;
                         t52 = machine_edx;
                         if ((uint8_t)t50 != 0u)
@@ -493,7 +500,7 @@ L_10123c35: ;
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t53 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123380u)(0xb8u, 5u);
+                        t53 = FsKeyboard_is_plain_key_down(0xb8u, 5u, edx, edx, &pnx_callee_edx);
                         t54 = in_ecx;
                         t55 = machine_edx;
                         if ((uint8_t)t53 != 0u)
@@ -506,7 +513,7 @@ L_10123c35: ;
                         *out_ecx = ecx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t56 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123380u)(0x1du, 5u);
+                        t56 = FsKeyboard_is_plain_key_down(0x1du, 5u, edx, edx, &pnx_callee_edx);
                         t57 = in_ecx;
                         t58 = machine_edx;
                         if ((uint8_t)t56 != 0u)
@@ -518,7 +525,7 @@ L_10123c35: ;
                         edx = t58;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t59 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123380u)(0x9du, 5u);
+                        t59 = FsKeyboard_is_plain_key_down(0x9du, 5u, edx, edx, &pnx_callee_edx);
                         t60 = machine_edx;
                         if ((uint8_t)t59 == 0u)
                         {
@@ -578,7 +585,7 @@ L_10123cee: ;
         {
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t48 = ((uint32_t (*)(void))(uintptr_t)0x10120bb0u)();
+            t48 = (Cell_TestAny1DOr9D(eax, edx, &pnx_callee_eax), 0u);
             t49 = machine_edx;
             arg_0x8 = (uint32_t)((uint8_t)t48);
             edx = t49;
@@ -593,7 +600,7 @@ L_10123cee: ;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t46 = ((uint32_t (*)(void))(uintptr_t)0x10120be0u)();
+                t46 = (Cell_TestAny2AOr36(eax, edx, &pnx_callee_eax), 0u);
                 t47 = machine_edx;
                 arg_0x8 = (uint32_t)((uint8_t)t46);
                 edx = t47;
@@ -607,7 +614,7 @@ L_10123cee: ;
                 {
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t44 = ((uint32_t (*)(void))(uintptr_t)0x10120b80u)();
+                    t44 = (Cell_TestAny38Or0B8(eax, edx, &pnx_callee_eax), 0u);
                     t45 = machine_edx;
                     arg_0x8 = (uint32_t)((uint8_t)t44);
                     edx = t45;
@@ -617,7 +624,7 @@ L_10123cee: ;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t42 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10123380u)(eax, arg3);
+                t42 = FsKeyboard_is_plain_key_down(eax, arg3, edx, edx, &pnx_callee_edx);
                 t43 = machine_edx;
                 arg_0x8 = (uint32_t)((uint8_t)t42);
                 edx = t43;

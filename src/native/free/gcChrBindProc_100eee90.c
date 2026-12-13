@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eee90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcChrBindProc_100eee90.h"
+#include "sqPlayOnlineStoreCharacterListCheck_10310002.h"
+#include "sqPlayOnlineStoreHandleNameListCheck_10310018.h"
 
 uint32_t gcChrBindProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t in_sf, uint32_t *out_eax, uint32_t *out_esi)
 {
@@ -70,7 +72,7 @@ E_100eeed7:
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528));
     *out_eax = t6;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10310018u)(t6);
+    t7 = (sqPlayOnlineStoreHandleNameListCheck(XI_CAST(unsigned char *, t6), 0u), 0u);
     if (t7 == 0u) goto L_100eef5c;
     eax = t7;
     sf = (int32_t)t7 < 0;
@@ -99,7 +101,7 @@ E_100eef2f:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t3 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10310002u)(t2);
+    t4 = (sqPlayOnlineStoreCharacterListCheck(XI_CAST(unsigned char *, t2), 0u), 0u);
     if (t4 == 0u) goto L_100eef5c;
     eax = t4;
     sf = (int32_t)t4 < 0;

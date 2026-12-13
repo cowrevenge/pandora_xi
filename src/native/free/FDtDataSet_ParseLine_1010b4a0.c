@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010b4a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtDataSet_ParseLine_1010b4a0.h"
+#include "FDtDataSet_fn_101085e0_101085e0.h"
 #include "FDtDataSet_link_node_after_1010ba90.h"
 #include "FDtLink_ctor_101100e0.h"
 #include "FDtQuestionNode_ctor_10111b40.h"
 #include "FDtSelectionNode_ctor_101117e0.h"
 #include "GNString_GetAt_10109570.h"
 #include "GNString__copyData_101092c0.h"
+#include "fn_103128b2_103128b2.h"
 
 uint32_t FDtDataSet_ParseLine(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
@@ -89,7 +91,7 @@ L_1010b4e8: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103128b2u)(eax);
+    t4 = (fn_103128b2(eax), 0u);
     t5 = machine_edx;
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = t5;
@@ -109,7 +111,7 @@ L_1010b4e8: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101085e0u)(0x94u);
+    t9 = (FDtDataSet_fn_101085e0(0x94u, eax, ecx, edx), 0u);
     t10 = machine_edx;
     if (t9 == 0u)
     {
@@ -167,7 +169,7 @@ L_1010b525: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101085e0u)(0x6cu);
+    t16 = (FDtDataSet_fn_101085e0(0x6cu, eax, ecx, edx), 0u);
     t17 = machine_edx;
     if (t16 == 0u)
     {
@@ -206,7 +208,7 @@ L_1010b591: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101085e0u)(0xcu);
+    t21 = (FDtDataSet_fn_101085e0(0xcu, eax, ecx, edx), 0u);
     t22 = machine_edx;
     if (t21 == 0u)
     {
@@ -262,7 +264,7 @@ L_1010b5ea: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101085e0u)(0x18u);
+    t28 = (FDtDataSet_fn_101085e0(0x18u, eax, ecx, edx), 0u);
     t29 = machine_edx;
     if (t28 == 0u)
     {
@@ -287,7 +289,7 @@ L_1010b5ea: ;
     esi = t30;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101085e0u)(0xcu);
+    t33 = (FDtDataSet_fn_101085e0(0xcu, eax, ecx, edx), 0u);
     if (t33 == 0u)
     {
         eax = 0u;

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007ddc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_unlisted_config_switch_1007ddc0.h"
+#include "gcConfSet2_100e46a0.h"
 
 uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -55,7 +57,7 @@ E_1007dde0:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(0xau, loc_c);
+    t3 = gcConfSet2(0xau, loc_c, &pnx_callee_eax);
     t4 = machine_edx;
     if ((uint8_t)t3 != 1u)
     {
@@ -125,7 +127,7 @@ E_1007de37:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e46a0u)(0xau, 1u);
+    t5 = gcConfSet2(0xau, 1u, &pnx_callee_eax);
     t6 = machine_edx;
     if ((uint8_t)t5 == 1u)
     {

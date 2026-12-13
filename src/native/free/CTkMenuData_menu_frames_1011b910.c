@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011b910.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuData_menu_frames_1011b910.h"
+#include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "fn_10312980_10312980.h"
 
 void CTkMenuData_menu_frames(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
@@ -65,7 +66,7 @@ uint32_t eax;
         ecx = t6;
         edx = t7;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(eax);
+        t8 = YkMyroom_SetJobChange(eax);
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (0))));
 ;
         t9 = xi_ld32(XI_PTR(unsigned char *, t8) + (4));
@@ -93,7 +94,7 @@ uint32_t eax;
         ecx = t13;
         edx = t14;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(1u);
+        t15 = YkMyroom_SetJobChange(1u);
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t15) + (0))));
 ;
         t16 = xi_ld32(XI_PTR(unsigned char *, t15) + (4));
@@ -121,7 +122,7 @@ uint32_t eax;
         ecx = t20;
         edx = t21;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(5u);
+        t22 = YkMyroom_SetJobChange(5u);
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t22) + (0))));
 ;
         t23 = xi_ld32(XI_PTR(unsigned char *, t22) + (4));

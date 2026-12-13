@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f40c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation_fileRead_100f40c0.h"
+#include "pol_viewer_api_slot_e68_10310eca.h"
+#include "pol_viewer_api_slot_e6c_10310ed5.h"
 
 uint32_t FFMsg_MsgOperation_fileRead(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -118,7 +120,7 @@ E_100f412f:
     *out_ecx = t2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10310ecau)(t2);
+    t3 = (pol_viewer_api_slot_e68(XI_CAST(unsigned char *, t2), edx), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if (t3 != 0u)
@@ -247,7 +249,7 @@ E_100f420a:
 E_100f4214:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10310ed5u)(eax);
+        (pol_viewer_api_slot_e6c(XI_CAST(unsigned char *, eax), edx), 0u);
         xi_st32(self + (520), (uint32_t)(0xffffffffu));
     }
 E_100f4227:

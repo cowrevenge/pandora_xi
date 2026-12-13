@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ff9c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_parse_augments_inner_step_c_100ff9c0.h"
+#include "item_parse_augments_inner_step_c_inner_step_10100e40.h"
 #include "item_parse_augments_inner_step_c_inner_step_a_10100df0.h"
+#include "item_parse_augments_inner_step_c_inner_step_c_10100cc0.h"
 
 void item_parse_augments_inner_step_c(uint32_t pnx_entry, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -577,7 +579,7 @@ E_100ffed2:
 E_100ffed8:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10100e40u)(esi, eax - 0x400u, ecx + 1u);
+    (item_parse_augments_inner_step_c_inner_step(esi, eax - 0x400u, ecx + 1u), 0u);
     t28 = machine_edx;
     edx = t28;
     goto L_10100056;
@@ -589,7 +591,7 @@ E_100ffef4:
 E_100ffefa:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10100e40u)(esi, eax - 0x600u, ecx + 1u);
+    (item_parse_augments_inner_step_c_inner_step(esi, eax - 0x600u, ecx + 1u), 0u);
     t29 = machine_edx;
     edx = t29;
     goto L_10100056;

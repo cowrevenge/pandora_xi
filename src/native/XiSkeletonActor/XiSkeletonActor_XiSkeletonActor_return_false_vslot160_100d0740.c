@@ -1,14 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d0740.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_XiSkeletonActor_return_false_vslot160_100d0740.h"
+#include "Gfx_NdcToScreen_100278e0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 #include "KzObject_GetPos_10027cf0.h"
+#include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "XiSkeletonActor_fn_10026e30_10026e30.h"
+#include "app_get_view_matrix_10015220.h"
 #include "matrix44_set_identity_100279b0.h"
+#include "project_world_to_screen_100276f0.h"
 
 uint32_t XiSkeletonActor_XiSkeletonActor_return_false_vslot160(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[300];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 260;
@@ -99,7 +107,7 @@ E_100d0740:
     t13 = in_ecx;
     t14 = machine_edx;
     *out_edx = t14;
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10015220u)();
+    t15 = (app_get_view_matrix(&pnx_callee_eax), 0u);
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (-200), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (-204), (uint32_t)(2u));
@@ -118,7 +126,7 @@ E_100d0740:
     xi_st32(pnx_sp0 + (-216), (uint32_t)(arg1));
     *out_ecx = t20;
     *out_edx = t21;
-    t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026e30u)(arg1, 0u, 0u, 0u, 0x3f800000u);
+    t22 = (XiSkeletonActor_fn_10026e30(XI_CAST(uint32_t *, arg1), 0u, 0u, 0u, 0x3f800000u), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-220), (uint32_t)(arg1));
@@ -126,13 +134,13 @@ E_100d0740:
     *out_ecx = t23;
     *out_edx = t24;
     xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-216)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100276f0u)(arg1, arg1);
+    t25 = (project_world_to_screen(arg1, arg1, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     xi_st32(pnx_sp0 + (-228), (uint32_t)(arg1));
     *out_edx = t27;
     xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-224)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100278e0u)(arg1);
+    (Gfx_NdcToScreen(arg1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t28 = machine_edx;
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     xi_st32(pnx_sp0 + (-204), (uint32_t)(2u));
@@ -159,13 +167,13 @@ E_100d0831:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-192)));
-    t34 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t34 = (MathVector_Nop(), 0u);
     t35 = machine_edx;
     *out_edx = t35;
-    t36 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t36 = (MathVector_Nop(), 0u);
     t37 = machine_edx;
     *out_edx = t37;
-    t38 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t38 = (MathVector_Nop(), 0u);
     t39 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t39;
@@ -175,13 +183,13 @@ E_100d0856:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (192), xi_ld32(pnx_sp0 + (-192)));
-    t40 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t40 = (MathVector_Nop(), 0u);
     t41 = machine_edx;
     *out_edx = t41;
-    t42 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t42 = (MathVector_Nop(), 0u);
     t43 = machine_edx;
     *out_edx = t43;
-    t44 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t44 = (MathVector_Nop(), 0u);
     t45 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t45;

@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b9780.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeMapRenameMarkers_100b9780.h"
+#include "XiEvent_XiEvent_close_map_window_100b2a60.h"
+#include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_open_mapframe_menu_100b2570.h"
 #include "YkWndMapMain_RenameMark_101f8e30.h"
 
 void XiEvent_CodeMapRenameMarkers(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,10 +50,10 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(2u);
+    t2 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         t3 = machine_edx;
         *out_edx = t3;
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(4u);
+    t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(4u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         t5 = in_ecx;
         t6 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x10663888u)) != 0u)
@@ -64,7 +68,7 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = (uint32_t)(int16_t)edi;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100b2570u)(4u, (uint32_t)(int16_t)edi, 0xffffffffu, 0u, 0u);
+                t7 = (XiEvent_open_mapframe_menu(4u, (uint32_t)(int16_t)edi, 0xffffffffu, 0u, 0u, ecx, edx, edx, &pnx_callee_edx), 0u);
                 t8 = machine_edx;
                 eax = t7;
                 edx = t8;
@@ -88,7 +92,7 @@ uint32_t eax;
                 ecx = t13;
                 edx = t14;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                ((uint32_t (*)(void))(uintptr_t)0x100b2a60u)();
+                (XiEvent_XiEvent_close_map_window(eax, edx), 0u);
             }
         }
     }

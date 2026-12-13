@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f0130.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcMainWorkInit_100f0130.h"
+#include "POLSTAT_Init_100f7790.h"
+#include "PolSysInit_100f10a0.h"
 #include "fn_10312090_10312090.h"
 #include "gcMainDivisionInit_100f05c0.h"
 
 uint32_t gcMainWorkInit(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -144,7 +148,7 @@ E_100f01ca:
     *out_ecx = t12;
     *out_edx = arg7;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100f10a0u)();
+    t14 = (PolSysInit(), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     eax = t14;
@@ -154,7 +158,7 @@ E_100f0222:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x100f7790u)();
+    t17 = POLSTAT_Init(0u, 0u, eax, ecx, edi, edx, edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx);
     t18 = machine_edx;
     eax = t17;
     edx = t18;

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e2f70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcCacheSubmitQueryByString2_do_ClearMatching_100e2f70.h"
+#include "NetCellFont_ClearMatching_100e1c00.h"
+#include "gcCacheSubmitQueryByAuctionItem2_do_xiGetTime_100e1c30.h"
 
 uint32_t gcCacheSubmitQueryByString2_do_ClearMatching(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -53,7 +55,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e1c00u)(loc_10, arg1);
+    t4 = (NetCellFont_ClearMatching(loc_10, arg1), 0u);
     t5 = machine_edx;
     *out_edx = t5;
     return (t4 & 0xffffff00u) | 1u;
@@ -61,7 +63,7 @@ L_100e2fc3: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e1c00u)(loc_10, arg1);
+    t6 = (NetCellFont_ClearMatching(loc_10, arg1), 0u);
     t7 = machine_edx;
     eax = t6;
     edx = t7;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_RunPendingPartStep_100d1070.h"
 #include "CXiActor_GetModelByteEE_10084400.h"
+#include "ErrorReport_NoOpVarargsB_10017d30.h"
 
 void CXiSkeletonActor_RunPendingPartStep(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -271,7 +272,7 @@ E_100d10f6:
 L_100d1160: ;
 E_100d1160:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d30u)();
+    (ErrorReport_NoOpVarargsB(), 0u);
 L_100d116d: ;
 E_100d116d:
     *out_ebx = in_ebx;

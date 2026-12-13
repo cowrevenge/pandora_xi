@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_XiSkeletonActor_kill_scheduler_by_tag_100cefa0.h"
 #include "Scheduler_Kill_10056ef0.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
 void XiSkeletonActor_XiSkeletonActor_kill_scheduler_by_tag(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -65,7 +67,7 @@ L_100cefb6: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+        t5 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
         t6 = in_edx;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
@@ -112,7 +114,7 @@ L_100ceff7: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+        t12 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
         t13 = in_edx;
         *out_edx = t13;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));

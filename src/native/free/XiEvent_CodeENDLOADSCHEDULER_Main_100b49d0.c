@@ -3,6 +3,9 @@
 #include "XiEvent_CodeENDLOADSCHEDULER_Main_100b49d0.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
+#include "XiEvent_fn_100b4350_100b4350.h"
+#include "XiEvent_getwork_100af4b0.h"
+#include "YmScheduler_LoadAndKill_10062e80.h"
 
 void XiEvent_CodeENDLOADSCHEDULER_Main(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -125,7 +128,7 @@ uint32_t eax;
                                     xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
                                     t11 = xi_ld32(XI_PTR(unsigned char *, esi) + (160));
                                     t12 = xi_ld32(XI_PTR(unsigned char *, edi) + (160));
-                                    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100af4b0u)(1u);
+    t13 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
                                     t14 = in_ecx;
                                     if (arg1 != 0x77f0u)
                                     {
@@ -146,7 +149,7 @@ uint32_t eax;
                                         *out_ecx = (uint32_t)(uintptr_t)(self);
                                         *out_edx = arg1;
                                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                                        t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100b4350u)(eax);
+                                        t15 = (XiEvent_fn_100b4350(eax, &pnx_callee_eax), 0u);
                                         t16 = in_ecx;
                                         t17 = machine_edx;
                                         eax = t15;
@@ -158,7 +161,7 @@ uint32_t eax;
                                     xi_st32(pnx_sp0 + (-48), (uint32_t)(ebp));
                                     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax + edx));
                                     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10062e80u)(eax + edx, ebp, edi, esi);
+                                    (YmScheduler_LoadAndKill(eax + edx, ebp, edi, esi, &pnx_callee_eax), 0u);
                                     ebp = xi_ld32(pnx_sp0 + (-36));
                                 }
                             }

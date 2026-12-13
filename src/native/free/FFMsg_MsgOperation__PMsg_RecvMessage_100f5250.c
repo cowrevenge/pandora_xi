@@ -2,9 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_RecvMessage_100f5250.h"
 #include "gcFriendRefGet_100e6c40.h"
+#include "gcFriendSttsFlgMsgSet_100e63b0.h"
+#include "gcFrinedNumGet_100e6b10.h"
+#include "sqPlayOnlineMessageAbort_103103d5.h"
+#include "sqPlayOnlineMessageRecvCheck_103103ca.h"
 
 uint32_t FFMsg_MsgOperation__PMsg_RecvMessage(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -148,7 +153,7 @@ E_100f52d1:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103103cau)(eax);
+    t7 = (sqPlayOnlineMessageRecvCheck(XI_CAST(unsigned char *, eax), edx), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     if (t7 != 0u)
@@ -190,7 +195,7 @@ E_100f52fa:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x100e6b10u)();
+    t10 = (gcFrinedNumGet(&pnx_callee_eax), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     arg_0x4 = (uint32_t)(t10);
@@ -271,7 +276,7 @@ E_100f535c:
                                 *out_ecx = ecx;
                                 *out_edx = edx;
                                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                                t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e63b0u)(esi);
+                                t16 = (gcFriendSttsFlgMsgSet(XI_CAST(uint32_t *, esi)), 0u);
                                 t17 = in_ecx;
                                 t18 = machine_edx;
                                 eax = t16;
@@ -311,7 +316,7 @@ E_100f5377:
 E_100f5382:
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x103103d5u)(eax);
+        (sqPlayOnlineMessageAbort(XI_CAST(unsigned char *, eax), edx), 0u);
         t2 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(0xffffffffu));
         edx = t2;

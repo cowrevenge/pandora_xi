@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_fish_send_action_1009fb50.h"
 #include "XiAtelBuff_fn_100956c0_100956c0.h"
+#include "gcZoneCharID_100fc510.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "operator_delete_10311bf0.h"
+#include "send_0x01A_action_wrapper_100780a0.h"
 
 uint32_t cmd_fish_send_action(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -130,9 +133,9 @@ E_1009fbbd:
 E_1009fbcc:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x100fc510u)();
+    t15 = gcZoneCharID(&pnx_callee_edx);
     t16 = xi_ld32(XI_PTR(unsigned char *, t15) + (4));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100780a0u)(xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t16, 0xeu, 0u, 0u);
+    t17 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t16, 0xeu, 0u, 0u, ecx, edx), 0u);
     *out_esi = in_esi;
     return t17;
     return eax;

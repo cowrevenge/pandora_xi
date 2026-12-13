@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011d350.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_1011d350_1011d350.h"
+#include "fn_10315210_10315210.h"
 
 uint32_t fn_1011d350(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -16,8 +21,7 @@ unsigned af;
     uint32_t t2;
     uint32_t t3;
     unsigned zf;
-
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315210u)(arg1, 0xau, in_edi);
+    t1 = (uint32_t)(uintptr_t)(fn_10315210((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0xau, in_edi, eax, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = in_ecx;
     if (t1 != 0u)
     {

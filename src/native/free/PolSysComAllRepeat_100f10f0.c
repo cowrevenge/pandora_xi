@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f10f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "PolSysComAllRepeat_100f10f0.h"
+#include "POL_ComClear_100f10c0.h"
 
 uint32_t PolSysComAllRepeat(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -46,7 +47,7 @@ E_100f10fc:
     return 0u;
 L_100f1100: ;
 E_100f1100:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = 0u;
     edi = 0u;
@@ -102,7 +103,7 @@ E_100f1137:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x100f10c0u)(esi);
+            (POL_ComClear(XI_CAST(uint32_t *, esi)), 0u);
             t8 = in_ecx;
             t9 = machine_edx;
             ecx = t8;

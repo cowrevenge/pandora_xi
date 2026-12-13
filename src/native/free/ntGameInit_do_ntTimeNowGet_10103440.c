@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10103440.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntGameInit_do_ntTimeNowGet_10103440.h"
+#include "NetCellFont_IsInitialized_100dc2c0.h"
+#include "ntGameInit_do_gcLoginCliinitProc_begin_zone_100f02b0.h"
+#include "nt_sys_is_initialized_100dbca0.h"
 
 uint32_t ntGameInit_do_ntTimeNowGet(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,7 +68,7 @@ L_10103455: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x100dbca0u)();
+    t7 = nt_sys_is_initialized();
     t8 = in_ecx;
     t9 = machine_edx;
     if ((uint8_t)t7 != 1u)
@@ -77,7 +83,7 @@ L_10103455: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x100dc2c0u)();
+    t10 = NetCellFont_IsInitialized();
     t11 = in_ecx;
     t12 = machine_edx;
     if ((uint8_t)t10 != 1u)
@@ -108,7 +114,7 @@ L_101034a2: ;
     return eax & 0xffffff00u;
 L_101034a6: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x100f02b0u)();
+    ntGameInit_do_gcLoginCliinitProc_begin_zone(in_eax, in_ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t13 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104e0af0u)) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104e0af0u)) + (0), (uint32_t)(t13));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af0u))) + (172), (uint32_t)(0u));

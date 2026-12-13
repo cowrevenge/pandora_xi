@@ -2,6 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_100cd540.h"
 #include "CXiActor_GetModelByteEE_10084400.h"
+#include "CYyMotionQue_SetSlotMotion_1001a660.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "MotionQueList_QueueMotion_1001a6e0.h"
 #include "ResourceIter_FindNext_100745c0.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 #include "YmResourceFile_FindFile_10072270.h"
@@ -10,6 +13,7 @@
 uint32_t SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[192];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 152;
@@ -371,7 +375,7 @@ E_100cd6ad:
                     xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                     xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                     *out_edx = arg3;
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001a660u)((uint32_t)(uintptr_t)(self), edi, arg3, t32, arg5, arg6, arg7, ebp, arg10, arg11);
+                    (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t31) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, t32, arg5, arg6, arg7, ebp, arg10, arg11, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
                     t33 = machine_edx;
                     edx = t33;
                 }
@@ -408,7 +412,7 @@ E_100cd66a:
                     xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                     xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                     *out_edx = t27;
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001a6e0u)((uint32_t)(uintptr_t)(self), edi, arg3, t27, arg5, arg6, arg7, ebp, arg10, arg11);
+                    (MotionQueList_QueueMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t26) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, t27, arg5, arg6, arg7, ebp, arg10, arg11, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
                     t28 = machine_edx;
                     edx = t28;
                 }
@@ -434,7 +438,7 @@ E_100cd5d0:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         t13 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-88)));
-        t14 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+        t14 = (ErrorReport_NoOpVarargsA(), 0u);
         t15 = machine_edx;
         eax = t14;
         edx = t15;
@@ -604,7 +608,7 @@ E_100cd87a:
                                 xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                                 xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                                 *out_edx = arg3;
-                                ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001a660u)((uint32_t)(uintptr_t)(self), edi, arg3, ebx, arg5, arg6, arg7, 1u, arg10, arg11);
+                                (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t68) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, ebx, arg5, arg6, arg7, 1u, arg10, arg11, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
                                 t69 = machine_edx;
                                 edx = t69;
                             }
@@ -640,7 +644,7 @@ E_100cd83a:
                                 xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                                 xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                                 *out_edx = arg3;
-                                ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1001a6e0u)((uint32_t)(uintptr_t)(self), edi, arg3, ebx, arg5, arg6, arg7, 1u, arg10, arg11);
+                                (MotionQueList_QueueMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t64) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, ebx, arg5, arg6, arg7, 1u, arg10, arg11, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
                                 t65 = machine_edx;
                                 edx = t65;
                             }
@@ -720,7 +724,7 @@ E_100cd7b4:
             *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
             t53 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
             xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-88)));
-            t54 = ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+            t54 = (ErrorReport_NoOpVarargsA(), 0u);
             t55 = machine_edx;
             eax = t54;
             edx = t55;

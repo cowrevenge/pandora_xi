@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ba190.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeStringMulti_100ba190.h"
+#include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "XiEvent_XiEvent_get_work_wrapper_100af960.h"
 #include "XiEvent_eventgetcode_100afa90.h"
 #include "XiEvent_getwork_100af4b0.h"
@@ -483,7 +484,7 @@ E_100ba32c:
     xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(int16_t)eax));
     xi_st32(pnx_sp0 + (-176), (uint32_t)(0x1035d388u));
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-176)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 6u)));
     *out_ebx = xi_ld32(pnx_sp0 + (-156));
     *out_esi = xi_ld32(pnx_sp0 + (-164));
@@ -527,7 +528,7 @@ E_100ba37f:
 L_100ba468: ;
 E_100ba468:
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-176)));
-    ((uint32_t (*)(void))(uintptr_t)0x10017d20u)();
+    (ErrorReport_NoOpVarargsA(), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
     *out_ebx = xi_ld32(pnx_sp0 + (-156));
     *out_esi = xi_ld32(pnx_sp0 + (-164));

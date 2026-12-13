@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10095850.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_CanClearPendingState_10095850.h"
+#include "XiAtelBuff_fn_100956c0_100956c0.h"
 
 uint32_t Acter_CanClearPendingState(unsigned char *self, uint32_t in_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,7 +41,7 @@ uint32_t eax;
         goto L_100958f5;
     }
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956c0u)(0xffu);
+    t2 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_100956c0((uint32_t)(uintptr_t)(self), 0xffu, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax), 0u));
     if ((uint8_t)t2 != 0u)
     {
         eax = t2;

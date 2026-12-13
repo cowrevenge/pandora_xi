@@ -4,6 +4,7 @@
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "CTkTarget_OnDrawPrimitive_shared_step_a_1008e180.h"
 #include "XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step_1008e1e0.h"
+#include "XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step_10203260.h"
 #include "XiAtelBuff_is_dead_status_10097a60.h"
 #include "YkCommon_ActorPairTest1FF_101cc220.h"
 #include "YkPartyListBase_IsParty_102031f0.h"
@@ -12,7 +13,10 @@
 uint32_t XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet(uint32_t pnx_entry, uint32_t arg4, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -352,7 +356,7 @@ E_1008f617:
     *out_ebx = ebx;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t29 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10203260u)(edi, loc_8);
+    t29 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, eax, ebx, ecx, edx, esi, eax, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     eax = t29;
 L_1008f697: ;
 E_1008f697:
@@ -389,7 +393,7 @@ E_1008f652:
     *out_ebx = ebx;
     *out_eax = loc_8;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10203260u)(edi, loc_8);
+    t27 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, eax, ebx, ecx, edx, esi, eax, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     if ((uint8_t)t27 == 0u)
     {
         eax = t27;
@@ -447,7 +451,7 @@ E_1008f6db:
     *out_ebx = ebx;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10203260u)(edi, loc_8);
+    t26 = XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_inner_step(0u, edi, loc_8, eax, ebx, ecx, edx, esi, eax, ebx, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     if ((uint8_t)t26 == 0u)
     {
         eax = t26;
