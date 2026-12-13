@@ -1,9 +1,6 @@
 class,offset,c_type,state,reason,evidence
 ActorColorDriveTask,0x0,void *,named/typed with a gap,pointer with unknown target,2
 ActorColorDriveTask,0x7e,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),1
-ActorColorDriveTask,0x81,uint8_t,dropped,offset behind a previous member,1
-ActorColorDriveTask,0x82,uint8_t,dropped,offset behind a previous member,1
-ActorColorDriveTask,0x83,uint8_t,dropped,offset behind a previous member,1
 ActorTechLoadPollingTask,0x0,void *,named/typed with a gap,pointer with unknown target,4
 ActorTechLoadPollingTask,0x34,void *,named/typed with a gap,pointer with unknown target,3
 ActorTechLoadPollingTask,0x38,void *,named/typed with a gap,pointer with unknown target,2
@@ -136,8 +133,6 @@ CTkDrawMessageWindow,0x18,void *,named/typed with a gap,pointer with unknown tar
 CTkDrawMessageWindow,0x42,uint16_t,dropped,offset behind a previous member,1
 CTkDrawMessageWindow,0x46,uint16_t,dropped,offset behind a previous member,1
 CTkEquip,0x0,void *,named/typed with a gap,pointer with unknown target,4
-CTkEquip,0x5,uint8_t,dropped,offset behind a previous member,2
-CTkEquip,0xa,uint16_t,dropped,offset behind a previous member,1
 CTkEquip,0x34,,rejected,kind unknown (used as address and as a value),4
 CTkEquip,0x74,,rejected,kind unknown (used as address and as a value),1
 CTkEquip,0x1cc,,rejected,kind unknown (used as address and as a value),1
@@ -149,8 +144,8 @@ CTkEventMenber,0x83c,void *,named/typed with a gap,pointer with unknown target,2
 CTkEventMsg,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkEventMsg,0x14,,rejected,kind unknown (used as address and as a value),2
 CTkFullLog,0x8,void *,named/typed with a gap,pointer with unknown target,5
-CTkFullLog,0x16,uint16_t,dropped,offset behind a previous member,1
-CTkFullLog,0x1a,uint16_t,dropped,offset behind a previous member,2
+CTkFullLog,0x16,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
+CTkFullLog,0x1a,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
 CTkFullLog,0x28,void *,named/typed with a gap,pointer with unknown target,3
 CTkFullLog,0x2c,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),2
 CTkFullLog,0x2d,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),2
@@ -171,7 +166,6 @@ CTkInspect,0x7a,,rejected,kind unknown (used as address and as a value),1
 CTkInspect,0x140,void *,named/typed with a gap,pointer with unknown target,2
 CTkInspect,0x144,void *,named/typed with a gap,pointer with unknown target,2
 CTkItemCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
-CTkItemCtrl,0x1e,uint16_t,dropped,offset behind a previous member,1
 CTkItemCtrl,0x344,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),1
 CTkItemData,0x14c0,void *,named/typed with a gap,pointer with unknown target,1
 CTkItemData,0x150c,void *,named/typed with a gap,pointer with unknown target,1
@@ -199,13 +193,8 @@ CTkMenuCtrlData,0x1a,uint16_t,named/typed with a gap,pointer claim dropped (widt
 CTkMenuCtrlData,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 CTkMenuCtrlData,0x1e,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 CTkMenuCtrlData,0x20,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
-CTkMenuCtrlData,0x3c,uint16_t,dropped,offset behind a previous member,9
-CTkMenuCtrlData,0x40,uint16_t,dropped,offset behind a previous member,5
-CTkMenuCtrlData,0x9e,uint16_t,dropped,offset behind a previous member,2
-CTkMenuCtrlData,0xa2,uint16_t,dropped,offset behind a previous member,2
 CTkMenuCtrlData,0xb8,void *,named/typed with a gap,pointer with unknown target,2
 CTkMenuData,0x0,void *,named/typed with a gap,pointer with unknown target,4
-CTkMenuData,0x12,uint16_t,dropped,offset behind a previous member,1
 CTkMenuData,0x1a,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 CTkMenuData,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 CTkMenuData,0x46,,rejected,kind unknown (used as address and as a value),1
@@ -213,7 +202,6 @@ CTkMenuMng,0x0,void *,named/typed with a gap,pointer with unknown target,4
 CTkMenuMng,0x8,void *,named/typed with a gap,pointer with unknown target,5
 CTkMenuMng,0x38,void *,named/typed with a gap,pointer with unknown target,3
 CTkMenuMng,0x3c,void *,named/typed with a gap,pointer with unknown target,3
-CTkMenuMng,0x55,uint8_t,dropped,offset behind a previous member,1
 CTkMenuMng,0x82,uint16_t,dropped,offset behind a previous member,3
 CTkMenuMng,0x86,uint8_t,dropped,offset behind a previous member,1
 CTkMenuMng,0xaa,uint8_t,dropped,offset behind a previous member,2
@@ -227,7 +215,6 @@ CTkMsgWinData,0x0,void *,named/typed with a gap,pointer with unknown target,5
 CTkMsgWinData,0x9,uint8_t,dropped,offset behind a previous member,1
 CTkMsgWinData,0xc,void *,named/typed with a gap,pointer with unknown target,2
 CTkMsgWinData,0x10,void *,named/typed with a gap,pointer with unknown target,4
-CTkMsgWinData,0x16,uint16_t,dropped,offset behind a previous member,2
 CTkMsgWinData,0x78,,rejected,kind unknown (used as address and as a value),1
 CTkMyRoom,0x4,,rejected,kind unknown (used as address and as a value),2
 CTkMyRoom2,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -237,8 +224,6 @@ CTkPersonaCombine,0x11c,,rejected,kind unknown (used as address and as a value),
 CTkPersonaJob,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkPersonaJob,0x15,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),3
 CTkPersonaJob,0x16,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),3
-CTkPersonaMain,0x15,uint8_t,dropped,offset behind a previous member,3
-CTkPersonaMain,0x16,uint8_t,dropped,offset behind a previous member,2
 CTkPersonaProf,0x810,,rejected,kind unknown (used as address and as a value),1
 CTkPersonaProf,0x860,,rejected,kind unknown (used as address and as a value),1
 CTkPost,0x4,,rejected,kind unknown (used as address and as a value),1
@@ -277,7 +262,6 @@ CXiMovie,0x18,void *,named/typed with a gap,pointer with unknown target,2
 CXiOpening,0x0,void *,named/typed with a gap,pointer with unknown target,2
 CXiOpening,0x4,,rejected,kind unknown (used as address and as a value),2
 CYyObject,0x0,void *,named/typed with a gap,pointer with unknown target,3
-CYyObject,0x5,uint8_t,dropped,offset behind a previous member,1
 CYyOs2VtxBuffer,0x0,void *,named/typed with a gap,pointer with unknown target,2
 CYyOs2VtxBuffer,0x40,void *,named/typed with a gap,pointer with unknown target,4
 CYyOs2VtxBuffer,0x5c,void *,named/typed with a gap,pointer with unknown target,4
@@ -319,8 +303,7 @@ FDtFileParser,0x814,void *,named/typed with a gap,pointer with unknown target,2
 FDtFileParser,0x8e0,,rejected,kind unknown (used as address and as a value),1
 FDtHist,0x0,void *,named/typed with a gap,pointer with unknown target,6
 FDtHist,0x4,void *,named/typed with a gap,pointer with unknown target,5
-FDtHist,0xa,uint16_t,dropped,offset behind a previous member,6
-FDtHist,0xe,uint16_t,dropped,offset behind a previous member,1
+FDtHist,0xa,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),6
 FDtHist,0x10,void *,named/typed with a gap,pointer with unknown target,4
 FDtHist,0x20,void *,named/typed with a gap,pointer with unknown target,5
 FDtHist,0x24,void *,named/typed with a gap,pointer with unknown target,5
@@ -351,13 +334,11 @@ FDtQuestionNode,0x3c,void *,named/typed with a gap,pointer with unknown target,1
 FDtQuestionNode,0x4c,void *,named/typed with a gap,pointer with unknown target,1
 FDtQuestionNode,0x5c,void *,named/typed with a gap,pointer with unknown target,1
 FDtSelectionNode,0x0,void *,named/typed with a gap,pointer with unknown target,10
-FDtSelectionNode,0x6,uint16_t,dropped,offset behind a previous member,9
 FDtSelectionNode,0xc,,rejected,kind unknown (used as address and as a value),1
 FDtSelectionNode,0x18,void *,named/typed with a gap,pointer with unknown target,9
 FDtSelectionNode,0x1c,void *,named/typed with a gap,pointer with unknown target,10
 FDtSelectionNode,0x28,void *,named/typed with a gap,pointer with unknown target,1
 FDtSelectionNode,0x2a,uint16_t,dropped,offset behind a previous member,2
-FDtSelectionNode,0x36,uint16_t,dropped,offset behind a previous member,1
 FDtSelectionNode,0x38,void *,named/typed with a gap,pointer with unknown target,2
 FDtSelectionNode,0x3c,void *,named/typed with a gap,pointer with unknown target,2
 FDtSelectionNode,0x44,void *,named/typed with a gap,pointer with unknown target,1
@@ -392,13 +373,11 @@ FFMsg,0x20,void *,named/typed with a gap,pointer with unknown target,1
 FFMsg,0x44,,rejected,kind unknown (used as address and as a value),1
 FFwTextLabel,0xc,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 FaqWndMainW,0x8,void *,named/typed with a gap,pointer with unknown target,4
-FaqWndMainW,0x16,uint16_t,dropped,offset behind a previous member,1
 FaqWndMainW,0x32,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),5
 FaqWndMainW,0x36,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),7
 FaqWndMainW,0x38,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),7
 FaqWndMainW,0x40,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),3
 FaqWndMainW,0x48,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),5
-FaqWndMainW,0x4b,uint8_t,dropped,offset behind a previous member,6
 FaqWndMainW,0x50,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),9
 FaqWndMainW,0x52,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),9
 FaqWndMainW,0x54,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),9
@@ -429,8 +408,6 @@ FsCandidateMenu,0x221c,void *,named/typed with a gap,pointer with unknown target
 FsChatFilterConfigMenu,0x0,void *,named/typed with a gap,pointer with unknown target,2
 FsChatFilterConfigMenu,0x8,void *,named/typed with a gap,pointer with unknown target,4
 FsChatFilterConfigMenu,0x14,void *,named/typed with a gap,pointer with unknown target,2
-FsConfig,0x9,uint8_t,dropped,offset behind a previous member,1
-FsConfig,0xa,uint8_t,dropped,offset behind a previous member,1
 FsErrorQueue,0x0,void *,named/typed with a gap,pointer with unknown target,2
 FsErrorQueue,0x8,void *,named/typed with a gap,pointer with unknown target,2
 FsErrorQueue,0xc,void *,named/typed with a gap,pointer with unknown target,2
@@ -476,9 +453,6 @@ FsMacroEditTwo,0x20,void *,named/typed with a gap,pointer with unknown target,5
 FsMacroEditTwo,0x24,void *,named/typed with a gap,pointer with unknown target,4
 FsMacroEditTwo,0x28,,rejected,kind unknown (used as address and as a value),1
 FsPhraseConstructor,0x0,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),2
-FsPhraseConstructor,0x2,uint8_t,dropped,offset behind a previous member,2
-FsPhraseConstructor,0x3,uint8_t,dropped,offset behind a previous member,2
-FsPhraseConstructor,0x4,uint8_t,dropped,offset behind a previous member,1
 FsPhraseConstructor,0x8,,rejected,kind unknown (used as address and as a value),1
 FsPhraseConstructor,0x40,,rejected,kind unknown (used as address and as a value),1
 FsPhraseConstructor,0x74,,rejected,kind unknown (used as address and as a value),1
@@ -499,22 +473,6 @@ FsReadingPages,0x18,,rejected,kind unknown (used as address and as a value),1
 FsShortcutConfigMenu,0x29,uint8_t,dropped,offset behind a previous member,1
 FsShortcutConfigMenu,0x2a,uint8_t,dropped,offset behind a previous member,1
 FsShortcutConfigMenu,0x2b,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x31,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x32,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x33,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x35,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x36,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x37,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x39,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x3a,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x3b,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x3d,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x3e,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x3f,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x41,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x42,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x43,uint8_t,dropped,offset behind a previous member,1
-FsShortcutConfigMenu,0x45,uint8_t,dropped,offset behind a previous member,1
 FsSkb,0x18,void *,named/typed with a gap,pointer with unknown target,4
 FsTextColorCategoryMenu,0x8,void *,named/typed with a gap,pointer with unknown target,3
 FsTextColorCategoryMenu,0x18,void *,named/typed with a gap,pointer with unknown target,3
@@ -531,9 +489,6 @@ FsTextInput,0x7e30,,rejected,kind unknown (used as address and as a value),15
 FsTextInput,0x8aa0,void *,named/typed with a gap,pointer with unknown target,1
 FsTextInput,0x8aac,,rejected,kind unknown (used as address and as a value),3
 FsTextInput,0x8c88,,rejected,kind unknown (used as address and as a value),1
-FsTextInput,0xec2d,uint8_t,dropped,offset behind a previous member,3
-FsTextInput,0xec2e,uint8_t,dropped,offset behind a previous member,3
-FsTextInput,0xec2f,uint8_t,dropped,offset behind a previous member,3
 FsTextInput,0xec34,,rejected,kind unknown (used as address and as a value),1
 FsTextInput,0xef23,,rejected,kind unknown (used as address and as a value),1
 FsTextInput,0xf104,void *,named/typed with a gap,pointer with unknown target,2
@@ -549,9 +504,6 @@ FsWordCategory,0x15,uint8_t,dropped,offset behind a previous member,1
 FsWordCompletion,0x0,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),8
 FsWordCompletion,0xc,void *,named/typed with a gap,pointer with unknown target,3
 FsWordCompletion,0x18,,rejected,kind unknown (used as address and as a value),1
-FsWordCompletion,0x1f9,uint8_t,dropped,offset behind a previous member,2
-FsWordCompletion,0x1fa,uint8_t,dropped,offset behind a previous member,2
-FsWordCompletion,0x1fb,uint8_t,dropped,offset behind a previous member,2
 FsWordCompletion,0x200,void *,named/typed with a gap,pointer with unknown target,4
 FsWordCompletion,0x21c,void *,named/typed with a gap,pointer with unknown target,3
 FsWordCompletion,0x220,void *,named/typed with a gap,pointer with unknown target,3
@@ -593,8 +545,6 @@ KaComDataBuf,0x18,void *,named/typed with a gap,pointer with unknown target,1
 KaComDataBuf,0x1c,void *,named/typed with a gap,pointer with unknown target,2
 KaComDataBuf,0x2c,void *,named/typed with a gap,pointer with unknown target,1
 KaCompass,0x2c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
-KaHelpMes,0x2,uint16_t,dropped,offset behind a previous member,1
-KaHelpMes,0x6,uint16_t,dropped,offset behind a previous member,1
 KaHelpMes,0x12,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),3
 KaHelpMes,0x18,,rejected,kind unknown (used as address and as a value),2
 KaHelpMes,0x30,,rejected,kind unknown (used as address and as a value),2
@@ -658,18 +608,17 @@ LockConstrainDriveTask,0x0,void *,named/typed with a gap,pointer with unknown ta
 NT_SYS,0xa0,void *,named/typed with a gap,pointer with unknown target,2
 OnDrawCalc,0x0,void *,named/typed with a gap,pointer with unknown target,1
 OnDrawCalc,0x8,void *,named/typed with a gap,pointer with unknown target,2
-OnDrawCalc,0x15,uint8_t,dropped,offset behind a previous member,1
 OnDrawCalc,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
 OnKeyDown,0x0,void *,named/typed with a gap,pointer with unknown target,2
 OnKeyDown,0x7e,uint16_t,dropped,offset behind a previous member,1
 OnKeyDown,0x82,uint16_t,dropped,offset behind a previous member,1
 OnMove,0x0,void *,named/typed with a gap,pointer with unknown target,18
 OnMove,0x3d,uint8_t,dropped,offset behind a previous member,1
-OnMove,0x3e,uint16_t,dropped,offset behind a previous member,2
+OnMove,0x3e,uint8_t,dropped,offset behind a previous member,2
 OnMove,0x3f,uint8_t,dropped,offset behind a previous member,1
 OnMove,0x42,uint16_t,dropped,offset behind a previous member,2
 OnMove,0x45,uint8_t,dropped,offset behind a previous member,1
-OnMove,0x46,uint16_t,dropped,offset behind a previous member,2
+OnMove,0x46,uint8_t,dropped,offset behind a previous member,2
 OnMove,0x47,uint8_t,dropped,offset behind a previous member,1
 PathDriveActorTask,0x0,void *,named/typed with a gap,pointer with unknown target,3
 PathDriveActorTask,0x8,void *,named/typed with a gap,pointer with unknown target,2
@@ -684,7 +633,6 @@ WorkKeyTimeRot,0x2,uint8_t,dropped,offset behind a previous member,1
 WorkKeyTimeRot,0x3,uint8_t,dropped,offset behind a previous member,1
 XiActor,0x0,void *,named/typed with a gap,pointer with unknown target,20
 XiActor,0x5c,,rejected,kind unknown (used as address and as a value),1
-XiActor,0xb3,uint8_t,dropped,offset behind a previous member,1
 XiActor,0x814,void *,named/typed with a gap,pointer with unknown target,1
 XiArea,0x0,void *,named/typed with a gap,pointer with unknown target,2
 XiArea,0x14,void *,named/typed with a gap,pointer with unknown target,2
@@ -693,13 +641,8 @@ XiAtelActor,0xc4,,rejected,kind unknown (used as address and as a value),1
 XiAtelBuff,0x0,void *,named/typed with a gap,pointer with unknown target,3
 XiAtelBuff,0xac,,rejected,kind unknown (used as address and as a value),2
 XiAtelBuff,0x11c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),3
-XiAtelBuff,0x122,uint8_t,dropped,offset behind a previous member,1
-XiAtelBuff,0x123,uint8_t,dropped,offset behind a previous member,1
 XiAtelBuff,0x126,uint8_t,dropped,offset behind a previous member,1
 XiAtelBuff,0x127,uint8_t,dropped,offset behind a previous member,1
-XiAtelBuff,0x12b,uint8_t,dropped,offset behind a previous member,1
-XiAtelBuff,0x12e,uint8_t,dropped,offset behind a previous member,1
-XiAtelBuff,0x12f,uint8_t,dropped,offset behind a previous member,1
 XiAtelBuff,0x164,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
 XiAtelBuff,0x174,void *,named/typed with a gap,pointer with unknown target,2
 XiAtelBuff,0x190,void *,named/typed with a gap,pointer with unknown target,1
@@ -756,12 +699,8 @@ XiDoorActor,0x874,void *,named/typed with a gap,pointer with unknown target,2
 XiDoorActor,0x88c,,rejected,kind unknown (used as address and as a value),2
 XiEvent,0x0,void *,named/typed with a gap,pointer with unknown target,5
 XiEvent,0x2,uint16_t,dropped,offset behind a previous member,21
-XiEvent,0x6,uint16_t,dropped,offset behind a previous member,1
-XiEvent,0xa,uint16_t,dropped,offset behind a previous member,1
 XiEvent,0x14,void *,named/typed with a gap,pointer with unknown target,3
-XiEvent,0x1e,uint16_t,dropped,offset behind a previous member,1
 XiEvent,0x22,uint8_t,dropped,offset behind a previous member,1
-XiEvent,0x26,uint16_t,dropped,offset behind a previous member,3
 XiEvent,0x3c,,rejected,kind unknown (used as address and as a value),1
 XiEvent,0x54,void *,named/typed with a gap,pointer with unknown target,1
 XiEvent,0x84,void *,named/typed with a gap,pointer with unknown target,2
@@ -836,8 +775,6 @@ XiString,0x0,void *,named/typed with a gap,pointer with unknown target,5
 XiString,0x4,void *,named/typed with a gap,pointer with unknown target,6
 XiString,0x14,,rejected,kind unknown (used as address and as a value),1
 XiTextInputContext,0x0,void *,named/typed with a gap,pointer with unknown target,3
-XiTextInputContext,0x11,uint8_t,dropped,offset behind a previous member,1
-XiTextInputContext,0x12,uint8_t,dropped,offset behind a previous member,5
 XiTextInputContext,0xc4,void *,named/typed with a gap,pointer with unknown target,1
 XiTextInputContext,0x1d5,,rejected,kind unknown (used as address and as a value),4
 XiWorldEnv,0xc,,rejected,kind unknown (used as address and as a value),1
@@ -886,13 +823,6 @@ YkJpeg,0x8bc,,rejected,kind unknown (used as address and as a value),1
 YkJpeg,0x8dc,,rejected,kind unknown (used as address and as a value),1
 YkJpeg,0xadc,,rejected,kind unknown (used as address and as a value),1
 YkJpeg,0xafc,,rejected,kind unknown (used as address and as a value),1
-YkMyroom,0x1,uint8_t,dropped,offset behind a previous member,1
-YkMyroom,0x2,uint8_t,dropped,offset behind a previous member,1
-YkMyroom,0x5,uint8_t,dropped,offset behind a previous member,1
-YkMyroom,0x6,uint8_t,dropped,offset behind a previous member,1
-YkMyroom,0xa,uint16_t,dropped,offset behind a previous member,1
-YkMyroom,0x2d,uint8_t,dropped,offset behind a previous member,1
-YkMyroom,0x2e,uint8_t,dropped,offset behind a previous member,1
 YkMyroom,0x48,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),3
 YkMyroom,0x4c,,rejected,kind unknown (used as address and as a value),3
 YkMyroom,0x818,,rejected,kind unknown (used as address and as a value),1
@@ -913,7 +843,6 @@ YkWndBazarSellCtrl,0xe,uint16_t,named/typed with a gap,pointer claim dropped (wi
 YkWndClinkItem,0x0,void *,named/typed with a gap,pointer with unknown target,3
 YkWndClinkItemMenuEq,0x8,void *,named/typed with a gap,pointer with unknown target,1
 YkWndClinkList,0x16,uint16_t,dropped,offset behind a previous member,1
-YkWndClinkList,0x32,uint8_t,dropped,offset behind a previous member,1
 YkWndClinkName,0x8,void *,named/typed with a gap,pointer with unknown target,4
 YkWndClinkName,0x2e,,rejected,kind unknown (used as address and as a value),2
 YkWndClinkName,0x33,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),2
@@ -928,7 +857,6 @@ YkWndConquestData,0x34,,rejected,kind unknown (used as address and as a value),1
 YkWndConquestData,0x40,,rejected,kind unknown (used as address and as a value),2
 YkWndConquestData,0x58,,rejected,kind unknown (used as address and as a value),1
 YkWndConquestMain,0x4,,rejected,kind unknown (used as address and as a value),1
-YkWndConquestMain,0x15,uint8_t,dropped,offset behind a previous member,1
 YkWndConquestMain,0xf4,,rejected,kind unknown (used as address and as a value),1
 YkWndConquestMain,0x15c,void *,named/typed with a gap,pointer with unknown target,5
 YkWndConquestPow,0x18,,rejected,kind unknown (used as address and as a value),1
@@ -980,12 +908,8 @@ YkWndMacroLineEdit,0x54,void *,named/typed with a gap,pointer with unknown targe
 YkWndMap3,0x8,void *,named/typed with a gap,pointer with unknown target,1
 YkWndMapList,0x0,void *,named/typed with a gap,pointer with unknown target,1
 YkWndMapList,0x8,void *,named/typed with a gap,pointer with unknown target,6
-YkWndMapList,0x15,uint8_t,dropped,offset behind a previous member,2
-YkWndMapList,0x16,uint8_t,dropped,offset behind a previous member,2
-YkWndMapList,0x17,uint8_t,dropped,offset behind a previous member,2
 YkWndMapMain,0x0,void *,named/typed with a gap,pointer with unknown target,6
 YkWndMapMain,0x4,,rejected,kind unknown (used as address and as a value),1
-YkWndMapMain,0x15,uint8_t,dropped,offset behind a previous member,2
 YkWndMapMain,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),5
 YkWndMapMain,0x98,void *,named/typed with a gap,pointer with unknown target,3
 YkWndMapMain,0x118,void *,named/typed with a gap,pointer with unknown target,1
@@ -1015,9 +939,6 @@ YkWndPartyJoin,0x14,,rejected,kind unknown (used as address and as a value),1
 YkWndPartyLeader1,0x8,void *,named/typed with a gap,pointer with unknown target,5
 YkWndPartyList,0x8,void *,named/typed with a gap,pointer with unknown target,1
 YkWndPartySolo1,0x8,void *,named/typed with a gap,pointer with unknown target,3
-YkWndPartySolo1,0x2d,uint8_t,dropped,offset behind a previous member,3
-YkWndPartySolo1,0x2e,uint8_t,dropped,offset behind a previous member,1
-YkWndPartySolo1,0x2f,uint8_t,dropped,offset behind a previous member,2
 YkWndPasswd,0x38,void *,named/typed with a gap,pointer with unknown target,2
 YkWndSearchList,0x0,void *,named/typed with a gap,pointer with unknown target,3
 YkWndSearchList,0x8,,rejected,kind unknown (used as address and as a value),1
@@ -1079,7 +1000,6 @@ YmElem,0x34,,rejected,kind unknown (used as address and as a value),1
 YmElem,0x40,void *,named/typed with a gap,pointer with unknown target,1
 YmElem,0xa0,,rejected,kind unknown (used as address and as a value),4
 YmElem,0xf8,,rejected,kind unknown (used as address and as a value),1
-YmElem,0x10e,uint8_t,dropped,offset behind a previous member,1
 YmElem,0x17f,,rejected,kind unknown (used as address and as a value),1
 YmGenerater,0x0,void *,named/typed with a gap,pointer with unknown target,3
 YmGenerater,0x6,uint8_t,dropped,offset behind a previous member,1
@@ -1096,7 +1016,6 @@ YmLoadResourceTask,0x0,void *,named/typed with a gap,pointer with unknown target
 YmLoadResourceTask,0x45,void *,named/typed with a gap,pointer with unknown target,1
 YmMcb,0xd58,void *,named/typed with a gap,pointer with unknown target,1
 YmMenuShape,0x4,,rejected,kind unknown (used as address and as a value),3
-YmMenuShape,0x22,uint16_t,dropped,offset behind a previous member,2
 YmMmdElem,0xa0,,rejected,kind unknown (used as address and as a value),1
 YmMusicLoadTask,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YmResource,0x0,void *,named/typed with a gap,pointer with unknown target,8

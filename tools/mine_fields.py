@@ -649,7 +649,7 @@ def main():
         w = csv.writer(fh)
         w.writerow(['class', 'offset', 'width', 'kind', 'points_to', 'name',
                     'name_source', 'ashita_candidate', 'evidence', 'example_fn',
-                    'class_source', 'kinds_seen', 'multi_self'])
+                    'class_source', 'kinds_seen', 'multi_self', 'widths_seen'])
         for key in sorted(mined, key=lambda k: (k[0], k[1])):
             r = mined[key]
             kind = kind_of(r)
@@ -684,9 +684,14 @@ def main():
             width = max(r['widths']) if r['widths'] else ''
             if _pk and _pk.get('width'):
                 width = _pk['width']
+            # PASS 81: `width` stays the widest observation (nothing that reads it changes), and
+            # widths_seen carries the REST of what the guest actually did at this offset. The renderer needs
+            # it: an int field whose 4-byte read overlaps the next field may still have been seen at 2 bytes,
+            # which is the evidence that lets it be emitted narrower instead of dropped.
             w.writerow([r['class'], '0x%x' % r['offset'], width, kind, pts, name, src, acand,
                         len(r['fns']), sorted(r['fns'])[0], '|'.join(sorted(r['csrc'])),
-                        kinds_seen(r) + _carried, r['multi_self']])
+                        kinds_seen(r) + _carried, r['multi_self'],
+                        '.'.join(str(x) for x in sorted(r.get('widths') or ()))])
             rows += 1
 
     classes = len({k[0] for k in mined})

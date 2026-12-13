@@ -43,6 +43,12 @@ def load_fields():
             if off in rec:
                 rec[off]['kinds'] |= {row['kind']}
                 rec[off]['widths'] |= {int(row['width'])} if row['width'] else set()
+                # PASS 81: widths_seen is the miner's full observation set. It goes to widths_all ONLY:
+                # rec['widths'] keeps its old meaning (the recorded width) so c_type's width-conflict check
+                # and every other consumer behave exactly as before.
+                for _ws in (row.get('widths_seen') or '').split('.'):
+                    if _ws.isdigit():
+                        rec[off].setdefault('widths_all', set()).add(int(_ws))
                 rec[off]['names'].add(row['name']) if row['name'] else None
                 if row['points_to']:
                     rec[off]['pts'] = row['points_to']
@@ -50,6 +56,8 @@ def load_fields():
             else:
                 rec[off] = {'kinds': {row['kind']},
                             'widths': {int(row['width'])} if row['width'] else set(),
+                            'widths_all': {int(x) for x in (row.get('widths_seen') or '').split('.')
+                                           if x.isdigit()},
                             'names': {row['name']} if row['name'] else set(),
                             'pts': row['points_to'], 'ev': int(row['evidence'] or 0),
                             'src': row['name_source'], 'csrc': row['class_source']}
@@ -71,6 +79,23 @@ def c_size(ctype):
     if ctype == 'float':
         return 4
     return {'uint8_t': 1, 'uint16_t': 2, 'uint32_t': 4, 'uint64_t': 8}[ctype]
+
+
+def fit_width(kind, widths, gap):
+    """The C type to emit for an int member that must fit `gap` bytes, or None to leave the decision alone.
+
+    Only an evidence-backed narrowing is allowed: the width has to be one the guest was actually observed using
+    at this offset, and only integer kinds - a pointer or a float cut to 2 bytes is a different thing, not a
+    smaller view of the same field. A mixed kind is left to the existing conflict path.
+    """
+    if kind != 'int' or not widths or gap <= 0:
+        return None
+    # widest that fits, not narrowest: 4 then 2 then 1. Taking the first fit would prefer uint8_t where the
+    # guest demonstrably read 4 bytes, throwing away width we have evidence for (the self-check caught it).
+    for w in (4, 2, 1):
+        if w in widths and w <= gap:
+            return {1: 'uint8_t', 2: 'uint16_t', 4: 'uint32_t'}[w]
+    return None
 
 
 def c_type(rec, typed_names):
@@ -176,13 +201,30 @@ def main():
         if parent:
             members.append(('struct %s' % parent, 'base'))
             cur = 0                      # a base at offset 0 is the same address; no padding
-        for off in sorted(offs):
+        _offs_sorted = sorted(offs)
+        _fitted = []
+        for _oi, off in enumerate(_offs_sorted):
             rec = offs[off]
             ctype, note = c_type(rec, typed_names)
             if ctype is None:
                 unknown_rows.append([cls, '0x%x' % off, '', 'rejected', note, rec['ev']])
                 continue
             w = c_size(ctype)
+            # PASS 81: the next RECORDED offset is the boundary this member must not cross. Without this look-
+            # ahead the member at 0x40 is emitted 4 bytes wide because that is the widest access seen, the
+            # layout advances to 0x44, and the field genuinely present at 0x42 is dropped below as 'offset
+            # behind a previous member' (41 refused units, 22 classes). Narrow only when the typed member
+            # would overrun the next field AND an observed width fits the gap; otherwise change nothing and let
+            # the existing drop stand.
+            if _oi + 1 < len(_offs_sorted):
+                _gap = _offs_sorted[_oi + 1] - off
+                if w > _gap:
+                    _k0 = sorted(rec['kinds'])[0] if len(rec['kinds']) == 1 else None
+                    _fit = fit_width(_k0, rec.get('widths_all'), _gap)
+                    if _fit and c_size(_fit) <= _gap:
+                        _fitted.append((off, ctype, _fit))
+                        ctype = _fit
+                        w = c_size(_fit)
             if off < cur:
                 unknown_rows.append([cls, '0x%x' % off, ctype, 'dropped',
                                      'offset behind a previous member', rec['ev']])

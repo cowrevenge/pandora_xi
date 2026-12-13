@@ -36,7 +36,10 @@ struct ActorColorDriveTask {
     uint8_t field_0x7d;
     uint8_t field_0x7e;
     uint8_t field_0x7f;
-    uint32_t field_0x80;
+    uint8_t field_0x80;
+    uint8_t field_0x81;
+    uint8_t field_0x82;
+    uint8_t field_0x83;
     uint8_t field_0x84;
     uint8_t field_0x85;
     uint8_t field_0x86;
@@ -766,9 +769,11 @@ struct CTkDrawMessageWindow {
 /* class CTkEquip | fields=39 | size=460 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct CTkEquip {
     void * field_0x0;
-    uint16_t field_0x4;
+    uint8_t field_0x4;
+    uint8_t field_0x5;
     uint16_t field_0x6;
-    uint32_t field_0x8;
+    uint16_t field_0x8;
+    uint16_t field_0xa;
     uint32_t field_0xc;
     uint32_t field_0x10;
     uint32_t field_0x14;
@@ -900,8 +905,10 @@ struct CTkFullLog {
     char pad_0[8];
     void * field_0x8;
     char pad_c[8];
-    uint32_t field_0x14;
-    uint32_t field_0x18;
+    uint16_t field_0x14;
+    uint16_t field_0x16;
+    uint16_t field_0x18;
+    uint16_t field_0x1a;
     uint32_t field_0x1c;
     uint32_t field_0x20;
     uint8_t field_0x24;
@@ -1069,7 +1076,8 @@ struct CTkItemCtrl {
     uint16_t field_0x14;
     uint16_t field_0x16;
     char pad_18[4];
-    uint32_t field_0x1c;
+    uint16_t field_0x1c;
+    uint16_t field_0x1e;
     uint16_t m_rate;
     uint8_t field_0x22;
     uint8_t field_0x23;
@@ -1217,8 +1225,10 @@ struct CTkMenuCtrlData {
     uint32_t field_0x30;
     uint32_t field_0x34;
     char pad_38[2];
-    uint32_t field_0x3a;
-    uint32_t field_0x3e;
+    uint16_t field_0x3a;
+    uint16_t field_0x3c;
+    uint16_t field_0x3e;
+    uint16_t field_0x40;
     uint32_t field_0x42;
     uint32_t field_0x46;
     char pad_4a[2];
@@ -1269,8 +1279,10 @@ struct CTkMenuCtrlData {
     uint8_t field_0x99;
     uint8_t field_0x9a;
     uint8_t field_0x9b;
-    uint32_t field_0x9c;
-    uint32_t field_0xa0;
+    uint16_t field_0x9c;
+    uint16_t field_0x9e;
+    uint16_t field_0xa0;
+    uint16_t field_0xa2;
     uint32_t field_0xa4;
     uint32_t field_0xa8;
     uint32_t field_0xac;
@@ -1288,7 +1300,8 @@ struct CTkMenuData {
     uint32_t field_0x4;
     uint32_t m_pTkMenuFrame;
     uint32_t m_pTkMenuCursol;
-    uint32_t field_0x10;
+    uint16_t field_0x10;
+    uint16_t field_0x12;
     uint16_t field_0x14;
     uint16_t field_0x16;
     uint16_t field_0x18;
@@ -1329,7 +1342,9 @@ struct CTkMenuMng {
     char pad_4f[1];
     uint16_t field_0x50;
     uint16_t field_0x52;
-    uint32_t m_pCurMCD;
+    uint8_t m_pCurMCD;
+    uint8_t field_0x55;
+    char pad_56[2];
     uint32_t field_0x58;
     uint32_t field_0x5c;
     uint8_t field_0x60;
@@ -1478,7 +1493,8 @@ struct CTkMsgWinData {
     uint32_t field_0x8;
     void * field_0xc;
     void * field_0x10;
-    uint32_t field_0x14;
+    uint16_t field_0x14;
+    uint16_t field_0x16;
     uint16_t field_0x18;
     uint16_t field_0x1a;
     uint32_t field_0x1c;
@@ -1597,7 +1613,10 @@ struct CTkPersonaMain {
     char pad_0[8];
     uint32_t field_0x8;
     char pad_c[8];
-    uint32_t field_0x14;
+    uint8_t field_0x14;
+    uint8_t field_0x15;
+    uint8_t field_0x16;
+    char pad_17[1];
     uint32_t field_0x18;
     char pad_1c[8];
     uint16_t field_0x24;
@@ -2007,7 +2026,9 @@ struct CYyIcon {
 /* class CYyObject | fields=5 | size=16 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix|oracle */
 struct CYyObject {
     void * field_0x0;
-    uint32_t field_0x4;
+    uint8_t field_0x4;
+    uint8_t field_0x5;
+    char pad_6[2];
     uint32_t field_0x8;
     uint32_t field_0xc;
 } PANDORA_PACKED;
@@ -2245,8 +2266,12 @@ struct FDtFileParser {
 struct FDtHist {
     void * field_0x0;
     void * field_0x4;
-    uint32_t field_0x8;
-    uint32_t field_0xc;
+    uint8_t field_0x8;
+    char pad_9[1];
+    uint16_t field_0xa;
+    uint8_t field_0xc;
+    char pad_d[1];
+    uint16_t field_0xe;
     void * field_0x10;
     uint32_t field_0x14;
     uint32_t field_0x18;
@@ -2350,7 +2375,9 @@ struct FDtQuestionNode {
 /* class FDtSelectionNode | fields=32 | size=2436 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct FDtSelectionNode {
     void * field_0x0;
-    uint32_t field_0x4;
+    uint8_t field_0x4;
+    char pad_5[1];
+    uint16_t field_0x6;
     uint32_t field_0x8;
     char pad_c[4];
     uint32_t field_0x10;
@@ -2362,7 +2389,9 @@ struct FDtSelectionNode {
     void * field_0x28;
     char pad_2c[4];
     uint32_t field_0x30;
-    uint32_t field_0x34;
+    uint8_t field_0x34;
+    char pad_35[1];
+    uint16_t field_0x36;
     void * field_0x38;
     void * field_0x3c;
     uint32_t field_0x40;
@@ -2522,7 +2551,8 @@ struct FaqWndMainW {
     uint32_t field_0x4;
     void * field_0x8;
     char pad_c[8];
-    uint32_t field_0x14;
+    uint16_t field_0x14;
+    uint16_t field_0x16;
     uint32_t field_0x18;
     uint16_t field_0x1c;
     uint16_t field_0x1e;
@@ -2548,7 +2578,8 @@ struct FaqWndMainW {
     uint16_t field_0x44;
     uint16_t field_0x46;
     uint16_t field_0x48;
-    uint16_t field_0x4a;
+    uint8_t field_0x4a;
+    uint8_t field_0x4b;
     uint16_t field_0x4c;
     uint16_t field_0x4e;
     uint16_t field_0x50;
@@ -2796,7 +2827,10 @@ struct FsChatFilterConfigMenu {
 struct FsConfig {
     uint32_t field_0x0;
     uint32_t field_0x4;
-    uint32_t field_0x8;
+    uint8_t field_0x8;
+    uint8_t field_0x9;
+    uint8_t field_0xa;
+    char pad_b[1];
     uint32_t field_0xc;
     uint32_t field_0x10;
     char pad_14[16];
@@ -3155,7 +3189,10 @@ struct FsMiscConfigMenu {
 /* class FsPhraseConstructor | fields=25 | size=3272 | size_source=ps2 FsPhraseConstructor | parent=- | name_sources=code,dwarf | class_source=name:prefix */
 struct FsPhraseConstructor {
     uint8_t m_isResolvingCategory;
-    uint32_t field_0x1;
+    uint8_t field_0x1;
+    uint8_t field_0x2;
+    uint8_t field_0x3;
+    uint8_t field_0x4;
     char pad_5[51];
     uint32_t m_stack;
     char pad_3c[52];
@@ -3258,12 +3295,28 @@ struct FsShortcutConfigMenu {
     uint8_t field_0x2d;
     uint8_t field_0x2e;
     uint8_t field_0x2f;
-    uint32_t field_0x30;
-    uint32_t field_0x34;
-    uint32_t field_0x38;
-    uint32_t field_0x3c;
-    uint32_t field_0x40;
-    uint16_t field_0x44;
+    uint8_t field_0x30;
+    uint8_t field_0x31;
+    uint8_t field_0x32;
+    uint8_t field_0x33;
+    uint8_t field_0x34;
+    uint8_t field_0x35;
+    uint8_t field_0x36;
+    uint8_t field_0x37;
+    uint8_t field_0x38;
+    uint8_t field_0x39;
+    uint8_t field_0x3a;
+    uint8_t field_0x3b;
+    uint8_t field_0x3c;
+    uint8_t field_0x3d;
+    uint8_t field_0x3e;
+    uint8_t field_0x3f;
+    uint8_t field_0x40;
+    uint8_t field_0x41;
+    uint8_t field_0x42;
+    uint8_t field_0x43;
+    uint8_t field_0x44;
+    uint8_t field_0x45;
     uint8_t field_0x46;
     uint8_t field_0x47;
     uint32_t field_0x48;
@@ -3391,7 +3444,10 @@ struct FsTextInput {
     uint32_t m_selection;
     char pad_8c88[24480];
     uint32_t m_wordListLen;
-    uint32_t field_0xec2c;
+    uint8_t field_0xec2c;
+    uint8_t field_0xec2d;
+    uint8_t field_0xec2e;
+    uint8_t field_0xec2f;
     uint32_t m_selectChange;
     char pad_ec34[750];
     uint8_t m_cacheValid;
@@ -3506,7 +3562,10 @@ struct FsWordCompletion {
     uint8_t field_0x30;
     char pad_31[451];
     uint32_t field_0x1f4;
-    uint32_t field_0x1f8;
+    uint8_t field_0x1f8;
+    uint8_t field_0x1f9;
+    uint8_t field_0x1fa;
+    uint8_t field_0x1fb;
     uint32_t field_0x1fc;
     void * field_0x200;
     uint32_t field_0x204;
@@ -3753,8 +3812,10 @@ struct KaCompass {
 
 /* class KaHelpMes | fields=24 | size=930 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct KaHelpMes {
-    uint32_t field_0x0;
-    uint32_t field_0x4;
+    uint16_t field_0x0;
+    uint16_t field_0x2;
+    uint16_t field_0x4;
+    uint16_t field_0x6;
     uint32_t field_0x8;
     uint32_t field_0xc;
     uint16_t field_0x10;
@@ -4316,7 +4377,8 @@ struct OnDrawCalc {
     char pad_4[4];
     void * field_0x8;
     char pad_c[8];
-    uint16_t field_0x14;
+    uint8_t field_0x14;
+    uint8_t field_0x15;
     char pad_16[6];
     uint16_t field_0x1c;
     uint16_t field_0x1e;
@@ -4580,7 +4642,8 @@ struct XiActor {
     char pad_a4[4];
     uint32_t field_0xa8;
     char pad_ac[6];
-    uint16_t field_0xb2;
+    uint8_t field_0xb2;
+    uint8_t field_0xb3;
     uint32_t field_0xb4;
     char pad_b8[8];
     uint8_t field_0xc0;
@@ -4701,10 +4764,18 @@ struct XiAtelBuff {
     char pad_10e[14];
     uint16_t lock_status_cnt;
     uint16_t lock_status_timeout;
-    uint32_t field_0x120;
+    uint8_t field_0x120;
+    char pad_121[1];
+    uint8_t field_0x122;
+    uint8_t field_0x123;
     uint32_t field_0x124;
-    uint32_t field_0x128;
-    uint32_t field_0x12c;
+    uint8_t field_0x128;
+    char pad_129[2];
+    uint8_t field_0x12b;
+    uint8_t field_0x12c;
+    char pad_12d[1];
+    uint8_t field_0x12e;
+    uint8_t field_0x12f;
     uint32_t field_0x130;
     uint32_t field_0x134;
     uint32_t field_0x138;
@@ -5051,16 +5122,21 @@ struct XiDoorActor {
 /* class XiEvent | fields=62 | size=3089 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:mangled_this */
 struct XiEvent {
     void * field_0x0;
-    uint32_t field_0x4;
-    uint32_t field_0x8;
+    uint16_t field_0x4;
+    uint16_t field_0x6;
+    uint16_t field_0x8;
+    uint16_t field_0xa;
     uint32_t field_0xc;
     uint32_t field_0x10;
     void * field_0x14;
     uint16_t field_0x18;
     char pad_1a[2];
-    uint32_t field_0x1c;
+    uint8_t field_0x1c;
+    char pad_1d[1];
+    uint16_t field_0x1e;
     uint32_t EventData;
-    uint32_t field_0x24;
+    uint16_t field_0x24;
+    uint16_t field_0x26;
     uint32_t field_0x28;
     char pad_2c[8];
     uint16_t field_0x34;
@@ -5540,8 +5616,10 @@ struct XiTextInputContext {
     uint8_t field_0xd;
     uint8_t field_0xe;
     uint8_t field_0xf;
-    uint32_t field_0x10;
-    char pad_14[48];
+    uint8_t field_0x10;
+    uint8_t field_0x11;
+    uint8_t m_string;
+    char pad_13[49];
     uint32_t field_0x44;
     char pad_48[56];
     uint32_t field_0x80;
@@ -5700,9 +5778,16 @@ struct YkJpeg {
 
 /* class YkMyroom | fields=46 | size=2139 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:prefix */
 struct YkMyroom {
-    uint32_t field_0x0;
-    uint32_t field_0x4;
-    uint32_t resfile_myroom;
+    uint8_t field_0x0;
+    uint8_t field_0x1;
+    uint8_t field_0x2;
+    char pad_3[1];
+    uint8_t field_0x4;
+    uint8_t field_0x5;
+    uint8_t field_0x6;
+    char pad_7[1];
+    uint16_t resfile_myroom;
+    uint16_t field_0xa;
     uint32_t fud_res;
     uint32_t smt_res;
     uint32_t l_info;
@@ -5718,7 +5803,10 @@ struct YkMyroom {
     uint16_t field_0x26;
     uint16_t field_0x28;
     char pad_2a[2];
-    uint32_t field_0x2c;
+    uint8_t field_0x2c;
+    uint8_t field_0x2d;
+    uint8_t field_0x2e;
+    char pad_2f[1];
     uint32_t field_0x30;
     uint32_t field_0x34;
     uint32_t field_0x38;
@@ -6027,7 +6115,9 @@ struct YkWndClinkList {
     uint8_t field_0x2c;
     uint8_t field_0x2d;
     char pad_2e[2];
-    uint32_t field_0x30;
+    uint16_t field_0x30;
+    uint8_t field_0x32;
+    char pad_33[1];
     uint32_t field_0x34;
     char pad_38[17];
     uint8_t field_0x49;
@@ -6136,7 +6226,8 @@ struct YkWndConquestMain {
     char pad_4[4];
     uint32_t field_0x8;
     char pad_c[8];
-    uint16_t field_0x14;
+    uint8_t field_0x14;
+    uint8_t field_0x15;
     uint8_t field_0x16;
     uint8_t field_0x17;
     uint16_t field_0x18;
@@ -6638,7 +6729,10 @@ struct YkWndMapList {
     char pad_4[4];
     void * field_0x8;
     char pad_c[8];
-    uint32_t field_0x14;
+    uint8_t field_0x14;
+    uint8_t field_0x15;
+    uint8_t field_0x16;
+    uint8_t field_0x17;
     uint16_t field_0x18;
     uint16_t field_0x1a;
     uint16_t field_0x1c;
@@ -6666,7 +6760,8 @@ struct YkWndMapMain {
     char pad_4[4];
     uint32_t field_0x8;
     char pad_c[8];
-    uint16_t field_0x14;
+    uint8_t field_0x14;
+    uint8_t field_0x15;
     uint16_t field_0x16;
     char pad_18[4];
     uint16_t field_0x1c;
@@ -6988,7 +7083,10 @@ struct YkWndPartySolo1 {
     char pad_1c[10];
     uint16_t field_0x26;
     char pad_28[4];
-    uint32_t field_0x2c;
+    uint8_t field_0x2c;
+    uint8_t field_0x2d;
+    uint8_t field_0x2e;
+    uint8_t field_0x2f;
     uint32_t field_0x30;
     uint32_t field_0x34;
     char pad_38[17];
@@ -7452,7 +7550,10 @@ struct YmElem {
     uint32_t field_0x100;
     uint32_t field_0x104;
     uint32_t field_0x108;
-    uint32_t field_0x10c;
+    uint8_t field_0x10c;
+    char pad_10d[1];
+    uint8_t field_0x10e;
+    char pad_10f[1];
     float field_0x110;
     float field_0x114;
     char pad_118[8];
@@ -7628,7 +7729,8 @@ struct YmMenuShape {
     char pad_0[20];
     uint32_t field_0x14;
     char pad_18[8];
-    uint32_t field_0x20;
+    uint16_t field_0x20;
+    uint16_t field_0x22;
     uint16_t field_0x24;
     uint16_t field_0x26;
     char pad_28[20];
@@ -7736,7 +7838,8 @@ struct YmScheduler {
     char pad_4[16];
     void * field_0x14;
     char pad_18[24];
-    uint16_t field_0x30;
+    uint8_t field_0x30;
+    char pad_31[1];
     uint16_t field_0x32;
     uint16_t field_0x34;
     uint32_t field_0x36;
