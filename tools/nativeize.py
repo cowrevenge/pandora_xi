@@ -1519,6 +1519,35 @@ def callee_saved_reg_proved(entry, name, reg):
     return out
 
 
+# PASS 102: the same word, spelled by the entry binding. A Ghidra lift opens with
+# `const uint32_t sp0 = g->esp;` and then reads the caller's words through g->esp, so at the callee's entry
+# the two names ARE one value. build/price_gesp_102.py measured the live panel: 187 parameter answers are
+# written this way against 9 the pass-93 pattern already caught, and 68 rows open on it. Admitted ONLY for a
+# callee whose own lifted unit states that binding, so a unit keeping a different sp0 cannot be mistaken for
+# the guest stack. Same discipline as pass 93: one aligned 32-bit read, at least 4, no register, no
+# computed base.
+_SP_READ102 = re.compile(r"rd\d+\(\s*(?:\(uint32_t\)\s*)?\(?\s*g\s*->\s*esp\s*\+\s*"
+                         r"(0x[0-9a-fA-F]+|\d+)u?\s*(?:\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*)?\)?\s*\)")
+_SP0_BIND102 = re.compile(r"(?:const\s+)?(?:uint32_t|CowU32)\s+sp0\s*=\s*g\s*->\s*esp\s*;")
+_GESP_ID = {}
+
+
+def _sp0_bound_to_esp(entry):
+    """Does THIS callee's own lift bind sp0 to g->esp? Read from the lifted unit (vendor stays read only)."""
+    if entry in _GESP_ID:
+        return _GESP_ID[entry]
+    out = False
+    try:
+        p = os.path.join(LIFTED, 'cow_%s.c' % entry)
+        if os.path.exists(p):
+            t = re.sub(r'/\*.*?\*/', ' ', open(p, encoding='utf-8', errors='replace').read(), flags=re.S)
+            out = bool(_SP0_BIND102.search(t))
+    except Exception:                                            # noqa: BLE001
+        out = False
+    _GESP_ID[entry] = out
+    return out
+
+
 _FRAME93 = {}
 _SP_READ93 = re.compile(r"rd\d+\(\s*(?:\(uint32_t\)\s*)?\(?\s*sp0\s*\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*(?:\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*)?\)?\s*\)")
 
@@ -1547,6 +1576,9 @@ def callee_param_frame_offset(entry, name):
         rhs = src.get(name)
         if rhs and _sourced_from_stack(rhs):
             m = _SP_READ93.search(rhs)
+            if m is None and _sp0_bound_to_esp(entry):
+                # PASS 102: the entry-binding spelling of the same word, gated on the callee's own binding
+                m = _SP_READ102.search(rhs)
             if m:
                 # PASS 93 (widened after residual_93.py read the adapter): the lifted units spell the
                 # word as a SUM of constants - `rd32((uint32_t)(sp0 + 4u + 0x4u))` - so both are parsed
