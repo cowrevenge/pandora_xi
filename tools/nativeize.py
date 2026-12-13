@@ -1507,6 +1507,49 @@ def callee_saved_reg_proved(entry, name, reg):
     return out
 
 
+_FRAME93 = {}
+_SP_READ93 = re.compile(r"rd\d+\(\s*(?:\(uint32_t\)\s*)?\(?\s*sp0\s*\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*(?:\+\s*(0x[0-9a-fA-F]+|\d+)u?\s*)?\)?\s*\)")
+
+
+def callee_param_frame_offset(entry, name):
+    """PASS 93: does the callee's OWN adapter say this parameter is the word at [sp0 + N]?
+
+    A tail call is a jmp, so the frame the callee reads is the one this unit is standing in, and the only
+    question is which word each declared parameter names. The answer is not guessed from the name: it is
+    the statement the callee's lifted adapter makes about that parameter, and this file already reads
+    those statements (callee_param_sources restricts them to the callee's own declared parameter names, so
+    an unrelated local cannot invent evidence; _sourced_from_stack is the "came off the caller's frame"
+    test). This adds the offset, and admits ONE shape only - a 32-bit read of `sp0 + N`, N aligned and at
+    least 4, optionally plus a zero adjustment. Anything looser (a register in the expression, an
+    unaligned displacement, a computed base) returns None and the caller keeps refusing. Cached: the same
+    callee is asked from many call sites.
+    """
+    if not entry or not name or not re.fullmatch(r'[A-Za-z_]\w*', name):
+        return None
+    key = (entry, name)
+    if key in _FRAME93:
+        return _FRAME93[key]
+    out = None
+    try:
+        src = callee_param_sources(entry)
+        rhs = src.get(name)
+        if rhs and _sourced_from_stack(rhs):
+            m = _SP_READ93.search(rhs)
+            if m:
+                # PASS 93 (widened after residual_93.py read the adapter): the lifted units spell the
+                # word as a SUM of constants - `rd32((uint32_t)(sp0 + 4u + 0x4u))` - so both are parsed
+                # and added. Still no register, no computed base, still one 32-bit read of sp0.
+                def _num93(s):
+                    return int(s, 16) if s.lower().startswith('0x') else int(s)
+                off = _num93(m.group(1)) + (_num93(m.group(2)) if m.group(2) else 0)
+                if off >= 4 and off % 4 == 0 and off < 0x10000:
+                    out = off
+    except Exception:                                          # noqa: BLE001
+        out = None
+    _FRAME93[key] = out
+    return out
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None):
@@ -1761,6 +1804,27 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                           '%s of the %d word(s) this site pushed)'
                           % (pn, _off58, _k58 if _k58 is not None else 'an unaligned offset',
                              len(pushed)))
+        # PASS 93: a tail call is a jmp, so [esp+0xN] at the callee's entry is [sp0+0xN] of THIS unit's
+        # own frame - the reading pass 78 already makes for a name spelled arg_0xN. The residue names the
+        # same words with the callee's own words (arg1, param_1), and the callee's adapter says where they
+        # come from (`const uint32_t arg1 = rd32(sp0 + 0x4u);`), which is the evidence the frame route
+        # needs. Only on a tail call, only with the statement, and the frame buffer's span moves with the
+        # access or the call compiles and reads past the end of pnx_frame at runtime.
+        if tail_frame and frame is not None and callee_entry:
+            _off93 = callee_param_frame_offset(callee_entry, pn)
+            if _off93 is not None:
+                _sp93, _used93 = frame
+                vals.append('xi_ld32(pnx_sp0 + (%d))' % _off93)
+                if _off93 + 4 > _sp93[1]:
+                    _sp93[1] = _off93 + 4
+                if _off93 < _sp93[0]:
+                    _sp93[0] = _off93
+                _used93[0] = True
+                notes.append('gives the callee its stack argument %s by reading [sp0+0x%x] of THIS '
+                             'unit\'s own frame: the call is a tail call, so esp was never touched, and '
+                             'the callee\'s own adapter assigns that parameter from sp0+0x%x'
+                             % (pn, _off93, _off93))
+                continue
         return None, 'callee parameter %s is neither a register slot we model nor a call argument' % pn
     # The callee DECLARED these parameters. A value that is a pointer by our own type claim must
     # cross to the integer the callee asked for, and a pointer parameter wants the boundary form -
@@ -4305,13 +4369,32 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 pool = [v for k, v in (('ecx', regvals.get('ecx')), ('edx', regvals.get('edx')))
                         if v is not None and not (ent.get('self') and k == 'ecx')]
                 if need > len(pool):
-                    problems.append('callee 0x%x declares %d positional input(s), the %s call '
-                                    'supplies %d' % (tgt, declared, helper, len(supplied)))
-                    return None
-                supplied = pool[:need] + supplied
-                hazards.append('0x%x: %s passed %d argument(s) in registers; the native call '
-                               'passes them positionally because that is what the callee declares'
-                               % (tgt, helper, need))
+                    # PASS 93: for a register-passing call (a tail call, a call_regs or a fastcall) this refusal
+                # used to be the last word, but a jmp carries no
+                    # push list at all - the words the callee reads are still in this unit's frame, and its
+                    # own header declares the positions. So the row goes to the argument filler, which
+                    # names each one from the callee's declaration or refuses with its own reason; the
+                    # refusal stays wherever the header cannot even cover what the counter demands, and for
+                    # every other helper nothing changes.
+                    _hdr93 = (callee_params(ent.get('header'), ent.get('name'))
+                              if helper in ('cow_tailcall', 'cow_call_regs', 'cow_fastcall')
+                              else None)
+                    if not (_hdr93 is not None and len(_hdr93) >= declared):
+                        problems.append('callee 0x%x declares %d positional input(s), the %s call '
+                                        'supplies %d' % (tgt, declared, helper, len(supplied)))
+                        return None
+                    hazards.append(
+                        '0x%x: a tail call carries no push list and the registry counts %d input(s) for '
+                        '%s against the %d value(s) the site names, so the %d deficit position(s) (%s) '
+                        'are named from the callee\'s own header by the argument filler - which refuses '
+                        'this call if it cannot name one of them' % (
+                            tgt, declared, ent.get('name') or ('0x%08x' % tgt), len(supplied),
+                            need, ', '.join(_hdr93[len(supplied):])[:150]))
+                else:
+                    supplied = pool[:need] + supplied
+                    hazards.append('0x%x: %s passed %d argument(s) in registers; the native call '
+                                   'passes them positionally because that is what the callee declares'
+                                   % (tgt, helper, need))
         # Pass 32: the registry counters, the callees header and its adapter do not always count the same
         # list, and the callee is the authority on which of the call sites values are its arguments.
         declared, _ar_hazard, _selector_present, _drop_object = \
@@ -4360,7 +4443,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 # pre-empting it, but only where the callee's declaration covers the positions the
                 # counter demands, and only for the positional helper family this reading is about.
                 _delegate91 = (_osplit is None and len(supplied) < _keep_n and _hdr is not None
-                               and len(_hdr) >= _keep_n and helper in OVERSUPPLY_HELPERS)
+                               and len(_hdr) >= _keep_n
+                               # PASS 93: cow_tailcall is not in the positional family (a jmp has no
+                               # argument list to read left-to-right), which is precisely why it belongs in
+                               # this delegation: the site CANNOT carry the words, and the callee's own
+                               # header is the only place they can be named from. The filler still refuses
+                               # the call when a position is unnameable.
+                               and (helper in OVERSUPPLY_HELPERS or helper == 'cow_tailcall'))
                 if _osplit is None:
                     if not _delegate91:
                         problems.append(
@@ -4431,7 +4520,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # resolve against the call site and nothing else.
         _conv = conv_args(ent, supplied, tgt, helper, regvals, selector_present=_selector_present,
                           reg_fallback=_machine_reg_input, pushed=list(explicit),
-                          tail_outs=_tail_outs)
+                          tail_outs=_tail_outs,
+                          # PASS 93: this is the path that made a tail call and never told the filler it
+                          # was one, so the frame route pass 78 built for tail bridges could not fire here
+                          # and an arg_0xN position died at 'no pushed word behind it' with zero words to
+                          # look in. A cow_tailcall site has no push list by construction.
+                          tail_frame=(helper == 'cow_tailcall'))
         if _conv is None:
             for _k57 in [k for k in in_regs if k not in _inreg_snapshot]:
                 del in_regs[_k57]
