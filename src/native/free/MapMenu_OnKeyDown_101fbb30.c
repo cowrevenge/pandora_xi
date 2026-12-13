@@ -1,0 +1,175 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fbb30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "MapMenu_OnKeyDown_101fbb30.h"
+#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "YkWndImage_SetAnimeCursor_101efc60.h"
+#include "YkWndMapMain_Close_101fa420.h"
+#include "YkWndMapMain_DisableMarkEdit_101f8a00.h"
+#include "YkWndTrack_YkWndTrack_DestroyMenu_101fb950.h"
+#include "YkWndTrack_YkWndTrack_GetCurEntry_101fb400.h"
+#include "YkWndTrack_YkWndTrack_wraps_CloseDrawMenu_101fb9a0.h"
+#include "YmSePlayBeep_10037c50.h"
+#include "get_font_by_index_101c8c30.h"
+
+void MapMenu_OnKeyDown(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+double d5;
+    double d6;
+    double d7;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t22;
+    uint32_t t23;
+    uint32_t t24;
+    uint32_t t25;
+    uint32_t t26;
+    uint32_t t27;
+    uint32_t t28;
+    uint32_t t29;
+    uint32_t t3;
+    uint32_t t30;
+    uint32_t t31;
+    uint32_t t32;
+    uint32_t t33;
+    uint32_t t34;
+    uint32_t t35;
+    uint32_t t36;
+    uint32_t t37;
+    uint32_t t38;
+    uint32_t t4;
+    uint32_t t8;
+    uint32_t t9;
+    if (arg_0x4 != 5u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+        goto L_101fbc63;
+    }
+    if ((uint32_t)(int16_t)arg2 == 1u) goto L_101fbbf4;
+    if ((uint32_t)(int16_t)arg2 != 2u)
+    {
+        edx = in_edx;
+        goto L_101fbc53;
+    }
+    t1 = (XI_GLOBAL(uint32_t, 0x10663894u));
+    xi_st16(XI_PTR(unsigned char *, t1) + (112), (uint16_t)(0xffffu));
+    xi_st8(XI_PTR(unsigned char *, t1) + (100), (uint8_t)(1u));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    (YkWndTrack_YkWndTrack_wraps_CloseDrawMenu(edx), 0u);
+    t2 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
+    t3 = (XI_GLOBAL(uint32_t, 0x106218b8u));
+    t4 = (XI_GLOBAL(uint32_t, 0x106218b4u));
+    arg_0x4 = (uint32_t)(t2);
+    d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u)));
+    d6 = (double)(float)xi_fr(pnx_fcw, d5 + d5);
+    d7 = (double)(float)xi_fr(pnx_fcw, d5 * (double)(XI_GLOBAL(uint32_t, 0x1032a3a0u)));
+    t8 = (XI_GLOBAL(uint32_t, 0x10663888u));
+    (YkWndMapMain_DisableMarkEdit(XI_CAST(unsigned char *, t8), cow_f2bits(d7), cow_f2bits(d6), machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx), 0u);
+    t9 = in_ecx;
+    t10 = (XI_GLOBAL(uint32_t, 0x10663888u));
+    xi_st16(XI_PTR(unsigned char *, t10) + (22), (uint16_t)(7u));
+    *out_edx = t10;
+    t11 = (get_font_by_index(9u, &pnx_callee_eax), 0u);
+    t12 = machine_edx;
+    *out_edx = t12;
+    (YkWndImage_SetAnimeCursor((XI_GLOBAL(uint32_t, 0x10663888u)), t11, eax, (XI_GLOBAL(uint32_t, 0x10663888u)), edx), 0u);
+    t13 = machine_edx;
+    t14 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))) + (8));
+    (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t14, 0u, t13, &pnx_callee_edx), 0u);
+    t15 = machine_edx;
+    t16 = xi_ld32(self + (8));
+    *out_edx = t15;
+    t17 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t16, 1u, t16, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t18 = machine_edx;
+    *out_edx = t18;
+    return;
+L_101fbbf4: ;
+    *out_edx = in_edx;
+    t19 = (XI_GLOBAL(uint32_t, 0x10663894u));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t20 = YkWndTrack_YkWndTrack_GetCurEntry(XI_CAST(struct YkWndTrack *, t19), t19);
+    t21 = in_ecx;
+    t22 = machine_edx;
+    if (t20 == 0u)
+    {
+        edx = t22;
+        goto L_101fbc53;
+    }
+    eax = t20;
+    ecx = t21;
+    t23 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+    *out_ecx = ecx;
+    *out_edx = t23;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f93c0u)(t23);
+    t25 = in_ecx;
+    t26 = machine_edx;
+    if ((uint8_t)t24 != 0u)
+    {
+        eax = t24;
+        edx = t26;
+        goto L_101fbc2c;
+    }
+    eax = t24;
+    ecx = t25;
+    edx = t26;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    t27 = machine_edx;
+    t28 = xi_ld32(self + (8));
+    *out_edx = t27;
+    t29 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t28, 1u, t28, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t30 = machine_edx;
+    *out_edx = t30;
+    return;
+L_101fbc2c: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t31 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038502cu, edx, 0u, &pnx_callee_edx), 0u);
+    t32 = machine_edx;
+    *out_edx = t32;
+    t33 = (YkWndTrack_YkWndTrack_DestroyMenu(eax, edx), 0u);
+    t34 = machine_edx;
+    *out_edx = t34;
+    (YkWndMapMain_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))), 0u, (XI_GLOBAL(uint32_t, 0x10663888u)), machine_edx, machine_edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t35 = machine_edx;
+    edx = t35;
+L_101fbc53: ;
+    t36 = xi_ld32(self + (8));
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t37 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t36, 1u, t36, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t38 = machine_edx;
+    eax = t37;
+    edx = t38;
+L_101fbc63: ;
+    *out_edx = edx;
+    return;
+}

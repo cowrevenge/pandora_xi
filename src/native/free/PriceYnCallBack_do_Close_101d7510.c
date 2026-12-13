@@ -1,0 +1,108 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d7510.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "PriceYnCallBack_do_Close_101d7510.h"
+#include "BetYnCallBack_shared_step_101d75d0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a_101d7600.h"
+#include "auction_do_send_0x04E_auc_b_100dfad0.h"
+
+void PriceYnCallBack_do_Close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t17;
+    uint32_t t18;
+    uint32_t t19;
+    uint32_t t2;
+    uint32_t t20;
+    uint32_t t21;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = BetYnCallBack_shared_step(1u);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    if ((uint8_t)arg2 == 0u)
+    {
+        eax = t1;
+        edx = t3;
+        goto L_101d7555;
+    }
+    eax = t1;
+    edx = t3;
+    if ((int32_t)eax < 0) goto L_101d7559;
+    t4 = xi_ld8(XI_PTR(unsigned char *, arg1) + (11)) == 0u;
+    t5 = xi_ld8(XI_PTR(unsigned char *, arg1) + (10));
+    *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t7 = auction_do_send_0x04E_auc_b(eax, t5, t6, t4, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t8 = machine_edx;
+    *out_edx = t8;
+    t9 = ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
+    t10 = machine_edx;
+    eax = t9;
+    edx = t10;
+L_101d757c: ;
+    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663440u))) + (4), (uint8_t)(0u));
+    if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0u)
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
+    }
+    t15 = (XI_GLOBAL(uint32_t, 0x10664520u));
+    t16 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664520u))) + (8));
+    xi_st8(XI_PTR(unsigned char *, t15) + (58), (uint8_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, t15) + (20), (uint32_t)(0u));
+    *out_edx = t16;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t17 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t16, 1u, t15, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t18 = machine_edx;
+    t19 = (t17 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (10));
+    *out_eax = t19;
+    *out_edx = t18;
+    t20 = (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a(t19, eax, (XI_GLOBAL(uint32_t, 0x10663444u)), edx), 0u);
+    t21 = machine_edx;
+    *out_edx = t21;
+    return;
+L_101d7555: ;
+    if ((int32_t)eax >= 0) goto L_101d7566;
+L_101d7559: ;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x6du, 0u, edx, 0x6du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+L_101d7566: ;
+    t11 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (8));
+    *out_eax = t11;
+    t12 = (XI_GLOBAL(uint32_t, 0x10663740u));
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    t13 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t11, 0u, t12, &pnx_callee_edx), 0u);
+    t14 = machine_edx;
+    eax = t13;
+    edx = t14;
+    goto L_101d757c;
+}
