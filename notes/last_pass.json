@@ -1,32 +1,32 @@
 {
-  "class": "pass 112 bridge surplus proved by the callees own declaration (+19), pass 113 tail-call register outputs admitted by the union of two proofs (+33)",
-  "native_delta": 52,
+  "class": "pass 114 bridge arity stopped counting the callees x87 plumbing (+70), pass 115 a void tail callee can still supply the return value (+26)",
+  "native_delta": 96,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 159,
-  "units_released": 52,
-  "withdrawn": 1,
+  "rows_asked": 149,
+  "units_released": 96,
+  "withdrawn": 0,
   "measured": {
-    "pass112": "priced 60 rows: 44 admissible by the declaration, 15 fail closed on a mixed plain/arg_0xN parameter list, 1 no header; 19 released; 7 arms PASS after the first patch was found to fire on nothing (the bridge decides in bridge_sub, not conv_args); can-fail 44 byte-identical, no-drift 25 gold, compile 38 attempts 0 failing",
-    "pass113": "priced 99 rows with the shipping authorities: 16 covered by both proofs together (the population the rule owns), 25 uncovered on eax; 34 emit clean, 34/34 attributable, 33 released; 7 arms PASS; can-fail 44 byte-identical, no-drift 25 gold, compile 68 attempts 0 failing; the pass-92 save/restore rescue measured 0 and was not shipped",
-    "instruments": "three arm bugs fixed and made into standing rules: read hazards in the call that produced them (UNIT_HAZARDS is cleared by the next render), shape-check only rows the rule admits, and let a downstream refusal count as the rule working",
-    "judge": "queue draining in the background; store gold 4,874, trusted 4,855; LNK2019 unresolved externals is the named blocker"
+    "pass114": "80 live rows; 76 explained by exactly one group (the three names fill_reg_tail supplies at :1971); 70 released; 7 arms PASS - predicate includes look-alikes (in_st, pnx_stx, out_top, st, top) counted 0; can-fail 45 byte-identical; no-drift 25 gold; compile 140 attempts 0 failing; the two groups that measured 0 (bare regs, sp0) were left out",
+    "pass115": "28 live rows; 18 by the declared-out_eax proof, 10 by never-writes-eax; 26 released; 7 arms PASS; 2 f64 rows left refused for the float rule; x64 caught a wrong in_return on 2 rows and the fix was the files own splice-time guard at :5604",
+    "dependency_lane": "152 live rows name a non-native callee; the 41 askable callees shipped 0, and their blockers are 41 distinct mechanisms (largest 4) - closed again, with the instrument kept",
+    "board": "native 20,602 / 21,505 = 95.8%; x64 errors 0; pointer-width 0; x86 errors 0; DLL LINKED (21,661 objects); judged gold 4,846 on the board, queue draining"
   },
   "board": {
-    "native": 20478,
+    "native": 20602,
     "universe": 21505,
-    "native_pct": 95.2,
+    "native_pct": 95.8,
     "judged_gold": 4846,
-    "dll": "LINKED (21,414 objects)",
+    "dll": "LINKED (21,661 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20656
+    "units_on_disk": 20780
   },
-  "findings": "Two classes closed on the same shape of insight: the file already contained the PROOFS, in separate places, and each station demanded that one proof cover everything alone. Pass 112 trusts the callees own declaration to say which pushed words are read, so a surplus above the highest position is dead weight; pass 113 admits the union of the declared-out_ proof and the never-written proof instead of requiring either alone. Pass 112 also produced the sharpest instrument lesson of the session: a rule can be applied, compile, pass its markers and fire on NOTHING, because the station that decides lives elsewhere - measure the firing before believing the patch. And an arm must read what it claims to check: module-level hazard accumulators are cleared by the next render, and a still-refused row may be refused downstream by a different mechanism, which is evidence FOR the rule, not against it.",
-  "choices": "Kept both rules fail-closed: the bridge refuses when the callee mixes plain parameters with arg_0xN positions (the declaration does not determine the mapping) or has no header; the tail rule requires the union to cover EVERY owed register, so a half-known tail is still refused. Did not ship the pass-92 save/restore hypothesis after it measured 0 rows, and did not force-open the reverse tail-return (24 rows, needs a new emission) to inflate this passes count. Rule and release committed and pushed separately, remote verified each time; the judge store copied with the release. Native and judged kept as two numbers.",
-  "next": "Re-run the live panel to see whether passes 112 and 113 unlocked free ships in other classes, then take the 29-row dynamic-esp class (esp as a value - the walk must model a runtime-computed stack probe) and the four remaining compile singletons, each a different mechanism (a float-typed field used with &, a call emitted with too many arguments, an undeclared dest, a uint8_t[84] passed where an integer is wanted). Keep the judge queue draining and fix its LNK2019 unresolved-externals blocker, the only thing holding judged gold while native climbs. Then the pass-107 typing tail: type CowCountedObj / CowCounter / the cow_counted_obj_h handle into types/fields.csv and regenerate classes.h and check32.c.",
-  "recorded_at": "2026-12-14 04:33 JST",
-  "recorded_at_commit": "51bebf41"
+  "findings": "Three of the four rules this leg (112, 113, 114, 115) are the SAME defect wearing different clothes: a station that PRE-JUDGES a decision an authority further down the pipeline already makes better. Pass 112 refused to drop a bridge surplus the callee's declaration proved; 113 refused a tail whose registers were covered by two complementary proofs; 114 counted as missing types the parameters the very next call fills; 115 refused a return value that two existing authorities determine. Each fix was to stop guessing above the authority and let it decide below. The pass also produced two instrument rules the hard way: a rule's helper must be switchable by its own control (an OFF mode that leaves half the rule running reports a weak rule where the arm is weak), and positional flags like in_return are not evidence when the file already has a splice-time check against the live text.",
+  "choices": "Kept every rule fail-closed and the population honest: 114 counts only the three names the filler supplies by name and skips the two groups that measured 0 in the class; 115 takes a void callee only on a proof, and the two f64 rows stay refused for the float rule; the 152-row dependency lane was re-measured and closed at 41 distinct mechanisms rather than prettied into one class. Rule and each release committed and pushed separately with the remote verified, judge store copied with every push. Native and judged kept as two numbers; the board re-run after 52+70+26 units rather than quoted from memory.",
+  "next": "Refresh the live panel after 114/115 and take the biggest remaining live class - the ~72 rows of 'guest plumbing left after rewrite' (guest call helper / runtime helper with a bare `Guest *g`), which is the largest single group now that the bridge and tail families have moved. Then the 58-row dynamic-esp class (esp as a value: a runtime-computed stack probe the walk cannot place), the 33-row 'indirect bridge with a LITERAL target survived', the 8-row 'assignment to a cast' (the fourth sibling of the pass-104/105/111 lvalue family), and the 13 'writes [sp0], the return address' rows. Keep the judge queue draining and fix its LNK2019 unresolved-externals blocker, the only thing holding judged gold while native climbs.",
+  "recorded_at": "2026-12-14 05:00 JST",
+  "recorded_at_commit": "9b3590e3"
 }
