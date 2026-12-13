@@ -93,6 +93,17 @@ def main():
             continue
         live.append(e)
     live = sorted(set(live))
+    # HENTRIES: re-ask an EXPLICIT list. The census is written by tools/nativeize.py and drops a row once the
+    # unit transpiles, so a row that failed the compile GATE (and was withdrawn to notes/PASSnn_LISTED.csv) has
+    # no census row left to select - which is exactly the population a later pass needs to retry after fixing a
+    # rule. Without this hook those rows are unreachable and the goal's "fail gets one more attempt" is silently
+    # unimplementable.
+    _forced = [x.strip().lower().replace('0x', '').lstrip('0').rjust(8, '0')
+               for x in os.environ.get('HENTRIES', '').split(',') if x.strip()]
+    if _forced:
+        live = [e for e in sorted(set(_forced))
+                if e not in disk and os.path.exists(os.path.join(LIFTED, 'cow_%s.c' % e))]
+        print('HENTRIES: re-asking %d explicit row(s)' % len(live))
     print('census rows naming the frame mechanism, not installed, not yet asked this pass: %d' % len(live))
     chunk = live[:CHUNK]
     if not chunk:
@@ -142,8 +153,12 @@ def main():
         reg = load(reg_path, {})
         removed = set()
         for e, kind, _d in fails:
-            if kind != 'compile':
-                continue
+            # withdraw on ANY gate failure, not only a compile failure. A unit the classifier calls a guest unit
+            # has no business sitting in src/native or the registry: the board counts it honestly because
+            # tools/status.py re-classifies what is on disk (tools/status.py:299), but it is still installed,
+            # linked into the DLL, and callable by name - and the row is listed with the vendor lift as its
+            # reference, so the tree should not claim it. (The first version withdrew only 'compile', which left
+            # src/native/free/Vec3_Length_3DNow_10070820.c installed with an 'sp0 slot' tell.)
             for dp, _d, fs in os.walk(NATIVE):
                 for f in fs:
                     if re.search(r'_%s\.[ch]$' % re.escape(e), f):
@@ -161,7 +176,7 @@ def main():
             for e, kind, detail in fails:
                 w.writerow([e, kind, detail or 'compile_gate x64+x86',
                             'vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c' % e])
-        print('withdrew %d compile-failing unit(s); listed %d' % (len(removed), len(fails)))
+        print('withdrew %d gated-failure unit(s); listed %d' % (len(removed), len(fails)))
     rel = load(REL, [])
     seen = {str(x).lower().lstrip('0').rjust(8, '0') for x in rel}
     rel += [e for e in keeps if e.rjust(8, '0') not in seen]
