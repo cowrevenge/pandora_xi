@@ -1,0 +1,37 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100929a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiAtelBuff_CopyAllSPos_100929a0.h"
+#include "XiAtelBuff_CopyAllPos_10092c20.h"
+
+void XiAtelBuff_CopyAllSPos(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 36u)));
+;
+      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 40u)));
+;
+      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 44u)));
+;
+      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 52u)));
+;
+      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 56u)));
+;
+      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 60u)));
+;
+      (XiAtelBuff_CopyAllPos(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

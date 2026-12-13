@@ -1,0 +1,20 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10015480.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "Camera_BuildProjection_10015480.h"
+#include "YmDB_set_perspective_projection_10015490.h"
+
+void Camera_BuildProjection(uint32_t in_eax, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (YmDB_set_perspective_projection(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))), 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}

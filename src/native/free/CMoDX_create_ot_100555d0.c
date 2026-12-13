@@ -1,0 +1,31 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100555d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CMoDX_create_ot_100555d0.h"
+#include "CMoOT_ctor_100552a0.h"
+#include "Mem_AllocDefault_1002c890.h"
+#include "OtLink_Init_10055300.h"
+
+void CMoDX_create_ot(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    iVar1 = (Mem_AllocDefault(24u, 0u, 0u, &pnx_callee_edx), 0u);
+      if (iVar1 == 0) {
+        XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)(0);
+;
+      }
+      else {
+        XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)((CMoOT_ctor(in_ecx, 0u, 0u, &pnx_callee_eax), 0u));
+;
+      }
+      (OtLink_Init(XI_CAST(unsigned char *, in_ecx), 512u, 0u, 1140850688u, 1140850688u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+      ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10074cc0u)(268785184u, 12u);
+      return;
+/* COW_LIFTED END */
+}
