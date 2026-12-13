@@ -1411,6 +1411,62 @@ def callee_param_proved_unused(callee, entry, name):
     return not other
 
 
+def callee_param_written_first(callee, entry, name):
+    """PASS 91: does the callee's OWN generated unit assign this parameter before it reads it?
+
+    The claim needed by the arity rule is narrower than "the callee ignores it": a callee that overwrites
+    a parameter before the first read also makes the value the call passes unreachable, which is the only
+    thing a typed zero has to be safe against. Evidence is the callee's installed unit - the same source
+    callee_param_proved_unused uses, and for the same reason: it is the text this toolchain wrote from the
+    callee's own semantics, so what it does with a name is a fact, not an assumption.
+
+    Only the BODY is scanned (the definition line is cut at its opening brace), so the parameter
+    declaration does not count as a use. FAIL CLOSED: no header, no unit file, no parseable definition,
+    or any mention that is not an assignment before the first assignment - including `&name`, which would
+    let somebody else read it - and the caller keeps refusing.
+    """
+    if not callee or not entry or not name:
+        return False
+    nm = callee.get('name') or ''
+    p = _header_index().get(callee.get('header') or '')
+    dirs = [os.path.dirname(p)] if p else []
+    dirs.append(NATIVE)
+    src = None
+    for d in dirs:
+        if not d or not os.path.isdir(d):
+            continue
+        for f in os.listdir(d):
+            if f.endswith('_%s.c' % entry) and (not nm or f.startswith(nm)):
+                src = os.path.join(d, f)
+                break
+        if src:
+            break
+    if not src:
+        return False                                       # cannot see it, cannot claim it
+    try:
+        t = open(src, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return False
+    t = re.sub(r'/\*.*?\*/', ' ', t, flags=re.S)
+    t = re.sub(r'//[^\n]*', ' ', t)
+    m = re.search(r'(?m)^[\w \t\*]*\b%s\s*\([^)]*\)\s*\{' % re.escape(nm), t)
+    if not m:
+        return False                                       # cannot tell declaration from use
+    body = t[m.end():]
+    first_write = None
+    first_read = None
+    for hit in re.finditer(r'(?<![\w.])%s\b' % re.escape(name), body):
+        after = body[hit.end():hit.end() + 8].lstrip()
+        if re.match(r'(?:=|\+=|-=|\*=|/=|&=|\|=|\^=|<<=|>>=|\+\+|--)(?!=)', after):
+            first_write = hit.start()
+            break                                      # where it is first written is all we need
+        if first_read is None:
+            first_read = hit.start()
+    if first_write is None:
+        return False                                   # never assigned: the call owns its value
+    return first_read is None or first_write < first_read
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
                   pushed=None, tail_outs=None, tail_frame=False, frame=None):
@@ -1624,6 +1680,28 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                              'at [esp+0x%x]: element %d of the helper\'s list, because the LAST one '
                              'pushed is the FIRST argument (vendor layout/cow_call.h)'
                              % (pn, _off58, _k58))
+                continue
+            # PASS 91: the deficit positions the callee declares but this site does not carry. The
+            # pushed-word reading above is the evidence; when there is no word behind the name, the next
+            # best evidence is the callee's OWN installed unit: if it assigns that parameter before any
+            # read of it, the value the call carries cannot reach a branch, a store or a return, so a
+            # typed zero is a statement about that text and not a guess. Fail closed - unproved, or no
+            # unit file, and the row keeps the refusal below with its existing wording.
+            if callee and callee_param_written_first(callee, callee_entry, pn):
+                _ty91 = (ptypes[_ti] if ptypes and _ti < len(ptypes) else '') or ''
+                if not _ty91:
+                    _all91 = callee_param_types(callee.get('header'), callee.get('name')) or []
+                    _ty91 = (_all91[len(_all91) - len(tail) + _ti]
+                             if _all91 and len(_all91) >= len(tail) else '') or ''
+                _ty91 = _ty91.strip()
+                if _ty91.endswith('*'):
+                    vals.append('(%s)0' % _ty91[:-1].strip())
+                else:
+                    vals.append('0u')
+                notes.append(
+                    'gives the callee its stack argument %s a typed zero: its own unit assigns that '
+                    'parameter before any read of it%s, so the value this call carries cannot reach a '
+                    'branch, a store or a return' % (pn, (' (declared %s)' % _ty91) if _ty91 else ''))
                 continue
             return None, ('callee parameter %s has no pushed word behind it ([esp+0x%x] needs element '
                           '%s of the %d word(s) this site pushed)'
@@ -4220,22 +4298,42 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        len(supplied)))
             else:
                 _osplit = oversupply_split(helper, _keep_n, supplied)
+                # PASS 91: the under-supply direction used to be refused HERE, on the theory that the
+                # site owes values. Measured, it does not always: the callee's own header declares the
+                # positions, and fill_reg_tail names them from the pushed words, the register slots, or -
+                # for a parameter the callee writes before reading - a typed zero, and refuses with its
+                # own precise reason when it cannot. So hand the row to that machinery instead of
+                # pre-empting it, but only where the callee's declaration covers the positions the
+                # counter demands, and only for the positional helper family this reading is about.
+                _delegate91 = (_osplit is None and len(supplied) < _keep_n and _hdr is not None
+                               and len(_hdr) >= _keep_n and helper in OVERSUPPLY_HELPERS)
                 if _osplit is None:
-                    problems.append('callee 0x%x declares %d input(s), the call site supplies %d (%s)'
-                                    % (tgt, declared, len(supplied), helper))
-                    return None
+                    if not _delegate91:
+                        problems.append(
+                            'callee 0x%x declares %d input(s), the call site supplies %d (%s)'
+                            % (tgt, declared, len(supplied), helper))
+                        return None
+                    _osplit = (list(supplied), [])
+                    hazards.append(
+                        '0x%x: the call site carries %d value(s) and the registry counts %d input(s) for '
+                        '%s, whose own header declares %d parameter(s) - the %d deficit position(s) (%s) '
+                        'are named from that declaration by the argument filler, which refuses this call '
+                        'if it cannot name one of them' % (
+                            tgt, len(supplied), declared, ent.get('name') or ('0x%08x' % tgt), len(_hdr),
+                            _keep_n - len(supplied), ', '.join(_hdr[len(supplied):])[:150]))
                 supplied, _odrop = _osplit
-                hazards.append(
-                    '0x%x: the call site carries %d value(s) but %s declares %d input(s)%s, so the native '
-                    'call passes the leading %d - the helper list is left-to-right in C source order '
-                    '(vendor layout/cow_call.h: the LAST one pushed in the assembly is the FIRST '
-                    'argument), which makes this a reading of the callee and not a trim. The %d dropped '
-                    'value(s) (%s) are words the guest pushed that this callee does not read as '
-                    'parameters; who pops them is now the C compiler, as it already is for cow_call_regs'
-                    % (tgt, len(supplied) + len(_odrop), ent.get('name') or ('0x%08x' % tgt), declared,
-                       (' and its header declares %d parameter(s)' % _hdr_n)
-                       if _hdr_n is not None else '', _keep_n, len(_odrop),
-                       ', '.join(v[:24] for v in _odrop)[:150]))
+                if not _delegate91:
+                    hazards.append(
+                        '0x%x: the call site carries %d value(s) but %s declares %d input(s)%s, so the native '
+                        'call passes the leading %d - the helper list is left-to-right in C source order '
+                        '(vendor layout/cow_call.h: the LAST one pushed in the assembly is the FIRST '
+                        'argument), which makes this a reading of the callee and not a trim. The %d dropped '
+                        'value(s) (%s) are words the guest pushed that this callee does not read as '
+                        'parameters; who pops them is now the C compiler, as it already is for cow_call_regs'
+                        % (tgt, len(supplied) + len(_odrop), ent.get('name') or ('0x%08x' % tgt), declared,
+                           (' and its header declares %d parameter(s)' % _hdr_n)
+                           if _hdr_n is not None else '', _keep_n, len(_odrop),
+                           ', '.join(v[:24] for v in _odrop)[:150]))
         callee_headers.add(ent['header'])
         # the hook registers a parameter on the caller's signature; if the call is then declined for
         # another reason it must not stay, or the emitted signature and the shim's marshalling change
