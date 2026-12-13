@@ -4574,6 +4574,34 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 hazards.append('tail call to 0x%x (%s): the callee produced the value this unit '
                                'returns, so the native form returns it' % (tgt, ent['name']))
                 return 'return %s' % _call
+            # PASS 95: the callee produced a value this unit does not return. That direction is not a
+            # guess and never was - the judge says so in its own table (vendor
+            # tools/cow/judge2.py:95 `RET_KINDS = {"void": (0xFFFFFFFF, 1), ...}`): for a void contract
+            # EVERY bit of eax is unread, so the value the callee left there cannot be observed through
+            # this unit's return, which is exactly how the guest discarded it (nobody reads the eax of a
+            # void call). Emit the same shape the void/void case above already ships on.
+            if _cret in ('u8', 'u16', 'u32', 'u64', 'strict') and ret_kind == 'void':
+                if in_return:
+                    # the lift wrote `return cow_tailcall(...)`, and `return <value call>;` in a VOID
+                    # function is exactly what C99 6.8.6.4 forbids - so here the native form is just the
+                    # call, and the surrounding return the text already has supplies the rest. Same shape
+                    # the void/void case above ships on.
+                    hazards.append(
+                        'tail call to 0x%x (%s): written inside the units own return, and this unit\'s '
+                        'contract is void, so the native form is just the call (the judge reads no bits of '
+                        'eax for a void return, judge2.RET_KINDS["void"] = (0xFFFFFFFF, 1))'
+                        % (tgt, ent['name']))
+                    return _call
+                hazards.append(
+                    'tail call to 0x%x (%s): the callee returns %s but this unit\'s contract is void, so '
+                    'the native form is the call followed by a bare return - the judge reads no bits of '
+                    'eax for a void return (judge2.RET_KINDS["void"] = (0xFFFFFFFF, 1)), which is the same '
+                    'thing the guest did with it' % (tgt, ent['name'], _cret))
+                return '%s; return' % _call
+            # The other direction stays refused: `RET_KINDS["u32"]` compares all 32 bits of eax, and a
+            # callee that declares void hands us none of them - any value here is the guess this comment
+            # has always called it. Admitting it needs a register-survival proof plus the shim-seeded
+            # out_eax, which is a different rule.
             # 74 of the ready targets are void; a void callee cannot hand us the u32 our contract
             # promises, because the guest read that from eax after the callee's ret - and a native
             # unit has no such register left to read. Shipping it would look fine until a judge state
