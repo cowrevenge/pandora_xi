@@ -1,0 +1,2 @@
+entry,reason,evidence,vendor_lift_reference
+102f7710,compile,D:\Projects\Working\cowrevenge\pandora_xi\src\native\free\D3DX_png_crc_read_102f7710.c:18:68: error: expression is not assignable | D:\Projects\Working\cowrevenge\pandora_xi\src\native\free\D3DX_png_crc_read_102f7710.c:18:68: error: expression is not assignable,vendor/cow_ffxi_disassembly/src/lifted/cow_102f7710.c

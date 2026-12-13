@@ -96476,6 +96476,36 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "100acea0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "XiDoorActor_SetDoorSlide_100acea0.h",
+  "n_in": 8,
+  "n_outs": 3,
+  "n_plain": 3,
+  "n_stack": 1,
+  "name": "XiDoorActor_SetDoorSlide",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "100acef0": {
   "arg_types": [
    "unsigned char *",
@@ -433018,6 +433048,29 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "10307d94": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "D3DX_make_odither_array_10307d94.h",
+  "n_in": 2,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "D3DX_make_odither_array",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10307df6": {
   "arg_types": [

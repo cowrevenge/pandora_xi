@@ -3314,11 +3314,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     continue
                 if op in _ST and len(args) != 2:
                     return None, 'frame write with the wrong number of arguments'
-                if off == 0 and root == 'sp':
-                    return None, 'touches [sp0], the return address'
+                if off == 0 and root == 'sp' and op in _ST:
+                    # PASS 103: only the WRITE still refuses. Repointing the return is something the
+                    # original did to the real frame; this unit would be writing a parameter copy and the
+                    # change would be lost rather than recorded, which is what the refusal protected.
+                    return None, 'writes [sp0], the return address'
                 if root == 'sp':
                     frame_used[0] = True
-                if root == 'sp' and off > 0:
+                # PASS 103: `off >= 0`, so a read of [sp0] takes the route its neighbours at sp0+4
+                # already use - registered as frame_args[0] and seeded by the shim with
+                # rd32(g->esp + 0x0u), which is exactly the word the machine reads at that address.
+                # Measured (build/price_sp0ret_103.py): 50 live rows are gated on the line above, 12 of
+                # them READ only and are opened here, 18 WRITE and stay refused by design, 20 are blocked
+                # by something else and are not claimed.
+                if root == 'sp' and off >= 0:
                     ctype = ('float' if op in ('rdf32', 'wrf32')
                              else 'double' if op in ('rdf64', 'wrf64', 'rdf80', 'wrf80')
                              else 'uint32_t')
