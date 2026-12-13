@@ -1,0 +1,89 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031ddae.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "free_cintrindisp1_1031ddae_1031ddae.h"
+
+uint32_t free_cintrindisp1_1031ddae(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[800];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 760;
+double d11;
+    double d6;
+    uint32_t eax;
+    uint32_t ebx;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    double x0;
+    ;
+    double xin0 = xi_st(pnx_st, pnx_top, 0);
+;
+    switch (pnx_entry)
+    {
+    case 0x1031ddcdu: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031ddcd;
+    case 0x1031dde0u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; ebx = machine_ebx; x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031dde0;
+    default: break;
+    }
+E_1031ddae:
+    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
+    xi_st32(pnx_sp0 + (-728), (uint32_t)(in_ebx));
+    xi_st16(pnx_sp0 + (-168), (uint16_t)((uint16_t)pnx_fcw));
+    t1 = (XI_GLOBAL(uint32_t, 0x103d3810u));
+    if (t1 == 0u)
+    {
+E_1031dde3:
+        xi_stf64(pnx_sp0 + (-138), (double)(xin0));
+    }
+E_1031ddc8:
+    *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
+    (*pnx_top) = ((*pnx_top) + 1u) & 7u;
+    xi_fpush(pnx_st, pnx_top, xin0);
+    xi_st32(pnx_sp0 + (-732), xi_ld32(pnx_sp0 + (-728)));
+
+    t2 = ((uint32_t (*)(void))(uintptr_t)0x1031af50u)();
+    t3 = in_ecx;
+    t4 = machine_edx;
+    t5 = machine_ebx;
+    d6 = xi_fpop(pnx_st, pnx_top);
+    (*pnx_top) = ((*pnx_top) - 1u) & 7u;
+    eax = t2;
+    ecx = t3;
+    edx = t4;
+    ebx = t5;
+    x0 = d6;
+E_1031ddcd:
+    t7 = xi_ld8(pnx_sp0 + (-716));
+    xi_st8(pnx_sp0 + (-716), (uint8_t)((uint8_t)(t7 | 1u)));
+    t8 = xi_ld8(pnx_sp0 + (-716));
+    xi_st8(pnx_sp0 + (-716), (uint8_t)(t8 & 0xfdu));
+    *out_ebx = ebx;
+    *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
+    *out_edx = edx;
+    (*pnx_top) = ((*pnx_top) + 1u) & 7u;
+    xi_fpush(pnx_st, pnx_top, x0);
+    xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
+
+    t9 = ((uint32_t (*)(void))(uintptr_t)0x1031de3au)();
+    t10 = machine_edx;
+    d11 = xi_fpop(pnx_st, pnx_top);
+    (*pnx_top) = ((*pnx_top) - 1u) & 7u;
+    eax = t9;
+    edx = t10;
+    x0 = d11;
+E_1031dde0:
+    *out_ebx = xi_ld32(pnx_sp0 + (-728));
+    *out_ebp = xi_ld32(pnx_sp0 + (-4));
+    *out_edx = edx;
+    (*pnx_top) = ((*pnx_top) + 1u) & 7u;
+    xi_fpush(pnx_st, pnx_top, x0);
+    return eax;
+    return eax;
+}
