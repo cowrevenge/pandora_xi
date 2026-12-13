@@ -1,0 +1,50 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022ad80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "KaMenuYN_fn_1022ad80_1022ad80.h"
+#include "KaListBox_fn_1022a6d0_1022a6d0.h"
+
+void KaMenuYN_fn_1022ad80(struct KaMenuYN *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    if (arg1 != 0x800u)
+    {
+        eax = in_eax;
+        edx = in_edx;
+    }
+    else
+    {
+        if ((self->field_0x8) == 0u)
+        {
+            eax = (self->field_0x8);
+            edx = in_edx;
+        }
+        else
+        {
+            eax = (self->field_0x8);
+            if ((self->field_0x89) != 0u)
+            {
+                eax = (eax & 0xffffff00u) | (self->field_0x89);
+                edx = in_edx;
+            }
+            else
+            {
+                eax = (eax & 0xffffff00u) | (self->field_0x89);
+                *out_eax = eax;
+                *out_edx = in_edx;
+                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+                t1 = (KaListBox_fn_1022a6d0(XI_PTRP(uint32_t *, self), edx), 0u);
+                t2 = machine_edx;
+                eax = t1;
+                edx = t2;
+            }
+        }
+    }
+    *out_edx = edx;
+    return;
+}

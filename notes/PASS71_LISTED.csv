@@ -1,0 +1,6 @@
+entry,reason,evidence,vendor_lift_reference
+100091b0,compile,D:\Projects\Working\cowrevenge\pandora_xi\src\native\KO_MapLocation\KO_MapLocation_fn_100091b0_100091b0.c:307:44: error: expression is not assignable | D:\Projects\Working\cowrevenge\pandora_xi\src\native\KO_MapLocation\KO_MapLocation_fn_100091b0_100091b0.c:322:44: error: expression is not assignabl,vendor/cow_ffxi_disassembly/src/lifted/cow_100091b0.c
+10074380,compile,D:\Projects\Working\cowrevenge\pandora_xi\src\native\XiSkeletonActor\XiSkeletonActor_fn_10074380_10074380.c:38:55: error: invalid operands to binary expression ('uint32_t' (aka 'unsigned int') and 'float') | D:\Projects\Working\cowrevenge\pandora_xi\src\native\XiSkeletonActor\XiSkeletonActor_fn_1007,vendor/cow_ffxi_disassembly/src/lifted/cow_10074380.c
+10164130,not native: sp0 slot,compile_gate x64+x86,vendor/cow_ffxi_disassembly/src/lifted/cow_10164130.c
+101c4860,not native: sp0 slot,compile_gate x64+x86,vendor/cow_ffxi_disassembly/src/lifted/cow_101c4860.c
+101c48c0,not native: sp0 slot,compile_gate x64+x86,vendor/cow_ffxi_disassembly/src/lifted/cow_101c48c0.c
