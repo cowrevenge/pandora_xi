@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019ef60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "password_window_layout_text_step_isShortcutAssined_1019ef60.h"
+#include "fn_10311ef0_10311ef0.h"
 #include "isShortcutAssined_1019ed70.h"
 
 uint32_t password_window_layout_text_step_isShortcutAssined(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[176];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 136;
@@ -110,7 +115,7 @@ E_1019ef9b:
     loc_54 = in_ebx;
     loc_58 = in_esi;
     loc_5c = in_edi;
-    loc_50 = (uint32_t)(uintptr_t)(self);
+    loc_50 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1019efa9: ;
 E_1019efa9:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(eax));
@@ -137,7 +142,7 @@ E_1019efb8:
     arg_0x8 = (uint32_t)(arg1 - edi);
     edx = arg1 - edi;
     ebp = 0x1037a834u;
-    esi = (uint32_t)(uintptr_t)(self);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_60 = in_ebp;
 L_1019efcc: ;
 E_1019efcc:
@@ -305,7 +310,7 @@ E_1019f0b5:
     xi_st32(pnx_sp0 + (-104), (uint32_t)(loc_48));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-76)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(loc_48, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), loc_60, xi_ld32(pnx_sp0 + (-92)), xi_ld32(pnx_sp0 + (-88)), xi_ld32(pnx_sp0 + (-84)), xi_ld32(pnx_sp0 + (-80)));
+    t7 = fn_10311ef0(0u, loc_48, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), eax, in_ecx, edi, loc_48, esi, eax, loc_48, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t8 = in_ecx;
     eax = t7;
     ecx = t8;
@@ -335,7 +340,7 @@ E_1019f0cd:
     xi_st32(pnx_sp0 + (-104), (uint32_t)(edx + t9));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10311ef0u)(edx + t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), xi_ld32(pnx_sp0 + (-96)), xi_ld32(pnx_sp0 + (-92)), xi_ld32(pnx_sp0 + (-88)), xi_ld32(pnx_sp0 + (-84)), xi_ld32(pnx_sp0 + (-80)));
+    t10 = fn_10311ef0(0u, edx + t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), t9, in_ecx, edi, edx + t9, esi, t9, edx + t9, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t11 = in_ecx;
     eax = t10;
     ecx = t11;

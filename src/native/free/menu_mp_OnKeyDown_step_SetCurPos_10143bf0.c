@@ -3,6 +3,7 @@
 #include "menu_mp_OnKeyDown_step_SetCurPos_10143bf0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YkWndList_SetCurPos_101f7080.h"
+#include "menu_mp_fn_10141c20_10141c20.h"
 
 uint32_t menu_mp_OnKeyDown_step_SetCurPos(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -31,7 +32,7 @@ uint32_t eax;
     uint32_t t9;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10141c20u)(arg1);
+    t1 = menu_mp_fn_10141c20(arg1, eax, &pnx_callee_eax);
     if ((uint16_t)t1 == 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10578280u));

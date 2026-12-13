@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MeritConfirmMenu_menu_merit_a_10149c40.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "send_0x0BE_merits_wrapper_c_100e4ba0.h"
 
 void MeritConfirmMenu_menu_merit_a(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -25,7 +26,7 @@ uint32_t eax;
         *out_eax = arg1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e4ba0u)(arg1);
+        t1 = (send_0x0BE_merits_wrapper_c(arg1, eax, 0u, edx), 0u);
         t2 = machine_edx;
         *out_edx = t2;
         t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371998u, edx, 0u, &pnx_callee_edx), 0u);

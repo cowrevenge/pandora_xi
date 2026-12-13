@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f7f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SpellListMenuSubA_OnKeyDown_1013f7f0.h"
+#include "KaMenuMount_Open_10226490.h"
 
 void SpellListMenuSubA_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -134,7 +135,7 @@ E_1013f855:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10226490u)(1u, 0u);
+    t2 = (KaMenuMount_Open(1u, 0u, eax, ecx, edx), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

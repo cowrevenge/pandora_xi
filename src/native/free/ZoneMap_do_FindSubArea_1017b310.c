@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMap_do_FindSubArea_1017b310.h"
 #include "VCalibrate2_fn_10181aa0_10181aa0.h"
+#include "XiZone_FindSubArea_101889c0.h"
 
 void ZoneMap_do_FindSubArea(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 108;
@@ -142,7 +144,7 @@ E_1017b416:
         xi_st32(pnx_sp0 + (-72), (uint32_t)(eax));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-        t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101889c0u)(eax);
+        t21 = (XiZone_FindSubArea(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
         eax = t21;
 E_1017b41c:
         if (eax != 0u)

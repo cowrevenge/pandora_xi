@@ -1,12 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149690.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaMainSubB_OnCalc_10149690.h"
+#include "CTkPersonaMainSubB_OnCalc_inner_step_100e4c60.h"
+#include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
+#include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_101610c0.h"
 #include "CTkPersonaMainSubB_wraps_GetCurPos_a_10149070.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
 void CTkPersonaMainSubB_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +41,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e4c60u)(t1);
+    t2 = (CTkPersonaMainSubB_OnCalc_inner_step(t1, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     if (xi_ld32(self + (88)) == t2)
     {
@@ -92,10 +97,10 @@ uint32_t eax;
     xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))) + (42), (uint16_t)(0xcu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101610c0u)(edi);
+    t12 = CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), edi, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     t13 = machine_edx;
     *out_edx = t13;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101ec330u)(t12);
+    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t12, &pnx_callee_edx), 0u);
     t14 = machine_edx;
     t15 = (XI_GLOBAL(uint32_t, 0x106636a0u));
     xi_st32(XI_PTR(unsigned char *, t15) + (48), (uint32_t)(0x10149650u));

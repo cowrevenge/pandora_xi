@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015bbd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkItemData_CTkItemData_do_BitFilterCalc_1015bbd0.h"
+#include "CTkItemDataMenber_BitFilterCalc_10159fb0.h"
 
 uint32_t CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_entry, struct CTkItemData *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -36,7 +38,7 @@ E_1015bbe3:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10159fb0u)(arg1);
+    t1 = CTkItemDataMenber_BitFilterCalc(arg1, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)

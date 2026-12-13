@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10166290.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cmbhwin_fn_10166290_10166290.h"
+#include "mojishadow_10129f00.h"
 
 void menu_cmbhwin_fn_10166290(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -19,7 +20,7 @@ E_10166290:
     t1 = (uint32_t)(int16_t)arg2 + 2u;
     *out_eax = (uint32_t)(int16_t)arg1;
     *out_edx = t1;
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)((uint32_t)(int16_t)arg1, t1, arg3, 0u, arg4);
+    t2 = (mojishadow((uint32_t)(int16_t)arg1, t1, arg3, 0u, arg4, 0u, edx), 0u);
     t3 = in_edx;
     eax = t2;
     edx = t3;

@@ -3,9 +3,12 @@
 #include "FsCSKButtons_OnDrawPrimitive_10192810.h"
 #include "CTkMenuCtrlData_Blur4Draw_10119f80.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "FsCSKButtons_OnDrawPrimitive_inner_step_10192cc0.h"
+#include "FsCSKButtons__getKeytopData_10192c00.h"
 
 void FsCSKButtons_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -123,7 +126,7 @@ E_10192846:
     *out_eax = t3;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-48)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10192c00u)(t5, t4);
+    t6 = (FsCSKButtons__getKeytopData(t5, t4, &pnx_callee_eax), 0u);
     t7 = in_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
@@ -153,7 +156,7 @@ E_10192877:
     t10 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (20))) + (0));
     t11 = xi_ld16(pnx_sp0 + (-16));
     t12 = xi_ld32(XI_PTR(unsigned char *, t9 * 4u + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (20))) + (0))));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10192cc0u)(t9);
+    t13 = FsCSKButtons_OnDrawPrimitive_inner_step(t9);
     t14 = in_edx;
     if (t12 == 0u)
     {

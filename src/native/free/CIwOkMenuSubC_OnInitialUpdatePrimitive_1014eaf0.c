@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwOkMenuSubC_OnInitialUpdatePrimitive_1014eaf0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "menu_itmstora_fn_100ec470_100ec470.h"
+#include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
 void CIwOkMenuSubC_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -88,7 +90,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x100ec470u)();
+        t1 = menu_itmstora_fn_100ec470();
         t2 = in_ecx;
         t3 = machine_edx;
         if ((uint8_t)t1 != 0u)
@@ -137,7 +139,7 @@ uint32_t eax;
         *out_edx = edx;
         t12 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f97a0u)(t12);
+        t13 = (menu_roomlist_fn_100f97a0(t12, eax, ecx, edx, &pnx_callee_eax), 0u);
         t14 = in_ecx;
         t15 = machine_edx;
         if (t13 != 0u)

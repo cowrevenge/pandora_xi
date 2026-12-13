@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_item_row_is_valid_step_Set_b_10135300.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "get_font_by_index_101c8c30.h"
 
 uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -220,7 +222,7 @@ E_101353b1:
     t26 = in_ecx;
     t27 = machine_edx;
     *out_edx = t27;
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(4u);
+    t28 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
     t29 = machine_edx;
     t30 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t28) + (0))) + (740));
     *out_eax = xi_ld32(XI_PTR(unsigned char *, t28) + (0));

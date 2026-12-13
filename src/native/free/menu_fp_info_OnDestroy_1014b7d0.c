@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014b7d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_fp_info_OnDestroy_1014b7d0.h"
+#include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
 void menu_fp_info_OnDestroy(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -14,7 +15,7 @@ uint32_t t1;
     uint32_t t6;
 
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101ec2d0u)();
+    t1 = (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(0u, 0u), 0u);
     t2 = machine_edx;
     t3 = ((uint32_t (*)(void))(uintptr_t)0x101616d0u)();
     t4 = machine_edx;

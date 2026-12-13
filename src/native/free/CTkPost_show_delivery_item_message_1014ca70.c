@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014ca70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPost_show_delivery_item_message_1014ca70.h"
+#include "CTkPost_wraps_strncmp_1014ca20.h"
 #include "fn_10312090_10312090.h"
 
 void CTkPost_show_delivery_item_message(uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -40,7 +41,7 @@ uint32_t eax;
     *out_ecx = arg1 * 9u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-92)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014ca20u)(esi);
+    t1 = CTkPost_wraps_strncmp(esi);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)

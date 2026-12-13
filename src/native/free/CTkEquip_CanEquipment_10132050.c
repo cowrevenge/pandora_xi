@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10132050.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_CanEquipment_10132050.h"
+#include "CTkEquip_CanEquipment_get_global_helper_101cc600.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "menu_level_fn_100fd350_100fd350.h"
+#include "player_get_sub_job_level_101cc5d0.h"
 
 uint32_t CTkEquip_CanEquipment(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
@@ -33,14 +36,14 @@ uint32_t eax;
     if (arg_0x4 == 0u)
     {
         eax = in_eax;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     esi = arg_0x4;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5332)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (5332));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     *out_edx = in_edx;
@@ -51,7 +54,7 @@ uint32_t eax;
     if (t1 == 0u)
     {
         eax = t1;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     eax = t1;
@@ -59,13 +62,13 @@ uint32_t eax;
     edx = t3;
     if (!((XI_GLOBAL(uint32_t, 0x10485824u)) & 1u))
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (112)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
@@ -73,11 +76,11 @@ uint32_t eax;
     xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)((XI_GLOBAL(uint32_t, 0x10485640u))));
     t5 = (XI_GLOBAL(uint32_t, 0x10485640u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x101cc5d0u)();
+    t6 = player_get_sub_job_level(&pnx_callee_eax);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5336)) == 0u)
     {
         eax = t6;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     eax = t6;
@@ -85,13 +88,13 @@ uint32_t eax;
     ebx = (in_ebx & 0xffffff00u) | t4;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5340)) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     edi = xi_ld32(XI_PTR(unsigned char *, esi) + (5340));
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5328)) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1013212e;
     }
     ebp = xi_ld32(XI_PTR(unsigned char *, esi) + (5328));
@@ -122,7 +125,7 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x101cc600u)();
+    t7 = CTkEquip_CanEquipment_get_global_helper();
     t8 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5344)) == 0u)
     {
@@ -140,7 +143,7 @@ uint32_t eax;
     }
 L_10132111: ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100fd350u)();
+    t9 = menu_level_fn_100fd350();
     return (t9 & 0xffffff00u) | (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (5332))) + (0)) & t9) == 0u;
 L_1013212e: ;
     return eax & 0xffffff00u;

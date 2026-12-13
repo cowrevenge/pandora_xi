@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014bc00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "JobPointCategoryMenuSubA_OnCalc_1014bc00.h"
+#include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
 #include "JobPointCategoryMenuSubA_do_GetCurPos_1014bd60.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
 void JobPointCategoryMenuSubA_OnCalc(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,7 +58,7 @@ uint32_t eax;
             t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161740u)(esi);
             t5 = machine_edx;
             *out_edx = t5;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x101ec330u)(t4);
+            (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t4, &pnx_callee_edx), 0u);
             t6 = machine_edx;
             t7 = (XI_GLOBAL(uint32_t, 0x106636a0u));
             xi_st32(XI_PTR(unsigned char *, t7) + (48), (uint32_t)(0x1014b8c0u));

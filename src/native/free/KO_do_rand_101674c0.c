@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101674c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_do_rand_101674c0.h"
+#include "rand_103149e0.h"
 
 void KO_do_rand(unsigned char *self, uint32_t arg1, uint32_t arg2)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +34,7 @@ L_101674e0: ;
 L_101674ee: ;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (136)) == 0u) goto L_101674e0;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x103149e0u)();
+    t1 = rand(XI_CAST(unsigned char *, ecx), arg2, arg2, &pnx_callee_edx);
     t2 = xi_divs(t1, xi_ld32(XI_PTR(unsigned char *, esi) + (136)));
     t3 = xi_mods(t1, xi_ld32(XI_PTR(unsigned char *, esi) + (136)));
     t4 = xi_ld32(XI_PTR(unsigned char *, esi + t3 * 4u + 8u));

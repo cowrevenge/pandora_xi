@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaCombine_OnDrawCalc_10148840.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
+#include "CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.h"
 
 void CTkPersonaCombine_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -27,7 +28,7 @@ uint32_t eax;
     uint32_t t8;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10146310u)();
+    t1 = CTkPersonaBattle_wraps_player_can_use_item_gate();
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {

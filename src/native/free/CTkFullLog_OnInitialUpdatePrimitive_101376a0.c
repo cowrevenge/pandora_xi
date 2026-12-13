@@ -5,6 +5,7 @@
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
+#include "get_font_by_index_101c8c30.h"
 
 void CTkFullLog_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -103,7 +104,7 @@ uint32_t eax;
     xi_st32(self + (40), (uint32_t)(0u));
     *out_ecx = t17;
     *out_edx = t18;
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
+    t19 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t20 = in_ecx;
     t21 = machine_edx;
     if (t19 == 0u)
@@ -126,7 +127,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t22 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     t23 = machine_edx;
     if (t22 == 0u)
     {

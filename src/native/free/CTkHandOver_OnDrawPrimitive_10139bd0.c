@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10139bd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkHandOver_OnDrawPrimitive_10139bd0.h"
+#include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "CTkMoney_DrawMoneyStringRA_10140910.h"
 
 void CTkHandOver_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -68,7 +72,7 @@ uint32_t eax;
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_eax = t4;
         *out_edx = t3;
-        t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10140910u)(t4, t3, t2, 1u);
+        t5 = (CTkMoney_DrawMoneyStringRA(t4, t3, t2, 1u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         t6 = machine_edx;
         eax = t5;
         edx = t6;
@@ -133,7 +137,7 @@ L_10139c90: ;
                 *out_eax = t12;
                 *out_edx = t11;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015bd70u)(t12, t11, t10, 0x3f800000u, loc_24, 0x80808080u, 0u);
+                t13 = (CTkItemData_IsLoaded(t12, t11, t10, 0x3f800000u, loc_24, 0x80808080u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edx), 0u);
                 t14 = machine_edx;
                 eax = t13;
                 edx = t14;

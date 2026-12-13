@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018f920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCandidateMenu__copyUpToMax_1018f920.h"
+#include "font_usgaiji_shape_find_1011cec0.h"
 
 uint32_t FsCandidateMenu__copyUpToMax(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -85,7 +89,7 @@ L_1018f9a3: ;
     t2 = (ecx & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)eax;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011cec0u)(t2);
+    t3 = font_usgaiji_shape_find(t2, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     if ((int32_t)(loc_4 + t3) > (int32_t)arg5) goto L_1018f9e8;
     eax = loc_4 + t3;
     edx = loc_4;
@@ -94,7 +98,7 @@ L_1018f9a3: ;
     t5 = (eax & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg3 + esi));
     *out_eax = t5;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011cec0u)(t5);
+    t6 = font_usgaiji_shape_find(t5, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     eax = t6;
     loc_4 = loc_4 + t6;
     goto L_1018f9dc;

@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TkMyroomJobKind_OnInitialUpdatePrimitive_10145850.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "gcMyroomDancerGet_100f0fa0.h"
+#include "get_job_level_100f0fb0.h"
 
 void TkMyroomJobKind_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -39,7 +41,7 @@ uint32_t cf;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100f0fa0u)();
+    t1 = (gcMyroomDancerGet(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -57,7 +59,7 @@ L_10145865: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f0fb0u)(edi);
+        t4 = get_job_level(edi, eax);
         t5 = in_ecx;
         t6 = machine_edx;
         xi_st8(XI_PTRP(unsigned char *, edi + (uint32_t)(uintptr_t)(self) + 0x1cu), (uint8_t)((uint8_t)t4));

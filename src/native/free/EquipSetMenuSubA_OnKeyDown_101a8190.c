@@ -3,7 +3,10 @@
 #include "EquipSetMenuSubA_OnKeyDown_101a8190.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "EquipSetMenuSubA_OnKeyDown_inner_step_101a8a40.h"
+#include "EquipSetMenuSubA_OnKeyDown_step_Open_10134d90.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_get_set_entry_101a70a0.h"
+#include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_101a7440.h"
+#include "EquipSetMenuSubA_do_player_can_use_item_gate_101a7df0.h"
 
 void EquipSetMenuSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -137,7 +140,7 @@ L_101a81d0: ;
     t58 = in_ecx;
     t59 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10134d90u)(t57, in_edi, in_esi);
+    EquipSetMenuSubA_OnKeyDown_step_Open(t57, in_eax, in_ecx, t59, in_eax, t59, &pnx_callee_eax, &pnx_callee_edx);
     t60 = machine_edx;
     t61 = xi_ld32(self + (8));
     *out_edx = t60;
@@ -181,7 +184,7 @@ L_101a8216: ;
     t44 = in_ecx;
     t45 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a7440u)(t43, in_edi, in_esi);
+    (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked(XI_CAST(unsigned char *, t44), t43, in_eax, t44, 0u, t45, 0u, t45), 0u);
     t46 = machine_edx;
     t47 = xi_ld32(self + (8));
     *out_edx = t46;

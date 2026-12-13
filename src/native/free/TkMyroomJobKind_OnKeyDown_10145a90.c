@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TkMyroomJobKind_OnKeyDown_10145a90.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "ntGameTimeGet_101039e0.h"
 
 void TkMyroomJobKind_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -115,7 +118,7 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(6u);
+    t7 = YkMyroom_SetJobChange(6u);
     t8 = machine_edx;
     *out_edx = t8;
     (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), t7, edx, 0u, &pnx_callee_edx), 0u);
@@ -123,7 +126,7 @@ uint32_t eax;
     t10 = machine_edx;
     *out_edx = t10;
     t11 = (XI_GLOBAL(uint32_t, 0x105782b4u));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t12 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     t13 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t11) + (24), (uint32_t)(t12 + 3u));
     *out_edx = t13;

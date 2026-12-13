@@ -6,6 +6,7 @@
 #include "CTkMenuMng_CTkMenuMng_RemoveFromDrawList_1015dbd0.h"
 #include "CTkMenuMng_fn_10126510_10126510.h"
 #include "CTkMenuMng_fn_10126550_10126550.h"
+#include "operator_delete_10311bf0.h"
 
 void CTkMenuMng_DeleteDrawMenu(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -100,7 +101,7 @@ L_1015e8d6: ;
     t12 = in_ecx;
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(edi));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+    operator_delete(edi, eax);
 L_1015e908: ;
     return;
 }

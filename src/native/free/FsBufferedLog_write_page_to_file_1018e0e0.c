@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsBufferedLog_write_page_to_file_1018e0e0.h"
 #include "FsLogPage__clear_1018e660.h"
+#include "XiFileManager_isWritingTempFile_101c4a90.h"
 #include "operator_delete_10311bf0.h"
 
 void FsBufferedLog_write_page_to_file(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -93,7 +94,7 @@ E_1018e103:
         xi_st32(pnx_sp0 + (-272), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
         *out_edx = t7;
         t8 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c4a90u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)));
+        t9 = (XiFileManager_isWritingTempFile(eax, t8, edx), 0u);
         t10 = in_ecx;
         t11 = machine_edx;
         if ((uint8_t)t9 == 0u)

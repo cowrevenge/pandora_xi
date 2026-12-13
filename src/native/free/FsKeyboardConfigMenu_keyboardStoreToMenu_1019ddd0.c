@@ -3,6 +3,7 @@
 #include "FsKeyboardConfigMenu_keyboardStoreToMenu_1019ddd0.h"
 #include "FsKeyboardConfigMenu_apply_and_close_1019db70.h"
 #include "FsKeyboardConfigMenu_select_key_entry_1019dc60.h"
+#include "TextColorConfigMenuCallback_1019d7c0.h"
 
 void FsKeyboardConfigMenu_keyboardStoreToMenu(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -41,7 +42,7 @@ uint32_t eax;
     *out_eax = xi_ld32(self + (8));
     *out_edx = t1;
     t3 = xi_ld32(self + (8));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019d7c0u)(t2);
+    t4 = (TextColorConfigMenuCallback(t2), 0u);
     t5 = machine_edx;
     *out_edx = t5;
     return;
@@ -59,7 +60,7 @@ L_1019ddfe: ;
     *out_eax = xi_ld32(self + (8));
     *out_edx = t6;
     t8 = xi_ld32(self + (8));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019d7c0u)(t7);
+    t9 = (TextColorConfigMenuCallback(t7), 0u);
     t10 = machine_edx;
     *out_edx = t10;
     return;
@@ -72,7 +73,7 @@ L_1019de29: ;
     *out_eax = xi_ld32(self + (8));
     *out_edx = t11;
     t13 = xi_ld32(self + (8));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019d7c0u)(t12);
+    t14 = (TextColorConfigMenuCallback(t12), 0u);
     t15 = machine_edx;
     *out_edx = t15;
     return;

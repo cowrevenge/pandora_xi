@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101491a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_101491a0.h"
+#include "Acter_TestFlagBit_10097e80.h"
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step_10160f30.h"
 #include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step_10160f00.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a_100991d0.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "merit_do_RecvEquipList_10161010.h"
 
 void CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -127,7 +129,7 @@ E_101491b6:
     t2 = machine_edx;
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161010u)(arg1);
+    t3 = merit_do_RecvEquipList(arg1, edx, edx, &pnx_callee_edx);
     t4 = machine_edx;
     t5 = (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step((XI_GLOBAL(uint32_t, 0x106218fcu)), arg1, &pnx_callee_eax), 0u);
     if (t5 == 0u) goto L_10149480;
@@ -167,7 +169,7 @@ E_1014921b:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10097e80u)(0xc98u);
+        t9 = (Acter_TestFlagBit(0xc98u, ecx, edx), 0u);
         t10 = in_ecx;
         t11 = machine_edx;
         if ((uint8_t)t9 == 0u)
@@ -189,7 +191,7 @@ E_10149231:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10097e80u)(0xc99u);
+        t12 = (Acter_TestFlagBit(0xc99u, ecx, edx), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         if ((uint8_t)t12 == 0u)
@@ -334,7 +336,7 @@ E_10149375:
 E_1014937e:
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-                t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10097e80u)(0x80bu);
+                t30 = (Acter_TestFlagBit(0x80bu, ecx, edx), 0u);
                 if ((uint8_t)t30 == 0u)
                 {
                     eax = loc_1c;

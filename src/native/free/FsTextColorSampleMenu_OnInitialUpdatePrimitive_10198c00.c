@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10198c00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextColorSampleMenu_OnInitialUpdatePrimitive_10198c00.h"
+#include "FsTextColorCategoryMenu_fn_101986f0_101986f0.h"
 
 void FsTextColorSampleMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,7 +21,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (28));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101986f0u)(t1);
+    t2 = (FsTextColorCategoryMenu_fn_101986f0(t1, &pnx_callee_eax), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t3) + (32), (uint32_t)(t2));

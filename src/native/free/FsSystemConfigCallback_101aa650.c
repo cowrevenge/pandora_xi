@@ -1,7 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101aa650.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsSystemConfigCallback_101aa650.h"
+#include "AppMainLoop_SetShadowSetting_10002d50.h"
 #include "FsSystemConfigCallback_set_global_helper_10002d70.h"
+#include "FsSystemConfigCallback_set_global_helper_a_10002da0.h"
+#include "FsSystemConfigCallback_set_global_helper_b_10002dc0.h"
+#include "FsSystemConfigCallback_set_global_helper_c_10002de0.h"
+#include "FsSystemConfigCallback_set_global_helper_d_10002e00.h"
+#include "FsSystemConfigCallback_set_global_helper_e_10002e20.h"
+#include "FsSystemConfigCallback_set_global_helper_f_10002e40.h"
+#include "Gfx_IsGammaSupported_10002be0.h"
 #include "Gfx_SetGammaB_10002cd0.h"
 #include "Gfx_SetGammaG_10002c80.h"
 #include "Gfx_SetGammaR_10002c30.h"
@@ -233,7 +241,7 @@ E_101aa6e7:
     t45 = arg_0x8;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10002d50u)(t45);
+    (AppMainLoop_SetShadowSetting(t45), 0u);
     t46 = machine_edx;
     edx = t46;
 E_101aa6f1:
@@ -257,7 +265,7 @@ E_101aa715:
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t39 = ((uint32_t (*)(void))(uintptr_t)0x10002be0u)();
+    t39 = Gfx_IsGammaSupported();
     t40 = in_ecx;
     t41 = machine_edx;
     eax = t39;
@@ -282,7 +290,7 @@ E_101aa748:
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t34 = ((uint32_t (*)(void))(uintptr_t)0x10002be0u)();
+    t34 = Gfx_IsGammaSupported();
     t35 = in_ecx;
     t36 = machine_edx;
     eax = t34;
@@ -307,7 +315,7 @@ E_101aa77b:
     *out_ecx = ecx;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x10002be0u)();
+    t29 = Gfx_IsGammaSupported();
     t30 = in_ecx;
     t31 = machine_edx;
     eax = t29;
@@ -332,7 +340,7 @@ E_101aa7ae:
     *out_edx = arg_0x8;
     t27 = arg_0x8;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10002e20u)(t26);
+    (FsSystemConfigCallback_set_global_helper_e(t26), 0u);
     t28 = machine_edx;
     edx = t28;
 E_101aa7bf:
@@ -351,7 +359,7 @@ E_101aa800:
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002da0u)(0x3f000000u);
+        t15 = (FsSystemConfigCallback_set_global_helper_a(0x3f000000u), 0u);
         t16 = in_ecx;
         t17 = machine_edx;
         eax = t15;
@@ -368,7 +376,7 @@ E_101aa7ef:
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002da0u)(0x3f800000u);
+        t12 = (FsSystemConfigCallback_set_global_helper_a(0x3f800000u), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         eax = t12;
@@ -382,7 +390,7 @@ E_101aa80f:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002dc0u)(loc_14);
+    t18 = (FsSystemConfigCallback_set_global_helper_b(loc_14), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     eax = t18;
@@ -394,7 +402,7 @@ E_101aa814:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002de0u)(t21);
+    t22 = (FsSystemConfigCallback_set_global_helper_c(t21), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     eax = t22;
@@ -404,7 +412,7 @@ E_101aa814:
 E_101aa821:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10002e00u)(esi);
+    (FsSystemConfigCallback_set_global_helper_d(esi), 0u);
     t25 = machine_edx;
     edx = t25;
 E_101aa827:
@@ -416,7 +424,7 @@ E_101aa834:
     t9 = 3u - arg_0x8;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10002e40u)(t9);
+    (FsSystemConfigCallback_set_global_helper_f(t9), 0u);
     t10 = machine_edx;
     edx = t10;
 E_101aa845:

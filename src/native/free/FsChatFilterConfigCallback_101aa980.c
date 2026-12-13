@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101aa980.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsChatFilterConfigCallback_101aa980.h"
+#include "ErrorReport_NoOpVarargsB_10017d30.h"
+#include "send_0x0DB_config_language_wrapper_b_100e4610.h"
 
 uint32_t FsChatFilterConfigCallback(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -79,7 +82,7 @@ E_101aaa08:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x100e4610u)();
+    t11 = (send_0x0DB_config_language_wrapper_b(ecx, edx, &pnx_callee_eax), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;
@@ -92,7 +95,7 @@ E_101aaa11:
         xi_st32(pnx_sp0 + (-4), (uint32_t)(0x1037ab38u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(void))(uintptr_t)0x10017d30u)();
+        (ErrorReport_NoOpVarargsB(), 0u);
         t14 = machine_edx;
         edx = t14;
 E_101aaa1b: ;

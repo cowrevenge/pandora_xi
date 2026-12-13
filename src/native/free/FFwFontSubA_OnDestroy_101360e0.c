@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101360e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwFontSubA_OnDestroy_101360e0.h"
+#include "equip_slot_index_from_id_10131680.h"
 
 void FFwFontSubA_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +30,7 @@ uint32_t eax;
     t1 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (76));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(t1);
+    t2 = equip_slot_index_from_id(t1, &pnx_callee_edx);
     t3 = machine_edx;
     if (xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)t2 * 4u + 0x7au)) != 0u)
     {

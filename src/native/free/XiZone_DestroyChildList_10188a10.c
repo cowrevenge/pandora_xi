@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10188a10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_DestroyChildList_10188a10.h"
+#include "XiZone_DestroyChildList_10188a10.h"
 
 void XiZone_DestroyChildList(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,7 +32,7 @@ uint32_t eax;
     {
         ecx = xi_ld32(self + (4));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x10188a10u)();
+        t1 = (XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), in_eax, 0u, ecx, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
         t2 = machine_edx;
         eax = t1;
         edx = t2;

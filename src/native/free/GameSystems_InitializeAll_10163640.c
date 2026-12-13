@@ -3,8 +3,11 @@
 #include "GameSystems_InitializeAll_10163640.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CIwHnList_Constructor_1023e850.h"
+#include "CIwHnName_ctor_1023f8b0.h"
+#include "CIwNameMenu_ctor_102380c0.h"
 #include "CIwPatchSub4_init_10163f30.h"
 #include "CIwPatch_init_10163fa0.h"
+#include "CIwServMenu_ctor_10238b50.h"
 #include "CTkMyRoom_fn_10144f40_10144f40.h"
 #include "GameSystems_wraps_ClearWords_10164af0.h"
 #include "GameSystems_wraps_ClearWords_a_10164a30.h"
@@ -821,7 +824,7 @@ E_1016385c:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        t63 = ((uint32_t (*)(void))(uintptr_t)0x102380c0u)();
+        t63 = CIwNameMenu_ctor(XI_CAST(unsigned char *, eax), eax, 0u, eax, edx, esi);
         t64 = in_ecx;
         t65 = machine_edx;
         XI_GLOBAL(uint32_t, 0x10668fc4u) = (uint32_t)(t63);
@@ -1875,7 +1878,7 @@ E_10163db6:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t247 = ((uint32_t (*)(void))(uintptr_t)0x1023f8b0u)();
+        t247 = CIwHnName_ctor(XI_CAST(unsigned char *, eax), eax, 0u, eax, edx, esi);
         t248 = in_ecx;
         t249 = machine_edx;
         XI_GLOBAL(uint32_t, 0x1066904cu) = (uint32_t)(t247);
@@ -1941,7 +1944,7 @@ E_10163dfa:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t259 = ((uint32_t (*)(void))(uintptr_t)0x10238b50u)();
+        t259 = CIwServMenu_ctor(XI_CAST(unsigned char *, eax), eax, 0u, eax, edx, esi);
         t260 = in_ecx;
         t261 = machine_edx;
         XI_GLOBAL(uint32_t, 0x10668fd0u) = (uint32_t)(t259);

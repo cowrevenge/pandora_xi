@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10196390.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig_do_pol_viewer_api_slot_310_a_10196390.h"
+#include "pol_viewer_api_slot_310_103100b2.h"
 
 uint32_t FsConfig_do_pol_viewer_api_slot_310_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -48,7 +49,7 @@ E_1019639a:
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103100b2u)(t1);
+    t2 = (pol_viewer_api_slot_310(XI_CAST(unsigned char *, t1), edx), 0u);
     t3 = machine_edx;
     if ((int32_t)t2 <= 0)
     {

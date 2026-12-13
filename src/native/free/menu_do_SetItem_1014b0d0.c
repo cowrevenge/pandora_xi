@@ -2,6 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_do_SetItem_1014b0d0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a_101612d0.h"
+#include "MeritConfirmMenuSubA_do_reset_thunk_b_1014b490.h"
+#include "MeritConfirmMenuSubA_do_reset_thunk_b_a_1014b440.h"
+#include "MeritConfirmMenuSubA_do_reset_thunk_b_shared_step_1014a260.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "YkWndList_SetItem_101f7020.h"
@@ -12,6 +16,7 @@
 void menu_do_SetItem(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[108];
@@ -240,7 +245,7 @@ E_1014b1a6:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101612d0u)(t20);
+                    t21 = MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a(0u, t20, eax, ecx);
                     t22 = machine_edx;
                     if (t21 == 0u)
                     {
@@ -260,7 +265,7 @@ E_1014b1ca:
                         *out_eax = eax;
                         *out_ecx = ecx;
                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                        t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014a260u)(ecx);
+                        t23 = MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(ecx);
                         t24 = in_ecx;
                         if ((uint8_t)t23 == 0u) goto L_1014b20d;
                         ecx = t24;
@@ -270,7 +275,7 @@ E_1014b1d7:
                         t25 = xi_ld16(XI_PTR(unsigned char *, ebx) + (0));
                         t26 = xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                        t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014b440u)(t25);
+                        t27 = MeritConfirmMenuSubA_do_reset_thunk_b_a(t25, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
                         t28 = machine_edx;
                         if ((uint8_t)t27 == 0u)
                         {

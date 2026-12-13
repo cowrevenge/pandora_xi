@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyLayoutMenu_menu_key_topu_1019d5e0.h"
 #include "CTkMenuCtrlData_DisableDrawButtonALL_1011a3d0.h"
+#include "FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.h"
 #include "ShapeMng_FindShape_10120450.h"
 #include "config_get_value_10193850.h"
 
@@ -60,7 +61,7 @@ L_1019d60f: ;
         *out_ecx = t4;
         *out_edx = t3;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101afce0u)(t4);
+        t5 = (FsKeyLayoutMenu_menu_key_topu_shared_step(t4, eax, ecx, edx, &pnx_callee_eax), 0u);
         t6 = in_ecx;
         t7 = in_edx;
         t8 = xi_ld16(XI_PTR(unsigned char *, 0x1037a418u + (uint8_t)t5 * 2u));

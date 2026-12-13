@@ -5,6 +5,7 @@
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
 #include "FsCSKLogic_getSelectShapeRow_10191960.h"
+#include "FsCSKSelect_FsCSKSelect_OnDrawPrimitive_inner_step_101921f0.h"
 
 void FsCSKSelect_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -149,7 +150,7 @@ E_10191fe9:
             xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-            t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101921f0u)(eax);
+            t7 = FsCSKSelect_FsCSKSelect_OnDrawPrimitive_inner_step(eax);
             xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
             xi_st32(pnx_sp0 + (-44), (uint32_t)(1u));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(ebp));

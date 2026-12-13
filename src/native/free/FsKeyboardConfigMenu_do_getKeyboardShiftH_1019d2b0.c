@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyboardConfigMenu_do_getKeyboardShiftH_1019d2b0.h"
 #include "FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step_10123650.h"
+#include "getKeyboardShiftH_10123640.h"
 
 void FsKeyboardConfigMenu_do_getKeyboardShiftH(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -23,7 +24,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x1037a1a0u)) != 0xffu)
     {
         eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x1037a1a0u));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x29u);
         edi = 0x1037a1a0u;
@@ -31,7 +32,7 @@ L_1019d2c3: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10123640u)(eax);
+        t1 = getKeyboardShiftH(eax);
         t2 = in_ecx;
         t3 = machine_edx;
         xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)((uint8_t)t1));

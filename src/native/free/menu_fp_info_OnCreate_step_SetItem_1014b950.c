@@ -6,6 +6,7 @@
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "item_list_row_reset_colors_101f4af0.h"
+#include "operator_delete_10311bf0.h"
 
 void menu_fp_info_OnCreate_step_SetItem(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -66,7 +67,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(eax);
+        t4 = operator_delete(eax, eax);
         t5 = in_ecx;
         t6 = machine_edx;
         xi_st32(self + (80), (uint32_t)(0u));

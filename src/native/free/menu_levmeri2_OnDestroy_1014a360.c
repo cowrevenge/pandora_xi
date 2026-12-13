@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a360.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_levmeri2_OnDestroy_1014a360.h"
+#include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
 void menu_levmeri2_OnDestroy(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -28,7 +29,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101ec2d0u)();
+    t1 = (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(eax, 0u), 0u);
     t2 = machine_edx;
     t3 = ((uint32_t (*)(void))(uintptr_t)0x10161200u)();
     t4 = machine_edx;

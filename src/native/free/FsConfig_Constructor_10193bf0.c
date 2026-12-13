@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10193bf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig_Constructor_10193bf0.h"
+#include "Camera_GetWord10_10015600.h"
+#include "Camera_GetWord12_10015610.h"
 #include "FsConfig__initConfig_10195460.h"
 #include "FsFriendSetting_ctor_101962d0.h"
 
 uint32_t FsConfig_Constructor(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -2673,14 +2676,14 @@ L_10194c25: ;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t399 = ((uint32_t (*)(void))(uintptr_t)0x10015610u)();
+    t399 = (Camera_GetWord12(&pnx_callee_eax), 0u);
     t400 = in_ecx;
     t401 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint16_t)t399));
     *out_ecx = t400;
     *out_edx = t401;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t402 = ((uint32_t (*)(void))(uintptr_t)0x10015600u)();
+    t402 = (Camera_GetWord10(&pnx_callee_eax), 0u);
     t403 = in_ecx;
     t404 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint16_t)t402));

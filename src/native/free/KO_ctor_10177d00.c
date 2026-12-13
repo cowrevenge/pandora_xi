@@ -5,6 +5,7 @@
 #include "CTsZoneMap_SetLayerOrder_10177fa0.h"
 #include "EffectOffscreen_Init_10054fc0.h"
 #include "KO_ctor_inner_step_10167800.h"
+#include "KO_fn_101784e0_101784e0.h"
 #include "KO_wraps_ClearListFields_1016fc40.h"
 #include "KO_wraps_ResetDbgBoxList_101718e0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -118,7 +119,7 @@ L_10177d16: ;
     xi_st32(self + (233008), (uint32_t)(0x3f800000u));
     xi_st32(self + (232988), (uint32_t)(0x3f800000u));
     *out_edx = t13;
-    ((uint32_t (*)(void))(uintptr_t)0x101784e0u)();
+    (KO_fn_101784e0(), 0u);
     t14 = machine_edx;
     xi_st32(self + (56), (uint32_t)(0u));
     xi_st32(self + (380), (uint32_t)(0xffffffffu));

@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OpenByDvdPos_6XiZoneFi_1018b500.h"
 #include "CYyCamMng2_Reset_1001e4f0.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 #include "XiZone_ResetState_1018b620.h"
 #include "XiZone_SetCurrentArea_1018b8d0.h"
 #include "XiZone_SetFile_1018b6a0.h"
 #include "XiZone_SetPlaceCode_1018b8c0.h"
+#include "camera_manager_get_current_camera_10015250.h"
 
 void OpenByDvdPos_6XiZoneFi(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -75,7 +77,7 @@ E_1018b500:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
 
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+    t3 = KmItem_fn_100fc160();
     t4 = machine_edx;
     eax = t3;
     edx = t4;
@@ -161,7 +163,7 @@ E_1018b5a1:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
 
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+    t12 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t13 = machine_edx;
     eax = t12;
     edx = t13;

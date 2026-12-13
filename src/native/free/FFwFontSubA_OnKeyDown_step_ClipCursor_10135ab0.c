@@ -5,6 +5,7 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YkWndItemCtrlEquip_select_slot_for_item_101316a0.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "equip_slot_index_from_id_10131680.h"
 
 void FFwFontSubA_OnKeyDown_step_ClipCursor(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -55,7 +56,7 @@ uint32_t cf;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(arg1);
+    t1 = equip_slot_index_from_id(arg1, &pnx_callee_edx);
     t2 = machine_edx;
     if ((int16_t)t1 < 0)
     {

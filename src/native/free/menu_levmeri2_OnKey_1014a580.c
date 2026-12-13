@@ -5,6 +5,7 @@
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "StatusMeritPointsMenuSubA_do_GetCurPos_1014a3a0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
+#include "get_job_level_wrapper_c_1014a550.h"
 
 uint32_t menu_levmeri2_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -82,7 +83,7 @@ L_1014a5bc: ;
     t7 = machine_edx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t7;
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014a550u)(t6);
+    t8 = get_job_level_wrapper_c(t6, &pnx_callee_eax);
     t9 = in_ecx;
     t10 = machine_edx;
     if ((uint8_t)t8 == 0u)

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149610.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaMainSubB_OnDestroy_10149610.h"
+#include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
@@ -29,7 +30,7 @@ uint32_t t1;
     t3 = ((uint32_t (*)(void))(uintptr_t)0x10160ea0u)();
     t4 = machine_edx;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x101ec2d0u)();
+    t5 = (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(0u, 0u), 0u);
     t6 = machine_edx;
     *out_edx = t6;
     t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371984u, 0u, 0u, &pnx_callee_edx), 0u);

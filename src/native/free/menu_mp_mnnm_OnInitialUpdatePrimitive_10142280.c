@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10142280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_10142280.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_101433c0.h"
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a_10142d20.h"
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b_101425d0.h"
 
 void menu_mp_mnnm_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,7 +33,7 @@ uint32_t eax;
     uint32_t t9;
     if ((XI_GLOBAL(uint32_t, 0x10578284u)) != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -39,7 +41,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(0x24u);
+        t1 = Allocator_Generic(0x24u, eax, edx, &pnx_callee_edx);
         t2 = in_ecx;
         t3 = machine_edx;
         if (t1 == 0u)
@@ -70,7 +72,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(0x14u);
+        t7 = Allocator_Generic(0x14u, eax, edx, &pnx_callee_edx);
         t8 = in_ecx;
         t9 = machine_edx;
         if (t7 == 0u)
@@ -103,7 +105,7 @@ uint32_t eax;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(0x20u);
+    t13 = Allocator_Generic(0x20u, eax, edx, &pnx_callee_edx);
     t14 = machine_edx;
     if (t13 == 0u)
     {

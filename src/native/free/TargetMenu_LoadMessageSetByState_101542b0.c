@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101542b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_LoadMessageSetByState_101542b0.h"
+#include "DmsgText_GetDwordEntry_10257820.h"
 #include "TargetMenu_GetField8_10155600.h"
 #include "TargetMenu_GetInnerPtr10_10154f00.h"
 #include "TargetMenu_GetMember14_101552d0.h"
@@ -14,6 +15,7 @@
 uint32_t TargetMenu_LoadMessageSetByState(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 116;
@@ -140,7 +142,7 @@ E_101542e6:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-72)));
-    t37 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257820u)(arg2, 0u);
+    t37 = DmsgText_GetDwordEntry(arg2, 0u, &pnx_callee_edx);
     t38 = machine_edx;
     *out_edx = t38;
     (TargetMenu_LoadMessageSetByState_shared_step((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), edx, &pnx_callee_eax), 0u);
@@ -171,7 +173,7 @@ E_1015433c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257820u)(arg2, 0u);
+    t26 = DmsgText_GetDwordEntry(arg2, 0u, &pnx_callee_edx);
     t27 = machine_edx;
     *out_edx = t27;
     (TargetMenu_LoadMessageSetByState_shared_step_c((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-48)), edx, &pnx_callee_eax), 0u);
@@ -199,7 +201,7 @@ E_1015438d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257820u)(arg2, 0u);
+    t15 = DmsgText_GetDwordEntry(arg2, 0u, &pnx_callee_edx);
     t16 = machine_edx;
     t17 = (TargetMenu_LoadMessageSetByState_shared_step_b(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), edx, &pnx_callee_eax), 0u);
     t18 = in_ecx;
@@ -226,7 +228,7 @@ E_101543e2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257820u)(arg2, 0u);
+    t2 = DmsgText_GetDwordEntry(arg2, 0u, &pnx_callee_edx);
     t3 = machine_edx;
     t4 = (TargetMenu_LoadMessageSetByState_shared_step_a((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), edx, &pnx_callee_eax), 0u);
     t5 = in_ecx;

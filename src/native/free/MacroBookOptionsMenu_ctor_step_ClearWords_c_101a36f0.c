@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a36f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MacroBookOptionsMenu_ctor_step_ClearWords_c_101a36f0.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "EquipSetMenu_OnInitialUpdatePrimitive_shared_step_101b9650.h"
 #include "FsTinyString_init_101b9690.h"
 #include "NetCellFont_ClearWords_10126320.h"
@@ -8,6 +9,7 @@
 uint32_t MacroBookOptionsMenu_ctor_step_ClearWords_c(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,7 +32,7 @@ uint32_t eax;
     xi_st8(self + (12), (uint8_t)(1u));
     xi_st32(self + (20), (uint32_t)(0x10337368u));
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bfbu)(8u);
+    t3 = Allocator_Generic(8u, eax, edx, &pnx_callee_edx);
     t4 = machine_edx;
     if (t3 == 0u)
     {

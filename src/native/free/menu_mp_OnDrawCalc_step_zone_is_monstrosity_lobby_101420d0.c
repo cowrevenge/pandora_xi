@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_101420d0.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job_100fd3d0.h"
+#include "zone_is_monstrosity_lobby_10141b80.h"
 
 void menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(unsigned char *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -31,7 +33,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x10141b80u)();
+        t1 = zone_is_monstrosity_lobby();
         t2 = in_ecx;
         t3 = machine_edx;
         if ((uint8_t)t1 != 0u)
@@ -59,7 +61,7 @@ uint32_t eax;
                     ecx = t9;
                     edx = t10;
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10062e20u)(0x113bdu, 0x72617473u, eax, eax, 0u);
+                    (YmScheduler_LoadAndExecute(0x113bdu, 0x72617473u, eax, eax, 0u, edx, &pnx_callee_eax), 0u);
                     XI_GLOBAL(uint32_t, 0x105782abu) = (uint8_t)(1u);
 ;
                 }

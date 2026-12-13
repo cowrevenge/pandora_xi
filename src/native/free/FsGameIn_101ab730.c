@@ -3,6 +3,7 @@
 #include "FsGameIn_101ab730.h"
 #include "FsUserDataArchive_loadAll_101ba030.h"
 #include "TextInputFiles_BuildSlotLinks_101a8410.h"
+#include "TextInputFiles_NoOpC_101aff30.h"
 
 void FsGameIn(uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -21,7 +22,7 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101aff30u)();
+    t1 = (TextInputFiles_NoOpC(), 0u);
     t2 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x10662db0u)) == 0u)
     {

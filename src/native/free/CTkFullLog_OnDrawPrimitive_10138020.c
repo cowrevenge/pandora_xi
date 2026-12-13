@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10138020.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkFullLog_OnDrawPrimitive_10138020.h"
+#include "CTkFullLog_lineDown_10138180.h"
 #include "CTkMsgWinData_CTkMsgWinData_GetPrevString_101292e0.h"
 #include "CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo_10129c60.h"
 
 void CTkFullLog_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -152,7 +154,7 @@ E_10138097:
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(void))(uintptr_t)0x10138180u)();
+            CTkFullLog_lineDown((unsigned char *)(uintptr_t)(uintptr_t)(self), ebx, edx, edx, &pnx_callee_edx);
             t13 = in_ecx;
             t14 = machine_edx;
             ecx = t13;

@@ -4,6 +4,7 @@
 #include "CTkMenuMng_CTkMenuMng_IsAreaWindow_1015ed10.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
+#include "CTkTarget_fn_101cb090_101cb090.h"
 
 void CTkSubWindow_DrawPetStd(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -82,7 +83,7 @@ E_1014fd83:
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (160)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, edi) + (160));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -108,7 +109,7 @@ E_1014fdaa:
     t8 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) + 0x30u & 0xffff0000u) | (uint16_t)(xi_ld16(self + (20)) + 0x1cu));
         *out_eax = t8;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t9 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb090u)(t8, t7, loc_4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u)));
+    t9 = (uint32_t)(uintptr_t)((CTkTarget_fn_101cb090(t8, t7, loc_4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), eax, ecx, edx), 0u));
         eax = t9;
     }
 E_1014fdcd:

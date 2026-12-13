@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_SetEquip_10132b90.h"
 #include "CTkPersona_UpdateStatusInfo_10147000.h"
+#include "equip_slot_index_from_id_10131680.h"
 
 uint32_t CTkEquip_SetEquip(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +28,7 @@ uint32_t eax;
     t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)));
     t2 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(t1);
+    t3 = equip_slot_index_from_id(t1, &pnx_callee_edx);
     if (arg1 != 0u)
     {
         eax = (uint32_t)(int16_t)t3;

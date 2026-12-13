@@ -3,7 +3,9 @@
 #include "CTkSpoolMsgBase_SpoolMsg_10136670.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkEventMsgData_ctor_10136900.h"
+#include "CTkMsgWinData_fn_101284f0_101284f0.h"
 #include "CTkMsgWinData_get_line_count_1012a4e0.h"
+#include "chat_line_indent_lookup_10127870.h"
 
 void CTkSpoolMsgBase_SpoolMsg(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -82,7 +84,7 @@ uint32_t eax;
     *out_eax = t3;
     *out_edx = t2;
     xi_st32(pnx_sp0 + (620), xi_ld32(pnx_sp0 + (-628)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10127870u)(t3);
+    t4 = chat_line_indent_lookup(t3, edx, &pnx_callee_edx);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (-632), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-636), (uint32_t)(arg1));
@@ -140,7 +142,7 @@ L_101366f0: ;
         xi_st32(pnx_sp0 + (-648), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
         *out_edx = ebp + 4u;
-        t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101284f0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), ebp + 4u, 0x101u, 0u, 0u);
+        t16 = CTkMsgWinData_fn_101284f0((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), ebp + 4u, 0x101u, 0u, 0u, ebp);
         t17 = machine_edx;
         xi_st16(XI_PTR(unsigned char *, ebp) + (520), (uint16_t)((uint16_t)t16));
         xi_st16(pnx_sp0 + (-592), (uint16_t)((uint16_t)t16));
@@ -168,7 +170,7 @@ L_101366f0: ;
             *out_eax = eax;
             *out_edx = t21;
             xi_st32(pnx_sp0 + (628), xi_ld32(pnx_sp0 + (-628)));
-            t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10127870u)(t21);
+            t22 = chat_line_indent_lookup(t21, edx, &pnx_callee_edx);
             t23 = machine_edx;
             if ((uint8_t)t22 == 0u)
             {

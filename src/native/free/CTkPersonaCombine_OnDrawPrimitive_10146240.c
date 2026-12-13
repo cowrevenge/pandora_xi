@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10146240.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaCombine_OnDrawPrimitive_10146240.h"
+#include "mojishadow_10129f00.h"
 
 void CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -55,7 +56,7 @@ E_10146258:
         t2 = xi_ld32(self + (276));
         *out_ecx = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t2, t1, (uint32_t)(uintptr_t)(self + 0x94u), eax, 0x80808080u);
+        (mojishadow(t2, t1, (uint32_t)(uintptr_t)(self + 0x94u), eax, 0x80808080u, ecx, edx), 0u);
         t3 = in_ecx;
         ecx = t3;
     }
@@ -83,7 +84,7 @@ E_10146289:
         *out_eax = t5;
         *out_edx = t4;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x11cu), eax, 0x80808080u));
+    t6 = (uint32_t)(uintptr_t)((mojishadow(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x11cu), eax, 0x80808080u, ecx, edx), 0u));
         t7 = in_edx;
         eax = t6;
         edx = t7;

@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPhraseConstructor_FsPhraseConstructor_convertPhrase_101ac990.h"
 #include "FsTextInput_ExpandMarkedPhrase_101ac5e0.h"
+#include "FsTextInput_IsMarkerAt_101ad1b0.h"
+#include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
 uint32_t FsPhraseConstructor_FsPhraseConstructor_convertPhrase(struct FsPhraseConstructor *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -63,7 +65,7 @@ L_101ac9c9: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-508), xi_ld32(pnx_sp0 + (-476)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101ad1b0u)(arg3, edi);
+    t1 = FsTextInput_IsMarkerAt(arg3, edi);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u) goto L_101aca34;
@@ -72,7 +74,7 @@ L_101ac9c9: ;
     xi_st32(pnx_sp0 + (-480), (uint32_t)(arg3 + edi));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (476), xi_ld32(pnx_sp0 + (-476)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011da80u)(arg3 + edi);
+    t4 = (char_is_double_byte_lead(arg3 + edi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (-460), (uint32_t)(esi + t4));
     if ((int32_t)(esi + t4) >= (int32_t)arg2)

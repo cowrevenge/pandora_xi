@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ac5e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_ExpandMarkedPhrase_101ac5e0.h"
+#include "FsTextInput_ExpandMarkedPhrase_101ac5e0.h"
+#include "FsTextInput_IsMarkerAt_101ad1b0.h"
 
 uint32_t FsTextInput_ExpandMarkedPhrase(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[1044];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1004;
@@ -106,7 +115,7 @@ E_101ac5ff:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-976), xi_ld32(pnx_sp0 + (-944)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101ad1b0u)(arg1, 0u);
+    t1 = FsTextInput_IsMarkerAt(arg1, 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)
@@ -213,7 +222,7 @@ E_101ac73b:
         eax = loc_398;
         goto L_101ac826;
     }
-    ebx = (uint32_t)(uintptr_t)(self);
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edi = 0u;
 L_101ac747: ;
 E_101ac747:
@@ -222,7 +231,7 @@ E_101ac747:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (944), xi_ld32(pnx_sp0 + (-944)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101ad1b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452)), edi);
+    t13 = FsTextInput_IsMarkerAt((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-452)), edi);
     t14 = machine_edx;
     if ((uint8_t)t13 == 0u)
     {
@@ -245,7 +254,7 @@ E_101ac75f:
     *out_edx = t16;
     t18 = xi_ld32(pnx_sp0 + (-912));
     xi_st32(pnx_sp0 + (944), xi_ld32(pnx_sp0 + (-944)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ac5e0u)(t17, t16, t15, 0x1c2u - ebp, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-908)), 0u, 0u);
+    t19 = FsTextInput_ExpandMarkedPhrase(t18, XI_CAST(unsigned char *, t17), t16, t15, 0x1c2u - ebp, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-908)), 0u, 0u, 0u, eax, ebp, ebx, t18, edi, edx, esi, sf, zf, eax, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t20 = in_ecx;
     t21 = machine_edx;
     if (t19 != 0u)

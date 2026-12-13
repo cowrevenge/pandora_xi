@@ -3,6 +3,9 @@
 #include "SynthFavoriteToggleMenuSubA_do_menu_mp_invnt_close_10142cc0.h"
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "SynthFavoriteToggleMenuSubA_on_key_shared_step_10141e40.h"
+#include "SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber_10142770.h"
+#include "menu_mp_invnt_close_101425a0.h"
 
 void SynthFavoriteToggleMenuSubA_do_menu_mp_invnt_close(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -35,10 +38,10 @@ uint32_t eax;
         *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10141e40u)(arg1);
+        t1 = (SynthFavoriteToggleMenuSubA_on_key_shared_step(arg1), 0u);
         t2 = machine_edx;
         *out_edx = t2;
-        ((uint32_t (*)(void))(uintptr_t)0x101425a0u)();
+        (menu_mp_invnt_close(eax, edx), 0u);
         t3 = machine_edx;
         t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))) + (8));
         *out_edx = t3;
@@ -50,7 +53,7 @@ uint32_t eax;
         t8 = in_ecx;
         t9 = machine_edx;
         *out_edx = t9;
-        t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10142770u)(arg1);
+        t10 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(arg1, eax, 0u, edx, &pnx_callee_eax), 0u);
         t11 = machine_edx;
         t12 = (XI_GLOBAL(uint32_t, 0x10578284u));
         XI_GLOBAL(uint32_t, 0x10371480u) = (uint32_t)(t10);

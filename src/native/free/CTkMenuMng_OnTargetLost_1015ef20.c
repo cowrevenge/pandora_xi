@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015ef20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuMng_OnTargetLost_1015ef20.h"
+#include "CTkMenuCtrlData_OnTargetLost_10117f30.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 
 void CTkMenuMng_OnTargetLost(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -44,7 +46,7 @@ L_1015ef31: ;
     edx = t4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x10117f30u)();
+    (CTkMenuCtrlData_OnTargetLost(XI_CAST(unsigned char *, eax), &pnx_callee_ecx), 0u);
     t5 = machine_edx;
     if (xi_ld32(pnx_sp0 + (-4)) != 0u)
     {

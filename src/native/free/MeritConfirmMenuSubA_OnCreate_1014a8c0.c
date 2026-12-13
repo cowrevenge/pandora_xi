@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a8c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MeritConfirmMenuSubA_OnCreate_1014a8c0.h"
+#include "MeritConfirmMenuSubA_OnCreate_shared_step_1014afa0.h"
+#include "player_can_use_item_gate_10097d50.h"
+#include "player_in_mog_house_or_nomad_101cc070.h"
 
 void MeritConfirmMenuSubA_OnCreate(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -26,7 +30,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101cc070u)(0u);
+    t1 = player_in_mog_house_or_nomad(0u, edx, edx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)
@@ -39,7 +43,7 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10097d50u)();
+    t4 = player_can_use_item_gate();
     t5 = machine_edx;
     if ((uint8_t)t4 != 0u)
     {
@@ -66,7 +70,7 @@ L_1014a8e5: ;
     t10 = xi_ld32(self + (88));
     t11 = (t9 & 0xffffff00u) | xi_ld8(self + (84));
     *out_edx = t11;
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1014afa0u)(t11, t10);
+    t12 = (uint32_t)(uintptr_t)((MeritConfirmMenuSubA_OnCreate_shared_step(t11, t10, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t13 = machine_edx;
     *out_edx = t13;
     return;

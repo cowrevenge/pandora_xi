@@ -3,9 +3,11 @@
 #include "FsFileThreadManager_init_1019f740.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FsThread_ctor_101b93d0.h"
+#include "XiFileBase_init_101be450.h"
 
 uint32_t FsFileThreadManager_init(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -113,7 +115,7 @@ E_1019f790:
 E_1019f794:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x101be450u)();
+    (XiFileBase_init(&pnx_callee_eax), 0u);
     t13 = machine_edx;
     edx = t13;
 E_1019f79e:

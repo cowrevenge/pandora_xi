@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101359c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFwFontSubA_OnDrawPrimitive_101359c0.h"
+#include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "equip_slot_index_from_id_10131680.h"
 
 void FFwFontSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -52,7 +54,7 @@ L_101359db: ;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(ebp));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-24)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(ebp);
+        t1 = equip_slot_index_from_id(ebp, &pnx_callee_edx);
         t2 = machine_edx;
         if ((int16_t)t1 < 0)
         {
@@ -111,7 +113,7 @@ L_101359db: ;
                             xi_st32(pnx_sp0 + (-52), (uint32_t)(t14));
                             *out_eax = t13;
                             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                            t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015bd70u)(t14, t13, t12, 0x3f800000u, 0u, 0x80808080u, 0u);
+                            t15 = (CTkItemData_IsLoaded(t14, t13, t12, 0x3f800000u, 0u, 0x80808080u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edx), 0u);
                             eax = t15;
                         }
                     }

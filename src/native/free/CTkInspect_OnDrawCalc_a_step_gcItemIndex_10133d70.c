@@ -1,8 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10133d70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_OnDrawCalc_a_step_gcItemIndex_10133d70.h"
+#include "CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step_100fe910.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
+#include "equip_slot_index_from_id_10131680.h"
+#include "get_font_by_index_101c8c30.h"
 
 void CTkInspect_OnDrawCalc_a_step_gcItemIndex(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -39,7 +43,7 @@ uint32_t eax;
     t2 = xi_ld32(self + (336));
     *out_ecx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(t2, t1);
+    t3 = CTkInspect_fn_100eb490(t2, t1, &pnx_callee_edx);
     t4 = in_ecx;
     if (t3 == 0u) goto L_10133e4a;
     ecx = t4;
@@ -59,7 +63,7 @@ L_10133db1: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(edi);
+    t5 = equip_slot_index_from_id(edi, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = in_edx;
     if ((int16_t)t5 < 0)
@@ -73,7 +77,7 @@ L_10133db1: ;
         edx = t7;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fe910u)(ebx + 0x10u, (uint32_t)(int16_t)eax);
+        t8 = (CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step(ebx + 0x10u, (uint32_t)(int16_t)eax, eax, ecx, edx, &pnx_callee_eax), 0u);
         t9 = in_edx;
         xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)eax + 0x22u), (uint8_t)((uint8_t)t8));
         edx = t9;
@@ -91,7 +95,7 @@ L_10133db1: ;
 L_10133df1: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(1u);
+    t10 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t11 = in_edx;
     if (ebp == 0u)
     {

@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10137840.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkFullLog_OnDrawCalc_10137840.h"
+#include "CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a_10162f00.h"
+#include "CTkFullLog_lineDown_10138180.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
@@ -175,7 +177,7 @@ E_10137868:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(1u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10162f00u)(1u);
+        t4 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(1u, eax, (XI_GLOBAL(uint32_t, 0x1062193cu)), edx, edx, &pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-44), (uint32_t)(1u));
         t5 = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t5));
@@ -299,7 +301,7 @@ E_1013793f:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                    t21 = ((uint32_t (*)(void))(uintptr_t)0x10138180u)();
+    t21 = (uint32_t)(uintptr_t)(CTkFullLog_lineDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, &pnx_callee_edx));
                     t22 = machine_edx;
                     if (xi_ld8(self + (36)) == 0u)
                     {
@@ -380,7 +382,7 @@ E_10137b3a:
             *out_ebx = ebx;
             *out_eax = eax;
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t61 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10162f00u)(1u);
+            t61 = (CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(1u, eax, (XI_GLOBAL(uint32_t, 0x1062193cu)), edx, edx, &pnx_callee_eax), 0u);
             t62 = machine_edx;
             xi_st32(pnx_sp0 + (-44), (uint32_t)(0x1036f96cu));
             *out_edx = t62;
@@ -582,7 +584,7 @@ E_10137ae0:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t49 = ((uint32_t (*)(void))(uintptr_t)0x10138180u)();
+    t49 = (uint32_t)(uintptr_t)(CTkFullLog_lineDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, &pnx_callee_edx));
             t50 = machine_edx;
             if (xi_ld8(self + (36)) == 0u)
             {

@@ -165,7 +165,7 @@ E_10190725:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1076), xi_ld32(pnx_sp0 + (-1068)));
 
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101907e0u)(t15, t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), t13);
+    t16 = (YmDrawString_wrapper(t15, t14, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), t13, ecx, edx), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     eax = t16;
@@ -209,7 +209,7 @@ E_10190772:
     *out_eax = t21;
     xi_st32(pnx_sp0 + (1068), xi_ld32(pnx_sp0 + (-1068)));
 
-    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101907e0u)(t22, t21, ebp, t20);
+    t23 = (YmDrawString_wrapper(t22, t21, ebp, t20, ecx, edx), 0u);
     eax = t23;
 E_10190790:
 L_10190793: ;

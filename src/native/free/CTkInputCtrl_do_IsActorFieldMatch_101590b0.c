@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_do_IsActorFieldMatch_101590b0.h"
 #include "CKaTarget_SetTarget_10159660.h"
+#include "CKaTarget_fn_10159e10_10159e10.h"
 
 uint32_t CTkInputCtrl_do_IsActorFieldMatch(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -19,7 +20,7 @@ uint32_t eax;
     uint32_t t5;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10159e10u)(arg1);
+    t1 = CKaTarget_fn_10159e10(arg1, eax);
     t2 = machine_edx;
     if ((uint8_t)t1 != 0u)
     {

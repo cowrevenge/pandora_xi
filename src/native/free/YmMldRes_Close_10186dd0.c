@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10186dd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmMldRes_Close_10186dd0.h"
+#include "XiZone_FindSubArea_101889c0.h"
 #include "operator_delete_10311bf0.h"
 
 void YmMldRes_Close(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +34,7 @@ uint32_t eax;
     {
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (104)) <= 0)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
         }
         else
@@ -45,7 +47,7 @@ L_10186de5: ;
             *out_edx = edx;
             t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101889c0u)(t1);
+            t3 = (XiZone_FindSubArea(t1, eax, ecx, edx, &pnx_callee_eax), 0u);
             t4 = in_ecx;
             t5 = machine_edx;
             if (t3 == (XI_GLOBAL(uint32_t, 0x1065cb04u)))

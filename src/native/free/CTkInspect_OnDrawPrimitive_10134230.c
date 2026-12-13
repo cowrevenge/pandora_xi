@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10134230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_OnDrawPrimitive_10134230.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_CTkItemData_do_GetItemDataMenber_1015bdb0.h"
 #include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "draw_string_101c9780.h"
+#include "equip_slot_index_from_id_10131680.h"
 #include "fn_10312031_10312031.h"
 #include "gcEquipInspectOption_100e5790.h"
+#include "get_font_by_index_101c8c30.h"
 
 void CTkInspect_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -103,7 +106,7 @@ L_10133f20: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-188), xi_ld32(pnx_sp0 + (-156)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(esi);
+    t2 = equip_slot_index_from_id(esi, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     if ((int16_t)t2 < 0)
@@ -206,7 +209,7 @@ L_10133f80: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t15 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     t16 = in_ecx;
     t17 = machine_edx;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t15));
@@ -375,7 +378,7 @@ L_101341b1: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-24)));
-        t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(esi);
+        t40 = equip_slot_index_from_id(esi, &pnx_callee_edx);
         t41 = machine_edx;
         if ((int16_t)t40 < 0)
         {
@@ -404,7 +407,7 @@ L_101341b1: ;
                 t45 = (t44 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (0));
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(t45));
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(2u));
-                t46 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(2u, t45);
+                t46 = CTkInspect_fn_100eb490(2u, t45, &pnx_callee_edx);
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(0x80808080u));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10154460.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiString_Assign_cstr_wrapper_a_step_GetEntryPtr_10154460.h"
+#include "DmsgText_GetEntryPtr_10257510.h"
 
 uint32_t XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(uint32_t arg1, uint32_t in_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -55,19 +57,19 @@ L_10154484: ;
     goto L_10154486;
 L_1015448d: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg1, 2u);
+    t5 = DmsgText_GetEntryPtr(0u, arg1, 2u, eax, edx, &pnx_callee_edx);
     return t5;
 L_1015449f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg1, 6u);
+    t4 = DmsgText_GetEntryPtr(0u, arg1, 6u, eax, edx, &pnx_callee_edx);
     return t4;
 L_101544b1: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg1, 8u);
+    t3 = DmsgText_GetEntryPtr(0u, arg1, 8u, eax, edx, &pnx_callee_edx);
     return t3;
 L_101544c3: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg1, 0xau);
+    t2 = DmsgText_GetEntryPtr(0u, arg1, 0xau, eax, edx, &pnx_callee_edx);
     return t2;
 L_101544d5: ;
     return 0x103d3c84u;

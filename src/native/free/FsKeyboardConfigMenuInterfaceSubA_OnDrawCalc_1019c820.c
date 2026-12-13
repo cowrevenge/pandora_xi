@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc_1019c820.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#include "FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.h"
 #include "YmSePlayBeep_10037c50.h"
 
 void FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -25,7 +27,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101afce0u)(eax);
+    t1 = (FsKeyLayoutMenu_menu_key_topu_shared_step(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)

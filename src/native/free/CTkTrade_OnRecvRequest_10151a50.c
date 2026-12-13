@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10151a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTrade_OnRecvRequest_10151a50.h"
+#include "CTkTrade_AddSystemMessage_10151ad0.h"
+#include "CTkTrade_RequestExitTradeMode_10151d90.h"
 #include "CTkTrade_TradeCancel_10151340.h"
 
 void CTkTrade_OnRecvRequest(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -96,7 +99,7 @@ E_10151a9a:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x10151d90u)();
+        t5 = CTkTrade_RequestExitTradeMode(edx, edx, &pnx_callee_edx);
         t6 = machine_edx;
         eax = t5;
         edx = t6;

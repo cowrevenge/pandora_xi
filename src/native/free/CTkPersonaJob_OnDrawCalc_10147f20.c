@@ -2,6 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaJob_OnDrawCalc_10147f20.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
+#include "CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.h"
+#include "gcMyroomDancerGet_100f0fa0.h"
+#include "get_job_level_100f0fb0.h"
 
 void CTkPersonaJob_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -52,7 +55,7 @@ uint32_t cf;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100f0fa0u)();
+    t1 = (gcMyroomDancerGet(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -76,7 +79,7 @@ L_10147f4d: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f0fb0u)(edi);
+        t5 = get_job_level(edi, eax);
         t6 = in_ecx;
         t7 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)((uint8_t)t5));
@@ -93,7 +96,7 @@ L_10147f4d: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x10146310u)();
+        t8 = CTkPersonaBattle_wraps_player_can_use_item_gate();
         t9 = in_ecx;
         t10 = machine_edx;
         if ((uint8_t)t8 == 0u)
@@ -123,7 +126,7 @@ L_10147f4d: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t13 = ((uint32_t (*)(void))(uintptr_t)0x10146310u)();
+        t13 = CTkPersonaBattle_wraps_player_can_use_item_gate();
         t14 = in_ecx;
         t15 = machine_edx;
         if ((uint8_t)t13 == 0u)

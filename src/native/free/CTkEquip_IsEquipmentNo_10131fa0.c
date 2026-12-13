@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_IsEquipmentNo_10131fa0.h"
 #include "CTkEquip_IsEquipment_10131f10.h"
+#include "gcItemLookNext_100eb570.h"
+#include "gcItemLookStart_100eb530.h"
 
 uint32_t CTkEquip_IsEquipmentNo(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -41,7 +43,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xfu));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x10u));
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     edi = 0u;
 L_10131ff2: ;
@@ -51,7 +53,7 @@ L_10131ff2: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100eb530u)(t1);
+    t2 = gcItemLookStart(t1, eax, ecx, edx);
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 == 0u)
@@ -90,7 +92,7 @@ L_1013201d: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100eb570u)();
+    t9 = gcItemLookNext();
     t10 = in_ecx;
     t11 = machine_edx;
     if (t9 != 0u)

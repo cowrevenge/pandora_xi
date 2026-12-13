@@ -3,6 +3,7 @@
 #include "EquipSetMenuSubA_OnKeyDown_step_get_set_entry_101a70a0.h"
 #include "EquipSetMenu_get_set_entry_101a8960.h"
 #include "XiTextInputContext_ctor_101c5be0.h"
+#include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
 void EquipSetMenuSubA_OnKeyDown_step_get_set_entry(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -130,7 +131,7 @@ L_101a70f1: ;
         t17 = ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
         t18 = xi_ld32(self + (28));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t18));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6870u)(t18);
+        (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t18, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);
         xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (97), (uint8_t)(0u));
         xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(0u));
     }

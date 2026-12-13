@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_confyn_OnKeyDown_10199170.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "SetConfigDefault_10193870.h"
 
 void menu_confyn_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -46,7 +47,7 @@ uint32_t eax;
 L_10199194: ;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10193870u)(loc_8);
+            (SetConfigDefault(loc_8, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
             t1 = machine_edx;
             edx = t1;
         }

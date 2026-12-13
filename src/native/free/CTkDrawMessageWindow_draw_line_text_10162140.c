@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10162140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_draw_line_text_10162140.h"
+#include "TargetMenu_SetTopByte_10161ff0.h"
 #include "font_char_advance_1011d840.h"
+#include "menu_set_draw_origin_1011bf20.h"
 
 void CTkDrawMessageWindow_draw_line_text(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -111,7 +114,7 @@ E_10162158:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10161ff0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), t2);
+    (TargetMenu_SetTopByte(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), t2), 0u);
     t3 = in_ecx;
     ecx = t3;
     ebx = t2;
@@ -192,7 +195,7 @@ E_1016223c:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-            t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10161ff0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), loc_20);
+            t23 = (TargetMenu_SetTopByte(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), loc_20), 0u);
             t24 = in_ecx;
             t25 = in_edx;
             eax = t23;
@@ -213,7 +216,7 @@ E_1016219c:
             *out_edx = loc_8;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1011bf20u)(loc_8, loc_4);
+            menu_set_draw_origin(loc_8, loc_4, &pnx_callee_ecx);
             t6 = in_ecx;
             t7 = in_edx;
             ecx = t6;

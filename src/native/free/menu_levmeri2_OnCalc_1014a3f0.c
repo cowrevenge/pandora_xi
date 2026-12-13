@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a3f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_levmeri2_OnCalc_1014a3f0.h"
+#include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
+#include "MeritConfirmMenuSubA_OnCalc_shared_step_10161270.h"
 #include "StatusMeritPointsMenuSubA_do_GetCurPos_1014a3a0.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
 void menu_levmeri2_OnCalc(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -53,10 +56,10 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161270u)(esi);
+            t4 = (MeritConfirmMenuSubA_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), esi, &pnx_callee_edx), 0u);
             t5 = machine_edx;
             *out_edx = t5;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x101ec330u)(t4);
+            (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t4, &pnx_callee_edx), 0u);
             t6 = machine_edx;
             t7 = (XI_GLOBAL(uint32_t, 0x106636a0u));
             xi_st32(XI_PTR(unsigned char *, t7) + (48), (uint32_t)(0x1014a610u));

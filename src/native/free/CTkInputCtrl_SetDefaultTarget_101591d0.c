@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101591d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_SetDefaultTarget_101591d0.h"
+#include "CTkInputCtrl_HaveTarget_10158470.h"
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "YkCommon_ActorPairTest1FF_101cc220.h"
 #include "YkCommon_ActorTest1D0_101cc1d0.h"
@@ -33,7 +34,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10158470u)();
+    t1 = (CTkInputCtrl_HaveTarget(eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     if ((uint8_t)t1 != 1u)
     {

@@ -3,6 +3,8 @@
 #include "FsShortcutConfigMenu_OnDrawPrimitive_1019dac0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
+#include "FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate_1019df40.h"
+#include "aspect_ratio_label_4_3_10002f00.h"
 
 void FsShortcutConfigMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -78,7 +80,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t12));
     *out_ecx = t12;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10002f00u)(t12);
+    t13 = aspect_ratio_label_4_3(t12);
     t14 = in_ecx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t13));
     t15 = xi_ld32(pnx_sp0 + (-6)) + 0x11u;
@@ -98,7 +100,7 @@ uint32_t t1;
     t21 = xi_ld32(self + (60)) + 5u;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t21));
     *out_edx = t21;
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019df40u)(t21);
+    t22 = (uint32_t)(uintptr_t)((FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t21, 0u, 0u, &pnx_callee_edi), 0u));
     t23 = machine_edx;
     *out_edx = t23;
     return;

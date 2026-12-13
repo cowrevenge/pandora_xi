@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101513d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTrade_OnDrawPrimitive_101513d0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_CTkItemData_do_GetItemDataMenber_1015bdb0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "CTkMoney_DrawMoneyStringRA_10140910.h"
+#include "KmItem_fn_100fc160_100fc160.h"
 #include "gcItemSpaceNumGet_100eb8d0.h"
 
 void CTkTrade_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -111,7 +114,7 @@ E_101513e6:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-32)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+        t1 = KmItem_fn_100fc160();
         t2 = in_ecx;
         t3 = machine_edx;
         if ((t1 & 0x200000u) != 0u)
@@ -129,7 +132,7 @@ E_101513f4:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x100fc160u)();
+        t4 = KmItem_fn_100fc160();
         t5 = in_ecx;
         t6 = machine_edx;
         if ((t4 >> 8u & 8u) == 0u)
@@ -211,7 +214,7 @@ E_10151468:
 L_10151492: ;
 E_10151492:
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10140910u)(loc_30, loc_2c, loc_28, 1u);
+        (CTkMoney_DrawMoneyStringRA(loc_30, loc_2c, loc_28, 1u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
         ebp = 0x194c8u;
         loc_10 = 0u;
@@ -281,7 +284,7 @@ E_10151514:
                 *out_eax = t28;
                 *out_edx = t27;
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-56)));
-                t29 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(0u, t28);
+                t29 = CTkInspect_fn_100eb490(0u, t28, &pnx_callee_edx);
                 t30 = machine_edx;
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(t29));
                 xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-32)));

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101479d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaProf_OnInitialUpdatePrimitive_101479d0.h"
+#include "get_font_by_index_101c8c30.h"
 
 void CTkPersonaProf_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,7 +34,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -65,7 +67,7 @@ L_10147a03: ;
         edx = t5;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(4u);
+    t6 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
     if (t6 == 0u)
     {
         eax = t6;

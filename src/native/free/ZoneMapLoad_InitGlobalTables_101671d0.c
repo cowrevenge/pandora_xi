@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101671d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMapLoad_InitGlobalTables_101671d0.h"
+#include "MenuPanels_LoadDMsgTable_10226210.h"
+#include "MenuPanels_LoadFromFile_102239c0.h"
+#include "MenuPanels_LoadMessageTable_1022be30.h"
 
 void ZoneMapLoad_InitGlobalTables(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -236,17 +245,17 @@ E_101672ed:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
     t16 = ((uint32_t (*)(void))(uintptr_t)0x1022bda0u)();
     t17 = machine_edx;
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x1022be30u)();
+    t18 = (MenuPanels_LoadMessageTable(XI_CAST(unsigned char *, t16), eax, 0u, 0u, t16, 0u, t17, esi, t17, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     t21 = ((uint32_t (*)(void))(uintptr_t)0x10223930u)();
     t22 = machine_edx;
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x102239c0u)();
+    t23 = (MenuPanels_LoadFromFile(XI_CAST(unsigned char *, t21), eax, 0u, 0u, t21, 0u, t22, esi, t22, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     t26 = ((uint32_t (*)(void))(uintptr_t)0x10226180u)();
     t27 = machine_edx;
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x10226210u)();
+    t28 = (MenuPanels_LoadDMsgTable(XI_CAST(unsigned char *, t26), eax, 0u, t26, 0u, t27, esi, t27, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     *out_esi = in_esi;
     return;
 }

@@ -4,6 +4,8 @@
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "TargetMenu_Is1FFDifferentFromActer_10133a40.h"
 #include "XiAtelBuff_CheckId_1008b380.h"
+#include "gcEquipClearInspectTable_100e55f0.h"
+#include "gcEquipInspectedUniqNo_100e56e0.h"
 
 void CTkInspect_BeginInspect(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -190,7 +192,7 @@ E_1013483d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100e55f0u)();
+    t3 = (gcEquipClearInspectTable(&pnx_callee_eax), 0u);
     t4 = machine_edx;
     eax = t3;
     edx = t4;
@@ -302,7 +304,7 @@ E_10134844:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100e56e0u)();
+    t5 = (gcEquipInspectedUniqNo(&pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;

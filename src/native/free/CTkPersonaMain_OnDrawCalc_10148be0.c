@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10148be0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaMain_OnDrawCalc_10148be0.h"
+#include "Acter_TestFlagBit_10097e80.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.h"
 #include "CTkPersonaMain_update_master_level_button_10148b20.h"
+#include "player_can_use_item_gate_10097d50.h"
 
 void CTkPersonaMain_OnDrawCalc(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -41,7 +44,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10146310u)();
+    t1 = CTkPersonaBattle_wraps_player_can_use_item_gate();
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)
@@ -82,7 +85,7 @@ L_10148c12: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10097d50u)();
+        t4 = player_can_use_item_gate();
         t5 = in_ecx;
         t6 = machine_edx;
         if ((uint8_t)t4 != 0u)
@@ -122,7 +125,7 @@ L_10148c4c: ;
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x10097d50u)();
+        t9 = player_can_use_item_gate();
         t10 = machine_edx;
         if ((uint8_t)t9 != 0u)
         {
@@ -202,7 +205,7 @@ L_10148ca7: ;
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10097e80u)(0xd21u);
+                    t19 = (Acter_TestFlagBit(0xd21u, ecx, edx), 0u);
                     t20 = machine_edx;
                     if ((uint8_t)t19 == 0u)
                     {

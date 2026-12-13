@@ -3,6 +3,7 @@
 #include "CTkSocial_OnInitialUpdatePrimitive_1014e720.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YmSePlayOpenMainWindow_10037ef0.h"
+#include "player_can_use_item_gate_10097d50.h"
 
 void CTkSocial_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -50,7 +51,7 @@ uint32_t eax;
     t9 = in_ecx;
     t10 = machine_edx;
     *out_edx = t10;
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10097d50u)();
+    t11 = player_can_use_item_gate();
     t12 = machine_edx;
     if ((uint8_t)t11 == 0u)
     {

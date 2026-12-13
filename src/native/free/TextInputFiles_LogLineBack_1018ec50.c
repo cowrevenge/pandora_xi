@@ -2,13 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_LogLineBack_1018ec50.h"
 #include "FsBufferedLog_ctor_1018e620.h"
+#include "FsBufferedLog_load_page_from_file_1018e800.h"
 #include "FsBufferedLog_pager_get_line_1018e7d0.h"
 #include "FsBufferedLog_pager_is_loaded_1018e7f0.h"
 
 uint32_t TextInputFiles_LogLineBack(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -71,7 +75,7 @@ L_1018ec79: ;
             edx = t6;
         }
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1018e800u)(esi);
+        FsBufferedLog_load_page_from_file(XI_CAST(unsigned char *, xi_ld32(self + (12))), esi, eax, (uint32_t)(uintptr_t)(xi_ld32(self + (12))), 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     }
     t7 = xi_divs(xi_ld32(self + (16)), 0x32u);
     t8 = xi_mods(xi_ld32(self + (16)), 0x32u);

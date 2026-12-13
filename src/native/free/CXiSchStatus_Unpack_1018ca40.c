@@ -2,11 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSchStatus_Unpack_1018ca40.h"
 #include "CMoSchedularTask_Interpret_step_ctor_shared_step_1018d0d0.h"
+#include "CXiMainToCalc_SetResult_1018c550.h"
+#include "CXiMainToCalc_ctor_1018c760.h"
 #include "CXiMainToCalc_dtor_1018c570.h"
 #include "CXiSchStatus_GetCaster_1018c940.h"
 #include "CXiSchStatus_Init_1018c690.h"
 #include "CXiSchStatus_Unpack_inner_step_1018d1d0.h"
 #include "CXiSchStatus_free_buffer_1018d100.h"
+#include "CXiSchStatus_set_unpack_source_1018cdf0.h"
+#include "Mem_AllocDefault_1002c890.h"
 #include "XiActor_AddLockStatus_10083300.h"
 
 uint32_t CXiSchStatus_Unpack(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -232,7 +236,7 @@ E_1018ca40:
     *out_ecx = t5;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x68u);
+    t7 = (Mem_AllocDefault(0x68u, edx, edx, &pnx_callee_edx), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     if (t7 == 0u)
@@ -266,13 +270,13 @@ E_1018ca77:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018cdf0u)(t13);
+    t14 = (CXiSchStatus_set_unpack_source(t13), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     *out_ecx = t15;
     *out_edx = t16;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x1018c550u)();
+    t17 = (CXiMainToCalc_SetResult(), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     *out_ebx = (uint32_t)(uintptr_t)(self);
@@ -285,7 +289,7 @@ E_1018ca77:
     *out_ecx = t21;
     *out_edx = t22;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018c760u)(t20);
+    t23 = CXiMainToCalc_ctor(0u, t20, eax, ecx);
     t24 = in_ecx;
     t25 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t23));
@@ -359,7 +363,7 @@ E_1018caed:
         *out_ecx = t43;
         *out_edx = t44;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-        t45 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018c760u)(t42);
+        t45 = CXiMainToCalc_ctor(0u, t42, eax, ecx);
         t46 = in_ecx;
         t47 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, ebp) + (-8), (uint32_t)(t45));

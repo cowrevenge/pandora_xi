@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014c890.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPost_OnDrawPrimitive_1014c890.h"
+#include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "CTkMoney_DrawMoneyStringRA_10140910.h"
+#include "CTkPost_draw_title_1014dc80.h"
 
 void CTkPost_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -102,7 +107,7 @@ E_1014c8c5:
     ebp = 0u;
     edi = 1u;
     loc_14 = in_ebx;
-    loc_c = (uint32_t)(uintptr_t)(self);
+    loc_c = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_18 = in_ebp;
     loc_1c = in_esi;
     loc_20 = in_edi;
@@ -143,7 +148,7 @@ E_1014c8fd:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
     t6 = (t3 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (32));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t6));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015bd70u)(t6, t5, t4, 0x3f800000u, t3, 0x60808080u, 0u);
+    (CTkItemData_IsLoaded(t6, t5, t4, 0x3f800000u, t3, 0x60808080u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), edx), 0u);
     if (xi_ld16(XI_PTR(unsigned char *, esi) + (32)) != 0xffffu)
     {
         loc_10 = xi_ld32(pnx_sp0 + (-16));
@@ -244,7 +249,7 @@ E_1014c99f:
     }
 E_1014c9b6:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1014dc80u)(loc_18);
+    (CTkPost_draw_title(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578458u))), loc_18, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(9u));
@@ -261,7 +266,7 @@ E_1014c9b6:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t16));
     *out_eax = t16;
     *out_edx = t15;
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10140910u)(t16, t15, t14, 1u);
+    t17 = (CTkMoney_DrawMoneyStringRA(t16, t15, t14, 1u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t18 = machine_edx;
     eax = t17;
     edx = t18;

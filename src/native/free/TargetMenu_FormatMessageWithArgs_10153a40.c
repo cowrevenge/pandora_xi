@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10153a40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_FormatMessageWithArgs_10153a40.h"
+#include "TargetMenu_GetEntryWord3E_10153100.h"
 
 uint32_t TargetMenu_FormatMessageWithArgs(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[236];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 196;
@@ -75,7 +77,7 @@ E_10153a89:
     xi_st32(pnx_sp0 + (-148), (uint32_t)(t4));
     *out_eax = t4;
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10153100u)(t4, arg4);
+    t5 = (TargetMenu_GetEntryWord3E(t4, arg4, &pnx_callee_eax), 0u);
     if ((int16_t)t5 > 0)
     {
         edx = (uint32_t)(int16_t)t5;

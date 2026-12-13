@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10136300.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AbilitySortMenuSubB_OnKeyDown_10136300.h"
+#include "AbilitySortMenuSubB_OnKeyDown_inner_step_10136250.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
 void AbilitySortMenuSubB_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -45,7 +46,7 @@ L_10136324: ;
     t4 = (XI_GLOBAL(uint32_t, 0x10663740u));
     t5 = (XI_GLOBAL(uint32_t, 0x105781c8u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10136250u)(arg2);
+    t6 = AbilitySortMenuSubB_OnKeyDown_inner_step(arg2);
     t7 = in_ecx;
     t8 = machine_edx;
     *out_edx = t8;

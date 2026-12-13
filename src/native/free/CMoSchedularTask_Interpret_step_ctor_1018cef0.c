@@ -7,6 +7,7 @@
 #include "CXiSchStatus_GetCaster_1018c940.h"
 #include "CXiSchStatus_GetResult_1018c980.h"
 #include "CXiSchStatus_ctor_1018c610.h"
+#include "Mem_AllocDefault_1002c890.h"
 #include "XiActor_AddLockStatus_10083300.h"
 
 uint32_t CMoSchedularTask_Interpret_step_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -121,7 +122,7 @@ E_1018cf19:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x68u);
+        t6 = (Mem_AllocDefault(0x68u, edx, edx, &pnx_callee_edx), 0u);
         t7 = machine_edx;
         if (t6 == 0u)
         {

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10142170.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuWind_menu_level_a_10142170.h"
+#include "BlueMagicSetListMenuSubA_menu_bluehelp_101ec270.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
 void CTkMenuWind_menu_level_a(uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx, uint32_t *out_esi)
@@ -62,7 +63,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t6));
     t7 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t7));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ec270u)(t7, t6, t5, t4);
+    (BlueMagicSetListMenuSubA_menu_bluehelp((XI_GLOBAL(uint32_t, 0x106636a0u)), t7, t6, t5, t4, edx, 0u), 0u);
     t8 = (XI_GLOBAL(uint32_t, 0x106636a0u));
     xi_st32(XI_PTR(unsigned char *, t8) + (48), (uint32_t)(0x10144530u));
     xi_st32(XI_PTR(unsigned char *, t8) + (56), (uint32_t)(0u));

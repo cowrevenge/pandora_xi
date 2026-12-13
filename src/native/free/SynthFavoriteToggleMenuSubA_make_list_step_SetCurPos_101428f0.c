@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101428f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos_101428f0.h"
+#include "CTkItemData_GetItemDataMenber_wrapper_shared_step_10141e70.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
 void SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -20,7 +21,7 @@ uint32_t eax;
     uint32_t t2;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10141e70u)();
+    t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     if ((int32_t)t1 <= 0)
     {

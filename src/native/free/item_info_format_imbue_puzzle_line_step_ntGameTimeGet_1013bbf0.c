@@ -3,6 +3,11 @@
 #include "item_info_format_imbue_puzzle_line_step_ntGameTimeGet_1013bbf0.h"
 #include "CTkEquip_IsEquipment_10131f10.h"
 #include "fn_10312031_10312031.h"
+#include "item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_100fed70.h"
+#include "item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_a_100fed20.h"
+#include "item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b_100fecd0.h"
+#include "ntGameTimeDiff_10103a50.h"
+#include "ntGameTimeGet_101039e0.h"
 
 void item_info_format_imbue_puzzle_line_step_ntGameTimeGet(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -205,7 +210,7 @@ E_1013bc36:
                     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                     t3 = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
                     xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-60)));
-                    t4 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+                    t4 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
                     t5 = in_ecx;
                     t6 = machine_edx;
                     eax = t4;
@@ -227,7 +232,7 @@ E_1013bc52:
                     *out_ecx = t7;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-                    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fecd0u)(t7, esi);
+                    t8 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(t7, esi, &pnx_callee_eax), 0u);
                     t9 = in_ecx;
                     t10 = machine_edx;
                     eax = t8;
@@ -239,7 +244,7 @@ E_1013bc5d:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-68)));
-                    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103a50u)(eax);
+                    t11 = (ntGameTimeDiff(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
                     t12 = in_ecx;
                     t13 = machine_edx;
                     eax = t11;
@@ -305,7 +310,7 @@ E_1013bcb0:
                     *out_edx = xi_ld32(pnx_sp0 + (-44));
                     t19 = xi_ld32(pnx_sp0 + (-44));
                     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-                    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fed20u)(t18, esi);
+                    t20 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_a(t18, esi, &pnx_callee_eax), 0u);
                     t21 = in_ecx;
                     t22 = machine_edx;
                     eax = t20;
@@ -317,7 +322,7 @@ E_1013bcbf:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-68)));
-                    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103a50u)(eax);
+                    t23 = (ntGameTimeDiff(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
                     t24 = in_ecx;
                     t25 = machine_edx;
                     eax = t23;
@@ -346,7 +351,7 @@ E_1013bd09:
                             *out_eax = eax;
                             *out_ecx = t29;
                             xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-60)));
-                            t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fed70u)(t29, esi);
+                            t30 = item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step(t29, esi);
                             t31 = in_ecx;
                             eax = t30;
                             ecx = t31;

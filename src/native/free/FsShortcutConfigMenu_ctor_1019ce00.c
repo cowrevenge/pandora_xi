@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019ce00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsShortcutConfigMenu_ctor_1019ce00.h"
+#include "FsShortcutConfigMenu_ctor_step_setConfigValue_1019ce70.h"
+#include "FsShortcutConfigMenu_keyboardStoreToAssin_1019cfa0.h"
 #include "TextInputFiles_ByteTableCtor_1019cd40.h"
 
 void FsShortcutConfigMenu_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -22,8 +25,8 @@ void FsShortcutConfigMenu_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_eb
         puVar2 = puVar2 + 4u * (uint32_t)(1);
         puVar3 = puVar3 + 4u * (uint32_t)(1);
       }
-      ((uint32_t (*)(void))(uintptr_t)0x1019cfa0u)();
-      ((uint32_t (*)(void))(uintptr_t)0x1019ce70u)();
+      (FsShortcutConfigMenu_keyboardStoreToAssin(XI_CAST(unsigned char *, in_ebx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (FsShortcutConfigMenu_ctor_step_setConfigValue(XI_CAST(unsigned char *, in_ebx), 0u, 0u, 0u, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

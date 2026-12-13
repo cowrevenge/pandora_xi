@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_get_language_10190140.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "FsPhraseConstructor_fn_1018fa80_1018fa80.h"
+#include "Text_ClassifyChar_1018fa20.h"
 #include "fn_10312090_10312090.h"
 #include "operator_delete_10311bf0.h"
 
@@ -135,7 +137,7 @@ E_101901bc:
         *out_ecx = t3;
         t4 = xi_ld8(XI_PTR(unsigned char *, arg1 + loc_8));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018fa80u)(t3, 0u);
+        t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, edx, &pnx_callee_edx);
         t6 = in_ecx;
         eax = t5;
         ecx = t6;
@@ -144,7 +146,7 @@ E_101901bc:
 E_101901da:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018fa20u)(loc_c, 0u);
+        t7 = Text_ClassifyChar(loc_c, 0u, edx, edx, &pnx_callee_edx);
         edi = eax;
         loc_4 = eax;
         eax = t7;

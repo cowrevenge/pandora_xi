@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_wraps_file_buffer_release_data_10154040.h"
 #include "file_buffer_release_data_10257b40.h"
+#include "operator_delete_10311bf0.h"
 
 void TargetMenu_wraps_file_buffer_release_data(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -20,12 +21,12 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t1);
+    t2 = operator_delete(t1, 0u);
     t3 = machine_edx;
     t4 = xi_ld32(self + (124));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(t4);
+    t5 = operator_delete(t4, 0u);
     t6 = machine_edx;
     *out_edx = t6;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));

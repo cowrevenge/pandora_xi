@@ -5,6 +5,7 @@
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 #include "menu_do_GetCurPos_1014b900.h"
+#include "menu_fp_cat2_open_1014bb50.h"
 
 uint32_t menu_fp_info_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -68,7 +69,7 @@ L_1014b886: ;
     t7 = (uint32_t)(uintptr_t)((menu_do_GetCurPos((uint32_t)(uintptr_t)(self), eax, edx, &pnx_callee_eax), 0u));
         t8 = machine_edx;
         *out_edx = t8;
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014bb50u)(t7);
+        t9 = (menu_fp_cat2_open(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578440u))), t7, t7, machine_edx), 0u);
         t10 = machine_edx;
         eax = t9;
         edx = t10;

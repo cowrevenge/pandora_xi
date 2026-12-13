@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ab030.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMenuDrawInit_step_gcConfFlagGet_101ab030.h"
+#include "ErrorReport_NoOpVarargsB_10017d30.h"
+#include "gcConfFlagGet_100e47c0.h"
+#include "send_0x0DB_config_language_wrapper_b_100e4610.h"
 
 void FsMenuDrawInit_step_gcConfFlagGet(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -25,7 +29,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100e47c0u)(0u);
+    t1 = gcConfFlagGet(0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u)
@@ -50,7 +54,7 @@ uint32_t eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t7 = ((uint32_t (*)(void))(uintptr_t)0x100e4610u)();
+                t7 = (send_0x0DB_config_language_wrapper_b(ecx, edx, &pnx_callee_eax), 0u);
                 t8 = in_ecx;
                 t9 = machine_edx;
                 if ((uint8_t)t7 == 0u)
@@ -60,7 +64,7 @@ uint32_t eax;
                     edx = t9;
                     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1037ab38u));
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-                    ((uint32_t (*)(void))(uintptr_t)0x10017d30u)();
+                    (ErrorReport_NoOpVarargsB(), 0u);
                 }
             }
         }

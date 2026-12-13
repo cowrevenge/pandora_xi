@@ -8,6 +8,7 @@
 #include "AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_10144310.h"
 #include "AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_a_101442f0.h"
 #include "AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_b_101442d0.h"
+#include "AbilitySortMenuSubF_wraps_SetCursol_10144370.h"
 
 void AbilitySortMenuSubF_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -244,7 +245,7 @@ E_10144241:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10144370u)(1u);
+    t23 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_SetCursol((uint32_t)(uintptr_t)(self), 1u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t24 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t24;
@@ -277,7 +278,7 @@ E_10144262:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10144370u)(2u);
+    t17 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_SetCursol((uint32_t)(uintptr_t)(self), 2u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t18 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t18;

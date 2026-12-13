@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1017afe0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "zone_do_FindEntryByName_1017afe0.h"
+#include "ZoneMap_FindEntryByName_10170f30.h"
 
 void zone_do_FindEntryByName(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[352];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 312;
@@ -93,7 +96,7 @@ E_1017b01d:
     *out_eax = arg1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-284), xi_ld32(pnx_sp0 + (-272)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10170f30u)(arg3, 0u);
+    t2 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), arg3, 0u, arg1 + 0x44u, edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t3 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, arg2) + (24), (uint32_t)(t2));
     xi_st32(XI_PTR(unsigned char *, arg2) + (16), (uint32_t)(t2));
@@ -126,7 +129,7 @@ E_1017b05f:
         xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0x6du));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10170f30u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u);
+        t4 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, arg1 + 0x44u, edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
         if (t4 == 0u)
         {
             eax = t4;
@@ -146,7 +149,7 @@ E_1017b07d:
         *out_eax = eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
         xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10170f30u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u);
+        t5 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, arg1 + 0x44u, edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
         t6 = machine_edx;
         if (t5 == 0u)
         {
@@ -177,7 +180,7 @@ E_1017b0a9:
         xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0x6cu));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
         xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10170f30u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u);
+        t8 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, arg1 + 0x44u, edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
         if (t8 == 0u)
         {
             eax = t8;

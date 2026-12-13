@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mcrselop_fn_101a19b0_101a19b0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "FsMacroContainer_file_name_for_kind_101a1a20.h"
 
 uint32_t menu_mcrselop_fn_101a19b0(struct menu_mcrselop *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -22,7 +24,7 @@ uint32_t eax;
     eax = t1;
     edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101a1a20u)();
+    t3 = FsMacroContainer_file_name_for_kind(XI_CAST(unsigned char *, eax), edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     XI_GLOBAL(uint32_t, 0x10662798u) = (uint32_t)(t3);
 ;
     return t3;

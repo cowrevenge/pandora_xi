@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10157370.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaProf_do_ctor_wrapper_f_10157370.h"
+#include "CTkPersonaProf_do_GetRowInfo_10156fd0.h"
 #include "DmsgTextSubC_wraps_dtor_10258650.h"
 #include "DmsgTextSubE_wraps_dtor_10258860.h"
 #include "DmsgTextSubG_wraps_dtor_10258a20.h"
@@ -17,6 +18,11 @@
 uint32_t CTkPersonaProf_do_ctor_wrapper_f(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[280];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 240;
@@ -118,7 +124,7 @@ E_10157370:
     xi_st32(pnx_sp0 + (-176), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-180), (uint32_t)(in_ebx));
     eax = arg1 + 0x3c3a4u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = in_ebx;
     esi = arg3 + 0x80u;
@@ -237,7 +243,7 @@ E_10157425:
     xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
     *out_edx = t43;
-    t44 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10156fd0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t43, esi);
+    t44 = CTkPersonaProf_do_GetRowInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578768u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t43, esi, eax, ebx, (XI_GLOBAL(uint32_t, 0x10578768u)), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t45 = machine_edx;
     *out_edx = t45;
     t46 = (forward_to_XiString_c_str_stub_c(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), edx), 0u);
@@ -283,7 +289,7 @@ E_10157485:
     xi_st32(pnx_sp0 + (-184), (uint32_t)(t30));
     xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
-    t31 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10156fd0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t30, esi);
+    t31 = CTkPersonaProf_do_GetRowInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578768u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t30, esi, eax, ebx, (XI_GLOBAL(uint32_t, 0x10578768u)), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t32 = machine_edx;
     *out_edx = t32;
     t33 = (forward_to_XiString_c_str_stub_a(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), edx), 0u);
@@ -330,7 +336,7 @@ E_101574e5:
     xi_st32(pnx_sp0 + (-184), (uint32_t)(t18));
     xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164))));
     *out_eax = t18;
-    t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10156fd0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t18, esi);
+    t19 = CTkPersonaProf_do_GetRowInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578768u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t18, esi, eax, ebx, (XI_GLOBAL(uint32_t, 0x10578768u)), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-180), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-184), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-188), (uint32_t)(0x80u));
@@ -380,7 +386,7 @@ E_10157557:
     xi_st32(pnx_sp0 + (-184), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10156fd0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t4, esi);
+    t5 = CTkPersonaProf_do_GetRowInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578768u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), t4, esi, eax, ebx, (XI_GLOBAL(uint32_t, 0x10578768u)), 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t6 = machine_edx;
     *out_edx = t6;
     t7 = (DmsgText_GetText14(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), edx), 0u);

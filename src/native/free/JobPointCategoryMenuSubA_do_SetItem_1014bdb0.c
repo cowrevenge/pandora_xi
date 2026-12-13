@@ -2,6 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "JobPointCategoryMenuSubA_do_SetItem_1014bdb0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkMenuMng_fn_101617a0_101617a0.h"
+#include "CTkMenuMng_fn_101617b0_101617b0.h"
+#include "JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper_1014b650.h"
+#include "JobPointCategoryMenuSubA_do_get_entry_thunk_1014c070.h"
+#include "JobPointCategoryMenuSubA_do_get_entry_thunk_a_1014c020.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "YkWndList_SetItem_101f7020.h"
@@ -240,7 +245,7 @@ E_1014bec2:
                         *out_edx = edx;
                         t15 = (XI_GLOBAL(uint32_t, 0x10578448u));
                         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                        t16 = ((uint32_t (*)(void))(uintptr_t)0x101617a0u)();
+                        t16 = (CTkMenuMng_fn_101617a0(&pnx_callee_eax), 0u);
                         t17 = in_ecx;
                         t18 = machine_edx;
                         eax = t16;
@@ -257,7 +262,7 @@ E_1014bee0:
                             *out_eax = eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                            t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014b650u)(eax);
+                            t19 = (JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(eax, ecx, edx, &pnx_callee_eax), 0u);
                             t20 = machine_edx;
                             eax = t19;
                             edx = t20;
@@ -267,7 +272,7 @@ E_1014beed:
                             *out_eax = eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                            t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101617b0u)(ebx);
+                            t21 = CTkMenuMng_fn_101617b0(ebx, eax);
                             t22 = machine_edx;
                             eax = t21;
                             edx = t22;
@@ -275,7 +280,7 @@ E_1014bf06:
                             *out_eax = eax;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                            t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014c020u)(esi);
+                            t23 = (JobPointCategoryMenuSubA_do_get_entry_thunk_a(esi, eax, ecx, edi, edx, &pnx_callee_eax), 0u);
                             t24 = machine_edx;
                             edx = t24;
                             ebx = ((ebx & 0xffff0000u) | (uint16_t)eax) + 1u;
@@ -365,7 +370,7 @@ L_1014bff0: ;
 E_1014bff0:
     *out_eax = loc_10;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014c070u)(loc_10);
+    t25 = (JobPointCategoryMenuSubA_do_get_entry_thunk(loc_10, eax, ebx, ecx, edx, &pnx_callee_eax), 0u);
     eax = t25;
 E_1014bffc:
     if ((uint8_t)eax != 0u)

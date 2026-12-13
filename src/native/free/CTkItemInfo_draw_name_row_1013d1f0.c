@@ -3,6 +3,7 @@
 #include "CTkItemInfo_draw_name_row_1013d1f0.h"
 #include "BlueMagicSetListMenuSubA_OnDrawPrimitive_shared_step_1015b240.h"
 #include "IsBothHandSkill_1015b1f0.h"
+#include "mojishadow_10129f00.h"
 
 void CTkItemInfo_draw_name_row(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_edx)
 {
@@ -54,7 +55,7 @@ L_1013d237: ;
             t4 = arg_0x8;
             t5 = (uint8_t)arg1 * 0x10u + (uint32_t)(int16_t)xi_ld16(self + (848)) + 4u;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10129f00u)(ebp, t5, t4, eax, 0x80808080u);
+            (mojishadow(ebp, t5, t4, eax, 0x80808080u, 0u, edx), 0u);
         }
     }
     return;

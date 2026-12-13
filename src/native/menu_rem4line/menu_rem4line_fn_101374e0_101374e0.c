@@ -5,6 +5,8 @@
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 #include "CTkObList_RemoveAll_101265d0.h"
+#include "CTkObject_dtor_10126330.h"
+#include "operator_delete_10311bf0.h"
 
 void menu_rem4line_fn_101374e0(struct menu_rem4line *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -84,12 +86,12 @@ L_101374fe: ;
             *out_ecx = edi;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t9 = ((uint32_t (*)(void))(uintptr_t)0x10126330u)();
+            t9 = (CTkObject_dtor(), 0u);
             t10 = in_ecx;
             t11 = machine_edx;
             xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
             *out_edx = t11;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(edi);
+            operator_delete(edi, eax);
             t12 = machine_edx;
             edx = t12;
         }

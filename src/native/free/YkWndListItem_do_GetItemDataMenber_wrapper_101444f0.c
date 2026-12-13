@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101444f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndListItem_do_GetItemDataMenber_wrapper_101444f0.h"
+#include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
 
 uint32_t YkWndListItem_do_GetItemDataMenber_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -17,7 +19,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     esi = 0u;
     edi = 0u;
@@ -29,7 +31,7 @@ L_101444fb: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10141ed0u)(t1);
+    t2 = YkWndListItem_do_GetItemDataMenber(t1, edx, edx, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2;

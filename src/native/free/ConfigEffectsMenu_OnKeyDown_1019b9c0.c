@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConfigEffectsMenu_OnKeyDown_1019b9c0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "FsConfig_setConfigValue_10193830.h"
+#include "config_flag_set_101938f0.h"
 #include "config_get_value_10193850.h"
 
 void ConfigEffectsMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -72,7 +74,7 @@ L_1019b9f1: ;
     t29 = (uint16_t)arg2 != 1u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193830u)(0xbeu, t29);
+    t30 = (FsConfig_setConfigValue(0xbeu, t29, (in_eax & 0xffff0000u) | (uint16_t)arg2, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t31 = machine_edx;
     *out_edx = t31;
     return;
@@ -87,7 +89,7 @@ L_1019ba0c: ;
     *out_ecx = t19;
     *out_edx = t20;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193830u)(0xbfu, t17);
+    (FsConfig_setConfigValue(0xbfu, t17, t18, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     if (t17 != 1u)
@@ -124,7 +126,7 @@ L_1019ba6b: ;
     t14 = (uint16_t)arg2 == 5u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193830u)(0xc0u, t14);
+    t15 = (FsConfig_setConfigValue(0xc0u, t14, (in_eax & 0xffff0000u) | (uint16_t)arg2, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t16 = machine_edx;
     *out_edx = t16;
     return;
@@ -133,7 +135,7 @@ L_1019ba86: ;
     *out_eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101938f0u)(7u, t11);
+    t12 = (config_flag_set(7u, t11, eax, ecx, edx), 0u);
     t13 = machine_edx;
     *out_edx = t13;
     return;
@@ -141,7 +143,7 @@ L_1019ba9c: ;
     t8 = (uint16_t)arg2 == 9u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193830u)(0xc2u, t8);
+    t9 = (FsConfig_setConfigValue(0xc2u, t8, (in_eax & 0xffff0000u) | (uint16_t)arg2, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t10 = machine_edx;
     *out_edx = t10;
     return;
@@ -149,7 +151,7 @@ L_1019bab7: ;
     t5 = (uint16_t)arg2 == 0xbu;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10193830u)(0xc3u, t5);
+    t6 = (FsConfig_setConfigValue(0xc3u, t5, (in_eax & 0xffff0000u) | (uint16_t)arg2, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t7 = machine_edx;
     *out_edx = t7;
     return;
@@ -158,7 +160,7 @@ L_1019bad2: ;
     *out_eax = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101938f0u)(6u, t2);
+    t3 = (config_flag_set(6u, t2, eax, ecx, edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     return;

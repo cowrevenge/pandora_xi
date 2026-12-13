@@ -3,11 +3,13 @@
 #include "FsPreParser_setDefaultHeader_101ad670.h"
 #include "FsAcquaintanceContainer_fn_1018d9c0_1018d9c0.h"
 #include "FsAcquaintanceContainer_fn_1018da10_1018da10.h"
+#include "FsPreParser_isCommandIndex_101ad840.h"
 #include "fn_10312090_10312090.h"
 #include "fn_10313560_10313560.h"
 
 void FsPreParser_setDefaultHeader(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -77,7 +79,7 @@ unsigned af;
 E_101ad670:
     if (xi_ld32(self + (264)) == 8u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -85,14 +87,14 @@ E_101ad670:
 E_101ad683:
         if (eax == 3u)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {
 E_101ad688:
             xi_st32(self + (268), (uint32_t)(eax));
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_101ad699: ;
 E_101ad699:
             t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
@@ -290,7 +292,7 @@ E_101ad7c7:
     *out_eax = (eax & 0xffff0000u) | t11;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t12 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)0x101ad840u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u)));
+    t12 = (uint32_t)(uintptr_t)(FsPreParser_isCommandIndex((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), 0u, (uint32_t)(uintptr_t)(self), edi, edx, esi, edx, &pnx_callee_ecx, &pnx_callee_edx));
     t13 = in_edx;
     eax = t12;
     edx = t13;

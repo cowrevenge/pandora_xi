@@ -3,9 +3,11 @@
 #include "CTkEquip_OnInitialUpdatePrimitive_10131b70.h"
 #include "CTkEquip_OnInitialUpdatePrimitive_shared_step_10131df0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "get_font_by_index_101c8c30.h"
 
 void CTkEquip_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -88,10 +90,10 @@ E_10131b70:
     if (xi_ld16(self + (26)) != 0u)
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = in_ebx;
-    esi = (uint32_t)(uintptr_t)(self);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edi = in_edi;
         loc_24 = in_ebp;
         loc_28 = in_esi;
@@ -105,7 +107,7 @@ E_10131b87:
             ecx = xi_ld32(self + (8));
             edx = in_edx;
             ebx = in_ebx;
-    esi = (uint32_t)(uintptr_t)(self);
+    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edi = in_edi;
             loc_24 = in_ebp;
             loc_28 = in_esi;
@@ -304,7 +306,7 @@ E_10131dad:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-40)));
-    t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(2u);
+    t33 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     t34 = in_ecx;
     t35 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t33) + (0))) + (1716));
     t36 = xi_ld32(XI_PTR(unsigned char *, t33) + (0));

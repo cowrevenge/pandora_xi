@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkSpoolMsg_StoreMsg_10136fd0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkMsgWinData_fn_101284f0_101284f0.h"
 #include "CTkMsgWinData_get_line_count_1012a4e0.h"
 #include "CTkSpoolMsgData_ctor_10137580.h"
 
@@ -104,7 +105,7 @@ L_10137011: ;
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0x80u));
     xi_st32(pnx_sp0 + (-588), (uint32_t)(ebx + 4u));
     xi_st32(pnx_sp0 + (-592), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101284f0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), ebx + 4u, 0x80u, 0u, 0u);
+    t13 = CTkMsgWinData_fn_101284f0((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), ebx + 4u, 0x80u, 0u, 0u, 0u);
     t14 = xi_ld32(pnx_sp0 + (-552));
     t15 = xi_ld32(pnx_sp0 + (-556));
     xi_st16(XI_PTR(unsigned char *, ebx) + (276), (uint16_t)((uint16_t)t13));

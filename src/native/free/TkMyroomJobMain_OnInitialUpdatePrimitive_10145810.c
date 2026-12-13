@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TkMyroomJobMain_OnInitialUpdatePrimitive_10145810.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "gcMyroomDancerGet_100f0fa0.h"
 
 void TkMyroomJobMain_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -23,7 +24,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x100f0fa0u)();
+    t1 = (gcMyroomDancerGet(&pnx_callee_eax), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)

@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_fn_10159380_10159380.h"
 #include "CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove_10159370.h"
+#include "YkPartyListBase_GetMemberName_10202c90.h"
+#include "YkPartyListBase_fn_10203540_10203540.h"
 
 uint32_t CTkInputCtrl_fn_10159380(struct CTkInputCtrl *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -27,13 +29,13 @@ uint32_t eax;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10203540u)(eax);
+    t3 = (YkPartyListBase_fn_10203540(eax, &pnx_callee_eax), 0u);
     t4 = machine_edx;
     if ((int32_t)t3 < 0) goto L_101593b5;
     eax = t3;
     edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10202c90u)(eax);
+    t5 = YkPartyListBase_GetMemberName(eax);
     return t5;
 L_101593b5: ;
     return 0u;

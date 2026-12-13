@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101321d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_showItemInfo_101321d0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
+#include "equip_slot_index_from_id_10131680.h"
 
 void CTkEquip_showItemInfo(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,7 +38,7 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(t1);
+    t2 = equip_slot_index_from_id(t1, &pnx_callee_edx);
     t3 = machine_edx;
     if ((int16_t)t2 < 0)
     {
@@ -63,7 +66,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100eb490u)(t4, eax);
+            t5 = CTkInspect_fn_100eb490(t4, eax, &pnx_callee_edx);
             t6 = machine_edx;
             if (t5 == 0u)
             {

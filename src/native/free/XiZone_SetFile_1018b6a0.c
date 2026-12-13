@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_SetFile_1018b6a0.h"
 #include "CMoResource_FindInScope_10072430.h"
+#include "Generator_ClearSubobjectOrSetFlag_10053890.h"
 #include "XiZone_SetCurrentArea_1018b8d0.h"
+#include "pc_XiArea_RegionLoop_10186d00.h"
 
 void XiZone_SetFile(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -104,7 +108,7 @@ L_1018b6e7: ;
 L_1018b713: ;
             xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10053890u)(0u);
+            t8 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, esi), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 0u)
             {
                 eax = t8;
@@ -144,7 +148,7 @@ L_1018b744: ;
         *out_edx = edx;
         t12 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10186d00u)(t11);
+        t13 = (pc_XiArea_RegionLoop((XI_GLOBAL(uint32_t, 0x10631f24u)), t11, eax, (XI_GLOBAL(uint32_t, 0x10631f24u)), edx), 0u);
         t14 = machine_edx;
         xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))));
         t15 = (XiZone_SetCurrentArea(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u);

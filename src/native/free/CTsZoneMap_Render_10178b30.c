@@ -2,13 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTsZoneMap_Render_10178b30.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "CTkMsgWinData_fn_101d29c0_101d29c0.h"
 #include "CTsZoneMap_InitZBiasPresets_101781d0.h"
 #include "CTsZoneMap_Render_inner_step_10183370.h"
 #include "CTsZoneMap_Render_inner_step_b_10055130.h"
+#include "CTsZoneMap_Render_noop_helper_10186e70.h"
 #include "ZoneMap_CreateVertexShaders_101792a0.h"
 
 uint32_t CTsZoneMap_Render(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -262,7 +265,7 @@ E_10178d06:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101d29c0u)(0x1000u, 0u);
+    t26 = (CTkMsgWinData_fn_101d29c0(0x1000u, 0u, eax, &pnx_callee_eax), 0u);
     t27 = machine_edx;
     eax = t26;
     edx = t27;
@@ -274,7 +277,7 @@ E_10178d19:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t28 = ((uint32_t (*)(void))(uintptr_t)0x10186e70u)();
+        t28 = (CTsZoneMap_Render_noop_helper(), 0u);
         t29 = in_ecx;
         t30 = machine_edx;
         eax = t28;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "bumpmap_assemble_shader_10177240.h"
 #include "BumpmapShader_source_length_10177350.h"
+#include "D3DXGetErrorStringA_102daa91.h"
 #include "Gfx_CompilePixelShader_get_member_helper_10177340.h"
 
 uint32_t bumpmap_assemble_shader(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -87,7 +88,7 @@ E_10177267:
     xi_st32(pnx_sp0 + (-528), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))));
     xi_st32(pnx_sp0 + (-532), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (520), xi_ld32(pnx_sp0 + (-520)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102daa91u)(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u);
+    D3DXGetErrorStringA(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u, edi, esi);
     esi = eax;
 E_10177279:
     if ((int32_t)esi < 0)
@@ -132,7 +133,7 @@ E_101772ad:
         xi_st32(pnx_sp0 + (-536), (uint32_t)(eax));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (524), xi_ld32(pnx_sp0 + (-524)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102daa91u)(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u);
+        D3DXGetErrorStringA(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u, edi, esi);
         t17 = machine_edx;
         edx = t17;
         esi = eax;

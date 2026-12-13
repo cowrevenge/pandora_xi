@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101334c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_CTkInspect_do_GetSlotForEntry_101334c0.h"
+#include "CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step_100fe910.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
 
 uint32_t CTkInspect_CTkInspect_do_GetSlotForEntry(uint32_t pnx_entry, struct CTkInspect *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -129,7 +130,7 @@ E_10133527:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fe910u)(edi, esi);
+    t8 = (CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step(edi, esi, eax, ecx, edx, &pnx_callee_eax), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     if ((uint8_t)t8 == (uint8_t)arg1)

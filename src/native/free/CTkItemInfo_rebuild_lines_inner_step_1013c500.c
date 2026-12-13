@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkItemInfo_rebuild_lines_inner_step_1013c500.h"
 #include "BlueMagicSetListMenuSubA_OnDrawCalc_compute_helper_1015b1e0.h"
+#include "CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a_101cb8a0.h"
 #include "YkWndBazarMessage_decode_text_line_wrapper_101ca520.h"
 
 void CTkItemInfo_rebuild_lines_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -279,7 +281,7 @@ E_1013c5a1:
                 *out_edx = t7;
                 t9 = xi_ld32(XI_PTR(unsigned char *, ecx) + (5300));
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-40)));
-                t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb8a0u)(t8, t7, t6, 0u);
+                t10 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t8, t7, t6, 0u, edx, &pnx_callee_edx);
                 t11 = in_ecx;
                 t12 = in_edx;
                 eax = t10;
@@ -687,7 +689,7 @@ E_1013c87c:
                 *out_edx = t24;
                 t26 = xi_ld32(XI_PTR(unsigned char *, ecx) + (5300));
                 xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb8a0u)(t25, t24, t23, 0u);
+                t27 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t25, t24, t23, 0u, edx, &pnx_callee_edx);
                 t28 = in_ecx;
                 t29 = in_edx;
                 eax = t27;
@@ -849,7 +851,7 @@ E_1013c9e3:
                 *out_ecx = t33;
                 t35 = xi_ld32(XI_PTR(unsigned char *, ecx) + (5300));
                 xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cb8a0u)(t34, t33, t32, 0u);
+                t36 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t34, t33, t32, 0u, edx, &pnx_callee_edx);
                 t37 = in_ecx;
                 eax = t36;
                 ecx = t37;

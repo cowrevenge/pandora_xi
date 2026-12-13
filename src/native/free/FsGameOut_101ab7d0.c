@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ab7d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsGameOut_101ab7d0.h"
+#include "FsConfig_saveConfig_101953f0.h"
 #include "FsUserDataArchive_saveAll_101b9ff0.h"
+#include "XiFileManager_touchUserDirectory_101c4cf0.h"
 
 void FsGameOut(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -37,7 +39,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x106626ccu));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x101953f0u)();
+        t3 = (FsConfig_saveConfig(ecx, eax, machine_edx, 0u, &pnx_callee_eax), 0u);
         t4 = machine_edx;
         eax = t3;
         edx = t4;
@@ -46,7 +48,7 @@ uint32_t eax;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10662dccu));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(void))(uintptr_t)0x101c4cf0u)();
+        (XiFileManager_touchUserDirectory(eax, ecx, edx), 0u);
     }
     return;
 }

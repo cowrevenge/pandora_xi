@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.h"
 #include "CTkMenuCtrlData_ReqWindowClose_101187f0.h"
+#include "CTkMenuMng_fn_10123ea0_10123ea0.h"
+#include "NetCellFont_InvokeCallback7C_1011a3b0.h"
 
 void CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct CTkMenuMng *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -58,7 +61,7 @@ L_1015e719: ;
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10123ea0u)();
+    t4 = (CTkMenuMng_fn_10123ea0(), 0u);
     t5 = in_ecx;
     xi_st8(XI_PTR(unsigned char *, arg1) + (115), (uint8_t)((uint8_t)arg3));
     xi_st8(XI_PTR(unsigned char *, arg1) + (114), (uint8_t)((uint8_t)arg4));
@@ -105,7 +108,7 @@ L_1015e719: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x1011a3b0u)();
+    t10 = (NetCellFont_InvokeCallback7C(0u, XI_CAST(unsigned char *, arg1), eax, arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t11 = machine_edx;
     *out_edx = t11;
     return;
@@ -114,7 +117,7 @@ L_1015e77e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x1011a3b0u)();
+    t12 = (NetCellFont_InvokeCallback7C(0u, XI_CAST(unsigned char *, arg1), eax, arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     eax = t12;
     edx = t13;

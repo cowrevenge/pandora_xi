@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSchStatus_Destructor_1018c620.h"
 #include "CXiSchStatus_GetCaster_1018c940.h"
+#include "CXiSchStatus_PutMessage_1018c810.h"
 #include "CXiSchStatus_free_buffer_1018d100.h"
 #include "XiActor_SubLockStatus_10083310.h"
 
 void CXiSchStatus_Destructor(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -90,7 +92,7 @@ uint32_t eax;
 L_1018c664: ;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t11 = ((uint32_t (*)(void))(uintptr_t)0x1018c810u)();
+    t11 = (uint32_t)(uintptr_t)(CXiSchStatus_PutMessage((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx));
         t12 = machine_edx;
         if (edi != 1u)
         {

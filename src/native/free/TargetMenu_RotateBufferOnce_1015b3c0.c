@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_RotateBufferOnce_1015b3c0.h"
 #include "PolCallBack_1015d7f0.h"
+#include "TargetMenu_FindRange_10159eb0.h"
 
 void TargetMenu_RotateBufferOnce(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -34,7 +35,7 @@ uint32_t eax;
         *out_ecx = t3;
         *out_edx = t2;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10159eb0u)(t3);
+        t4 = TargetMenu_FindRange(t3, edx, &pnx_callee_edx);
         t5 = in_ecx;
         t6 = machine_edx;
         if (t4 == 0u)

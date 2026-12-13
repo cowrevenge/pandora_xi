@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018b770.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_SetAction_1018b770.h"
+#include "Scheduler_Execute_10056c70.h"
 #include "SqsSePlay_10072290.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
 void XiZone_SetAction(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -54,11 +57,11 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
                 *out_edx = arg2;
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(arg1);
+                t2 = (YmResourceFile_fn_10072fb0(arg1, &pnx_callee_eax), 0u);
                 t3 = machine_edx;
                 *out_edx = t3;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10056c70u)(arg2, arg3, 0u, 0u);
+                t4 = Scheduler_Execute(XI_CAST(unsigned char *, t2), arg2, arg3, 0u, 0u, t2, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
                 t5 = machine_edx;
                 eax = t4;
                 edx = t5;

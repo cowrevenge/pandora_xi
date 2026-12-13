@@ -3,6 +3,8 @@
 #include "FsKeyboardConfigMenu_apply_and_close_1019db70.h"
 #include "FsConfig_setConfigValue_10193830.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
+#include "YmMusicServer_Read_wrapper_10245570.h"
+#include "gamepad_config_window_resume_wrapper_101bcb60.h"
 
 void FsKeyboardConfigMenu_apply_and_close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -72,11 +74,11 @@ L_1019dbf8: ;
     t4 = in_ecx;
     t5 = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10245570u)(t2);
+    (YmMusicServer_Read_wrapper(t2, 0u, edx), 0u);
     return;
 L_1019dc13: ;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x101bcb60u)();
+    gamepad_config_window_resume_wrapper(edx);
     return;
 L_1019dc1c: ;
     if ((uint16_t)arg1 == 6u)

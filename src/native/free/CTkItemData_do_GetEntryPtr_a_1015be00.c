@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkItemData_do_GetEntryPtr_a_1015be00.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkItemData_do_GetEntryPtr_shared_step_102574f0.h"
+#include "DmsgText_GetEntryPtr_10257510.h"
 #include "TargetMenuSubF_compute_indirect_10155e90.h"
 #include "TargetMenuSubG_compute_indirect_101569a0.h"
 #include "TargetMenu_SetString_wrapper_shared_step_10156be0.h"
@@ -9,6 +11,7 @@
 
 void CTkItemData_do_GetEntryPtr_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -185,7 +188,7 @@ E_1015be63:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102574f0u)(arg2);
+    t42 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, &pnx_callee_eax), 0u);
     t43 = machine_edx;
     if (t42 != arg3 + 1u) goto L_1015c038;
     edx = t43;
@@ -207,7 +210,7 @@ E_1015be87:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t44 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg2, eax + 1u);
+        t44 = DmsgText_GetEntryPtr(0u, arg2, eax + 1u, eax, edx, &pnx_callee_edx);
         t45 = in_ecx;
         t46 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t44));
@@ -267,7 +270,7 @@ E_1015bee9:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102574f0u)(arg2);
+    t28 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, &pnx_callee_eax), 0u);
     t29 = machine_edx;
     if (t28 != arg3 + 4u) goto L_1015c038;
     eax = t28;
@@ -289,7 +292,7 @@ E_1015bf0f:
         *out_ecx = ecx;
         *out_edx = esi + 4u;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg2, esi + 4u);
+        t30 = DmsgText_GetEntryPtr(0u, arg2, esi + 4u, eax, edx, &pnx_callee_edx);
         t31 = in_ecx;
         t32 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t30));
@@ -341,7 +344,7 @@ L_1015c021: ;
 E_1015c021:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
-    t41 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg2, 0u);
+    t41 = DmsgText_GetEntryPtr(0u, arg2, 0u, eax, edx, &pnx_callee_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (5320), (uint32_t)(t41));
     xi_st32(XI_PTR(unsigned char *, arg1) + (5324), (uint32_t)(esi));
 L_1015c038: ;
@@ -356,7 +359,7 @@ E_1015bf59:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102574f0u)(arg2);
+    t15 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, &pnx_callee_eax), 0u);
     t16 = machine_edx;
     if (t15 != arg3 + 8u) goto L_1015c038;
     eax = t15;
@@ -378,7 +381,7 @@ E_1015bf7f:
         *out_ecx = ecx;
         *out_edx = esi + 8u;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg2, esi + 8u);
+        t17 = DmsgText_GetEntryPtr(0u, arg2, esi + 8u, eax, edx, &pnx_callee_edx);
         t18 = in_ecx;
         t19 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t17));
@@ -432,7 +435,7 @@ E_1015bfc2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102574f0u)(arg2);
+    t2 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     if (t2 != arg3 + 5u) goto L_1015c038;
     eax = t2;
@@ -454,7 +457,7 @@ E_1015bfe4:
         *out_ecx = ecx;
         *out_edx = esi + 5u;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257510u)(arg2, esi + 5u);
+        t4 = DmsgText_GetEntryPtr(0u, arg2, esi + 5u, eax, edx, &pnx_callee_edx);
         t5 = in_ecx;
         t6 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t4));

@@ -3,10 +3,15 @@
 #include "TargetMenu_AdvanceHelpTimer_1013a070.h"
 #include "TargetMenu_AdvanceHelpTimer_call_helper_helper_1013a470.h"
 #include "TargetMenu_wraps_IsEmpty_10150d60.h"
+#include "TkHelp_AdvanceTimer_1013a030.h"
 
 uint32_t TargetMenu_AdvanceHelpTimer(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -70,7 +75,7 @@ L_1013a099: ;
     return (eax & 0xffffff00u) | 1u;
 L_1013a0bb: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x1013a030u)();
+    t7 = (uint32_t)(uintptr_t)(TkHelp_AdvanceTimer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx));
     return (t7 & 0xffffff00u) | (uint8_t)t7 != 0u;
 L_1013a0c9: ;
     return eax & 0xffffff00u;

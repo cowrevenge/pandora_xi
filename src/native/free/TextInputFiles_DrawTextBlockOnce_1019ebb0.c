@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019ebb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_DrawTextBlockOnce_1019ebb0.h"
+#include "TextInputFiles_GetScaleTimes0_1019ed20.h"
+#include "text_input_get_line_height_1019ed10.h"
+#include "text_input_scale_y_1019ed50.h"
 
 uint32_t TextInputFiles_DrawTextBlockOnce(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -22,14 +27,14 @@ uint32_t t1;
         t2 = xi_ld32(self + (64));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1019ed50u)(t2);
+    t3 = (uint32_t)(uintptr_t)((text_input_scale_y((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, t1, (uint32_t)(uintptr_t)(self), machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
         t4 = machine_edx;
         *out_edx = t4;
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x1019ed20u)();
+    t5 = (uint32_t)(uintptr_t)((TextInputFiles_GetScaleTimes0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
         t6 = machine_edx;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-        t7 = ((uint32_t (*)(void))(uintptr_t)0x1019ed10u)();
+    t7 = (uint32_t)(uintptr_t)((text_input_get_line_height((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5 - t3, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
         t8 = machine_edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));
         t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1019edb0u)(t7, t5 - t3, t1, 0x80808080u, 0x25u);

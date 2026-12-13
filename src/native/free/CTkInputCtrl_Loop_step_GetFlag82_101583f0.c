@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101583f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_Loop_step_GetFlag82_101583f0.h"
+#include "CTkInputCtrl_Loop_step_GetFlag82_step_ReleaseSlotD0_1009af60.h"
 #include "Target_GetFlag82_101578d0.h"
 #include "Target_GetFlag83_101578e0.h"
 #include "config_get_value_10193850.h"
@@ -87,7 +88,7 @@ E_1015843f:
 L_10158443: ;
 E_10158443:
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1009af60u)(eax, (uint8_t)loc_4, (uint8_t)loc_8);
+        (CTkInputCtrl_Loop_step_GetFlag82_step_ReleaseSlotD0(XI_CAST(uint32_t *, edi), eax, (uint8_t)loc_4, (uint8_t)loc_8, eax, 0u, (uint8_t)loc_4), 0u);
     }
 E_10158461:
     *out_esi = in_esi;

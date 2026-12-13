@@ -2,11 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_OnDrawPrimitive_10161990.h"
 #include "CTkMenuMng_fn_10160290_10160290.h"
+#include "CTkSubWindow_GetChatMode_1014ff70.h"
 #include "config_get_value_10193850.h"
 
 void CTkDrawMessageWindow_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
@@ -66,7 +69,7 @@ double d14;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
         t4 = (config_get_value(0xb4u, 0u, in_ecx, machine_edx, &pnx_callee_eax), 0u);
         t5 = machine_edx;
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x1014ff70u)();
+        t6 = CTkSubWindow_GetChatMode(ecx, 0u, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
         *out_edx = (XI_GLOBAL(uint32_t, 0x10578474u));
         t7 = (XI_GLOBAL(uint32_t, 0x10578474u));

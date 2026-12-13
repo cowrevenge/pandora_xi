@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_AssignCStr_1018d2d0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "TextInputFiles_GrowCapacity_1018d230.h"
 
 uint32_t TextInputFiles_AssignCStr(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -51,7 +53,7 @@ L_1018d2e8: ;
     *out_ecx = t2 + 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1018d230u)(t3, t2 + 1u);
+    t4 = (TextInputFiles_GrowCapacity(t3, t2 + 1u, &pnx_callee_eax), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     xi_st32(self + (8), (uint32_t)(t4));

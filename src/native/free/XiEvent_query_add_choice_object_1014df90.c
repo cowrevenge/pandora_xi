@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_query_add_choice_object_1014df90.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkMsgWinData_fn_101284f0_101284f0.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
 uint32_t XiEvent_query_add_choice_object(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -41,7 +42,7 @@ uint32_t eax;
     *out_eax = esi + 4u;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101284f0u)(arg1, esi + 4u, 0x80u, 0u, 0u);
+    t5 = CTkMsgWinData_fn_101284f0(arg1, esi + 4u, 0x80u, 0u, 0u, 0u);
     t6 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, esi) + (262), (uint8_t)((uint8_t)t5));
     xi_st16(XI_PTR(unsigned char *, esi) + (260), (uint16_t)((uint16_t)arg2));

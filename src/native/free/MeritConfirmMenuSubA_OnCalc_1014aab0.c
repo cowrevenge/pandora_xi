@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014aab0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MeritConfirmMenuSubA_OnCalc_1014aab0.h"
+#include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
+#include "MeritConfirmMenuSubA_OnCalc_shared_step_10161270.h"
 #include "MeritConfirmMenuSubA_do_GetCurPos_1014b530.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
 void MeritConfirmMenuSubA_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -75,7 +78,7 @@ uint32_t eax;
     t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161500u)(esi);
     t6 = machine_edx;
     *out_edx = t6;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101ec330u)(t5);
+    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t5, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     t8 = (XI_GLOBAL(uint32_t, 0x106636a0u));
     xi_st32(XI_PTR(unsigned char *, t8) + (56), (uint32_t)(esi));
@@ -115,10 +118,10 @@ L_1014a9d0: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161270u)(esi);
+            t15 = (MeritConfirmMenuSubA_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578428u))), esi, &pnx_callee_edx), 0u);
             t16 = machine_edx;
             *out_edx = t16;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x101ec330u)(t15);
+            (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t15, &pnx_callee_edx), 0u);
             t17 = machine_edx;
             t18 = (XI_GLOBAL(uint32_t, 0x106636a0u));
             xi_st32(XI_PTR(unsigned char *, t18) + (48), (uint32_t)(0x1014b060u));

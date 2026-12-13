@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f430.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkLootMenu_OnDrawCalc_1013f430.h"
+#include "CTkLootMenu_CTkLootMenu_DestroyMenu_1013f3a0.h"
 #include "CTkLootMenu_get_selected_item_id_1013f030.h"
 #include "CTkLoot_GetCurLootSlotNo_1013f000.h"
 
@@ -51,7 +52,7 @@ L_1013f44e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x1013f3a0u)();
+    t7 = (CTkLootMenu_CTkLootMenu_DestroyMenu(eax, edx), 0u);
     t8 = in_edx;
     eax = t7;
     edx = t8;

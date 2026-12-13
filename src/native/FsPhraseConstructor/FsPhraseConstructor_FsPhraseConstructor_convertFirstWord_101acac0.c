@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPhraseConstructor_FsPhraseConstructor_convertFirstWord_101acac0.h"
 #include "FsTextInput_ExpandMarkedPhrase_101ac5e0.h"
+#include "FsTextInput_IsMarkerAt_101ad1b0.h"
 
 uint32_t FsPhraseConstructor_FsPhraseConstructor_convertFirstWord(uint32_t pnx_entry, struct FsPhraseConstructor *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -124,7 +125,7 @@ E_101acb17:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1 + ebp));
     *out_eax = arg1 + ebp;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-28)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101ad1b0u)(arg1 + ebp, 0u);
+    t1 = FsTextInput_IsMarkerAt(arg1 + ebp, 0u);
     if ((uint8_t)t1 != 0u) goto L_101acb5c;
     eax = t1;
 E_101acb2a:

@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10190280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCSKButtons_do_font_find_gaiji_shape_for_char_10190280.h"
+#include "font_find_gaiji_shape_for_char_10190830.h"
+#include "font_usgaiji_shape_find_1011cec0.h"
+#include "menu_cnqframe_fn_1011c900_1011c900.h"
 
 uint32_t FsCSKButtons_do_font_find_gaiji_shape_for_char(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[1168];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1128;
@@ -430,7 +437,7 @@ E_101903d7:
     xi_st8(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t6 - 0x41au), (uint8_t)(0u));
     *out_edx = t6;
     xi_st32(pnx_sp0 + (-1100), xi_ld32(pnx_sp0 + (-1068)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10190830u)(xi_ld32(pnx_sp0 + (-1088)), xi_ld32(pnx_sp0 + (-1084)), xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), xi_ld32(pnx_sp0 + (-1072)));
+    t8 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), xi_ld32(pnx_sp0 + (-1088)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
     t9 = in_edx;
     eax = t8;
     edx = t9;
@@ -509,7 +516,7 @@ E_101904d1:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (1068), xi_ld32(pnx_sp0 + (-1084)));
-        t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c900u)(eax);
+        t21 = (menu_cnqframe_fn_1011c900(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
         t22 = in_ecx;
         t23 = in_edx;
         eax = t21;
@@ -572,7 +579,7 @@ E_1019052f:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1084), xi_ld32(pnx_sp0 + (-1084)));
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c900u)(eax);
+    t28 = (menu_cnqframe_fn_1011c900(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
     t29 = in_ecx;
     t30 = in_edx;
     eax = t28;
@@ -611,7 +618,7 @@ E_10190568:
     xi_st8(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t34 - 0x41cu), (uint8_t)(0u));
     *out_edx = t34;
     xi_st32(pnx_sp0 + (1084), xi_ld32(pnx_sp0 + (-1068)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10190830u)(xi_ld32(pnx_sp0 + (-1088)), xi_ld32(pnx_sp0 + (-1084)), xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), xi_ld32(pnx_sp0 + (-1072)));
+    t36 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), xi_ld32(pnx_sp0 + (-1088)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
     t37 = in_edx;
     eax = t36;
     edx = t37;
@@ -639,7 +646,7 @@ E_101905bb:
         xi_st32(pnx_sp0 + (-1096), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052));
         xi_st32(pnx_sp0 + (1072), xi_ld32(pnx_sp0 + (-1076)));
-        t40 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10190830u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), xi_ld32(pnx_sp0 + (-1088)), xi_ld32(pnx_sp0 + (-1084)), xi_ld32(pnx_sp0 + (-1080)));
+        t40 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1052)), eax, ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
         t41 = in_ecx;
         t42 = in_edx;
         ecx = t41;
@@ -720,7 +727,7 @@ E_10190447:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1076), xi_ld32(pnx_sp0 + (-1084)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011c900u)(ebp);
+    t10 = (menu_cnqframe_fn_1011c900(ebp, eax, ecx, edx, &pnx_callee_eax), 0u);
     t11 = in_ecx;
     t12 = in_edx;
     eax = t10;
@@ -734,7 +741,7 @@ E_10190454:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1084), xi_ld32(pnx_sp0 + (-1084)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011cec0u)(t13);
+    t14 = font_usgaiji_shape_find(t13, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t15 = in_edx;
     eax = t14;
     edx = t15;
@@ -749,7 +756,7 @@ E_1019046c:
     *out_eax = t16;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1084), xi_ld32(pnx_sp0 + (-1084)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011cec0u)(t16);
+    t17 = font_usgaiji_shape_find(t16, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t18 = in_edx;
     eax = t17;
     edx = t18;

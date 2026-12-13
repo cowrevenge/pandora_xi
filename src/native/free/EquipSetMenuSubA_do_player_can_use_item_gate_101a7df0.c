@@ -6,6 +6,8 @@
 #include "EquipSetMenuSubA_do_player_can_use_item_gate_inner_step_101a7da0.h"
 #include "FsConfig_setConfigValue_10193830.h"
 #include "XiEvent_CreateAndAddIfListNotEmpty_100ad660.h"
+#include "player_can_use_item_gate_10097d50.h"
+#include "style_lock_cooldown_elapsed_101a7d00.h"
 
 uint32_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -136,7 +138,7 @@ E_101a7e4c:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (340), xi_ld32(pnx_sp0 + (-340)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10097d50u)();
+    t4 = player_can_use_item_gate();
     t5 = in_ecx;
     t6 = machine_edx;
     if ((uint8_t)t4 == 0u)
@@ -159,7 +161,7 @@ E_101a7e61:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (340), xi_ld32(pnx_sp0 + (-340)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x101a7d00u)();
+    t7 = style_lock_cooldown_elapsed();
     t8 = in_ecx;
     t9 = machine_edx;
     if ((uint8_t)t7 != 0u)

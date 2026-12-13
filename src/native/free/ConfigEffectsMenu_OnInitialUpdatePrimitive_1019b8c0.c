@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019b8c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConfigEffectsMenu_OnInitialUpdatePrimitive_1019b8c0.h"
+#include "player_can_use_item_gate_10097d50.h"
+#include "style_lock_cooldown_elapsed_101a7d00.h"
 
 void ConfigEffectsMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -22,7 +24,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101a7d00u)();
+    t1 = style_lock_cooldown_elapsed();
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 == 0u)
@@ -37,7 +39,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10097d50u)();
+    t4 = player_can_use_item_gate();
     t5 = machine_edx;
     if ((uint8_t)t4 == 0u)
     {

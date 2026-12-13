@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150ab0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTarget_ctor_10150ab0.h"
+#include "MenuPanels_InitPanelState_10220fd0.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
 void CTkTarget_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
@@ -18,7 +19,7 @@ void CTkTarget_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t
       xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (24), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (26), (uint16_t)(0));
-      ((uint32_t (*)(void))(uintptr_t)0x10220fd0u)();
+      MenuPanels_InitPanelState(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0xa4)));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10334f78u));
       xi_st8(XI_PTR(unsigned char *, param_1) + (28), (uint8_t)(0));
       *out_eax = (uint32_t)(param_1); return;

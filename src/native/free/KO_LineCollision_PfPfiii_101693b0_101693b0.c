@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101693b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_LineCollision_PfPfiii_101693b0_101693b0.h"
+#include "ZoneMap_IsPointInTriangle_1016c390.h"
 
 uint32_t KO_LineCollision_PfPfiii_101693b0(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[272];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 232;
@@ -607,7 +611,7 @@ E_10169832:
                                             d46 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_a0_f * loc_64_f) + loc_88_f);
                                             xi_stf32(pnx_sp0 + (-148), (float)((float)d46));
                                             xi_st32(pnx_sp0 + (192), xi_ld32(pnx_sp0 + (-192)));
-                                            t47 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1016c390u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72)));
+                                            t47 = ZoneMap_IsPointInTriangle((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-156)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-72)), eax, machine_edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
                                             eax = t47;
 E_10169873:
                                             if ((uint8_t)eax == 0u) goto L_10169aa3;

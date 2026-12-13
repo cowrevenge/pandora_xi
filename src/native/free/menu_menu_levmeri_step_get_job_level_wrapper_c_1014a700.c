@@ -4,6 +4,7 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "get_job_level_wrapper_c_1014a550.h"
 #include "menu_do_SetItem_shared_step_101612a0.h"
 
 void menu_menu_levmeri_step_get_job_level_wrapper_c(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -38,7 +39,7 @@ uint32_t ebx;
     uint32_t t9;
     if ((XI_GLOBAL(uint32_t, 0x10578428u)) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -74,7 +75,7 @@ L_1014a71d: ;
                 t5 = machine_edx;
                 t6 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (2));
                 *out_edx = t6;
-                t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014a550u)(t6);
+                t7 = get_job_level_wrapper_c(t6, &pnx_callee_eax);
                 t8 = machine_edx;
                 t9 = t3 * 0x54u + t4;
                 t10 = (-((uint8_t)t7 != 0u) & 0x404040u) - 0x7fbfbfc0u;

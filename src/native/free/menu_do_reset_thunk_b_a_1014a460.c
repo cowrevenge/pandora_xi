@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_do_reset_thunk_b_a_1014a460.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
+#include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a_101612d0.h"
+#include "MeritConfirmMenuSubA_do_reset_thunk_b_shared_step_1014a260.h"
 
 uint32_t menu_do_reset_thunk_b_a(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -43,7 +45,7 @@ uint32_t eax;
     *out_edx = edx;
     t4 = (XI_GLOBAL(uint32_t, 0x10578428u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101612d0u)(edi);
+    t5 = MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a(0u, edi, eax, ecx);
     t6 = in_ecx;
     t7 = machine_edx;
     if (t5 == 0u)
@@ -87,7 +89,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014a260u)(esi);
+    t10 = MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(esi);
     t11 = in_ecx;
     t12 = machine_edx;
     if ((uint8_t)t10 == 0u)

@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135f00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_do_ntTimeNowGet_wrapper_b_10135f00.h"
+#include "CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_10136050.h"
+#include "CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_a_10136030.h"
 #include "CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_b_10135e80.h"
+#include "equip_slot_index_from_id_10131680.h"
 #include "ntTimeNowGet_wrapper_b_10135ee0.h"
 
 uint32_t CTkInspect_do_ntTimeNowGet_wrapper_b(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -70,7 +75,7 @@ L_10135f16: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t6;
     t8 = xi_ld32(self + (8));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10131680u)(t7);
+    t9 = equip_slot_index_from_id(t7, &pnx_callee_edx);
     t10 = in_ecx;
     t11 = machine_edx;
     if ((int16_t)t9 >= 0)
@@ -99,7 +104,7 @@ L_10135f61: ;
     t12 = (uint32_t)(uintptr_t)(edi * 4u + (uint32_t)(uintptr_t)(self) + 0x78u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10136050u)(t12);
+    t13 = CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step(t12, &pnx_callee_ecx);
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
@@ -149,7 +154,7 @@ L_10135f9a: ;
     edx = (edx & 0xffff0000u) | xi_ld16(XI_PTRP(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self) + 0x7au));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10136030u)(ecx);
+    t14 = CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_a(ecx);
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
@@ -177,7 +182,7 @@ L_10135fce: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t18));
         *out_edx = t18;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10136030u)(t18);
+        CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_a(t18);
         t19 = machine_edx;
         edx = t19;
     }
@@ -202,7 +207,7 @@ L_10136014: ;
     t22 = (uint32_t)(uintptr_t)(edi * 4u + (uint32_t)(uintptr_t)(self) + 0x78u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t22));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10136030u)(t22);
+    t23 = CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_a(t22);
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));

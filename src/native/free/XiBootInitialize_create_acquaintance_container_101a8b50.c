@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiBootInitialize_create_acquaintance_container_101a8b50.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "FsAcquaintanceContainer_ctor_1018d640.h"
 #include "TextInputFiles_ConstructKind1_1018e9b0.h"
 #include "TextInputFiles_ConstructKind2_1018ea00.h"
 #include "XiBootInitialize_create_acquaintance_container_inner_step_101bcba0.h"
+#include "XiBootInitialize_create_acquaintance_container_step_ClearBufferA_101ba280.h"
 #include "XiBootInitialize_wraps_ClearTwoBuffers_101bcef0.h"
+#include "pec_dat_filename_1018dcd0.h"
 
 void XiBootInitialize_create_acquaintance_container(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -77,7 +80,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x101ba280u)();
+        t4 = (XiBootInitialize_create_acquaintance_container_step_ClearBufferA(eax, edx, 0u, &pnx_callee_eax), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         XI_GLOBAL(uint32_t, 0x10662db8u) = (uint32_t)(t4);
@@ -106,7 +109,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t10 = ((uint32_t (*)(void))(uintptr_t)0x1018d640u)();
+        t10 = FsAcquaintanceContainer_ctor(XI_CAST(unsigned char *, eax), edx, &pnx_callee_eax, &pnx_callee_edx);
         t11 = in_ecx;
         t12 = machine_edx;
         XI_GLOBAL(uint32_t, 0x1066268cu) = (uint32_t)(t10);
@@ -135,7 +138,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x1018dcd0u)();
+        t16 = pec_dat_filename(XI_CAST(unsigned char *, eax), 0u);
         t17 = in_ecx;
         t18 = machine_edx;
         XI_GLOBAL(uint32_t, 0x10662690u) = (uint32_t)(t16);

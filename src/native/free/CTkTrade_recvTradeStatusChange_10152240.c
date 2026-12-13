@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152240.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTrade_recvTradeStatusChange_10152240.h"
+#include "CTkTrade_AddSystemMessage_10151ad0.h"
 #include "CTkTrade_ClearAllStatus_10151140.h"
+#include "CTkTrade_RequestExitTradeMode_10151d90.h"
 
 void CTkTrade_recvTradeStatusChange(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -98,7 +101,7 @@ L_1015225d: ;
 E_1015225d:
     if (xi_ld32(self + (36)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -159,7 +162,7 @@ E_101522a0:
 E_101522b1:
     *out_ebx = 0u;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x10151d90u)();
+    CTkTrade_RequestExitTradeMode(edx, edx, &pnx_callee_edx);
 E_101522b6:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -215,7 +218,7 @@ L_1015233f: ;
 E_1015233f:
     if (xi_ld32(self + (192)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -223,7 +226,7 @@ E_1015233f:
 E_10152349:
         if (eax == 1u)
         {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {
@@ -246,7 +249,7 @@ E_10152355:
 E_10152364:
     *out_ebx = in_ebx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x10151d90u)();
+    CTkTrade_RequestExitTradeMode(edx, edx, &pnx_callee_edx);
 E_1015236e:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -280,7 +283,7 @@ E_10152399:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10151d90u)();
+    t5 = CTkTrade_RequestExitTradeMode(edx, edx, &pnx_callee_edx);
     t6 = machine_edx;
     eax = t5;
     edx = t6;

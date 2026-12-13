@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_OnDrawCalc_10132c30.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
+#include "gcEquipLookNext_100e52c0.h"
 
 void CTkEquip_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -110,7 +112,7 @@ L_10132c85: ;
             *out_edx = t7;
             t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t9 = ((uint32_t (*)(void))(uintptr_t)0x100e52c0u)();
+            t9 = (gcEquipLookNext(&pnx_callee_eax), 0u);
             t10 = in_ecx;
             t11 = machine_edx;
             if ((int32_t)(edi + 1u) < 16)

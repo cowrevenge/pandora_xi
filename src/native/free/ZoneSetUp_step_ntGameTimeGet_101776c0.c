@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101776c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneSetUp_step_ntGameTimeGet_101776c0.h"
+#include "ntGameTimeGet_101039e0.h"
 
 void ZoneSetUp_step_ntGameTimeGet(uint32_t arg1, uint32_t arg2, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -21,7 +23,7 @@ double d4;
     t2 = arg2 * 0x3cu - arg1 * 0x3cu;
     arg_0xc = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t3 = (ntGameTimeGet(0u, 0u, 0u, &pnx_callee_eax), 0u);
     d4 = (double)(XI_GLOBAL(uint32_t, 0x1032961cu));
     t5 = arg_0xc;
     XI_GLOBAL(uint32_t, 0x1065ca28u) = (uint8_t)(1u);

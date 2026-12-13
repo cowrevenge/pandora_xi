@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMyRoom2_OnDrawCalc_10145680.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "YkWndBank_Close_101dca30.h"
+#include "gcZoneActIndex_100fc2e0.h"
 
 void CTkMyRoom2_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
@@ -73,7 +76,7 @@ double d6;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x100fc2e0u)();
+    t4 = (gcZoneActIndex(&pnx_callee_eax), 0u);
     t5 = machine_edx;
     if ((uint16_t)t4 == 0u)
     {
@@ -101,7 +104,7 @@ double d6;
             t10 = in_ecx;
             t11 = machine_edx;
             *out_edx = t11;
-            t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025b5c0u)(6u);
+            t12 = YkMyroom_SetJobChange(6u);
             t13 = machine_edx;
             *out_edx = t13;
             t14 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), t12, edx, 0u, &pnx_callee_edx), 0u);

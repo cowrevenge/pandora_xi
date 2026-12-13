@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101352c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_CTkInspect_EndLine_101352c0.h"
+#include "FFwFont_dtor_10135230.h"
 
 void CTkInspect_CTkInspect_EndLine(struct CTkInspect *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -33,7 +34,7 @@ L_101352da: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10135230u)();
+    t3 = FFwFont_dtor(eax, 0u, edx);
     t4 = machine_edx;
     *out_edx = t4;
     return;

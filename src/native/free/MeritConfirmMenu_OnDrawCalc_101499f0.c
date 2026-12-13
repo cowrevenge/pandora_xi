@@ -4,11 +4,13 @@
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkPersonaMainSubB_do_wraps_GetCurPos_a_10149130.h"
 #include "CTkPersonaMainSubB_do_wraps_GetCurPos_a_a_101490c0.h"
 
 void MeritConfirmMenu_OnDrawCalc(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -48,7 +50,7 @@ uint32_t eax;
     t1 = (CTkPersonaMainSubB_do_wraps_GetCurPos_a_a(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578408u))), eax, (XI_GLOBAL(uint32_t, 0x10578408u)), edx, 0u, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     *out_edx = t2;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10149130u)();
+    t3 = CTkPersonaMainSubB_do_wraps_GetCurPos_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578408u))), (XI_GLOBAL(uint32_t, 0x10578408u)), edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = machine_edx;
     if ((uint8_t)t1 != 0u)
     {

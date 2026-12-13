@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a500.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_do_reset_thunk_b_1014a500.h"
+#include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a_101612d0.h"
 
 uint32_t menu_do_reset_thunk_b(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -35,7 +36,7 @@ L_1014a51f: ;
     *out_edx = edx;
     t3 = (XI_GLOBAL(uint32_t, 0x10578428u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101612d0u)(arg1);
+    t4 = MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a(0u, arg1, eax, ecx);
     t5 = in_ecx;
     t6 = machine_edx;
     if (t4 != 0u)

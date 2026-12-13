@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019b950.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ConfigEffectsMenu_OnDrawPrimitive_1019b950.h"
+#include "FsConfigMenu_DrawButtonShape_10196a20.h"
 
 void ConfigEffectsMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -28,29 +32,29 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196a20u)(t1, 1u, 2u);
+    t2 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, 1u, 2u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t3 = machine_edx;
     t4 = xi_ld32(self + (36));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196a20u)(t4, 3u, 4u);
+    t5 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, 3u, 4u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t6 = xi_ld32(self + (40));
     *out_edx = t6;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196a20u)(t6, 6u, 5u);
+    (FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)(self), t6, 6u, 5u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     t8 = xi_ld32(self + (44));
     *out_eax = t8;
     *out_edx = t7;
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196a20u)(t8, 7u, 8u);
+    t9 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t8, 7u, 8u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t10 = machine_edx;
     t11 = xi_ld32(self + (48));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196a20u)(t11, 0xau, 9u);
+    t12 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t11, 0xau, 9u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t13 = xi_ld32(self + (52));
     *out_edx = t13;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196a20u)(t13, 0xcu, 0xbu);
+    (FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)(self), t13, 0xcu, 0xbu, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t14 = machine_edx;
     t15 = xi_ld32(self + (56));
     *out_eax = t15;
     *out_edx = t14;
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10196a20u)(t15, 0xdu, 0xeu);
+    t16 = (uint32_t)(uintptr_t)((FsConfigMenu_DrawButtonShape((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t15, 0xdu, 0xeu, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t17 = machine_edx;
     *out_edx = t17;
     return;
