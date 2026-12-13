@@ -1,33 +1,33 @@
 {
-  "class": "pass 107 adopt a vendor unit whose model half is already native typed C (3) and pass 108 our own generated types/constants.h plus RT_INLINE folded to static (4)",
-  "native_delta": 7,
+  "class": "pass 111 the frame value form wrapped a DECLARATOR (2 gate rows), on top of pass 107 adopt-a-hand-written-typed-C-model (3) and pass 108 our own types/constants.h (4)",
+  "native_delta": 9,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 88,
-  "units_released": 7,
-  "withdrawn": 0,
+  "rows_asked": 939,
+  "units_released": 9,
+  "withdrawn": 4,
   "measured": {
-    "pass105": "7 arms PASS: 13/13 attributable; the advance is the sole frame value-use in 13/13 rows; 26 compile attempts at both widths, 0 failing",
-    "pass106": "measured only: 45 askable callees release 0; reverse tail-return opens 6 of 24; 29 of 58 g->esp rows need a dynamic esp; 24 hand-written models found",
-    "pass107": "7 arms PASS: 7 of 28 adopted, 7/7 attributable with the rule sabotaged, shape proves no Guest*/accessor/sp0/COW_IMG/vendor include in the UNIT, predicate refuses a guest tell, a broken pair, a name collision and an undeclared type, can-fail 60, no-drift 25 gold, compile 14 attempts 0 failing",
-    "pass108": "171 constants transcribed with file:line evidence and a literals-only rule; 4 rows released; control re-run after the include change: 7 arms PASS",
-    "judge": "11,659 judged of 20,663; store gold 4,874; trusted 4,855; LNK2019 unresolved externals is the named blocker"
+    "pass107": "7 arms PASS: 7 of 28 adopted, 7/7 attributable with the rule sabotaged, shape proves no Guest*/accessor/sp0/COW_IMG/vendor include in the UNIT, predicate refuses a guest tell, a broken pair, a name collision, an undeclared type; can-fail 60; no-drift 25 gold; compile 14 attempts 0 failing",
+    "pass108": "types/constants.h: 171 names transcribed with file:line evidence, literals only; 4 rows released; control re-run 7 arms PASS",
+    "pass111": "7 arms PASS: 4 of the gate withdrawals carry the shape (0 of 25 sampled rows), 2/2 attributable, predicate covers repair/leave/ignore/sum, can-fail 18, no-drift 25 gold, compile 4 attempts 0 failing",
+    "panel": "live panel re-run: 851 answered, 6 ship now - all four known compile singletons plus the two declarator rows, so the free-ship well from the recent rules is dry",
+    "judge": "queue draining: ~11.7k judged of ~20.7k, store gold 4,874, trusted 4,855; LNK2019 unresolved externals is the named blocker"
   },
   "board": {
-    "native": 20476,
+    "native": 20478,
     "universe": 21505,
     "native_pct": 95.2,
     "judged_gold": 4846,
-    "dll": "LINKED (21,409 objects)",
+    "dll": "LINKED (21,414 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20654
+    "units_on_disk": 20656
   },
-  "findings": "The largest remaining native gain was not a missing rewrite but a missing ROUTE: 25 rows were refused for the shape of a RISE lift while their model half was already the native C we want. The gate that makes adopting them honest is the include list - the model must compile against our own classes.h and xi_native.h alone - because the classifier does not notice a vendor inline that bottoms out in the guest runtime. Two of the three bugs the control caught were instruments lying rather than rules failing: a stem the arm re-guessed instead of reading from the rule, and a backspace that a non-raw patch string had baked into a word-boundary regex while py_compile smiled. The classifier's guest-typedef tell also nearly got loosened to fit one unit; keeping it strict and renaming the file-local typedef instead is the choice that protects every future unit.",
-  "choices": "Adopt the model verbatim rather than re-derive it: the vendor text is already typed C, and a rewrite would only add a place to be wrong. Identify the entry by the adapter's own call (and, when the adapter calls several, by the one whose result reaches rt_return) instead of by a naming convention. Keep the vendor read only: transcribe its named constants into our own generated types/constants.h with file:line evidence and a literals-only rule, instead of including its headers. Fold RT_INLINE to static because it is the runtime's storage hint, not game behaviour. Where the class is not adoptable (19 rows that really do read guest memory in the model half), leave the ordinary refusal in place rather than widen the rule. Native and judged reported separately; rule and each release committed and pushed separately with the remote verified.",
-  "next": "Type CowCountedObj / CowCounter / cow_counted_obj_h into types/fields.csv and regenerate classes.h and check32.c, with a native field read for the handle getter - the last hand-model row that is a typing gap rather than a real guest model. Then the x87 hand model 102da2b2 (fr_cw), the judge LNK2019 unresolved-externals blocker, the 29-row dynamic-esp class, and the 77 rows gated on 20 callees with no vendor lift.",
-  "recorded_at": "2026-12-14 03:59 JST",
-  "recorded_at_commit": "289d5246"
+  "findings": "Three of the four rules shipped today are the same defect wearing different clothes: a rewrite written for an expression applied where C needs an lvalue - on a member assignment (104), on an esp advance (105), on a declarator (111). Recognising that made the third one an hour of work instead of a day, because the intended shape was already in the file. The session also produced two durable instrument rules: a patch script must gate on an actual IMPORT of the text it writes (py_compile lets a broken module-level regex through and every later tool dies), and a rule must not keep a failure branch that cannot fire.",
+  "choices": "Held the two declarator rows out of pass 104 on purpose so each half could be attributed; repaired into the shape the file already emits elsewhere rather than inventing a spelling; deleted the unreachable hazard branch instead of leaving a signal that never fires; kept the four remaining gate rows listed with the vendor lift as reference rather than widening a rule to chase them; reported the panel as dry (6 ready, all known compile singletons) instead of calling that a harvest. Native and judged separate; rule and each release committed and pushed separately with the remote verified.",
+  "next": "Take the 60-row LITERAL-target bridge as the next class - the rule is stated in the pass-110 section (trust the callees own declared stack parameters against the pushed list, fail closed when it declares more than the site carries or is not installed). In parallel keep the judge queue draining and fix its LNK2019 unresolved-externals blocker, which is the only thing holding judged gold at 4,846 while native climbs. Then the 29-row dynamic-esp class (esp-as-a-value), the reverse tail-return (6 of 24, needs a new emission to be worth its control), and the pass-107 typing tail: type CowCountedObj / CowCounter / the cow_counted_obj_h handle into types/fields.csv and regenerate classes.h and check32.c.",
+  "recorded_at": "2026-12-14 04:15 JST",
+  "recorded_at_commit": "c31c78a8"
 }

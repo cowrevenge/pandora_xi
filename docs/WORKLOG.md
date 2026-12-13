@@ -6086,5 +6086,57 @@ control before it touches entry selection for 20,000 units.
 
 <!-- PANDORA-PASS-110:END -->
 
+<!-- PANDORA-PASS-111:BEGIN -->
+
+## Pass 111 - the value form had wrapped a DECLARATOR (+2 native, gate recoveries)
+
+**Why this class.** The two `a parameter list without types` rows I deliberately held back from pass 104, so its
+control could attribute each half separately. They are the third sibling of one mistake - a rewrite written for
+an EXPRESSION applied where C needs an lvalue:
+
+    vendor:  const uint32_t esp_after_pushes = sp0 - 0x50u;      /* a local that HOLDS a frame address */
+    ours:    const unsigned char *(uint32_t)(uintptr_t)(esp_after_pushes) = (uint32_t)(uintptr_t)(pnx_sp0) + (-80);
+             error: a parameter list without types is only allowed in a function definition
+             error: unexpected type name 'uintptr_t': expected expression
+             error: illegal initializer (only variables can be initialized)
+
+The frame rule renders a frame name used as a VALUE as `(uint32_t)(uintptr_t)(pnx_sp0 + (N))`. Correct for a
+read; nonsense in a declaration. And the answer was already in the file: the frame-pointer rule elsewhere emits
+`const unsigned char *name = pnx_sp0 + (N);` (nativeize.py:3348). So this rule repairs the line into **that**
+shape - the declared type is already the frame-buffer pointer, so the name stays bare and the initializer takes
+the pointer form - and the pattern *is* the proof: declared pointer type, base `pnx_sp0`, literal displacements
+(which it sums).
+
+**Two instrument lessons, both from this pass.**
+1. `py_compile` proves syntax only. My first version had an unbalanced paren inside a module-level
+   `re.compile(...)`: the file compiled, the patch reported success, and every tool afterwards died on import.
+   Patch scripts now gate on an **actual import** of the text to be written, not just a syntax check.
+2. My patch died on its own MARKERS twice because I wrote a marker phrase that the emitted comment wraps
+   across a line break. Markers must quote text that is actually written - and they are worth keeping, because
+   each death caught a real defect (a marker that always matches proves nothing).
+
+I also deleted the rules unreachable failure branch (a hazard for a non-literal displacement the regex cannot
+match). A signal that can never fire invites a later pass to trust it, which is worse than no signal.
+
+**Control: 7 arms PASS.** population 4 of this passes gate withdrawals carry the shape (and 0 of 25 sampled
+not-installed rows, so the arm labels it honestly as a narrow repair); attributable 2/2 with the generator
+sabotaged; shape asserts the repaired line is exactly `const unsigned char *name = pnx_sp0 ...` and that only
+those lines changed; predicate covers repair / leave-unproven / ignore-unrelated / sum-two-offsets; can-fail 18
+rows unmoved; no-drift 25 gold units identical; compile 4 attempts at both widths, 0 failing.
+
+**Released 2** (`1023db40`, `10314d45`). The four remaining gate rows are four unrelated mechanisms
+(`10074380` a field typed float but used with `&` - step 1 typing; `100ef4c0` a call emitted with too many
+arguments; `101a1580` an undeclared `dest`; `102d2840` a `uint8_t[84]` passed where an integer is wanted) and
+each is below the bar for its own rule today, so they stay listed with the vendor lift as reference.
+
+**Live panel re-run after passes 107-111:** 851 rows answered, 6 ship now - and all six are those four
+compile-failure singletons, which is the honest signal that the free-ship well from the recent rules is dry.
+The remaining classes are the ones priced and held in passes 106, 109 and 110: the 60-row one-directional
+over-supply bridge (rule stated there), the 29-row dynamic-esp class, the reverse tail-return (6 of 24 with
+existing proofs), and the judge's LNK2019 unresolved-externals blocker.
+
+<!-- PANDORA-PASS-111:END -->
+
+
 
 

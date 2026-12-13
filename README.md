@@ -1,31 +1,32 @@
 # Pandora XI
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 95.2% native, 22.5% judged gold
 
-x64 DLL: LINKED (21,409 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 20,654 units on disk)
+x64 DLL: LINKED (21,414 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 20,656 units on disk)
 
 ```
-native   ###################.  95.2%  20,476 / 21,505 functions
+native   ###################.  95.2%  20,478 / 21,505 functions
 judged   #####...............  22.5%  4,846 / 21,505
 typed    ##################..  89.0%  453 / 509 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,476 | 95.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,478 | 95.2% |
 | of which judged gold | 4,846 | 23.7% |
-| compiled x64, not judged yet | 15,808 | 73.5% |
+| compiled x64, not judged yet | 15,810 | 73.5% |
 | judged, failed (vendor lift is the reference) | 6,785 | 31.6% |
-| still vendor lift, not native yet | 1,029 | 4.8% |
+| still vendor lift, not native yet | 1,027 | 4.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 20,654 |
-| Registry entries (what nativeize shipped) | 20,654 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 20,656 |
+| Registry entries (what nativeize shipped) | 20,656 |
 | Classes typed / total known | 453 / 509 |
 | Fields typed (pointer / float / int) | 668 / 467 / 4,277 |
 | Unknown fields | 1,182 |
@@ -37,13 +38,14 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 105 the dead esp advance of a pop in a fixed-offset frame (13 gate rows) and pass 104 the cast moved off an assignment target onto its value (1 gate row), on top of pass 103 the [sp0] read, +67 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 111 the frame value form wrapped a DECLARATOR (2 gate rows), on top of pass 107 adopt-a-hand-written-typed-C-model (3) and pass 108 our own types/constants.h (4), +9 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 20,654 ok / 0 fail, x86 20,654 ok / 0 fail.
+sabotage control. Compiled is a third: x64 20,656 ok / 0 fail, x86 20,656 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
