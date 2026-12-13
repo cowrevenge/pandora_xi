@@ -1,0 +1,98 @@
+{
+ "100083b0": [
+  "CowCountedObj",
+  "CowCounter",
+  "cow_counted_obj_h",
+  "uint32_t"
+ ],
+ "100dbe30": [
+  "CowNetClockReset",
+  "uint32_t"
+ ],
+ "100dbe50": [
+  "CowNetClockStandUp",
+  "uint32_t"
+ ],
+ "100dbf00": [
+  "uint32_t"
+ ],
+ "100dc040": [
+  "CowFrameNetClock",
+  "uint32_t"
+ ],
+ "100dc060": [
+  "CowNetClockReading",
+  "uint32_t"
+ ],
+ "100dc080": [
+  "CowFrameNetClock",
+  "uint32_t"
+ ],
+ "100dc090": [
+  "CowFrameNetClock",
+  "uint32_t"
+ ],
+ "100dc150": [
+  "CowNetClockReset",
+  "uint32_t"
+ ],
+ "100dc210": [
+  "CowFrameNetClock",
+  "uint32_t"
+ ],
+ "101b3f70": [
+  "CowImeWindowOwner",
+  "int32_t",
+  "uint32_t"
+ ],
+ "101b40d0": [
+  "CowImeSentenceAnswer",
+  "uint32_t"
+ ],
+ "101b4140": [
+  "CowImeBitAnswer",
+  "uint32_t"
+ ],
+ "101b41a0": [
+  "CowImeProbe",
+  "CowImeWindowOwner",
+  "uint32_t"
+ ],
+ "101b41f0": [
+  "CowImeTwoBitAnswer",
+  "uint32_t"
+ ],
+ "102d7c47": [
+  "uint32_t"
+ ],
+ "102d7ef1": [
+  "CowScaleOrientMatrix"
+ ],
+ "102d8019": [
+  "uint32_t"
+ ],
+ "102d8161": [
+  "uint32_t"
+ ],
+ "102d8be9": [
+  "CowQuaternionAxisAngle"
+ ],
+ "102da1d8": [
+  "CowOuterDiffRows"
+ ],
+ "102da2b2": [
+  "CowPlaneReflectionMatrix"
+ ],
+ "102e7f5a": [
+  "CowU32"
+ ],
+ "10306a9d": [
+  "int32_t",
+  "uint32_t"
+ ],
+ "103165a8": [
+  "CowAddr",
+  "CowSehUnwindRequest",
+  "uint32_t"
+ ]
+}
