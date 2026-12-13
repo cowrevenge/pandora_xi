@@ -1,0 +1,115 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003c8a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmCamera_Execute_1003c8a0.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
+#include "XiActor_fn_100852f0_100852f0.h"
+#include "XiActor_fn_10085310_10085310.h"
+#include "YmCameraTask_ctor_1003cc80.h"
+#include "YmCamera_ExportCamera_1003c970.h"
+
+uint32_t YmCamera_Execute(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
+    uint32_t t16;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    uint32_t t9;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    t1 = (XiActor_fn_100852f0(esi, 0u, esi, &pnx_callee_eax, &pnx_callee_esi), 0u);
+    t2 = in_ecx;
+    t3 = machine_edx;
+    (XiActor_fn_10085310(t3, t3, &pnx_callee_edx), 0u);
+    t4 = machine_edx;
+    if ((XI_GLOBAL(uint32_t, 0x1047b980u)) != 0u)
+    {
+        ecx = (XI_GLOBAL(uint32_t, 0x1047b980u));
+        edx = t4;
+        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))))(ecx, 1u);
+        XI_GLOBAL(uint32_t, 0x1047b980u) = (uint32_t)(0u);
+;
+    }
+    t5 = xi_ld32(self + (112));
+    if ((uint8_t)t5 + (t5 >> 0x13u & 1u) + (t5 >> 0x14u & 1u) != 1u)
+    {
+        eax = (uint8_t)t5;
+        edx = t5 >> 0x13u & 1u;
+        goto L_1003c900;
+    }
+    edx = t5 >> 0x13u & 1u;
+    if (arg1 != 0u)
+    {
+        eax = arg1;
+        goto L_1003c900;
+    }
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    (YmCamera_ExportCamera((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    return 0u;
+L_1003c900: ;
+    *out_eax = eax;
+    *out_edx = edx;
+    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
+    t6 = (uint32_t)(uintptr_t)((CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), arg2, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t7 = machine_edx;
+    *out_edx = t7;
+    t8 = (uint32_t)(uintptr_t)((CMoAttachments_SetTarget((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), arg3, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t9 = in_ecx;
+    t10 = machine_edx;
+    *out_edx = t10;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
+    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xc8u, 4u);
+    t12 = machine_edx;
+    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
+    t13 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t14 = in_ecx;
+    t15 = machine_edx;
+    XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
+;
+    if (t11 == 0u) goto L_1003c961;
+    eax = t13;
+    ecx = t14;
+    edx = t15;
+    esi = t11;
+    *out_ebx = arg2;
+    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    t16 = (uint32_t)(uintptr_t)(YmCameraTask_ctor(0u, XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(self), cow_f2bits((double)(float)(double)(int32_t)arg1), arg2, arg3, eax, in_ebp, in_ebx, esi, in_edi, edx, esi, eax, in_ebp, in_ebx, in_edi, edx, esi, cow_f2bits((double)(float)(double)(int32_t)arg1), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    XI_GLOBAL(uint32_t, 0x1047b980u) = (uint32_t)(t16);
+;
+    *out_ebx = in_ebx;
+    return t16;
+L_1003c961: ;
+    XI_GLOBAL(uint32_t, 0x1047b980u) = (uint32_t)(0u);
+;
+    *out_ebx = in_ebx;
+    return 0u;
+    return eax;
+}
