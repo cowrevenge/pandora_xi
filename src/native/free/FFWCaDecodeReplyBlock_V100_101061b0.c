@@ -1,0 +1,15 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101061b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FFWCaDecodeReplyBlock_V100_101061b0.h"
+#include "NetCellFont_UnpackBitFields_101061d0.h"
+
+void FFWCaDecodeReplyBlock_V100(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    NetCellFont_UnpackBitFields(XI_CAST(unsigned char *, in_ecx), in_edx, in_ecx, in_eax, 5u, 0u, in_edx, in_ecx);
+      return;
+/* COW_LIFTED END */
+}

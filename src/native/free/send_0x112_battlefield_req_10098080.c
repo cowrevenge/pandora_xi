@@ -1,0 +1,28 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10098080.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "send_0x112_battlefield_req_10098080.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
+
+void send_0x112_battlefield_req(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    const uint32_t cow_eax_base = (uint32_t)(param_1);   /* what the guest left in the rest of eax when it wrote only the low part */
+    int iVar1;
+    iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, in_ecx), 274u, 0u, 0u, 0u, 0u, 274u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      if (iVar1 == 0) {
+        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+      }
+      xi_st8(XI_PTR(unsigned char *, iVar1) + (4), (uint8_t)(0));
+      ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fc4d0u)(iVar1, 6, 0);
+      XI_GLOBAL(uint32_t, 0x10487e9cu) = (uint32_t)(param_1);
+;
+      XI_GLOBAL(uint32_t, 0x10487ea0u) = (uint32_t)(param_2);
+;
+      *out_eax = (uint32_t)((cow_eax_base & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+/* COW_LIFTED END */
+}

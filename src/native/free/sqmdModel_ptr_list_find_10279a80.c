@@ -1,0 +1,29 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10279a80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "sqmdModel_ptr_list_find_10279a80.h"
+#include "sqScript_TokenEquals_1028a170.h"
+
+void sqmdModel_ptr_list_find(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+{
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    uint32_t uVar2;
+    int iVar3;
+    iVar3 = 0;
+      uVar2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (124));
+      if (0 < (int)uVar2) {
+        do {
+          if (((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (116)) + iVar3 * 4)) == param_3) &&
+             (iVar1 = sqScript_TokenEquals(XI_CAST(unsigned char *, in_ecx), param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (112)) + iVar3 * 4)), 0u, 0u, 0u, 0u, param_2),
+             iVar1 == 0)) {
+            *out_eax = (uint32_t)(0xff); return;
+          }
+          uVar2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (124));
+          iVar3 = iVar3 + 1;
+        } while (iVar3 < (int)uVar2);
+      }
+      *out_eax = (uint32_t)(uVar2 & 0xffffff00); return;
+/* COW_LIFTED END */
+}

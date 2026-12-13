@@ -1,0 +1,25 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dadd0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_do_mog_locker_lease_valid_101dadd0.h"
+#include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "YkWndItem_Open_101f23a0.h"
+#include "mog_locker_lease_valid_101cc470.h"
+
+void menu_do_mog_locker_lease_valid(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    char cVar1;
+    cVar1 = (mog_locker_lease_valid(0u, 0u, 0u, &pnx_callee_eax), 0u);
+      if (cVar1 == '\0') {
+        (YkWndItem_Open(0u, XI_CAST(unsigned char *, 0u), in_ecx, param_1, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 182u, 182u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      }
+      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+/* COW_LIFTED END */
+}
