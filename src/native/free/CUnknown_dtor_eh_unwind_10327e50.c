@@ -1,0 +1,27 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327e50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CUnknown_dtor_eh_unwind_10327e50.h"
+#include "CBaseObject_dtor_from_outer_ptr_102614c0.h"
+
+uint32_t CUnknown_dtor_eh_unwind(uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax)
+{
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    if (xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) == 4u)
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) - 4u;
+        xi_st32(XI_PTR(unsigned char *, in_ebp) + (-4), (uint32_t)(0u));
+    }
+    else
+    {
+        eax = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) - 4u;
+        t1 = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16));
+        xi_st32(XI_PTR(unsigned char *, in_ebp) + (-4), (uint32_t)(t1));
+    }
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    return (CBaseObject_dtor_from_outer_ptr(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-4)))), *out_eax);
+    return eax;
+}
