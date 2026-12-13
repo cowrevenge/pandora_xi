@@ -1,32 +1,31 @@
 {
-  "class": "pass 117 measured-and-reverted (the census quotes one clause, the pipeline refuses on the first); pass 118 the 80-bit guard split by direction (+5)",
-  "native_delta": 5,
+  "class": "pass 120 typed CowFrameNetClock from the vendor asserts and crossed the hand-model accessors (+3); pass 121 admitted our own xi_native.h helpers and our own shift ternary into an address expression (+11)",
+  "native_delta": 14,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 62,
-  "units_released": 5,
+  "rows_asked": 57,
+  "units_released": 14,
   "withdrawn": 0,
   "measured": {
-    "pass117": "50 live rows; 29 had the blamed parameter proved unused by the callee, yet the applied rule fired on 0 - the logger showed callee=True proof=False on all 67 declines because the census prints the LAST reason while fill_reg_tail refuses on the FIRST unmapped name. Reverted (git diff clean), kept the instruments",
-    "pass118": "12 live rows; relaxing the guard in a copy gave 5 clean / 0 dirty / 3 KeyError:10 in wr_sub (a wrf80 store, whose cast table is 1,2,4,8). Rule refuses stores and uncovered loads, admits the plain load, and records the claim only where native_body proves it. 7 arms PASS; compile 10 attempts 0 failing; can-fail 44 byte-identical; no-drift 25 gold",
-    "lane_status": "dependency lane re-measured dry again (0 of 39 askable callees); literal-target bridge is 29 fail-closed mixed-declaration + 6 admissible, i.e. not one mechanism",
-    "judge": "store 11,785 rows judged, gold 4,874, trusted 4,855; queue restarting; LNK2019 unresolved externals still the named blocker"
+    "pass120": "19 live rows split by an instrumented copy into 3 guest models / 6 adapter-ambiguous / 10 surviving-tell; CowFrameNetClock typed with 11 fields.csv rows citing vendor layout/structs.h:722-778, drift and the arrays left out on purpose; gate_check32 x86 asserts ok + x64 compiles ok 0 errors; 7 arms PASS; 3 units released",
+    "pass121": "12 live rows; a copy rendered each four ways (base/helpers/ternary/both) - 11 became native (4 helpers, 5 ternary, 3 both), 1 blocked downstream by a callee that reads/writes machine registers; 26 pure helpers read from xi_native.h; 7 arms PASS; 11 units released",
+    "lanes": "dependency lane re-measured again this leg: plan_callees_99 queued 37 askable callees, harvest shipped 0 - still 41 distinct blockers, not one rule. runtime-helper class priced by NAME: 16 rt_call_indirect + 9 rt_cpuid (both need a shim-side answer; rt_call_indirect takes a Guest*), and the adapter-disambiguation rows die because the filter tests a property of the ADAPTER, not of each def, so both defs survive when the adapter assigns each"
   },
   "board": {
-    "native": 20602,
+    "native": 20681,
     "universe": 21505,
-    "native_pct": 95.8,
+    "native_pct": 96.2,
     "judged_gold": 4846,
-    "dll": "LINKED (21,661 objects)",
+    "dll": "LINKED (21,831 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20780
+    "units_on_disk": 20859
   },
-  "findings": "One pass shipped and one did not, and both are recorded. 117 is the cautionary one: the rule was written exactly as the census suggested, applied, and fired on NOTHING, because the census prints ONE clause (the last reason the filler emitted) while the pipeline refuses on the FIRST unmapped name - so the parameter I proved unused was not the one that refused the row. Reverted rather than left as dead weight. 118 is the same discipline working: relaxing the 80-bit guard in a copy showed 5 rows clean and 0 dirty but 3 crashes in wr_sub, which is precisely the evidence that the guard was protecting the STORE path only - so the rule refuses stores and admits loads, instead of removing the guard or keeping it whole. The shape arm then caught me over-claiming a crossing (a hazard naming xi_ld80 in a unit whose load a later pass had deleted), and the claim moved to where the final text proves it.",
-  "choices": "Reverted pass 117 rather than shipping a rule that fires on nothing, and wrote down the measurement so the class is not re-priced off the same census sentence; for 118 refused to either delete the guard or keep it, and split it by the direction the crossing can actually serve, citing the vendor line the header transcription came from (runtime/guest.h:354-383) as the reason the load is not a guess; kept the store refusal explicit so the census groups on a mechanism. Native and judged separate; each rule and release committed and pushed separately with the remote verified; judge store copied with every push.",
-  "next": "Make the fill_reg_tail refusal name EVERY outstanding unmapped parameter (a census-fidelity change), then return to pass 117s class with the callee-never-reads proof asked of each name instead of the one the report printed. In size order the rest is: 58 g->esp dynamic-esp, 43+31+19+14+14 callee-not-native (re-measured dry: 41 distinct blockers), 33 indirect-bridge literal target (29 of which fail closed on a genuinely mixed plain/arg_0xN declaration), 25 guest-plumbing runtime helpers (16 rt_call_indirect, 9 rt_cpuid), 22+11 tail register outputs, 19 no cow_fn body, 13 writes [sp0] the return address, and the 8-row assignment-to-a-cast (fourth sibling of the pass-104/105/111 lvalue family). Keep the judge queue draining and fix its LNK2019 unresolved-externals blocker.",
-  "recorded_at": "2026-12-14 05:24 JST",
-  "recorded_at_commit": "b7a81149"
+  "findings": "Fourteen units in two passes, and the interesting part is what kept trying to fool me. Pass 120's census sentence covered three mechanisms; only an instrumented copy that tagged each `return None` showed that, and only then could I say honestly which 10 rows a crossing rule was for. Pass 121's instrument sabotaged the wrong module and printed its own NameError as a result, and its price arm printed only rows that moved - so twelve unchanged rows looked like twelve refusals rather than what they were. Both times the answer was the same: put the switch in the copy you are testing, ask the shipping function, and print every row's actual reason, not just the interesting ones. The unifying defect is now four passes deep (112, 113, 115, 116, 118, 121): a station pre-judges a decision that an authority further down - or a header already in this repo - makes better. The question that keeps paying is not what does this rule refuse, but who else in this tree already answered it.",
+  "choices": "Typed only the eleven fields whose kind the generator can state truthfully and left drift (signed) and the three arrays out, because a false type is worse than padding; crossed all-or-nothing and separated decline from named refusal so an unfired rule cannot relabel a row; declared the alias in the unit's own header rather than weakening the classifier's Cow tell or renaming our generated layout; read the pure-helper set from xi_native.h so it cannot drift, with an unreadable header degrading to today's behaviour; kept every crossing logged in types/HAZARDS.csv. Left 100dc210 as a vendor lift rather than shipping a unit that its missing guest-call helper would strand at the compile gate. Rule and release committed and pushed separately, remote verified equal to local, judge store copied with each push; native and judged kept as two separate numbers.",
+  "next": "14 units booked (3 + 11) since the pass-119 board. In size order the remaining live classes: 58 rows `g->esp used beyond a push or a slot` (the dynamic-esp design), 126 rows across `callee 0xX not native yet` (re-measured dry a third time: 37 askable callees ship 0 - 41 distinct blockers), 33 `indirect bridge with a LITERAL target` (29 fail closed on a genuinely mixed declaration), 25 `guest plumbing left after rewrite` - now priced BY NAME as 16 rt_call_indirect + 9 rt_cpuid, which need a shim-side helper because rt_call_indirect takes a Guest*, 22+6 `a tail call leaves N register output(s)`, 16 `bridge target declares N inputs, the bridge hands M`, 13 `writes [sp0] the return address`, 12 x87 80-bit (3 wrf80 stores remain), 8 `callee reads/writes machine registers`, 7 `negative offset on self`. The hand-model class still holds 16 rows: 6 die because the adapter-disambiguation filter tests a property of the adapter rather than of each definition (a fixable one-rule change), 3 are guest models, and the rest wait on typed classes (CowIme*, JPEG, CowSehUnwindRequest) and missing guest-call helpers. Keep the judge queue draining (restarted for pass 121) and fix its LNK2019 unresolved-externals blocker so judged gold can move.",
+  "recorded_at": "2026-12-14 05:58 JST",
+  "recorded_at_commit": "e980a090"
 }

@@ -6469,6 +6469,165 @@ byte-identical; no-drift 25 gold; compile 10 attempts, 0 failing.
 refused unit somebody can plan against.
 
 <!-- PANDORA-PASS-118:END -->
+<!-- PANDORA-PASS-119:BEGIN -->
+
+## Pass 119 - a compound update of a frame slot becomes the read-adjust-write it already was (+7 native)
+
+The class was units whose body updated a stack slot in place:
+
+    (uint32_t)(uintptr_t)(pnx_sp0 + (-0x10)) += 4u;
+
+which is not a thing you can do to a value, so the pass had nothing to say about it and the unit stayed a
+vendor lift. Yet the plain assignment three lines away was already being crossed:
+
+    (uint32_t)(uintptr_t)(pnx_sp0 + (-0x10)) = expr;   ->   xi_st32(pnx_sp0 + (-0x10), expr)
+
+so the rule was not an invention. It is the **same render**, with the value the operator consumes read from the
+same address first:
+
+    xi_st32(pnx_sp0 + (-0x10), (uint32_t)(xi_ld32(pnx_sp0 + (-0x10)) + 4u));
+
+`compound_frame_updates(text, ff_val)` (tools/nativeize.py, next to the `_ff` frame-assignment rule it reuses)
+matches only a `pnx_sp\d+ + (const)` slot on the left of `+=`/`-=`, and returns the substitution count so the
+hazard can be claimed only where the rule actually ran.
+
+**The arms that mattered.** The shape arm inspected *only what the rule changed*: every emitted line was checked
+to contain both an `xi_ld` and an `xi_st` on the **same** address expression, and no line kept a `+=` on a frame
+slot - a rendering check, not a re-scan of the file. The predicate arm asked the shipping function itself, and it
+said **no** to the two shapes that must not cross: a local (`sum += 1`), and a real struct member
+(`this->count += 1`), both of which are legal C that the rule has no business rewriting. The attributable arm
+sabotaged the rule's own helper (so OFF is exactly the pre-pass state, not a nearby branch), and can-fail showed
+44 rows shipping byte-identical with the rule off. No-drift: 25 installed gold units render identical both ways.
+Compile: clean at x64 and x86 for every attempt.
+
+Seven units crossed and are gated in `src/native/` (a wave-form combine, an app-class factory state routine, two
+XiAtelBuff wrappers, a WAVE-header reader, a zone-log flush and a script-preprocess wrapper). Each one is native
+because a frame slot that was being incremented is now incremented the way the machine that wrote the lift did.
+
+<!-- PANDORA-PASS-119:END -->
+<!-- PANDORA-PASS-120:BEGIN -->
+
+## Pass 120 - the goal's step 1, run for real: type a class from evidence, then cross the accessors into it (+3 native)
+
+The class was the 19 live rows blamed `no cow_fn_<e>(Guest*) body`. That single sentence had been hiding
+**three different mechanisms**, and the only way to see it was to instrument the station instead of reading it:
+`build/dbg_adopt_120.py` tags every `return None` inside `adopt_hand_model` **in a copy of the file** and prints
+which one each row took. The answer: 3 rows are guest models (the ordinary path owns them), 6 die because the
+adapter names more than one definition, and **10 die because a guest accessor survived in the model half**.
+
+Step 1 first, because a crossing over an untyped class would be a guess. `CowFrameNetClock` is not in
+`types/fields.csv`, but the vendor already static_asserts it: `layout/structs.h:722-778` declares twelve fields
+with `COW_ASSERT_OFFSET` on every one and an instruction citation in each comment. Eleven rows went into
+`fields.csv` with that citation, and `tools/gen_classes.py` regenerated `classes.h` / `check32.c` /
+`layout_index.json`; `build.gate_check32()` says **-m32 asserts ok, -m64 compiles ok, 0 errors, 0 warnings**.
+
+What I deliberately did **not** type, and why, is the part worth keeping:
+
+  * `drift` (+0x14) is declared `int32_t` by the vendor and `gen_classes` has **no signed integer kind** - its
+    `int` renders `uint32_t`. Recording it would have made a claim the evidence says is false, so it stays out
+    and the struct pads over it.
+  * `sample[10]`, `sample_taken[10]`, `opaque_4a[2]` are arrays, and `classes.h` has **zero** array members
+    (measured, excluding `pad_`/`tail`). Naming a single `uint32_t` `sample` would claim the whole array is a
+    word, so those offsets are recorded **with no name** - which is exactly what a word observed at an offset
+    is - and their names stay in the vendor.
+
+Step 2 then had something honest to cross. These models use the guest accessors **on purpose**: the unit's own
+comment says a raw `clock->field` store would bypass the harness's store log, so the author wrote
+`wr32(base + (uint32_t)offsetof(CowFrameNetClock, tick_ms), tick)` instead. The model is native typed C in
+every way except four spellings, and this tree already owns the answer to all four (`XI_CAST`, `XI_GLOBAL`), so
+`hand_cross_model` admits `COW_AS(T, e)`, `rd32`/`wr32` of a `COW_ADDR_*` constant **we publish**, and
+`rd32`/`wr32` of `base + (uint32_t)offsetof(T, f)` - each gated on the authority that can actually back it: `T`
+must be in `types/layout_index.json`, `f` must be a member that generator emitted, the constant must be one
+`types/constants.h` defines.
+
+Two decisions that were not obvious:
+
+  * **All or nothing, and decline versus refuse by name.** If any accessor form is unknown or any tell survives,
+    no edit is applied. If nothing at all was crossed the rule *bows out* (the row keeps the label it always
+    had - I do not get to relabel 16 rows for a rule that did not fire); if it did cross something and still
+    cannot finish, it refuses with the forms **named**, which is the pass-118 lesson.
+  * **Crosses innermost-first, in rounds.** The first version measured every match span against the original text
+    and applied edits by those offsets to a string it was mutating - so `COW_AS(T, rd32(X))`, an outer form
+    rendered from its own argument, replaced the bytes its inner form had already rewritten, and the row refused
+    with the sentence the rule was supposed to kill. The fix is to re-mask and re-scan each round.
+
+The alias question went the other way from the obvious choice. The classifier refuses a `Cow`-prefixed type name
+in a native unit - that tell is what keeps the vendor's `CowU32`/`CowAddr` out of `src/native` - so the
+temptation was to weaken it or rename our generated layout. Both are wrong: the alias
+`typedef struct CowFrameNetClock PnxFrameNetClock;` is declared **in the unit's own header**, naming the struct
+`gen_classes` emitted, whose offsetof claims are compiled at -m32. Measured: exactly one class in `classes.h`
+begins with `Cow`, so nothing installed depends on either choice. And the renames touch **code only** - these
+units carry an evidence comment naming the class and the instruction that proves each field, and rewriting that
+sentence would put my vocabulary into the citation a reviewer reads.
+
+**7 arms PASS** (population 3 of 19, attributable 3/3 emit only with the rule, shape/predicate clean, can-fail
+60 wider installed units unmoved, no-drift 25 installed gold identical, compile clean at both widths). Three
+units released: `cow_net_clock_ms_since_frame` (100dc040), `cow_net_clock_seconds` (100dc080),
+`cow_net_clock_ms_accum` (100dc090).
+
+`100dc210` is the one I chose to leave: it keeps an address in a local (`wr32(wrap, rd32(wrap) + 1u)`), which
+this rule cannot name, and it also calls `cow_call_net_clock_tick_at_top()`, a guest-call helper that does not
+exist in our tree - so a crossing would have shipped a unit that fails the compile gate and got listed anyway.
+The other 6 of the ten need helper functions and typed classes (IME, JPEG, SEH) that this rule was never meant
+to invent.
+
+<!-- PANDORA-PASS-120:END -->
+<!-- PANDORA-PASS-121:BEGIN -->
+
+## Pass 121 - the classifier tolerates our own helpers; the address station did not (+11 native)
+
+The class was the 12 live rows blamed `address expression we cannot type`. The station deciding it is
+`_is_address_arith` / `_arith_scan` (`tools/nativeize.py:3890-3983`), whose question is *can this expression be
+typed as an address* - and it answers by refusing any call name that is not on a **hand-typed frozenset** of
+five macros:
+
+    ARITH_PURE_CALLS = ('COW_IMG', 'XI_GLOBAL', 'XI_PTR', 'XI_PTRP', 'XI_CAST', 'xi_ld8', ..., 'float', 'double')
+
+Meanwhile `src/native/include/xi_native.h` - the only header a native unit is allowed to include - defines **45
+`static inline` helpers of our own** (`cow_qhi`, `cow_f2bits`, `cow_bits2f`, `xi_fr`, `xi_fist32`, `xi_divu`,
+...) that 20,681 installed units already call and that the classifier tolerates. This is the **pass-116 defect
+in a second station**: two authorities in this tree disagree about what counts as ours, and the stricter one is
+sitting on the admission gate. The blamed expressions are precisely that disagreement:
+
+    COW_IMG(0x10370280u) + cow_qhi(q50) + (cow_qhi(q50) >> 0x1fu)
+    COW_IMG(0x10344cf0u) + (cow_f2bits(d5) & 1u) * 0x20u + ...
+    xi_fist32(pnx_fcw, (double)(float)d102) * 4u + xi_ld32(pnx_sp0 + (-36))
+
+The second half is **our own shift model**. The rewriter renders a variable shift as
+`(v & 0x1fu) < 0x20u ? v : 0x1fu`, and the predicate refused `?` and `:` outright as "a different claim" - for an
+expression whose every value is a register the guest already had, written by us.
+
+Both switches are module-level, per the standing rule that a helper the control cannot silence is a helper the
+control cannot test. `xi_pure_helper_calls()` reads the admitted names **out of the header that defines them**
+(store and x87-stack families excluded by name *and* by body: no `xi_st` call, no `g->`, no `rt_`, no guest call,
+no write through a pointer), so the list cannot drift from the file - and if the header is unreadable the set is
+**empty**, which is today's behaviour, not a guess. `address_allows_ternary(ch, depth)` admits them only inside
+parentheses, so a label or a bitfield can never read as one.
+
+**The instrument lied first, and the fix is the lesson.** My first probe sabotaged `ARITH_PURE_CALLS` by setting
+`_SAB_DROP121` on the **shipping** module while the copy I loaded reads **its own globals** - so every sabotaged
+render raised `NameError` and I read that as "the blame did not survive". And the price arm printed only rows
+that MOVED, so 12 unchanged rows told me nothing about what they were refused for. `build/look_addr_121.py`
+keeps the switch inside the copy it tests and renders every row **four ways** (base / helpers / ternary / both)
+before I touched the shipping file. That is what showed the split: 11 of 12 become native - 4 by the helper set,
+5 by the ternary, 3 needing **both**, and one row (102f2c9b) still blocked downstream by a callee that
+reads/writes machine registers, which is not this rule to decide.
+
+**7 arms PASS**: population 11 of 12, attributable 11/11 emit only with the rule, predicate (a store, an
+`rt_`, or a guest call in the pure set would fail it; a ternary at depth 0 must be refused), can-fail 60 wider
+installed units byte-identical with the rule silenced, no-drift 25 installed gold, compile clean at both widths.
+The shape arm also had to be corrected before it was believed: my first version matched `XI_PTRP?...;` with a
+regex that ran past the macro's own closing paren and then reported a paren-depth failure **of its own making**;
+replaced with a balanced-paren extraction, it passes honestly.
+
+Eleven units released, including four JPEG `D3DX_decode_mcu_*` rows, two `atrac3` codecs, two quaternion
+rotations and `x86_D3DXVec3Normalize`. Each is logged in `types/HAZARDS.csv` with the admission that carried it,
+so a reviewer sees the claim without re-deriving it from the regex.
+
+<!-- PANDORA-PASS-121:END -->
+
+
+
 
 
 
