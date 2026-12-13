@@ -5714,8 +5714,19 @@ def find_bridge_sites(text):
             if not ma:
                 continue
             inner = ma.group(1).strip()
-            vals = [] if inner in ('0u', '0', '') else split_args(inner)
             n_cnt = const_int(re.sub(r'\bu\b', '', npush))
+            if n_cnt == 0:
+                # PASS 72: the lift prints `{ 0u }` for an EMPTY push array, so with a declared count
+                # of zero that single element is the convention, not a value. It is the COUNT that says
+                # so - npush is the field the vendor declares in layout/lifted_bridges.h - and the old
+                # code applied the empty reading unconditionally, which turned a bridge that hands ONE
+                # pushed word whose value happens to be zero into ZERO words, and then the very count
+                # check that follows refused the call in silence (87 of 178 calls on the 82 rows whose
+                # sentence says a named bridge survived). The count check is left exactly where it was,
+                # so a genuine disagreement between the count and the array is still refused.
+                vals = []
+            else:
+                vals = split_args(inner) if inner else []
             if n_cnt is not None and n_cnt != len(vals):
                 continue
             yield tgt, vals, [a.strip() for a in args[5:8]], False, m.start(), j + 1
@@ -5739,8 +5750,19 @@ def find_bridge_sites(text):
             if not ma:
                 continue
             inner = ma.group(1).strip()
-            vals = [] if inner in ('0u', '0', '') else split_args(inner)
             n_cnt = const_int(re.sub(r'\bu\b', '', npush))
+            if n_cnt == 0:
+                # PASS 72: the lift prints `{ 0u }` for an EMPTY push array, so with a declared count
+                # of zero that single element is the convention, not a value. It is the COUNT that says
+                # so - npush is the field the vendor declares in layout/lifted_bridges.h - and the old
+                # code applied the empty reading unconditionally, which turned a bridge that hands ONE
+                # pushed word whose value happens to be zero into ZERO words, and then the very count
+                # check that follows refused the call in silence (87 of 178 calls on the 82 rows whose
+                # sentence says a named bridge survived). The count check is left exactly where it was,
+                # so a genuine disagreement between the count and the array is still refused.
+                vals = []
+            else:
+                vals = split_args(inner) if inner else []
             if n_cnt is not None and n_cnt != len(vals):
                 continue        # the count and the array disagree: we mis-read it, do not call it
             yield tgt, vals, [a.strip() for a in args[4:7]], False, m.start(), j + 1
