@@ -450936,6 +450936,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1031b062": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_tosnan1_1031b062_1031b062.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_tosnan1_1031b062",
+  "ret": "f64",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1031b08d": {
   "arg_types": [
    "unsigned char *",
@@ -450956,6 +450976,46 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1031b08f": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_tosnan2_1031b08f_1031b08f.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_tosnan2_1031b08f",
+  "ret": "f64",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1031b0b7": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_nan2_1031b0b7_1031b0b7.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_nan2_1031b0b7",
+  "ret": "f64",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1031b0f6": {
   "arg_types": [
