@@ -1767,6 +1767,47 @@ def x87_rewrite(rest):
     # stack the shim owns, so it becomes a call to xi_st with the same index
     out = re.sub(r'(?<![\w.])ST\s*\(\s*([^()]*?)\s*\)', r'xi_st(pnx_st, pnx_top, \1)', out)
     out = re.sub(r'(?<![\w.])fpop\s*\(\s*g\s*\)', 'xi_fpop(pnx_st, pnx_top)', out)
+    # the cow_-spelled x87 helpers. Each form is rewritten ONLY when its argument list matches the
+    # vendor's signature exactly - the first argument must be literally `g` and the count must be
+    # right - because anything else has to stay in the text for the leftover-plumbing gate to refuse
+    # (fail-closed: a half-matched x87 helper would silently change what the unit computes).
+    #
+    # They are emitted in the GUEST's spelling of the state (g->top, g->fswx, g->c0..c3) on purpose:
+    # this function runs before the machine read pass (transpile at :2795), so the rules that already
+    # turn a machine scalar into a shim-filled input parameter do the rest, and `g->top` is taken by
+    # the substitution immediately below to the unit's OWN stack.
+    # `_want` counts the VALUES after the leading Guest argument is consumed, so a form whose
+    # argument list is anything else stays in the text and is refused downstream.
+    for _cow, _want, _make in (
+            ('cow_take_float', 0, lambda A: 'xi_fpop(pnx_st, pnx_top)'),
+            ('cow_ret_float', 1, lambda A: 'xi_fpush(pnx_st, pnx_top, %s)' % A[0]),
+            ('cow_fsw', 3, lambda A: 'xi_fsw(%s, %s, g->top, %s, g->fswx)' % (A[0], A[1], A[2])),
+            ('cow_fsw_g', 1, lambda A: 'xi_fsw_g(g->c3, g->c2, g->c1, g->c0, g->top, %s, g->fswx)'
+                                       % A[0])):
+        _pat = re.compile(r'\bcow_%s\s*\(' % _cow.replace('cow_', ''))
+        _pos = 0
+        while True:
+            _m = _pat.search(out, _pos)
+            if not _m:
+                break
+            _end = _balanced_args(out, _m.end() - 1)
+            if _end < 0:
+                _pos = _m.end()
+                continue
+            _A = [a.strip() for a in split_args(out[_m.end():_end - 1])]
+            if len(_A) == _want + 1 and _A[0] == 'g':
+                _A = _A[1:]                    # consume the Guest, keep the VALUES
+            elif _cow == 'cow_take_float' and len(_A) == 1 and _A[0] == 'g':
+                _A = []
+            else:
+                _A = None
+            if _A is None:
+                _pos = _m.end()
+                continue
+            out = out[:_m.start()] + _make(_A) + out[_end:]
+            # resume AT the replacement (the pass-24 lesson in the fr/fpush loop above): a nested
+            # cow_fsw(g, cow_take_float(g), b, 1u) begins inside the text we just wrote
+            _pos = _m.start()
     # the state the helpers used to reach through g. Both are PARAMETERS THE SHIM OWNS (it seeds and
     # copies them back), so they are already pointers: taking & of one is a pointer-to-pointer.
     out = re.sub(r'\bg->st\s*\[', 'pnx_st[', out)
@@ -1778,6 +1819,17 @@ def x87_rewrite(rest):
     return out, (None if not _surv else _surv)
 
 
+# the four x87 helpers the lifts spell with a cow_ name (layout/cow_rise.h:80 and :93,
+# layout/cow_call.h:138 and :143). They are not opcodes, so X87_USE never saw them and the units
+# never entered the x87 path at all - they were refused later for naming cow_fsw and a bare `g`.
+#
+# DELIBERATELY a SEPARATE pattern, not an edit to X87_USE. X87_USE drives two things: it sets
+# x87_state (which is what gives a unit the pnx_st/pnx_top/pnx_fcw parameters these rewrites name),
+# and it is also a HARD REFUSAL at transpile:3074 that scans text whose comments are still in it.
+# Folding the cow_ names into X87_USE would therefore let a lift that only MENTIONS cow_fsw in a
+# comment - the vendor's comments quote the guest disassembly - lose its unit. So the state trigger
+# below asks X87_USE or X87_COW_NAMES, and the refusal keeps asking X87_USE alone.
+X87_COW_NAMES = re.compile(r'\bcow_(?:fsw_g|fsw|take_float|ret_float)\s*\(')
 X87_USE = re.compile(r'(?<![\w.])(?:\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|fprem)|ST)\s*\(')
 # rise writes small displacements without the 0x (self + 8u), so both spellings are accepted
 OFF = r'(?:0x([0-9a-fA-F]+)|(\d+))u?'
@@ -2736,7 +2788,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if re.search(r'(?<![\w.])(?:rd|wr)f?80\s*\(', rest):
         return None, None, None, ('x87 80-bit access not modelled (rdf80/wrf80): there is no 80-bit '
                                   'long double on the x64 target (docs/FLOAT_RULE.md rule 5)')
-    x87_state = bool(X87_USE.search(rest))
+    # the cow_ x87 helpers join the x87 path here. X87_COW_NAMES is asked on comment-blanked text
+    # on purpose: a lift that only MENTIONS cow_fsw in a comment must not gain three parameters and
+    # a hazard line it has no use for (the same scanner the balance guard uses, :1168).
+    _x87_fsw = bool(X87_COW_NAMES.search(_strip_c_and_strings(rest)))
+    x87_state = bool(X87_USE.search(rest)) or _x87_fsw
     if x87_state:
         rest, _x87_bad = x87_rewrite(rest)
         if _x87_bad:
@@ -2746,6 +2802,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                       % ','.join(_x87_bad))
         hazards_frame.append('models x87 with a local st[]/top and an fcw input '
                              '(docs/FLOAT_RULE.md rule 2: the store is the contract)')
+    if _x87_fsw:
+        # the honest part of the claim. FNSTSW reports C0-C3 and the six exception bits; a native
+        # unit has no x87 and the shim hands these in as machine inputs, so they are the values the
+        # machine had AT ENTRY. A unit whose answer depends on a compare it performed itself would
+        # be wrong here, and the judge, not this rule, decides those rows.
+        hazards_frame.append('reads the guest FSW (C0-C3 and the x87 exception bits) as the machine '
+                             'values at entry, not as this unit left them (layout/cow_rise.h:80)')
     _gpr = r'eax|ecx|edx|ebx|esi|edi|ebp'
     # The Guest's SCALAR members (runtime/guest.h): the flags, the condition codes the x87 sets, the
     # guest TEB base and MXCSR. They get exactly the treatment the GPRs get - the shim is the only

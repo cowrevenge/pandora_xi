@@ -224,6 +224,34 @@ static inline double xi_fpop(double *st, unsigned *top)
     return v;
 }
 
+/* FNSTSW, transcribed line for line from the vendor's layout/cow_rise.h:80 (read only). `top` and
+ * `fswx` arrive as parameters because a native unit has no Guest to reach through: `top` is the
+ * x87 stack this very unit is pushing and popping (the caller passes its own local), and `fswx` is
+ * the machine's six exception bits, which the shim hands in as a machine input. The compare itself
+ * is plain double arithmetic, exactly as the vendor writes it - the NaN test is `x != x`, which is
+ * why no <math.h> call is needed here. */
+static inline uint16_t xi_fsw(double a, double b, unsigned top, unsigned depth, uint32_t fswx)
+{
+    unsigned c3, c2, c0;
+    if (a != a || b != b) { c3 = 1u; c2 = 1u; c0 = 1u; }
+    else if (a > b) { c3 = 0u; c2 = 0u; c0 = 0u; }
+    else if (a < b) { c3 = 0u; c2 = 0u; c0 = 1u; }
+    else { c3 = 1u; c2 = 0u; c0 = 0u; }
+    return (uint16_t)((c3 << 14) | (((top - depth) & 7u) << 11) | (c2 << 10) | (c0 << 8)
+                      | (fswx & 0x3Fu));
+}
+
+/* FNSTSW with no compare of its own behind it (layout/cow_rise.h:93): C0-C3 are the values the
+ * GUEST left from its own fcom / fprem / fxam, so they come in as inputs rather than being computed
+ * here. Nothing computed these before this pass existed, which is what kept the five rows that need
+ * them in the 'x87 helper' bucket instead of naming the gap. */
+static inline uint16_t xi_fsw_g(unsigned c3, unsigned c2, unsigned c1, unsigned c0,
+                                unsigned top, unsigned depth, uint32_t fswx)
+{
+    return (uint16_t)((c3 << 14) | (((top - depth) & 7u) << 11) | (c2 << 10) | (c1 << 9)
+                      | (c0 << 8) | (fswx & 0x3Fu));
+}
+
 
 /* --- two-word and bit-cast helpers, transcribed from the vendor's layout/cow_rise.h (read only).
  * A native unit includes only its own header, xi_native.h and classes.h, so anything the lift still
