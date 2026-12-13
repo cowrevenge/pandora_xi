@@ -1,34 +1,29 @@
 {
-  "class": "pass 84 the register-mapping class (1065 rows): candidate saved_<reg> rule measured and WITHDRAWN at 2 rows; the class is really a handful of named targets",
-  "native_delta": 0,
+  "class": "pass 85 the bridge call path never consulted the machine-input hook (wired it; a refusal now always names its cause)",
+  "native_delta": 117,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rule_written": true,
-  "rule_shipped": false,
-  "register_class_rows": 1064,
-  "census_rows": 2843,
-  "measured": {
-    "text_changed_by_rule": 2,
-    "ship_only_with_rule": 2,
-    "ship_with_rule_off": 122,
-    "regressions": 0,
-    "still_refused": 117
-  },
+  "rows_asked": 162,
+  "units_released": 117,
+  "withdrawn": 0,
+  "register_class_rows": 947,
+  "hook_absent_refusals_left": 0,
+  "control": "build/control_bridge_hook_85.py - 7 arms, OVERALL PASS",
   "board": {
-    "native": 19175,
+    "native": 19292,
     "universe": 21505,
-    "native_pct": 89.2,
+    "native_pct": 89.7,
     "judged_gold": 4846,
-    "dll": "LINKED (19,973 objects)",
+    "dll": "LINKED (20,099 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19353
+    "units_on_disk": 19470
   },
-  "findings": "The class was an instrument artifact twice over. price_unused_param_84.py reported 241 WOULD RELEASE by reading the refusal sentence plus callee_param_proved_unused, never asking the shipping transpiler; 122 of those were ALREADY INSTALLED rows that transpile clean in memory forever, and the producer - which excludes installed rows - shipped 0. The candidate rule (admit saved_<reg> with 0u when the callee own unit provably never reads it, the same predicate pnx_fcw uses) changed the text of 2 rows, shipped 2, caused 0 regressions: below this repo bar for touching the argument builder of every guest call, so it was withdrawn and kept as a patch script. What really remains: 386 of 1065 rows also name a bridge target, and the population concentrates on callee 0x10118db0 (51), callee 0x102e2005 (30, the in_fcw/out_fcw x87 shape), bridge target 0x100fc3c0 (28), callee 0x10118220 (24), callee 0x101598a0 (24). Pass 85 attacks those one at a time with per-target evidence, not a general register mapping.",
-  "choices": "Withdrew rather than shipped at 2 of 101 (a rule firing on ~1 in 30 is withdrawn, not shipped), keeping build/patch_saved_param_84.py for when the register model widens. Added the installed-row filter to probe and price scripts and kept the live-vs-reversed arm as the authority on class membership. Restored the single-row nativeize --entries probe write (Game_InGameSubState0_100141c0.c + its HAZARDS rows) from HEAD rather than keep an ungated unit in the tree. Vendor untouched; native and judged reported separately.",
-  "next": "Pass 85, in order: (1) callee 0x102e2005 in_fcw/out_fcw - the x87 control word, 30 rows, docs/FLOAT_RULE.md territory; (2) bridge target 0x100fc3c0 register effects, 28 rows; (3) callee 0x10118db0, 51 rows; (4) the unclaimed small classes: esp used beyond a push or a slot 58, ambiguous this pointer 51, touches [sp0] the return address 50. Keep the judge queue drained (todo ~7,900) and keep re-running the dependency lane after every rule pass.",
-  "recorded_at": "2026-12-13 22:17 JST",
-  "recorded_at_commit": "028ee2c8"
+  "findings": "Diagnosed by instrumenting the running generator rather than reading 6,100 lines: the bridge path called fill_reg_tail with strict_inputs=True and reg_fallback=None (calls=1 with_fallback=0) while the direct path passed the hook (calls=9 with_fallback=9). One missing keyword argument was holding 268 rows. The census was also lying: 631 of 631 rows printed no reason because getattr(hook, why) is empty when no hook was ever passed - now the two causes are separated, so a refusal without a cause is visible as a defect instead of blending in. 117 units released, 0 withdrawn, verified classify-clean on disk.",
+  "choices": "Committed the rule before the long control run and the release before the board build. Kept the pass-84 saved_<reg> branch out so the attributable arm can attribute one rule at a time. can-fail redefined from list-membership to the claim that matters: rows shipping clean with the rule off must not move (58 unmoved, 0 violations); a row that was refused before and now changes is the rule working. Remaining bridge rows (0x1015e350 9, 0x10266bc0 6) stay listed for their own per-target evidence. Vendor untouched; native and judged separate.",
+  "next": "Next: (1) re-run the dependency lane - 117 new units will have unblocked callees again; (2) callee 0x102e2005 in_fcw/out_fcw x87 control word, 30 rows (docs/FLOAT_RULE.md); (3) remaining bridge targets 0x1015e350 9, 0x10266bc0 6; (4) esp used beyond a push or a slot 58; (5) ambiguous this pointer 51; (6) touches [sp0] 50. Keep the judge queue drained.",
+  "recorded_at": "2026-12-13 22:28 JST",
+  "recorded_at_commit": "9fb29bf6"
 }

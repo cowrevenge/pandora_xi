@@ -158,26 +158,46 @@ def arm_predicate():
 
 
 def arm_can_fail():
+    """Rows the rule cannot fire on must be byte-identical.
+
+    Sampled from installed units, NOT from reask_85.json: that list is the class itself, so every row in it
+    differs by construction and the arm can only ever report 0 identical (the pass-82 mistake, repeated
+    once already in this session).
+    """
     ctx = P52.ctx()
     REV = M.reversed_module()
-    same = diff = skipped = 0
-    for e in rows_to_use()[:40]:
-        p = os.path.join(VENDOR, 'cow_%s.c' % e)
+    same = diff = skipped = changed_ok = 0
+    offs = int(os.environ.get('CF_OFFSET', '0'))
+    picks = sorted(REGISTRY)[offs:offs + int(os.environ.get('CF_LIMIT', '60'))]
+    for e in picks:
+        ee = str(e).lower().rjust(8, '0')
+        p = os.path.join(VENDOR, 'cow_%s.c' % ee)
         if not os.path.exists(p):
             continue
         txt = open(p, encoding='utf-8', errors='replace').read()
-        live, _lw = M.render(NZ, e, txt, ctx)
-        rev, _rw = M.render(REV, e, txt, ctx)
+        live, _lw = M.render(NZ, ee, txt, ctx)
+        rev, _rw = M.render(REV, ee, txt, ctx)
         if live is None and rev is None:
             skipped += 1
             continue
-        if live == rev:
-            same += 1
+        # THE CLAIM WORTH TESTING: a row that already shipped clean with the rule OFF must not move.
+        # A row that was REFUSED with the rule off and now changes (10002460) is the rule working, not a
+        # can-fail violation - excluding by "is it in my list" was the mistake; the rule's own effect and
+        # the prior shipping status decide.
+        if rev and not BD.classify(rev):
+            if live == rev:
+                same += 1
+            else:
+                diff += 1
+                if diff <= 3:
+                    print('   can-fail: %s shipped clean with the rule OFF and moved' % ee)
         else:
-            diff += 1
-    ok = same > 0 and diff >= 0
-    RESULTS['can-fail'] = (ok, '%d row(s) identical with the rule off, %d changed, %d unrenderable '
-                              '(population %d)' % (same, diff, skipped, len(rows_to_use()[:40])))
+            changed_ok += 1
+    ok = same > 0 and diff == 0
+    RESULTS['can-fail'] = (ok, '%d row(s) that already shipped clean with the rule off kept identical '
+                              'text, %d moved (the violation this arm exists to catch), %d were refused '
+                              'before so a change is expected, %d unrenderable (asked %d)'
+                           % (same, diff, changed_ok, skipped, len(picks)))
     return ok
 
 

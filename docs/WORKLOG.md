@@ -4746,6 +4746,60 @@ number comes from the files on disk, so an ungated file is a wrong number. (d) V
 and judged still reported as two separate numbers.
 
 <!-- PANDORA-PASS-84:END -->
+<!-- PANDORA-PASS-85:BEGIN -->
+
+## Pass 85 - the bridge path never consulted the machine-input hook (+117 native)
+
+**Why this class.** Pass 84 left the register class as the biggest blocker (1,065 rows) and pointed at named
+targets. Before writing a rule I asked the running generator instead of reading the code: instrumented
+`fill_reg_tail` to record, per call, whether it received a `reg_fallback` hook and whether it was in strict
+mode (build/diagnose_hook_85.py). The answer was immediate and not visible from the source:
+
+    10002460  path=bridge target   fill_reg_tail calls=1  with_fallback=0  strict=1
+    10001b50  path=callee          fill_reg_tail calls=9  with_fallback=9  strict=1
+
+The direct-call path passes `_machine_reg_input` (nativeize.py:4198); the **bridge** path - the other of the
+only two `conv_args` callers - passed nothing at all. So when a bridge target declares `in_edi`, the caller's
+own `in_edi`/`machine_edi` parameter was never even considered, and the row refused. 268 census rows had
+that refusal as their sole cause; 162 were not yet installed.
+
+**The rule.** Two hunks (build/patch_bridge_hook_85.py): wire `reg_fallback=_machine_reg_input` into the
+bridge `conv_args` call, and separate the two causes in the refusal so it can never print 'no reason
+recorded' again - the hook declined (and says why) versus this path never had a hook. The patch script
+proves the scope before writing, because `_machine_reg_input` is a closure: if the bridge site were not
+inside `transpile()` the patch would raise NameError at the first bridge. It printed
+`scope ok: both the hook and the bridge site are inside transpile()`.
+
+**Why it is safe, and what proves it.** Placement, unchanged from pass 57A: the hook is consulted only under
+`strict_inputs`, and only after the caller's own declared/assigned register lookup failed - so every path
+that ships today keeps its exact text. The control (build/control_bridge_hook_85.py) does not take that on
+faith: **7 arms, OVERALL PASS** - population 162; attributable 32 sampled rows ship with the rule and none
+of them ship without it; shape 27 changed with 0 unbalanced and 27 naming a caller register parameter;
+predicate 5 known-answer calls to the shipping `fill_reg_tail` (hook answers / hook declines quoting its own
+reason / no hook naming itself / non-strict never mentioning the hook); **can-fail 58 rows that already
+shipped clean with the rule OFF kept byte-identical text and 0 moved**; no-drift 40 installed gold units
+byte-identical; compile 16 rows ok at both widths.
+
+**Release.** build/harvest_83.py on the 162 priced rows: **117 shipped, 0 withdrawn**, all verified
+classify-clean on disk. Census rows still naming the old hook-absent refusal: 0.
+
+**Two instrument lessons, both re-learned this pass rather than remembered.** (1) can-fail first sampled
+`reask_85.json` - which is the class itself, so every row differs by construction and the arm could only
+report 0 identical. The honest version asks the claim that matters: rows that already ship clean with the
+rule OFF must not move. (2) When it then flagged `10002460`, excluding that row by "is it in my list" would
+have been the same mistake twice - it is an installed row that was *refused* before the rule, so its change
+is the rule working. Membership comes from the rule's own effect plus prior shipping status, never from a
+list I wrote.
+
+**Choices made without asking.** (a) Committed the rule before the long control run and the release before
+the board build, so a kill loses nothing. (b) Kept the pass-84 `saved_<reg>` branch out of this change: two
+rules at once in the same mapper would make the control's attributable arm unable to say which one moved a
+row. (c) The remaining bridge rows concentrate on 0x1015e350 (9), 0x10266bc0 (6), 0x101c8150 (3) - those
+need their own per-target evidence and stay in the census, listed rather than forced. (d) Vendor untouched;
+native and judged reported as two numbers.
+
+<!-- PANDORA-PASS-85:END -->
+
 
 
 
