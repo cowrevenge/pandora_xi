@@ -1,0 +1,28 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a9ee0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiControlActor_XiControlActor_set_attachments_from_status_100a9ee0.h"
+#include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "CMoAttachments_SetTarget_1003b830.h"
+#include "CXiSchStatus_GetCaster_1018c940.h"
+#include "CXiSchStatus_fn_1018ca20_1018ca20.h"
+#include "glow_tasks_walk_100749b0.h"
+
+void XiControlActor_XiControlActor_set_attachments_from_status(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t uVar1;
+    uint32_t uVar2;
+    uVar1 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, in_ecx), 0u, 0u, &pnx_callee_edx);
+      uVar2 = CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, 0u), param_3, in_ecx, in_edx, in_edx, &pnx_callee_edx);
+      (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), uVar2, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), uVar1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(param_2));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(param_3));
+      (glow_tasks_walk(param_1, 15u, 0u, 0u, 0u, 0u, 0u), 0u);
+      return;
+/* COW_LIFTED END */
+}
