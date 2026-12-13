@@ -14,19 +14,19 @@
     "pass105": "7 arms PASS; 13/13 attributable with the generator sabotaged; 13/13 rows have the advance as the ONLY frame value-use; 26 compile attempts at both widths, 0 failing"
   },
   "board": {
-    "native": 20396,
+    "native": 20469,
     "universe": 21505,
-    "native_pct": 94.8,
+    "native_pct": 95.2,
     "judged_gold": 4846,
-    "dll": "LINKED (21,329 objects)",
+    "dll": "LINKED (21,380 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20574
+    "units_on_disk": 20647
   },
   "findings": "The release gate turned out to be the best class finder of the session: not noise to be dismissed, but twenty rows grouped by compiler mechanism, which separated one 13-row rewriter defect from one 1-row defect from five singletons. Grouping on the offending LINE rather than the error sentence is what did it - clang says 'expression is not assignable' for two unrelated mechanisms. The two mechanisms share a root: a rewrite written for an EXPRESSION applied where C needs an lvalue, on the member side in pass 104 and on the frame side in pass 105. Both were fixed by consulting an authority that already existed instead of inventing one (the kinds in types/fields.csv; the fact that pnx_sp0 is const and every other access carries a static offset), and both fail closed rather than shipping an unproven change. Three instrument lessons: parse the evidence table, not the generated file; normalise line endings in patch scripts on a CRLF checkout; and when a rule appears not to fire, watch the helper get CALLED before believing the source you just read.",
   "choices": "Kept the [sp0] WRITE refused by design while opening the read, because editing a parameter copy loses the change instead of recording it. Read field kinds from types/fields.csv, the table classes.h is generated from, so the decision is the evidence rather than a rendering of it - and an unknown kind leaves the line alone. Dropped the esp advance only when the measurement shows it is the sole frame value-use, and listed the rows where it is not. Left the declarator twin and the four singletons withdrawn with the vendor lift as their reference rather than widening the pass to chase 5 more rows. Native and judged reported as two separate numbers, with the judge's LNK2019 blocker named instead of the stale LNK2005 label. Vendor read only; rule and each release committed and pushed separately with git ls-remote verified against local.",
   "next": "Take the two declarator-twin rows (1023db40, 10314d45) as one pass: a parameter list without types is the same cast-on-the-wrong-side mistake on the DECLARATOR side. Then the four remaining single-mechanism gate rows, of which 10074380 is goal step 1 typing work (a field typed float but used with &). Then g->esp used beyond a push or a slot (58), the 58 LITERAL-target bridge rows priced on the EMITTED text, the touches [sp0] WRITES (18) which pass 103 left refused by design, the reverse tail-return direction (22) needing callee_never_writes_reg(eax) plus a shim-seeded out_eax, and fist64/fild which pass 101 deliberately left refused. The judge LNK2019 unresolved-externals blocker is named above and is what stands between the queue and judged gold moving.",
-  "recorded_at": "2026-12-14 03:21 JST",
-  "recorded_at_commit": "664d8e2a"
+  "recorded_at": "2026-12-14 03:39 JST",
+  "recorded_at_commit": "2187a57c"
 }

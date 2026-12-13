@@ -1,0 +1,11 @@
+{
+ "g->esp = sp2 (the rebased frame alias)": 36,
+ "g->esp = <other>: g->esp = sp0 - Nu;": 2,
+ "g->esp = sp1 (the aligned frame alias)": 11,
+ "g->esp = <other>: g->esp = esp;": 2,
+ "other: g->ebx = ebx; g->esi = esi; g->edi = edi; g->esp = esp; } while (K)": 1,
+ "other: uVar1 = cow_bridge_1018bcd0(g, COW_IMG(COW_ADDR_LIFT_1018C22D), 0u, (c": 1,
+ "other: static uint32_t fs0(SelfTest* t, uint32_t m) { t->g->esp = t->calls; r": 1,
+ "g->esp = <other>: g->esp = stack_arg_addr - 20u;": 1,
+ "other: const uint32_t sp0 = g->esp;": 3
+}
