@@ -1,0 +1,44 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102300a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_quest00_OnDrawPrimitive_102300a0.h"
+#include "menu_button_draw_text_shadow_wrapper_wrapper_10230090.h"
+#include "menu_do_menu_button_draw_text_shadow_wrapper_10230050.h"
+#include "menu_quest00_OnDrawPrimitive_inner_step_1022fb30.h"
+
+void menu_quest00_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    if (xi_ld32(self + (104)) == 0u)
+    {
+        eax = xi_ld32(self + (104));
+        goto L_102300b8;
+    }
+    eax = xi_ld32(self + (104));
+    if (eax == 1u)
+    {
+        eax = eax - 1u;
+        goto L_102300b3;
+    }
+    eax = eax - 1u;
+    if (eax != 1u)
+    {
+        eax = eax - 1u;
+        goto L_102300bd;
+    }
+    eax = eax - 1u;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    menu_button_draw_text_shadow_wrapper_wrapper(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_edx, in_esi, in_edx, in_esi, &pnx_callee_edx, &pnx_callee_esi); return;
+L_102300b3: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    menu_do_menu_button_draw_text_shadow_wrapper(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_edx, in_esi, eax, in_edx, in_esi, &pnx_callee_edx, &pnx_callee_esi); return;
+L_102300b8: ;
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    menu_quest00_OnDrawPrimitive_inner_step((uint32_t)(uintptr_t)(self), eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u); return;
+L_102300bd: ;
+    return;
+}
