@@ -3928,9 +3928,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         m = re.fullmatch(_FWD_ADDR, t)
         if m:
             addr = m.group(1)
-            return int(addr, 16), ('no load: the callee IS the address 0x%s, a fragment this generator '
-                                   'has not made native, so the call reaches the original code at that '
-                                   'address in the judge build' % addr)
+            return int(addr, 16), ('no load: the callee IS the address 0x%s, so the site states the '
+                                   'callee itself rather than a word holding it (pass 55 asks the registry '
+                                   'whether that address is one of our native units and makes a real call '
+                                   'when it is; only when it is not does the call reach the original code '
+                                   'at that address in the judge build)' % addr)
         return None
 
     def forward_is_ptr(a, txt):
@@ -3992,6 +3994,52 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     pos = j
                     continue
                 cnt, args = cnt_and_args
+                # --- pass 55: prefer the installed callee. This branch used to emit the raw call
+                # without ever asking the registry, so a unit kept calling through (uintptr_t)0xX to a
+                # function we already have (8,558 such calls in the installed tree, and the row faults
+                # in the 32-bit judge build because a guest VA is not a host code pointer). Only the
+                # NO-LOAD form qualifies: `no load: the callee IS the address`. With one or two loads
+                # the word at that address is DATA (an IAT slot, a dispatch table), and the address of
+                # the word is not the callee, so the registry has nothing to say about it.
+                #
+                # PLACEMENT: this sits BEFORE the two guards below, not after them. The first version
+                # sat at the bottom of the branch and never fired on a real lift, because the guards
+                # `continue` first - and an argument that still carries guest plumbing is exactly the
+                # case the installed path is BETTER at (it crosses pointers and fills declared
+                # parameters), while the guards reject it. So ask the installed path first, and fall
+                # through to the guards and the raw call when it declines.
+                #
+                # callN_sub is the installed-callee path the other two call sites already use; it
+                # appends to `problems` and `hazards` when it declines, and a refusal that is not the
+                # last word must not stay in the sentence the census records, so both are rolled back
+                # on the way out. Nothing that ships today stops shipping.
+                _r55 = None
+                _ent55 = None
+                if _direct[1].startswith('no load'):
+                    _ent55 = registry.get('%08x' % addr)
+                    if _ent55:
+                        _pmark55, _hmark55 = len(problems), len(hazards)
+                        try:
+                            _cand55 = callN_sub(helper, addr, parts[2:],
+                                                tail_semi=(txt[j:].lstrip()[:1] == ';'),
+                                                in_return=_inside_return(txt, s))
+                        except Exception:                        # noqa: BLE001
+                            _cand55 = None
+                        if _cand55 and _cand55 != txt[s:j]:
+                            _r55 = _cand55
+                        else:
+                            del problems[_pmark55:]
+                            del hazards[_hmark55:]
+                if _r55 is not None:
+                    hazards.append('pass 55 prefer the installed callee: the site stated the address '
+                                   '0x%08x, the registry has it as %s, so this is a real call to the '
+                                   'native unit rather than a raw call through the constant (which '
+                                   'would have reached the original code and faulted under the judge)'
+                                   % (addr, _ent55.get('name') or 'a native unit'))
+                    txt = txt[:s] + _r55 + txt[j:]
+                    n_done += 1
+                    pos = s + len(_r55)
+                    continue
                 if any(re.search(r'\brd\d+\(|\bwr\d+\(|\bg->|\bsp0\b|COW_IMG|cow_', a)
                        for a in args):
                     hazards.append('%s: left the call through %s alone (an argument still carries guest '
