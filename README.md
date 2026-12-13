@@ -8,11 +8,12 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 83.2% native, 22.5% judged gold
 
-x64 DLL: LINKED (18,466 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 18,057 units on disk)
+x64 DLL: LINKED (18,480 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 18,057 units on disk)
 
 ```
 native   #################...  83.2%  17,890 / 21,505 functions
@@ -44,13 +45,14 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 7
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 60: prove a block-entry self rebind from its leaves, not its shape (rebind_int_expr: an expression over model-typed uint32_t is a 32-bit guest value), +48 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 61-62: a tail call fills this unit's register outputs through the callee's own out_ parameters, plus the repair it exposed (a void unit's `return f(x), +42 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 18,057 ok / 0 fail, x86 18,057 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
