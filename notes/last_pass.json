@@ -1,31 +1,32 @@
 {
-  "class": "pass 102 the callee g->esp entry binding as the frame word (187 answers the pass-93 authority could not read) plus pass 101 the x87 control-word handoff and FIST32",
-  "native_delta": 84,
+  "class": "pass 105 the dead esp advance of a pop in a fixed-offset frame (13 gate rows) and pass 104 the cast moved off an assignment target onto its value (1 gate row), on top of pass 103 the [sp0] read",
+  "native_delta": 67,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 151,
-  "units_released": 84,
-  "withdrawn": 7,
+  "rows_asked": 945,
+  "units_released": 67,
+  "withdrawn": 5,
   "measured": {
-    "pass101": "7 arms PASS: 34/34 attributable; xi_fist32 one-for-one with the lift and always takes pnx_fcw; predicate refuses fist64 and refuses fist32 again with its admission removed; can-fail 89; no-drift 40/40; compile 28 clean",
-    "pass102": "7 arms PASS: population 68 of 203 family rows; 43/43 attributable; shape one argument per declared parameter; gate proved by erasing the binding in memory; can-fail 90; no-drift 40/40; compile 20 clean at both widths",
-    "rejected": "callee-declared sp0 (21 rows): the file owns only two proofs for it and they answer 2 rows, so it is not a class - priced, listed, instruments committed"
+    "pass103": "50 live rows gated on the offset-0 line: 12 read-only opened, 18 writes refused by design, 20 blocked elsewhere and not claimed; released 2 + 1 free panel",
+    "pass104a": "931 panel rows answered, 70 ship now, 50 released, 20 withdrawn and grouped by compile mechanism",
+    "pass104": "7 arms PASS; population says 1 of 20 gate rows and 0 of 25 sampled rows carry the shape, so the control labels it a narrow fix, not a class",
+    "pass105": "7 arms PASS; 13/13 attributable with the generator sabotaged; 13/13 rows have the advance as the ONLY frame value-use; 26 compile attempts at both widths, 0 failing"
   },
   "board": {
-    "native": 20393,
+    "native": 20396,
     "universe": 21505,
     "native_pct": 94.8,
     "judged_gold": 4846,
-    "dll": "LINKED (21,276 objects)",
+    "dll": "LINKED (21,329 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20571
+    "units_on_disk": 20574
   },
-  "findings": "Two classes were blocked by our own vocabulary rather than by missing knowledge. in_fcw/out_fcw was refused by a pre-existing guard in the register-input branch that no later branch could reach, so the first two attempts fired on nothing; and 187 callee parameter answers were spelled g->esp + N, which pass 93s authority did not recognise although the same lift binds sp0 to g->esp at entry. In both cases the fix was to place or widen an existing authority rather than invent a value, and both are gated on evidence from the callee own unit: it must state the binding, and the x87 state must exist because the unit calls a callee that consumes it. The pair lesson from pass 101 is recorded: the fcw handoff alone released nothing and only became correct once FIST32 existed, so it should not have been shipped separately. The gate test in pass 102 needed three arm fixes before it could actually fail, including clearing the binding cache as well as the offset cache.",
-  "choices": "Transcribed the vendor helper rather than paraphrasing it, so the integer-INDEFINITE case is exactly the runtime behaviour instead of an undefined C cast. Admitted the g->esp spelling only where the callee own lift states the sp0 binding, and kept every pass-93 guard. Rejected the sp0-parameter class on measurement instead of shipping 2 rows under a 21-row label. Started the judge again in the background because judged gold has not moved and its LNK2005 blocker is now named. Vendor read only; native and judged kept separate; rule and each release committed and pushed separately with the remote verified.",
-  "next": "Fix the 7 rows that fail the release gate for the third harvest running (each a distinct compile mechanism) before taking a new class; then g->esp used beyond a push or a slot (58); touches [sp0] the return address (50); the 58 LITERAL-target bridge rows priced on the EMITTED text; fist64 and the fild neighbours pass 101 left refused; the reverse tail-return direction (22) with callee_never_writes_reg(eax) plus the shim-seeded out_eax; and the judge LNK2005 duplicate symbol.",
-  "recorded_at": "2026-12-14 03:01 JST",
-  "recorded_at_commit": "2b2a82b8"
+  "findings": "The release gate turned out to be the best class finder of the session: not noise to be dismissed, but twenty rows grouped by compiler mechanism, which separated one 13-row rewriter defect from one 1-row defect from five singletons. Grouping on the offending LINE rather than the error sentence is what did it - clang says 'expression is not assignable' for two unrelated mechanisms. The two mechanisms share a root: a rewrite written for an EXPRESSION applied where C needs an lvalue, on the member side in pass 104 and on the frame side in pass 105. Both were fixed by consulting an authority that already existed instead of inventing one (the kinds in types/fields.csv; the fact that pnx_sp0 is const and every other access carries a static offset), and both fail closed rather than shipping an unproven change. Three instrument lessons: parse the evidence table, not the generated file; normalise line endings in patch scripts on a CRLF checkout; and when a rule appears not to fire, watch the helper get CALLED before believing the source you just read.",
+  "choices": "Kept the [sp0] WRITE refused by design while opening the read, because editing a parameter copy loses the change instead of recording it. Read field kinds from types/fields.csv, the table classes.h is generated from, so the decision is the evidence rather than a rendering of it - and an unknown kind leaves the line alone. Dropped the esp advance only when the measurement shows it is the sole frame value-use, and listed the rows where it is not. Left the declarator twin and the four singletons withdrawn with the vendor lift as their reference rather than widening the pass to chase 5 more rows. Native and judged reported as two separate numbers, with the judge's LNK2019 blocker named instead of the stale LNK2005 label. Vendor read only; rule and each release committed and pushed separately with git ls-remote verified against local.",
+  "next": "Take the two declarator-twin rows (1023db40, 10314d45) as one pass: a parameter list without types is the same cast-on-the-wrong-side mistake on the DECLARATOR side. Then the four remaining single-mechanism gate rows, of which 10074380 is goal step 1 typing work (a field typed float but used with &). Then g->esp used beyond a push or a slot (58), the 58 LITERAL-target bridge rows priced on the EMITTED text, the touches [sp0] WRITES (18) which pass 103 left refused by design, the reverse tail-return direction (22) needing callee_never_writes_reg(eax) plus a shim-seeded out_eax, and fist64/fild which pass 101 deliberately left refused. The judge LNK2019 unresolved-externals blocker is named above and is what stands between the queue and judged gold moving.",
+  "recorded_at": "2026-12-14 03:21 JST",
+  "recorded_at_commit": "664d8e2a"
 }
