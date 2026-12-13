@@ -1,0 +1,46 @@
+vendor units 21505 ; installed 20654 ; panel answered 0 ; to ask 851
+   asked 40 this call, 11s, 811 left
+   asked 80 this call, 14s, 771 left
+   asked 120 this call, 42s, 731 left
+   asked 160 this call, 74s, 691 left
+   asked 200 this call, 79s, 651 left
+   asked 240 this call, 83s, 611 left
+   asked 280 this call, 85s, 571 left
+   asked 320 this call, 88s, 531 left
+   asked 360 this call, 92s, 491 left
+   asked 400 this call, 98s, 451 left
+   asked 440 this call, 102s, 411 left
+   asked 480 this call, 105s, 371 left
+   asked 520 this call, 107s, 331 left
+   asked 560 this call, 112s, 291 left
+   asked 600 this call, 114s, 251 left
+   asked 640 this call, 118s, 211 left
+   asked 680 this call, 125s, 171 left
+   asked 720 this call, 127s, 131 left
+   asked 760 this call, 130s, 91 left
+   asked 800 this call, 131s, 51 left
+   asked 840 this call, 133s, 11 left
+
+LIVE panel: 851 answered, 6 ship now (written to panel_91_ready.json)
+live refusal classes (top 20):
+     58  an indirect bridge with a LITERAL target (COW_IMG(0xXu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pus
+     58  g->esp used beyond a push or a slot (the walk could not place it either)
+     43  callee 0xX not native yet (cow_tailcall)
+     32  callee 0xX not native yet (cow_cdecl)
+     28  a tail call to 0xX leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its re
+     22  a tail call to 0xX cannot give this unit what it must return (the callee returns void, this unit returns u32)
+     19  no cow_fn_<e>(Guest*) body
+     18  callee 0xX not native yet (cow_call_regs)
+     14  callee 0xX not native yet (cow_stdcall)
+     14  callee 0xX not native yet (cow_thiscall)
+     13  writes [sp0], the return address
+     13  bridge target 0xX not native yet
+     12  x87 80-bit access not modelled (rdf80/wrf80): there is no 80-bit long double on the x64 target (docs/FLOAT_RULE.md rule 5)
+     11  a tail call to 0xX leaves 7 register output(s) for this unit to fill (eax, ebp, ebx, ecx, edi, edx, esi), but the callee does not declare all of them as out_ parameters, 
+     10  guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[*out_edx = t3; t5 = cow_thiscall(g, (XI_GLOBAL(uint32_t, 0xXu)), t2, ]
+      9  a tail call to 0xX leaves 4 register output(s) for this unit to fill (eax, edi, edx, esi), but the callee does not declare all of them as out_ parameters, so the value af
+      9  a tail call to 0xX leaves 3 register output(s) for this unit to fill (eax, ecx, edx), but the callee does not declare all of them as out_ parameters, so the value after i
+      9  bridge target 0xX declares 9 parameter type(s) for 1 argument(s): 6 accounted for by its 1 register out-parameter(s) and the object, so 2 typed parameter(s) have no type 
+      8  callee 0xX reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot 
+      7  guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx =
+wrote live_refusals_91.csv

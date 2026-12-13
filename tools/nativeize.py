@@ -1548,6 +1548,40 @@ def _sp0_bound_to_esp(entry):
     return out
 
 
+_DECL111 = re.compile(r'^([ 	]*)const unsigned char\s*\*\s*\(uint32_t\)\(uintptr_t\)'
+                      r'\s*\(\s*([A-Za-z_]\w*)\s*\)\s*=\s*'
+                      r'\s*\(uint32_t\)\(uintptr_t\)\s*\(\s*pnx_sp0\s*\)'
+                      r'((?:\s*[-+]\s*\(\s*-?\d+\s*\))*)\s*;$', re.M)
+
+
+def fix_frame_declarator(native_body):
+    """Put a frame POINTER declaration back into the shape the frame-pointer rule uses everywhere else.
+
+    `const unsigned char *(uint32_t)(uintptr_t)(name) = (uint32_t)(uintptr_t)(pnx_sp0) + (-80);` becomes
+    `const unsigned char *name = pnx_sp0 + (-80);`. The pattern itself is the proof: it matches only a declared
+    frame-buffer pointer whose initializer base is pnx_sp0 with literal displacements (which it sums). Anything
+    else - a non-literal offset, a different base, a different type - does not match and is left exactly as it
+    was, so the row keeps failing to compile and the producer withdraws and lists it.
+    """
+    n = len(_DECL111.findall(native_body))
+    if not n:
+        return native_body, 0, []
+
+    def _sub(m):
+        indent, name, offs = m.group(1), m.group(2), m.group(3) or ''
+        total = 0
+        for sign, val in re.findall(r'([-+])\s*\(\s*(-?\d+)\s*\)', offs):
+            v = int(val)
+            total += v if sign != '-' else -v
+        return '%sconst unsigned char *%s = pnx_sp0 + (%d);' % (indent, name, total)
+
+    out = _DECL111.sub(_sub, native_body)
+    hz = ['repaired %d frame declaration(s) where the value rule had wrapped the declarator: the declared type '
+          'is the frame buffer pointer, so the name stays bare and the initializer takes the pointer form the '
+          'frame-pointer rule uses everywhere else (nativeize.py:3348)' % n]
+    return out, n, hz
+
+
 _FIELDS_CSV = os.path.join(ROOT, 'types', 'fields.csv')
 _FIELD_KINDS = {}
 
@@ -6793,6 +6827,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if _n104:
             hazards.append('moved %d cast(s) off an assignment target onto its value, using the kind '
                            'types/fields.csv declares for that field' % _n104)
+
+    # PASS 111: the same mistake one station earlier - the value form of a frame address wrapped the
+    # DECLARATOR of a frame-pointer declaration, which is not an expression at all (three clang errors, and
+    # the row never compiles). Repaired only under the proof in fix_frame_declarator.
+    native_body, _n111, _h111 = fix_frame_declarator(native_body)
+    for _t111 in _h111:
+        hazards.append(_t111)
 
     # PASS 105: a pop's esp advance, left as an assignment to a frame ADDRESS by the value rule, is not C and
     # is not observable here either - the frame is a fixed-offset buffer with a const base. Dropped only when
