@@ -5946,6 +5946,99 @@ LNK2019 unresolved-externals blocker, which is the only thing keeping judged gol
 on 20 callees that have no vendor lift at all (listed, not guessed, while vendor is read only).
 
 <!-- PANDORA-PASS-106:END -->
+<!-- PANDORA-PASS-107:BEGIN -->
 
+## Pass 107 - adopt a vendor unit whose model half is already native typed C (+3 native)
+
+**Why this class.** 25 live rows were refused `no cow_fn_<e>(Guest*) body`. That sentence is about the shape of
+a RISE lift, not about the unit: these files have **no `Guest*` in their model half at all**. They are
+hand-written typed-C models (`uint32_t cow_incr_counter_if_active(cow_counted_obj_h obj, CowCounter* counter)`)
+with the marshalling in the vendor's own `COW_ADAPTER` block - exactly the artifact goal step 2 asks us to
+produce, sitting in the vendor tree waiting for a route.
+
+**The gate that makes adoption honest.** The model must compile against **our** headers alone -
+`types/classes.h` + `src/native/include/xi_native.h`, **no `cow.h`**. If it needs `cow.h`, the guest runtime is
+being smuggled into a native unit through a header: `cow_counted_obj_h_get` is a `COW_HANDLE` inline that calls
+`cow_ptr`, and the tempting `#include "cow_types.h"` shortcut would have shipped that. The classifier does not
+flag a handle getter, so the only thing standing between adoption and a fake native unit is the include list.
+
+**Everything else fails closed:** no adapter block, a `Guest*` in the model half, no definition the adapter
+actually calls, a surviving guest tell, a name that would collide with an installed unit at link, or a compile
+failure - each leaves the row refused **with the names it still owes**, which is how the step-1 typing queue
+gets written by the rule itself rather than by a scan (`hand-written model, 1 name(s) still to type in
+types/fields.csv: COW_NET_CLOCK_SAMPLES`).
+
+**Two bugs the control caught before I shipped them.**
+1. The entry is not guessed when a model factors helpers: it is the definition the **adapter calls**, and where
+   the adapter calls more than one, the one whose result it hands to `rt_return`. My first version required
+   exactly one definition in the file and silently dropped the multi-helper models - which was most of the class.
+2. `stem`. The caller writes the unit as `<function>_<entry>.c/.h` (nativeize.py:6462) and I emitted
+   `#include "cow_<entry>.h"`. It compiled in a scratch directory and died at the producer gate - the control's
+   compile arm only passed once it trusted the rule's own reported header name instead of re-guessing.
+
+**The classifier told me something I was about to route around.** Two rows came back `guest typedef` because
+the file declares its OWN struct (`typedef struct CowNetClockReset {...}`) and the tell fires on any
+`Cow[A-Z]` identifier. The easy fix - loosening the tell - would have let real guest types into `src/native`,
+so instead the rule renames the file-local typedef (`-> PnxNetClockReset`) in the model, the adapter and the
+parameter list together, and records a hazard saying so. The same reason moved those typedefs into the header:
+the entry is DECLARED there and its parameter list names them.
+
+**Control: 7 arms PASS** - population 7 of 28 adopted with 2 precise refusals, attributable 7/7 (rule sabotaged
+returns them to the plain refusal), shape (no `Guest*`/accessor/`sp0`/`COW_IMG`/vendor include in the UNIT, the
+model verbatim, the shim carrying the adapter), predicate (refuses an injected guest tell, a broken pair, a name
+collision, and an undeclared type), can-fail 60 sampled shipping rows unmoved, no-drift 25 gold units identical,
+compile 14 attempts at both widths.
+
+**Released 3.** The remaining 21 rows are not this rule's failure: 19 are genuinely guest models that need the
+normal path (they use `rd32`/`wr32`/`COW_IMG` in the model half), and 2 are waiting on typing (pass 108 took
+four of them; `100083b0` needs `CowCountedObj`/`CowCounter`/the handle typed, and `102da2b2` is an x87 unit
+wanting `fr_cw`).
+
+<!-- PANDORA-PASS-107:END -->
+<!-- PANDORA-PASS-108:BEGIN -->
+
+## Pass 108 - our own generated types/constants.h, and RT_INLINE is not model (+4 native)
+
+**Why this class.** Pass 107's gate printed the exact names four rows owed: three needed a single named guest
+constant (`COW_ADDR_FRAME_NET_CLOCK_OBJ`, `COW_NET_CLOCK_MS_PER_SECOND`, `COW_NET_CLOCK_SAMPLES`) and one needed
+`RT_INLINE`. All of them have evidence already: the vendor's `layout/enums.h` names each number and quotes the
+instruction that proves it (`COW_NET_CLOCK_SAMPLES is the f_100dbfe0 bound: cmp eax, 0xa / jb at 0x100dbfe4`),
+and `layout/addresses.h` publishes the address with the function that books it.
+
+**The artifact (goal step 1, same discipline as fields.csv -> classes.h).** `tools/gen_constants.py` reads only
+the headers whose job is named constants (`layout/enums.h`, `layout/addresses.h`, `layout/cow_types.h`) and
+emits `types/constants.h`: **171 names, each with `file:line` and the vendor's own evidence comment, and a
+constant is transcribed only when its value is a plain literal in that file** - a macro that resolves to another
+name is skipped and reported rather than rewritten into something I assume. Nothing is hand-typed, and the
+header says do not hand edit.
+
+**The macro that was never model.** `RT_INLINE` is `static __forceinline` in `runtime/guest.h` - the runtime's
+storage hint, not a fact about the game. The unit that used it declares its own file-scope static and a helper
+that reads it, so the native spelling is plain `static`. Keeping the macro would have made a native unit depend
+on a header it must not need.
+
+**A regression the patch script itself could have hidden.** Pass 107 put a `\b` in a non-raw patch string, which
+Python turned into a literal BACKSPACE: `py_compile` passed, the rule shipped, and it matched nothing - the same
+failure this repo has been bitten by before. The patch scripts now refuse to write if any control character
+below 0x20 (except tab/newline) is present in the text being written. That gate found nothing this pass, which
+is the point.
+
+**Control: 7 arms PASS** (unchanged arms, re-run after the include change), and the compile arm needed fixing
+first: it was still guessing the old header name, so it failed rows the producer was shipping fine - a control
+that fails for the wrong reason is worse than no control, because it teaches you to distrust the right answer.
+
+**Released 4** (`100dbe50`, `100dc060`, `100dc150`, `102d7ef1`), all classifying clean and compiling at x64 and
+x86. Seven hand-written models adopted across the two passes.
+
+**Judge:** the queue is draining again - 11,659 judged of 20,663, store gold 4,874, trusted 4,855. Native and
+judged stay separate numbers.
+
+**Next, in order.** (1) type `CowCountedObj` / `CowCounter` / the `cow_counted_obj_h` handle into
+`types/fields.csv` (+ regenerate `classes.h` and `check32.c`) and give the handle getter a native field read -
+that is the remaining hand-model row and the first real step-1 struct of the lane; (2) the x87 hand model
+(`102da2b2`, wants `fr_cw`); (3) the judge LNK2019 unresolved-externals blocker; (4) the 29-row dynamic-esp
+class (esp-as-a-value); (5) the 77 rows gated on 20 callees with no vendor lift (listed, not guessed).
+
+<!-- PANDORA-PASS-108:END -->
 
 

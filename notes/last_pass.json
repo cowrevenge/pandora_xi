@@ -1,32 +1,33 @@
 {
-  "class": "pass 105 the dead esp advance of a pop in a fixed-offset frame (13 gate rows) and pass 104 the cast moved off an assignment target onto its value (1 gate row), on top of pass 103 the [sp0] read",
-  "native_delta": 67,
+  "class": "pass 107 adopt a vendor unit whose model half is already native typed C (3) and pass 108 our own generated types/constants.h plus RT_INLINE folded to static (4)",
+  "native_delta": 7,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 945,
-  "units_released": 67,
-  "withdrawn": 5,
+  "rows_asked": 88,
+  "units_released": 7,
+  "withdrawn": 0,
   "measured": {
-    "pass103": "50 live rows gated on the offset-0 line: 12 read-only opened, 18 writes refused by design, 20 blocked elsewhere and not claimed; released 2 + 1 free panel",
-    "pass104a": "931 panel rows answered, 70 ship now, 50 released, 20 withdrawn and grouped by compile mechanism",
-    "pass104": "7 arms PASS; population says 1 of 20 gate rows and 0 of 25 sampled rows carry the shape, so the control labels it a narrow fix, not a class",
-    "pass105": "7 arms PASS; 13/13 attributable with the generator sabotaged; 13/13 rows have the advance as the ONLY frame value-use; 26 compile attempts at both widths, 0 failing"
+    "pass105": "7 arms PASS: 13/13 attributable; the advance is the sole frame value-use in 13/13 rows; 26 compile attempts at both widths, 0 failing",
+    "pass106": "measured only: 45 askable callees release 0; reverse tail-return opens 6 of 24; 29 of 58 g->esp rows need a dynamic esp; 24 hand-written models found",
+    "pass107": "7 arms PASS: 7 of 28 adopted, 7/7 attributable with the rule sabotaged, shape proves no Guest*/accessor/sp0/COW_IMG/vendor include in the UNIT, predicate refuses a guest tell, a broken pair, a name collision and an undeclared type, can-fail 60, no-drift 25 gold, compile 14 attempts 0 failing",
+    "pass108": "171 constants transcribed with file:line evidence and a literals-only rule; 4 rows released; control re-run after the include change: 7 arms PASS",
+    "judge": "11,659 judged of 20,663; store gold 4,874; trusted 4,855; LNK2019 unresolved externals is the named blocker"
   },
   "board": {
-    "native": 20469,
+    "native": 20476,
     "universe": 21505,
     "native_pct": 95.2,
     "judged_gold": 4846,
-    "dll": "LINKED (21,380 objects)",
+    "dll": "LINKED (21,409 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20647
+    "units_on_disk": 20654
   },
-  "findings": "The release gate turned out to be the best class finder of the session: not noise to be dismissed, but twenty rows grouped by compiler mechanism, which separated one 13-row rewriter defect from one 1-row defect from five singletons. Grouping on the offending LINE rather than the error sentence is what did it - clang says 'expression is not assignable' for two unrelated mechanisms. The two mechanisms share a root: a rewrite written for an EXPRESSION applied where C needs an lvalue, on the member side in pass 104 and on the frame side in pass 105. Both were fixed by consulting an authority that already existed instead of inventing one (the kinds in types/fields.csv; the fact that pnx_sp0 is const and every other access carries a static offset), and both fail closed rather than shipping an unproven change. Three instrument lessons: parse the evidence table, not the generated file; normalise line endings in patch scripts on a CRLF checkout; and when a rule appears not to fire, watch the helper get CALLED before believing the source you just read.",
-  "choices": "Kept the [sp0] WRITE refused by design while opening the read, because editing a parameter copy loses the change instead of recording it. Read field kinds from types/fields.csv, the table classes.h is generated from, so the decision is the evidence rather than a rendering of it - and an unknown kind leaves the line alone. Dropped the esp advance only when the measurement shows it is the sole frame value-use, and listed the rows where it is not. Left the declarator twin and the four singletons withdrawn with the vendor lift as their reference rather than widening the pass to chase 5 more rows. Native and judged reported as two separate numbers, with the judge's LNK2019 blocker named instead of the stale LNK2005 label. Vendor read only; rule and each release committed and pushed separately with git ls-remote verified against local.",
-  "next": "Take the two declarator-twin rows (1023db40, 10314d45) as one pass: a parameter list without types is the same cast-on-the-wrong-side mistake on the DECLARATOR side. Then the four remaining single-mechanism gate rows, of which 10074380 is goal step 1 typing work (a field typed float but used with &). Then g->esp used beyond a push or a slot (58), the 58 LITERAL-target bridge rows priced on the EMITTED text, the touches [sp0] WRITES (18) which pass 103 left refused by design, the reverse tail-return direction (22) needing callee_never_writes_reg(eax) plus a shim-seeded out_eax, and fist64/fild which pass 101 deliberately left refused. The judge LNK2019 unresolved-externals blocker is named above and is what stands between the queue and judged gold moving.",
-  "recorded_at": "2026-12-14 03:39 JST",
-  "recorded_at_commit": "2187a57c"
+  "findings": "The largest remaining native gain was not a missing rewrite but a missing ROUTE: 25 rows were refused for the shape of a RISE lift while their model half was already the native C we want. The gate that makes adopting them honest is the include list - the model must compile against our own classes.h and xi_native.h alone - because the classifier does not notice a vendor inline that bottoms out in the guest runtime. Two of the three bugs the control caught were instruments lying rather than rules failing: a stem the arm re-guessed instead of reading from the rule, and a backspace that a non-raw patch string had baked into a word-boundary regex while py_compile smiled. The classifier's guest-typedef tell also nearly got loosened to fit one unit; keeping it strict and renaming the file-local typedef instead is the choice that protects every future unit.",
+  "choices": "Adopt the model verbatim rather than re-derive it: the vendor text is already typed C, and a rewrite would only add a place to be wrong. Identify the entry by the adapter's own call (and, when the adapter calls several, by the one whose result reaches rt_return) instead of by a naming convention. Keep the vendor read only: transcribe its named constants into our own generated types/constants.h with file:line evidence and a literals-only rule, instead of including its headers. Fold RT_INLINE to static because it is the runtime's storage hint, not game behaviour. Where the class is not adoptable (19 rows that really do read guest memory in the model half), leave the ordinary refusal in place rather than widen the rule. Native and judged reported separately; rule and each release committed and pushed separately with the remote verified.",
+  "next": "Type CowCountedObj / CowCounter / cow_counted_obj_h into types/fields.csv and regenerate classes.h and check32.c, with a native field read for the handle getter - the last hand-model row that is a typing gap rather than a real guest model. Then the x87 hand model 102da2b2 (fr_cw), the judge LNK2019 unresolved-externals blocker, the 29-row dynamic-esp class, and the 77 rows gated on 20 callees with no vendor lift.",
+  "recorded_at": "2026-12-14 03:59 JST",
+  "recorded_at_commit": "289d5246"
 }
