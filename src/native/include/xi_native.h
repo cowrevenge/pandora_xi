@@ -295,6 +295,46 @@ static inline double cow_i64d(uint32_t lo, uint32_t hi)
     return (double)(int64_t)(((uint64_t)hi << 32) | lo);
 }
 #endif /* XI_NATIVE_BIT_HELPERS */
+
+/* --- the 80-bit extended access, transcribed line for line from the vendor's runtime/guest.h:354-383
+ * (read only). The lift names rdf80 / wrf80 for the ten bytes an x87 slot occupies in GUEST memory, and
+ * the vendor's own bodies are pure value-level conversions between that encoding and a double - ldexp,
+ * frexp, isinf, signbit, no Guest and no tick. The only thing a native unit lacks is the address, so
+ * these take the pointer the accessor path already resolved where the vendor takes `uint32_t a` and calls
+ * GUEST_PTR. Copied, not re-derived: the encoding is the thing the judge compares against, and a helper
+ * that disagrees with the side we are judged against turns a proven row into a float failure nobody can
+ * localise. NAN / INFINITY / signbit / isinf / ldexp / frexp / fabs come from <math.h>, included above,
+ * and that is also why these sit inside XI_NATIVE_X87_MODEL rather than beside the integer accessors. */
+static inline double xi_ld80(const unsigned char *p)
+{
+    uint64_t m;
+    uint16_t se;
+    memcpy(&m, p, 8);
+    memcpy(&se, p + 8, 2);
+    int s = se >> 15, e = se & 0x7FFF;
+    double v;
+    if (e == 0 && m == 0) v = 0.0;
+    else if (e == 0x7FFF) v = (m << 1) ? NAN : INFINITY;
+    else v = ldexp((double)m, e - 16383 - 63);
+    return s ? -v : v;
+}
+
+static inline void xi_st80(unsigned char *p, double v)
+{
+    uint64_t m = 0;
+    uint16_t se = signbit(v) ? 0x8000 : 0;
+    if (v != v) { se |= 0x7FFF; m = 0xC000000000000000ull; }
+    else if (isinf(v)) { se |= 0x7FFF; m = 0x8000000000000000ull; }
+    else if (v != 0.0)
+    {
+        int e;
+        double f = frexp(fabs(v), &e); /* v = f * 2^e, f in [0.5, 1) */
+        m = (uint64_t)ldexp(f, 64);
+        se |= (uint16_t)(e - 1 + 16383);
+    }
+    memcpy(p, &m, 8);
+    memcpy(p + 8, &se, 2);
+}
 #endif /* XI_NATIVE_X87_MODEL */
 
 #ifndef XI_NATIVE_TRAP

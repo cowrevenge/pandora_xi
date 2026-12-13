@@ -37,12 +37,12 @@ BIND_SELF = re.compile(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=\s*g->(eax|ecx|edx
 BIND_IN = re.compile(r'^\s*(?:const\s+)?uint32_t\s+(in_(\w+))\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*;\s*$')
 STACK_ARG = re.compile(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=\s*rd32\(\s*(?:g->esp|sp0)\s*\+\s*0x([0-9a-f]+)u?\s*\)\s*;\s*$')
 RET_WRITE = re.compile(r'^\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);\s*$')
-READS = re.compile(r'\b(rdf32|rdf64|rd8|rd16|rd32)\(\s*([^,()]*)\)')
-WRITES = re.compile(r'\b(wrf32|wrf64|wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
-OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
-       'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8}
-WRITE_OPS = {'wr8', 'wr16', 'wr32', 'wr64', 'wrf32', 'wrf64'}
-READ_OPS = {'rd8', 'rd16', 'rd32', 'rdf32', 'rdf64'}
+READS = re.compile(r'\b(rdf32|rdf64|rdf80|rd8|rd16|rd32)\(\s*([^,()]*)\)')
+WRITES = re.compile(r'\b(wrf32|wrf64|wrf80|wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
+OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8, 'rdf80': 10,
+       'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8, 'wrf80': 10}
+WRITE_OPS = {'wr8', 'wr16', 'wr32', 'wr64', 'wrf32', 'wrf64', 'wrf80'}
+READ_OPS = {'rd8', 'rd16', 'rd32', 'rdf32', 'rdf64', 'rdf80'}
 ACCESS_OPS = tuple(sorted(WRITE_OPS | READ_OPS))
 CAST = re.compile(r'^\(\s*(?:(?:const|unsigned|signed|volatile)\s+)*'
                   r'(?:uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t|'
@@ -1698,7 +1698,7 @@ def const_int(txt):
 # ESP, and a value that is not affine over the entry esp (a load, a call, a multiply - the alloca
 # family, where the frame size is a runtime number) stays UNKNOWN and keeps refusing.
 ESP_UNKNOWN = None
-_ESP_MEMOP = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(')
+_ESP_MEMOP = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)\s*\(')
 _ESP_WRITE = re.compile(r'^\s*g->esp\s*(=|\+=|-=)\s*([^;]+);\s*(?:/\*.*\*/\s*)?$')
 _ESP_DECL = re.compile(r'^\s*(?:const\s+)?(?:uint32_t|uintptr_t|int|unsigned)\s+(\w+)\s*=\s*'
                        r'([^;]+);\s*$')
@@ -1919,7 +1919,7 @@ def find_accesses(text):
                         yield op, split_args(text[i + 1:j]), m.start(), j + 1
                         break
 
-FLOAT_WRITE_OPS = {'wrf32', 'wrf64'}
+FLOAT_WRITE_OPS = {'wrf32', 'wrf64', 'wrf80'}
 # the Ghidra lifts name their integer type CowU32; a native unit has no reason to know that word
 GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
                   ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
@@ -2179,7 +2179,7 @@ def member(layout, cls_key, off):
 # were stack arguments were counted as needing a layout they never touch. `self` deliberately still matches:
 # it is the object.
 _NOT_AN_OBJECT = r'(?!sp0\b|sp1\b|pnx_sp)'
-_READS_A_MEMBER = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(\s*'
+_READS_A_MEMBER = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)\s*\(\s*'
                              + _NOT_AN_OBJECT + r'[A-Za-z_]\w*\s*[-+]')
 
 _DECL_TYPE_ALT = (r'_Bool|bool|u?int(?:8|16|32|64)_t|long|unsigned(?:\s+long)?'
@@ -2390,13 +2390,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     frame_used = [False]
     hazards_frame = []
     _LD = {'rd8': 'xi_ld8', 'rd16': 'xi_ld16', 'rd32': 'xi_ld32',
-           'rdf32': 'xi_ldf32', 'rdf64': 'xi_ldf64'}
+           'rdf32': 'xi_ldf32', 'rdf64': 'xi_ldf64', 'rdf80': 'xi_ld80'}
     _ST = {'wr8': 'xi_st8', 'wr16': 'xi_st16', 'wr32': 'xi_st32', 'wr64': 'xi_st64',
-           'wrf32': 'xi_stf32', 'wrf64': 'xi_stf64'}
+           'wrf32': 'xi_stf32', 'wrf64': 'xi_stf64', 'wrf80': 'xi_st80'}
     _CT = {'wr8': 'uint8_t', 'wr16': 'uint16_t', 'wr32': 'uint32_t', 'wr64': 'uint64_t',
-           'wrf32': 'float', 'wrf64': 'double'}
-    _W = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8,
-          'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8}
+           'wrf32': 'float', 'wrf64': 'double', 'wrf80': 'double'}
+    _W = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8, 'rdf80': 10,
+          'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8, 'wrf80': 10}
 
     _lines = rest.splitlines()
     _esp_at, _cur, _ok = [], 0, True
@@ -2419,7 +2419,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 break
             _cur = -_v
         elif re.search(r'\bg->esp\b', _ln) and not re.search(
-                r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(', _ln) \
+                r'\b(?:rd8|rd16|rd32|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)\s*\(', _ln) \
                 and not re.match(
                     r'^\s*(?:const\s+)?uint32_t\s+sp\d\s*=\s*(?:g->esp|COW_ENTRY_SP0\(g\)'
                     r'|\(\s*g->esp\s*[-+]\s*[^;]+\)\s*&\s*~[^;]+);\s*$', _ln):
@@ -2862,7 +2862,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     frame_used[0] = True
                 if root == 'sp' and off > 0:
                     ctype = ('float' if op in ('rdf32', 'wrf32')
-                             else 'double' if op in ('rdf64', 'wrf64') else 'uint32_t')
+                             else 'double' if op in ('rdf64', 'wrf64', 'rdf80', 'wrf80')
+                             else 'uint32_t')
                     ent = frame_args.get(off)
                     if ent is None:
                         frame_args[off] = ent = ['arg_0x%x' % off, ctype, False]
@@ -3303,8 +3304,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
 
 
     LDST = {'rd8': 'ld8', 'rd16': 'ld16', 'rd32': 'ld32', 'rdf32': 'ldf32', 'rdf64': 'ldf64',
+            'rdf80': 'ld80',
             'wr8': 'st8', 'wr16': 'st16', 'wr32': 'st32', 'wr64': 'st64',
-            'wrf32': 'stf32', 'wrf64': 'stf64'}
+            'wrf32': 'stf32', 'wrf64': 'stf64', 'wrf80': 'st80'}
     # the C type an access of a given width means, so a pointer parameter can be read through
     # the right type instead of always as a uint32_t
     OPC = {'rd8': 'uint8_t', 'rd16': 'uint16_t', 'rd32': 'uint32_t', 'rdf32': 'float',
@@ -5969,8 +5971,7 @@ def main():
         # A unit with no class may still be nativeizable: a PURE function touches no object, so
         # there is nothing to type and nothing to get wrong. Without this, plain arithmetic callees
         # never become native and every caller of them stays refused forever.
-        pure = not re.search(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wr64|wrf32|wrf64)\s*\(',
-                             probe) and 'COW_IMG' not in probe
+        pure = not re.search(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)\s*\(', probe) and 'COW_IMG' not in probe
         # A class-less unit is worth trying when it is a pure computation OR it binds a `this`.
         # In the second case the object is still a pointer - only the field names are unknown - and
         # transpile turns it into `unsigned char *self` with typed byte accesses. 520 units were
