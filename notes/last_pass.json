@@ -1,32 +1,34 @@
 {
-  "class": "pass 90 the pure popping-add x87 helper (cow_faddp) transcribed into the native header and renamed at the call site",
-  "native_delta": 26,
+  "class": "pass 91 the under-supply arity class (321 live rows): the callee own declaration names the deficit positions, and a parameter the callee writes before reading takes a typed zero",
+  "native_delta": 341,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 28,
-  "units_released": 26,
-  "withdrawn": 0,
+  "rows_asked": 361,
+  "units_released": 341,
+  "withdrawn": 22,
   "measured": {
-    "ships_clean": 26,
-    "only_because_of_rule": 26,
+    "ships_clean": 129,
+    "only_because_of_rule": 129,
     "regressions": 0,
-    "gold_byte_identical": "40/40"
+    "gold_byte_identical": "40/40",
+    "compile_attempts": "14 at x64 and x86, 0 failed",
+    "can_fail": "59 identical, 0 moved"
   },
   "board": {
-    "native": 19541,
+    "native": 19882,
     "universe": 21505,
-    "native_pct": 90.9,
+    "native_pct": 92.5,
     "judged_gold": 4846,
-    "dll": "LINKED (20,348 objects)",
+    "dll": "LINKED (20,654 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 19719
+    "units_on_disk": 20060
   },
-  "findings": "The x87 class was one shape: xi_fr(pnx_fcw, cow_faddp(a,b)) - everything native except the vendor helper, which the native include path cannot even reach (types, src/native, src/native/include only), so those units could not link. cow_faddp is pure (two doubles in, one double out), so it was transcribed into xi_native.h with the vendor measured NaN evidence quoted (the popping form keeps the DESTINATION payload, the opposite of the non-popping forms, measured at 0x1006d270 state 69 - do not unify them), and the call renamed. Renamed rather than whitelisted because cow_ is reserved for guest-facing helpers and admitting it would make the classifier x87 label lie about the remaining forms. Behaviour verified at both widths before use, with a poison control that reported the host SSE add already agrees on this operand pair (recorded, not hidden). 26 of 28 released, all 26 only because of the rule, 0 regressions, 40 gold units unmoved. Gap noted: BD.classify does not flag cow_faddp at all - the gate refused, not the classifier - so a shipped cow_faddp unit would have counted native yet been unlinkable.",
-  "choices": "Transcribe-and-rename instead of widening the gate, to keep the biggest bucket truthful. Patch refuses to apply unless the header defines the new names. Remaining cow_f* x87 helpers are left as separate per-form transcriptions because each carries its own measured NaN choice. Committed the rule and the release separately, and the header before the rename. Vendor read only; native and judged kept separate.",
-  "next": "Re-run the dependency lane (26 new units unblock callees); then the remaining x87 forms per-form (cow_fsubp, cow_fmulp, cow_fdivp, cow_fcompp); bridge target declares N parameter types (59); esp used beyond a push or a slot (58); ambiguous this pointer (51); touches [sp0] (50).",
-  "recorded_at": "2026-12-13 23:35 JST",
-  "recorded_at_commit": "8d10e3bc"
+  "findings": "The census was lying: it is a sweep snapshot that records only rows ASKED, so after four passes of installs its class sizes were fiction - the 61-row no-parameter-list class I was about to write a rule for was 49 stale rows that transpile clean today and 12 real refusals. Built build/panel_91.py (live re-ask of every not-installed row through the shipping transpiler, resumable) and took the biggest live sentence instead: 321 rows of callee declares N inputs, the call site supplies M. The arity gate refused that in the under-supply direction BEFORE conv_args/fill_reg_tail could name the positions from the callee header; reading the hot callee ChatLog_AddMessage7Code37B showed the deficit parameters arg_0x5 and arg_0x6 are assigned constants before any read (dead on arrival), so the site owes nothing for them - the same evidence shape as callee_param_proved_unused for pnx_fcw, widened to written-before-read. Shipped as a pair (typed zero in fill_reg_tail + gate delegation for the positional family), fail closed, 129 of 129 ships attributable, 0 regressions, 40 gold byte-identical. Three of my own instruments were wrong before the rule was believed: index() searching from 0 (16 phantom arity defects, and the row had no call to that name at all), a %d fed a string, and per-hunk marker checks that aborted a good patch.",
+  "choices": "Panel first, rule second: no class size is quoted from the census again without a live re-ask. A typed zero is admitted only where the callee text itself proves the incoming value is unreachable, and the callee header is the only source of the parameter names (never invented). The gate delegates only for OVERSUPPLY_HELPERS and only when the header covers the demanded positions, so the filler keeps the right of refusal with its own reason. Committed the rule and the releases separately, every 50 units, pushed and verified remote==local each time. Vendor read only; native and judged reported separately.",
+  "next": "Re-run the dependency lane (198 new callees unblock dependents); then esp used beyond a push or a slot (58), an indirect bridge with a LITERAL target (55, verify the over-supply bound first), touches [sp0] the return address (50), ambiguous this pointer (42), the cow_tailcall supplies N family (34+19+17), the register saved_*/arg_0xN families (28+23+21), and in_fcw/out_fcw (34) on callee 0x102e2005.",
+  "recorded_at": "2026-12-14 00:21 JST",
+  "recorded_at_commit": "143b62b5"
 }
