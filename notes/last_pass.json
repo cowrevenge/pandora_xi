@@ -1,18 +1,17 @@
 {
-  "class": "pass 111 the frame value form wrapped a DECLARATOR (2 gate rows), on top of pass 107 adopt-a-hand-written-typed-C-model (3) and pass 108 our own types/constants.h (4)",
-  "native_delta": 9,
+  "class": "pass 112 bridge surplus proved by the callees own declaration (+19), pass 113 tail-call register outputs admitted by the union of two proofs (+33)",
+  "native_delta": 52,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 939,
-  "units_released": 9,
-  "withdrawn": 4,
+  "rows_asked": 159,
+  "units_released": 52,
+  "withdrawn": 1,
   "measured": {
-    "pass107": "7 arms PASS: 7 of 28 adopted, 7/7 attributable with the rule sabotaged, shape proves no Guest*/accessor/sp0/COW_IMG/vendor include in the UNIT, predicate refuses a guest tell, a broken pair, a name collision, an undeclared type; can-fail 60; no-drift 25 gold; compile 14 attempts 0 failing",
-    "pass108": "types/constants.h: 171 names transcribed with file:line evidence, literals only; 4 rows released; control re-run 7 arms PASS",
-    "pass111": "7 arms PASS: 4 of the gate withdrawals carry the shape (0 of 25 sampled rows), 2/2 attributable, predicate covers repair/leave/ignore/sum, can-fail 18, no-drift 25 gold, compile 4 attempts 0 failing",
-    "panel": "live panel re-run: 851 answered, 6 ship now - all four known compile singletons plus the two declarator rows, so the free-ship well from the recent rules is dry",
-    "judge": "queue draining: ~11.7k judged of ~20.7k, store gold 4,874, trusted 4,855; LNK2019 unresolved externals is the named blocker"
+    "pass112": "priced 60 rows: 44 admissible by the declaration, 15 fail closed on a mixed plain/arg_0xN parameter list, 1 no header; 19 released; 7 arms PASS after the first patch was found to fire on nothing (the bridge decides in bridge_sub, not conv_args); can-fail 44 byte-identical, no-drift 25 gold, compile 38 attempts 0 failing",
+    "pass113": "priced 99 rows with the shipping authorities: 16 covered by both proofs together (the population the rule owns), 25 uncovered on eax; 34 emit clean, 34/34 attributable, 33 released; 7 arms PASS; can-fail 44 byte-identical, no-drift 25 gold, compile 68 attempts 0 failing; the pass-92 save/restore rescue measured 0 and was not shipped",
+    "instruments": "three arm bugs fixed and made into standing rules: read hazards in the call that produced them (UNIT_HAZARDS is cleared by the next render), shape-check only rows the rule admits, and let a downstream refusal count as the rule working",
+    "judge": "queue draining in the background; store gold 4,874, trusted 4,855; LNK2019 unresolved externals is the named blocker"
   },
   "board": {
     "native": 20478,
@@ -25,9 +24,9 @@
     "x86_errors": 0,
     "units_on_disk": 20656
   },
-  "findings": "Three of the four rules shipped today are the same defect wearing different clothes: a rewrite written for an expression applied where C needs an lvalue - on a member assignment (104), on an esp advance (105), on a declarator (111). Recognising that made the third one an hour of work instead of a day, because the intended shape was already in the file. The session also produced two durable instrument rules: a patch script must gate on an actual IMPORT of the text it writes (py_compile lets a broken module-level regex through and every later tool dies), and a rule must not keep a failure branch that cannot fire.",
-  "choices": "Held the two declarator rows out of pass 104 on purpose so each half could be attributed; repaired into the shape the file already emits elsewhere rather than inventing a spelling; deleted the unreachable hazard branch instead of leaving a signal that never fires; kept the four remaining gate rows listed with the vendor lift as reference rather than widening a rule to chase them; reported the panel as dry (6 ready, all known compile singletons) instead of calling that a harvest. Native and judged separate; rule and each release committed and pushed separately with the remote verified.",
-  "next": "Take the 60-row LITERAL-target bridge as the next class - the rule is stated in the pass-110 section (trust the callees own declared stack parameters against the pushed list, fail closed when it declares more than the site carries or is not installed). In parallel keep the judge queue draining and fix its LNK2019 unresolved-externals blocker, which is the only thing holding judged gold at 4,846 while native climbs. Then the 29-row dynamic-esp class (esp-as-a-value), the reverse tail-return (6 of 24, needs a new emission to be worth its control), and the pass-107 typing tail: type CowCountedObj / CowCounter / the cow_counted_obj_h handle into types/fields.csv and regenerate classes.h and check32.c.",
-  "recorded_at": "2026-12-14 04:15 JST",
-  "recorded_at_commit": "c31c78a8"
+  "findings": "Two classes closed on the same shape of insight: the file already contained the PROOFS, in separate places, and each station demanded that one proof cover everything alone. Pass 112 trusts the callees own declaration to say which pushed words are read, so a surplus above the highest position is dead weight; pass 113 admits the union of the declared-out_ proof and the never-written proof instead of requiring either alone. Pass 112 also produced the sharpest instrument lesson of the session: a rule can be applied, compile, pass its markers and fire on NOTHING, because the station that decides lives elsewhere - measure the firing before believing the patch. And an arm must read what it claims to check: module-level hazard accumulators are cleared by the next render, and a still-refused row may be refused downstream by a different mechanism, which is evidence FOR the rule, not against it.",
+  "choices": "Kept both rules fail-closed: the bridge refuses when the callee mixes plain parameters with arg_0xN positions (the declaration does not determine the mapping) or has no header; the tail rule requires the union to cover EVERY owed register, so a half-known tail is still refused. Did not ship the pass-92 save/restore hypothesis after it measured 0 rows, and did not force-open the reverse tail-return (24 rows, needs a new emission) to inflate this passes count. Rule and release committed and pushed separately, remote verified each time; the judge store copied with the release. Native and judged kept as two numbers.",
+  "next": "Re-run the live panel to see whether passes 112 and 113 unlocked free ships in other classes, then take the 29-row dynamic-esp class (esp as a value - the walk must model a runtime-computed stack probe) and the four remaining compile singletons, each a different mechanism (a float-typed field used with &, a call emitted with too many arguments, an undeclared dest, a uint8_t[84] passed where an integer is wanted). Keep the judge queue draining and fix its LNK2019 unresolved-externals blocker, the only thing holding judged gold while native climbs. Then the pass-107 typing tail: type CowCountedObj / CowCounter / the cow_counted_obj_h handle into types/fields.csv and regenerate classes.h and check32.c.",
+  "recorded_at": "2026-12-14 04:33 JST",
+  "recorded_at_commit": "51bebf41"
 }
