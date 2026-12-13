@@ -1,31 +1,35 @@
 {
-  "class": "pass 98 the two residues the goal puts before a new class: a generated unit named after a C library function (fseek/ftell) and an sp0 PARAMETER the body never reads",
-  "native_delta": 24,
+  "class": "pass 99 the callee-parameter lane of the machine-registers family (220 live rows): consult the callee own adapter statement on a CALL bridge, not only on a tail call",
+  "native_delta": 58,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 59,
-  "units_released": 24,
-  "withdrawn": 21,
+  "rows_asked": 76,
+  "units_released": 58,
+  "withdrawn": 7,
   "measured": {
-    "rule1_crt": "population 4 universe-wide candidates, 2 reach a compiler; attributable 2/2 by the compiler both ways (fseek fail / fn_10313d30 ok at x64+x86); predicate asks the shipping _is_crt_name and asserts acos/ldexp stay OUT (pass 36 evidence rule); can-fail 59 identical; no-drift 40/40; compile 4 attempts 0 failed",
-    "rule2_sp0": "population 14; attributable 14/14 ONLY because of the rule, 0 regressions; shape 14 rows, every removed line names the parameter and its replacement is that line minus the parameter, definition+header drop it, shim KEEPS it in its signature and drops it from the call, bodies identical, 0 defects; predicate 8 rows sabotaged with a real read+write through sp0, all 8 stopped being native, 0 violations; can-fail 79 identical 0 moved; no-drift 40/40; compile 28 attempts, 2 pre-existing failures, 0 NEW",
-    "dependency_lane": "227 live rows gated on 97 distinct callees; 59 askable with a vendor lift, never shown to the generator -> 0 released; 20 have no vendor lift and 0x1006adb0 alone gates 43 rows"
+    "population": "24 of 220 rows in the family (the other 121 have no adapter statement at all, so this rule cannot reach them and they stay listed)",
+    "attributable": "asked 24 ; native with the rule 18 ; ONLY because of the rule 18 ; regressions 0",
+    "shape": "12 rows sabotaged at the authority: 12 stop shipping when it is silenced for one parameter, 12 follow it when the offset moves, only call-shaped lines changed, 0 defects",
+    "predicate": "12 rows stop shipping when every answer the authority gives for the callee is removed (load-bearing, not decorative)",
+    "can_fail": "89 identical, 0 moved",
+    "no_drift": "40 installed gold units compared, 0 drifted",
+    "compile": "28 attempts at both widths, 0 failed AFTER the pointer crossing the arm forced (the first version failed 2: integer handed to a pointer parameter on 0x10202110)"
   },
   "board": {
-    "native": 20251,
+    "native": 20309,
     "universe": 21505,
-    "native_pct": 94.2,
+    "native_pct": 94.4,
     "judged_gold": 4846,
-    "dll": "LINKED (21,096 objects)",
+    "dll": "LINKED (21,168 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20429
+    "units_on_disk": 20487
   },
-  "findings": "Both residues were our bookkeeping, not the unit: a free function emitted as the C library name fseek, and a frame parameter that nothing reads. The sp0 class is the one this file promised back in pass 35 (93 name sp0 as a real parameter and are left to a different rule), and the whole classifier objection was that one declaration because pnx_sp0 does not match the bare token. The asymmetry that had to be got right: the parameter leaves the native definition, header and the shim call, but stays in the shim signature because that is what the vendor adapter calls, and vendor is read only. Two instrument bugs were caught and fixed rather than the arms relaxed (a [^;]* span swallowing the shim comment, and reading the reversed module shim as the live one). The predicate arm sabotages the input with a real read AND write through sp0 and all 8 rows stop being native, so a unit that uses the frame still cannot pass as one. The dependency lane was re-measured after nine passes of new rules and is still dry, but now with its reason recorded: the 59 askable callees are blocked by their own classes, and 20 gating callees have no vendor lift at all (0x1006adb0 gates 43 rows) which is a user decision while vendor is read only.",
-  "choices": "Fixed the residues before taking a new class, per the goals own rule. Grew CRT_NAMES by evidence over the whole universe and LEFT acos/ldexp out because they never reach a compiler, keeping pass 36s rule rather than pre-emptively widening the list. Placed the sp0 drop at the last point where the body can still change, checked against the comment-and-string-stripped body the file already computes, so a later rewrite that starts using the frame keeps the parameter and the row is exactly where it was. Listed gated failures with the vendor lift as reference instead of shipping them. Vendor read only; native and judged kept separate; rule and release committed and pushed separately with the remote verified each time.",
-  "next": "The callee reads/writes machine registers family (about 100 live rows across spellings) is the biggest mechanism the dependency lane feeds; then in_fcw/out_fcw (34 rows all on the one callee 0x102e2005, needs the per-unit fcw model measured on the REWRITTEN body); then g->esp used beyond a push or a slot (58); touches [sp0] the return address (50); the 58 LITERAL-target bridge rows priced on the EMITTED text (none contains cow_bridge_, so a vendor-side regex finds nothing); then the reverse tail-return direction (22) with callee_never_writes_reg(eax) plus the shim-seeded out_eax.",
-  "recorded_at": "2026-12-14 02:12 JST",
-  "recorded_at_commit": "2d6354bd"
+  "findings": "The rule was already in the file and wired to only one of two paths: pass 93 added the authority that reads which word a callee parameter is from the callees own lifted statement, but consulted it only for tail calls, where the frame is this units own. On a call bridge the words at [sp0+N] are the ones the site pushed, which is pass 58s indexing (element N/4-1, vendor cow_call.h last-pushed-is-first-argument), and pass 96 had already handed the call bridge its pushed list. Fourth time this grind a rule existed and a path never consulted it. The compile arm earned its keep by catching a defect that was mine, not the rows: the word was handed raw and the callee declares a POINTER at that position, so it now crosses with a uintptr_t step like every other int/pointer mix here. Two arms initially reported 0 defects because they inspected nothing (they looked for a bridge push list these cow_thiscall/cow_cdecl rows do not have and re-derived parameter names from the lift); they were rebuilt to drive off the exact row-callee-parameter-offset triples the shipping authority produced and to SABOTAGE them, which is the only way an arm like this can say no.",
+  "choices": "Reused pass 93s fail-closed authority rather than inventing a positional mapping: a name the callee does not state as a 32-bit read of sp0+N still refuses, which is why the population is 24 of 220 and the other 121 stay listed instead of being claimed. Excluded the arg_0xN spelling so pass 58 keeps its route and the change can only turn refusals into calls. Read the declared type the same way pass 91 does so the pointer crossing is consistent with the rest of the file. Kept the 7 recurring compile failures listed rather than shipping them. Vendor read only; native and judged kept separate; rule and each release committed and pushed separately with the remote verified.",
+  "next": "Fix the 7 recurring compile failures first (they list on every panel harvest, each on its own error), then in_fcw/out_fcw (34 rows all on the one callee 0x102e2005, needs the per-unit fcw model measured on the REWRITTEN body), then g->esp used beyond a push or a slot (58), touches [sp0] the return address (50), the 58 LITERAL-target bridge rows priced on the EMITTED text (no cow_bridge_ appears in any of them, so a vendor-side regex finds nothing), the ~100 machine-register rows whose callee has no adapter statement, and the reverse tail-return direction (22) with callee_never_writes_reg(eax) plus the shim-seeded out_eax.",
+  "recorded_at": "2026-12-14 02:28 JST",
+  "recorded_at_commit": "6f9c08ae"
 }

@@ -5544,6 +5544,66 @@ synthesises, so a vendor-side regex finds nothing); then the reverse tail-return
 proofs.
 
 <!-- PANDORA-PASS-98:END -->
+<!-- PANDORA-PASS-99:BEGIN -->
+
+## Pass 99 - the callee already said which word its parameter is; only the tail path was listening (+58 native)
+
+**Why this class.** The largest mechanism family in the live panel is `callee 0xX reads/writes machine
+registers` - **220 not-installed rows**. Its refusal sentence lists the callee's declared parameters and the
+ones that could not be placed. Counting those leftovers (build/plan_machreg_99.py) gave the next spelling to
+earn: `arg1` x62, `arg2` x20, `arg3` x15, `arg4` x7, plus `str`, `r`, `node` - the callee's own positional
+parameter names - and `sp0` x21.
+
+**The rule was already in the file, wired to only one of two paths.** Pass 93 added
+`callee_param_frame_offset(entry, name)`, which answers "which word is this parameter" from the callee's own
+lifted statement (`const uint32_t arg1 = rd32(sp0 + 0x4u);`) and admits one shape only - a 32-bit read of
+`sp0 + N`, N aligned and at least 4, no register, no computed base. It is consulted **only when the call is a
+tail call**, because for a `jmp` the frame is this unit's own. On a **call** bridge the same statement is
+equally true and the words at [sp0+N] at the callee's entry are the ones this site pushed, which is pass 58's
+indexing (element `N/4-1`, because the helper list is left-to-right in C source order and vendor
+layout/cow_call.h says the LAST pushed is the FIRST argument). Pass 96 finally handed the call bridge its
+`pushed` list. **This pass passes that list to the one rule that still only looked at tails** - the fourth
+time this grind a rule existed and a path had never consulted it.
+
+**What the compile arm caught, and why that is the arm's job.** The first version appended the word raw. On
+0x10202110 clang said *"incompatible integer to pointer conversion passing 'uint32_t'"* at both widths,
+because the callee declares a **pointer** at that position while the site pushed an integer. So the value now
+crosses with a `uintptr_t` step the way every other int/pointer mix in this file does (the pointer-width
+family is -Werror here), reads the declared type from `ptypes`/`callee_param_types` like pass 91 does, and
+records the crossing in the note. **28 compile attempts, 0 failed** after the fix; the failures were mine,
+not the rows'.
+
+**Controls (seven arms, all pass).** Population 24 of the 220 (the other 121 have no adapter statement at all,
+so this rule cannot reach them and they stay listed - stated rather than hidden). **Attributable: 18 rows
+ship, all 18 only because of the rule, 0 regressions.** **Shape: 12 rows sabotaged at the authority** -
+silence it for one (callee, parameter) and the row stops shipping; move its offset by one word and the emitted
+text follows, with only call-shaped lines changed. **Predicate: 12 rows stop shipping when every answer the
+authority gives for the callee is removed**, i.e. the rule is load-bearing rather than decorative. Can-fail:
+89 rows that shipped clean with the rule off stayed byte-identical, 0 moved. No-drift: **40 installed gold
+units byte-identical.**
+
+**Two arms that initially could not fail, and how they were made honest.** The first shape and predicate arms
+both reported zero work: they looked for a `(const CowU32[]){{...}}` push list, which is a *bridge* form these
+rows do not use (they are `cow_thiscall` / `cow_cdecl` sites), and they re-derived parameter names from the
+lift instead of the callee's header. An arm that reports "0 defects" because it inspected nothing is worse
+than no arm, so they were rewritten to drive off the ground truth the price script recorded - the exact
+`{{row: (callee, {{parameter: offset}})}}` triples that the **shipping** `callee_param_frame_offset` produced
+from the refusal sentences - and to sabotage those triples rather than compare texts they could not obtain.
+
+**Releases.** 58 units: 18 from the rule, 40 free from the re-run live panel. **7 listed** with the
+vendor lift as reference - the same 7 rows recur across two panel harvests, each failing on its own compile
+error, so they are pass 100's first item under the goal's own rule.
+
+**Next, in order.** the 7 recurring compile failures; `in_fcw/out_fcw` (34 rows all on the ONE callee
+0x102e2005 - a per-unit fcw model measured on the REWRITTEN body, which is where the rest of this file's x87
+rules read from); `g->esp used beyond a push or a slot` (58); `touches [sp0], the return address` (50); the
+58 LITERAL-target bridge rows priced on the EMITTED text (none of them contains a `cow_bridge_`, so a
+vendor-side regex finds nothing - my first attempt at that class measured zero and I stopped rather than
+write a rule against it); the remaining ~100 machine-register rows whose callee has no adapter statement; and
+the reverse tail-return direction (22) with `callee_never_writes_reg('eax')` plus the shim-seeded `out_eax`.
+
+<!-- PANDORA-PASS-99:END -->
+
 
 
 

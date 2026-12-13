@@ -42,49 +42,51 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 94.2% native, 22.5% judged gold
+## Pandora XI: 94.4% native, 22.5% judged gold
 
-x64 DLL: LINKED (21,096 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 20,429 units on disk)
+x64 DLL: LINKED (21,168 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 20,487 units on disk)
 
 ```
-native   ###################.  94.2%  20,251 / 21,505 functions
+native   ###################.  94.4%  20,309 / 21,505 functions
 judged   #####...............  22.5%  4,846 / 21,505
 typed    ##################..  89.0%  453 / 509 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,251 | 94.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,309 | 94.4% |
 | of which judged gold | 4,846 | 23.9% |
-| compiled x64, not judged yet | 15,583 | 72.5% |
+| compiled x64, not judged yet | 15,641 | 72.7% |
 | judged, failed (vendor lift is the reference) | 6,643 | 30.9% |
-| still vendor lift, not native yet | 1,254 | 5.8% |
+| still vendor lift, not native yet | 1,196 | 5.6% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 20,429 |
-| Registry entries (what nativeize shipped) | 20,429 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 20,487 |
+| Registry entries (what nativeize shipped) | 20,487 |
 | Classes typed / total known | 453 / 509 |
 | Fields typed (pointer / float / int) | 668 / 467 / 4,277 |
 | Unknown fields | 1,182 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 344,292 |
+| HAZARDS.csv rows | 347,859 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 415 | guest plumbing left after rewrite 101 | esp used beyond a push or a slot 58 | callee 0x10118db0 reads/writes machine registers 51 | touches [sp0], the return address 50 | callee 0x1006adb0 not native yet (cow_tailcall) 43
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 97 the ambiguous-this class (49 live rows): self decides the object only when it is an unbound name in the code, not lifted prose or a declared local, +37 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 98 the two residues the goal puts before a new class: a generated unit named after a C library function (fseek/ftell) and an sp0 PARAMETER the body never reads, +24 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 20,429 ok / 0 fail, x86 20,429 ok / 0 fail.
+sabotage control. Compiled is a third: x64 20,487 ok / 0 fail, x86 20,487 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
