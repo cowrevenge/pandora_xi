@@ -51934,6 +51934,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1006a060": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "forward_to_CDx_PushRenderTarget_stub_1006a060.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "forward_to_CDx_PushRenderTarget_stub",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1006a070": {
   "arg_types": [
    "unsigned char *",
@@ -234679,6 +234697,60 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101c46d0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileManager_readFile_101c46d0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiFileManager_readFile",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c46e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileManager_fn_101c46e0_101c46e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiFileManager_fn_101c46e0",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "101c46f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileManager_readUserFile_101c46f0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiFileManager_readUserFile",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101c4700": {
   "arg_types": [
    "struct XiFileManager *",
@@ -234727,6 +234799,78 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101c4790": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngSubmitPathKind1_101c4790.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngSubmitPathKind1",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c47a0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngSubmitPath2F4Kind1_101c47a0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngSubmitPath2F4Kind1",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c47b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngSubmitPath3F4Kind1_101c47b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngSubmitPath3F4Kind1",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c47c0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileManager_XiFileManager_forward_b_101c47c0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiFileManager_XiFileManager_forward_b",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101c47d0": {
   "arg_types": [
    "uint32_t",
@@ -234746,6 +234890,24 @@
   "name": "XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load",
   "ret": "void",
   "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "101c4810": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileManager_XiFileManager_forward_to_XiFileManager_init_file_thread_101c4810.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiFileManager_XiFileManager_forward_to_XiFileManager_init_file_thread",
+  "ret": "void",
+  "self": false,
   "typed_class": true,
   "untyped_self": false
  },
@@ -234867,6 +235029,114 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101c48e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngQueuePathKind3_101c48e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngQueuePathKind3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c48f0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngQueuePath2F4Kind3_101c48f0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngQueuePath2F4Kind3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c4900": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngQueuePath3F4Kind3_101c4900.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngQueuePath3F4Kind3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c4920": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngSubmitPathKind3_101c4920.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngSubmitPathKind3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c4930": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngSubmitPath2F4Kind3_101c4930.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngSubmitPath2F4Kind3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c4940": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngSubmitPath3F4Kind3_101c4940.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngSubmitPath3F4Kind3",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101c4960": {
   "arg_types": [
    "uint32_t",
@@ -234971,6 +235241,42 @@
   "ret": "u32",
   "self": true,
   "typed_class": true,
+  "untyped_self": false
+ },
+ "101c4a10": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "TextInputFiles_FileMngFindFileNumKind1_101c4a10.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "TextInputFiles_FileMngFindFileNumKind1",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "101c4a20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiFileManager_isReadingFileCB_101c4a20.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiFileManager_isReadingFileCB",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
   "untyped_self": false
  },
  "101c4a30": {

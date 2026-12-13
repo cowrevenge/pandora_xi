@@ -1,0 +1,19 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c4810.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "XiFileManager_XiFileManager_forward_to_XiFileManager_init_file_thread_101c4810.h"
+#include "XiFileImpl_fn_101bf8b0_101bf8b0.h"
+
+void XiFileManager_XiFileManager_forward_to_XiFileManager_init_file_thread(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    unsigned char pnx_frame[76];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    (XiFileImpl_fn_101bf8b0(XI_CAST(struct XiFileImpl *, in_ecx), in_edx, in_eax, xi_ld32(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (8)), 0u, 0u, 0u), 0u);
+    return;
+      return;
+/* COW_LIFTED END */
+}
