@@ -1,36 +1,31 @@
 {
-  "class": "pass 97 the ambiguous-this class (49 live rows): self decides the object only when it is an unbound name in the code, not lifted prose or a declared local",
-  "native_delta": 37,
+  "class": "pass 98 the two residues the goal puts before a new class: a generated unit named after a C library function (fseek/ftell) and an sp0 PARAMETER the body never reads",
+  "native_delta": 24,
   "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 49,
-  "units_released": 37,
-  "withdrawn": 8,
+  "rows_asked": 59,
+  "units_released": 24,
+  "withdrawn": 21,
   "measured": {
-    "ships_clean": 37,
-    "only_because_of_rule": 37,
-    "regressions": 0,
-    "gold_byte_identical": "40/40",
-    "compile_attempts": "20 at x64 and x86, 0 failed",
-    "can_fail": "59 identical, 0 moved",
-    "shape": "45 changed rows; 39 declare self as a local, 6 have no self at all; 0 defects",
-    "predicate": "2 still refused, all with a cause; 10 of the first 10 confirmed refused without the rule"
+    "rule1_crt": "population 4 universe-wide candidates, 2 reach a compiler; attributable 2/2 by the compiler both ways (fseek fail / fn_10313d30 ok at x64+x86); predicate asks the shipping _is_crt_name and asserts acos/ldexp stay OUT (pass 36 evidence rule); can-fail 59 identical; no-drift 40/40; compile 4 attempts 0 failed",
+    "rule2_sp0": "population 14; attributable 14/14 ONLY because of the rule, 0 regressions; shape 14 rows, every removed line names the parameter and its replacement is that line minus the parameter, definition+header drop it, shim KEEPS it in its signature and drops it from the call, bodies identical, 0 defects; predicate 8 rows sabotaged with a real read+write through sp0, all 8 stopped being native, 0 violations; can-fail 79 identical 0 moved; no-drift 40/40; compile 28 attempts, 2 pre-existing failures, 0 NEW",
+    "dependency_lane": "227 live rows gated on 97 distinct callees; 59 askable with a vendor lift, never shown to the generator -> 0 released; 20 have no vendor lift and 0x1006adb0 alone gates 43 rows"
   },
   "board": {
-    "native": 20227,
+    "native": 20251,
     "universe": 21505,
-    "native_pct": 94.1,
+    "native_pct": 94.2,
     "judged_gold": 4846,
-    "dll": "LINKED (21,064 objects)",
+    "dll": "LINKED (21,096 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20405
+    "units_on_disk": 20429
   },
-  "findings": "The ambiguous-this refusal recorded no cause at all (ambiguous this pointer ()), and reading the lifted bodies showed why that mattered: 8 of the 49 rows refused on lifted PROSE (the machine-lifted comment says ecx is the object/self) while 43 DECLARE self as an ordinary local (const uint32_t self = rd32(COW_IMG(0x106218FCu))), a bound value with no ambiguity. Only an unbound self is honest evidence that the object is missing. This is pass 17s lesson about register lookups, match the assignment not the mention, applied one level up to the decision itself. All seven arms pass, 37 of 37 ships attributable to the rule, 0 regressions, 40 gold byte-identical, and the predicate arm verified that the 2 rows still refused now carry a cause in the string - the refusals got as honest as the releases.",
-  "choices": "Blank comments and strings before matching, rather than keeping a prose allowlist that has to be maintained: prose is documentation of the lift, not a fact about the code. Treat a declared self as bound instead of guessing an object for it, so the rule can only turn refusals into calls and never the reverse. Withdrew the 8 gated failures instead of shipping them and listed them with the vendor lift as reference. Vendor read only; native and judged kept as separate numbers; rule and release committed and pushed separately with the remote verified each time.",
-  "next": "Fix this classs own residue first, per the goals rule that new errors from the class get fixed before the next pass: the 8 withdrawn rows that fail the classifier with not native: sp0 slot, and the 2 rows pass 96 withdrew whose generated headers collide with the host C library (fseek_10313d30, ftell_10313de9, conflicting types - the CRT_NAMES list is evidence-driven and lacks these two stdio names). Then in_fcw/out_fcw (34) on callee 0x102e2005; esp used beyond a push or a slot (58); touches [sp0] (50); tail register outputs the callee does not declare (21); the reverse tail-return direction (22) with the never-writes-eax plus out_eax proofs.",
-  "recorded_at": "2026-12-14 01:51 JST",
-  "recorded_at_commit": "a6244649"
+  "findings": "Both residues were our bookkeeping, not the unit: a free function emitted as the C library name fseek, and a frame parameter that nothing reads. The sp0 class is the one this file promised back in pass 35 (93 name sp0 as a real parameter and are left to a different rule), and the whole classifier objection was that one declaration because pnx_sp0 does not match the bare token. The asymmetry that had to be got right: the parameter leaves the native definition, header and the shim call, but stays in the shim signature because that is what the vendor adapter calls, and vendor is read only. Two instrument bugs were caught and fixed rather than the arms relaxed (a [^;]* span swallowing the shim comment, and reading the reversed module shim as the live one). The predicate arm sabotages the input with a real read AND write through sp0 and all 8 rows stop being native, so a unit that uses the frame still cannot pass as one. The dependency lane was re-measured after nine passes of new rules and is still dry, but now with its reason recorded: the 59 askable callees are blocked by their own classes, and 20 gating callees have no vendor lift at all (0x1006adb0 gates 43 rows) which is a user decision while vendor is read only.",
+  "choices": "Fixed the residues before taking a new class, per the goals own rule. Grew CRT_NAMES by evidence over the whole universe and LEFT acos/ldexp out because they never reach a compiler, keeping pass 36s rule rather than pre-emptively widening the list. Placed the sp0 drop at the last point where the body can still change, checked against the comment-and-string-stripped body the file already computes, so a later rewrite that starts using the frame keeps the parameter and the row is exactly where it was. Listed gated failures with the vendor lift as reference instead of shipping them. Vendor read only; native and judged kept separate; rule and release committed and pushed separately with the remote verified each time.",
+  "next": "The callee reads/writes machine registers family (about 100 live rows across spellings) is the biggest mechanism the dependency lane feeds; then in_fcw/out_fcw (34 rows all on the one callee 0x102e2005, needs the per-unit fcw model measured on the REWRITTEN body); then g->esp used beyond a push or a slot (58); touches [sp0] the return address (50); the 58 LITERAL-target bridge rows priced on the EMITTED text (none contains cow_bridge_, so a vendor-side regex finds nothing); then the reverse tail-return direction (22) with callee_never_writes_reg(eax) plus the shim-seeded out_eax.",
+  "recorded_at": "2026-12-14 02:12 JST",
+  "recorded_at_commit": "2d6354bd"
 }

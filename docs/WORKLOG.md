@@ -5478,6 +5478,73 @@ the reverse tail-return direction (22), which still needs `callee_never_writes_r
 shim-seeded `out_eax` before `return *out_eax` is more than a guess.
 
 <!-- PANDORA-PASS-97:END -->
+<!-- PANDORA-PASS-98:BEGIN -->
+
+## Pass 98 - the two residues the goal said to clear first: a CRT name and a dead parameter (+24 native)
+
+**Why these classes.** The goal's own rule is that new errors from a class get fixed before the next pass.
+Passes 96 and 97 each withdrew rows at the release gate, and those were the first items - not the shiny
+largest class. Both turned out to be the same kind of bug: **the unit was right and our own bookkeeping was
+in the way.**
+
+**Rule 1: `fseek` and `ftell` join `CRT_NAMES`.** `src/native/include/xi_native.h` includes `<stdio.h>`, so
+a free function we emit named `fseek` is redeclared against the real prototype and clang fails BOTH widths
+with `fseek_10313d30.h:5:6: error: conflicting types for 'fseek'`. The list is grown by evidence - pass 36's
+rule is *a name joins only when a real unit fails because of it* - so build/price_crt98.py measured the whole
+universe instead of the anecdote: **four** not-installed rows carry a C library name the list lacks
+(`acos`, `fseek`, `ftell`, `ldexp`), and only `fseek`/`ftell` ever reach a compiler. `acos` is refused
+upstream by the x87 80-bit rule and `ldexp` by an unrun callee, so neither is evidence about its name and
+both stay off the list. Renaming them to `fn_<entry>` matches every prior collision (fprintf, swscanf,
+fputc, fgetc). Neither row is gold, and build/crt98_probe.py walks `src/native` to prove no installed unit
+carries either name. **7 arms pass** (attributable by the compiler both ways: `fseek` -> fail /
+`fn_10313d30` -> ok at x64 and x86).
+
+**Rule 2: drop an `sp0` PARAMETER the body never reads.** The classifier's native test is the bare token
+`sp0`, and `pnx_sp0` does not match it (underscore is a word character) - which is why units that model the
+frame through the native frame array are native while a unit that merely *declares* the frame parameter is
+not. build/sp0param_98.py measured the eight rows pass 97 withdrew: **8 of 8 declare sp0 in the signature,
+0 of 8 read it anywhere.** This is the class this file already promised: pass 35's comment says *"93 name
+sp0 as a real parameter and are left to a different rule"*.
+
+**The part that is easy to get wrong, and the arm that catches it.** The parameter must go from the native
+definition, its header, and the shim's CALL of our function - but it must STAY in the shim's own signature,
+because that signature is what the vendor's adapter text (read only) calls. `param_decls` feeds the shim
+signature and `param_names` feeds the call, so the rule touches one and not the other. The shape arm reads
+the emitted shim with **balanced-paren parsing** and insists the signature keeps `sp0` while the call drops
+it - and also that WITHOUT the rule the call still passes it, which is what makes the drop the rule's work.
+Two instrument bugs found this way: a `[^;]*` span swallowed the shim's own `params arrive from the adapter`
+comment and reported a defect that was not in the shipped text; and the first version read the reversed
+module's shim instead of the live one. The rule was right both times and the arm was wrong both times, which
+is exactly why the arm gets fixed rather than relaxed.
+
+The predicate arm does not take the guard on faith either: it injects a real read **and** write through the
+frame (`wr32(sp0, rd32(sp0 + 4u) + 1u);`) into eight rows and requires that each either keeps the parameter
+or stops being native. All 8 stopped being native - so a unit that genuinely uses the frame still cannot
+sneak through as native, and the only outcome that would count as a failure (parameter dropped while the
+body still uses it) did not occur.
+
+**Releases.** 24 units: 2 (the withdrawn fseek/ftell), 9 (free from the re-run live panel), 13 (the
+dead-sp0 class). Listed with the vendor lift as reference: 20 from the panel harvest - 11 of them the
+dead-parameter rows that rule 2 then shipped - and 1 more whose own compile error is not this class's.
+
+**A lane re-measured so nobody re-runs it.** 227 live rows are gated on a callee that is not native. Earlier
+in this grind that lane was reported dry; after passes 91-98b I re-asked the **59** gating callees that have
+a vendor lift and never been shown to the generator: **0 released**. The reason is now recorded - they are
+blocked by their own classes (`callee ... reads/writes machine registers`, `no cow_fn body`, `offset not
+typed on CTkMenuMng`, `touches [sp0]`), not by nobody asking. And **20 gating callees have no vendor lift at
+all**, one of which (`0x1006adb0`) gates **43 rows** by itself: while vendor is read only that is the user's
+call, not a rule I can write.
+
+**Next, in order.** the `callee 0xX reads/writes machine registers` family (~100 live rows across spellings,
+the biggest mechanism the dependency lane feeds); `in_fcw/out_fcw` (34 rows, all on the ONE callee
+0x102e2005 - a per-unit fcw model measured on the REWRITTEN body); `g->esp used beyond a push or a slot`
+(58); `touches [sp0], the return address` (50); the 58 LITERAL-target bridge rows, which need the disagreement
+priced on the EMITTED text (none of them contains a `cow_bridge_` - the refusal describes code our generator
+synthesises, so a vendor-side regex finds nothing); then the reverse tail-return direction (22) with its two
+proofs.
+
+<!-- PANDORA-PASS-98:END -->
+
 
 
 

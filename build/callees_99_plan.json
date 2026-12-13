@@ -1,0 +1,322 @@
+{
+ "askable": [
+  {
+   "entry": "1015e530",
+   "gates": 25
+  },
+  {
+   "entry": "101601d0",
+   "gates": 10
+  },
+  {
+   "entry": "100d9b20",
+   "gates": 9
+  },
+  {
+   "entry": "101c4820",
+   "gates": 8
+  },
+  {
+   "entry": "100384b0",
+   "gates": 6
+  },
+  {
+   "entry": "10080dc0",
+   "gates": 6
+  },
+  {
+   "entry": "101f6870",
+   "gates": 6
+  },
+  {
+   "entry": "1015f760",
+   "gates": 5
+  },
+  {
+   "entry": "1015dbb0",
+   "gates": 5
+  },
+  {
+   "entry": "102abee0",
+   "gates": 5
+  },
+  {
+   "entry": "10112780",
+   "gates": 4
+  },
+  {
+   "entry": "10112810",
+   "gates": 4
+  },
+  {
+   "entry": "1015f3e0",
+   "gates": 4
+  },
+  {
+   "entry": "1031f6a5",
+   "gates": 4
+  },
+  {
+   "entry": "10316efb",
+   "gates": 3
+  },
+  {
+   "entry": "1000fa80",
+   "gates": 2
+  },
+  {
+   "entry": "102d8019",
+   "gates": 2
+  },
+  {
+   "entry": "10067cd0",
+   "gates": 2
+  },
+  {
+   "entry": "1031454a",
+   "gates": 2
+  },
+  {
+   "entry": "10112900",
+   "gates": 2
+  },
+  {
+   "entry": "1011d990",
+   "gates": 2
+  },
+  {
+   "entry": "1019fd50",
+   "gates": 2
+  },
+  {
+   "entry": "101c3e90",
+   "gates": 2
+  },
+  {
+   "entry": "10291c80",
+   "gates": 2
+  },
+  {
+   "entry": "10321ee0",
+   "gates": 2
+  },
+  {
+   "entry": "10325a60",
+   "gates": 2
+  },
+  {
+   "entry": "1015dd50",
+   "gates": 1
+  },
+  {
+   "entry": "1015fa00",
+   "gates": 1
+  },
+  {
+   "entry": "101201c0",
+   "gates": 1
+  },
+  {
+   "entry": "10029450",
+   "gates": 1
+  },
+  {
+   "entry": "100295a0",
+   "gates": 1
+  },
+  {
+   "entry": "10184c90",
+   "gates": 1
+  },
+  {
+   "entry": "10184fe0",
+   "gates": 1
+  },
+  {
+   "entry": "10185ca0",
+   "gates": 1
+  },
+  {
+   "entry": "1003e910",
+   "gates": 1
+  },
+  {
+   "entry": "1004a870",
+   "gates": 1
+  },
+  {
+   "entry": "1004e630",
+   "gates": 1
+  },
+  {
+   "entry": "101e4470",
+   "gates": 1
+  },
+  {
+   "entry": "100d7450",
+   "gates": 1
+  },
+  {
+   "entry": "100dc060",
+   "gates": 1
+  },
+  {
+   "entry": "100dc080",
+   "gates": 1
+  },
+  {
+   "entry": "100dc090",
+   "gates": 1
+  },
+  {
+   "entry": "100e8440",
+   "gates": 1
+  },
+  {
+   "entry": "10112a30",
+   "gates": 1
+  },
+  {
+   "entry": "1015af60",
+   "gates": 1
+  },
+  {
+   "entry": "101569b0",
+   "gates": 1
+  },
+  {
+   "entry": "101185c0",
+   "gates": 1
+  },
+  {
+   "entry": "101a0750",
+   "gates": 1
+  },
+  {
+   "entry": "10123970",
+   "gates": 1
+  },
+  {
+   "entry": "102201a0",
+   "gates": 1
+  },
+  {
+   "entry": "10160250",
+   "gates": 1
+  },
+  {
+   "entry": "10252400",
+   "gates": 1
+  },
+  {
+   "entry": "1028bbf0",
+   "gates": 1
+  },
+  {
+   "entry": "10270ee0",
+   "gates": 1
+  },
+  {
+   "entry": "1027ddb0",
+   "gates": 1
+  },
+  {
+   "entry": "102ef28c",
+   "gates": 1
+  },
+  {
+   "entry": "1031383d",
+   "gates": 1
+  },
+  {
+   "entry": "10316e4d",
+   "gates": 1
+  },
+  {
+   "entry": "103266a5",
+   "gates": 1
+  }
+ ],
+ "unlifted": [
+  {
+   "entry": "1006adb0",
+   "gates": 43
+  },
+  {
+   "entry": "100fc3b0",
+   "gates": 7
+  },
+  {
+   "entry": "102bc88e",
+   "gates": 4
+  },
+  {
+   "entry": "10257860",
+   "gates": 3
+  },
+  {
+   "entry": "1005e4a0",
+   "gates": 2
+  },
+  {
+   "entry": "100fc3a0",
+   "gates": 2
+  },
+  {
+   "entry": "10266cd0",
+   "gates": 2
+  },
+  {
+   "entry": "102d90f1",
+   "gates": 2
+  },
+  {
+   "entry": "1030df72",
+   "gates": 1
+  },
+  {
+   "entry": "1005e4b0",
+   "gates": 1
+  },
+  {
+   "entry": "1005e4c0",
+   "gates": 1
+  },
+  {
+   "entry": "102d79c3",
+   "gates": 1
+  },
+  {
+   "entry": "102d7a66",
+   "gates": 1
+  },
+  {
+   "entry": "102d7b02",
+   "gates": 1
+  },
+  {
+   "entry": "102d7b9f",
+   "gates": 1
+  },
+  {
+   "entry": "1026a8b0",
+   "gates": 1
+  },
+  {
+   "entry": "102641c0",
+   "gates": 1
+  },
+  {
+   "entry": "102641d0",
+   "gates": 1
+  },
+  {
+   "entry": "102641e0",
+   "gates": 1
+  },
+  {
+   "entry": "102d8c73",
+   "gates": 1
+  }
+ ]
+}
