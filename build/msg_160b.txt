@@ -1,0 +1,22 @@
+Pass 160 bookkeeping: board at 97.5% native, worklog sections 159-160, record, judged store
+
+Board (tools/status.py, full build): native 20,966 / 21,505 = 97.5%; x64 DLL LINKED (22,625
+objects); x64 errors 0; pointer-width warnings 0; x86 errors 0; both widths compile 21,144 units ok
+/ 0 fail; judged gold 4,852 (kept as its own number); typed 462 / 514 classes; HAZARDS.csv 382,724
+rows.
+
+Lands the two worklog sections that were owed (pass 159 the cow_frame matcher widening and pass 160
+the rd64 accessor entries, each with the seven-arm table and the choice-and-why text the rules ask
+for) and records pass 160 in notes/last_pass.json.
+
+Session so far: pass 157 +3 free ships, pass 158 +5 (frnd / fist64 control-word x87 helpers), pass
+159 +4 (cow_frame bases and trailing comment), pass 160 +7 (rd64), one more free ship (10316efb)
+from the refreshed panel: 20,946 to 20,966 native, x64 errors 0 throughout, judged gold unchanged
+at 4,852 (judging is deferred until native reaches 100%, per the revised plan; the verdict store is
+still copied to notes/judged.json with every push).
+
+Remaining live census after the refresh: 369 rows. The big buckets are measured refusals or asks,
+not rules: 44 esp-beyond-a-slot (needs a SYMBOLIC esp), 43 + 24 + 14 + 13 callee-not-native (the
+dependency lane; 43 of them gate on 0x1006adb0 which has no vendor lift at all), 25
+rt_call_indirect / rt_cpuid (the contract ask), 22 literal-target bridges (pushed words 17-134
+against a header ceiling of 1-8), 13 writes-[sp0] (the esp walk puts esp AT sp0 in 12 of 13).
