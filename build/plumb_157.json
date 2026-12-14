@@ -1,0 +1,358 @@
+{
+ "vocab": [
+  [
+   "rt_call_indirect",
+   16
+  ],
+  [
+   "rt_cpuid",
+   9
+  ]
+ ],
+ "contract": [
+  "1006cc40",
+  "1006cc50",
+  "1006cce0",
+  "100964d0",
+  "101185c0",
+  "10118f30",
+  "1013f0d0",
+  "1025cb00",
+  "10260880",
+  "10285870",
+  "102ca6b0",
+  "102cd450",
+  "102cd4b0",
+  "102d6280",
+  "102d715f",
+  "102d7d49",
+  "102d8a7c",
+  "102d8f9b",
+  "102d902c",
+  "102e7421",
+  "102e74df",
+  "102e7517",
+  "102e755d",
+  "102f3ff0",
+  "102f5979"
+ ],
+ "station_gap": [
+  "10067b70",
+  "100d8520",
+  "10109180",
+  "1010e730",
+  "1011dfa0",
+  "10123970",
+  "10281850",
+  "10285f20",
+  "102abee0",
+  "102afcb0",
+  "102ef28c",
+  "10307b3c",
+  "10311c6c",
+  "10312ec5",
+  "1031ae9e",
+  "1031aee1",
+  "1031af50",
+  "1031afb7",
+  "1031b180",
+  "10321ee0"
+ ],
+ "other": [],
+ "by_row": {
+  "100193b0": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(self + 0x10u)); if ((xi_fsw(d4, (XI_GLOBAL(uint]",
+   []
+  ],
+  "10019430": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(self + 0x10u)) * (XI_GLOBAL(uint32_t, 0x1032a110u))]",
+   []
+  ],
+  "10019480": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(self + 0x40u) / (double)(int64_t)(int64_t)rd64(self]",
+   []
+  ],
+  "10067b70": [
+   "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 0x400] | bare Guest",
+   []
+  ],
+  "1006cc40": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[_ecx = self; rt_call_indirect(g, target); *out_e",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "1006cc50": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ *out_eax = vtable; rt_call_indirect(g, target);",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "1006cce0": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_ea",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "10071fc0": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ *out_eax = (uint32_t)(rd64((uint32_t)(param_1 + 0x38))); return; ]",
+   []
+  ],
+  "100964d0": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[nx_sp0 + (0))); rt_call_indirect(g, target); ret",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "100d8520": [
+   "guest plumbing left after rewrite: image global COW_IMG,guest call helper,guest call (tail call),bare Guest pointer g ~ left: image global COW_IMG[ if (cow_stdcall(g, COW_IMG(WSA_FD_IS_SET), 2, s, set",
+   []
+  ],
+  "100dc120": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[)0x100dbf20u)(); (cow_net_clock_total_ms(in_ecx, in_edx, XI_CAST(PnxNetClo]",
+   []
+  ],
+  "100dc130": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[t)0x100dbf20u)(); cow_net_clock_seconds(in_ecx); return; return;]",
+   []
+  ],
+  "100dc140": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[t)0x100dbf20u)(); cow_net_clock_ms_accum(in_ecx); return; return]",
+   []
+  ],
+  "100e7660": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ *out_eax = (uint32_t)(rd64((uint32_t)param_1)); return; ]",
+   []
+  ],
+  "10109180": [
+   "guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image global COW_IMG[(self + (0), (uint32_t)(COW_IMG(COW_TEXT_VTABLE))); cow_thiscall(g, COW_IMG(",
+   []
+  ],
+  "1010e730": [
+   "guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer g ~ left: guest frame cow_frame[ stack_addr = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 +",
+   []
+  ],
+  "101185c0": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[*out_eax = vtable; rt_call_indirect(g, xi_ld32(X",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "10118f30": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[har *, eax) + (8)); rt_call_indirect(g, target);",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "1011dfa0": [
+   "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 4u); ] | bare Guest",
+   []
+  ],
+  "10123970": [
+   "guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[t_edx = edx; return cow_tailcall(g, arg_0x8, eax, ecx, edx); L_10123a0b: ; ] | bare Guest ",
+   []
+  ],
+  "1013f0d0": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ *out_eax = vtable; rt_call_indirect(g, target);",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "10155610": [
+   "guest plumbing left after rewrite: guest string helper (not modelled) ~ left: guest string helper (not modelled)[ src_start = edi; cow_append_string(dst_start, src_start); dst_]",
+   []
+  ],
+  "1016e930": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[ d16 = xi_fr(pnx_fcw, cow_fmul_m((double)xi_ldf32(pnx_sp0 + (-132)), (uint32_t]",
+   []
+  ],
+  "101dd650": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[; edi = cow_repne_scasb_zero(edi, &ecx); xi_st16]",
+   []
+  ],
+  "1025cb00": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ *out_eax = target; rt_call_indirect(g, target);",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "10260880": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ REGS_STORE; rt_call_indirect(g, t); REGS_LOAD; ",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "10268410": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(arg1 + 0x18u) * (XI_GLOBAL(uint32_t, 0x10340ac8u)))]",
+   []
+  ],
+  "10268490": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(arg1 + 0x28u) * (XI_GLOBAL(uint32_t, 0x10340ac8u)))]",
+   []
+  ],
+  "102750b0": [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[u)); q13 = (int64_t)rd64(0x1099cee0u); XI_GLOBAL(uint32_t, 0x1099cee8u) ]",
+   []
+  ],
+  "10281850": [
+   "guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image global COW_IMG[ cow_cdecl(g, COW_IMG(SQGX_LOG), 1, COW_IMG(STR_TEX_FULL)); ] | guest call h",
+   []
+  ],
+  "10285870": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[t_eax = target; rt_call_indirect(g, target); }] ",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "10285f20": [
+   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ = cow_fn_10285f20_norm(g, param_1); if (eax == 0u) { ret]",
+   []
+  ],
+  "102abee0": [
+   "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl(g, param_2, 4u, ebp, ebx, edi, param_3); ] | bare Guest pointer g[ cow_cdecl(g, param_2, ",
+   []
+  ],
+  "102afcb0": [
+   "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[t uint32_t local_addr = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 4u); ] | bare Gue",
+   []
+  ],
+  "102ca6b0": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_ea",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "102cd450": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ *out_eax = param; rt_call_indirect(g, target); ",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "102cd4b0": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_ea",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "102d6280": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[103cc454u)); rt_call_indirect(g, target); return",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "102d715f": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[2(pnx_sp0 + (0))); rt_call_indirect(g, (XI_GLOBA",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "102d7d49": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[callee_esi); rt_call_indirect(g, (XI_GLOBAL(uint",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "102d8a7c": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[2_t, 0x103cc470u)); rt_call_indirect(g, target);",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "102d8f9b": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ rt_call_indirect(g, (XI_GLOBAL(uint32_t, 0x103c",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "102d902c": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ rt_call_indirect(g, (XI_GLOBAL(uint32_t, 0x103c",
+   [
+    "rt_call_indirect"
+   ]
+  ],
+  "102e7421": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ut_eax = 1u; rt_cpuid(g); const uint32_t result ",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "102e74df": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[_eax = 0x80000000u; rt_cpuid(g); if (in_eax >= 0",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "102e7517": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_ea",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "102e755d": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_ea",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "102eb2c8": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[{ if (cow_repe_cmpsb(ebx, 0x10346858u, 6u)) ]",
+   []
+  ],
+  "102ef28c": [
+   "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 0x54u] | bare Guest",
+   []
+  ],
+  "102f3ff0": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_ea",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "102f5979": [
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_ea",
+   [
+    "rt_cpuid"
+   ]
+  ],
+  "10307b3c": [
+   "guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image global COW_IMG[= (int32_t)cow_cdecl(g, COW_IMG(SELECT_NCOLORS), 2, cinfo, ncolors); if (xi]",
+   []
+  ],
+  "10311c6c": [
+   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ << 8u; q2 = fist64(g, xin0); pnx_fcw = t1 << 0x10u >> 0x10u; *out_e]",
+   []
+  ],
+  "10312ec5": [
+   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[_top, 0); if (frnd(g, xin0) < xin0 || frnd(g, xin0) > xin0) goto L_10312eea]",
+   []
+  ],
+  "1031ad51": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[ x1 = xi_fr(pnx_fcw, cow_fscale(x1, x0)); } E_1031ad8b: if ((uint8_t)]",
+   []
+  ],
+  "1031ae9e": [
+   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[)((uint16_t)xi_fsw(frnd(g, xin0), 0.0, (*pnx_top), 1u, in_fswx))); d3 = xi_f]",
+   []
+  ],
+  "1031aee1": [
+   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[_top, 0); if (frnd(g, xin0) < xin0 || frnd(g, xin0) > xin0) { e]",
+   []
+  ],
+  "1031af50": [
+   "guest plumbing left after rewrite: guest call (tail call),vendor helper call (not modelled),bare Guest pointer g ~ left: guest call (tail call)[))) + 0x10u; return cow_tailcall(g, xi_ld32(XI_PTR(unsig",
+   []
+  ],
+  "1031afb7": [
+   "guest plumbing left after rewrite: guest call (tail call),vendor helper call (not modelled),bare Guest pointer g ~ left: guest call (tail call)[)t4 + 0x10u; return cow_tailcall(g, xi_ld32(XI_PTR(unsig",
+   []
+  ],
+  "1031b180": [
+   "guest plumbing left after rewrite: vendor helper call (not modelled),bare Guest pointer g ~ left: vendor helper call (not modelled)[pnx_top, xi_fr(pnx_fcw, cow_fscale(xi_fr(pnx_fcw, xi_fr(pnx_fcw, exp",
+   []
+  ],
+  "10321ee0": [
+   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ouble d1; d1 = frnd(g, arg_0x4); xi_fpush(pnx_st, pnx_top, d1); retu]",
+   []
+  ]
+ }
+}

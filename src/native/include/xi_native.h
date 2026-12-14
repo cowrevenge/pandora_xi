@@ -228,6 +228,24 @@ static inline int32_t xi_fist32(uint32_t cw, double x)
     double r = xi_frnd_cw(cw, x);
     return (r != r || r < -2147483648.0 || r > 2147483647.0) ? (int32_t)0x80000000u : (int32_t)r;
 }
+/* FIST/FISTP with a 64-bit destination - the int64 twin of the row above, transcribed line for
+ * line from vendor/cow_ffxi_disassembly/runtime/guest.h:260-263:
+ *     RT_INLINE int64_t fist64_cw(unsigned cw, double x)
+ *     { double r = frnd_cw(cw, x);
+ *       return (r != r || r < -9223372036854775808.0 || r >= 9223372036854775808.0)
+ *              ? (int64_t)0x8000000000000000ull : (int64_t)r; }
+ *     RT_INLINE int64_t fist64(Guest* g, double x) { return fist64_cw(g->fcw, x); }
+ * The boundary is `>=`, not `>`, on the top side: 2^63 is not representable as int64, so it too
+ * takes the INDEFINITE value. It is copied rather than paraphrased for the same reason as
+ * xi_fist32 - past the range a plain C cast is undefined, and the runtime's answer is a specific
+ * bit pattern the judge compares. A native unit has no Guest, so it takes the fcw the shim seeded
+ * from g->fcw (docs/FLOAT_RULE.md rule 2). */
+static inline int64_t xi_fist64(uint32_t cw, double x)
+{
+    double r = xi_frnd_cw(cw, x);
+    return (r != r || r < -9223372036854775808.0 || r >= 9223372036854775808.0)
+           ? (int64_t)0x8000000000000000ull : (int64_t)r;
+}
 static inline void xi_fpush(double *st, unsigned *top, double v)
 {
     *top = (*top - 1u) & 7u;

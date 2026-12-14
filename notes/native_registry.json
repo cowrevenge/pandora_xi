@@ -451743,6 +451743,25 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10311c6c": {
+  "arg_types": [
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "free_ftol_10311c6c_10311c6c.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_ftol_10311c6c",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10311c93": {
   "arg_types": [
    "uint32_t",
@@ -452668,6 +452687,26 @@
   "n_stack": 0,
   "name": "free_CIpow_fragment_10312ce9",
   "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10312ec5": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fn_10312ec5_10312ec5.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_10312ec5",
+  "ret": "void",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -458435,6 +458474,55 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1031ae9e": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "fn_1031ae9e_1031ae9e.h",
+  "n_in": 8,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_1031ae9e",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1031aee1": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fn_1031aee1_1031aee1.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fn_1031aee1",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1031b054": {
   "arg_types": [
    "uint32_t",
@@ -463005,6 +463093,26 @@
   "n_stack": 1,
   "name": "free_NMSG_WRITE_10321d5c",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10321ee0": {
+  "arg_types": [
+   "uint32_t",
+   "double",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_frnd_10321ee0_10321ee0.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "free_frnd_10321ee0",
+  "ret": "u32",
   "self": false,
   "typed_class": false,
   "untyped_self": false

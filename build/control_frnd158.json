@@ -1,0 +1,183 @@
+{
+ "population": [
+  "10311c6c",
+  "10312ec5",
+  "1031ae9e",
+  "1031aee1",
+  "1031b180",
+  "10321ee0"
+ ],
+ "attributable": {
+  "gained": [
+   "10311c6c",
+   "10312ec5",
+   "1031ae9e",
+   "1031aee1",
+   "10321ee0"
+  ],
+  "free": [],
+  "edits": 3,
+  "held": [
+   {
+    "entry": "1031b180",
+    "why": "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[pnx_top, xi_fr(pnx_fcw, cow_fscale(xi_f"
+   }
+  ],
+  "off": {
+   "10311c6c": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ << 8u; q2 = fist64(g, xin0); pnx_fcw = t1 << 0x10u >> 0x10u; *ou"
+   },
+   "10312ec5": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[_top, 0); if (frnd(g, xin0) < xin0 || frnd(g, xin0) > xin0) goto "
+   },
+   "1031ae9e": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[)((uint16_t)xi_fsw(frnd(g, xin0), 0.0, (*pnx_top), 1u, in_fswx)))"
+   },
+   "1031aee1": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[_top, 0); if (frnd(g, xin0) < xin0 || frnd(g, xin0) > xin0) { e]"
+   },
+   "1031b180": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: vendor helper call (not modelled),bare Guest pointer g ~ left: vendor helper call (not modelled)[pnx_top, xi_fr(pnx"
+   },
+   "10321ee0": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ouble d1; d1 = frnd(g, arg_0x4); xi_fpush(pnx_st, pnx_top, d1); r"
+   }
+  },
+  "off_sentence_bad": []
+ },
+ "shape": {
+  "10311c6c": [
+   "q2 = xi_fist64(pnx_fcw, xin0);"
+  ],
+  "10312ec5": [
+   "if (xi_frnd_cw(pnx_fcw, xin0) < xin0 || xi_frnd_cw(pnx_fcw, xin0) > xin0) goto L_10312eea;",
+   "eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(xi_frnd_cw(pnx_fcw, xin0), xin0, (*pnx_top), 0u, in_fswx);"
+  ],
+  "1031ae9e": [
+   "xi_st16(XI_PTR(unsigned char *, in_ebp) + (-160), (uint16_t)((uint16_t)xi_fsw(xi_frnd_cw(pnx_fcw, xin0), 0.0, (*pnx_top), 1u, in_fswx)));",
+   "d3 = xi_fr(pnx_fcw, xin0 - xi_frnd_cw(pnx_fcw, xin0));",
+   "xi_fpush(pnx_st, pnx_top, xi_frnd_cw(pnx_fcw, xin0));"
+  ],
+  "1031aee1": [
+   "if (xi_frnd_cw(pnx_fcw, xin0) < xin0 || xi_frnd_cw(pnx_fcw, xin0) > xin0)",
+   "eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(xi_frnd_cw(pnx_fcw, xin0), xin0, (*pnx_top), 0u, in_fswx);",
+   "if (!(xi_frnd_cw(pnx_fcw, d1) < d1 || xi_frnd_cw(pnx_fcw, d1) > d1))"
+  ],
+  "10321ee0": [
+   "d1 = xi_frnd_cw(pnx_fcw, arg_0x4);"
+  ]
+ },
+ "predicate": {
+  "yes_text": "double a; a = xi_frnd_cw(pnx_fcw, x);\nq = xi_fist64(pnx_fcw, a);\n",
+  "yes_bad": null,
+  "no_text": "double a; a = frnd(cw, x);\nq = fist64(cw, a);\n",
+  "no_bad": null,
+  "pass": true
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 1,
+  "moved": []
+ },
+ "no_drift": {
+  "n": 40,
+  "diff": []
+ },
+ "compile": {
+  "10311c6c": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "10312ec5": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "1031ae9e": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\t127w\\1031ae9e\\fn_1031ae9e_1031ae9e.c:21:10: warning: overflow converting case value to switch condition type (1099783319120 to 271691344) [-Wswitch]"
+     ]
+    ],
+    "x86": [
+     "ok",
+     [],
+     [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\t127w\\1031ae9e\\fn_1031ae9e_1031ae9e.c:21:10: warning: overflow converting case value to switch condition type (1099783319120 to 271691344) [-Wswitch]"
+     ]
+    ]
+   },
+   "gate_ok": true
+  },
+  "1031aee1": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "10321ee0": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  }
+ }
+}

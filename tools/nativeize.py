@@ -2831,7 +2831,11 @@ FLOAT_WRITE_OPS = {'wrf32', 'wrf64', 'wrf80'}
 GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'uint16_t'),
                   ('CowU8', 'uint8_t'), ('CowS32', 'int32_t'), ('CowAddr', 'uint32_t')]
 # x87 / float-stack helpers: a native unit may not use these until docs/FLOAT_RULE.md's model lands
-X87_SUPPORTED = ('fr', 'fpush', 'fpop', 'ST', 'fist32')
+# PASS 158: `frnd` and `fist64` join the modelled set. The vendor defines them as pure
+# functions of the control word (runtime/guest.h:247 `frnd(g,x) == frnd_cw(g->fcw,x)`, :267
+# `fist64(g,x) == fist64_cw(g->fcw,x)`), which is the same fact the shipped `fist32` row already
+# stands on, and a native unit owns the control word as pnx_fcw. See the rewrite table below.
+X87_SUPPORTED = ('fr', 'fpush', 'fpop', 'ST', 'fist32', 'frnd', 'fist64')
 
 
 def _balanced_args(text, open_idx):
@@ -2851,7 +2855,7 @@ def _balanced_args(text, open_idx):
 def x87_rewrite(rest):
     '''Rewrite the modelled x87 helpers. Returns (text, unsupported_or_None).'''
     names = set(re.findall(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|'
-                           r'fprem|fist32|(?<![\w.])ST)\s*\(', rest))
+                           r'fprem|fist32|fist64|frnd|(?<![\w.])ST)\s*\(', rest))
     names = {n.split('(')[0].strip() for n in names}
     bad = sorted(n for n in names if n not in X87_SUPPORTED)
     if bad:
@@ -2864,6 +2868,18 @@ def x87_rewrite(rest):
                      # shim seeded from g->fcw. The leading `g,` is dropped here as well as in the
                      # shared path, so the rewrite stays right if that ever changes.
                      ('fist32', lambda a: 'xi_fist32(pnx_fcw, %s)'
+                      % re.sub(r'^\s*g\s*,\s*', '', a)),
+                     # PASS 158: the two control-word helpers the table was missing. The vendor's own
+                     # definitions are runtime/guest.h:247 `RT_INLINE double frnd(Guest* g, double x)
+                     # { return frnd_cw(g->fcw, x); }` and :267 `fist64(g,x) { return fist64_cw(...) }`
+                     # -- a function of the control word and the value, with the Guest used only to
+                     # reach g->fcw. xi_frnd_cw is already in xi_native.h (xi_fist32 calls it); its
+                     # int64 twin xi_fist64 is transcribed there in the same block. Like the fist32
+                     # row above, the leading `g,` is dropped here as well as in the shared path, so
+                     # the rewrite stays right if that ever changes.
+                     ('frnd', lambda a: 'xi_frnd_cw(pnx_fcw, %s)'
+                      % re.sub(r'^\s*g\s*,\s*', '', a)),
+                     ('fist64', lambda a: 'xi_fist64(pnx_fcw, %s)'
                       % re.sub(r'^\s*g\s*,\s*', '', a)),
                      ('fpush', lambda a: 'xi_fpush(pnx_st, pnx_top, %s)' % a)):
         pat = re.compile(r'(?<![\w.])%s\s*\(' % nm)
