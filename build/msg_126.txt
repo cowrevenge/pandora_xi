@@ -1,0 +1,26 @@
+Pass 126 rule: decide the judge compile set from the registry, not from what the tree happened to copy
+
+Pass 125b taught link_closure to admit a unit the chunk calls, but it looked for candidates only among the files
+assemble() had copied into the tree - and a unit is copied only when callee_closure reaches it through the
+registry call graph or some file includes its header. A unit that is CALLED and never included was therefore
+invisible to the very rule meant to rescue it: the candidate set was pre-narrowed by the mechanism that had the
+bug. The six names the rows were missing (MathVector_ReturnThis, YmCameraManager_fn_1001e2f0,
+YmDB_SetCamera_P15YmCameraManager, CTkMenuCtrlData_ReqWindowClose, CTkMenuMng_fn_10123ea0,
+MemBlock_CallEnabledEntries) all turned out to be installed native units in notes/native_registry.json - 6 of 6.
+So candidates now come from the registry, and an admitted unit is copied into the tree as well as compiled,
+because the prover compiles the chunk with the tree on the include path.
+
+Three bugs the controls caught before it shipped, all worth recording:
+ - the reference scan read only the EXTRA sources, so a name referenced solely by the row's own unit (which the
+   shim compiles) never counted; the predicate arm said "admitted [], expected exactly callee_e2.c";
+ - PNX_CANDIDATES=copied only changed how the candidate dict was INITIALISED while the registry loop refilled it
+   anyway, so OFF equalled ON and the A/B would have compared the rule against itself;
+ - widening candidates made it call native_files_for() once per installed unit (20,908), and that function
+   re-walks src/native on every call by design - nine minutes before a chunk was even rendered. Candidates now
+   carry a tagged ENTRY and resolve their path only at admission; and because both a path and an entry are
+   strings, the tag has to be checked, or the bare hex text is handed to the compiler as a file name.
+
+Measured: eight rows booked error/link_error by the pre-rule code all became real verdicts (fail/fault) with the
+rule and stayed error with it off - attributable 8/8, zero free ships; predicate, shape, can-fail and no-drift
+PASS, with 12 installed gold rows re-graded through the changed harness coming back identical in tier, blocks,
+clean and verified. Rows still booked error/link_error fell 113 to 106 from the sampling alone.

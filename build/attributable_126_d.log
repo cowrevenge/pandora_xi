@@ -1,0 +1,21 @@
+OFF (stored, written by the pre-rule code):
+   100149b0   error       link_error
+   1002a830   error       link_error
+   1002c3e0   error       link_error
+   10014a20   error       link_error
+   10014c10   error       link_error
+   1002a8b0   error       link_error
+   1002c400   error       link_error
+   100149b0   lc+5   tree+2   clr=5   error/link_error   fail       (15s)
+   1002a830   lc+3   tree+2   clr=5   error/link_error   fail       (18s)
+   1002c3e0   lc+6   tree+10  clr=5   error/link_error   fail       (18s)
+   10014a20   lc+5   tree+2   clr=5   error/link_error   fail       (15s)
+   10014c10   lc+3   tree+2   clr=5   error/link_error   fail       (15s)
+   1002a8b0   lc+3   tree+2   clr=5   error/link_error   fail       (17s)
+   1002c400   lc+5   tree+6   clr=5   error/link_error   fail       (20s)
+
+transitions:
+   error/link_error -> fail                       7
+
+rows the rule turned into a verdict: 7 ['100149b0', '1002a830', '1002c3e0', '10014a20', '10014c10', '1002a8b0', '1002c400']
+CONTROL ATTRIBUTABLE PASS

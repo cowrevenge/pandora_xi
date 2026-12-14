@@ -1,0 +1,35 @@
+{
+ "population": true,
+ "predicate": [
+  true,
+  []
+ ],
+ "attributable": [
+  true,
+  {
+   "moved": [
+    "10014170",
+    "100149b0",
+    "10014a20",
+    "10014c10",
+    "1002a830",
+    "1002a8b0",
+    "1002c3e0",
+    "1002c400"
+   ],
+   "still": []
+  }
+ ],
+ "can-fail": [
+  true,
+  []
+ ],
+ "shape": [
+  true,
+  []
+ ],
+ "no-drift": [
+  true,
+  []
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "done": [
+  "100139e0",
+  "10014170",
+  "10014200",
+  "100142b0",
+  "100149b0",
+  "10014a20",
+  "10014c10",
+  "10014c90",
+  "10017e40",
+  "1001d800",
+  "100263f0",
+  "10027600",
+  "1002a830",
+  "1002a8b0",
+  "1002ac60",
+  "1002c3e0",
+  "1002c400",
+  "1002c570"
+ ],
+ "lines": {
+  "100139e0": [
+   "link_closure: +5 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  fail 1"
+  ],
+  "10014170": [
+   "link_closure: +14 copied unit(s) the call graph needs and the compile list lacked",
+   "YmCameraManager_YmCameraManager_ctor_1001e600.obj : error LNK2019: unresolved external symbol MathVector_ReturnThis referenced in function YmCameraManager_YmCam",
+   "YmCameraManager_YmCameraManager_ctor_1001e600.obj : error LNK2019: unresolved external symbol YmCameraManager_fn_1001e2f0 referenced in function YmCameraManager",
+   "camera_manager_set_camera_10015100.obj : error LNK2019: unresolved external symbol YmDB_SetCamera_P15YmCameraManager referenced in function camera_manager_set_c",
+   "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.obj : error LNK2019: unresolved external symbol CTkMenuCtrlData_ReqWindowClose referenced in function CTkMenuMng_CT",
+   "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.obj : error LNK2019: unresolved external symbol CTkMenuMng_fn_10123ea0 referenced in function CTkMenuMng_CTkMenuMng",
+   "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.obj : error LNK2019: unresolved external symbol NetCellFont_InvokeCallback7C referenced in function CTkMenuMng_CTkM",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 6 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "10014200": [
+   "link_closure: +3 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  fail 1"
+  ],
+  "100142b0": [
+   "link_closure: +6 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  fail 1"
+  ],
+  "100149b0": [
+   "link_closure: +4 copied unit(s) the call graph needs and the compile list lacked",
+   "YmMcb_fn_10028c30_10028c30.obj : error LNK2019: unresolved external symbol MemBlock_CallEnabledEntries referenced in function YmMcb_fn_10028c30",
+   "YmMcb_fn_10028c50_10028c50.obj : error LNK2001: unresolved external symbol MemBlock_CallEnabledEntries",
+   "YmMcb_fn_10028c70_10028c70.obj : error LNK2001: unresolved external symbol MemBlock_CallEnabledEntries",
+   "YmMcb_fn_10028c90_10028c90.obj : error LNK2001: unresolved external symbol MemBlock_CallEnabledEntries",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 1 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "10014a20": [
+   "link_closure: +4 copied unit(s) the call graph needs and the compile list lacked",
+   "YmMcb_fn_10028c30_10028c30.obj : error LNK2019: unresolved external symbol MemBlock_CallEnabledEntries referenced in function YmMcb_fn_10028c30",
+   "YmMcb_fn_10028c50_10028c50.obj : error LNK2001: unresolved external symbol MemBlock_CallEnabledEntries",
+   "YmMcb_fn_10028c70_10028c70.obj : error LNK2001: unresolved external symbol MemBlock_CallEnabledEntries",
+   "YmMcb_fn_10028c90_10028c90.obj : error LNK2001: unresolved external symbol MemBlock_CallEnabledEntries",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 1 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "10014c10": [
+   "link_closure: +2 copied unit(s) the call graph needs and the compile list lacked",
+   "fn_10312f57_10312f57.obj : error LNK2019: unresolved external symbol free_unlock_1031d077 referenced in function fn_10312f57",
+   "fn_10312faf_10312faf.obj : error LNK2001: unresolved external symbol free_unlock_1031d077",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 1 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "10014c90": [
+   "link_closure: +1 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  fail 1"
+  ],
+  "10017e40": [
+   "link_closure: +1 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  fail 1"
+  ],
+  "1001d800": [
+   "link_closure: +2 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  fail 1"
+  ],
+  "100263f0": [
+   "link_closure: +1 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  fail 1"
+  ],
+  "10027600": [
+   "TIERS  error 1"
+  ],
+  "1002a830": [
+   "link_closure: +2 copied unit(s) the call graph needs and the compile list lacked",
+   "YmResource_YmResource_get_root_ref_count_10071f80.obj : error LNK2019: unresolved external symbol YmResource_YmResource_GetRootParent referenced in function YmR",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 1 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "1002a8b0": [
+   "link_closure: +2 copied unit(s) the call graph needs and the compile list lacked",
+   "YmResource_YmResource_get_root_ref_count_10071f80.obj : error LNK2019: unresolved external symbol YmResource_YmResource_GetRootParent referenced in function YmR",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 1 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "1002ac60": [
+   "link_closure: +8 copied unit(s) the call graph needs and the compile list lacked",
+   "TIERS  nocompile 1"
+  ],
+  "1002c3e0": [
+   "link_closure: +1 copied unit(s) the call graph needs and the compile list lacked",
+   "KzObject_GetOsmResId_10035210.obj : error LNK2019: unresolved external symbol YmResourceFile_fn_10072fb0 referenced in function KzObject_GetOsmResId",
+   "KzObject_GetOsmResId_10035210.obj : error LNK2019: unresolved external symbol YmResource_fn_10071060 referenced in function KzObject_GetOsmResId",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 2 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "1002c400": [
+   "link_closure: +2 copied unit(s) the call graph needs and the compile list lacked",
+   "YmResource_fn_10071060_10071060.obj : error LNK2019: unresolved external symbol YmResourceFile_SubRef referenced in function YmResource_fn_10071060",
+   "YmResource_fn_10071060_10071060.obj : error LNK2019: unresolved external symbol YmResource_YmResource_get_root_ref_count referenced in function YmResource_fn_10",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 2 unresolved externals",
+   "TIERS  error 1"
+  ],
+  "1002c570": [
+   "link_closure: +2 copied unit(s) the call graph needs and the compile list lacked",
+   "YmResource_fn_10071060_10071060.obj : error LNK2019: unresolved external symbol YmResourceFile_SubRef referenced in function YmResource_fn_10071060",
+   "YmResource_fn_10071060_10071060.obj : error LNK2019: unresolved external symbol YmResource_YmResource_get_root_ref_count referenced in function YmResource_fn_10",
+   "D:\\Projects\\ffxi_disassembly\\Cow_kuluu_xi_anything\\build\\lift_pnx\\lift_pnxc000.exe : fatal error LNK1120: 2 unresolved externals",
+   "TIERS  error 1"
+  ]
+ },
+ "tiers": {
+  "100139e0": "fail/fault",
+  "10014170": "error/link_error",
+  "10014200": "fail/fault",
+  "100142b0": "fail/fault",
+  "100149b0": "error/link_error",
+  "10014a20": "error/link_error",
+  "10014c10": "error/link_error",
+  "10014c90": "fail/fault",
+  "10017e40": "fail/fault",
+  "1001d800": "fail/fault",
+  "100263f0": "fail/fault",
+  "10027600": "error/no_row_output",
+  "1002a830": "error/link_error",
+  "1002a8b0": "error/link_error",
+  "1002ac60": "nocompile/compile:C2084",
+  "1002c3e0": "error/link_error",
+  "1002c400": "error/link_error",
+  "1002c570": "error/link_error"
+ }
+}

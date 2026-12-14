@@ -1,0 +1,48 @@
+== population ==
+missing symbols that are installed native units: 6/6
+   MathVector_ReturnThis                      ['10027990']
+   YmCameraManager_fn_1001e2f0                ['1001e2f0']
+   YmDB_SetCamera_P15YmCameraManager          ['100151a0']
+   CTkMenuCtrlData_ReqWindowClose             ['101187f0']
+   CTkMenuMng_fn_10123ea0                     ['10123ea0']
+   MemBlock_CallEnabledEntries                ['10028bf0']
+rows currently booked error/link_error: 106
+
+== predicate (call link_closure directly) ==
+  link_closure: registry candidates: 3
+  link_closure: registry candidates: 3
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 1 admitted source(s) into the tree
+  link_closure: registry candidates: 3
+  link_closure: registry candidates: 0 (copied-only, control)
+predicate problems: 0
+
+== attributable (real A/B through the shipping judge) ==
+rows asked: ['10014170', '100149b0', '10014a20', '10014c10', '1002a830', '1002a8b0', '1002c3e0', '1002c400']
+   10014170   off=error/link_error on=fail/fault  lc+20
+   100149b0   off=error/link_error on=fail/fault  lc+5
+   10014a20   off=error/link_error on=fail/fault  lc+5
+   10014c10   off=error/link_error on=fail/fault  lc+3
+   1002a830   off=error/link_error on=fail/fault  lc+3
+   1002a8b0   off=error/link_error on=fail/fault  lc+3
+   1002c3e0   off=error/link_error on=fail/fault  lc+6
+   1002c400   off=error/link_error on=fail/fault  lc+5
+became a verdict only with the rule: 8 ['10014170', '100149b0', '10014a20', '10014c10', '1002a830', '1002a8b0', '1002c3e0', '1002c400']
+still error both ways: 0 []
+already had a verdict (free, not credited): 0 []
+
+== shape ==
+shape problems: 0
+
+== no-drift (installed gold through the changed harness) ==
+re-graded 12 installed gold; drift: 0 []
+
+== verdict ==
+   population     PASS
+   predicate      PASS
+   attributable   PASS
+   can-fail       PASS
+   shape          PASS
+   no-drift       PASS
+
+CONTROL PASS

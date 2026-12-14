@@ -224,7 +224,7 @@ def assemble(entries):
 
 def link_closure(entries, copied, cap=400, rounds=4):
     """The .c files the prover must compile for this chunk: the entries' callees PLUS any copied unit the
-    chunk really calls.
+    chunk really calls (references are read from the extra sources AND the entries' own units and their shims).
 
     assemble() copies more than callee_closure() returns - it also follows `#include "x.h"` into that unit's
     own .c. Those files sit in the tree and were never compiled, so a call to one of them linked as LNK2019
@@ -238,6 +238,7 @@ def link_closure(entries, copied, cap=400, rounds=4):
     base, seen = [], set()
     own = set()                        # the entries' own units: the shim already includes them
     own_names = set()
+    own_paths, shims = [], []          # ...but they still COUNT as references (see the scan below)
     for e in entries:
         for p in callee_closure(e):
             if p.endswith('.c') and p not in seen:
@@ -246,10 +247,14 @@ def link_closure(entries, copied, cap=400, rounds=4):
         for p in native_files_for(e):
             if p.endswith('.c'):
                 own.add(os.path.basename(p))
+                own_paths.append(p)
                 nm = (reg.get(e) or {}).get('name')
                 if nm:
                     own_names.add(nm)
                 seen.add(p)            # never admitted as an extra source, whatever the graph says
+        _shim126 = os.path.join(JUDGE_SRC, 'cow_%s.c' % e)
+        if os.path.exists(_shim126):
+            shims.append(_shim126)
     compiled = list(base)
 
     def _texts(paths):
@@ -262,19 +267,50 @@ def link_closure(entries, copied, cap=400, rounds=4):
         return out
 
     call = re.compile(r'(?<![\w.])([A-Za-z_]\w*)\s*\(')
+    # Candidates are every unit the REGISTRY says is installed, plus (redundantly) whatever the tree copied.
+    # Restricting this to `copied` was pass 125b's mistake and it is the same shape as every other bug this
+    # session has found: the set was narrowed by the very mechanism that was failing, so a unit called but never
+    # #included could never be rescued by the rule that was supposed to notice it. PNX_CANDIDATES=copied puts
+    # the old behaviour back for the control arm.
+    _off126 = (os.environ.get('PNX_CANDIDATES') or '').strip().lower() == 'copied'
     by_name = {}
+    _cand = {} if _off126 else {}
     for p in copied:
         m = re.search(r'_([0-9a-f]{8})\.c$', os.path.basename(p))
-        if not m:
+        if m:
+            _cand[m.group(1)] = p
+    # OFF has to actually switch, or attributable compares the rule against itself: the first version gated
+    # only the initialisation of _cand and this loop refilled it from the registry either way.
+    for _e126, _x126 in ({} if _off126 else (reg or {})).items():
+        if _e126 in _cand:
             continue
-        nm = (reg.get(m.group(1)) or {}).get('name')
-        if nm:
-            by_name.setdefault(nm, p)
+        _nm126 = (_x126 or {}).get('name')
+        if not _nm126:
+            continue
+        _cand[_e126] = None           # marker: resolve through native_files_for when it is admitted
+    _registry_candidates126 = dict(_cand)   # kept for the diagnostic below
+    for _e126, _p126 in _cand.items():
+        _nm126 = (reg.get(_e126) or {}).get('name')
+        if not _nm126:
+            continue
+        if _p126 is None:
+            # carry the ENTRY, not the path: native_files_for() re-walks src/native on every call by design
+            # (its staleness guard), and resolving 20,908 of them here cost nine minutes before a chunk was
+            # even rendered. Resolve at admission, which is a handful of calls.
+            by_name.setdefault(_nm126, ('entry', _e126))   # tagged: resolve only if admitted
+            continue
+        by_name.setdefault(_nm126, _p126)
+    print('  link_closure: registry candidates: %d%s'
+          % (len(by_name), ' (copied-only, control)' if _off126 else ''))
     added = []
     for _round in range(rounds):
         if not by_name or len(compiled) >= cap:
             break
-        srcs = _texts(compiled + added)
+        # the chunk compiles the entries through their shims, so `compiled` alone does not show what the CHUNK
+        # needs - the pass-126 predicate caught it admitting nothing when the row's own unit called the callee.
+        # Scanning the entries' own units and their shims changes only what counts as a need; admission still
+        # refuses the entries' own sources, so nothing gets compiled twice.
+        srcs = _texts(compiled + added + own_paths + shims)
         referenced, defined = set(), set()
         for t in srcs:
             referenced |= set(call.findall(t))
@@ -287,21 +323,44 @@ def link_closure(entries, copied, cap=400, rounds=4):
         # entry is admitted a second time as an extra source and the link dies on LNK2005 already defined
         defined |= own_names
         grew = False
-        for nm, p in sorted(by_name.items()):
-            if p in seen or nm not in referenced or nm in defined:
+        for nm, cand in sorted(by_name.items()):
+            if nm not in referenced or nm in defined:
                 continue
-            if os.path.basename(p) in own:
+            # a candidate is either a path (from the copy set) or a tagged ENTRY (from the registry); both
+            # are strings, so the tag has to be checked, or the bare hex text is handed to the compiler as a
+            # file name and the row keeps linking as error while the rule believes it admitted the unit
+            if isinstance(cand, tuple) and cand and cand[0] == 'entry':
+                _hits = [q for q in native_files_for(cand[1]) if q.endswith('.c')]
+                p126 = _hits[0] if _hits else None
+            else:
+                p126 = cand if isinstance(cand, str) else None
+            if not p126 or p126 in seen:
                 continue
-            seen.add(p)
-            added.append(p)
+            if os.path.basename(p126) in own:
+                continue
+            seen.add(p126)
+            added.append(p126)
             grew = True
             if len(compiled) + len(added) >= cap:
                 break
         if not grew:
             break
     if added:
-        print('  link_closure: +%d copied unit(s) the call graph needs and the compile list lacked'
-              % len(added))
+        print('  link_closure: +%d unit(s) the call graph needs and the compile list lacked' % len(added))
+        # an admitted unit has to be IN the tree too: the prover compiles the chunk with the tree on the
+        # include path, so pulling in a definition without its header would trade LNK2019 for C4013/C2065
+        _copied_now = 0
+        for p in added:
+            m = re.search(r'_([0-9a-f]{8})\.c$', os.path.basename(p))
+            for q in (native_files_for(m.group(1)) if m else [p]):
+                if os.path.basename(q) not in os.listdir(TREE):
+                    try:
+                        shutil.copy(q, TREE)
+                        _copied_now += 1
+                    except OSError:
+                        pass
+        if _copied_now:
+            print('  link_closure: copied %d admitted source(s) into the tree' % _copied_now)
     return (base + added)[:cap]
 
 
