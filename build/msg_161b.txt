@@ -1,0 +1,23 @@
+Pass 161 bookkeeping: board at 97.5% native (20,971), worklog section 161, record, judged store
+
+Board (tools/status.py, full build): native 20,971 / 21,505 = 97.5%; x64 DLL LINKED (22,635
+objects); x64 errors 0; pointer-width warnings 0; x86 errors 0; both widths compile 21,149 units ok
+/ 0 fail; judged gold 4,852 (its own number, separate as required); typed 462 / 514 classes;
+HAZARDS.csv 382,833 rows.
+
+Lands docs/WORKLOG.md section 161 (the negative-offset-on-self rule, the seven-arm table, and the
+two probes that changed how the remaining work is counted) and records pass 161 in
+notes/last_pass.json. notes/judged.json re-copied from build/judge/verdicts.json with the push.
+
+Session totals since the last checkpoint: pass 157 +3 free ships, 158 +5 (frnd / fist64), 159 +4
+(cow_frame bases and trailing comment), 160 +7 (rd64), 161 +5 (negative offset on self), plus 1
+free ship (10316efb): 20,946 to 20,971 native with x64 errors 0 the whole way.
+
+Two measurement results worth keeping, both in the worklog:
+ - build/choose_161.py groups the census by the COMPLETE clause set and counts rows held by exactly
+   one mechanism (284 of 361). That is the number a rule can win; substring groups overstate it.
+ - build/gates_161.py maps the dependency lane callee by callee: 43 rows wait on 0x1006adb0, which
+   has NO vendor lift at all, so it is not a rule away while vendor is read only.
+ - build/espy161.py puts a spy at each of esp_walk_lines seven give-up sites. The 44-row esp class
+   is really 25 rows dying on `g->esp = sp2` and 18 on the MSVC probe line that binds sp2 from a
+   runtime size - a symbolic esp, i.e. a design item, not a matcher gap.

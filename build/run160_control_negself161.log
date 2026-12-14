@@ -1,0 +1,63 @@
+
+released 0 []
+listed 0 []   (dry run)
+OFF station built from the reversed hunks (1)
+
+POPULATION 7 live-census rows the station blames on a negative offset on self: 10084f00 1017abd0 10188ca0 10188e00 10189120 10195160 101a0b50
+OFF refusals that do NOT name the negative offset (so the OFF build is not the pre-pass state, or the row waits on something else): ['10188e00', '10189120']
+gained: ['10084f00', '1017abd0', '10188ca0', '10195160', '101a0b50']
+free ships: []
+held: 10188e00  callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state 
+held: 10189120  callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state 
+
+SHAPE 10084f00
+   *out_eax = (*(uint32_t *)((char *)(self) - 52u));
+   t1 = (*(uint32_t *)((char *)(self) - 52u));
+
+SHAPE 1017abd0
+   if ((int32_t)((*(uint32_t *)((char *)(self) - 4u)) - 1u) < 0)
+   eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;
+   ecx = (*(uint32_t *)((char *)(self) - 4u)) * 0x6cu - (*(uint32_t *)((char *)(self) - 4u));
+   eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;
+   esi = (uint32_t)(uintptr_t)(self) + (*(uint32_t *)((char *)(self) - 4u)) * 0x1acu;
+
+SHAPE 10188ca0
+   if ((*(uint32_t *)((char *)(self) - 28u)) == 1u)
+
+SHAPE 10188e00
+   NOT RENDERED: callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do 
+
+SHAPE 10189120
+   NOT RENDERED: callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do 
+
+SHAPE 10195160
+   if ((int32_t)((*(uint32_t *)((char *)(self) - 4u)) - 1u) < 0)
+   eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;
+   ecx = (*(uint32_t *)((char *)(self) - 4u)) * 5u;
+   edx = (*(uint32_t *)((char *)(self) - 4u)) * 0xbu;
+   eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;
+
+SHAPE 101a0b50
+   if ((int32_t)((*(uint32_t *)((char *)(self) - 4u)) - 1u) < 0)
+   eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;
+   ecx = (uint32_t)(uintptr_t)(self) + (*(uint32_t *)((char *)(self) - 4u)) * 0x124u;
+   eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;
+   ecx = (uint32_t)(uintptr_t)(self) + (*(uint32_t *)((char *)(self) - 4u)) * 0x124u;
+
+PREDICATE row 10084f00: ON emitted [True, 2] ; OFF refused with the sentence: True ; pass=True
+
+CAN-FAIL 40 sampled; 1 shipped clean OFF; moved 0 []
+
+NO-DRIFT 40 installed units both ways; differing 0 []
+
+COMPILE 10084f00 tells=[] x64=ok x86=ok -> SHIP
+
+COMPILE 1017abd0 tells=[] x64=ok x86=ok -> SHIP
+
+COMPILE 10188ca0 tells=[] x64=ok x86=ok -> SHIP
+
+COMPILE 10195160 tells=[] x64=ok x86=ok -> SHIP
+
+COMPILE 101a0b50 tells=[] x64=ok x86=ok -> SHIP
+
+wrote build/control_negself161.json
