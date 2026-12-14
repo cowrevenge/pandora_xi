@@ -1,0 +1,55 @@
+{
+ "population": true,
+ "attributable": [
+  false,
+  {
+   "moved": [],
+   "free": [
+    "10043a70",
+    "10060ac0",
+    "10060ef0",
+    "10061bf0",
+    "10063110",
+    "1008e4d0",
+    "10110700",
+    "10125360",
+    "1018a260",
+    "102160a0",
+    "10256f20",
+    "10265500",
+    "102671d0",
+    "10268e10",
+    "102dce64"
+   ]
+  }
+ ],
+ "shape": [
+  false,
+  [
+   "10043a70: a hazard claims 0 cast(s) but the text has none",
+   "10043a70: hazard says 1, text has 0",
+   "10060ac0: a hazard claims 0 cast(s) but the text has none",
+   "10060ac0: hazard says 1, text has 0",
+   "10060ef0: a hazard claims 0 cast(s) but the text has none",
+   "10060ef0: hazard says 1, text has 0",
+   "10061bf0: a hazard claims 0 cast(s) but the text has none",
+   "10061bf0: hazard says 1, text has 0"
+  ]
+ ],
+ "predicate": [
+  true,
+  []
+ ],
+ "can-fail": [
+  true,
+  []
+ ],
+ "no-drift": [
+  true,
+  []
+ ],
+ "compile": [
+  true,
+  []
+ ]
+}

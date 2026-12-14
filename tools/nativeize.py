@@ -2408,6 +2408,7 @@ _INT_OK_LOAD = re.compile(r'(?:xi_(?:ld8|ld16|ld32|ld64|ldf32|ldf64)|'
                           r'(?:\s+long)?\s*,)[^;]*\)$')
 
 
+
 def rebind_int_expr(e, types, depth=0):
     """PASS 60: is this expression provably a 32-bit guest integer value?
 
@@ -4860,6 +4861,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
 
         def _rebind(m):
             rhs = m.group(1).strip()
+            if rhs.startswith('='):
+                # belt and braces: a `==` that survived the pattern is not an assignment, and refusing the
+                # unit for it is how 18 rows were lost (PASS 127)
+                return m.group(0)
             if (rhs in types and types[rhs] == 'uint32_t') or _int_lit.match(rhs) \
                     or _loader.match(rhs):
                 return '%s = XI_CAST(%s, %s);' % (self_var, _self_ct, rhs)
@@ -4876,7 +4881,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             return m.group(0)
 
         _rebind.bad = None
-        rest = re.sub(r'(?<![\w>.])%s\s*=\s*([^;]+);' % re.escape(self_var), _rebind, rest)
+        # `=(?!=)`: the lookbehind kept `x->self =` out but not `self == 0x34u`, so a COMPARISON in a case was
+        # read as an assignment to the object, its "right-hand side" ran to the next semicolon, and the unit was
+        # refused for a value that was never assigned (PASS 127). The cast that first version also
+        # added is GONE: the shape arm caught it claiming work the shipped text does not contain, and
+        # every row compiles at both widths without it - a claim nobody can read in the file is not a
+        # claim.
+        rest = re.sub(r'(?<![\w>.])%s\s*=(?!=)\s*([^;]+);' % re.escape(self_var), _rebind, rest)
         if _rebind.bad is not None:
             return None, None, None, ('a block-entry case re-points self from something we cannot '
                                       'prove is an address value: %s' % _rebind.bad[:60])

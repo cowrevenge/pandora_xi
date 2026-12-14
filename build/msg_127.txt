@@ -1,0 +1,24 @@
+Pass 127 rule: the object rebind must not read a comparison as an assignment
+
+At the block-entry rebind site the object is rebound with re.sub on the pattern
+`(?<![\w>.])self\s*=\s*([^;]+);`. The lookbehind kept `x->self =` and `a.self =` out, but nothing kept a SECOND
+`=`: the case line `if (self == 0x34u)` matched, and the captured right-hand side ran to the next semicolon -
+`= 0x34u) { eax = in_eax; ...` - which is why the stored refusal quoted a fragment of the case body as if it were
+an assigned value. The rule could not prove that fragment was an address, so it refused the unit for a value that
+was never assigned. `=(?!=)` plus a return-unchanged bail-out if a captured rhs still begins with `=` makes the
+rule answer only real assignments.
+
+What the control did NOT let me ship: the first version also cast the object to uint32_t where a case compared it
+against a value, with a hazard to match. The shape arm caught it - `hazard says 1, text has 0` - because the
+region the cast was applied to is not the last word on those lines, and all fifteen rows compile at x64 and x86
+without it. A claim nobody can read in the shipped file is not a claim, so the cast and its helper are gone and
+only the guard remains.
+
+Measured: population 18 census rows; the misparse arm shows the pre-pass pattern capturing
+`= 0x34u)\n{\n eax = in_ea` where the shipping pattern captures only `g->ecx`; attributable as no-regression
+(0 regressions) because the class was stale - 15 of the 18 rows render classify-clean with the rule OFF too, and
+they are installed by this pass as FREE ships, not credited to the rule; shape, can-fail and no-drift PASS (68
+installed units including 25 gold render byte-identical both ways); compile 0 failures for the 15 released rows.
+The 3 rows still refused are refused by three other named classes - an indirect bridge with a literal target,
+`callee 0x10080dc0 not native yet (cow_cdecl)`, and `callee 0x102e1026 reads/writes machine registers` - which is
+recorded so the next pass starts from those, not from this sentence.
