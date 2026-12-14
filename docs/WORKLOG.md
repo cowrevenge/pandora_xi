@@ -6983,6 +6983,19 @@ on and off), compile (x64 and x86 for the 15 released rows).
 (classify clean AND compile ok at both widths) and the registry + hazard rows written the way `nativeize.py`'s own
 loop writes them.
 
+### Two more things the harness was doing to rows, found while judging those 15
+
+- **A fixed point that stops for want of rounds is not a fixed point.** Eight of the fifteen came back
+  `error / link_error` for `XiAtelBuff_fn_100956f0` - an installed unit, in the registry, reachable only through a
+  caller chain **five hops deep**. `link_closure` iterated `rounds=4`: it admitted the caller on the last round and
+  never scanned it. Measured directly: `rounds=4 -> 101 extras, symbol absent`,
+  `rounds=6 -> 102 extras, symbol present`, `rounds=8/12 -> 102` (converged). Raised to 12, which costs nothing
+  because the loop breaks as soon as nothing is admitted; all eight rows became `fail`.
+- **Two prover processes must not share a chunk namespace.** Judging the fifteen while the re-grade queue was
+  still running booked all fifteen as `nocompile / compile_blocked`; both processes wrote
+  `build/lift_pnx/lift_target_pnxc000.*` under the same tag. Run alone, the same rows give real verdicts. The
+  queue and any single-row experiment now take turns.
+
 ### Next
 
 The panel census is 3.5h stale and demonstrably wrong about this class, so it gets a `--reset` before the next

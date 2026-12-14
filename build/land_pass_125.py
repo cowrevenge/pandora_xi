@@ -20,8 +20,10 @@ block = '%s\n%s\n%s\n' % (BEGIN, body, END)
 
 t = open(DOC, encoding='utf-8').read()
 pat = re.compile(re.escape(BEGIN) + r'.*?' + re.escape(END) + r'\n?', re.S)
+# a lambda, not the string: re.sub reads backslash escapes in the REPLACEMENT, and this document is full of
+# them (`\w`, `\s`) - passing the block directly raised "bad escape \w" and left the section un-landed
 if pat.search(t):
-    t = pat.sub(block, t, count=1)
+    t = pat.sub(lambda _m: block, t, count=1)
     print('replaced the existing section for pass %s' % TAG)
 else:
     marks = [m.end() for m in re.finditer(r'<!-- PANDORA-PASS-\d+:END -->\n?', t)]
