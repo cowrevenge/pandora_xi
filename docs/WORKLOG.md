@@ -7730,11 +7730,19 @@ Nothing was loosened: no gate's decision changed, so no unit shipped and none st
 ### What the two classes now say about themselves
 
 - **crossing residue (7)**: `100dc210`, `101b40d0`, `101b4140`, `101b41a0`, `101b41f0`, `10306a9d`, `103165a8`
-  use `COW_IMG(0xX)` and plain guest reads/writes. `hand_cross_model` today knows `COW_AS(T, e)`,
-  `rd32(COW_ADDR_X)` (only for an address constant **this tree publishes**), `wr32(COW_ADDR_X, v)` and the
-  `offsetof` forms - all-or-nothing by design. So the next rule here is not "cross more shapes" in general; it is
-  to cross `COW_IMG(0xX)` when the address is one we name in `types/constants.h`, which keeps the same
-  evidence bar the `COW_ADDR_` branch already enforces.
+  use `COW_IMG(0xX)` and plain guest reads/writes. **Corrected the same pass, after reading the bodies** (the
+  note above first guessed "cross `COW_IMG` when we publish the address", and the text says otherwise):
+  in `101b41a0` the surviving tells are `COW_IMG(COW_ADDR_IME_RELEASE_RETURN_OPEN)` and
+  `COW_IMG(COW_ADDR_IME_RELEASE_RETURN_CLOSED)` used as the **target of an import call** - the model is calling
+  `ImmReleaseContext` through an IAT slot, and the unit's own evidence block names the imports that carry its
+  meaning. So these are not data addresses to publish; they are **guest calls in a hand-written model**, the same
+  shape as the 25 `guest plumbing left after rewrite` rows that pass 130 established need **shim hoisting**
+  (installed units are clean today only because their guest calls were hoisted out of the body into the judge
+  shim). `10306a9d` is the same conclusion from the other side: its residue is `box_get/box_set` and
+  `rd32(histogram + c0*4u)` - reads through a computed address, which a native body cannot do at all without a
+  buffer. The right campaign is therefore ONE piece of work, hoisting, covering 7 + 25 = 32 rows, not two
+  separate "cross more shapes" patches - and `hand_cross_model`'s all-or-nothing rule should stay exactly as it
+  is until then, because it is what stops a half-crossed model looking native when it is not.
 - **ambiguous entry (6)**: `101b3f70`, `102d7c47`, `102d8019`, `102d8161`, `102da1d8`, `102e7f5a` are
   hand-written models that factor helpers (`..._fcw_of`, `cow_vector4_dot_product`, `cow_face_matrix_cross_component`)
   next to their entry, and the adapter calls more than one of them. The existing tie-break - the entry is the one
