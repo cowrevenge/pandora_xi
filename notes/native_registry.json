@@ -64314,6 +64314,29 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10074180": {
+  "arg_types": [
+   "uint32_t",
+   "struct YmResourceFile *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "YmResourceFile_fn_10074180_10074180.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YmResourceFile_fn_10074180",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "100741e0": {
   "arg_types": [
    "unsigned char *",
@@ -169733,6 +169756,44 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10128740": {
+  "arg_types": [
+   "struct CTkMsgWinData *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMsgWinData_CTkMsgWinData_recreate_buffered_log_10128740.h",
+  "n_in": 14,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 5,
+  "name": "CTkMsgWinData_CTkMsgWinData_recreate_buffered_log",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10128830": {
   "arg_types": [
    "struct CTkMsgWinData *",
@@ -170008,6 +170069,23 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "101293f0": {
+  "arg_types": [
+   "struct CTkMsgWinData *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMsgWinData_fn_101293f0_101293f0.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CTkMsgWinData_fn_101293f0",
+  "ret": "u8",
+  "self": true,
+  "typed_class": true,
   "untyped_self": false
  },
  "10129490": {
@@ -216229,6 +216307,46 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1016a2d0": {
+  "arg_types": [
+   "uint32_t",
+   "struct KO *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "KO_fn_1016a2d0_1016a2d0.h",
+  "n_in": 12,
+  "n_outs": 6,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "KO_fn_1016a2d0",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
  },
  "1016b1d0": {
   "arg_types": [

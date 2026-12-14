@@ -1,0 +1,17 @@
+Pass 132 release: 4 units the far-offset typing released, and 6 net-clock units re-rendered on FrameNetClock
+
+Released through the station gate (classify clean AND compile ok at x64 AND x86), never by hand:
+  CTkMsgWinData_CTkMsgWinData_recreate_buffered_log_10128740, CTkMsgWinData_fn_101293f0,
+  KO_fn_1016a2d0, YmResourceFile_..._10074180.
+Each was refused for a not-typed reason with the typing rule off (build/control_farcap_132.py: ships 4 ON,
+0 OFF, 0 free ships), so all four are credited to the rule.
+
+Re-rendered through the station after the class rename: the six net-clock units (100dbe50, 100dc040,
+100dc060, 100dc080, 100dc090, 100dc150). Their headers now declare typedef struct FrameNetClock
+PnxFrameNetClock instead of a tag that no longer exists; the alias name the bodies use is unchanged. All
+six classify clean and compile at both widths, so no installed unit was left naming a struct the
+generator does not emit.
+
+types/HAZARDS.csv refreshed the way nativeize writes it (drop the touched entries, append fresh), and
+notes/native_registry.json records the new rows. Native 20,747 -> 20,751 of 21,505; judged gold stays a
+separate number at 4,852.
