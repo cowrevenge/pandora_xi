@@ -1,5 +1,5 @@
 {
-  "class": "pass 128 priced two classes from a fresh panel and shipped neither (register-named callee parameters are a name game; the 61-row guest-plumbing class is rt_call_indirect x48 + rt_cpuid x27 and needs a semantic crossing each); pass 129 disproved a suspected regression in the pass-126 rule with its own switch (+2 native free ships)",
+  "class": "pass 130 established that the 20-row rt_call_indirect class is a missing shim-hoisting path, not a missing name (a unit body that still makes a guest call is not native typed C, and the classifier is right); pass 129 disproved the pass-126 regression with the rule switch",
   "native_delta": 2,
   "gold_delta": 6,
   "x64_before": 0,
@@ -10,7 +10,8 @@
   "measured": {
     "pass128": "57-row machine-registers class splits 10 argN / 6 register-shaped / 5 arbitrary Ghidra names - no single rule, and binding eax0 or edx_after_call by name would be a guess; 61-row guest-plumbing class is dominated by rt_call_indirect (48 mentions) and rt_cpuid (27), both semantic crossings, recorded not rushed.",
     "pass129": "four gold rows lost verified right after the judge queue ran, and the suspect was my own pass-126 registry widening (extra objects in the chunk could hide the poisoned shim). Re-graded each row twice with PNX_CANDIDATES=copied and clearing the cached chunk: gold, verified=True, identical blocks/clean BOTH ways, and lc+0 - the rule was never in the path. The real cause was the prover race recorded in pass 127 (queue and single-row batch sharing build/lift_pnx under the pnx tag). Trusted 4,857 -> 4,861, board judged gold 4,848 -> 4,852.",
-    "queue": "12,152 rows judged this window (from 12,009); store {'fail': 7057, 'gold': 4880, 'error': 71, 'silver': 51, 'timeout': 38, 'nocompile': 35}."
+    "queue": "12,152 rows judged this window (from 12,009); store {'fail': 7057, 'gold': 4880, 'error': 71, 'silver': 51, 'timeout': 38, 'nocompile': 35}.",
+    "pass130": "the tempting rename (xi_call_indirect in xi_native.h, the pass-121 pattern) was tested against the shipping classifier: every cow_/xi_ spelling of the indirect call still leaves a guest call in the body, while installed units are clean because their guest calls were hoisted into the judge shim. So the fix is to extend the hoisting path to rt_call_indirect(g, expr) sites, not to rename the helper. rt_cpuid (27 rows) is the same shape of problem."
   },
   "findings": "The two most valuable outcomes of the window were both negative results that saved future work. Pricing a class before writing a rule stopped a guess: the machine-registers family looks like one sentence and is three unrelated questions, and the tempting fix (bind a parameter named eax0 to eax) has no evidence behind it for old_ebx, target_byte or r. And when four certified gold rows wobbled, the switch the control had already forced me to build in pass 126 answered the question in one run instead of a refactor: the rule was innocent and the cause was the prover race I had documented two passes earlier. Serialise anything that touches the chunk directory; suspect your own harness last and prove it with the switch.",
   "choices": "Left both 128 classes unshipped with their measurements in the worklog rather than ship a name-matching rule for ~6 units. Did not treat uncertified gold as lost - the board counts only verified rows, so re-grading serially was the fix and no number was hand-restored. Kept native and judged gold as two separate numbers on the board.",
@@ -25,7 +26,7 @@
     "x86_errors": 0,
     "units_on_disk": 20925
   },
-  "next": "The two named crossings are the next real native levers: rt_call_indirect (20 rows in one shape; vendor runtime.c defines it as void rt_call_indirect(Guest*, uint32_t target)) and rt_cpuid (27) - each needs a native spelling the classifier tolerates plus a control. Then 58 esp (needs the esp-as-a-value redesign, priced in pass 122), 34 indirect-bridge targets, 31 arity, 16 no-cow_fn, 13 writes to [sp0]. Judge queue: 71 error + 35 nocompile rows still unexplained; ~9,300 installed rows never judged.",
+  "next": "Implement shim hoisting for rt_call_indirect(g, <expr>) (20 rows) in the same place that hoists a cow_thiscall site, with the seven-arm control and installed-gold no-drift (a shim change touches every judged row). Then rt_cpuid (27, also an open judge-model question on the disassembly side), 58 esp (needs the esp-as-a-value redesign), 34 indirect-bridge targets, 31 arity, 16 no-cow_fn, 13 writes to [sp0]. Judge queue: 71 error + 35 nocompile unexplained, ~9,300 installed rows never judged.",
   "recorded_at": "2026-12-14 11:54 JST",
-  "recorded_at_commit": "06827857"
+  "recorded_at_commit": "848fea1a"
 }

@@ -11,6 +11,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 96.5% native, 22.6% judged gold
@@ -47,13 +48,14 @@ Biggest blockers (top 6, units each): guest call: bridge target not native yet 3
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 128 priced two classes from a fresh panel and shipped neither (register-named callee parameters are a name game; the 61-row guest-plumbing class is rt_call_indirect x48 + rt_cpuid x27 and needs a semantic crossing each); pass 129 disproved a suspected regression in the pass-126 rule with its own switch (+2 native free ships), +2 native, +6 gold, x64 errors 0 -> 0
+Last pass: pass 130 established that the 20-row rt_call_indirect class is a missing shim-hoisting path, not a missing name (a unit body that still makes a guest call is not native typed C, and the classifier is right); pass 129 disproved the pass-126 regression with the rule switch, +2 native, +6 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
 sabotage control. Compiled is a third: x64 20,925 ok / 0 fail, x86 20,925 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
