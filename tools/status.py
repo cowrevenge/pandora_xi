@@ -450,7 +450,12 @@ def install(board_text):
         pre = '\n'.join(lines[:i + 1])
         rest = '\n'.join(lines[i + 1:])
     open(README, 'w', encoding='utf-8', newline='\n').write(
-        pre + '\n' + BEGIN + '\n\n' + board_text + '\n\n' + END + '\n' + rest)
+        # PASS 143: the board sits RIGHT UNDER the first line, as the brief specifies. The old form kept
+        # whatever blank lines `pre` and `rest` already carried and added two more of its own on every run,
+        # so after hundreds of runs the README had grown ~110 empty lines around the board and the title was
+        # 25 lines away from it. Trim both sides to their content, then separate with exactly one blank line.
+        pre.rstrip('\n') + '\n\n' + BEGIN + '\n\n' + board_text.rstrip('\n') + '\n\n' + END
+        + '\n\n' + rest.lstrip('\n'))
     return len(board_text.splitlines())
 
 

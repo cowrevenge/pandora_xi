@@ -1,139 +1,48 @@
 # Pandora XI
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 97.2% native, 22.6% judged gold
 
-x64 DLL: LINKED (22,398 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,078 units on disk)
+x64 DLL: LINKED (22,404 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,081 units on disk)
 
 ```
-native   ###################.  97.2%  20,900 / 21,505 functions
+native   ###################.  97.2%  20,903 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,900 | 97.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,903 | 97.2% |
 | of which judged gold | 4,852 | 23.2% |
-| compiled x64, not judged yet | 16,226 | 75.5% |
+| compiled x64, not judged yet | 16,229 | 75.5% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 605 | 2.8% |
+| still vendor lift, not native yet | 602 | 2.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,078 |
-| Registry entries (what nativeize shipped) | 21,078 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,081 |
+| Registry entries (what nativeize shipped) | 21,081 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,355 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 378,371 |
+| HAZARDS.csv rows | 378,768 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 309 | esp used beyond a push or a slot 58 | guest plumbing left after rewrite 57 | callee 0x10118db0 reads/writes machine registers 51 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | no cow_fn_<e>(Guest*) body 18
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 142 made bridge_surplus_ceiling answer a callee header that MIXES plain positional parameters with arg_0xN stack words (it refused 30 of the 36 readable ones), so the literal-target indirect-bridge class fell 36 -> 20 and 13 units shipped. x64 errors 0, +13 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 143: callee_never_writes_reg stopped treating an assignment to a LOCAL variable named <reg> as a write to the machine register. In a NATIVE unit the only channels to a register at return are out_<reg> (shim-marshalled) and the return value, so a bare `eax = ...` cannot be one. Largest single rule release of the grind: +57 native, x64 errors 0, +57 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,078 ok / 0 fail, x86 21,078 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,081 ok / 0 fail, x86 21,081 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 A complete rewrite and homage 64-bit game engine designed for LandSandBoat.
 
