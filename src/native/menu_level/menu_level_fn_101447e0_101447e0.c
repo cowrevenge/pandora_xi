@@ -1,0 +1,29 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101447e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_level_fn_101447e0_101447e0.h"
+
+uint32_t menu_level_fn_101447e0(struct menu_level *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx)
+{
+const uint32_t b = (self->field_0x10);
+
+    if (b == 0u)
+    {
+        /* mov al, byte ptr [ecx + 0x10] leaves the upper 24 bits of eax unchanged. */
+        return (in_eax & 0xFFFFFF00u) | (b & 0xFFu);
+    }
+
+    {
+        const uint32_t arg = (uint32_t)(uintptr_t)(self) + 0x18u;
+        const uint32_t this = (self->field_0x8);
+
+        /* Match the register state at the original call site. */
+        *out_eax = arg;
+        *out_ecx = this;
+
+        ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)(arg);
+
+        /* eax and edx are whatever the callee left in them. */
+        return in_eax;
+    }
+    return 0u;
+}

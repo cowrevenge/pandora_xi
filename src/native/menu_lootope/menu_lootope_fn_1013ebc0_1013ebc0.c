@@ -1,0 +1,37 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013ebc0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "menu_lootope_fn_1013ebc0_1013ebc0.h"
+
+uint32_t menu_lootope_fn_1013ebc0(struct menu_lootope *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+uint8_t b = (self->field_0x10);
+
+    /* mov al, byte ptr [ecx + 0x10] */
+    eax = (eax & 0xFFFFFF00u) | (uint32_t)b;
+
+    /* test al, al / je */
+    if (b == 0)
+    {
+        *out_edx = in_edx;   /* original leaves edx unchanged on this path */
+        return eax;
+    }
+
+    /* lea eax, [ecx + 0x14] */
+    eax = (uint32_t)(uintptr_t)(self) + 0x14u;
+
+    /* mov ecx, dword ptr [ecx + 8] */
+    uint32_t new_ecx = (self->field_0x8);
+
+    /* Set registers exactly as the original does before the call. */
+    *out_eax = eax;
+    *out_ecx = new_ecx;
+
+    /* push eax / call 0x10118f70 (thiscall, callee pops 1 stack argument) */
+    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)(eax);
+
+    /* edx is whatever the callee leaves; on the no-call path it was unchanged. */
+    *out_edx = in_edx;
+
+    return in_eax;
+    return eax;
+}
