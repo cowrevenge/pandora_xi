@@ -1,0 +1,39 @@
+Pass 160: model rd64 in the accessor path, the read twin of the modelled wr64, +7 native
+
+The station rewrites guest memory accesses from tables keyed on the op names - OPW (:42),
+READ_OPS (:45), the read map _LD (:4062), the frame widths _W (:4068), LDST (:5117) and the C type
+map OPC (:5123). Every one of them lists rd8, rd16, rd32, rdf32, rdf64, rdf80 and NOT rd64, while
+the write side has had wr64 for a long time (the SIMD comment at :4882 says so out loud: wr64 is
+left alone because "the existing accessor path already turns into xi_st64"). So a unit that merely
+READ a 64-bit field was never a rewrite candidate: the call survived, the leftover gate's own tell
+(\brd\d+\() saw it, and the row was refused with 'rd/wr field access'.
+
+Nothing is invented. The vendor definition is runtime/guest.h:94
+
+    RT_INLINE uint64_t rd64(uint32_t a)
+    { COW_MEM_TICK(); COW_MEM_READ(a); uint64_t v; memcpy(&v, GUEST_PTR(a), 8); return v; }
+
+and our native form already exists and is already shipped: src/native/include/xi_native.h:166
+
+    static inline uint64_t xi_ld64(const unsigned char *p)
+    { uint64_t v; memcpy(&v, p, sizeof v); return v; }
+
+so the rule adds the table entries that route rd64 to xi_ld64, and also gives rd64 to the
+hand-written guards that ask "is there a guest access here" (_MACHINE_CHANNEL143 :1200,
+_ESP_MEMOP :2594) - those omissions were the FAIL-OPEN direction, a guest read slipping past a
+guard meant to catch it. The SIMD branch (:4885, which renames rd64 to pnx_ld64 for vector units)
+is untouched, so vector units keep the path they were judged on.
+
+Seven arms, all pass (build/control_ld64_160.py, build/control_ld64_160.json): population 9
+live-census rows carrying a raw rd64(; attributable gained 7 (100193b0, 10019430, 10019480,
+10071fc0, 100e7660, 10268410, 10268490), free 0, held 2 - 102750b0 by the callee x87-state branch
+and 102fb8c0 by the esp walk, both listed with their real cause rather than forced. OFF is this
+patch's own hunks reversed in memory and imported as a second module, so it is the pre-pass station
+by construction. Predicate asked the SHIPPING matcher find_accesses: ON it returns rd32 AND rd64,
+OFF only rd32, and a line with no guest access returns nothing - it can say NO. can-fail 40 census
+rows, 1 clean OFF, 0 moved. no-drift 40 installed units byte-identical. compile 7/7 at x64 AND x86
+with classify clean and include-ok.
+
+Released 7 (three of them typed-class units: CXiTimer, YmResource, YkWndFriendMain). HAZARDS.csv
+keeps 382,681 and writes 43 fresh. Board: native 20,959 / 21,505 = 97.5%, x64 errors 0,
+pointer-width 0, x86 errors 0, judged gold 4,852.

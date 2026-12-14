@@ -13903,6 +13903,77 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "100193b0": {
+  "arg_types": [
+   "uint32_t",
+   "struct CXiTimer *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "CXiTimer_CXiTimer_update_high_resolution_100193b0.h",
+  "n_in": 5,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CXiTimer_CXiTimer_update_high_resolution",
+  "ret": "f64",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10019430": {
+  "arg_types": [
+   "uint32_t",
+   "struct CXiTimer *",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "CXiTimer_CXiTimer_get_elapsed_ticks_10019430.h",
+  "n_in": 2,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CXiTimer_CXiTimer_get_elapsed_ticks",
+  "ret": "f64",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10019480": {
+  "arg_types": [
+   "struct CXiTimer *",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CXiTimer_CXiTimer_get_elapsed_seconds_10019480.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CXiTimer_CXiTimer_get_elapsed_seconds",
+  "ret": "f64",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10019490": {
   "arg_types": [
    "unsigned char *",
@@ -63861,6 +63932,23 @@
   "ret": "u32",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "10071fc0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmResource_YmResource_read_members_10071fc0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmResource_YmResource_read_members",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "10071fd0": {
@@ -125455,6 +125543,23 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "100e7660": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndFriendMain_fn_100e7660_100e7660.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YkWndFriendMain_fn_100e7660",
+  "ret": "void",
+  "self": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "100e7670": {
@@ -369213,6 +369318,34 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10268410": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CSourcePosition_get_Duration_10268410.h",
+  "n_in": 4,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CSourcePosition_get_Duration",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10268450": {
   "arg_types": [
    "unsigned char *",
@@ -369238,6 +369371,34 @@
   "n_stack": 2,
   "name": "CSourcePosition_put_CurrentPosition",
   "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "10268490": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CSourcePosition_get_StopTime_10268490.h",
+  "n_in": 4,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CSourcePosition_get_StopTime",
+  "ret": "u32",
   "self": true,
   "typed_class": false,
   "untyped_self": true
@@ -455896,6 +456057,38 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "10316efb": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "fn_10316efb_10316efb.h",
+  "n_in": 6,
+  "n_outs": 5,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "fn_10316efb",
+  "ret": "f64",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10316fca": {
   "arg_types": [

@@ -39,10 +39,15 @@ STACK_ARG = re.compile(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=\s*rd32\(\s*(?:g->
 RET_WRITE = re.compile(r'^\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);\s*$')
 READS = re.compile(r'\b(rdf32|rdf64|rdf80|rd8|rd16|rd32)\(\s*([^,()]*)\)')
 WRITES = re.compile(r'\b(wrf32|wrf64|wrf80|wr8|wr16|wr32|wr64)\(\s*([^,()]+?)\s*,\s*(.*?)\)\s*;')
-OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8, 'rdf80': 10,
+# PASS 160: `rd64` joins the read set. The write twin has been modelled for a long time
+# (wr64 -> xi_st64; the SIMD comment at :4882 says so), and the vendor's rd64
+# (runtime/guest.h:94) is an 8-byte memcpy load, which is exactly xi_ld64
+# (src/native/include/xi_native.h:166). Until now rd64 was not a rewrite candidate at all,
+# so a unit that merely read a 64-bit field survived to the leftover gate and was refused.
+OPW = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rd64': 8, 'rdf32': 4, 'rdf64': 8, 'rdf80': 10,
        'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8, 'wrf80': 10}
 WRITE_OPS = {'wr8', 'wr16', 'wr32', 'wr64', 'wrf32', 'wrf64', 'wrf80'}
-READ_OPS = {'rd8', 'rd16', 'rd32', 'rdf32', 'rdf64', 'rdf80'}
+READ_OPS = {'rd8', 'rd16', 'rd32', 'rd64', 'rdf32', 'rdf64', 'rdf80'}
 ACCESS_OPS = tuple(sorted(WRITE_OPS | READ_OPS))
 CAST = re.compile(r'^\(\s*(?:(?:const|unsigned|signed|volatile)\s+)*'
                   r'(?:uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t|'
@@ -1197,7 +1202,7 @@ OVERSUPPLY_MAX = 8                # a bigger disagreement is a mis-read of the s
 TAIL_LOCAL_WRITES = (os.environ.get('PNX_TAIL_LOCAL_WRITES') or '1') != '0'
 # what would still let a callee touch the machine: the guest model itself, or a guest accessor we have not
 # rewritten away. If any of this survives in the unit's text, the local-assignment leniency is off.
-_MACHINE_CHANNEL143 = re.compile(r'\bg\s*->|\bGuest\s*\*|\brd(?:8|16|32|rdf32|rdf64)\s*\('
+_MACHINE_CHANNEL143 = re.compile(r'\bg\s*->|\bGuest\s*\*|\brd(?:8|16|32|64|rdf32|rdf64)\s*\('
                                  r'|\bwr(?:8|16|32|rdf32|rfrf64)\s*\(|COW_IMG|\bsp0\b|\bcow_call_')
 # PASS 142: bridge_surplus_ceiling used to refuse a callee whose header mixes plain positional parameters with
 # `arg_0xN` stack words. The ceiling only asks the HIGHEST word the callee could read, and the two spellings
@@ -2591,7 +2596,7 @@ def const_int(txt):
 # ESP, and a value that is not affine over the entry esp (a load, a call, a multiply - the alloca
 # family, where the frame size is a runtime number) stays UNKNOWN and keeps refusing.
 ESP_UNKNOWN = None
-_ESP_MEMOP = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)\s*\(')
+_ESP_MEMOP = re.compile(r'\b(?:rd8|rd16|rd32|rd64|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)\s*\(')
 _ESP_WRITE = re.compile(r'^\s*g->esp\s*(=|\+=|-=)\s*([^;]+);\s*(?:/\*.*\*/\s*)?$')
 _ESP_DECL = re.compile(r'^\s*(?:const\s+)?(?:uint32_t|uintptr_t|int|unsigned)\s+(\w+)\s*=\s*'
                        r'([^;]+);\s*$')
@@ -4059,13 +4064,13 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     frame_span = [0, 0]                      # bytes of buffer we actually need
     frame_used = [False]
     hazards_frame = []
-    _LD = {'rd8': 'xi_ld8', 'rd16': 'xi_ld16', 'rd32': 'xi_ld32',
+    _LD = {'rd8': 'xi_ld8', 'rd16': 'xi_ld16', 'rd32': 'xi_ld32', 'rd64': 'xi_ld64',
            'rdf32': 'xi_ldf32', 'rdf64': 'xi_ldf64', 'rdf80': 'xi_ld80'}
     _ST = {'wr8': 'xi_st8', 'wr16': 'xi_st16', 'wr32': 'xi_st32', 'wr64': 'xi_st64',
            'wrf32': 'xi_stf32', 'wrf64': 'xi_stf64', 'wrf80': 'xi_st80'}
     _CT = {'wr8': 'uint8_t', 'wr16': 'uint16_t', 'wr32': 'uint32_t', 'wr64': 'uint64_t',
            'wrf32': 'float', 'wrf64': 'double', 'wrf80': 'double'}
-    _W = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rdf32': 4, 'rdf64': 8, 'rdf80': 10,
+    _W = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'rd64': 8, 'rdf32': 4, 'rdf64': 8, 'rdf80': 10,
           'wr8': 1, 'wr16': 2, 'wr32': 4, 'wr64': 8, 'wrf32': 4, 'wrf64': 8, 'wrf80': 10}
 
     _lines = rest.splitlines()
@@ -5114,15 +5119,15 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                              % _self_ct)
 
 
-    LDST = {'rd8': 'ld8', 'rd16': 'ld16', 'rd32': 'ld32', 'rdf32': 'ldf32', 'rdf64': 'ldf64',
-            'rdf80': 'ld80',
+    LDST = {'rd8': 'ld8', 'rd16': 'ld16', 'rd32': 'ld32', 'rd64': 'ld64',
+            'rdf32': 'ldf32', 'rdf64': 'ldf64', 'rdf80': 'ld80',
             'wr8': 'st8', 'wr16': 'st16', 'wr32': 'st32', 'wr64': 'st64',
             'wrf32': 'stf32', 'wrf64': 'stf64', 'wrf80': 'st80'}
     # the C type an access of a given width means, so a pointer parameter can be read through
     # the right type instead of always as a uint32_t
-    OPC = {'rd8': 'uint8_t', 'rd16': 'uint16_t', 'rd32': 'uint32_t', 'rdf32': 'float',
-           'rdf64': 'double', 'wr8': 'uint8_t', 'wr16': 'uint16_t', 'wr32': 'uint32_t',
-           'wr64': 'uint64_t', 'wrf32': 'float', 'wrf64': 'double'}
+    OPC = {'rd8': 'uint8_t', 'rd16': 'uint16_t', 'rd32': 'uint32_t', 'rd64': 'uint64_t',
+           'rdf32': 'float', 'rdf64': 'double', 'wr8': 'uint8_t', 'wr16': 'uint16_t',
+           'wr32': 'uint32_t', 'wr64': 'uint64_t', 'wrf32': 'float', 'wrf64': 'double'}
 
     def deref(expr, want_write=False, op='rd32'):
         """Rewrite one guest access expression. Returns (text, why)."""
