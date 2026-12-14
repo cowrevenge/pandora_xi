@@ -103,7 +103,6 @@ entry,live_why
 100ac310,the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its declaration)
 100b7af0,"callee 0x10035bc0 reads/writes machine registers (n_in 12, n_outs 6): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
 100cbde0,callee 0x102d8019 not native yet (cow_stdcall)
-100cff40,SHIPS
 100d7450,the body reads the register esi with nothing declaring it before the use (a pass removed or never emitted its declaration)
 100d7510,callee 0x100d7450 not native yet (cow_cdecl)
 100d8520,"guest plumbing left after rewrite: image global COW_IMG,guest call helper,guest call (tail call),bare Guest pointer g ~ left: image global COW_IMG[ if (cow_stdcall(g, COW_IMG(WSA_FD_IS_SET), 2, s, set) == 0u) ] | guest call helper[), (uint32_t)(0u)); cow_stdcall(g, w.release_mutex, 1, xi_ld32(XI_PTR(unsign] | guest call (tail call)[32(pnx_sp0 + (0))); cow_tailcall(g, COW_IMG(CRT_ENDTHREAD), last, handles, e] | waits: call target w.release_mutex not resolvable (cow_stdcall) | call target (XI_GLOBAL(uint32_t, IAT_WAIT_MULTIP not resolvable (cow_stdcall) | call target (XI_GLOBAL(uint32_t, IAT_SOCKET)) not resolvable (cow_stdcall) | call target (XI_GLOBAL(uint32_t, IAT_CONNECT)) not resolvable (cow_stdcall) | call target w.closesocket not resolvable (cow_stdcall) | call target (XI_GLOBAL(uint32_t, IAT_SELECT)) not resolvable (cow_stdcall)"
@@ -119,7 +118,6 @@ entry,live_why
 100eadf0,callee 0x100fc3b0 not native yet (cow_cdecl)
 100eb040,"writes [sp0], the return address"
 100eb2b0,callee 0x100fc3b0 not native yet (cow_cdecl)
-100ef4c0,SHIPS
 100f9b20,callee 0x100fc3b0 not native yet (cow_cdecl)
 100fa050,callee 0x100e8440 not native yet (cow_cdecl)
 10109180,"guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image global COW_IMG[(self + (0), (uint32_t)(COW_IMG(COW_TEXT_VTABLE))); cow_thiscall(g, COW_IMG(] | guest call helper[COW_TEXT_VTABLE))); cow_thiscall(g, COW_IMG(COW_TEXT_CLEAR), self, 0); c] | bare Guest pointer g[LE))); cow_thiscall(g, COW_IMG(COW_TEXT_CLEAR), self, 0); cow_thiscall(g] | waits: call target COW_IMG(COW_TEXT_CLEAR) not resolvable (cow_thiscall) | call target COW_IMG(COW_TEXT_FORMAT_INT) not resolvable (cow_thiscall)"

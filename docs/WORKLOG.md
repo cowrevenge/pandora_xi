@@ -9080,6 +9080,74 @@ native 20,940 → **20,944** (+4), x64 errors **0**, pointer-width warnings **0*
 
 <!-- PANDORA-PASS-153:END -->
 
+<!-- PANDORA-PASS-155:BEGIN -->
+## Pass 155 — a bridge call's arity is bounded by the callee's declared parameter list
+
+**Class taken:** the two rows still held at the release gate — `100cff40` and `100ef4c0` —
+which the compiler rejected with `too many arguments to function call, expected 13, have 17`
+and `expected 2, have 3`.
+
+### Why pass 154 looked inert, and what that taught
+
+Pass 154 shipped this same patch and its control reported *gained 0*, so I reverted it rather
+than ship dead code. The control was measuring the wrong quantity: these rows have **always
+rendered classify-clean** — they are held by the **compile** gate. A control that compares
+renders can never see this rule work.
+
+Before re-writing anything I established which of three explanations was true
+(`build/where155.py`, which instruments the station and logs the numbers the guard sees):
+the hunk was on the right emitter, the header **was** readable, and the guard **would** trim
+(`_conv=17, header=13`). So the patch was fine and the instrument was blind. The lesson is
+narrower and more useful than "re-run it": *the arm must measure the gate that actually holds
+the row* — render-cleanliness here, compile elsewhere.
+
+### The rule
+
+The bridge emitter builds the call as `'%s(%s)' % (ent['name'], ', '.join(_conv))` from
+whatever `conv_args` returned. Passes 150/152 gave the **positional helper** family the right
+to be bounded by the callee's own declaration; the bridge emitter never got the matching
+check. Now it does: if the callee's header is readable and the emitted list is longer than
+the declared parameter list by at most `OVERSUPPLY_MAX`, pass the leading declared count.
+Fail-closed in every other case — no header or a fail-closed header shape leaves the row
+exactly as it was — and only the **trailing** surplus is dropped, because the head carries
+the object and the entry selector the callee must receive.
+
+The alignment was verified before shipping (`build/align_150.py`): the leading 13 arguments
+of the 17 are position-by-position `self`, the stack words, the register slots, the x87
+plumbing, then `&pnx_callee_eax`/`&pnx_callee_edx` at the header's own `out_` positions — and
+`[13..16]` have **no parameter at all**. That is what the compiler was objecting to.
+
+### Evidence
+
+- **population / attributable** — 2 rows fail to compile with the rule out (with the arity
+  error *specifically*) and pass with it in.
+- **shape** — `100cff40`: emitted 17 → now **13**, header **13**; `100ef4c0`: 3 → **2**,
+  header **2**; each carries the hazard naming the callee and the dropped words.
+- **predicate** — with the header forced to `None`, **both rows fail to compile again**: the
+  declaration admits them, not a widened cap.
+- **can-fail / no-drift** — 250 installed units and 120 installed **GOLD** renders: identical
+  text both ways. The rule is inert for everything already shipped.
+- **compile** — 2/2 at **x64 and x86**.
+
+One arm failed first for a reason worth recording: `attributable` asserted on the compiler's
+message while I had truncated the error string to 90 characters — and clang's message begins
+with the file path, so the phrase `too many arguments` fell outside the slice. The arm was
+wrong, not the rule.
+
+### Numbers
+
+native 20,944 → **20,946** (+2), x64 errors **0**, pointer-width warnings **0**, x86 errors
+**0**, DLL **LINKED**. Judged gold **4,852**, unchanged, still a separate number. Census
+383 → **381** rows to ask.
+
+### Next
+`101a1580` (undeclared `dest`) and `102d2840` (array passed where the callee declares
+`uint32_t`) are the last two gate-held rows, one row each — small classes, so each needs a
+population check against the census before it earns a rule. Then the 5-row `writes machine
+edx` and 7-row `negative offset on self` classes.
+
+<!-- PANDORA-PASS-155:END -->
+
 
 
 
