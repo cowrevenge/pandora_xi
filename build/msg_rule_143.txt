@@ -1,0 +1,33 @@
+Pass 143 rule: in a NATIVE callee unit a local assignment is not a machine-register write
+
+callee_never_writes_reg (the pass-88 proof that lets a tail call keep a register this unit owes) refused when
+the callee's body assigned a variable named <reg>:
+
+    if re.search(r'(?<![\w.])' + reg + r'\s*(?:[-+*/%|&^]?|<<|>>)=', t): return False
+
+That predates the contract it now sits on top of. A unit that reached src/native is NATIVE - the classifier
+rejects Guest*, g->, rd32/wr32, COW_IMG, sp0 - and in such a unit there are exactly two channels by which a
+value can be in a machine register when the callee returns: an out_<reg> parameter (which the shim marshals
+back into the Guest) and the return value, which the tail path answers separately from the registry's ret.
+A bare `eax = xi_ld32(...)` is a plain local that dies with the frame. Treating it as a write is not
+conservatism, it is a category error: it blames a machine effect on the one spelling that cannot have one.
+
+Still narrow, because the leniency is available only to a unit with NO remaining channel: if the text contains
+g->, Guest*, a rd/wr accessor, COW_IMG, sp0, or a cow_call_ helper, the proof returns False exactly as before,
+and out_<reg> itself is still checked first. PNX_TAIL_LOCAL_WRITES=0 restores the old refusal word for word.
+
+Measured (build/tailouts_143.py, tailouts2_143.py, tailouts3_143.py): 60 live rows carry the refusal. Before,
+71 (row, register) pairs died on the assignment test and 0 on a tooling gap, so the refusal was entirely this
+test. Asking the SHIPPING function after the change: 126 of 126 (row, register) pairs are proved and all 60
+rows have every owed register covered by one of the three authorities (declared out_, callee return for eax,
+never-written). The judge stays the final referee, and the pass-88 hazard still records which registers the
+callee does not write.
+
+Probe bug worth remembering (the shipping code already carries the scar tissue at nativeize.py:2160): building
+that regex with %-formatting raises 'not enough arguments for format string' because the character class
+contains a literal %. Use concatenation.
+
+Control arms in build/control_taillocals_143.py: population, predicate (sabotage a real callee with g-><reg>,
+*out_<reg>, a guest read - the proof must still say NO), attributable (in-process gate, per the pass-142 lesson
+that driving install_127 over already-installed rows renders nothing), nodrift (sampled on units whose vendor
+lift actually contains cow_tailcall, plus a random sample), compile at both widths.

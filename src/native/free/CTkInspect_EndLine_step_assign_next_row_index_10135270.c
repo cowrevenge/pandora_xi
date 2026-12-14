@@ -1,0 +1,39 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135270.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "CTkInspect_EndLine_step_assign_next_row_index_10135270.h"
+#include "CTkInspect_do_Rebuild_10134f00.h"
+#include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "YmSePlayWindowSelect_10037e90.h"
+
+void CTkInspect_EndLine_step_assign_next_row_index(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    unsigned char pnx_frame[72];
+    memset(pnx_frame, 0, sizeof pnx_frame);
+    unsigned char *const pnx_sp0 = pnx_frame + 32;
+uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    if (xi_ld8(self + (4)) != 0u) goto L_101352b9;
+    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781bcu))) + (28)) != 1u) goto L_101352b9;
+    eax = (XI_GLOBAL(uint32_t, 0x105781bcu));
+    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    (CTkInspect_do_Rebuild(0xffffu, 2u, eax, 0u, 0u, 0u), 0u);
+    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781bcu))) + (28), (uint32_t)(2u));
+    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781bcu))) + (8));
+    *out_eax = t1;
+    t2 = (XI_GLOBAL(uint32_t, 0x105781bcu));
+    t3 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, t2, &pnx_callee_edx), 0u);
+    t4 = in_ecx;
+    t5 = in_edx;
+    *out_edx = t5;
+    YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t4, t5, 0u, t5, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return;
+L_101352b9: ;
+    return;
+}
