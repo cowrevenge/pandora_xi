@@ -459014,6 +459014,35 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1031ad51": {
+  "arg_types": [
+   "uint32_t",
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "free_fFEXP_1031ad51_1031ad51.h",
+  "n_in": 7,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_fFEXP_1031ad51",
+  "ret": "f64",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "1031adb8": {
   "arg_types": [
    "uint32_t",
@@ -459326,6 +459355,25 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1031b180": {
+  "arg_types": [
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "free_twoToTOS_1031b180_1031b180.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_twoToTOS_1031b180",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1031b195": {
   "arg_types": [
@@ -460613,6 +460661,48 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1031de3a": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "free_ctrandisp2_1031de3a_1031de3a.h",
+  "n_in": 16,
+  "n_outs": 7,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "free_ctrandisp2_1031de3a",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1031df6b": {
   "arg_types": [

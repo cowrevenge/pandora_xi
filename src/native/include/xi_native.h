@@ -403,6 +403,20 @@ static inline double xi_faddp(double dest, double src)    /* faddp st(i), st(0) 
     }
     return dest + src;
 }
+/* PASS 164: FSCALE, transcribed line for line from the vendor's layout/cow_rise.h:153 (read only),
+ * where the vendor's own one-line comment above it is the single word FSCALE:
+ *     static inline double cow_fscale(double x, double s) { return ldexp(x, (int)trunc(s)); }
+ * It is PURE - two doubles in, one double out, no Guest and no memory - which is the pass-90 test
+ * for admitting a helper here (see xi_faddp above), and why admitting it cannot change any other
+ * unit. FSCALE is `x * 2^trunc(s)`: the vendor truncates the SOURCE with trunc() and casts to int
+ * before ldexp, and that cast is what makes an infinite or NaN source take the ldexp answer for a
+ * huge exponent rather than the arithmetic one, so it is kept exactly as written and not "simplified"
+ * to a pow() call. <math.h> is included at the top of this header. */
+static inline double xi_fscale(double x, double s)     /* fscale: x * 2^trunc(s) */
+{
+    return ldexp(x, (int)trunc(s));
+}
+
 #endif /* XI_NATIVE_X87_MODEL */
 
 #ifndef XI_NATIVE_TRAP

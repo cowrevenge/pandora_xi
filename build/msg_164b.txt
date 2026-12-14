@@ -1,0 +1,47 @@
+Pass 164: FCOM and FSCALE, the two pure x87 helpers the table was missing (+3 native)
+
+Two arms, one class (the x87 table, pass 158 lineage). After pass 163 the chooser left only
+measured-dead buckets as big classes (44 symbolic esp, 43 on a callee with no vendor lift, 22
+literal-target bridge, 13 [sp0]), so the target was 4 rows refused for fcom and 2 for cow_fscale.
+
+FCOM. The vendor says what the instruction does (runtime/guest.h:219-226): it sets c3/c2/c0 from a
+three-way compare of two doubles and nothing else - and this tree ALREADY ships that comparison as
+xi_fsw (src/native/include/xi_native.h:273, transcribed from layout/cow_rise.h:80). So the arm
+emits xi_fsw with the top and exception terms zeroed and writes the three bits in the GUEST
+spelling, which is the idiom the file already uses for the cow_ x87 forms on purpose (:2941): the
+machine-write pass at :4843 turns each into a through-parameter the shim copies back. The shipped
+header for 0x1031de3a now declares out_c0, out_c2 and out_c3.
+
+Two fail-closed guards, read off the body before anything is emitted: the call must be a complete
+statement (an fcom inside an expression would gain a brace it does not own, and else fcom(...);
+would leave two of the three assignments outside the else), and the lift must not mention
+g->c0..c3 anywhere - a native unit reads a machine scalar as its value AT ENTRY (:4848), so a unit
+that both sets and inspects the flags would compare a value this block never produced. That guard
+is why 0x1031e7e6 and 0x1031ea9e still refuse with their own sentence: they write AND read the
+flags. Nothing shipped on a stale read.
+
+FSCALE. Two rows die one step later on cow_fscale, whose vendor definition (layout/cow_rise.h:153)
+is `ldexp(x, (int)trunc(s))` - two doubles in, one out, no Guest, no memory, which is exactly the
+test pass 90 wrote into this file for admitting a helper there (the cow_faddp line at :7579-7584).
+So xi_fscale went into xi_native.h inside XI_NATIVE_X87_MODEL and the rename sits at the same place
+pass 90 chose, before _scan. trunc and the int cast are kept as written; they decide NaN/infinite
+exponents.
+
+Arms: population 6; gained 3 (1031ad51 free_fFEXP, 1031b180 free_twoToTOS, 1031de3a
+free_ctrandisp2); every OFF refusal names the clause one arm removes; shape shows
+x1 = xi_fr(pnx_fcw, xi_fscale(x1, x0)) plus the fcom block with zero surviving fcom( or
+cow_fscale(; predicate YES on 1031de3a and NO on 1031e7e6 so the GUARD is what separates shipping
+from refusing; can-fail 40 sampled 0 moved; no-drift 40 installed units 0 text moved; compile 3/3
+x64 and x86.
+
+Three instrument bugs in my own control nearly mis-rated it (the statement test read the closing
+paren as if it were the semicolon; the fscale check searched OFF text that does not exist because
+OFF refuses; bad_off only looked for fcom) - same lesson again: an arm must measure the gate that
+holds the row.
+
+FIDELITY FINDING, measured and listed, invisible to the census: the station spells every image
+global as XI_GLOBAL(uint32_t, ...) regardless of the accessor width (documented :6406, hardcoded
+:5283), so the vendor rdf64(COW_IMG(0x1034a428u)) - eight bytes as a double - becomes a uint32_t
+read. grep over src/native finds 0 units reading a double, float or uint64_t global. The fcom arm
+copies the operand text so it agrees with the branch beside it, but this must be priced in the
+accessor pass before judging starts.

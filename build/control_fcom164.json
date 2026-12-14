@@ -1,0 +1,119 @@
+{
+ "population": [
+  "1031ad51",
+  "1031b180",
+  "1031b269",
+  "1031de3a",
+  "1031e7e6",
+  "1031ea9e"
+ ],
+ "gained": [
+  "1031ad51",
+  "1031b180",
+  "1031de3a"
+ ],
+ "free": [],
+ "held": [
+  "1031b269",
+  "1031e7e6",
+  "1031ea9e"
+ ],
+ "off_not_clause": [],
+ "shape": {
+  "1031ad51": {
+   "blocks": [],
+   "fscale_lines": [
+    "x1 = xi_fr(pnx_fcw, xi_fscale(x1, x0));"
+   ],
+   "surviving_fcom": [],
+   "surviving_cow_fscale": [],
+   "notes": []
+  },
+  "1031b180": {
+   "blocks": [],
+   "fscale_lines": [
+    "xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fscale(xi_fr(pnx_fcw, xi_fr(pnx_fcw, exp2(-xi_fr(pnx_fcw, xi_frnd_cw(pnx_fcw, xin0) - xin0)) - 1.0) + 1.0), xi_frnd_cw(pnx_fcw"
+   ],
+   "surviving_fcom": [],
+   "surviving_cow_fscale": [],
+   "notes": []
+  },
+  "1031de3a": {
+   "blocks": [
+    "{ const uint16_t pnx_fcom_ = xi_fsw(fabs(d3), (XI_GLOBAL(uint32_t, 0x1034a428u)), 0u, 0u, 0u); *out_c3 = (uint32_t)((pnx_fcom_ >> 14) & 1u); *out_c2 = (uint32_t)((pnx_fcom_ >> 10) & 1u); *out_c0 = (ui",
+    "{ const uint16_t pnx_fcom_ = xi_fsw(fabs(d2), (XI_GLOBAL(uint32_t, 0x1034a420u)), 0u, 0u, 0u); *out_c3 = (uint32_t)((pnx_fcom_ >> 14) & 1u); *out_c2 = (uint32_t)((pnx_fcom_ >> 10) & 1u); *out_c0 = (ui"
+   ],
+   "fscale_lines": [
+    "d3 = xi_fr(pnx_fcw, xi_fscale(xin0, (XI_GLOBAL(uint32_t, 0x1034a438u))));",
+    "d2 = xi_fr(pnx_fcw, xi_fscale(xin0, (XI_GLOBAL(uint32_t, 0x1034a430u))));"
+   ],
+   "surviving_fcom": [],
+   "surviving_cow_fscale": [],
+   "notes": [
+    "models fcom by writing the three condition bits the vendor sets (runtime/guest.h:219-226) from the shipped xi_fsw comparison, as machine outputs the shim copies back; the body mentions g->c0..c3 nowhere else, so nothing can read a value this block did not produce (the judge decides)"
+   ]
+  }
+ },
+ "predicate": {
+  "pass": true,
+  "yes_case": {
+   "row": "1031de3a",
+   "fcom_calls": 2,
+   "all_statement_form": true,
+   "body_mentions_flags": false
+  },
+  "yes_shipped": true,
+  "no_case": {
+   "row": "1031e7e6",
+   "fcom_calls": 1,
+   "all_statement_form": true,
+   "body_mentions_flags": true
+  },
+  "no_shipped": false,
+  "no_case_reason": "x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule 5)",
+  "no_case_still_refuses_fcom": true,
+  "no_case_is_the_guard": true,
+  "yes_case_is_the_rule": true,
+  "fscale": {
+   "row": "1031ad51",
+   "vendor_has_cow_fscale": true,
+   "off_still_has_vendor_name": true,
+   "on_emits_the_twin": true,
+   "on_kept_no_vendor_name": true
+  },
+  "note_off_station": "the OFF station reverses the nativeize.py hunks; the header hunk only ADDS an unused static inline, which cannot change a render (nothing names xi_fscale until the ON rename runs), so OFF is the pre-pass station for everything that decides"
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 0,
+  "moved": []
+ },
+ "no_drift": {
+  "sampled": 40,
+  "moved_text": [],
+  "verdict_only": []
+ },
+ "compile": {
+  "1031ad51": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "1031b180": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "1031de3a": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  }
+ }
+}

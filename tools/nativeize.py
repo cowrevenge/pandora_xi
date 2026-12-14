@@ -2858,7 +2858,7 @@ GUEST_typedefS = [('CowU64', 'uint64_t'), ('CowU32', 'uint32_t'), ('CowU16', 'ui
 # functions of the control word (runtime/guest.h:247 `frnd(g,x) == frnd_cw(g->fcw,x)`, :267
 # `fist64(g,x) == fist64_cw(g->fcw,x)`), which is the same fact the shipped `fist32` row already
 # stands on, and a native unit owns the control word as pnx_fcw. See the rewrite table below.
-X87_SUPPORTED = ('fr', 'fpush', 'fpop', 'ST', 'fist32', 'frnd', 'fist64')
+X87_SUPPORTED = ('fr', 'fpush', 'fpop', 'ST', 'fist32', 'frnd', 'fist64', 'fcom')
 
 
 def _balanced_args(text, open_idx):
@@ -2875,8 +2875,12 @@ def _balanced_args(text, open_idx):
     return -1
 
 
-def x87_rewrite(rest):
-    '''Rewrite the modelled x87 helpers. Returns (text, unsupported_or_None).'''
+def x87_rewrite(rest, hazards=None):
+    '''Rewrite the modelled x87 helpers. Returns (text, unsupported_or_None).
+
+    `hazards` is the caller frame hazard list (optional, so the other callers are unchanged): the
+    FCOM arm below records its claim there, the way the x87 pass does everywhere else.
+    '''
     names = set(re.findall(r'\b(?:fpush|fpop|fstcw|fldcw|fstsw|x87_\w+|fr|fr_cw|fcom\w*|fscale|'
                            r'fprem|fist32|fist64|frnd|(?<![\w.])ST)\s*\(', rest))
     names = {n.split('(')[0].strip() for n in names}
@@ -2929,6 +2933,51 @@ def x87_rewrite(rest):
             # for a helper we already model (564 of them). Our own output cannot re-match: the
             # matcher needs a word boundary before the name, and `xi_fr(` has none.
             pos = m.start()
+    # PASS 164: FCOM. The vendor sets three condition bits and nothing else
+    # (runtime/guest.h:219-226, quoted in build/patch_fcom164.py), and this tree already ships that
+    # comparison as xi_fsw (src/native/include/xi_native.h:273). So emit xi_fsw with the top and
+    # exception terms zeroed and write the bits in the GUEST spelling, which the machine-write pass
+    # (:4843) turns into through-parameters the shim copies back - the idiom the cow_ forms above
+    # use on purpose (:2941). The evaluation happens once, in the helper call.
+    #
+    # Fail-closed on two facts read off the body BEFORE anything is emitted: the call must be a
+    # complete statement (an fcom inside an expression would gain a brace it does not own, and
+    # `else fcom(...);` would leave two of the three assignments outside the else), and the lift must
+    # not mention g->c0..c3 anywhere. A native unit reads a machine scalar as its value AT ENTRY
+    # (:4848), so a unit that both sets and inspects the flags would compare a value this block never
+    # produced - those rows keep the refusal sentence that _surv below still raises.
+    _fcom_pat164 = re.compile(r'(?<![\w.])fcom\s*\(')
+    _has_flags164 = bool(re.search(r'\bg->(?:c0|c1|c2|c3)\b', out))
+    _done164 = 0
+    _pos164 = 0
+    while not _has_flags164:
+        _m164 = _fcom_pat164.search(out, _pos164)
+        if not _m164:
+            break
+        _end164 = _balanced_args(out, _m164.end() - 1)
+        if _end164 < 0:
+            _pos164 = _m164.end()
+            continue
+        _A164 = [a.strip() for a in split_args(out[_m164.end():_end164 - 1])]
+        _ls164 = out.rfind('\n', 0, _m164.start()) + 1
+        _tail164 = out[_end164:_end164 + 8]
+        _stmt164 = (out[_ls164:_m164.start()].strip() == '' and _tail164.lstrip().startswith(';'))
+        if len(_A164) != 3 or _A164[0] != 'g' or not _stmt164:
+            _pos164 = _m164.end()
+            continue
+        out = (out[:_m164.start()]
+               + ('{ const uint16_t pnx_fcom_ = xi_fsw(%s, %s, 0u, 0u, 0u); '
+                  'g->c3 = (uint32_t)((pnx_fcom_ >> 14) & 1u); '
+                  'g->c2 = (uint32_t)((pnx_fcom_ >> 10) & 1u); '
+                  'g->c0 = (uint32_t)((pnx_fcom_ >> 8) & 1u); }' % (_A164[1], _A164[2]))
+               + out[_end164:])
+        _done164 += 1
+        _pos164 = _m164.start()
+    if _done164 and hazards is not None:
+        hazards.append('models fcom by writing the three condition bits the vendor sets '
+                       '(runtime/guest.h:219-226) from the shipped xi_fsw comparison, as machine '
+                       'outputs the shim copies back; the body mentions g->c0..c3 nowhere else, so '
+                       'nothing can read a value this block did not produce (the judge decides)')
     # ST(i) is the vendor's own macro (runtime/guest.h: (g->st[(g->top+(i))&7u])). It reads the
     # stack the shim owns, so it becomes a call to xi_st with the same index
     out = re.sub(r'(?<![\w.])ST\s*\(\s*([^()]*?)\s*\)', r'xi_st(pnx_st, pnx_top, \1)', out)
@@ -4836,7 +4885,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             break
     x87_state = bool(X87_USE.search(rest)) or _x87_fsw or _fcw_call101
     if x87_state:
-        rest, _x87_bad = x87_rewrite(rest)
+        rest, _x87_bad = x87_rewrite(rest, hazards_frame)
         if _x87_bad:
             # rule 5 of docs/FLOAT_RULE.md: an x87 opcode we have not modelled refuses the unit and
             # NAMES it - one opaque 'x87 helper' bucket of 1,239 units cannot be planned against
@@ -7533,6 +7582,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # compiles against the native include path and the x87 label stops counting a helper we ship as guest
     # plumbing. Runs after every call path and before _scan, so the classifier sees what ships.
     out = re.sub(r'\bcow_faddp\s*\(', 'xi_faddp(', out)
+    # PASS 164: FSCALE, the same admission one line down. The vendor definition is
+    # layout/cow_rise.h:153 `static inline double cow_fscale(double x, double s)
+    # { return ldexp(x, (int)trunc(s)); }` - two doubles in, one double out, no Guest, no memory -
+    # which is exactly the test pass 90 wrote above for admitting a helper here. xi_native.h now
+    # ships xi_fscale as its twin (<math.h> is already included there), so rewrite the name and stop
+    # counting a helper we ship as guest plumbing. Same placement: after every call path, before
+    # _scan, so the classifier sees what ships.
+    out = re.sub(r'\bcow_fscale\s*\(', 'xi_fscale(', out)
     _scan = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
     _scan = re.sub(r'//[^\n]*', ' ', _scan)
     _COW_OK = (r'(?:f2bits|bits2f|bits2d|i64d|i64|mulu|muls|qhi|qlo|dhi|dlo|entry_at|block_entry'
