@@ -424123,6 +424123,32 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102d2840": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "D3DXGetImageInfoFromFileInMemory_102d2840.h",
+  "n_in": 7,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "D3DXGetImageInfoFromFileInMemory",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102d2888": {
   "arg_types": [
    "uint32_t",

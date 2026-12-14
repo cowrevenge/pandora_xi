@@ -1,14 +1,14 @@
-vendor units 21505 ; installed 21172 ; panel answered 0 ; to ask 333
-   asked 40 this call, 3s, 293 left
-   asked 80 this call, 78s, 253 left
-   asked 120 this call, 87s, 213 left
-   asked 160 this call, 94s, 173 left
-   asked 200 this call, 99s, 133 left
-   asked 240 this call, 109s, 93 left
-   asked 280 this call, 113s, 53 left
-   asked 320 this call, 116s, 13 left
+vendor units 21505 ; installed 21173 ; panel answered 0 ; to ask 332
+   asked 40 this call, 3s, 292 left
+   asked 80 this call, 93s, 252 left
+   asked 120 this call, 101s, 212 left
+   asked 160 this call, 108s, 172 left
+   asked 200 this call, 112s, 132 left
+   asked 240 this call, 122s, 92 left
+   asked 280 this call, 127s, 52 left
+   asked 320 this call, 130s, 12 left
 
-LIVE panel: 333 answered, 2 ship now (written to panel_91_ready.json)
+LIVE panel: 332 answered, 1 ship now (written to panel_91_ready.json)
 live refusal classes (top 20):
      44  g->esp used beyond a push or a slot (the walk could not place it either)
      43  callee 0xX not native yet (cow_tailcall)

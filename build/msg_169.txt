@@ -1,0 +1,44 @@
+Pass 169: an array local is a pointer by C's own rule, so the call crossing must see its name (+1 native)
+
+The one-row compile hold 0x102d2840 declared the guest stack buffer as uint8_t local_58[84] and handed it to
+two callees - one whose parameter is declared uint32_t (the guest address of the buffer) and one declared a
+pointer. clang rejected both at x64 AND x86: incompatible pointer to integer conversion passing uint8_t[84],
+and cast to smaller integer type uint32_t from uint8_t *.
+
+Those are exactly the two decisions the call crossing exists to make, and it could not see the name: every set
+that decides them is built from pointer locals, pointer parameters, the object, the type map, and a harvest of
+body declarations that REQUIRES A STAR (:5807). That block's own comment is the evidence this is the same rule
+and not a new idea - which is how Mdl_GetEntryTable(arg1_addr, 0u) passed a pointer into a parameter declared
+uint32_t. An array declaration is that mistake in the other spelling, because an array name decays to a pointer
+in every expression C has.
+
+Shipped: array_declared_names() as a module-level helper (so the control interrogates the shipping pattern, not
+a copy), wired into BOTH consumers of the fact - the positional loop at :5871, and _ptr_arith_to_int at :8287,
+which is the pass that swaps XI_CAST to XI_PTRP and builds its own name set. Fail closed on shape: a simple
+TYPE name[...]; local statement only, so an initialiser, a parameter list, or a declaration that does not end
+the line keeps the row refused as it is today.
+
+The near-miss that decided the shape: the obvious first draft folded the names into _ptr_arg_names, and
+no-drift caught it reaching into the INSTALLED unit 0x10136e60, which passes args[0] - an ELEMENT of an array
+is a value while the bare name is the buffer, and a substring test cannot tell them apart. It would have
+released my row and quietly rewritten a counted unit. The shipped rule keeps its own set and tests the whole
+argument (_a.strip() in _arr169); the _ptr_arith_to_int side is safe by construction because its own pattern
+already refuses a name followed by a subscript.
+
+Control build/control_arrayarg169.py, seven arms all OK, OFF = this patch's five hunks reversed in memory with
+an explicit assert that every rule marker is in ON and absent in OFF. attributable proves the rule and not the
+station closed the row (it rendered clean BOTH ways and failed the install gate only OFF). shape: 2 changed
+lines, 0 stray, both the array name. predicate: the shipping helper says yes to the array local and no to a
+scalar, to an array WITH an initialiser, and to a parameter-list declaration. can-fail 60 rows outside the
+family identical; no-drift 47 units byte-identical including the 6 installed units that declare an array local;
+compile ok at both widths.
+
+Booked: 0x102d2840 D3DXGetImageInfoFromFileInMemory. Listed, not forced: 0x101a1580 (dest is declared in one
+block and used in a later one - the pass-162 family for a NON-register name, where nothing proves our rewrite
+moved the use, so widening that hoist would be a guess) and 0x102e7f5a (the hand-written entry-selection class).
+
+Re-measured the dependency lane again today after five rules shipped: still 0 winnable, 20 gating callees have
+no vendor lift. Closed.
+
+x64 errors 0, pointer-width warnings 0, x86 errors 0, DLL linked. Judging stays deferred until native is
+complete.

@@ -1,0 +1,56 @@
+{
+ "pass": true,
+ "arms": {
+  "population": {
+   "pass": true,
+   "notes": [
+    "gained: 102d2840",
+    "102d2840: rendered clean BOTH ways, OFF failed the gate (x64:D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\g169\\102d2840\\D3DXGetImageInfoFromFile), ON passes",
+    "101a1580: still failing ON (x64:D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\g169\\101a1580\\FsHistory_setString_101a1580.c:129:5: error:)",
+    "102e7f5a: refused by the station (off=False on=False) hand-written model, the adapter names 2 of the 2 definitions (cow_orient_trig_group, cow_g"
+   ]
+  },
+  "attributable": {
+   "pass": true,
+   "notes": [
+    "102d2840: rendered clean BOTH ways, OFF failed the gate (x64:D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\g169\\102d2840\\D3DXGetImageInfoFromFile), ON passes"
+   ]
+  },
+  "shape": {
+   "pass": true,
+   "notes": [
+    "102d2840: changed=2 stray=0 array-names=['local_58']",
+    "    ~ iVar1 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, 0u), (uint32_t)(uintptr_t)(local_58), param_1, param_2, param_3, 0, in_eax, in_ebp, in_ebx, in_ec",
+    "    ~ (CD3DXImage_dtor(XI_PTRP(unsigned char *, local_58), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);"
+   ]
+  },
+  "predicate": {
+   "pass": true,
+   "notes": [
+    "an array local                   -> ['local_58'] (expect ['local_58']) ok",
+    "a scalar local                   -> [] (expect []) ok",
+    "an array WITH an initialiser     -> [] (expect []) ok",
+    "a declaration in a parameter list -> [] (expect []) ok",
+    "102d2840 emits the address crossing for local_58: True"
+   ]
+  },
+  "can-fail": {
+   "pass": true,
+   "notes": [
+    "rows outside the family compared: 60"
+   ]
+  },
+  "no-drift": {
+   "pass": true,
+   "notes": [
+    "compared 47 units (1 gained + 6 installed units that declare an array local + 40 installed)"
+   ]
+  },
+  "compile": {
+   "pass": true,
+   "notes": [
+    "102d2840: ok"
+   ]
+  }
+ }
+}

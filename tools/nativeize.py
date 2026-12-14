@@ -682,6 +682,26 @@ def bridge_indirect_plan(target, values, regs, is_tail):
     return vals, slots
 
 
+def array_declared_names(text):
+    """Names of a unit's OWN array locals: `uint8_t local_58[84];`.
+
+    An array name decays to a pointer in every expression C has, so it is the same situation
+    `star_declared_names` exists for - the difference is only spelling, and a pattern that requires a star
+    cannot see it. Measured on 0x102d2840, where the guest stack buffer was passed to a callee parameter
+    declared uint32_t (the guest ADDRESS of the buffer) and to another declared a pointer, and clang called
+    both at x64 and x86.
+
+    Fail closed on shape: a simple `TYPE name[ ... ];` local statement and nothing else. An initialiser, a
+    parameter list, or a declaration that does not end the line is left alone, so a row that is refused
+    today for another reason keeps that refusal rather than gaining a new crossing.
+    """
+    if not text:
+        return []
+    return [m.group(1) for m in re.finditer(
+        r'(?m)^\s*(?:(?:const|volatile|struct|unsigned|signed|long|short)\s+)*'
+        r'[A-Za-z_]\w*\s+(?:const\s+|volatile\s+)*([A-Za-z_]\w*)\s*\[[^\]]*\]\s*;', text)]
+
+
 def star_declared_names(text):
     """Names this file DECLARES with a star - `const unsigned char *saved_esp = ...` or `uint8_t *iVar2;`.
 
@@ -5870,6 +5890,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                            'shifted the call sites values onto the parameters they belong to (the '
                            'registry declares its inputs without the selector, so the value at '
                            'position 0 was the callers first argument, not an entry choice)' % tgt)
+        # PASS 169: the names this unit declares as ARRAYS. Kept as their own set rather than folded into
+        # `_ptr_arg_names`, because the test below is on the whole argument: `local_58` is the buffer (a
+        # pointer), `args[0]` is one element of it (a value), and a substring match on the name cannot tell
+        # those apart - the first draft of this pass used the broad set and moved the installed unit
+        # 0x10136e60 for exactly that reason (build/drift169.py).
+        _arr169 = set(array_declared_names(out))
         _out = []
         for _i, _a in enumerate(supplied):
             _t = _at[_i] if _i < len(_at) else None
@@ -5880,7 +5906,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 # claim, the safe native form is the integer one - a register value - and the
                 # crossing is recorded; passing a bare pointer into an unknown parameter is what
                 # produced 'incompatible pointer to integer conversion' at x64.
-                if _is_ptr_expr(_a) or (
+                if _is_ptr_expr(_a) or _a.strip() in _arr169 or (
                         _ptr_arg_names and re.search(
                             r'(?<![\w.])%s\b' % '|'.join(re.escape(x) for x in sorted(
                                 _ptr_arg_names, key=len, reverse=True) if x), _a)):
@@ -5898,7 +5924,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # pointer-parameter branch turned XI_CAST into a bare `(char *)` cast of an integer and
             # broke 145 units, so the widening is confined to the branch that needs it.
             _got_ptr = _is_ptr_expr(_a)
-            _by_type = _got_ptr or bool(
+            # PASS 169: an array name is a pointer value by C's rule, so the integer-parameter branch may
+            # take it (exact name only - see _arr169 above).
+            _by_type = _got_ptr or _a.strip() in _arr169 or bool(
                 _ptr_arg_names and re.search(r'(?<![\w.])%s\b' % '|'.join(
                     re.escape(x) for x in sorted(_ptr_arg_names, key=len, reverse=True) if x), _a))
             if _want_ptr and not _got_ptr:
@@ -8252,9 +8280,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _cross47, native_body)
     # a typed pointer in a numeric context is the pointer-width hazard itself: the guest held the
     # address in a register, so the native body needs its VALUE, taken through uintptr_t
+    # PASS 169 arm 2: the OTHER consumer of the same fact. This is the pass that swaps XI_CAST -> XI_PTRP
+    # when a name is the whole argument of a boundary macro (:320-322), and it builds its own name set from
+    # self / ptr_locals / ptr_params - so the array name has to be added here too, or
+    # `XI_CAST(unsigned char *, local_58)` stays a (uint32_t) cast of a pointer and x64 calls it
+    # 'cast to smaller integer type uint32_t from uint8_t *'. Safe for elements: this pass's own pattern
+    # refuses a name immediately followed by a subscript (`(?!\s*(?:->|\[|::))` at :214).
     native_body, _ptr_fixed = _ptr_arith_to_int(
         native_body,
-        (set([self_var] if self_var else []) | set(ptr_locals or []) | set(ptr_params or [])))
+        (set([self_var] if self_var else []) | set(ptr_locals or []) | set(ptr_params or [])
+         | set(array_declared_names(native_body))))
     if _ptr_fixed:
         hazards_frame.append('converts a typed pointer to an integer value %d time(s) where the '
                              'guest used its address as data (through uintptr_t)' % _ptr_fixed)
