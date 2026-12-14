@@ -64,7 +64,6 @@ entry,live_why
 10056400,"callee 0x10178530 reads/writes machine registers (n_in 1, n_outs 0): the callee declares arg_0x4, arg_0xd, arg_0xe, arg_0x10, pnx_st, pnx_top, pnx_fcw and callee parameter arg_0xd has no pushed word behind it ([esp+0xd] needs element an unaligned offset of the 5 word(s) this site pushed); callee 0x10178610 reads/writes machine registers (n_in 5, n_outs 2): the callee declares in_eax, in_ebx, in_ecx, in_edx, arg_0x4, arg_0xd, arg_0xe, arg_0x10, pnx_st, pnx_top, pnx_fcw, out_ebx, out_esi and callee parameter arg_0xd has no pushed word behind it ([esp+0xd] needs element an unaligned offset of the 5 word(s) this site pushed)"
 10056840,callee 0x1006adb0 not native yet (cow_tailcall)
 10057fb0,"callee 0x1005e4a0 not native yet (cow_thiscall); callee 0x1005e4a0 not native yet (cow_thiscall_cdecl); callee 0x1005e4b0 not native yet (cow_thiscall); callee 0x1005e4c0 not native yet (cow_thiscall); callee 0x10074a30 reads/writes machine registers (n_in 5, n_outs 5): the callee declares eax0, ebp0, ebx0, edi0, esi0, out_eax, out_ebp, out_ebx, out_edi, out_esi and callee parameter eax0 is neither a register slot we model nor a call argument"
-100630f0,SHIPS
 100669d0,"callee 0x10067330 reads/writes machine registers (n_in 2, n_outs 1): the callee declares in_edx, old_esi, out_esi and callee parameter old_esi is neither a register slot we model nor a call argument"
 1006bf60,g->esp used beyond a push or a slot (the walk could not place it either)
 1006c890,callee 0x1006adb0 not native yet (cow_tailcall)
@@ -122,7 +121,6 @@ entry,live_why
 10123450,"a tail call to 0x101260c0 cannot give this unit what it must return (the callee returns f64, this unit returns void)"
 10123970,"guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[t_edx = edx; return cow_tailcall(g, arg_0x8, eax, ecx, edx); L_10123a0b: ; ] | bare Guest pointer g[ return cow_tailcall(g, arg_0x8, eax, ecx, edx); L_10123a0b: ; if (ecx !=] | waits: guest call shape cow_tailcall (not modelled by this pass)"
 10123eb0,callee 0x10080dc0 not native yet (cow_cdecl)
-101271c0,offset 0x64026 not typed on CTkMsgWinData; offset 0x64050 not typed on CTkMsgWinData; offset 0x64052 not typed on CTkMsgWinData; offset 0x64054 not typed on CTkMsgWinData
 10127990,"callee 0x101278b0 reads/writes machine registers (n_in 1, n_outs 2): the callee declares target_byte, ecx, edx, out_ecx, out_edx and callee parameter target_byte is neither a register slot we model nor a call argument"
 10127fa0,"an indirect bridge with a LITERAL target (COW_IMG(0x10312031u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10312031 declares 16 parameter type(s) for 0 argument(s): 14 accounted for by its 5 register out-parameter(s) and the object, so 2 typed parameter(s) have no type in any table"
 1012b880,callee 0x10080dc0 not native yet (cow_cdecl)
@@ -149,7 +147,6 @@ entry,live_why
 1016e930,"guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[ d16 = xi_fr(pnx_fcw, cow_fmul_m((double)xi_ldf32(pnx_sp0 + (-132)), (uint32_t]"
 10178250,offset 0x3946c not typed on KO; offset 0x39470 not typed on KO; offset 0x39474 not typed on KO; offset 0x39478 not typed on KO; offset 0x3947c not typed on KO; offset 0x39480 not typed on KO; offset 0x39484 not typed on KO; offset 0x39488 not typed on KO; offset 0x3948c not typed on KO; offset 0x39490 not typed on KO; offset 0x39498 not typed on KO; offset 0x3949c not typed on KO
 10179430,callee 0x102d79c3 not native yet (cow_stdcall); callee 0x102d7a66 not native yet (cow_stdcall); callee 0x102d7b02 not native yet (cow_stdcall); callee 0x102d7b9f not native yet (cow_stdcall)
-101844c0,offset 0x390fc not typed on VCalibrate2; offset 0x39120 not typed on VCalibrate2; offset 0x394a4 not typed on VCalibrate2; offset 0x394a8 not typed on VCalibrate2; offset 0x394ac not typed on VCalibrate2; offset 0x394b0 not typed on VCalibrate2
 10198d40,offset 0x39 not typed on menu_textcol3; offset 0x3a not typed on menu_textcol3
 1019ad20,"bridge target 0x101938d0 reads/writes machine registers (n_in 1, n_outs 1): the callee declares edx_in, out_edx and callee parameter edx_in is neither a register slot we model nor a call argument"
 1019c580,"bridge target 0x103113c6 reads/writes machine registers (n_in 1, n_outs 0): the callee declares self, in_edx and the callee takes an object (self) and the caller names none"

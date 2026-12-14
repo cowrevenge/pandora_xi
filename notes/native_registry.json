@@ -171520,6 +171520,28 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101271c0": {
+  "arg_types": [
+   "struct CTkMsgWinData *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMsgWinData_CTkMsgWinData_reinit_lines_101271c0.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkMsgWinData_CTkMsgWinData_reinit_lines",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10127250": {
   "arg_types": [
    "uint32_t"
@@ -225539,6 +225561,43 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101844c0": {
+  "arg_types": [
+   "uint32_t",
+   "struct VCalibrate2 *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "VCalibrate2_fn_101844c0_101844c0.h",
+  "n_in": 12,
+  "n_outs": 6,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "VCalibrate2_fn_101844c0",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
  },
  "10184c80": {
   "arg_types": [

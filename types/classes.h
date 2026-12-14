@@ -1520,7 +1520,7 @@ struct CTkMouse {
     char tail[3];
 } PANDORA_PACKED;
 
-/* class CTkMsgWinData | fields=24 | size=409672 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
+/* class CTkMsgWinData | fields=28 | size=409686 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct CTkMsgWinData {
     void * field_0x0;
     uint32_t field_0x4;
@@ -1547,12 +1547,17 @@ struct CTkMsgWinData {
     uint8_t field_0x64023;
     uint8_t field_0x64024;
     uint8_t field_0x64025;
-    char pad_64026[1];
+    uint8_t field_0x64026;
     uint8_t field_0x64027;
     uint8_t field_0x64028;
     uint8_t field_0x64029;
     char pad_6402a[26];
     uint32_t field_0x64044;
+    char pad_64048[8];
+    uint8_t field_0x64050;
+    char pad_64051[1];
+    uint16_t field_0x64052;
+    uint16_t field_0x64054;
 } PANDORA_PACKED;
 
 /* class CTkMyRoom | fields=10 | size=82 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
@@ -4700,7 +4705,7 @@ struct TkMyroomPost {
     char tail[8];
 } PANDORA_PACKED;
 
-/* class VCalibrate2 | fields=29 | size=234905 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class VCalibrate2 | fields=35 | size=234905 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct VCalibrate2 {
     char pad_0[8];
     uint32_t field_0x8;
@@ -4734,9 +4739,18 @@ struct VCalibrate2 {
     uint32_t field_0x1807c;
     char pad_18080[115556];
     uint32_t field_0x343e4;
-    char pad_343e8[20656];
+    char pad_343e8[19732];
+    uint32_t field_0x390fc;
+    char pad_39100[32];
+    uint32_t field_0x39120;
+    char pad_39124[884];
     uint32_t field_0x39498;
-    char pad_3949c[252];
+    char pad_3949c[8];
+    uint32_t field_0x394a4;
+    uint32_t field_0x394a8;
+    uint32_t field_0x394ac;
+    uint32_t field_0x394b0;
+    char pad_394b4[228];
     uint8_t field_0x39598;
 } PANDORA_PACKED;
 

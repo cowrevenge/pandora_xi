@@ -1,0 +1,73 @@
+{
+ "pass": true,
+ "arms": {
+  "population": {
+   "pass": true,
+   "notes": [
+    "gained 2 (expected 2): 101271c0 101844c0",
+    "10178250: on=False off=False  offset 0x3946c not typed on KO; offset 0x39470 not typed on KO; offset 0x39474 not typed on KO; offset 0x39478",
+    "10072e00: on=False off=False  offset 0x40008 not typed on YmTask"
+   ]
+  },
+  "attributable": {
+   "pass": true,
+   "notes": [
+    "every gained row was refused OFF by the not-typed-on-this-class sentence itself"
+   ]
+  },
+  "shape": {
+   "pass": true,
+   "notes": [
+    "101844c0: emits field_0x390fc",
+    "101844c0: emits field_0x39120",
+    "101844c0: emits field_0x394a4",
+    "101844c0: emits field_0x394a8",
+    "101844c0: emits field_0x394ac",
+    "101844c0: emits field_0x394b0",
+    "101271c0: emits field_0x64026",
+    "101271c0: emits field_0x64050",
+    "101271c0: emits field_0x64052",
+    "101271c0: emits field_0x64054"
+   ]
+  },
+  "predicate": {
+   "pass": true,
+   "notes": [
+    "member(VCalibrate2, 0x390fc): ON=True  OFF=False (offset 0x390fc not typed on VCalib)",
+    "member(VCalibrate2, 0x39120): ON=True  OFF=False (offset 0x39120 not typed on VCalib)",
+    "member(VCalibrate2, 0x394a4): ON=True  OFF=False (offset 0x394a4 not typed on VCalib)",
+    "member(VCalibrate2, 0x394a8): ON=True  OFF=False (offset 0x394a8 not typed on VCalib)",
+    "member(VCalibrate2, 0x394ac): ON=True  OFF=False (offset 0x394ac not typed on VCalib)",
+    "member(VCalibrate2, 0x394b0): ON=True  OFF=False (offset 0x394b0 not typed on VCalib)",
+    "member(CTkMsgWinData, 0x64026): ON=True  OFF=False (offset 0x64026 not typed on CTkMsg)",
+    "member(CTkMsgWinData, 0x64050): ON=True  OFF=False (offset 0x64050 not typed on CTkMsg)",
+    "member(CTkMsgWinData, 0x64052): ON=True  OFF=False (offset 0x64052 not typed on CTkMsg)",
+    "member(CTkMsgWinData, 0x64054): ON=True  OFF=False (offset 0x64054 not typed on CTkMsg)",
+    "member(VCalibrate2, 0x390ff) [inside the typed field, not a member itself]: False (offset 0x390ff not typed on VCalibrate2)",
+    "member(CTkMsgWinData, 0x64060) [past the last store we saw]: False (offset 0x64060 not typed on CTkMsgWinData)",
+    "member(KO, 0x3946c) [REJECTED this pass: used as value AND address]: False (offset 0x3946c not typed on KO)"
+   ]
+  },
+  "can-fail": {
+   "pass": true,
+   "notes": [
+    "rows outside the family compared: 70"
+   ]
+  },
+  "no-drift": {
+   "pass": true,
+   "notes": [
+    "compared 58 units (2 gained + 12 of the widened classes + 40 installed)"
+   ]
+  },
+  "compile": {
+   "pass": true,
+   "notes": [
+    "101271c0 x64: ok",
+    "101271c0 x86: ok",
+    "101844c0 x64: ok",
+    "101844c0 x86: ok"
+   ]
+  }
+ }
+}

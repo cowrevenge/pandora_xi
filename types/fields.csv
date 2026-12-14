@@ -5983,3 +5983,13 @@ KO,0x34139,1,int,,,,,1,10169b40,oracle,far|load:rd8,0,1
 KO,0x3413a,1,int,,,,,1,1016a990,oracle,far|load:rd8,0,1
 VCalibrate2,0x39498,4,int,,,,,1,10178df0,oracle,far|load:rd32,0,4
 YmResourceFile,0x40008,4,int,,,,,1,10072ed0,oracle,far|load:rd32|wr32,0,4
+VCalibrate2,0x390fc,4,int,,,,,1,101844c0,oracle,far|load:rd32,0,4
+VCalibrate2,0x39120,4,int,,,,,1,101844c0,oracle,far|load:rd32|wr32,0,4
+VCalibrate2,0x394a4,4,int,,,,,1,101844c0,oracle,far|load:rd32,0,4
+VCalibrate2,0x394a8,4,int,,,,,2,101844c0,oracle,far|load:rd32,0,4
+VCalibrate2,0x394ac,4,int,,,,,1,101844c0,oracle,far|load:rd32,0,4
+VCalibrate2,0x394b0,4,int,,,,,2,101844c0,oracle,far|load:rd32,0,4
+CTkMsgWinData,0x64026,1,int,,,,,1,101271c0,name:prefix|oracle,far|store:wr8,0,1
+CTkMsgWinData,0x64050,1,int,,,,,1,101271c0,name:prefix|oracle,far|store:wr8,0,1
+CTkMsgWinData,0x64052,2,int,,,,,1,101271c0,name:prefix|oracle,far|store:wr16,0,2
+CTkMsgWinData,0x64054,2,int,,,,,1,101271c0,name:prefix|oracle,far|store:wr16,0,2

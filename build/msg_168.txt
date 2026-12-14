@@ -1,0 +1,49 @@
+Pass 168: typing lane - two classes typed from the code's own access (+2 native)
+
+Nine live rows carried offset 0xN not typed on <class>. build/typing_168.py split them by WHERE in the
+five-place chain each one breaks, because only the first case is a typing job: no fields.csv row, a row
+dropped by gen_classes, kept but not emitted, emitted but the station still says no, or beyond the typed
+extent. Two rows had no row at all and were typed; the rest are listed with their reason.
+
+Typed (ten fields.csv rows, regenerated with tools/gen_classes.py, both check32 gates GREEN, tools/nativeize.py
+untouched):
+
+  VCalibrate2   0x390fc 0x39120 0x394a4 0x394a8 0x394ac 0x394b0   four-byte value accesses from 0x101844c0
+  CTkMsgWinData 0x64026 0x64050 0x64052 0x64054                   byte and half-word stores from 0x101271c0
+
+Width comes from the accessor the asking function performs, kind is int (no float accessor and nothing
+dereferenced), and the name column is left EMPTY so gen_classes emits a code name - no DWARF or Ashita name
+agrees on these and an invented name would be a claim.
+
+KO was deliberately NOT typed, and that is the finding of the pass. deref() (:5320) chooses the emitted C from
+the layout KIND, not from the site: kind subobject crosses as &obj->field, anything else as obj->field. KO
+0x3946c is used BOTH ways - wr32(sp0 - 0x60u, self + 0x3946cu) stores the address while t25 = rd32(self +
+0x3946cu) reads the word - so one kind cannot express it, and either choice yields a unit that looks native,
+compiles, and is wrong, invisible until judging, which is deferred. The row stays listed and the both-uses
+kind question is recorded as the gen_classes policy gap it is. It gates 5 rows now and 5 more if it comes with
+a union answer for the overlay family (YmScheduler 0x38 0x42 0x4e, menu_textcol3 0x39 0x3a, YmTask 0x22, all
+dropped as offset behind a previous member). YmTask 0x40008 stays out for the pass-165 reason: beyond the
+typed extent, so it claims a size we do not have.
+
+Booked: 0x101844c0 (VCalibrate2_fn_101844c0, 1080 lines) and 0x101271c0
+(CTkMsgWinData_CTkMsgWinData_reinit_lines), both tells=[] x64=ok x86=ok include-ok=True.
+
+Control build/control_types168.py, seven arms, with OFF being the shipping station reading HEAD layout table
+(so same code, one table behind it). Shape proves the shipped text emits the typed member in the VALUE form
+and fails if an address form appears for them. Predicate asks the shipping nativeize.member(): yes on all ten
+with OFF answering not-typed, and no on three it must not answer, including the both-use offset this pass
+refused - so the pass proves its own exclusion. can-fail 70 rows outside the family identical. compile 2 of 2
+at x64 and x86.
+
+Three of my own instruments were wrong before the control caught them: two probes read a member() result as a
+boolean when it returns a (value, why) tuple, so untyped offsets looked typed and a typed one did not, and the
+no-drift arm first found zero installed units of the widened classes - not an empty population but a selector
+asking the wrong question, since 65 units are filed under src/native/<class>/. Rewritten and re-run. Standing
+rule re-earned: put the known-answer control inside the instrument, and never trust a selector that finds
+nothing.
+
+Also re-measured the dependency lane today with the current station (it was declared dry in pass 165, before
+five rules shipped): still zero winnable, 20 gating callees have no vendor lift. Closed.
+
+x64 errors 0, pointer-width warnings 0, x86 errors 0, DLL linked. Judging stays deferred until native is
+complete.

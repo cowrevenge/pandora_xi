@@ -4522,6 +4522,11 @@
    "kind": "int",
    "name": "field_0x64025"
   },
+  "0x64026": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64026"
+  },
   "0x64027": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -4541,6 +4546,21 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x64044"
+  },
+  "0x64050": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64050"
+  },
+  "0x64052": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x64052"
+  },
+  "0x64054": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x64054"
   },
   "0x78": {
    "c_type": "uint32_t",
@@ -14063,10 +14083,40 @@
    "kind": "int",
    "name": "field_0x38"
   },
+  "0x390fc": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x390fc"
+  },
+  "0x39120": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x39120"
+  },
   "0x39498": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x39498"
+  },
+  "0x394a4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x394a4"
+  },
+  "0x394a8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x394a8"
+  },
+  "0x394ac": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x394ac"
+  },
+  "0x394b0": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x394b0"
   },
   "0x39598": {
    "c_type": "uint8_t",
