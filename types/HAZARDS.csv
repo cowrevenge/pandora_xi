@@ -366946,10 +366946,6 @@ entry,class,hazard,why_it_matters
 1027d920,,"reads frame bytes at sp0-12 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
 1027d920,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
 1027d920,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
-10074380,XiSkeletonActor,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
-10074380,XiSkeletonActor,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
-10074380,XiSkeletonActor,a block-entry case re-points self; converted with XI_CAST(struct XiSkeletonActor *),pointer width: 32-bit guest code moved addresses in ints
-10074380,XiSkeletonActor,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
 100ef4c0,,"0x100db780: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 100ef4c0,,"0x100db780: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 100ef4c0,,"0x100db780: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
@@ -378772,3 +378768,7 @@ entry,class,hazard,why_it_matters
 101e5490,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 101e5490,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
 101e5490,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+10074380,XiSkeletonActor,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +32",pointer width: 32-bit guest code moved addresses in ints
+10074380,XiSkeletonActor,"treats eax as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +36",pointer width: 32-bit guest code moved addresses in ints
+10074380,XiSkeletonActor,a block-entry case re-points self; converted with XI_CAST(struct XiSkeletonActor *),pointer width: 32-bit guest code moved addresses in ints
+10074380,XiSkeletonActor,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints

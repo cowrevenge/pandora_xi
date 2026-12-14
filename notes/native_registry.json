@@ -65102,6 +65102,29 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10074380": {
+  "arg_types": [
+   "uint32_t",
+   "struct XiSkeletonActor *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "XiSkeletonActor_fn_10074380_10074380.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "XiSkeletonActor_fn_10074380",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "100743d0": {
   "arg_types": [
    "uint32_t",
