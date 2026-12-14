@@ -1,0 +1,90 @@
+{
+ "pass": true,
+ "arms": {
+  "population": {
+   "pass": true,
+   "notes": [
+    "1 rows gained: 102da2b2",
+    "100dc210: still refused ON - hand-written model does not compile against our own headers: call to undeclared function 'cow_call_net_clock_tick_at_top",
+    "101b40d0: still refused ON - hand-written model does not compile against our own headers: call to undeclared function 'cow_call_ime_get_context_at'; ",
+    "101b4140: still refused ON - hand-written model does not compile against our own headers: call to undeclared function 'cow_call_ime_get_context_at'; ",
+    "101b41a0: still refused ON - hand-written model, a guest tell survived the crossing (COW_IMG): the crossing knows COW_AS/offsetof/COW_ADDR_ forms onl",
+    "101b41f0: still refused ON - hand-written model does not compile against our own headers: call to undeclared function 'cow_call_ime_get_context_at'; ",
+    "10306a9d: still refused ON - hand-written model, a guest tell survived the crossing (rd16(, rd32(, wr32(): the crossing knows COW_AS/offsetof/COW_ADD",
+    "103165a8: still refused ON - hand-written model, a guest tell survived the crossing (COW_IMG, wr32(): the crossing knows COW_AS/offsetof/COW_ADDR_ fo",
+    "100083b0: still refused ON - hand-written model, 4 name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h, o",
+    "101b3f70: still refused ON - hand-written model, the adapter names 2 of the 2 definitions (cow_ime_owner_hwnd, cow_ime_query_composition): which one ",
+    "102d7c47: still refused ON - hand-written model, the adapter names 5 of the 6 definitions (cow_102d7c47_fcw_of, cow_rotation_axis_weight_m, cow_rotat",
+    "102d8019: still refused ON - hand-written model, the adapter names 3 of the 4 definitions (cow_102d8019_fcw_of, cow_vector3_cross_component, cow_vect",
+    "102d8161: still refused ON - hand-written model, the adapter names 3 of the 4 definitions (cow_face_matrix_cross_component, cow_102d8161_fcw_of, cow_",
+    "102da1d8: still refused ON - hand-written model, the adapter names 2 of the 3 definitions (cow_vector4_dot_product, cow_outer_diff_rows, cow_outer_di",
+    "102e7f5a: still refused ON - hand-written model, the adapter names 2 of the 2 definitions (cow_orient_trig_group, cow_group_address_or_null): which o"
+   ]
+  },
+  "attributable": {
+   "pass": true,
+   "notes": [
+    "every gained row was refused OFF by the hand-written-model clause itself",
+    "ON refusals that name no clause of this family: 0"
+   ]
+  },
+  "shape": {
+   "pass": true,
+   "notes": [
+    "rows where the crossing itself changed under the rule: 4",
+    "102da2b2: unit tells=none forms-of-this-pass=['PnxPlaneReflectionMatrix', 'xi_fr(']",
+    "100dc210: ON crosses (7 claims, OFF left=[]) changed=7 stray=0 residual=none",
+    "    ~ const uint32_t clock_addr = XI_GLOBAL(uint32_t, COW_ADDR_FRAME_NET_CLOCK_PTR);",
+    "    ~ PnxFrameNetClock* clock = XI_CAST(PnxFrameNetClock *, clock_addr);",
+    "101b40d0: ON crosses (6 claims, OFF left=[]) changed=6 stray=0 residual=none",
+    "    ~ const uint32_t himc = cow_call_ime_get_context_at(hwnd, COW_ADDR_IME_D0_GET_CONTEXT_RETURN,",
+    "    ~ const uint32_t status = cow_call_ime_get_open_status_at(himc, COW_ADDR_IME_D0_GET_OPEN_RETURN,",
+    "101b4140: ON crosses (5 claims, OFF left=[]) changed=5 stray=0 residual=none",
+    "    ~ const uint32_t himc = cow_call_ime_get_context_at(hwnd, COW_ADDR_IME_40_GET_CONTEXT_RETURN,",
+    "    ~ const uint32_t status = cow_call_ime_get_open_status_at(himc, COW_ADDR_IME_40_GET_OPEN_RETURN,",
+    "101b41f0: ON crosses (6 claims, OFF left=[]) changed=6 stray=0 residual=none",
+    "    ~ const uint32_t himc = cow_call_ime_get_context_at(hwnd, COW_ADDR_IME_F0_GET_CONTEXT_RETURN,",
+    "    ~ const uint32_t status = cow_call_ime_get_open_status_at(himc, COW_ADDR_IME_F0_GET_OPEN_RETURN,"
+   ]
+  },
+  "predicate": {
+   "pass": true,
+   "notes": [
+    "hand_local_typedefs on 101b41a0 region: ['CowImeProbe'] (expect the model own struct)",
+    "hand_local_typedefs on 100dc210 region: [] (expect empty - it names a class it does not declare)",
+    "_hand_img_value(COW_ADDR_IME_RELEASE_RETURN_OPEN) [published constant]: COW_ADDR_IME_RELEASE_RETURN_OPEN",
+    "_hand_img_value(0x10329414u): 0x10329414u",
+    "_hand_img_value(unpublished COW_ADDR_*): None (expect None)",
+    "_hand_img_value(a variable): None (expect None)",
+    "_hand_int_names(101b41a0 region): 7 names, frame_esp in them: False",
+    "_hand_local_address(rd32, frame_esp + 4u) with frame_esp declared: xi_ld32(XI_PTR(unsigned char *, frame_esp)) + (4))",
+    "_hand_local_address(rd32) [a call in the address position]: None (expect None)",
+    "_hand_local_address(rd32) [a multiply]: None (expect None)",
+    "_hand_local_address(rd32) [an undeclared base]: None (expect None)",
+    "_hand_local_address(wr32) [the wrong argument count]: None (expect None)",
+    "_hand_local_address(rd32) [a non-numeric displacement]: None (expect None)",
+    "xi_fr in xi_pure_helper_calls() (asked of the header, not a list): True",
+    "a name we do not have is absent from that set (the lookup can say NO): True"
+   ]
+  },
+  "can-fail": {
+   "pass": true,
+   "notes": [
+    "rows outside the family compared: 70 (clean flag + refusal sentence)"
+   ]
+  },
+  "no-drift": {
+   "pass": true,
+   "notes": [
+    "compared 50 units (the priced seven + 3 hand-written-model installed + 40 installed)"
+   ]
+  },
+  "compile": {
+   "pass": true,
+   "notes": [
+    "102da2b2 x64: ok",
+    "102da2b2 x86: ok"
+   ]
+  }
+ }
+}

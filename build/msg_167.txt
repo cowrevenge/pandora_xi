@@ -1,0 +1,43 @@
+Pass 167: the hand-written-model crossing gains the forms its neighbours already admit (+2 native)
+
+Seven live rows were held by one clause, hand-written model, a guest tell survived the crossing, and that
+clause printed tell NAMES rather than shapes, hiding four different causes. hand_cross_model returns
+(None, [], [], []) from three places, so the sentence was produced by the later tell test and named none of
+them; for four of the seven it was the guard that had never tried.
+
+Four arms, each with an authority that already exists elsewhere in the same file:
+
+  * arm E: a Cow-prefixed type the model declares itself at file scope is the units own struct, not a guest
+    class. adopt_hand_model already recognises, renames and advertises exactly these; the guard only ran
+    first. The recognition regexes moved into hand_local_typedefs so the two sites cannot drift.
+  * arm F: COW_IMG used as a VALUE becomes the address, with the same three admissible spellings transpile
+    already trusts at :7191-7209. It runs after the accessor rounds and skips a COW_IMG still sitting in an
+    accessors base, so a load can never be softened into a bare address.
+  * arm G: a 32-bit accessor over an integer the region declares, at a constant displacement, becomes
+    xi_ld32(XI_PTR(unsigned char *, b) + (N)) - deref()s last resort and the spelling 63,124 installed units
+    already carry. Only 32-bit widths joined the scan, so no refused row changes its sentence.
+  * arm H: fr_cw becomes xi_fr, but only where the compiler itself named the name missing, and only when
+    every missing name is one of those pairs. The twin is asked of the header that defines it. This is what
+    released 0x102da2b2, and no-drift is what moved it out of the crossing: as a blanket rename it had
+    reached into 0x102d7ef1s own macro wrappers, an installed unit whose text would have changed with
+    nothing in the classifier to notice because both spellings compile.
+
+Plus a typing fix: gen_constants could not read a one-member enum, so COW_NET_CLOCK_WRAP_MS was never
+published to types/constants.h and the model gate called it a name still to type.
+
+Booked: 0x102da2b2 (the rule) and 0x100630f0 (the census harvest it unblocked). 0x101a1580 and 0x102d2840
+were withdrawn at the install gate at both widths and stay listed as the compile holds they already were.
+
+Six of the seven rows moved off the shared label onto their own next blocker: four now cross and die on a
+vendor hand-written call wrapper the native include path cannot see (the modelled-vendor-call lane), one
+needs ImeWindowOwner typed and those wrappers, two need typing or a runtime-value index. The six rows
+refused on entry selection were measured too: the best candidate authority, the definition citing the entry
+address, singles one out in exactly one of six, so the other five genuinely need the contract ask.
+
+Control build/control_handcross167.py, seven arms, OFF = this patches own hunks reversed: population 15,
+shape shows 4 rows crossing where OFF declined with every changed line naming a form of this rule and no
+residual tell, the four shipping helpers each say NO on text with a known answer, can-fail 70 rows outside
+the family identical, no-drift 50 units identical, compile ok at x64 and x86.
+
+x64 errors 0, pointer-width warnings 0, x86 errors 0, DLL linked. Judging stays deferred until native is
+complete.

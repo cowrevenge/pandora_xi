@@ -53020,6 +53020,32 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100630f0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "ActorColorDriveTask_GetRuntimeClass_100630f0.h",
+  "n_in": 9,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "ActorColorDriveTask_GetRuntimeClass",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10063100": {
   "arg_types": [
    "uint32_t",
@@ -428788,6 +428814,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "102da2b2": {
+  "arg_types": [
+   "const float plane[4]",
+   "float",
+   "float",
+   "unsigned",
+   "PnxPlaneReflectionMatrix*"
+  ],
+  "block_entries": false,
+  "header": "cow_reflection_matrix_from_plane_102da2b2.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 5,
+  "n_stack": 0,
+  "name": "cow_reflection_matrix_from_plane",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "102da371": {
   "arg_types": [

@@ -3552,6 +3552,117 @@ def _hand_type_of(cls, typed):
     return 'struct %s' % layout_tag(cls)
 
 
+# PASS 167: three admissions hand_cross_model lacks, each with its authority ELSEWHERE IN THIS FILE, so the
+# crossing stops being the only place that has to be convinced (the shapes were read off the census rows that
+# name the hand-written model - build/handsim_167.py). Arm E is the region's own file-scope typedef, arm F is
+# COW_IMG used as a value, arm G is a 32-bit accessor over an integer the region declares, at a constant
+# displacement. Each one is a claim, never a guess: what cannot be named keeps refusing.
+_HAND_LOCAL_TYPEDEF167 = re.compile(r'\btypedef\s+(?:struct|union|enum)\s*\w*\s*\{[^{}]*\}\s*(\w+)\s*;')
+_HAND_LOCAL_TYPEDEF167B = re.compile(r'\btypedef\s+[A-Za-z_][\w\s\*]*\b(\w+)\s*;')
+_HAND_LOCAL_TYPEDEF167C = re.compile(r'\btypedef\s+(?:struct|union|enum)\s+(\w+)\s*;')
+
+
+def hand_local_typedefs(text):
+    """The type names a hand-written model declares at file scope INSIDE its own region.
+
+    The same three spellings adopt_hand_model (:3875) already recognises, kept in ONE place so the two cannot
+    drift. A name in this set is the unit's own struct, not a guest class: that is why the crossing may stop
+    declining on it, and adopt_hand_model is what renames it to Pnx* before the unit ships.
+    """
+    if not text:
+        return set()
+    code = _strip_comments107(text)
+    return ({m.group(1) for m in _HAND_LOCAL_TYPEDEF167.finditer(code)}
+            | {m.group(1) for m in _HAND_LOCAL_TYPEDEF167B.finditer(code)}
+            | {m.group(1) for m in _HAND_LOCAL_TYPEDEF167C.finditer(code)})
+
+
+_HAND_INT_DECL167 = re.compile(
+    r'(?:^|[\s,(])(?:const\s+)?(uint32_t|uint16_t|uint8_t|int|unsigned\s+int|unsigned)\s+(\w+)\s*(?:=|,|\)|;)')
+_HAND_INT_STAR167 = re.compile(r'\b(?:uint32_t|uint16_t|uint8_t|int|unsigned)\s*\*\s*(\w+)')
+_HAND_ADDR167 = re.compile(r'^\s*(\w+)\s*(?:([-+])\s*(0[xX][0-9a-fA-F]+|\d+)u?)?\s*$')
+_HAND_LDST167 = {'rd32': 'ld32', 'wr32': 'st32'}
+# A vendor RUNTIME helper the models call, when our own header already carries a line-for-line
+# transcription of it (arm H below). The twin's existence is asked of the header that defines it
+# (xi_pure_helper_calls), never of this list, so the list can only ever name the pair, not vouch for it.
+_HAND_RUNTIME_TWIN = (('fr_cw', 'xi_fr'),)
+
+
+def _hand_int_names(text):
+    """Identifiers this region declares as a plain integer VALUE.
+
+    A name also declared with a star is dropped: a pointer is XI_PTRP's question, not this one, and taking it
+    here would put an address-sized value through the wrong boundary.
+    """
+    if not text:
+        return set()
+    masked = _hand_mask(text)
+    out = {m.group(2) for m in _HAND_INT_DECL167.finditer(masked)}
+    for m in _HAND_INT_STAR167.finditer(masked):
+        out.discard(m.group(1))
+    return out
+
+
+def _hand_img_value(arg, consts):
+    """Arm F: may this COW_IMG(...) be crossed to the address it names? Returns None to keep refusing.
+
+    The three admissible spellings, and no others, are the ones transpile already trusts at :7195-7209: a hex
+    literal, a COW_ADDR_LIFT_<hex> that lift_addr resolves, or a COW_ADDR_* this tree PUBLISHES in
+    types/constants.h. Anything else means we do not know the address, so the value stays and the tell test
+    refuses the row.
+    """
+    a = (arg or '').strip()
+    if not a:
+        return None
+    if re.fullmatch(r'0[xX][0-9a-fA-F]+[uU]?', a):
+        _t167 = a.rstrip('uU') + 'u'
+        return _t167, ('COW_IMG(%s) used as a value became the guest address %s' % (a, _t167)), _t167
+    if re.fullmatch(r'COW_ADDR_LIFT_([0-9a-fA-F]+)', a):
+        _t167 = lift_addr(a)
+        if _t167:
+            return _t167, ('COW_IMG(%s) used as a value became %s' % (a, _t167)), _t167
+        return None
+    if re.fullmatch(r'COW_ADDR_\w+', a) and a in (consts or ()):
+        return a, ('COW_IMG(%s) used as a value became the address constant this tree publishes'
+                   % a), a
+    return None
+
+
+def _hand_local_address(op, parts, int_names):
+    """Arm G: may this accessor be crossed to the one boundary macro? Returns None to keep refusing.
+
+    Fail closed on every part of the claim: a 32-bit access width, the right number of arguments, a base that
+    is a single identifier the region declares as a plain integer, and a displacement that is a constant. A
+    call in the address position, a multiply, a register name or an untyped base all still decline. The text
+    is the form installed units already carry (deref()'s last resort, :5375-5403).
+    """
+    tag = _HAND_LDST167.get(op)
+    if tag is None or not parts:
+        return None
+    if len(parts) != (1 if op.startswith('rd') else 2):
+        return None
+    m = _HAND_ADDR167.match(parts[0])
+    if not m:
+        return None
+    base, sign, disp = m.group(1), m.group(2), m.group(3)
+    if base == '0' or base not in (int_names or ()):
+        return None
+    off = 0
+    if disp is not None:
+        off = int(disp, 16) if disp.lower().startswith('0x') else int(disp)
+        if sign == '-':
+            off = -off
+    _addr = 'XI_PTR(unsigned char *, %s) + (%d)' % (base, off)
+    _head = 'xi_%s(XI_PTR(unsigned char *, %s)' % (tag, base)
+    if op.startswith('rd'):
+        _txt = '%s) + (%d))' % (_head, off)
+        return _txt, ('%s of the address kept in the integer %s became the single-boundary load %s'
+                      % (op, base, _txt)), _head
+    _txt = '%s) + (%d), %s)' % (_head, off, parts[1])
+    return _txt, ('%s to the address kept in the integer %s became the single-boundary store %s'
+                  % (op, base, _txt)), _head
+
+
 def hand_cross_model(text):
     """Cross the guest accessor forms of a hand-written model whose classes this tree typed.
 
@@ -3580,9 +3691,17 @@ def hand_cross_model(text):
     # PASS 132: ask the same authority every other site asks (typed_class_name). `typed` is keyed by what
     # types/gen_classes.py emitted, which is the game word; the vendor model says the branded spelling. A type
     # we never typed at all still blocks here - that is what keeps vendor CowU32/CowAddr out of src/native.
-    if [c for c in named if typed_class_name(c, typed) is None]:
+    # PASS 167 arm E: a Cow-prefixed name the model DECLARES ITSELF at file scope is not a guest class, it is
+    # the unit's own struct - adopt_hand_model (:3875) already recognises exactly these, renames them to Pnx*
+    # and advertises the rename as a hazard. Ask that same authority here so the crossing is not the only
+    # place that has to be convinced. Everything else this tree never typed (a vendor CowU32/CowAddr, or a
+    # guest class nobody typed) still bows out below, and the member tests below still need layout.
+    _own167 = hand_local_typedefs(text)
+    if [c for c in named if c not in _own167 and typed_class_name(c, typed) is None]:
         return None, [], [], []           # a Cow type nobody typed: the guard still owns this unit
     tells0 = sorted({m.group(0) for m in MODEL_TELL107.finditer(masked0)})
+    # PASS 167 arm G needs to know which names the region owns as integers; computed once, from the region.
+    _ints167 = _hand_int_names(text)
     renames = {}
     typedefs = []
     claims = []
@@ -3655,6 +3774,17 @@ def hand_cross_model(text):
                 claims.append(('wr32(%s, ...) became a write through XI_GLOBAL(uint32_t, %s)'
                                % (parts[0], parts[0]), 'XI_GLOBAL(uint32_t, %s) = (' % parts[0]))
                 continue
+            # PASS 167 arm G: the region keeps a guest address in an integer it declares itself (a
+            # parameter like `uint32_t frame_esp`, or a local like `const uint32_t wrap`), and asks for a
+            # word at a CONSTANT distance from it. That is the shape deref() admits as its last resort
+            # (:5375-5403) and the form installed units already carry, so the crossing may say the same
+            # thing at the one boundary macro - claimed, never trusted. Anything it cannot name returns
+            # None and falls through to the honest refusal below.
+            _g167 = _hand_local_address(op, parts, _ints167)
+            if _g167:
+                edits.append((a, end, _g167[0]))
+                claims.append((_g167[1], _g167[2]))
+                continue
             mo = re.fullmatch(r'\s*(.+?)\s*\+\s*\(uint32_t\)\s*offsetof\s*\(\s*(\w+)\s*,\s*(\w+)\s*\)\s*',
                               parts[0])
             if not mo:
@@ -3686,6 +3816,34 @@ def hand_cross_model(text):
         done += len(edits)
     else:
         return _partial(tells0)                              # never settled within the rounds allowed
+    # PASS 167 arm F: COW_IMG used as a VALUE. transpile already states what this is (:7191-7194): "A load or
+    # store through it was already turned into XI_GLOBAL by deref(); what is left is COW_IMG used as a VALUE,
+    # and in a native unit a guest address is an integer until it crosses a boundary macro - so the value form
+    # is just the address." The hand models pass exactly that to their hand helpers (an IME call's return
+    # address slot). Done AFTER the accessor rounds and SKIPPING any COW_IMG still sitting in an accessor's
+    # base, so a load can never be softened into a bare address: what is left over is caught by the tell test
+    # below and the row keeps refusing.
+    _fm167 = _hand_mask(crossed)
+    _acc167 = []
+    for _m167 in re.finditer(r'\b(rd32|wr32)\s*\(', _fm167):
+        _e167 = _hand_paren(_fm167, _m167.end() - 1)
+        if _e167 > 0:
+            _acc167.append((_m167.start(), _e167))
+    _fedits167 = []
+    for _m167 in re.finditer(r'\bCOW_IMG\s*\(', _fm167):
+        _e167 = _hand_paren(_fm167, _m167.end() - 1)
+        if _e167 < 0:
+            return _partial(['COW_IMG'])
+        if any(_a167 <= _m167.start() and _e167 <= _b167 for _a167, _b167 in _acc167):
+            continue                                # an accessor base, not a value: leave it to refuse
+        _res167 = _hand_img_value(crossed[_m167.end():_e167 - 1], consts)
+        if _res167 is None:
+            return _partial(['COW_IMG'])              # we do not know that address: the row keeps refusing
+        _fedits167.append((_m167.start(), _e167, _res167[0]))
+        claims.append((_res167[1], _res167[2]))
+    for _a167, _b167, _rep167 in sorted(_fedits167, key=lambda x: -x[0]):
+        crossed = crossed[:_a167] + _rep167 + crossed[_b167:]
+    done += len(_fedits167)
     if not done:
         return _decline()
     # the class name itself must go: the classifier refuses a Cow-prefixed type name in a native unit, and the
@@ -3924,11 +4082,41 @@ def adopt_hand_model(entry, txt, registry=None):
     try:
         os.makedirs(tmp, exist_ok=True)
         f = os.path.join(tmp, 'adopt_%s.c' % entry)
-        open(f, 'w', encoding='utf-8', newline='\n').write(
-            '#include <stdint.h>\n#include <string.h>\n#include "classes.h"\n'
-            '#include "xi_native.h"\n#include "constants.h"\n'
-            + typedef_block + model + '\n')
-        st, errs, _w = BD107.compile_unit(f, 'x64')
+
+        def _compile167(_m167):
+            open(f, 'w', encoding='utf-8', newline='\n').write(
+                '#include <stdint.h>\n#include <string.h>\n#include "classes.h"\n'
+                '#include "xi_native.h"\n#include "constants.h"\n'
+                + typedef_block + _m167 + '\n')
+            return BD107.compile_unit(f, 'x64')
+        st, errs, _w = _compile167(model)
+        # PASS 167 arm H: the model calls a vendor RUNTIME helper by name and our own header carries a
+        # line-for-line transcription of it. The pair is fr_cw (vendor runtime/guest.h:213,
+        # `((cw >> 8) & 3u) == 0 ? (double)(float)x : x`) and xi_fr (src/native/include/xi_native.h:203,
+        # whose own comment says "exactly as the runtime's fr_cw does"), so the rename changes the spelling
+        # and not the arithmetic. It fires ONLY where the compiler said that name is missing, and only when
+        # EVERY missing name is one of those pairs - so a model that needs a class we never typed still goes
+        # to the typing lane, and the installed units (which compile today, one of them wrapping fr_cw in
+        # its OWN macros at 0x102d7ef1) are never reached by this rule at all. The twin is asked of the
+        # header that defines it (xi_pure_helper_calls), never of the table, so a drifted pair refuses.
+        _miss167 = sorted({n for line in (errs or [])
+                           for pat in (r"call to undeclared function '([^']+)'",
+                                       r"use of undeclared identifier '([^']+)'")
+                           for n in re.findall(pat, line)})
+        _pair167 = [(_v, _x) for (_v, _x) in _HAND_RUNTIME_TWIN if _v in _miss167]
+        if (_pair167 and _miss167 and set(_miss167) <= {_v for _v, _x in _HAND_RUNTIME_TWIN}
+                and all(_x in xi_pure_helper_calls() for _v, _x in _pair167)
+                and all(_x in xi_pure_helper_calls() for _v, _x in _HAND_RUNTIME_TWIN)):
+            for _v167, _x167 in _pair167:
+                # the model AND the adapter: the shim carries the adapter, and a half-renamed pair would be
+                # a call to a function neither half can see
+                model = re.sub(r'(?<![\w.])%s\s*\(' % re.escape(_v167), '%s(' % _x167, model)
+                adapter = re.sub(r'(?<![\w.])%s\s*\(' % re.escape(_v167), '%s(' % _x167, adapter)
+                _hand_claims120.append(
+                    ('%s(...) became our own %s(...): the header that defines it transcribes the runtime '
+                     'helper line for line, and the compiler named this one as missing'
+                     % (_v167, _x167), '%s(' % _x167))
+            st, errs, _w = _compile167(model)
     except Exception as exc:                           # noqa: BLE001
         return None, None, None, ('hand-written model could not be gated (%s)'
                                   % type(exc).__name__)

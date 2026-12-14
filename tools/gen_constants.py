@@ -27,8 +27,12 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VENDOR = os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly')
 OUT = os.path.join(ROOT, 'types', 'constants.h')
-SOURCES = [('layout/enums.h', re.compile(r'^\s*([A-Z][A-Z0-9_]+)\s*=\s*(0x[0-9a-fA-F]+|\d+)u?\s*,'
-                                         r'?\s*(?:/\*([^*]*)\*/)?')),
+SOURCES = [('layout/enums.h', re.compile(r'^\s*(?:enum\s+\{\s*)?([A-Z][A-Z0-9_]+)\s*=\s*(0x[0-9a-fA-F]+|\d+)u?\s*,?\s*(?:\};)?\s*(?:/\*([^*]*)\*/)?')),
+           # PASS 167: the leading `enum {` and the closing `};` were not allowed, so a ONE-member enum was
+           # invisible to us - and the models name them (`if (stamped - tick < COW_NET_CLOCK_WRAP_MS)` at
+           # 0x100dc250, declared at layout/enums.h:35). Multi-member enum lines already matched, so this only
+           # adds the shape that was being dropped; a value that is not a literal still falls through to the
+           # not-a-literal skip below rather than becoming a guess.
            ('layout/cow_types.h', re.compile(r'^\s*([A-Z][A-Z0-9_]+)\s*=\s*(0x[0-9a-fA-F]+|\d+)u?\s*,'
                                              r'?\s*(?:/\*([^*]*)\*/)?')),
            ('layout/addresses.h', re.compile(r'^\s*#\s*define\s+([A-Z][A-Z0-9_]+)\s+'

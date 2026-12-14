@@ -1,0 +1,227 @@
+{
+ "runtime helper": {
+  "rows": [
+   "1006cc40",
+   "1006cc50",
+   "1006cce0",
+   "100964d0",
+   "101185c0",
+   "10118f30",
+   "1013f0d0",
+   "1025cb00",
+   "10260880",
+   "10285870",
+   "102ca6b0",
+   "102cd450",
+   "102cd4b0",
+   "102d6280",
+   "102d715f",
+   "102d7d49",
+   "102d8a7c",
+   "102d8f9b",
+   "102d902c",
+   "102e7421",
+   "102e74df",
+   "102e7517",
+   "102e755d",
+   "102f3ff0",
+   "102f5979"
+  ],
+  "solo": [
+   "1006cc40",
+   "1006cc50",
+   "1006cce0",
+   "100964d0",
+   "101185c0",
+   "10118f30",
+   "1013f0d0",
+   "1025cb00",
+   "10260880",
+   "10285870",
+   "102ca6b0",
+   "102cd450",
+   "102cd4b0",
+   "102d6280",
+   "102d715f",
+   "102d7d49",
+   "102d8a7c",
+   "102d8f9b",
+   "102d902c",
+   "102e7421",
+   "102e74df",
+   "102e7517",
+   "102e755d",
+   "102f3ff0",
+   "102f5979"
+  ],
+  "helpers": {
+   "rt_call_indirect": 48,
+   "rt_cpuid": 27
+  }
+ },
+ "hand-written crossing": {
+  "rows": [
+   "100dc210",
+   "101b40d0",
+   "101b4140",
+   "101b41a0",
+   "101b41f0",
+   "10306a9d",
+   "103165a8"
+  ],
+  "solo": [
+   "100dc210",
+   "101b40d0",
+   "101b4140",
+   "101b41a0",
+   "101b41f0",
+   "10306a9d",
+   "103165a8"
+  ],
+  "helpers": {}
+ },
+ "vendor helper call": {
+  "rows": [
+   "100d7450",
+   "100dc120",
+   "100dc130",
+   "100dc140",
+   "1010e730",
+   "1016e930",
+   "101dd650",
+   "102eb2c8",
+   "1031af50",
+   "1031afb7"
+  ],
+  "solo": [
+   "100d7450",
+   "100dc120",
+   "100dc130",
+   "100dc140",
+   "1010e730",
+   "1016e930",
+   "101dd650",
+   "102eb2c8",
+   "1031af50",
+   "1031afb7"
+  ],
+  "helpers": {
+   "cow_net_clock_total_ms": 1,
+   "cow_net_clock_seconds": 1,
+   "cow_net_clock_ms_accum": 1,
+   "cow_frame": 3,
+   "cow_fmul_m": 1,
+   "cow_repne_scasb_zero": 1,
+   "cow_repe_cmpsb": 1,
+   "cow_tailcall": 4,
+   "cow_fxam": 4
+  }
+ },
+ "not_native_with_lift": [
+  [
+   "10080dc0",
+   7,
+   "an indirect bridge with a LITERAL target (COW_IMG(0x10076ab0u)) survived: the site disagrees with the callee by more than the over"
+  ],
+  [
+   "102abee0",
+   5,
+   "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl(g, param_2, 4u, ebp"
+  ],
+  [
+   "1031f6a5",
+   4,
+   "caller word sp0+0x4 used as both double and uint32_t"
+  ],
+  [
+   "1000fa80",
+   2,
+   "g->esp used beyond a push or a slot (the walk could not place it either)"
+  ],
+  [
+   "102d8019",
+   2,
+   "hand-written model, the adapter names 3 of the 4 definitions (cow_102d8019_fcw_of, cow_vector3_cross_component, cow_vector3_dot_pr"
+  ],
+  [
+   "1031454a",
+   2,
+   "callee 0x1031f64b reads/writes machine registers (n_in 0, n_outs 1): the callee declares arg_0xa, out_edx and callee parameter arg"
+  ],
+  [
+   "1019fd50",
+   2,
+   "callee 0x101a03d0 reads/writes machine registers (n_in 6, n_outs 3): the callee declares arg2, in_eax, in_ecx, in_edx, in_esi, mac"
+  ],
+  [
+   "10291c80",
+   2,
+   "callee 0x10291c80 not native yet (cow_cdecl)"
+  ],
+  [
+   "1031b22b",
+   2,
+   "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, "
+  ],
+  [
+   "10325a60",
+   2,
+   "callee 0x103266a5 not native yet (cow_call_regs)"
+  ],
+  [
+   "1015dd50",
+   1,
+   "bridge target 0x101185c0 not native yet"
+  ],
+  [
+   "100d7450",
+   1,
+   "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[nt < ebp) { cow_cop"
+  ],
+  [
+   "100e8440",
+   1,
+   "callee 0x100fc3b0 not native yet (cow_cdecl)"
+  ],
+  [
+   "1015af60",
+   1,
+   "writes [sp0], the return address"
+  ],
+  [
+   "101185c0",
+   1,
+   "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the gu"
+  ],
+  [
+   "101a0750",
+   1,
+   "bridge target 0x101be670 reads/writes machine registers (n_in 4, n_outs 2): the callee declares eax, edx, in_edx, r, out_eax, out_"
+  ],
+  [
+   "10123970",
+   1,
+   "guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[t_edx = edx; return "
+  ],
+  [
+   "1027ddb0",
+   1,
+   "callee 0x10316efb reads/writes machine registers (n_in 6, n_outs 5): the callee declares in_ebx, in_edx, in_esi, in_fswx, machine_"
+  ],
+  [
+   "1031383d",
+   1,
+   "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, "
+  ],
+  [
+   "10316e4d",
+   1,
+   "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, "
+  ],
+  [
+   "103266a5",
+   1,
+   "g->esp used beyond a push or a slot (the walk could not place it either)"
+  ]
+ ]
+}
