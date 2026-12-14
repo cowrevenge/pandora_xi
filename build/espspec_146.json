@@ -1,0 +1,9 @@
+{
+ "causes": {
+  "a dynamic register term with a mask (a runtime size)": 14,
+  "a call in the frame-feeding expression": 16,
+  "other": 25,
+  "a dynamic register term (multiplication)": 2
+ },
+ "undetermined": []
+}

@@ -399,7 +399,7 @@ entry,live_why
 10321379,g->esp used beyond a push or a slot (the walk could not place it either)
 103214e6,g->esp used beyond a push or a slot (the walk could not place it either)
 10321738,g->esp used beyond a push or a slot (the walk could not place it either)
-10321740,g->esp used beyond a push or a slot (the walk could not place it either)
+10321740,writes machine ebp
 1032179f,g->esp used beyond a push or a slot (the walk could not place it either)
 103217d0,"callee 0x10316675 reads/writes machine registers (n_in 4, n_outs 1): the callee declares ecx, in_eax, old_ebx, out_ebx and callee parameter old_ebx is neither a register slot we model nor a call argument"
 10321868,g->esp used beyond a push or a slot (the walk could not place it either)
