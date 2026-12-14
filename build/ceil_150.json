@@ -1,0 +1,57 @@
+{
+ "gained": [
+  "10136e60",
+  "10136f00",
+  "1028c560",
+  "1028f8e0",
+  "102acd60",
+  "102ae6c0",
+  "102b64e0",
+  "102b7580"
+ ],
+ "ship": [
+  "10136e60",
+  "10136f00",
+  "1028c560",
+  "1028f8e0",
+  "102acd60",
+  "102ae6c0",
+  "102b64e0",
+  "102b7580"
+ ],
+ "withdrawn": [],
+ "activity": [
+  [
+   "KEPT 1 of 16 (declared 1, ceiling 1)",
+   8
+  ],
+  [
+   "KEPT 2 of 13 (declared 3, ceiling 2)",
+   8
+  ],
+  [
+   "KEPT 1 of 14 (declared 2, ceiling 1)",
+   6
+  ],
+  [
+   "KEPT 1 of 12 (declared 1, ceiling 1)",
+   4
+  ],
+  [
+   "KEPT 2 of 17 (declared 3, ceiling 2)",
+   4
+  ],
+  [
+   "KEPT 1 of 12 (declared 2, ceiling 1)",
+   4
+  ],
+  [
+   "ceiling 0 useless vs 17 words",
+   2
+  ],
+  [
+   "KEPT 1 of 10 (declared 1, ceiling 1)",
+   2
+  ]
+ ]
+}

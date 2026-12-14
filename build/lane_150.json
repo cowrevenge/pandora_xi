@@ -1,0 +1,82 @@
+[
+ [
+  "1006adb0",
+  43,
+  "no vendor lift"
+ ],
+ [
+  "100d9b20",
+  9,
+  "callee 0x1018fc40 declares 1 input(s), the call site supplies 12 (cow_thiscall_cdecl)"
+ ],
+ [
+  "10080dc0",
+  7,
+  "an indirect bridge with a LITERAL target (COW_IMG(0x10076ab0u)) survived: the site disag"
+ ],
+ [
+  "100fc3b0",
+  7,
+  "no vendor lift"
+ ],
+ [
+  "102abee0",
+  5,
+  "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest "
+ ],
+ [
+  "102bc88e",
+  4,
+  "no vendor lift"
+ ],
+ [
+  "1031f6a5",
+  4,
+  "caller word sp0+0x4 used as both double and uint32_t"
+ ],
+ [
+  "10067cd0",
+  3,
+  "parentheses do not balance after the rewrite (open 68, close 69) - a call rewrite consum"
+ ],
+ [
+  "1025b6e0",
+  3,
+  "free"
+ ],
+ [
+  "10316efb",
+  3,
+  "callee 0x10321ee0 not native yet (cow_thiscall_cdecl)"
+ ],
+ [
+  "102a9bb0",
+  3,
+  "free"
+ ],
+ [
+  "102e1026",
+  3,
+  "free"
+ ],
+ [
+  "1031b137",
+  3,
+  "free"
+ ],
+ [
+  "1000fa80",
+  2,
+  "g->esp used beyond a push or a slot (the walk could not place it either)"
+ ],
+ [
+  "1003d640",
+  2,
+  "free"
+ ],
+ [
+  "102d8019",
+  2,
+  "hand-written model, the adapter names 3 of the 4 definitions (cow_102d8019_fcw_of, cow_v"
+ ]
+]
