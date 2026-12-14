@@ -44248,17 +44248,6 @@ entry,class,hazard,why_it_matters
 10208550,,"inlined 2 generated address name(s) as literals (['10208558', '10208565']); a native unit may not depend on lifted_addresses.h",pointer width: 32-bit guest code moved addresses in ints
 10208550,,"real call to the bridge target 0x10208570 (YkWndItemCtrlPlntSubC_deleting_dtor_inner_step), 0 argument(s)",pointer width: 32-bit guest code moved addresses in ints
 10208550,,"real call to the bridge target 0x10311bf0 (operator_delete), 1 argument(s)",pointer width: 32-bit guest code moved addresses in ints
-10233b00,,"0x10233b20: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10233b00,,"0x10233b20: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10233b00,,"0x10233b20: gives the callee 0u for its register input edi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10233b00,,"0x10233b20: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10233b00,,"0x10233b20: gives the callee 0u for its register input esi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10233b00,,0x10233b20: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
-10233b00,,0x10233b20: passes the address self to the integer parameter out_edx,pointer width: 32-bit guest code moved addresses in ints
-10233b00,,real cow_thiscall to 0x10233b20 (quest_do_ctor) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
-10233b00,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10233b00,,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10233b00,,declares the bare register edx as a machine input,pointer width: 32-bit guest code moved addresses in ints
 10246990,,"0x102469b0: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 10246990,,"0x102469b0: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 10246990,,"0x102469b0: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
@@ -58941,17 +58930,6 @@ entry,class,hazard,why_it_matters
 102a9650,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 102a9650,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
 102a9650,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,COW_IMG used as a value became the guest address 0x102a99a0u,pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,"no load: the callee IS the address 0x102a99a0, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build: calls through COW_IMG(0x102a99a0u) as a function of 3 argument(s) (the target is stated at the site, not through a local). no load: the callee IS the address 0x102a99a0, a fragment this generator has not made native, so the call reaches the original code at that address in the judge build The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -4",pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -8",pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,2 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,declares the bare register edi as a machine input,pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,declares the bare register esi as a machine input,pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
-102a9f50,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 102abfe0,,"0x102aa2f0: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 102abfe0,,"0x102aa2f0: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
 102abfe0,,"0x102aa2f0: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
@@ -337297,19 +337275,6 @@ entry,class,hazard,why_it_matters
 102dadca,,"treats arg2 as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 102dadca,,4 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 102dadca,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"0x102da74b: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"0x102da74b: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"0x102da74b: gives the callee 0u for its register input esi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"0x102da74b: gives the callee its stack argument arg_0x4 the word this call site pushed at [esp+0x4]: element 0 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"0x102da74b: recognised the callee spelling saved_esi as the register slot esi: its own lifted unit assigns it from g->esi, so the caller owes exactly what an in_esi position owes",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"0x102da74b: the call site carries 2 value(s) and the registry counts 3 input(s) for CD3DXFont_scalar_deleting_dtor, whose own header declares 6 parameter(s) - the 2 deficit position(s) (saved_esi, arg_0x4, out_ecx, out_esi) are named from that declaration by the argument filler, which refuses this call if it cannot name one of them",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"crosses 1 pointer-to-integer DECLARATION(s) (int_local = declared_pointer [+-] constant): the lift holds a guest ADDRESS in a 32-bit register, and typing the class makes that initializer a pointer, so the base is crossed through uintptr_t in the spelling the name-wrapping pass uses; a host address above 4 GB would not survive the 32-bit register, which is the pointer-width claim (types/HAZARDS.csv)",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,passes 1u to 0x102da74b as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
-102e7925,,real cow_thiscall to 0x102da74b (CD3DXFont_scalar_deleting_dtor) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"treats addr as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,"treats addr as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-102e7925,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
-102e7925,,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints
 1032157c,,"0x10314a10: drops the callee register output df into pnx_callee_df (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 1032157c,,"0x10314a10: drops the callee register output ebp into pnx_callee_ebp (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 1032157c,,"0x10314a10: drops the callee register output edi into pnx_callee_edi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
@@ -363182,30 +363147,6 @@ entry,class,hazard,why_it_matters
 102495f0,,"writes its own argument word sp0+0x20; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
 102495f0,,"writes its own argument word sp0+0x24; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
 102495f0,,"writes its own argument word sp0+0x34; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"0x100679e0: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"0x100679e0: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"0x100679e0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"0x100679e0: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"0x100679e0: gives the callee 0u for its register input esi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,0x100679e0: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,0x100679e0: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,0x100679e0: passes the address self to the integer parameter out_edx,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"crosses 2 pointer-to-integer ASSIGNMENT(s) (int_local = declared_pointer): the guest had a 32-bit register holding an address, so the machine's `mov` becomes a crossing through uintptr_t rather than a pointer assignment x64 would reject",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,passes the address buf to 0x100679e0 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,real cow_thiscall to 0x100679e0 (script_value_set_string) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"treats dst as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"treats dst as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"treats src as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"treats src as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,declares the bare register ebp as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,declares the bare register ebx as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,declares the bare register edi as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,declares the bare register edx as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,declares the bare register esi as a machine input,pointer width: 32-bit guest code moved addresses in ints
-10067cd0,,"dropped the guest stack probe cow_frame(g, sp0, 1024): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
 10142e80,,"0x10087c30: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
 10142e80,,0x10087c30: gives the callee register input eax the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
 10142e80,,0x10087c30: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
@@ -381960,3 +381901,67 @@ entry,class,hazard,why_it_matters
 102b7580,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
 102b7580,,"writes its own argument word sp0+0x4; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
 102b7580,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"0x100679e0: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"0x100679e0: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"0x100679e0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"0x100679e0: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"0x100679e0: gives the callee 0u for its register input esi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,0x100679e0: gives the callee its register input edi from the caller local edi,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,0x100679e0: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,0x100679e0: passes the address self to the integer parameter out_edx,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"crosses 2 pointer-to-integer ASSIGNMENT(s) (int_local = declared_pointer): the guest had a 32-bit register holding an address, so the machine's `mov` becomes a crossing through uintptr_t rather than a pointer assignment x64 would reject",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,passes the address buf to 0x100679e0 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,real cow_thiscall to 0x100679e0 (script_value_set_string) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"treats dst as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"treats dst as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"treats src as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"treats src as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,declares the bare register ebp as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,declares the bare register ebx as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,declares the bare register edi as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,declares the bare register edx as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,declares the bare register esi as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10067cd0,,"dropped the guest stack probe cow_frame(g, sp0, 1024): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+10233b00,,"0x10233b20: drops the callee register output eax into pnx_callee_eax (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10233b00,,"0x10233b20: drops the callee register output edx into pnx_callee_edx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+10233b00,,"0x10233b20: gives the callee 0u for its register input edi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10233b00,,"0x10233b20: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10233b00,,"0x10233b20: gives the callee 0u for its register input esi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10233b00,,0x10233b20: gives the callee register input ecx the value the call site named for that register,pointer width: 32-bit guest code moved addresses in ints
+10233b00,,0x10233b20: passes the address self to the integer parameter out_edx,pointer width: 32-bit guest code moved addresses in ints
+10233b00,,real cow_thiscall to 0x10233b20 (quest_do_ctor) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10233b00,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10233b00,,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints
+10233b00,,declares the bare register edx as a machine input,pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"0x102a99a0: gives the callee 0u for its register input eax (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"0x102a99a0: gives the callee 0u for its register input ecx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"0x102a99a0: gives the callee 0u for its register input edi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"0x102a99a0: gives the callee 0u for its register input edx (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"pass 55 prefer the installed callee: the site stated the address 0x102a99a0, the registry has it as sqVtxAllocateField, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,passes the address self to 0x102a99a0 as an integer register value,pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,real cdecl to 0x102a99a0 (sqVtxAllocateField) with 3 argument(s),pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -4",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"treats p as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset -8",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,2 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,declares the bare register edi as a machine input,pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,declares the bare register esi as a machine input,pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"reads frame bytes at sp0-4 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,"reads frame bytes at sp0-8 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+102a9f50,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"0x102da74b: drops the callee register output ecx into pnx_callee_ecx (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"0x102da74b: drops the callee register output esi into pnx_callee_esi (the call helper never modelled register effects, and nobody here reads it)",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"0x102da74b: gives the callee 0u for its register input esi (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"0x102da74b: gives the callee its stack argument arg_0x4 the word this call site pushed at [esp+0x4]: element 0 of the helper's list, because the LAST one pushed is the FIRST argument (vendor layout/cow_call.h)",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"0x102da74b: recognised the callee spelling saved_esi as the register slot esi: its own lifted unit assigns it from g->esi, so the caller owes exactly what an in_esi position owes",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"0x102da74b: the call site carries 2 value(s) and the registry counts 3 input(s) for CD3DXFont_scalar_deleting_dtor, whose own header declares 6 parameter(s) - the 2 deficit position(s) (saved_esi, arg_0x4, out_ecx, out_esi) are named from that declaration by the argument filler, which refuses this call if it cannot name one of them",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"crosses 1 pointer-to-integer DECLARATION(s) (int_local = declared_pointer [+-] constant): the lift holds a guest ADDRESS in a 32-bit register, and typing the class makes that initializer a pointer, so the base is crossed through uintptr_t in the spelling the name-wrapping pass uses; a host address above 4 GB would not survive the 32-bit register, which is the pointer-width claim (types/HAZARDS.csv)",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,passes 1u to 0x102da74b as uint32_t * (the callee proved it is an address),pointer width: 32-bit guest code moved addresses in ints
+102e7925,,real cow_thiscall to 0x102da74b (CD3DXFont_scalar_deleting_dtor) with 2 argument(s),pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"treats addr as an address (the guest kept a pointer in an int); the boundary macro at that point, ld32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,"treats addr as an address (the guest kept a pointer in an int); the boundary macro at that point, st32 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+102e7925,,declares the bare register eax as a machine input,pointer width: 32-bit guest code moved addresses in ints
+102e7925,,declares the bare register ecx as a machine input,pointer width: 32-bit guest code moved addresses in ints

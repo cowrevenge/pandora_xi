@@ -55594,6 +55594,30 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10067cd0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "script_do_script_value_set_string_10067cd0.h",
+  "n_in": 7,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "script_do_script_value_set_string",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10067d40": {
   "arg_types": [
    "unsigned char *",
@@ -334673,6 +334697,32 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10233b00": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "quest_do_ctor_wrapper_10233b00.h",
+  "n_in": 5,
+  "n_outs": 2,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "quest_do_ctor_wrapper",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10233b20": {
   "arg_types": [
    "unsigned char *",
@@ -406365,6 +406415,32 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102a9f50": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "SqVtx_ClearEntriesAlt_102a9f50.h",
+  "n_in": 6,
+  "n_outs": 4,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "SqVtx_ClearEntriesAlt",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "102a9f90": {
   "arg_types": [
    "uint32_t *",
@@ -434417,6 +434493,26 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "102e7925": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CD3DXFont_Release_102e7925.h",
+  "n_in": 2,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CD3DXFont_Release",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "102e793d": {
   "arg_types": [
