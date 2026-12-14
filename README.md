@@ -4,43 +4,43 @@
 
 ## Pandora XI: 97.4% native, 22.6% judged gold
 
-x64 DLL: LINKED (22,545 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,118 units on disk)
+x64 DLL: LINKED (22,569 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,122 units on disk)
 
 ```
-native   ###################.  97.4%  20,940 / 21,505 functions
+native   ###################.  97.4%  20,944 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,940 | 97.4% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,944 | 97.4% |
 | of which judged gold | 4,852 | 23.2% |
-| compiled x64, not judged yet | 16,266 | 75.6% |
+| compiled x64, not judged yet | 16,270 | 75.7% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 565 | 2.6% |
+| still vendor lift, not native yet | 561 | 2.6% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,118 |
-| Registry entries (what nativeize shipped) | 21,118 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,122 |
+| Registry entries (what nativeize shipped) | 21,122 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,355 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 381,956 |
+| HAZARDS.csv rows | 381,961 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): guest plumbing left after rewrite 61 | esp used beyond a push or a slot 44 | guest call: bridge target not native yet 43 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | writes [sp0], the return address 13 | negative offset on self 7
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 151: 8 FREE SHIPS (rows passes 149-150 had already unblocked but the stale census still listed as refusals) + two labels retired as targets with measurements. +8 native, x64 errors 0, +8 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 152: removed the FLOOR pass 150 added to the over-supply ceiling rule. It required the callee ceiling (a count of PUSHED WORDS) to reach _keep_n (a count of PARAMETERS) - two different quantities, and pass 112, the authority the ceiling came from, never had the floor. A callee may declare three parameters and read one pushed word because the other two arrive in registers, which conv_args names from the call site or refuses with its own reason. +9 native, x64 errors 0, +9 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,118 ok / 0 fail, x86 21,118 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,122 ok / 0 fail, x86 21,122 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
 

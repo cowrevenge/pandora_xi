@@ -68,12 +68,11 @@ entry,live_why
 10056840,callee 0x1006adb0 not native yet (cow_tailcall)
 10057fb0,"callee 0x1005e4a0 not native yet (cow_thiscall); callee 0x1005e4a0 not native yet (cow_thiscall_cdecl); callee 0x1005e4b0 not native yet (cow_thiscall); callee 0x1005e4c0 not native yet (cow_thiscall); callee 0x10074a30 reads/writes machine registers (n_in 5, n_outs 5): the callee declares eax0, ebp0, ebx0, edi0, esi0, out_eax, out_ebp, out_ebx, out_edi, out_esi and callee parameter eax0 is neither a register slot we model nor a call argument"
 100630f0,a rewrite of ours left unbalanced parentheses (line 6: uint32_t new_ecx = self - 0x34u);)
-10065f00,callee 0x10067cd0 not native yet (cow_thiscall)
-10066160,callee 0x10067cd0 not native yet (cow_thiscall)
+10065f00,SHIPS
+10066160,SHIPS
 100669d0,"callee 0x10067330 reads/writes machine registers (n_in 2, n_outs 1): the callee declares in_edx, old_esi, out_esi and callee parameter old_esi is neither a register slot we model nor a call argument"
-100677a0,callee 0x10067cd0 not native yet (cow_thiscall)
+100677a0,SHIPS
 10067b70,"guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 0x400] | bare Guest pointer g[int32_t buf = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 0x400u); ] | waits: guest call shape cow_frame (not modelled by this pass)"
-10067cd0,"parentheses do not balance after the rewrite (open 68, close 69) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as an x64 error; the vendor lift stays as the reference"
 1006bf60,g->esp used beyond a push or a slot (the walk could not place it either)
 1006c890,callee 0x1006adb0 not native yet (cow_tailcall)
 1006c8a0,callee 0x1006adb0 not native yet (cow_tailcall)
@@ -217,7 +216,6 @@ entry,live_why
 10204660,"writes [sp0], the return address"
 102197f0,callee 0x10080dc0 not native yet (cow_cdecl)
 1021d440,"callee 0x1021d960 reads/writes machine registers (n_in 3, n_outs 2): the callee declares eax, ecx, r, out_eax, out_ecx and callee parameter r is neither a register slot we model nor a call argument"
-10233b00,"parentheses do not balance after the rewrite (open 9, close 10) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as an x64 error; the vendor lift stays as the reference"
 10236fe0,"an indirect bridge with a LITERAL target (COW_IMG(0x102364e0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x102364e0 declares 29 parameter type(s) for 1 argument(s): 26 accounted for by its 5 register out-parameter(s) and the object, so 2 typed parameter(s) have no type in any table"
 102429a0,g->esp used beyond a push or a slot (the walk could not place it either)
 102435f0,"an indirect bridge with a LITERAL target (COW_IMG(0x10243ff0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10243ff0 declares 21 parameter type(s) for 2 argument(s): 17 accounted for by its 6 register out-parameter(s) and the object, so 2 typed parameter(s) have no type in any table"
@@ -251,7 +249,6 @@ entry,live_why
 102a2210,"an indirect bridge with a LITERAL target (COW_IMG(0x10297b30u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10297b30 declares 29 parameter type(s) for 8 argument(s): 18 accounted for by its 4 register out-parameter(s), so 3 typed parameter(s) have no type in any table"
 102a2740,no cow_fn_<e>(Guest*) body
 102a9f10,the rewritten body declares edi_slot only inside a comment and uses it in code (a pass consumed a comment marker and the text after it)
-102a9f50,"parentheses do not balance after the rewrite (open 58, close 59) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as an x64 error; the vendor lift stays as the reference"
 102aa5a0,bridge target 0x102abee0 not native yet
 102abee0,"guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl(g, param_2, 4u, ebp, ebx, edi, param_3); ] | bare Guest pointer g[ cow_cdecl(g, param_2, 4u, ebp, ebx, edi, param_3); ] | waits: call target param_2 not resolvable (cow_cdecl)"
 102ac050,callee 0x102abee0 not native yet (cow_call_regs)
@@ -303,7 +300,6 @@ entry,live_why
 102e74df,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[_eax = 0x80000000u; rt_cpuid(g); if (in_eax >= 0x80000001u) {] | bare Guest pointer g[80000000u; rt_cpuid(g); if (in_eax >= 0x80000001u) { ] | waits: runtime helper rt_cpuid (the guest model, not our code)"
 102e7517,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_eax; ebx = machine_ebx; ecx = in_e] | bare Guest pointer g[out_edx = edx; rt_cpuid(g); eax = in_eax; ebx = machine_ebx; ecx = in_ecx; edx =] | waits: runtime helper rt_cpuid (the guest model, not our code)"
 102e755d,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx = edx; rt_cpuid(g); eax = in_eax; ebx = machine_ebx; ecx = in_e] | bare Guest pointer g[out_edx = edx; rt_cpuid(g); eax = in_eax; ebx = machine_ebx; ecx = in_ecx; edx =] | waits: runtime helper rt_cpuid (the guest model, not our code)"
-102e7925,"parentheses do not balance after the rewrite (open 27, close 28) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as an x64 error; the vendor lift stays as the reference"
 102e7f5a,"hand-written model, the adapter names 2 of the 2 definitions (cow_orient_trig_group, cow_group_address_or_null): which one is the entry could not be settled without guessing"
 102eb2c8,"guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[{ if (cow_repe_cmpsb(ebx, 0x10346858u, 6u)) ]"
 102ec7ae,"callee 0x102ebe77 reads/writes machine registers (n_in 18, n_outs 6): the callee declares in_cf, in_df, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x6, arg_0x7, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x7 has no pushed word behind it ([esp+0x7] needs element an unaligned offset of the 1 word(s) this site pushed)"

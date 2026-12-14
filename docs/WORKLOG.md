@@ -9001,6 +9001,85 @@ never emitted the function — rather than being padded into a rule.
 
 <!-- PANDORA-PASS-152:END -->
 
+<!-- PANDORA-PASS-153:BEGIN -->
+## Pass 153 — an `_int_casts` match could run across lines and drop a paren
+
+**Class taken:** `parentheses do not balance after the rewrite`, 4 rows — small in count,
+but it was a **station bug** (a defect in our own rewriter), which is worth more than four
+units because the same mechanism can bite any future unit.
+
+### How the culprit was found — without guessing
+
+The gate (`nativeize.py:7907`, `if _code.count('(') != _code.count(')')`) is correct: an
+unbalanced body will not compile. So the defect is upstream, and the queue note said to log
+the body at each rewrite rather than guess the span. That is what I did.
+
+1. `build/unbal_153b.py` copied the station and dumped the body at the gate. All four rows
+   had **exactly one** stray `)` — one mechanism, not four. The condemned lines read
+   `*out_eax = arg3);`, `*out_ecx = (uint32_t)(uintptr_t)(self));`,
+   `xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8))));`.
+2. `build/unbal_153c.py` instrumented every `native_body` assignment. It named line 7561 —
+   but that was only the first place I was *watching*, not the first place things went wrong.
+3. `build/unbal_153d.py` widened the trace to every `out`/`native_body`/`body` assignment
+   inside `transpile`. That named the culprit in **4 of 4 rows**: line 7485,
+   `out = _int_casts(out)` — balanced before it, unbalanced after it.
+
+### The bug
+
+`_int_casts` matches statements with
+
+```python
+re.sub(r'^\s*(\w+)\s*=(?!=)\s*([^;]+);\s*$', sub_decl, text, flags=re.M)
+```
+
+`re.M` makes `^` match at each line start — what the rule wants. But **`\s` also matches
+newlines**, and `[^;]+` crosses them freely, so a match can begin on one line and end at a
+`;` on a later one. The replacement then emits a **single** line built from the two captured
+groups, so anything else inside that span silently vanished. `_fix_assign` wrapped whatever
+`rhs` survived in `(uint32_t)(uintptr_t)(%s)`, and an `rhs` that arrived as `self)` produced
+`*out_ecx = (uint32_t)(uintptr_t)(self));` — the unbalanced line the gate rightly refused.
+
+### The fix, and why its direction matters
+
+Constrain the match to one line: `[^\S\n]*` for the surrounding blanks (whitespace, never a
+newline) and `[^;\n]+` for the expression, in all three patterns. This is **strictly
+narrower**, so it can only ever *remove* a rewrite, never invent one. That asymmetry is the
+whole safety argument: the residual risk is a lost wrap on an installed unit, not a wrong
+unit — and the arms are aimed at exactly that.
+
+### Evidence
+
+- **shape** — the decisive arm, measured on the station's own paren delta immediately after
+  the `_int_casts` step: **4/4 rows report `−1` with the rule out and `0` with it in**. The
+  imbalance appears exactly where I claimed and is gone when the match cannot cross lines.
+- **population / attributable** — 4 rows released, **0 rows lost** across the whole
+  396-row live census, 0 free ships in the class.
+- **predicate** — with the rule in place, single-line pointer wraps still occur (a sampled
+  scan finds `uintptr_t` wraps in rendered units), so the narrowing did not switch the rule
+  off; it only stopped it eating across lines.
+- **can-fail / no-drift** — 120 installed **GOLD** renders: 0 differ. 250 installed units:
+  the flagged ones differ in **0 semantic lines** (whitespace only) and still compile at
+  both widths.
+- **compile** — 4/4 released rows pass the release gate: classify-clean AND x64 ok AND x86 ok.
+
+Two arms failed on the first run and both were **my instrument, not the rule**: the shape
+probe assigned `_153DELTA` inside a function, so it was a local and never escaped (it read
+`None` and failed without measuring anything — write it through `globals()`), and can-fail
+compared a different random sample than the earlier probe, so its "4 changed units" were not
+the same 4 and had to be explained individually rather than treated as a contradiction.
+
+### Numbers
+
+native 20,940 → **20,944** (+4), x64 errors **0**, pointer-width warnings **0**, x86 errors
+**0**, DLL **LINKED**. Judged gold unchanged at **4,852**, still a separate number.
+
+### Still listed at the release gate
+
+`100cff40`, `100ef4c0` (bridge arity), `101a1580` (undeclared `dest`), `102d2840`
+(array passed where `uint32_t` is wanted). These four are the next targets.
+
+<!-- PANDORA-PASS-153:END -->
+
 
 
 
