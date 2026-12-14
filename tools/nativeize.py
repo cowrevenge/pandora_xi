@@ -2604,6 +2604,7 @@ _ESP_FRAME = re.compile(r'^\s*(?:(?:const\s+)?(?:uint32_t|uintptr_t|int|unsigned
                         r'cow_frame\s*\(\s*g\s*,\s*(?:sp0|g->esp)\s*,\s*(?P<size>[^;]+?)\s*\)\s*;\s*$')
 # a line that only READS the stack pointer: a call, with no assignment to g->esp anywhere on it
 _ESP_CALREAD = re.compile(r'\bcow_[\w]*\s*\(')
+_ESP_CALLRHS149 = re.compile(r'\b\w+\s*\(')
 _ESP_ASSIGN = re.compile(r'^\s*(\w+)\s*=(?!=)\s*([^;]+);\s*$')
 _ESP_HEAD = re.compile(r'^(?:\} )?(?:else|if|for|while|switch|do|case\b|default\b)')
 _ESP_CAST = re.compile(r'\(\s*(?:const\s+)?(?:u?int(?:8|16|32|64)_t|uintptr_t|intptr_t|size_t|'
@@ -2776,6 +2777,19 @@ def esp_walk_lines(lines):
             if _ESP_BASENAME.search(rhs) and not _ESP_MEMOP.search(rhs) and not in_cf:
                 v = esp_affine(rhs, env)
                 if v is ESP_UNKNOWN:
+                    # PASS 149: a CALL is not a frame binding. This line
+                    #   t77 = cow_thiscall(g, COW_IMG(0x1000ed20u), sp0 - 0x10u, 3, ...);
+                    # names a frame base only INSIDE the argument list, so what the variable
+                    # receives is the callee's return value - not a place in the frame. The
+                    # walk already accepts that a line may READ the frame without moving it
+                    # (_ESP_MEMOP exempts a load or a store for the same reason); a call
+                    # argument is that same kind of read. Forget the name, which is exactly
+                    # what the else branch below does for a re-assigned local, and keep
+                    # walking. It sits inside `if v is ESP_UNKNOWN`, so it can only replace
+                    # a refusal with a continuation - never the other way round.
+                    if _ESP_CALLRHS149.search(rhs):
+                        env.pop(name, None)
+                        continue
                     return None                  # it feeds the frame and we cannot place it
                 env[name] = v
             else:
