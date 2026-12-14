@@ -1,0 +1,140 @@
+{
+ "take": [
+  "1011c080",
+  "1031383d",
+  "10316e4d"
+ ],
+ "names": [
+  [
+   "arg1",
+   5
+  ],
+  [
+   "eax0",
+   2
+  ],
+  [
+   "edx_after_call",
+   2
+  ],
+  [
+   "r",
+   2
+  ],
+  [
+   "arg4",
+   1
+  ],
+  [
+   "eax_in",
+   1
+  ],
+  [
+   "old_esi",
+   1
+  ],
+  [
+   "arg3",
+   1
+  ],
+  [
+   "arg2",
+   1
+  ],
+  [
+   "target_byte",
+   1
+  ],
+  [
+   "arg8",
+   1
+  ],
+  [
+   "edx_in",
+   1
+  ],
+  [
+   "arg6",
+   1
+  ],
+  [
+   "old_ebx",
+   1
+  ]
+ ],
+ "refused": [
+  [
+   "10001520",
+   "no caller local named arg4"
+  ],
+  [
+   "1004e8d0",
+   "no caller local named eax_in"
+  ],
+  [
+   "10057fb0",
+   "no caller local named eax0"
+  ],
+  [
+   "100669d0",
+   "no caller local named old_esi"
+  ],
+  [
+   "10085820",
+   "no caller local named eax0"
+  ],
+  [
+   "10095430",
+   "no caller local named arg3"
+  ],
+  [
+   "100a1860",
+   "no caller local named edx_after_call"
+  ],
+  [
+   "100a1ab0",
+   "no caller local named edx_after_call"
+  ],
+  [
+   "10127990",
+   "no caller local named target_byte"
+  ],
+  [
+   "10139b00",
+   "no caller local named arg1"
+  ],
+  [
+   "10159ff0",
+   "no caller local named arg8"
+  ],
+  [
+   "1019ad20",
+   "no caller local named edx_in"
+  ],
+  [
+   "101a0750",
+   "no caller local named r"
+  ],
+  [
+   "1021d440",
+   "no caller local named r"
+  ],
+  [
+   "102f8262",
+   "no caller local named arg1"
+  ],
+  [
+   "10306377",
+   "no caller local named arg6"
+  ],
+  [
+   "1031b22b",
+   "no caller local named arg1"
+  ],
+  [
+   "103217d0",
+   "no caller local named old_ebx"
+  ]
+ ],
+ "renders": []
+}
