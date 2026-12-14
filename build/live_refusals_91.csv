@@ -22,7 +22,6 @@ entry,live_why
 1002d880,offset 0x42 not typed on YmScheduler; offset 0x4e not typed on YmScheduler
 1002d8f0,offset 0x42 not typed on YmScheduler; offset 0x4e not typed on YmScheduler
 10030f30,g->esp used beyond a push or a slot (the walk could not place it either)
-10033da0,SHIPS
 1003d9a0,"callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
 1003db50,callee 0x1006adb0 not native yet (cow_tailcall)
 1003db60,"callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
@@ -108,7 +107,6 @@ entry,live_why
 100a1ab0,"callee 0x100a19b0 reads/writes machine registers (n_in 2, n_outs 1): the callee declares edx_after_call, in_ecx, out_edx and callee parameter edx_after_call is neither a register slot we model nor a call argument"
 100ac310,the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its declaration)
 100b7af0,"callee 0x10035bc0 reads/writes machine registers (n_in 12, n_outs 6): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
-100b7e10,SHIPS
 100c1650,g->esp used beyond a push or a slot (the walk could not place it either)
 100cbde0,callee 0x102d8019 not native yet (cow_stdcall)
 100cff40,SHIPS
@@ -236,7 +234,6 @@ entry,live_why
 101d6850,"writes [sp0], the return address"
 101dd650,"guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[; edi = cow_repne_scasb_zero(edi, &ecx); xi_st16]"
 101e3430,callee 0x100fc3a0 not native yet (cow_cdecl)
-101e5490,SHIPS
 101f80b0,"callee 0x101f8020 declares 1 input(s), the call site supplies 10 (cow_call_regs)"
 10200bb0,"callee 0x101f6870 reads/writes machine registers (n_in 6, n_outs 2): the callee declares edi, esi, in_eax, in_ecx, in_edi, in_edx, arg_0x0, out_edi, out_esi and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 0 word(s) this site pushed)"
 10204660,"writes [sp0], the return address"
