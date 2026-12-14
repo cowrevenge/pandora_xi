@@ -1,0 +1,36 @@
+Pass 159: the cow_frame matcher was narrower than the rule around it, +4 native
+
+build/cfspy_159.py put a spy immediately before the pass-69 cow_frame loop (tools/nativeize.py:4500)
+and printed the lines exactly as that loop sees them. Five live rows miss it, and none misses
+because a model is missing:
+
+    const uint32_t buf        = cow_frame(g, g->esp, 0x400u);
+    const uint32_t buf        = cow_frame(g, g->esp, 4u);
+    const uint32_t local_addr = cow_frame(g, sp0, 4u);    /* [ebp-4] equivalent: ... */
+    const uint32_t buf        = cow_frame(g, sp0, 0x54u); /* ebp - 0x50 == sp0 - 4 - 0x50 */
+    stack_addr                = cow_frame(g, sp0, count * 4u);
+
+The loop asked for the literal word sp0 as the second argument and for the line to END at the
+semicolon. Both facts are already accepted elsewhere in this same file: _ESP_FRAME (:2603) takes
+either base and its comment says the lift writes the move "spelled with either base", and
+_ESP_WRITE (:2595) tolerates a trailing comment. This loop simply never got either.
+
+So the patch widens exactly those two things, and takes the g->esp offset from the station's OWN
+per-line esp table _esp_at - the same source hunk 2 of this function uses at :4485 - because g->esp
+is the CURRENT esp while sp0 is the ENTRY one. Nothing is assumed: the sp0 branch still emits what
+it always emitted, so an installed unit cannot drift.
+
+Kept REFUSED, deliberately, so the rule stays fail-closed: 1010e730 has a non-constant below
+(count * 4u) AND captures into a pre-declared local with no type, so it never reaches const_int. A
+dynamic reservation below a LOCAL array is not a constant displacement; inventing one would index
+memory the compiler never gave us. It is listed, not forced.
+
+Seven arms (build/control_cowframe159.py, results in build/control_cowframe159.json), all pass:
+population 5; attributable gained 4, free 0, held 1 - and OFF is not a monkeypatch guess but the
+shipped file with THIS patch's own hunks reversed in memory and imported as a second module, so it
+is the pre-pass station by construction (verified: every OFF refusal names cow_frame or the
+plumbing gate); predicate asked the shipping pattern - sp0 with a comment matches, g->esp matches,
+a third base says NO; can-fail 40 census rows, 2 clean OFF, 0 moved; no-drift 40 installed units
+byte-identical; compile 4/4 at x64 AND x86, classify clean, include-ok.
+
+Released 10067b70, 1011dfa0, 102afcb0, 102ef28c. HAZARDS.csv keeps 382,559 rows and writes 72 fresh.

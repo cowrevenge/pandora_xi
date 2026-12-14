@@ -4497,24 +4497,45 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         #     already reserved, so there is nothing to probe and the line is dropped. The esp move
         #     is folded into the offsets above, and a local that kept the returned address becomes
         #     a frame pointer.
+        # PASS 159: this matcher was NARROWER than the rule that contains it, and that gap - not a
+        # missing model - is what held the rows (build/cfspy_159.py printed them as seen here). Two
+        # widenings, each one already accepted by a sibling pattern in this same file:
+        #   (a) the base may be `sp0` OR `g->esp`. _ESP_FRAME (:2603) already takes both and its own
+        #       comment says they are the same move spelled either way; and because `g->esp` is the
+        #       CURRENT esp while `sp0` is the ENTRY one, the g->esp case takes its base from the
+        #       station's per-line esp table `_esp_at` - the source hunk 2 above uses at :4485 -
+        #       rather than from assuming zero. The `sp0` case still emits what it always emitted.
+        #   (b) a trailing `/* ... */` on the line is tolerated, exactly as _ESP_WRITE (:2595) does.
+        # A non-constant `below` is refused, and so is a capture into a pre-declared local with no
+        # type (the optional group above needs `uint32_t name =`), which is why 0x1010e730 stays
+        # listed instead of shipping half-modelled: a dynamic reservation below a LOCAL array is
+        # not a constant displacement, and inventing one indexes memory the compiler did not give us.
         for m in reversed(list(re.finditer(
                 r'^\s*(?:(?:const\s+)?uint32_t\s+(\w+)\s*=\s*)?cow_frame\s*\(\s*g\s*,'
-                r'\s*sp0\s*,\s*([^;]+?)\s*\)\s*;\s*$', text, flags=re.M))):
-            n = const_int(m.group(2))
+                r'\s*(sp0|g->esp)\s*,\s*([^;]+?)\s*\)\s*;\s*(?:/\*.*?\*/\s*)?$',
+                text, flags=re.M))):
+            n = const_int(m.group(3))
             if n is None:
                 continue
+            _b159 = None if m.group(2) == 'sp0' \
+                else _esp_at[min(text.count('\n', 0, m.start()), len(_esp_at) - 1)]
+            _o159 = -n if _b159 is None else _b159 - n
             if m.group(1):
-                frame_ptr[m.group(1)] = -n
+                frame_ptr[m.group(1)] = _o159
             frame_used[0] = True
-            hazards_frame.append('dropped the guest stack probe cow_frame(g, sp0, %d): the native '
+            hazards_frame.append('dropped the guest stack probe cow_frame(g, %s, %d): the native '
                                  'frame is a local array, so the probe protected nothing (it wrote '
-                                 'no memory on either side)' % n)
+                                 'no memory on either side)' % (m.group(2), n))
             # cow_frame RETURNS the address it moved esp to (layout/cow_call.h:157-163), so a local
             # that captured it is not bookkeeping we may delete: deleting the binding left every
             # later use of the name undeclared. It names a place in OUR frame buffer, so it is a
             # pointer, based once, in the house style.
-            _keep = ('    const unsigned char *%s = pnx_sp0 - (%d);' % (m.group(1), n)
-                     if m.group(1) else ';')
+            if not m.group(1):
+                _keep = ';'
+            elif _b159 is None:
+                _keep = '    const unsigned char *%s = pnx_sp0 - (%d);' % (m.group(1), n)
+            else:
+                _keep = '    const unsigned char *%s = pnx_sp0 + (%d);' % (m.group(1), _o159)
             text = text[:m.start()] + _keep + text[m.end():]
         # 3. the accesses themselves, innermost first so a nested base is a number by the time the
         #    outer access needs it

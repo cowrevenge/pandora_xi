@@ -55670,6 +55670,35 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10067b70": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "script_eval_logical_expression_inner_step_b_10067b70.h",
+  "n_in": 7,
+  "n_outs": 4,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "script_eval_logical_expression_inner_step_b",
+  "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10067bf0": {
   "arg_types": [
    "unsigned char *",
@@ -165756,6 +165785,31 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "YmScheduler_fn_1011df80",
+  "ret": "strict",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "1011dfa0": {
+  "arg_types": [
+   "struct YmScheduler *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "YmScheduler_fn_1011dfa0_1011dfa0.h",
+  "n_in": 9,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YmScheduler_fn_1011dfa0",
   "ret": "strict",
   "self": true,
   "typed_class": true,
@@ -409235,6 +409289,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102afcb0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqmdParseInt_102afcb0.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "sqmdParseInt",
+  "ret": "u32",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102afce0": {
   "arg_types": [
    "uint32_t",
@@ -437358,6 +437433,33 @@
   "n_stack": 2,
   "name": "D3DX_png_chunk_error",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102ef28c": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "D3DX_png_chunk_warning_102ef28c.h",
+  "n_in": 7,
+  "n_outs": 3,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "D3DX_png_chunk_warning",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false

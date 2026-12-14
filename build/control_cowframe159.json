@@ -1,0 +1,160 @@
+{
+ "population": [
+  "10067b70",
+  "1010e730",
+  "1011dfa0",
+  "102afcb0",
+  "102ef28c"
+ ],
+ "attributable": {
+  "gained": [
+   "10067b70",
+   "1011dfa0",
+   "102afcb0",
+   "102ef28c"
+  ],
+  "free": [],
+  "held": [
+   {
+    "entry": "1010e730",
+    "why": "guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer g ~ left: guest frame cow_frame[ stack_a"
+   }
+  ],
+  "off": {
+   "10067b70": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintpt"
+   },
+   "1010e730": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer g ~ left: guest frame cow_frame[ stack_addr = cow_"
+   },
+   "1011dfa0": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintpt"
+   },
+   "102afcb0": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[t uint32_t local_addr = cow_frame(g, (uint32_t)(uint"
+   },
+   "102ef28c": {
+    "ships": false,
+    "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintpt"
+   }
+  },
+  "off_sentence_bad": []
+ },
+ "shape": {
+  "10067b70": [
+   "const unsigned char *buf = pnx_sp0 + (-1024);"
+  ],
+  "1010e730": [
+   "NOT RENDERED: guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer g ~ left: guest frame cow_frame[ stack_addr = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), count] | vendor helper call (not modelled)[dr; count = cow_count_chain_1010e730(self); if (count == 0u) ] | bare Guest pointer g[ stack_addr = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), count * 4u); ] | waits: guest call shape cow_frame (not modelled by this pass)"
+  ],
+  "1011dfa0": [
+   "const unsigned char *buf = pnx_sp0 + (-4);",
+   "xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));"
+  ],
+  "102afcb0": [
+   "const unsigned char *local_addr = pnx_sp0 - (4);",
+   "double val = xi_ldf32(pnx_sp0 + (-4));"
+  ],
+  "102ef28c": [
+   "const unsigned char *buf = pnx_sp0 - (84);"
+  ]
+ },
+ "predicate": {
+  "sp0 + trailing comment": {
+   "cap": "buf",
+   "base": "sp0",
+   "size": "0x54u"
+  },
+  "g->esp base": {
+   "cap": "buf",
+   "base": "g->esp",
+   "size": "4u"
+  },
+  "some other base (must say NO)": null,
+  "runtime size AND a bare capture (both rejected here; const_int is not the only thing holding this row - the capture has no type, so the optional group never matches, which is why 0x1010e730 stays listed rather than shipping half-modelled)": null,
+  "pass": true
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 2,
+  "moved": []
+ },
+ "no_drift": {
+  "n": 40,
+  "diff": []
+ },
+ "compile": {
+  "10067b70": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "1011dfa0": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "102afcb0": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "102ef28c": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  }
+ }
+}
