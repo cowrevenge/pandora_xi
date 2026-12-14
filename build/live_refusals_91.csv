@@ -16,7 +16,7 @@ entry,live_why
 1000f870,callee 0x1000fa80 not native yet (cow_stdcall)
 1000fa80,g->esp used beyond a push or a slot (the walk could not place it either)
 1000fbf0,callee 0x1000fa80 not native yet (cow_stdcall)
-10011a00,"an indirect bridge with a LITERAL target (COW_IMG(0x10005a40u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10005a40 declares 2 input(s), the bridge hands 119 (the declaration could not prove the surplus: mixes 3 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration); callee 0x100384b0 not native yet (cow_call_regs); callee 0x1015fa00 not native yet (cow_call_regs)"
+10011a00,"an indirect bridge with a LITERAL target (COW_IMG(0x10005a40u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10005a40 declares 2 input(s), the bridge hands 119 (the declaration could not prove the surplus: mixes 3 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration); callee 0x100384b0 not native yet (cow_call_regs)"
 100151f0,"callee 0x100151d0 declares 0 input(s), the call site supplies 17 (cow_thiscall)"
 10015bf0,the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its declaration)
 100161b0,"callee 0x101201c0 reads/writes machine registers (n_in 4, n_outs 1): the callee declares esi, in_eax, in_ecx, in_edx, arg_0x0, out_esi and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 0 word(s) this site pushed)"
@@ -26,7 +26,6 @@ entry,live_why
 10019530,"writes [sp0], the return address"
 10019b00,class KzMOD not typed
 1001a2b0,callee 0x100384b0 not native yet (cow_call_regs)
-1001ee60,"callee 0x10084370 reads/writes machine registers (n_in 2, n_outs 0): the callee declares sp0, eax, ecx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
 10021dd0,callee 0x100384b0 not native yet (cow_call_regs)
 100293f0,bridge target 0x10029450 not native yet
 10029450,"bridge target 0x10312031 declares 4 input(s), the bridge hands 6"
@@ -43,7 +42,6 @@ entry,live_why
 100372e0,class YmMusicServer not typed
 100384b0,class YyMcb not typed
 10039830,"bridge target 0x10312031 declares 4 input(s), the bridge hands 5"
-1003c8a0,"callee 0x100852f0 reads/writes machine registers (n_in 3, n_outs 2): the callee declares in_esi, node, saved_esi, out_eax, out_esi and callee parameter node is neither a register slot we model nor a call argument"
 1003d9a0,"callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
 1003db50,callee 0x1006adb0 not native yet (cow_tailcall)
 1003db60,"callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
@@ -72,7 +70,6 @@ entry,live_why
 10041a20,callee 0x1006adb0 not native yet (cow_tailcall)
 10041a30,callee 0x1006adb0 not native yet (cow_tailcall)
 10041f30,callee 0x1006adb0 not native yet (cow_tailcall)
-10042020,"callee 0x100555b0 reads/writes machine registers (n_in 0, n_outs 1): the callee declares sp0, arg_0x4, out_eax and callee parameter sp0 is neither a register slot we model nor a call argument"
 100424f0,callee 0x1006adb0 not native yet (cow_tailcall)
 10042500,callee 0x1006adb0 not native yet (cow_tailcall)
 10042cd0,callee 0x1006adb0 not native yet (cow_tailcall)
@@ -80,40 +77,23 @@ entry,live_why
 100430a0,callee 0x1006adb0 not native yet (cow_tailcall)
 10043310,callee 0x1006adb0 not native yet (cow_tailcall)
 100439b0,callee 0x1006adb0 not native yet (cow_tailcall)
-10043a70,"a block-entry case re-points self from something we cannot prove is an address value: = 0x34u)
-    {
-        eax = in_eax"
-100458f0,"callee 0x100555b0 reads/writes machine registers (n_in 0, n_outs 1): the callee declares sp0, arg_0x4, out_eax and callee parameter sp0 is neither a register slot we model nor a call argument"
 10046550,"callee 0x1006ae30 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x4 has no pushed word behind it ([esp+0x4] needs element 0 of the 0 word(s) this site pushed)"
 100467c0,callee 0x1006adb0 not native yet (cow_tailcall)
 100467d0,callee 0x1006adb0 not native yet (cow_tailcall)
 100472d0,callee 0x1006adb0 not native yet (cow_tailcall)
 100473e0,callee 0x1006adb0 not native yet (cow_tailcall)
 10049520,the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its declaration)
-1004a980,"callee 0x1004a870 reads/writes machine registers (n_in 4, n_outs 3): the callee declares in_ecx, in_edx, in_esi, in_fswx, arg_0x4, arg_0xc, pnx_st, pnx_top, pnx_fcw, out_eax, out_ecx, out_edx and callee parameter arg_0xc has no pushed word behind it ([esp+0xc] needs element 2 of the 2 word(s) this site pushed); callee 0x1018c1b0 reads/writes machine registers (n_in 0, n_outs 0): the callee declares sp0 and callee parameter sp0 is neither a register slot we model nor a call argument"
+1004a980,"callee 0x1004a870 reads/writes machine registers (n_in 4, n_outs 3): the callee declares in_ecx, in_edx, in_esi, in_fswx, arg_0x4, arg_0xc, pnx_st, pnx_top, pnx_fcw, out_eax, out_ecx, out_edx and callee parameter arg_0xc has no pushed word behind it ([esp+0xc] needs element 2 of the 2 word(s) this site pushed)"
 1004e8d0,"callee 0x1003e630 reads/writes machine registers (n_in 0, n_outs 1): the callee declares eax_in, edx_in, out_edx and callee parameter eax_in is neither a register slot we model nor a call argument"
 10052980,offset 0x17b not typed on YmGenerater
 10054d70,callee 0x102d8019 not native yet (cow_stdcall)
 10056400,"callee 0x10178530 reads/writes machine registers (n_in 1, n_outs 0): the callee declares arg_0x4, arg_0xd, arg_0xe, arg_0x10, pnx_st, pnx_top, pnx_fcw and callee parameter arg_0xd has no pushed word behind it ([esp+0xd] needs element an unaligned offset of the 5 word(s) this site pushed); callee 0x10178610 reads/writes machine registers (n_in 5, n_outs 2): the callee declares in_eax, in_ebx, in_ecx, in_edx, arg_0x4, arg_0xd, arg_0xe, arg_0x10, pnx_st, pnx_top, pnx_fcw, out_ebx, out_esi and callee parameter arg_0xd has no pushed word behind it ([esp+0xd] needs element an unaligned offset of the 5 word(s) this site pushed)"
 10056840,callee 0x1006adb0 not native yet (cow_tailcall)
-10057fb0,"callee 0x1005e090 reads/writes machine registers (n_in 5, n_outs 2): the callee declares sp0, eax, ecx, esi, in_esi, saved_esi, arg_0x8, out_eax, out_esi and callee parameter sp0 is neither a register slot we model nor a call argument; callee 0x1005e4a0 not native yet (cow_thiscall); callee 0x1005e4a0 not native yet (cow_thiscall_cdecl); callee 0x1005e4b0 not native yet (cow_thiscall); callee 0x1005e4c0 not native yet (cow_thiscall); callee 0x10062770 declares 1 input(s), the call site supplies 12 (cow_thiscall_cdecl); callee 0x10074a30 reads/writes machine registers (n_in 5, n_outs 5): the callee declares eax0, ebp0, ebx0, edi0, esi0, out_eax, out_ebp, out_ebx, out_edi, out_esi and callee parameter eax0 is neither a register slot we model nor a call argument"
-10060ac0,"a block-entry case re-points self from something we cannot prove is an address value: = 0x34u)
-    {
-        eax = in_eax"
-10060ef0,"a block-entry case re-points self from something we cannot prove is an address value: = 0x34u)
-    {
-        eax = in_eax"
-10061bf0,"a block-entry case re-points self from something we cannot prove is an address value: = 0x34u)
-    {
-        eax = in_eax"
+10057fb0,"callee 0x1005e4a0 not native yet (cow_thiscall); callee 0x1005e4a0 not native yet (cow_thiscall_cdecl); callee 0x1005e4b0 not native yet (cow_thiscall); callee 0x1005e4c0 not native yet (cow_thiscall); callee 0x10062770 declares 1 input(s), the call site supplies 12 (cow_thiscall_cdecl); callee 0x10074a30 reads/writes machine registers (n_in 5, n_outs 5): the callee declares eax0, ebp0, ebx0, edi0, esi0, out_eax, out_ebp, out_ebx, out_edi, out_esi and callee parameter eax0 is neither a register slot we model nor a call argument"
 100630f0,a rewrite of ours left unbalanced parentheses (line 6: uint32_t new_ecx = self - 0x34u);)
-10063110,"a block-entry case re-points self from something we cannot prove is an address value: = 0x34u)
-    {
-    COW_AT(1006119f)
-        ecx = 0u"
 10065aa0,g->esp used beyond a push or a slot (the walk could not place it either)
 10065f00,callee 0x10067cd0 not native yet (cow_thiscall)
-10066160,"callee 0x10067bf0 reads/writes machine registers (n_in 6, n_outs 0): the callee declares sp0, eax, ebx, ecx, edi, edx, esi and callee parameter sp0 is neither a register slot we model nor a call argument; callee 0x10067cd0 not native yet (cow_thiscall)"
+10066160,callee 0x10067cd0 not native yet (cow_thiscall)
 100669d0,"callee 0x10067330 reads/writes machine registers (n_in 2, n_outs 1): the callee declares in_edx, old_esi, out_esi and callee parameter old_esi is neither a register slot we model nor a call argument"
 100677a0,g->esp used beyond a push or a slot (the walk could not place it either)
 10067b70,"guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 0x400] | bare Guest pointer g[int32_t buf = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), 0x400u); ] | waits: guest call shape cow_frame (not modelled by this pass)"
@@ -147,7 +127,6 @@ entry,live_why
 10080dc0,"an indirect bridge with a LITERAL target (COW_IMG(0x10076830u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x10076ab0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10076830 declares 6 input(s), the bridge hands 18 (the declaration could not prove the surplus: mixes 1 plain parameter(s) with arg_0x10, arg_0x18, arg_0x4, arg_0x8, arg_0xc, so which pushed word each parameter reads is not determined by the declaration); bridge target 0x10076ab0 declares 5 input(s), the bridge hands 19 (the declaration could not prove the surplus: mixes 3 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration)"
 10084f00,negative offset on self
 10085820,"callee 0x10074a30 reads/writes machine registers (n_in 5, n_outs 5): the callee declares eax0, ebp0, ebx0, edi0, esi0, out_eax, out_ebp, out_ebx, out_edi, out_esi and callee parameter eax0 is neither a register slot we model nor a call argument"
-1008e4d0,a block-entry case re-points self from something we cannot prove is an address value: = rd32(COW_IMG(0x10480af0u) + (uint16_t)eax * 4u)) goto L_10
 10094190,callee 0x100fc3a0 not native yet (cow_cdecl)
 10095430,"callee 0x10095530 reads/writes machine registers (n_in 7, n_outs 3): the callee declares arg3, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_edx, out_eax, out_ebx, out_edx and callee parameter arg3 is neither a register slot we model nor a call argument"
 100955d0,callee 0x10080dc0 not native yet (cow_cdecl)
@@ -159,14 +138,13 @@ entry,live_why
 100a0b60,"bridge target 0x100a0b90 declares 6 input(s), the bridge hands 7"
 100a1860,"callee 0x100a19b0 reads/writes machine registers (n_in 2, n_outs 1): the callee declares edx_after_call, in_ecx, out_edx and callee parameter edx_after_call is neither a register slot we model nor a call argument"
 100a1ab0,"callee 0x100a19b0 reads/writes machine registers (n_in 2, n_outs 1): the callee declares edx_after_call, in_ecx, out_edx and callee parameter edx_after_call is neither a register slot we model nor a call argument"
-100a6240,"callee 0x10084370 reads/writes machine registers (n_in 2, n_outs 0): the callee declares sp0, eax, ecx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
-100a7b80,"callee 0x10084370 reads/writes machine registers (n_in 2, n_outs 0): the callee declares sp0, eax, ecx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
+100a6240,SHIPS
 100ac310,the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its declaration)
 100b7af0,"callee 0x10035bc0 reads/writes machine registers (n_in 12, n_outs 6): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
 100b7e10,callee 0x101e4470 not native yet (cow_thiscall)
 100c1650,g->esp used beyond a push or a slot (the walk could not place it either)
-100c63d0,a block-entry case re-points self from something we cannot prove is an address value: = eax) goto L_100c70e6
-100cbde0,"an indirect bridge with a LITERAL target (COW_IMG(0x100cb4e0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x100cb4e0 declares 2 input(s), the bridge hands 34 (the declaration could not prove the surplus: mixes 3 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration); callee 0x10084370 reads/writes machine registers (n_in 2, n_outs 0): the callee declares sp0, eax, ecx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument; callee 0x102d8019 not native yet (cow_stdcall)"
+100c63d0,"an indirect bridge with a LITERAL target (COW_IMG(0x1003ba20u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x100a4ed0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x1003ba20 declares 6 input(s), the bridge hands 46 (the declaration could not prove the surplus: mixes 7 plain parameter(s) with arg_0x14, so which pushed word each parameter reads is not determined by the declaration); bridge target 0x100a4ed0 declares 2 input(s), the bridge hands 48 (the declaration could not prove the surplus: mixes 3 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration)"
+100cbde0,"an indirect bridge with a LITERAL target (COW_IMG(0x100cb4e0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x100cb4e0 declares 2 input(s), the bridge hands 34 (the declaration could not prove the surplus: mixes 3 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration); callee 0x102d8019 not native yet (cow_stdcall)"
 100cff40,"an indirect bridge with a LITERAL target (COW_IMG(0x1002c680u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x1002c680 declares 4 input(s), the bridge hands 19 (the declaration could not prove the surplus: mixes 5 plain parameter(s) with arg_0x4, arg_0x48, so which pushed word each parameter reads is not determined by the declaration)"
 100d7450,the body reads the register esi with nothing declaring it before the use (a pass removed or never emitted its declaration)
 100d7510,callee 0x100d7450 not native yet (cow_cdecl)
@@ -200,11 +178,9 @@ entry,live_why
 100fa050,callee 0x100e8440 not native yet (cow_cdecl)
 100fb6f0,bridge target 0x100d9b20 not native yet
 100fd8d0,"bridge target 0x10312031 declares 4 input(s), the bridge hands 11"
-10107e10,"bridge target 0x10107d50 reads/writes machine registers (n_in 3, n_outs 1): the callee declares call_eax, ebx, saved_ebx, out_ebx and callee parameter call_eax is neither a register slot we model nor a call argument"
 10109180,"guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image global COW_IMG[(self + (0), (uint32_t)(COW_IMG(COW_TEXT_VTABLE))); cow_thiscall(g, COW_IMG(] | guest call helper[COW_TEXT_VTABLE))); cow_thiscall(g, COW_IMG(COW_TEXT_CLEAR), self, 0); c] | bare Guest pointer g[LE))); cow_thiscall(g, COW_IMG(COW_TEXT_CLEAR), self, 0); cow_thiscall(g] | waits: call target COW_IMG(COW_TEXT_CLEAR) not resolvable (cow_thiscall) | call target COW_IMG(COW_TEXT_FORMAT_INT) not resolvable (cow_thiscall)"
 1010a200,"bridge target 0x10312031 declares 4 input(s), the bridge hands 6"
 1010e730,"guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer g ~ left: guest frame cow_frame[ stack_addr = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), count] | vendor helper call (not modelled)[dr; count = cow_count_chain_1010e730(self); if (count == 0u) ] | bare Guest pointer g[ stack_addr = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (0)), count * 4u); ] | waits: guest call shape cow_frame (not modelled by this pass)"
-10110700,a block-entry case re-points self from something we cannot prove is an address value: = arg1) goto L_101107ec
 10110b20,offset 0x50 not typed on FDtSubSlot
 10110f00,"callee 0x10112900 reads/writes machine registers (n_in 9, n_outs 4): the callee declares in_edx, in_esi, machine_edi, machine_edx, machine_esi, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1c, out_eax, out_edi, out_edx, out_esi and callee parameter arg_0x10 has no pushed word behind it ([esp+0x10] needs element 3 of the 3 word(s) this site pushed)"
 101131b0,callee 0x100fc3b0 not native yet (cow_cdecl)
@@ -228,9 +204,6 @@ entry,live_why
 10123450,"a tail call to 0x101260c0 cannot give this unit what it must return (the callee returns f64, this unit returns void)"
 10123970,"guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[t_edx = edx; return cow_tailcall(g, arg_0x8, eax, ecx, edx); L_10123a0b: ; ] | bare Guest pointer g[ return cow_tailcall(g, arg_0x8, eax, ecx, edx); L_10123a0b: ; if (ecx !=] | waits: guest call shape cow_tailcall (not modelled by this pass)"
 10123eb0,callee 0x10080dc0 not native yet (cow_cdecl)
-10125360,"a block-entry case re-points self from something we cannot prove is an address value: = 0u)
-    {
-        loc_8 = xi_ld32(pnx_sp0 + (-8))"
 101271c0,offset 0x64020 not typed on CTkMsgWinData; offset 0x64021 not typed on CTkMsgWinData; offset 0x64022 not typed on CTkMsgWinData; offset 0x64023 not typed on CTkMsgWinData; offset 0x64024 not typed on CTkMsgWinData; offset 0x64025 not typed on CTkMsgWinData; offset 0x64026 not typed on CTkMsgWinData; offset 0x64027 not typed on CTkMsgWinData; offset 0x64028 not typed on CTkMsgWinData; offset 0x64029 not typed on CTkMsgWinData; offset 0x64050 not typed on CTkMsgWinData; offset 0x64052 not typed on CTkMsgWinData; offset 0x64054 not typed on CTkMsgWinData
 10127990,"callee 0x101278b0 reads/writes machine registers (n_in 1, n_outs 2): the callee declares target_byte, ecx, edx, out_ecx, out_edx and callee parameter target_byte is neither a register slot we model nor a call argument"
 10127c00,"an indirect bridge with a LITERAL target (COW_IMG(0x10127ab0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10127ab0 declares 3 input(s), the bridge hands 27 (the declaration could not prove the surplus: mixes 4 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration)"
@@ -261,7 +234,7 @@ entry,live_why
 10136f00,"callee 0x10136fd0 declares 3 input(s), the call site supplies 17 (cow_thiscall)"
 10139250,"a tail call to 0x1015db80 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 101399a0,"a tail call to 0x10140e40 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
-10139b00,"callee 0x1011aaf0 reads/writes machine registers (n_in 5, n_outs 2): the callee declares arg1, arg2, arg3, in_eax, in_ecx, in_edx, in_esi, machine_edx, out_edx, out_esi and callee parameter arg1 is neither a register slot we model nor a call argument; callee 0x1013e2f0 reads/writes machine registers (n_in 4, n_outs 2): the callee declares arg1, arg2, in_eax, in_ecx, in_edx, machine_edx, out_ecx, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument"
+10139b00,"callee 0x1013e2f0 reads/writes machine registers (n_in 4, n_outs 2): the callee declares arg1, arg2, in_eax, in_ecx, in_edx, machine_edx, out_ecx, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument"
 1013cec0,"an indirect bridge with a LITERAL target (COW_IMG(0x1015acd0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x1015ade0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x1015acd0 declares 2 input(s), the bridge hands 22 (the declaration could not prove the surplus: mixes 1 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration); bridge target 0x1015ade0 declares 2 input(s), the bridge hands 28 (the declaration could not prove the surplus: mixes 1 plain parameter(s) with arg_0x4, so which pushed word each parameter reads is not determined by the declaration)"
 1013ebc0,class menu_lootope not typed
 1013f0d0,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ *out_eax = vtable; rt_call_indirect(g, target);] | bare Guest pointer g[e; rt_call_indirect(g, target);] | waits: runtime helper rt_call_indirect (the guest model, not our code)"
@@ -287,28 +260,24 @@ entry,live_why
 10152be0,callee 0x10257860 not native yet (cow_fastcall)
 10152ca0,writes machine edx
 10152d20,writes machine edx
-10154520,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
 10155610,"guest plumbing left after rewrite: guest string helper (not modelled) ~ left: guest string helper (not modelled)[ src_start = edi; cow_append_string(dst_start, src_start); dst_]"
 10155dc0,"bridge target 0x101557c0 declares 9 input(s), the bridge hands 10"
 10156c30,"an indirect bridge with a LITERAL target (COW_IMG(0x1025b6e0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x1025b6e0 declares 10 input(s), the bridge hands 21 (the declaration could not prove the surplus: mixes 7 plain parameter(s) with arg_0x18, arg_0x20, so which pushed word each parameter reads is not determined by the declaration)"
 10156cd0,"an indirect bridge with a LITERAL target (COW_IMG(0x1025b6e0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x1025b6e0 declares 10 input(s), the bridge hands 21 (the declaration could not prove the surplus: mixes 7 plain parameter(s) with arg_0x18, arg_0x20, so which pushed word each parameter reads is not determined by the declaration)"
 101579c0,"a tail call to 0x101583f0 leaves 4 register output(s) for this unit to fill (eax, ebx, ecx, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
-10157fa0,a block-entry case re-points self from something we cannot prove is an address value: = 0u) goto L_10157fe9
+10157fa0,callee 0x10080dc0 not native yet (cow_cdecl)
 10158480,callee 0x1015f3e0 not native yet (cow_call_regs)
 101585f0,"a tail call to 0x10037e30 leaves 3 register output(s) for this unit to fill (eax, ecx, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
-10159ff0,"callee 0x10155bd0 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg8, arg1, arg2, arg3, in_df, out_edx and callee parameter arg8 is neither a register slot we model nor a call argument; callee 0x10155c70 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg9, arg1, arg2, arg3, in_df, out_edx and callee parameter arg9 is neither a register slot we model nor a call argument; callee 0x10156870 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg9, arg10, arg1, arg2, arg3, in_df, out_edx and callee parameter arg9 is neither a register slot we model nor a call argument"
+10159ff0,"callee 0x10155bd0 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg8, arg1, arg2, arg3, in_df, out_edx and callee parameter arg8 is neither a register slot we model nor a call argument; callee 0x10155c70 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg9, arg1, arg2, arg3, in_df, out_edx and callee parameter arg9 is neither a register slot we model nor a call argument; callee 0x10156870 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg9, arg10, arg1, arg2, arg3, in_df, out_edx and callee parameter arg10 is neither a register slot we model nor a call argument"
 1015a670,bridge target 0x1015af60 not native yet
 1015af60,"writes [sp0], the return address"
 1015b410,"an indirect bridge with a LITERAL target (COW_IMG(0x1025b6e0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x1025b6e0 declares 10 input(s), the bridge hands 21 (the declaration could not prove the surplus: mixes 7 plain parameter(s) with arg_0x18, arg_0x20, so which pushed word each parameter reads is not determined by the declaration)"
 1015dd50,bridge target 0x101185c0 not native yet
 1015f3e0,offset 0xaa not typed on CTkMenuMng
-1015fa00,"callee 0x1015e7e0 reads/writes machine registers (n_in 0, n_outs 0): the callee declares sp0 and callee parameter sp0 is neither a register slot we model nor a call argument"
 101601d0,offset 0x82 not typed on CTkMenuMng
 10160250,offset 0x82 not typed on CTkMenuMng
 10163050,"a tail call to 0x1015e910 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 10163400,"an indirect bridge with a LITERAL target (COW_IMG(0x10009920u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10009920 reads/writes machine registers (n_in 4, n_outs 2): the callee declares self, in_eax, in_ecx, in_edx, machine_edx, out_eax, out_edx and the callee takes an object (self) and the caller names none"
-10165070,"callee 0x10140e70 reads/writes machine registers (n_in 2, n_outs 1): the callee declares param_2, in_eax, in_ecx, out_eax and callee parameter param_2 is neither a register slot we model nor a call argument; callee 0x101436c0 reads/writes machine registers (n_in 4, n_outs 1): the callee declares param_2, in_eax, in_ecx, in_edx, in_esi, out_eax and callee parameter param_2 is neither a register slot we model nor a call argument; callee 0x1014edc0 reads/writes machine registers (n_in 3, n_outs 1): the callee declares param_2, in_eax, in_ecx, in_edx, out_eax and callee parameter param_2 is neither a register slot we model nor a call argument"
-10166810,"callee 0x1015b890 reads/writes machine registers (n_in 3, n_outs 2): the callee declares sp0, ecx, esi, saved_esi, out_ecx, out_esi and callee parameter sp0 is neither a register slot we model nor a call argument"
 10169b40,offset 0x34139 not typed on KO; offset 0x3413c not typed on KO; offset 0x34140 not typed on KO; offset 0x34144 not typed on KO; offset 0x34148 not typed on KO; offset 0x3414c not typed on KO; offset 0x34150 not typed on KO; offset 0x34154 not typed on KO; offset 0x34158 not typed on KO; offset 0x3415c not typed on KO; offset 0x3415d not typed on KO; offset 0x3415e not typed on KO; offset 0x3415f not typed on KO
 1016a2d0,offset 0x34150 not typed on KO
 1016a990,offset 0x3413a not typed on KO; offset 0x3413c not typed on KO; offset 0x34140 not typed on KO; offset 0x34144 not typed on KO; offset 0x34148 not typed on KO; offset 0x3414c not typed on KO; offset 0x34150 not typed on KO; offset 0x34154 not typed on KO; offset 0x34158 not typed on KO; offset 0x3415c not typed on KO; offset 0x3415d not typed on KO; offset 0x3415e not typed on KO; offset 0x3415f not typed on KO
@@ -326,8 +295,6 @@ entry,live_why
 10189120,negative offset on self
 10189750,class XiColorEnv not typed
 1018a220,the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its declaration)
-1018a260,a block-entry case re-points self from something we cannot prove is an address value: = 0u) goto L_1018a28c
-1018b5e0,"callee 0x101875c0 reads/writes machine registers (n_in 3, n_outs 1): the callee declares in_esi, node, saved_esi, out_esi and callee parameter node is neither a register slot we model nor a call argument"
 1018c210,g->esp used beyond a push or a slot (the walk could not place it either)
 10195160,negative offset on self
 101978c0,offset 0x20 not typed on menu_conf2win; offset 0x21 not typed on menu_conf2win; offset 0x48 not typed on menu_conf2win
@@ -358,7 +325,6 @@ entry,live_why
 101b7d00,"callee 0x101b72f0 reads/writes machine registers (n_in 14, n_outs 7): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_eax, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xa, out_eax, out_ebp, out_ebx, out_ecx, out_edi, out_edx, out_esi and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs element an unaligned offset of the 2 word(s) this site pushed)"
 101b83e0,"a tail call to 0x1015e910 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 101b8660,"an indirect bridge with a LITERAL target (COW_IMG(0x10190280u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10190280 declares 31 parameter type(s) for 5 argument(s): 25 accounted for by its 7 register out-parameter(s), so 1 typed parameter(s) have no type in any table"
-101bb4b0,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
 101bb740,"bridge target 0x101bc520 declares 2 input(s), the bridge hands 3"
 101bc100,"callee 0x101bae40 reads/writes machine registers (n_in 6, n_outs 3): the callee declares in_ebx, in_ecx, in_edx, in_esi, machine_ebx, arg_0x4, arg_0x7, out_ebx, out_edx, out_esi and callee parameter arg_0x7 has no pushed word behind it ([esp+0x7] needs element an unaligned offset of the 1 word(s) this site pushed)"
 101c3db0,"bridge target 0x10312031 declares 4 input(s), the bridge hands 6"
@@ -378,7 +344,6 @@ entry,live_why
 101d82c0,offset 0x89e not typed on YkWndItemCtrlAuction
 101d8450,offset 0x89e not typed on YkWndItemCtrlAuction
 101d9330,offset 0x15 not typed on YkWndAuctionMain
-101da6a0,"callee 0x101d7780 reads/writes machine registers (n_in 1, n_outs 0): the callee declares sp0, ebp, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
 101dd650,"guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[; edi = cow_repne_scasb_zero(edi, &ecx); xi_st16]"
 101e1530,"a tail call to 0x1015db80 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 101e2880,"bridge target 0x10312031 declares 4 input(s), the bridge hands 7"
@@ -401,15 +366,12 @@ entry,live_why
 101f80b0,"callee 0x101f8020 declares 1 input(s), the call site supplies 10 (cow_call_regs)"
 101fa9a0,"a tail call to 0x101fab20 leaves 2 register output(s) for this unit to fill (edx, esi), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 101fc070,"a tail call to 0x1015db80 leaves 4 register output(s) for this unit to fill (eax, edi, edx, esi), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
-101ffa20,"callee 0x100f7680 reads/writes machine registers (n_in 0, n_outs 0): the callee declares a5 and callee parameter a5 is neither a register slot we model nor a call argument"
 10200bb0,"callee 0x101f6870 reads/writes machine registers (n_in 6, n_outs 2): the callee declares edi, esi, in_eax, in_ecx, in_edi, in_edx, arg_0x0, out_edi, out_esi and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 0 word(s) this site pushed); offset 0x0 not typed on YkWndMessageList"
 10201670,offset 0x28 not typed on YkWndNetStat
 10204140,"a tail call to 0x10202c30 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 10204660,"writes [sp0], the return address"
 10206280,"a tail call to 0x1015e910 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
-1020d7f0,"callee 0x1020d910 reads/writes machine registers (n_in 1, n_outs 0): the callee declares param_1, param_2, param_3, in_edx and callee parameter param_1 is neither a register slot we model nor a call argument; callee 0x1020d9e0 reads/writes machine registers (n_in 1, n_outs 0): the callee declares param_1, param_2, param_3, in_edx and callee parameter param_1 is neither a register slot we model nor a call argument; callee 0x1020dab0 reads/writes machine registers (n_in 1, n_outs 0): the callee declares param_1, param_2, param_3, in_edx and callee parameter param_1 is neither a register slot we model nor a call argument"
 1020f440,"a tail call to 0x1015e910 leaves 6 register output(s) for this unit to fill (eax, ebx, ecx, edi, edx, esi), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
-102160a0,a block-entry case re-points self from something we cannot prove is an address value: = 0u
 102197f0,callee 0x10080dc0 not native yet (cow_cdecl)
 1021ccb0,offset 0x14 not typed on KmItem
 1021d440,"callee 0x1021d960 reads/writes machine registers (n_in 3, n_outs 2): the callee declares eax, ecx, r, out_eax, out_ecx and callee parameter r is neither a register slot we model nor a call argument"
@@ -417,17 +379,8 @@ entry,live_why
 10223c90,"a tail call to 0x10223c30 leaves 4 register output(s) for this unit to fill (eax, ecx, edx, esi), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 10225f40,"a tail call to 0x1015db80 leaves 5 register output(s) for this unit to fill (eax, ecx, edi, edx, esi), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 10228b40,class menu_conf1 not typed
-10228ee0,"callee 0x10228c50 reads/writes machine registers (n_in 1, n_outs 0): the callee declares sp0, in_eax and callee parameter sp0 is neither a register slot we model nor a call argument"
-10229510,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
 10229740,"a tail call to 0x101189e0 leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
-1022a2d0,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
-1022a360,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
-1022a710,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
-1022ae00,"bridge target 0x10221c70 reads/writes machine registers (n_in 1, n_outs 2): the callee declares edx_tail, out_eax, out_edx and callee parameter edx_tail is neither a register slot we model nor a call argument"
-1022ae40,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
-1022aed0,"callee 0x10154550 reads/writes machine registers (n_in 4, n_outs 0): the callee declares sp0, eax, ecx, edx, in_edx, arg_0x4 and callee parameter sp0 is neither a register slot we model nor a call argument"
-10232b80,"callee 0x10221c70 reads/writes machine registers (n_in 1, n_outs 2): the callee declares edx_tail, out_eax, out_edx and callee parameter edx_tail is neither a register slot we model nor a call argument"
-102330b0,"callee 0x10221c70 reads/writes machine registers (n_in 1, n_outs 2): the callee declares edx_tail, out_eax, out_edx and callee parameter edx_tail is neither a register slot we model nor a call argument"
+102330b0,SHIPS
 10233b00,"parentheses do not balance after the rewrite (open 9, close 10) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as an x64 error; the vendor lift stays as the reference"
 10234f90,class Create not typed
 102352d0,class Create not typed
@@ -444,25 +397,15 @@ entry,live_why
 10253510,class XiInfo not typed
 10253870,"callee 0x1030fe80 reads/writes machine registers (n_in 4, n_outs 0): the callee declares in_ebx, in_edi, in_esi, arg_0x8, arg_0xa and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs element an unaligned offset of the 2 word(s) this site pushed)"
 10253f80,"callee 0x10026c70 reads/writes machine registers (n_in 7, n_outs 4): the callee declares in_edx, in_esi, machine_edi, machine_esi, arg_0xc, arg_0x1c, arg_0x2c, pnx_st, pnx_top, pnx_fcw, out_eax, out_edi, out_edx, out_esi and callee parameter arg_0x2c has no pushed word behind it ([esp+0x2c] needs element 10 of the 9 word(s) this site pushed)"
-10256f20,a block-entry case re-points self from something we cannot prove is an address value: = arg1) goto L_102570b4
 1025cb00,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ *out_eax = target; rt_call_indirect(g, target); return in_eax;] | bare Guest pointer g[t; rt_call_indirect(g, target); return in_eax;] | waits: runtime helper rt_call_indirect (the guest model, not our code)"
 10260880,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ REGS_STORE; rt_call_indirect(g, t); REGS_LOAD; } { uint32_t A = ] | bare Guest pointer g[STORE; rt_call_indirect(g, t); REGS_LOAD; } { uint32_t A = (uint32_t)(edi + ] | waits: runtime helper rt_call_indirect (the guest model, not our code)"
-10265500,"a block-entry case re-points self from something we cannot prove is an address value: = 0u)
-    {
-        eax = t1"
 10265900,bridge target 0x102641c0 not native yet
 10265910,bridge target 0x102641d0 not native yet
 10265920,bridge target 0x102641e0 not native yet
 10266dd0,callee 0x10266cd0 not native yet (cow_stdcall)
 10266f30,callee 0x10266cd0 not native yet (cow_stdcall)
-102671d0,"a block-entry case re-points self from something we cannot prove is an address value: = 8u)
-    {
-        loc_c = t1"
 10268410,"guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(arg1 + 0x18u) * (XI_GLOBAL(uint32_t, 0x10340ac8u)))]"
 10268490,"guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(arg1 + 0x28u) * (XI_GLOBAL(uint32_t, 0x10340ac8u)))]"
-10268e10,"a block-entry case re-points self from something we cannot prove is an address value: = 0u)
-    {
-        eax = t4"
 10271050,"bridge target 0x10271300 declares 4 input(s), the bridge hands 5"
 10272bd0,g->esp used beyond a push or a slot (the walk could not place it either)
 10272f40,g->esp used beyond a push or a slot (the walk could not place it either)
@@ -473,7 +416,6 @@ entry,live_why
 1027b670,callee 0x10291c80 not native yet (cow_cdecl)
 1027c210,g->esp used beyond a push or a slot (the walk could not place it either)
 1027c8d0,g->esp used beyond a push or a slot (the walk could not place it either)
-1027d920,"callee 0x1027d9a0 reads/writes machine registers (n_in 4, n_outs 2): the callee declares esi, esi_after_call, out_eax, out_esi and callee parameter esi_after_call is neither a register slot we model nor a call argument"
 1027dd90,bridge target 0x1027ddb0 not native yet
 1027ddb0,callee 0x10316efb not native yet (cow_thiscall_cdecl)
 10281850,"guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image global COW_IMG[ cow_cdecl(g, COW_IMG(SQGX_LOG), 1, COW_IMG(STR_TEX_FULL)); ] | guest call helper[) { cow_cdecl(g, COW_IMG(SQGX_LOG), 1, COW_IMG(STR_TEX_FULL)] | bare Guest pointer g[{ cow_cdecl(g, COW_IMG(SQGX_LOG), 1, COW_IMG(STR_TEX_FULL)); ] | waits: call target COW_IMG(SQGX_LOG) not resolvable (cow_cdecl) | call target COW_IMG(SQGX_CEIL_LOG2) not resolvable (cow_cdecl) | call target COW_IMG(SQGX_TEX_FILL) not resolvable (cow_cdecl)"
@@ -486,7 +428,7 @@ entry,live_why
 10291c80,callee 0x10291c80 not native yet (cow_cdecl)
 102a2210,"a tail call to 0x102982c0 leaves 7 register output(s) for this unit to fill (eax, ebp, ebx, ecx, edi, edx, esi), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable; an indirect bridge with a LITERAL target (COW_IMG(0x10297b30u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10297b30 declares 12 input(s), the bridge hands 24 (the declaration could not prove the surplus: mixes 9 plain parameter(s) with arg_0x4, arg_0x8, so which pushed word each parameter reads is not determined by the declaration)"
 102a2740,no cow_fn_<e>(Guest*) body
-102a4070,"callee 0x1027d9a0 reads/writes machine registers (n_in 4, n_outs 2): the callee declares eax, entry_esi, esi, esi_after_call, out_eax, out_esi and callee parameter esi_after_call is neither a register slot we model nor a call argument"
+102a4070,"a tail call to 0x1027d9a0 leaves 3 register output(s) for this unit to fill (eax, ecx, edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is unknowable"
 102a4f60,g->esp used beyond a push or a slot (the walk could not place it either)
 102a9f10,the rewritten body declares edi_slot only inside a comment and uses it in code (a pass consumed a comment marker and the text after it)
 102a9f50,"parentheses do not balance after the rewrite (open 58, close 59) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as an x64 error; the vendor lift stays as the reference"
@@ -522,7 +464,7 @@ entry,live_why
 102d1d30,"an indirect bridge with a LITERAL target (COW_IMG(0x102d20c0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x102d20c0 declares 3 input(s), the bridge hands 25 (the declaration could not prove the surplus: mixes 3 plain parameter(s) with arg_0x4, arg_0x8, arg_0xc, so which pushed word each parameter reads is not determined by the declaration)"
 102d2840,SHIPS
 102d320f,"callee 0x102e1026 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_esi, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1a, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x1a has no pushed word behind it ([esp+0x1a] needs element an unaligned offset of the 6 word(s) this site pushed)"
-102d481d,a block-entry case re-points self from something we cannot prove is an address value: = 0u) goto L_102d4845
+102d481d,"callee 0x102e1026 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_esi, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1a, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x1a has no pushed word behind it ([esp+0x1a] needs element an unaligned offset of the 6 word(s) this site pushed)"
 102d4efb,"callee 0x102e1026 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_esi, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1a, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x1a has no pushed word behind it ([esp+0x1a] needs element an unaligned offset of the 6 word(s) this site pushed)"
 102d6280,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[103cc454u)); rt_call_indirect(g, target); return in_eax;] | bare Guest pointer g[ rt_call_indirect(g, target); return in_eax;] | waits: runtime helper rt_call_indirect (the guest model, not our code)"
 102d715f,"guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[2(pnx_sp0 + (0))); rt_call_indirect(g, (XI_GLOBAL(uint32_t, 0x103cc4a4u)));] | bare Guest pointer g[; rt_call_indirect(g, (XI_GLOBAL(uint32_t, 0x103cc4a4u)));] | waits: runtime helper rt_call_indirect (the guest model, not our code)"
@@ -541,9 +483,6 @@ entry,live_why
 102da2b2,hand-written model does not compile against our own headers: call to undeclared function 'fr_cw'; ISO C99 and later do not support implicit function declarations [-Wimplic
 102da847,g->esp used beyond a push or a slot (the walk could not place it either)
 102dad00,g->esp used beyond a push or a slot (the walk could not place it either)
-102dce64,"a block-entry case re-points self from something we cannot prove is an address value: = 0u)
-    {
-        loc_8 = 0u"
 102dd629,callee 0x10316efb not native yet (cow_thiscall_cdecl)
 102df604,"an indirect bridge with a LITERAL target (COW_IMG(0x102de39fu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102de4efu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102de613u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102de762u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102de8b5u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102dea8fu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102debdbu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102ded08u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102dee54u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x102de39f reads/writes machine registers (n_in 1, n_outs 1): the callee declares self, in_edx, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102de4ef reads/writes machine registers (n_in 0, n_outs 1): the callee declares self, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102de613 reads/writes machine registers (n_in 0, n_outs 1): the callee declares self, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102de762 reads/writes machine registers (n_in 1, n_outs 1): the callee declares self, in_edx, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102de8b5 reads/writes machine registers (n_in 0, n_outs 1): the callee declares self, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102dea8f reads/writes machine registers (n_in 0, n_outs 1): the callee declares self, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102debdb reads/writes machine registers (n_in 0, n_outs 1): the callee declares self, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102ded08 reads/writes machine registers (n_in 0, n_outs 1): the callee declares self, out_edx and the callee takes an object (self) and the caller names none; bridge target 0x102dee54 reads/writes machine registers (n_in 0, n_outs 1): the callee declares self, out_edx and the callee takes an object (self) and the caller names none"
 102dfeb9,callee 0x10316efb not native yet (cow_thiscall_cdecl)
@@ -578,7 +517,7 @@ entry,live_why
 10312ec5,"guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[_top, 0); if (frnd(g, xin0) < xin0 || frnd(g, xin0) > xin0) goto L_10312eea]"
 103133e3,writes machine edx
 10313820,callee 0x1031383d not native yet (cow_call_regs)
-1031383d,"callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg4 is neither a register slot we model nor a call argument; callee 0x1031b22b not native yet (cow_tailcall)"
+1031383d,"callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument; callee 0x1031b22b not native yet (cow_tailcall)"
 1031418c,callee 0x1031f6a5 not native yet (cow_call_regs)
 10314273,callee 0x1031f6a5 not native yet (cow_call_regs)
 1031454a,"callee 0x1031f64b reads/writes machine registers (n_in 0, n_outs 1): the callee declares arg_0xa, out_edx and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs element an unaligned offset of the 2 word(s) this site pushed)"
@@ -589,7 +528,7 @@ entry,live_why
 103164b6,g->esp used beyond a push or a slot (the walk could not place it either)
 103165a8,no cow_fn_<e>(Guest*) body
 10316e30,callee 0x10316e4d not native yet (cow_call_regs)
-10316e4d,"callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg4 is neither a register slot we model nor a call argument; callee 0x1031b22b not native yet (cow_tailcall)"
+10316e4d,"callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument; callee 0x1031b22b not native yet (cow_tailcall)"
 10316efb,callee 0x10321ee0 not native yet (cow_thiscall_cdecl)
 10317730,"writes [sp0], the return address"
 1031ad51,"guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[ x1 = xi_fr(pnx_fcw, cow_fscale(x1, x0)); } E_1031ad8b: if ((uint8_t)]"
@@ -598,7 +537,7 @@ entry,live_why
 1031af50,"guest plumbing left after rewrite: guest call (tail call),vendor helper call (not modelled),bare Guest pointer g ~ left: guest call (tail call)[))) + 0x10u; return cow_tailcall(g, xi_ld32(XI_PTR(unsigned char *, in_edx +] | vendor helper call (not modelled)[ in_ebp) + (-162)); cow_fxam(g, xin0); xi_st32(XI_PTR(unsigned char *, i] | bare Guest pointer g[+ (-162)); cow_fxam(g, xin0); xi_st32(XI_PTR(unsigned char *, in_ebp) + ] | waits: guest call shape cow_tailcall (not modelled by this pass)"
 1031afb7,"guest plumbing left after rewrite: guest call (tail call),vendor helper call (not modelled),bare Guest pointer g ~ left: guest call (tail call)[)t4 + 0x10u; return cow_tailcall(g, xi_ld32(XI_PTR(unsigned char *, in_edx +] | vendor helper call (not modelled)[ in_ebp) + (-162)); cow_fxam(g, xin0); xi_st32(XI_PTR(unsigned char *, i] | bare Guest pointer g[+ (-162)); cow_fxam(g, xin0); xi_st32(XI_PTR(unsigned char *, in_ebp) + ] | waits: guest call shape cow_tailcall (not modelled by this pass)"
 1031b180,"guest plumbing left after rewrite: vendor helper call (not modelled),bare Guest pointer g ~ left: vendor helper call (not modelled)[pnx_top, xi_fr(pnx_fcw, cow_fscale(xi_fr(pnx_fcw, xi_fr(pnx_fcw, exp2(-xi_fr(pnx] | bare Guest pointer g[p2(-xi_fr(pnx_fcw, frnd(g, xin0) - xin0)) - 1.0) + 1.0), frnd(g, xin0)))); r]"
-1031b22b,"callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg4 is neither a register slot we model nor a call argument"
+1031b22b,"callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument"
 1031b269,x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule 5)
 1031b30c,caller word sp0+0xc used as both double and uint32_t
 1031b43c,callee 0x1031454a not native yet (cow_cdecl); callee 0x10321ee0 not native yet (cow_thiscall_cdecl)

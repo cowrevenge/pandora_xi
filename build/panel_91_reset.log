@@ -1,0 +1,39 @@
+vendor units 21505 ; installed 20923 ; panel answered 0 ; to ask 582
+   asked 40 this call, 5s, 542 left
+   asked 80 this call, 7s, 502 left
+   asked 120 this call, 68s, 462 left
+   asked 160 this call, 82s, 422 left
+   asked 200 this call, 84s, 382 left
+   asked 240 this call, 90s, 342 left
+   asked 280 this call, 95s, 302 left
+   asked 320 this call, 101s, 262 left
+   asked 360 this call, 104s, 222 left
+   asked 400 this call, 108s, 182 left
+   asked 440 this call, 113s, 142 left
+   asked 480 this call, 120s, 102 left
+   asked 520 this call, 124s, 62 left
+   asked 560 this call, 126s, 22 left
+
+LIVE panel: 582 answered, 6 ship now (written to panel_91_ready.json)
+live refusal classes (top 20):
+     58  g->esp used beyond a push or a slot (the walk could not place it either)
+     43  callee 0xX not native yet (cow_tailcall)
+     34  an indirect bridge with a LITERAL target (COW_IMG(0xXu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pus
+     32  callee 0xX not native yet (cow_cdecl)
+     22  a tail call to 0xX leaves 2 register output(s) for this unit to fill (eax, edx), but the callee does not declare all of them as out_ parameters, so the value after its re
+     19  callee 0xX not native yet (cow_call_regs)
+     16  no cow_fn_<e>(Guest*) body
+     15  callee 0xX not native yet (cow_thiscall)
+     14  callee 0xX not native yet (cow_stdcall)
+     13  writes [sp0], the return address
+     11  bridge target 0xX not native yet
+      7  guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx =
+      7  negative offset on self
+      6  a tail call to 0xX leaves 7 register output(s) for this unit to fill (eax, ebp, ebx, ecx, edi, edx, esi), but the callee does not declare all of them as out_ parameters, 
+      5  bridge target 0xX declares 4 input(s), the bridge hands 5
+      5  bridge target 0xX declares 4 input(s), the bridge hands 6
+      5  a tail call to 0xX leaves 3 register output(s) for this unit to fill (eax, ecx, edx), but the callee does not declare all of them as out_ parameters, so the value after i
+      5  writes machine edx
+      5  callee 0xX not native yet (cow_thiscall_cdecl)
+      4  a tail call to 0xX leaves 1 register output(s) for this unit to fill (edx), but the callee does not declare all of them as out_ parameters, so the value after its ret is 
+wrote live_refusals_91.csv
