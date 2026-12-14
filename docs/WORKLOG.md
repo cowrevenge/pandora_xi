@@ -8870,6 +8870,59 @@ carrying the hazard that names the callee, the ceiling, and the dropped words.
 
 <!-- PANDORA-PASS-150:END -->
 
+<!-- PANDORA-PASS-151:BEGIN -->
+## Pass 151 — free ships, and the machine-registers label is retired as a target
+
+**Numbers:** native 20,923 → **20,931** (+8), x64 errors **0** before and after, pointer-width
+warnings **0**, x86 errors **0**, DLL **LINKED** (22,511 objects over 21,109 units on disk).
+Judged gold **4,852**, unchanged — a separate number on purpose.
+
+### What shipped, and what it is credited to
+
+Eight units the station already rendered: `100da170`, `100da200`, `100da2a0`, `100da380`,
+`100e8760`, `100f8ee0`, `100f8ff0`, `100fb6f0`. **No rule is claimed for them.** They are
+rows that passes 149–150 unblocked and the stale census still listed as refusals, which is
+why the census is re-run after every rule pass (standing rule; this is what it pays).
+Five more were **held at the release gate** and are listed, not shipped: `100cff40` and
+`100ef4c0` (call arity), `101a1580` (`use of undeclared identifier 'dest'`), `102d2840`
+(array passed where `uint32_t` is wanted), `100e37a0`.
+
+### Two labels retired as targets, with the measurements
+
+I went for the largest live class by label and the label turned out to be a wrapper both
+times — so I stopped rather than write a rule for a bucket.
+
+- **`callee reads/writes machine registers` (58 rows)** contains about **22 different
+  causes** (build/gpr_151b.py). Its "GPR only" sub-bucket is 24 rows (the other 6 need a
+  **flag**, 2 need **x87** — a native unit has no flags, so those are an ask, not a rule),
+  and the tempting rule there — *answer a plain callee parameter by the caller local of that
+  name* — would move just **3** rows (build/regslot_151.py). Three rows is not a rule, so it
+  is recorded and left.
+- **`writes [sp0], the return address` (13 rows)** is the opposite: one guard
+  (`nativeize.py:4519`) and it is **over-refusing**. Those rows store `wr32(g->esp, X)` and
+  the station's **own** esp walk puts `esp` 4/8/12 bytes **below** `sp0` at every one of
+  those stores — a slot the unit pushed, i.e. a local, not the return address. **10 of 13
+  are pure over-refusals; 0 rows justify the refusal** (build/sp0_151c.py). That is the next
+  rule, and it needs no new authority, only the offset the walk already computes.
+
+### Dead ends recorded so they stop being re-chased
+
+`callee 0x1006adb0` (43 rows) has **no vendor lift**, same for `0x100fc3b0` and
+`0x102bc88e`; reversing a library from scratch is not faithful. `guest plumbing` (25) and
+the literal-target indirect bridges (22) both wait on the `rt_call_indirect`/`rt_cpuid`
+**contract**, which is a decision, not a rule. The 44-row esp residue is a genuinely
+**data-dependent frame** (the MSVC stack probe) needing a **symbolic** esp — pass 146 already
+shipped an inert version of exactly that guess, so it waits for proper validation.
+
+### Choice made without waiting
+
+Take the eight free ships now rather than hold them for a rule pass. They are honest bytes —
+the classifier and the compile gate at both widths are the authority, the panel's ship-now
+list is classify-only — and crediting them to no rule keeps the numbers telling the truth
+about which rule earned what.
+
+<!-- PANDORA-PASS-151:END -->
+
 
 
 

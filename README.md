@@ -4,43 +4,43 @@
 
 ## Pandora XI: 97.3% native, 22.6% judged gold
 
-x64 DLL: LINKED (22,495 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,101 units on disk)
+x64 DLL: LINKED (22,511 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,109 units on disk)
 
 ```
-native   ###################.  97.3%  20,923 / 21,505 functions
+native   ###################.  97.3%  20,931 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,923 | 97.3% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,931 | 97.3% |
 | of which judged gold | 4,852 | 23.2% |
-| compiled x64, not judged yet | 16,249 | 75.6% |
+| compiled x64, not judged yet | 16,257 | 75.6% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 582 | 2.7% |
+| still vendor lift, not native yet | 574 | 2.7% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,101 |
-| Registry entries (what nativeize shipped) | 21,101 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,109 |
+| Registry entries (what nativeize shipped) | 21,109 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,355 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 380,495 |
+| HAZARDS.csv rows | 380,874 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): guest plumbing left after rewrite 61 | esp used beyond a push or a slot 44 | guest call: bridge target not native yet 43 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | writes [sp0], the return address 13 | negative offset on self 7
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 149: the esp walk no longer demands that a CALL RESULT be a frame address. `tN = cow_<helper>(g, ..., sp1 - 0x80u, ...)` names a frame base only inside the argument list, so requiring the right side to be affine in sp0 refused units whose esp the walk could place; the line reads the frame, it does not move it - exactly what the existing _ESP_MEMOP exemption accepts for a load or a store. The rule sits inside `if v is ESP_UNKNOWN`, so it can only replace a refusal with a continuation. +13 native, x64 errors 0, +13 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 150: the over-supply cap (OVERSUPPLY_MAX) may now be overruled by the callee's OWN declaration on the positional helper family - the pass-112 authority (bridge_surplus_ceiling: the highest pushed word the callee could read, read off arg_0xN = pushed[N/4-1]) was only ever given to a bridge, so 15 rows died at "declares N input(s), the call site supplies M" while the header proved the callee reads nothing above the kept prefix. +6 native, x64 errors 0, +6 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,101 ok / 0 fail, x86 21,101 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,109 ok / 0 fail, x86 21,109 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
 
