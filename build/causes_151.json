@@ -29,10 +29,6 @@
    13
   ],
   [
-   "RENDERS (stale census; free ship)",
-   13
-  ],
-  [
    "callee N not native yet (cow_call_regs)",
    13
   ],
@@ -45,24 +41,16 @@
    7
   ],
   [
+   "RENDERS (stale census; free ship)",
+   5
+  ],
+  [
    "writes machine edx",
    5
   ],
   [
    "callee N not native yet (cow_thiscall_cdecl)",
    5
-  ],
-  [
-   "callee N not native yet (cow_thiscall)",
-   4
-  ],
-  [
-   "parentheses do not balance after the rewrite (open N, close N) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as",
-   4
-  ],
-  [
-   "callee N declares N input(s), the call site supplies N (cow_call_regs)",
-   4
   ],
   [
    "x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule N)",
@@ -121,10 +109,6 @@
    2
   ],
   [
-   "callee N declares N input(s), the call site supplies N (cow_thiscall)",
-   2
-  ],
-  [
    "offset N not typed on KO",
    2
   ],
@@ -141,10 +125,6 @@
    2
   ],
   [
-   "callee N declares N input(s), the call site supplies N (cow_thiscall_cdecl)",
-   2
-  ],
-  [
    "caller word sp0+N used as both double and uint32_t",
    2
   ],
@@ -153,11 +133,31 @@
    1
   ],
   [
+   "callee N not native yet (cow_thiscall)",
+   1
+  ],
+  [
    "hand-written model, N name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h, o",
    1
   ],
   [
    "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares esi, in_eax, in_ecx, in_edx, arg_N, out_esi and callee parameter arg_N",
+   1
+  ],
+  [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(self + Nu)); if ((xi_fsw(d4, (XI_GLOBAL(",
+   1
+  ],
+  [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(self + Nu)) * (XI_GLOBAL(uint32_t, Nu))]",
+   1
+  ],
+  [
+   "guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ouble)(int64_t)(int64_t)rd64(self + Nu) / (double)(int64_t)(int64_t)r",
+   1
+  ],
+  [
+   "offset N not typed on YmScheduler",
    1
   ]
  ],
@@ -172,10 +172,7 @@
    "10054d70"
   ],
   "callee N not native yet (cow_thiscall)": [
-   "10007860",
-   "10065f00",
-   "10066160",
-   "100677a0"
+   "10007860"
   ],
   "hand-written model, N name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h, o": [
    "100083b0"
@@ -254,6 +251,13 @@
   "a rewrite of ours left unbalanced parentheses (line N: uint32_t new_ecx = self - Nu);)": [
    "100630f0"
   ],
+  "RENDERS (stale census; free ship)": [
+   "10065f00",
+   "10066160",
+   "100677a0",
+   "101a1580",
+   "102d2840"
+  ],
   "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edx, old_esi, out_esi and callee parameter old_esi is neither a reg": [
    "100669d0"
   ],
@@ -261,12 +265,6 @@
    "10067b70",
    "1011dfa0",
    "102ef28c"
-  ],
-  "parentheses do not balance after the rewrite (open N, close N) - a call rewrite consumed the wrong span, so the unit is refused rather than shipped as": [
-   "10067cd0",
-   "10233b00",
-   "102a9f50",
-   "102e7925"
   ],
   "callee N not native yet (cow_cdecl)": [
    "1006ca20",
@@ -317,21 +315,6 @@
   ],
   "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, mach": [
    "100b7af0"
-  ],
-  "RENDERS (stale census; free ship)": [
-   "100cff40",
-   "100da170",
-   "100da200",
-   "100da2a0",
-   "100da380",
-   "100e37a0",
-   "100e8760",
-   "100ef4c0",
-   "100f8ee0",
-   "100f8ff0",
-   "100fb6f0",
-   "101a1580",
-   "102d2840"
   ],
   "the body reads the register esi with nothing declaring it before the use (a pass removed or never emitted its declaration)": [
    "100d7450"
@@ -384,10 +367,6 @@
   ],
   "a rewrite of ours left unbalanced parentheses (line N: uint32_t ecx = buf + 8u));)": [
    "101303e0"
-  ],
-  "callee N declares N input(s), the call site supplies N (cow_thiscall)": [
-   "10136e60",
-   "10136f00"
   ],
   "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg1, arg2, in_eax, in_ecx, in_edx, machine_edx, out_ecx, out_edx and ": [
    "10139b00"
@@ -522,16 +501,6 @@
   ],
   "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ = cow_fn_10285f20_norm(g, param_1); if (eax == 0u) { ret]": [
    "10285f20"
-  ],
-  "callee N declares N input(s), the call site supplies N (cow_call_regs)": [
-   "1028c560",
-   "102acd60",
-   "102ae6c0",
-   "102b64e0"
-  ],
-  "callee N declares N input(s), the call site supplies N (cow_thiscall_cdecl)": [
-   "1028f8e0",
-   "102b7580"
   ],
   "the rewritten body declares edi_slot only inside a comment and uses it in code (a pass consumed a comment marker and the text after it)": [
    "102a9f10"
