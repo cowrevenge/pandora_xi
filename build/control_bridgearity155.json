@@ -1,0 +1,22 @@
+{
+ "gained": [
+  "100cff40",
+  "100ef4c0"
+ ],
+ "ship": [
+  "100cff40",
+  "100ef4c0"
+ ],
+ "both_fail": [
+  [
+   "101a1580",
+   "x64=fail x86=fail",
+   "x64=fail x86=fail"
+  ],
+  [
+   "102d2840",
+   "x64=fail x86=fail",
+   "x64=fail x86=fail"
+  ]
+ ]
+}
