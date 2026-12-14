@@ -8703,6 +8703,93 @@ wrapped access on the unit.
 
 <!-- PANDORA-PASS-148:END -->
 
+<!-- PANDORA-PASS-149:BEGIN -->
+## Pass 149 — the esp walk must not demand that a call result be a frame address
+
+**Class taken:** `g->esp used beyond a push or a slot`, 58 rows — the second-largest live
+blocker on the board.
+
+### What the class actually was
+
+One label, three mechanisms. Grouping the 58 rows by the FIRST line that makes the
+shipping walk give up (`build/esp149c.py`, which binary-searches the walk over a growing
+prefix of lines instead of re-implementing it) split them:
+
+| shape | rows | verdict |
+| :-- | --: | :-- |
+| `g->esp = sp2;` where sp2 came from a stack probe | 17 | needs a value-dependent esp — a redesign |
+| `sp2 = sp0 - N - ((size + 3u & mask) \| ...)` | 12 | same class: the frame size is a runtime value |
+| `tN = cow_<helper>(g, ..., sp1 - 0x80u, ...)` | 13 | **this pass** — the walk over-refused |
+| other | 16 | scattered, no single rule |
+
+The first two families are honest refusals: the guest really does move `esp` by an amount
+computed at run time (the MSVC stack probe / `_alloca` shape), and an affine walk cannot
+place that. Forcing it would invent a frame layout, so they stay refused and are recorded
+here as the remaining 45.
+
+### The rule
+
+The third family was a bug in the guard. The walk treats `tN = <rhs>` as a frame binding
+whenever `<rhs>` mentions a frame base, and then requires the whole right side to be
+affine in `sp0`. It exempts a memory access (`_ESP_MEMOP`, for `rd32`/`wr32`) but not a
+call, so a line like
+
+```c
+t77 = cow_thiscall(g, COW_IMG(0x1000ed20u), sp0 - 0x10u, 3, t76, ebx, 0x2001fu);
+```
+
+was asked to be affine in `sp0` — and a callee's return value never is. The name receives
+a **value**, not a place in the frame; the line says nothing at all about where `esp`
+went. The walk's own memory-access exemption exists because reading the frame is not
+moving it, and a call argument that names `sp0` is exactly that kind of read.
+
+The rule forgets the name and keeps walking — which is what the `else` branch immediately
+below already does for a re-assigned local. It is inserted **inside** `if v is
+ESP_UNKNOWN`, so its only possible effect is to replace a `return None` with a
+continuation: a walk that placed a line yesterday places it today.
+
+### Evidence (all arms measured, not assumed)
+
+`build/patch_espcall_149.py` (1 hunk, py_compile clean, `.bak149` + working `--revert`),
+`build/control_espcall_149.py`, `build/control2_espcall_149.py`:
+
+- **population** — 58 rows in the class, 13 the rule makes the station render.
+- **attributable** — all 13 are refused by *this* guard with the rule removed in memory;
+  **0 free ships**, so every unit is one the rule moved.
+- **shape** — the rule branch was instrumented to log what it consumed: it fired on
+  **13/13** gained rows, on `cow_cdecl` / `cow_stdcall` / `cow_thiscall` / `cow_call_regs`
+  lines that name `sp0`/`sp1` inside the argument list. (The first version of this arm
+  printed `rd32(...)` lines, which the pre-existing memop exemption already covers — it
+  was showing the wrong thing and was rebuilt to read the rule, not guess from the lift.)
+- **predicate** — the shipping walk fires on a call-RHS (`OFF=False → ON=True`) and still
+  **says NO** to a genuine frame binding whose value it cannot place (`sp0 - 0x10u - (ecx
+  & 0x0fu)` refuses both ways), so it is not a blanket loosening.
+- **can-fail** — 200 installed rows that render clean with the rule OUT render **byte
+  identical** with it IN. (Strengthened from "still clean" after the first pass proved too
+  little.)
+- **no-drift** — 60 installed units the store calls GOLD, rendered both ways, **0 differ**.
+  (The first control reported PASS having compared **0** gold rows, because it read the
+  verdict store as `verdicts['rows']` while this store is a flat entry→record map. A
+  vacuous arm is worse than no arm: it looks like evidence. Fixed and re-run.)
+- **compile** — 13/13 pass the release gate: classify-clean, x64 `ok`, x86 `ok`,
+  header include correct.
+
+### Numbers
+
+native 20,904 → **20,917** (+13), x64 errors 0 before and after, 1,257 fresh HAZARDS rows.
+Judged gold is unchanged this pass (4,852) and stays a separate number.
+
+### Choices made without waiting
+
+- The 45 rows left in the class are recorded as needing a **symbolic** esp (an expression,
+  not an integer) rather than ground again with another constant-offset rule. That is the
+  pass-146 spec's remaining half; the price is one guard rewrite with a much wider blast
+  radius, and a half-validated walk change has already cost this project an inert pass.
+- Nothing was loosened in `_ESP_MEMOP` or `esp_affine`; the change is one branch, inside
+  the failure path, with a name that cannot collide (`_ESP_CALLRHS149`).
+
+<!-- PANDORA-PASS-149:END -->
+
 
 
 
