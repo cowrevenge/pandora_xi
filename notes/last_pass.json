@@ -1,28 +1,29 @@
 {
- "class": "pass 151: 8 FREE SHIPS (rows passes 149-150 had already unblocked but the stale census still listed as refusals) + two labels retired as targets with measurements. +8 native, x64 errors 0",
- "native_delta": 8,
+ "class": "pass 152: removed the FLOOR pass 150 added to the over-supply ceiling rule. It required the callee ceiling (a count of PUSHED WORDS) to reach _keep_n (a count of PARAMETERS) - two different quantities, and pass 112, the authority the ceiling came from, never had the floor. A callee may declare three parameters and read one pushed word because the other two arrive in registers, which conv_args names from the call site or refuses with its own reason. +9 native, x64 errors 0",
+ "native_delta": 9,
  "gold_delta": 0,
  "x64_before": 0,
  "x64_after": 0,
- "rows_asked": 404,
+ "rows_asked": 396,
  "units_released": 8,
- "withdrawn": 5,
+ "withdrawn": 4,
  "measured": {
-  "pass151_free_ships": "build/causes_151.py re-asked all 404 census rows through the SHIPPING station and 13 rendered; build/install_127.py then gated them and SHIPPED 8 (100da170, 100da200, 100da2a0, 100da380, 100e8760, 100f8ee0, 100f8ff0, 100fb6f0) and HELD 5 at the gate (100cff40 + 100ef4c0 arity, 101a1580 undeclared dest, 102d2840 array-as-value, 100e37a0). No rule is claimed for these - the panel ship-now list is classify-only and the release gate is the authority. This is why the census is refreshed after every rule pass (standing rule, and it paid in units this time).",
-  "pass151_machine_registers_label_is_a_wrapper": "58 rows carry \"callee reads/writes machine registers\"; build/gpr_151b.py shows about 22 DIFFERENT causes behind it (largest single bucket: 2 rows). The GPR-only sub-population is 24 (6 need a FLAG - in_df/in_zf, a native unit has no flags, so they are an ASK; 2 need x87). The tempting rule there - answer a plain callee parameter by the caller local of that name - would move only 3 rows (build/regslot_151.py: 1011c080, 1031383d, 10316e4d). 3 is not a rule: recorded and left, per the standing bar (do not ship a rule for a handful of rows).",
-  "pass151_the_next_rule_is_priced_and_ready": "\"writes [sp0], the return address\" = 13 rows, ONE guard at nativeize.py:4519 (`if off == 0 and root == \"sp\" and op in _ST: return None, ...`). build/sp0_151c.py asked the station OWN esp walk (NZ.esp_walk_lines) for the offset at each store line: 10 of 13 rows have esp 4/8/12 bytes BELOW sp0 at the store, i.e. a slot this unit pushed - a local, not the return address - and 0 rows have the walk placing esp AT sp0. The other 3 rows have no g->esp store at all and are blocked elsewhere, so do not credit them. The rule needs no new authority, only the walk offset threaded to the guard. CAVEAT: _frame_addr is NESTED (not module level), so the rule must sit where the walk list is in scope - re-implementing the walk in the guard is exactly how pass 146 inert rule happened.",
-  "pass151_dead_lanes_recorded": "callee 0x1006adb0 gates 43 rows and has NO VENDOR LIFT; same 0x100fc3b0, 0x102bc88e. guest plumbing 25 and literal-target indirect bridges 22 wait on the rt_call_indirect/rt_cpuid CONTRACT (a decision, not a rule). The 44-row esp residue is a data-dependent frame (MSVC stack probe) needing a SYMBOLIC esp."
+  "pass152_lane_priced": "build/lane_152.py mapped the dependency lane against the CURRENT station: 168 rows across 80 gating targets. 64 rows (38%) sit on 9 targets with NO VENDOR LIFT (0x1006adb0 alone gates 43) - dead, recorded, not chased. 52 rows name an ALREADY INSTALLED callee and refuse on a second cause (machine registers / arity), so the census sentence was only half the story. Re-asking the gate itself installed 0 callees: each refuses for a named reason. build/lane_152b.py is the instrument.",
+  "pass152_arms": "build/floor_152.py exec's a copy of the station with the floor removed and compares per row: 8 rows released, 0 rows LOST across the whole 396-row live census. build/control_floor152.py ran the 7 arms: population/attributable/shape/predicate/can-fail/no-drift/compile all PASS. predicate: with bridge_surplus_ceiling unable to answer, all 8 released rows refuse again - the header, not a widened cap, admits them. can-fail: 250 installed units render identical text both ways. no-drift: 120 installed GOLD renders, 0 differ. compile: 8/8 clean at x64 AND x86.",
+  "pass152_the_arm_that_mattered": "shape is a correctness check, not a formality: removing the floor keeps FEWER pushed words than the counters call parameters, so the release is only defensible if the emitted call still carries exactly the callee's declared parameter list. Verified on the render AND on the installed files (build/verify_152.py): 0 arity mismatches across all 9 shipped units - sqVtxLoad 19/19, RecvStdChat 27/27, sqsnSceneDraw 24/24, sqmdIOWriteShaders 20/20. The register-sourced parameters are named by conv_args, so nothing the callee declares was dropped.",
+  "pass152_two_arm_bugs_before_the_pass": "attributable FAILED because it treated `free` rows (render with the rule OUT too) as a failure - they are honest bookkeeping and ship separately with no credit. shape FAILED because it read UNIT_HAZARDS after the population loop had rendered other rows; render() clears that list, so the hazards belonged to whichever row ran last. That is the SAME trap that cost a round in pass 150, now written into the arm comment.",
+  "pass152_shipped": "9 units: 10136e60, 10136f00, 1028c560, 1028f8e0, 102acd60, 102ae6c0, 102b64e0, 102b7580 (the 8 the floor condemned) + 100e37a0 (freed by an installed callee - a free ship, not credited to the rule). 4 still LISTED at the release gate: 100cff40 + 100ef4c0 (arity), 101a1580 (use of undeclared identifier dest), 102d2840 (array passed where uint32_t is wanted)."
  },
  "board": {
-  "native": 20931,
+  "native": 20940,
   "universe": 21505,
-  "native_pct": 97.3,
+  "native_pct": 97.4,
   "judged_gold": 4852,
-  "dll": "LINKED (22,511 objects)",
+  "dll": "LINKED (22,545 objects)",
   "x64_errors": 0,
   "ptrw_warnings": 0,
   "x86_errors": 0,
-  "units_on_disk": 21109
+  "units_on_disk": 21118
  },
- "next": "(1) THE PRICED RULE: consult esp_walk_lines offset before the [sp0] write refusal (10 of 13 rows over-refused, zero new authority). (2) 102d2840 array-as-value: reuse xi_as_u32 / (uint32_t)(uintptr_t); _ptr_arith_to_int at nativeize.py:173 skips names containing [. (3) 101a1580 undeclared dest. (4) 100cff40 + 100ef4c0 arity (bridge emitted arity vs callee header). (5) the 4-row parentheses-do-not-balance station bug (10067cd0, 10233b00, 102a9f50). (6) writes machine edx 5. (7) negative offset on self 7. (8) guest plumbing 61/25 contract decision. (9) the 5-unit rename backlog build/rename_pending_133.json. Do NOT re-price the machine-registers label as one rule, or the three no-vendor-lift callees."
+ "next": "(1) the 4 rows held at the release gate, each a distinct defect: 101a1580 \"use of undeclared identifier dest\" (a rewrite drops a declaration it should keep - same family as the re-labelled 7-row register-scope class), 102d2840 array-as-value (uint8_t local_58[84] passed where the callee declares uint32_t; reuse xi_as_u32 / (uint32_t)(uintptr_t); _ptr_arith_to_int at nativeize.py:173 skips names containing [ ), 100cff40 + 100ef4c0 bridge emitted arity vs the callee header - NOTE pass 152 just proved the ceiling may sit BELOW the parameter count, so re-examine these two with the floor gone before writing a bridge rule; (2) the 4-row parentheses-do-not-balance station bug (10067cd0, 10233b00, 102a9f50) - instrument the call rewrite that consumes a closing paren, do not guess the span; (3) writes machine edx 5; negative offset on self 7; x87 fcom 4 (needs docs/FLOAT_RULE.md); (4) the 25-row guest plumbing + 22 literal-target bridges = the rt_call_indirect/rt_cpuid CONTRACT, an ask not a rule; (5) the 44-row esp residue needs a SYMBOLIC esp - validate against the station's OWN rewritten text this time; (6) the 5-unit rename backlog build/rename_pending_133.json. DO NOT re-take: the 9 no-vendor-lift callees (64 rows), the machine-registers label as one rule (22 causes; the GPR-only sub-rule moves 3), the [sp0] write guard (the station walk puts esp AT sp0 in 12/13 rows - refusal correct)."
 }

@@ -8923,6 +8923,84 @@ about which rule earned what.
 
 <!-- PANDORA-PASS-151:END -->
 
+<!-- PANDORA-PASS-152:BEGIN -->
+## Pass 152 — remove the floor pass 150 added: it compared parameters against pushed words
+
+**Class taken:** the dependency lane (168 rows across 80 gating targets), because that is
+where the census puts the most units. It split three ways, and only one of them was mine.
+
+### The lane, priced honestly
+
+| part | rows | decision |
+| :-- | --: | :-- |
+| 9 gating targets with **no vendor lift** (`0x1006adb0` alone gates 43) | 64 | **dead** — the recompiler never emitted them. Reversing a library from scratch is not faithful, so recorded and left. |
+| rows naming an **already installed** callee | 52 | they refuse on a *second* cause (machine registers / arity). The census sentence was only half the story. |
+| the rest | ~270 | various, no single mechanism |
+
+Installing callees released **0** new callees this time (the station refuses each one for a
+named reason), so there was no rule-free harvest left beyond the free ships.
+
+### The rule
+
+Pass 150 lets the callee's declared ceiling overrule the over-supply cap — but I added a
+floor: it only applied when the ceiling did not fall **below** what the counters demand.
+
+```python
+if _c150 is not None and _keep_n <= _c150 < len(supplied):   # pass 150 (my floor)
+```
+
+Pass 112, the authority that ceiling came from, **has no such floor**. And the floor is a
+units error, the same class of error pass 150 had to be told about once already:
+`_keep_n` counts **parameters** (registry counter and the header's plain parameters), while
+the ceiling counts the highest **pushed word** the callee could read. A callee may declare
+three parameters and read one pushed word, because the other two arrive in registers — and
+`conv_args` names those from the call site, or refuses the call with its own recorded
+reason. Requiring a word count to reach a parameter count was my caution, not the
+authority's.
+
+### Evidence, before shipping and after
+
+Measured with the station itself (`build/floor_152.py`, which exec's a copy of the module
+with the floor removed and compares per row):
+
+- **8 rows released, 0 rows LOST** across the whole 396-row live census.
+- **7-arm control** (`build/control_floor152.py`): population, attributable, shape,
+  predicate, can-fail, no-drift, compile — all PASS. 250 installed units render identical
+  text with and without the rule; 120 installed **GOLD** renders do not differ.
+- **predicate**: with `bridge_surplus_ceiling` made unable to answer, **all 8 released rows
+  refuse again** — so the header, not a widened cap, is what admits them.
+- **the arm that actually matters** (`shape`): removing the floor means keeping *fewer*
+  pushed words than the counters call parameters. That is only safe if the emitted call
+  still carries exactly the callee's declared parameter list. It does — on the render, and
+  re-checked **on the installed files** (`build/verify_152.py`): **0 arity mismatches**
+  across all nine shipped units, e.g. `sqVtxLoad` 19/19, `RecvStdChat` 27/27,
+  `sqsnSceneDraw` 24/24. The register-sourced parameters are named by `conv_args`.
+
+Two arms failed on the first run and both were **arm bugs, not rule bugs** — `free` (rows
+that render either way) was being treated as a failure when it is honest bookkeeping, and
+the hazard was read from `UNIT_HAZARDS` after the population loop had rendered other rows.
+That second one is the same trap that cost a round in pass 150; it is now written into the
+arm's own comment.
+
+### Numbers
+
+native 20,931 → **20,940** (+9: the 8 the rule moved, plus `100e37a0` which an installed
+callee freed — credited as a free ship, not to the rule). x64 errors **0**, pointer-width
+warnings **0**, x86 errors **0**, DLL **LINKED**. Judged gold **4,852**, unchanged and
+reported separately. 4 rows stay **listed** at the release gate: `100cff40`, `100ef4c0`
+(arity), `101a1580` (undeclared `dest`), `102d2840` (array passed where `uint32_t` is
+wanted).
+
+### Choice made without waiting
+
+Ship the floor removal on 8 rows rather than wait for a bigger class: the release is
+guarded by the callee's own declaration and fails closed where the header cannot speak, the
+census lost no row, and the arity claim is verified on the files the build and judge will
+read. The 64 dead-lane rows stay in the census as what they are — refused because the vendor
+never emitted the function — rather than being padded into a rule.
+
+<!-- PANDORA-PASS-152:END -->
+
 
 
 
