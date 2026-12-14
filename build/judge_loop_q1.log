@@ -1,0 +1,215 @@
+priority queue: 1740 of 8911 todo rows had their bytes changed
+  tree: 16 entries, 146 files
+  link_closure: registry candidates: 20925
+  link_closure: +7 unit(s) the call graph needs and the compile list lacked
+   YkWndItemCtrlEquip_select_slot_for_item_101316a0.obj : error LNK2005: YkWndItemCtrlEquip_select_slot_for_item already defined in cow_101316a0.obj
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000.exe : fatal error LNK1169: one or more multiply defined symbols found
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   cow_101310a0.obj : error LNK2019: unresolved external symbol FFwTextLabelSubA_draw_string_with_shadow referenced in function FFwTextLabel_draw_temp
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   YkWndItemCtrlEquip_select_slot_for_item_101316a0.obj : error LNK2005: YkWndItemCtrlEquip_select_slot_for_item already defined in cow_101316a0.obj
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   FFwTextLabel_DrawString_10131340.obj : error LNK2019: unresolved external symbol FFwTextLabel_draw_temp referenced in function FFwTextLabel_DrawString
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   TIERS  error 16
+   LIFT PROOF  0/16 pass (0.0%)  in 36s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6945, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  16 row(s) blamed by a sibling; re-asking them alone
+  tree: 1 entries, 27 files
+  link_closure: registry candidates: 20925
+  link_closure: +3 unit(s) the call graph needs and the compile list lacked
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 6s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6946, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 70, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 15 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 9s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6947, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 69, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 19 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6948, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 68, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 15 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6949, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 67, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 13 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6950, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 66, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 11 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6951, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 65, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 13 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6952, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 64, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 15 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6953, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 63, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 57 files
+  link_closure: registry candidates: 20925
+  link_closure: +12 unit(s) the call graph needs and the compile list lacked
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6954, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 62, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 13 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6955, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 61, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 11 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6956, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 60, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 19 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6957, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 59, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 11 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6958, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 58, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 23 files
+  link_closure: registry candidates: 20925
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6959, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 57, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 17 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 4s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6960, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 56, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 15 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6961, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 55, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 146 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 1: 0/16 gold, 16 trusted by sabotage  [8895 left, 294s]
+  tree: 16 entries, 162 files
+  link_closure: registry candidates: 20925
+  link_closure: +8 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 10 admitted source(s) into the tree
+   TIERS  error 16
+   LIFT PROOF  0/16 pass (0.0%)  in 9s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6961, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 162 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 2: 0/16 gold, 16 trusted by sabotage  [8879 left, 425s]
+  tree: 16 entries, 180 files
+  link_closure: registry candidates: 20925
+  link_closure: +4 unit(s) the call graph needs and the compile list lacked
+   CTkInspect_do_ntTimeNowGet_wrapper_b_10135f00.obj : error LNK2005: CTkInspect_do_ntTimeNowGet_wrapper_b already defined in cow_10135f00.obj
+   CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_10138800.obj : error LNK2005: CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step already define
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000.exe : fatal error LNK1169: one or more multiply defined symbols found
+   CTkInspect_do_ntTimeNowGet_wrapper_b_10135f00.obj : error LNK2005: CTkInspect_do_ntTimeNowGet_wrapper_b already defined in cow_10135f00.obj
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1169: one or more multiply defined symbols found
+   CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step_10138800.obj : error LNK2005: CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step already define
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1169: one or more multiply defined symbols found
+   TIERS  fail 14  error 2
+   LIFT PROOF  0/16 pass (0.0%)  in 70s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6975, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 73, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  2 row(s) blamed by a sibling; re-asking them alone
+  tree: 1 entries, 19 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 14s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6976, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 19 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 8s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6977, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 180 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 3: 0/16 gold, 16 trusted by sabotage  [8863 left, 671s]
+  tree: 16 entries, 172 files
+  link_closure: registry candidates: 20925
+  link_closure: +5 unit(s) the call graph needs and the compile list lacked
+   TIERS  fail 16
+   LIFT PROOF  0/16 pass (0.0%)  in 19s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6993, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 172 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 4: 0/16 gold, 16 trusted by sabotage  [8847 left, 796s]
+  tree: 16 entries, 172 files
+  link_closure: registry candidates: 20925
+  link_closure: +27 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 30 admitted source(s) into the tree
+   TIERS  fail 16
+   LIFT PROOF  0/16 pass (0.0%)  in 16s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7009, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 172 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 5: 0/16 gold, 16 trusted by sabotage  [8831 left, 926s]
+  tree: 16 entries, 218 files
+  link_closure: registry candidates: 20925
+  link_closure: +34 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 6 admitted source(s) into the tree
+   TIERS  fail 16
+   LIFT PROOF  0/16 pass (0.0%)  in 9s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7025, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 218 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 6: 0/16 gold, 16 trusted by sabotage  [8815 left, 1066s]
+  tree: 16 entries, 152 files
+  link_closure: registry candidates: 20925
+  link_closure: +3 unit(s) the call graph needs and the compile list lacked
+   TIERS  fail 16
+   LIFT PROOF  0/16 pass (0.0%)  in 11s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7041, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 152 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 7: 0/16 gold, 16 trusted by sabotage  [8799 left, 1201s]
+  tree: 16 entries, 146 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 16
+   LIFT PROOF  0/16 pass (0.0%)  in 13s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7057, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 71, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 146 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 8: 0/16 gold, 16 trusted by sabotage  [8783 left, 1317s]
+  tree: 16 entries, 130 files
+  link_closure: registry candidates: 20925
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked

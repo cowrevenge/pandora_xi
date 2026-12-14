@@ -1,0 +1,12 @@
+  1000d620   ON       tier=gold   verified=True  blocks=2/2    clean=100  lc+0   0 of 1 still gold after sabotage (15s)
+  1000d620   OFF(widen) tier=gold   verified=True  blocks=2/2    clean=100  lc+0   0 of 1 still gold after sabotage (15s)
+
+  100552f0   ON       tier=gold   verified=True  blocks=3/3    clean=100  lc+0   0 of 1 still gold after sabotage (15s)
+  100552f0   OFF(widen) tier=gold   verified=True  blocks=3/3    clean=100  lc+0   0 of 1 still gold after sabotage (18s)
+
+  10124010   ON       tier=gold   verified=True  blocks=6/6    clean=100  lc+0   0 of 1 still gold after sabotage (16s)
+  10124010   OFF(widen) tier=gold   verified=True  blocks=6/6    clean=100  lc+0   0 of 1 still gold after sabotage (15s)
+
+  10200aa0   ON       tier=gold   verified=True  blocks=33/33  clean=100  lc+0   0 of 1 still gold after sabotage (15s)
+  10200aa0   OFF(widen) tier=gold   verified=True  blocks=33/33  clean=100  lc+0   0 of 1 still gold after sabotage (15s)
+

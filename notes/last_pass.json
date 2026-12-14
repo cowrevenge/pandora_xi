@@ -1,33 +1,31 @@
 {
-  "class": "pass 126 made the judge compile set come from the registry instead of the copy set; pass 127 stopped the object rebind reading `self == 0x34u` as an assignment and iterated the link closure to a real fixed point (+15 native)",
-  "native_delta": 15,
-  "gold_delta": 0,
+  "class": "pass 128 priced two classes from a fresh panel and shipped neither (register-named callee parameters are a name game; the 61-row guest-plumbing class is rt_call_indirect x48 + rt_cpuid x27 and needs a semantic crossing each); pass 129 disproved a suspected regression in the pass-126 rule with its own switch (+2 native free ships)",
+  "native_delta": 2,
+  "gold_delta": 6,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 333,
-  "units_released": 15,
-  "withdrawn": 0,
+  "rows_asked": 461,
+  "units_released": 17,
+  "withdrawn": 4,
   "measured": {
-    "pass126": "candidates now come from notes/native_registry.json, not from the files assemble() copied (6 of 6 missing symbols were installed units); admitted units are copied into the tree too. Controls caught three bugs before shipping: the reference scan read only the extras, so a name referenced solely by the row own unit never counted; PNX_CANDIDATES=copied only changed the initialisation so OFF equalled ON; and resolving 20,908 paths through native_files_for re-walked src/native each time - nine minutes before a chunk rendered.",
-    "pass127": "the rebind pattern needed `=(?!=)`: if (self == 0x34u) was captured as an assignment and the unit refused for a value that was never assigned. The cast half was REJECTED by the shape arm (hazard says 1, text has 0) and every row compiles without it, so it was trimmed. The 18-row class was stale: 15 rows ship with the rule off too (recorded as free), and 3 are refused by other mechanisms (literal-target indirect bridge, callee not native yet, callee reads/writes machine registers).",
-    "fixed_point": "link_closure rounds 4 -> 12: eight rows were still error/link_error for one installed unit five hops down a caller chain. rounds=4 admitted its caller on the last round and never scanned it; the chunk converges at six and all eight became fail.",
-    "prover_race": "two prover processes sharing build/lift_pnx and the pnx tag booked all fifteen new rows as nocompile/compile_blocked; run alone they give real verdicts. The queue and single-row experiments now take turns.",
-    "queue": "the 318-row error+nocompile queue drained through the fixed harness: nocompile>fail 140, error>fail 85, error>error 37, nocompile>nocompile 35, nocompile>error 18, plus 3 hang. Store now {'fail': 6945, 'gold': 4880, 'error': 55, 'silver': 51, 'timeout': 38, 'nocompile': 35, 'weak': 12, 'hang': 6, 'noisy': 2}."
+    "pass128": "57-row machine-registers class splits 10 argN / 6 register-shaped / 5 arbitrary Ghidra names - no single rule, and binding eax0 or edx_after_call by name would be a guess; 61-row guest-plumbing class is dominated by rt_call_indirect (48 mentions) and rt_cpuid (27), both semantic crossings, recorded not rushed.",
+    "pass129": "four gold rows lost verified right after the judge queue ran, and the suspect was my own pass-126 registry widening (extra objects in the chunk could hide the poisoned shim). Re-graded each row twice with PNX_CANDIDATES=copied and clearing the cached chunk: gold, verified=True, identical blocks/clean BOTH ways, and lc+0 - the rule was never in the path. The real cause was the prover race recorded in pass 127 (queue and single-row batch sharing build/lift_pnx under the pnx tag). Trusted 4,857 -> 4,861, board judged gold 4,848 -> 4,852.",
+    "queue": "12,152 rows judged this window (from 12,009); store {'fail': 7057, 'gold': 4880, 'error': 71, 'silver': 51, 'timeout': 38, 'nocompile': 35}."
   },
-  "findings": "Three of the four blockers removed today were not unit bugs at all - they were our harness condemning rows: a struct tag defined twice in one translation unit (pass 125), a callee copied into the tree and never compiled (pass 125b/126), and a fixed point that stopped one hop short (pass 127). The unifying shape is a station pre-judging a decision an authority further down makes better - here, deciding what to compile from what a COPY happened to include rather than from the registry that says what is installed. `error` fell 207 to 55 and `nocompile` 195 to 35 across the queue, and judged gold rose to 4,880 in the store / 4,852 on the board.",
-  "choices": "Kept only the earned half of the pass-127 rule: the regex guard stays, the uint32_t cast and its hazard are gone because the shipped text never contained the cast and nothing needed it to compile. Admit-what-is-referenced rather than compile-everything-copied, because a surplus object is LNK2005 and turns a good verdict into a bad one. Judge runs are serialised on the shared chunk namespace. judge_native.py is our harness (not a hashed judge file) but it decides verdicts, so every arm ends with installed-gold no-drift before anything is believed.",
+  "findings": "The two most valuable outcomes of the window were both negative results that saved future work. Pricing a class before writing a rule stopped a guess: the machine-registers family looks like one sentence and is three unrelated questions, and the tempting fix (bind a parameter named eax0 to eax) has no evidence behind it for old_ebx, target_byte or r. And when four certified gold rows wobbled, the switch the control had already forced me to build in pass 126 answered the question in one run instead of a refactor: the rule was innocent and the cause was the prover race I had documented two passes earlier. Serialise anything that touches the chunk directory; suspect your own harness last and prove it with the switch.",
+  "choices": "Left both 128 classes unshipped with their measurements in the worklog rather than ship a name-matching rule for ~6 units. Did not treat uncertified gold as lost - the board counts only verified rows, so re-grading serially was the fix and no number was hand-restored. Kept native and judged gold as two separate numbers on the board.",
   "board": {
-    "native": 20745,
+    "native": 20747,
     "universe": 21505,
     "native_pct": 96.5,
-    "judged_gold": 4852,
-    "dll": "LINKED (21,961 objects)",
+    "judged_gold": 4861,
+    "dll": "LINKED (21,965 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20923
+    "units_on_disk": 20925
   },
-  "next": "Refresh the panel census (it is stale and lied about the pass-127 class), then the named blockers: 137 callee not native yet, 77 callee reads/writes machine registers, 61 guest plumbing left after rewrite, 58 esp (needs the esp-as-a-value redesign), 33 literal-target indirect bridges, 31 arity, 16 no cow_fn body, 13 writes to [sp0]. Keep the queue draining: 55 error and 35 nocompile rows remain.",
-  "recorded_at": "2026-12-14 10:57 JST",
-  "recorded_at_commit": "43f169f4"
+  "next": "The two named crossings are the next real native levers: rt_call_indirect (20 rows in one shape; vendor runtime.c defines it as void rt_call_indirect(Guest*, uint32_t target)) and rt_cpuid (27) - each needs a native spelling the classifier tolerates plus a control. Then 58 esp (needs the esp-as-a-value redesign, priced in pass 122), 34 indirect-bridge targets, 31 arity, 16 no-cow_fn, 13 writes to [sp0]. Judge queue: 71 error + 35 nocompile rows still unexplained; ~9,300 installed rows never judged.",
+  "recorded_at": "2026-12-14 11:54 JST",
+  "recorded_at_commit": "06827857"
 }
