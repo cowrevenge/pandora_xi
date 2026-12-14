@@ -12,6 +12,7 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 96.5% native, 22.6% judged gold
@@ -29,7 +30,7 @@ typed    ##################..  89.0%  454 / 510 classes
 | Native typed C (no Guest*, rd32/wr32, sp0) | 20,747 | 96.5% |
 | of which judged gold | 4,852 | 23.4% |
 | compiled x64, not judged yet | 16,073 | 74.7% |
-| judged, failed (vendor lift is the reference) | 7,272 | 33.8% |
+| judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
 | still vendor lift, not native yet | 758 | 3.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
@@ -55,6 +56,7 @@ Two numbers on purpose: **native** is what the tree proves about itself (classif
 sabotage control. Compiled is a third: x64 20,925 ok / 0 fail, x86 20,925 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 

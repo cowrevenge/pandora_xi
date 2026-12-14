@@ -1,0 +1,67 @@
+priority queue: 1612 of 8783 todo rows had their bytes changed
+  tree: 16 entries, 130 files
+  link_closure: registry candidates: 20925
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked
+   MeritConfirmMenuSubA_do_reset_thunk_b_a_1014b440.obj : error LNK2005: MeritConfirmMenuSubA_do_reset_thunk_b_a already defined in cow_1014b440.obj
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000.exe : fatal error LNK1169: one or more multiply defined symbols found
+   MeritConfirmMenuSubA_do_reset_thunk_b_a_1014b440.obj : error LNK2005: MeritConfirmMenuSubA_do_reset_thunk_b_a already defined in cow_1014b440.obj
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1169: one or more multiply defined symbols found
+   TIERS  fail 14  error 2
+   LIFT PROOF  0/16 pass (0.0%)  in 61s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7071, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 73, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  1 row(s) blamed by a sibling; re-asking them alone
+  tree: 1 entries, 11 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7072, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 130 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 1: 0/16 gold, 16 trusted by sabotage  [8767 left, 191s]
+  tree: 16 entries, 188 files
+  link_closure: registry candidates: 20925
+  link_closure: +1 unit(s) the call graph needs and the compile list lacked
+   TIERS  fail 16
+   LIFT PROOF  0/16 pass (0.0%)  in 28s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7088, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 188 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 2: 0/16 gold, 16 trusted by sabotage  [8751 left, 371s]
+  tree: 16 entries, 194 files
+  link_closure: registry candidates: 20925
+  link_closure: +15 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 12 admitted source(s) into the tree
+   TIERS  fail 16
+   LIFT PROOF  0/16 pass (0.0%)  in 19s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7104, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 16 entries, 194 files
+  poison control: 0 of 16 still gold after sabotage
+  batch 3: 0/16 gold, 16 trusted by sabotage  [8735 left, 520s]
+  tree: 16 entries, 174 files
+  link_closure: registry candidates: 20925
+  link_closure: +13 unit(s) the call graph needs and the compile list lacked
+  batch of 16 failed: Command '['C:\\PycharmProjects\\pycuda\\.venv\\Scripts\\python.exe', 'tools\\cow\\ghidra\\lift_proof.py', '--entries', '10154b30,10154b90,10154cb0,10155e30,10156080,101564b0,101567d0,10157120,10157370,10157c60,101583f0,101590b0,101591d0,10159380,101594f0,10159ba0', '--out', 'D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\judge\\proof.json', '--rerun']' timed out after 75 seconds
+  tree: 1 entries, 25 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7105, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 25 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7106, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 13 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7107, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 17 files
+  link_closure: registry candidates: 20925
+   TIERS  fail 1
+   LIFT PROOF  0/1 pass (0.0%)  in 5s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 7108, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 72, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 1 entries, 13 files
+  link_closure: registry candidates: 20925
+  tree: 1 entries, 17 files
+  link_closure: registry candidates: 20925
