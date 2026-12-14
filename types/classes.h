@@ -1486,7 +1486,7 @@ struct CTkMouse {
     char tail[3];
 } PANDORA_PACKED;
 
-/* class CTkMsgWinData | fields=13 | size=102460 | size_source=ps2 CTkMsgWinData | parent=- | name_sources=code | class_source=name:prefix */
+/* class CTkMsgWinData | fields=23 | size=409672 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct CTkMsgWinData {
     void * field_0x0;
     uint32_t field_0x4;
@@ -1499,7 +1499,19 @@ struct CTkMsgWinData {
     uint16_t field_0x1a;
     uint32_t field_0x1c;
     uint32_t field_0x20;
-    char tail[102424];
+    char pad_24[409596];
+    uint8_t field_0x64020;
+    uint8_t field_0x64021;
+    uint8_t field_0x64022;
+    uint8_t field_0x64023;
+    uint8_t field_0x64024;
+    uint8_t field_0x64025;
+    char pad_64026[1];
+    uint8_t field_0x64027;
+    uint8_t field_0x64028;
+    uint8_t field_0x64029;
+    char pad_6402a[26];
+    uint32_t field_0x64044;
 } PANDORA_PACKED;
 
 /* class CTkMyRoom | fields=10 | size=82 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
@@ -2168,25 +2180,6 @@ struct ChimeTask {
     uint8_t field_0x3c;
 } PANDORA_PACKED;
 
-/* class CowFrameNetClock | fields=11 | size=88 | size_source=derived(partial) | parent=- | name_sources=code,vendor:structs.h | class_source=vendor:structs.h */
-struct PnxCowFrameNetClock {
-    uint32_t tick_last;
-    uint32_t frame_ms_copy;
-    uint32_t ms_since_frame;
-    uint32_t seconds;
-    uint32_t ms_accum;
-    char pad_14[4];
-    uint32_t field_0x18;
-    char pad_1c[36];
-    uint8_t field_0x40;
-    char pad_41[9];
-    uint8_t field_0x4a;
-    char pad_4b[1];
-    uint32_t tick_wrap_count;
-    uint32_t tick_ms;
-    uint32_t marked_alive;
-} PANDORA_PACKED;
-
 /* class FDtCondition | fields=6 | size=64 | size_source=ps2 FDtCondition | parent=- | name_sources=code | class_source=name:prefix */
 struct FDtCondition {
     char pad_0[4];
@@ -2688,6 +2681,25 @@ struct FaqWndTextBox {
     uint8_t field_0xe;
     uint8_t field_0xf;
     uint8_t field_0x10;
+} PANDORA_PACKED;
+
+/* class FrameNetClock | fields=11 | size=88 | size_source=derived(partial) | parent=- | name_sources=code,vendor:structs.h | class_source=vendor:structs.h:CowFrameNetClock */
+struct FrameNetClock {
+    uint32_t tick_last;
+    uint32_t frame_ms_copy;
+    uint32_t ms_since_frame;
+    uint32_t seconds;
+    uint32_t ms_accum;
+    char pad_14[4];
+    uint32_t field_0x18;
+    char pad_1c[36];
+    uint8_t field_0x40;
+    char pad_41[9];
+    uint8_t field_0x4a;
+    char pad_4b[1];
+    uint32_t tick_wrap_count;
+    uint32_t tick_ms;
+    uint32_t marked_alive;
 } PANDORA_PACKED;
 
 /* class FsAcquaintanceContainer | fields=8 | size=416 | size_source=ps2 FsAcquaintanceContainer | parent=- | name_sources=code | class_source=name:prefix */
@@ -3655,7 +3667,7 @@ struct JkJobChangeRoot {
     uint32_t m_menuRes;
 } PANDORA_PACKED;
 
-/* class KO | fields=18 | size=106784 | size_source=derived(partial) | parent=- | name_sources=code | class_source=oracle */
+/* class KO | fields=30 | size=213344 | size_source=derived(partial) | parent=- | name_sources=code | class_source=oracle */
 struct KO {
     char pad_0[4];
     uint32_t field_0x4;
@@ -3682,6 +3694,19 @@ struct KO {
     uint32_t field_0x1a114;
     uint32_t field_0x1a118;
     uint32_t field_0x1a11c;
+    char pad_1a120[106524];
+    float field_0x3413c;
+    float field_0x34140;
+    float field_0x34144;
+    uint32_t field_0x34148;
+    uint32_t field_0x3414c;
+    uint32_t field_0x34150;
+    uint32_t field_0x34154;
+    uint32_t field_0x34158;
+    uint8_t field_0x3415c;
+    uint8_t field_0x3415d;
+    uint8_t field_0x3415e;
+    uint8_t field_0x3415f;
 } PANDORA_PACKED;
 
 /* class KO_MapLocation | fields=66 | size=2640 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
@@ -4582,7 +4607,7 @@ struct TkMyroomPost {
     char tail[8];
 } PANDORA_PACKED;
 
-/* class VCalibrate2 | fields=25 | size=98432 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class VCalibrate2 | fields=28 | size=234905 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct VCalibrate2 {
     char pad_0[8];
     uint32_t field_0x8;
@@ -4614,6 +4639,10 @@ struct VCalibrate2 {
     uint32_t field_0x17c;
     char pad_180[98044];
     uint32_t field_0x1807c;
+    char pad_18080[115556];
+    uint32_t field_0x343e4;
+    char pad_343e8[20912];
+    uint8_t field_0x39598;
 } PANDORA_PACKED;
 
 /* class WorkDirectKeyRot | fields=2 | size=8 | size_source=ps2 WorkDirectKeyRot | parent=- | name_sources=code | class_source=name:prefix */
@@ -7842,13 +7871,14 @@ struct YmResource {
     uint32_t field_0xc4;
 } PANDORA_PACKED;
 
-/* class YmResourceFile | fields=3 | size=48 | size_source=ps2 YmResourceFile | parent=- | name_sources=code | class_source=name:prefix */
+/* class YmResourceFile | fields=5 | size=262160 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct YmResourceFile {
     char pad_0[4];
     void * field_0x4;
     char pad_8[28];
     uint8_t field_0x24;
-    char tail[11];
+    char pad_25[262119];
+    uint32_t field_0x4000c;
 } PANDORA_PACKED;
 
 /* class YmScheduler | fields=21 | size=128 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:prefix */

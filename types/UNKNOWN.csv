@@ -625,6 +625,7 @@ PathDriveActorTask,0x8,void *,named/typed with a gap,pointer with unknown target
 TkMyroomJobKind,0x1c,,rejected,kind unknown (used as address and as a value),2
 VCalibrate2,0x60,void *,named/typed with a gap,pointer with unknown target,3
 VCalibrate2,0x178,,rejected,kind unknown (used as address and as a value),7
+VCalibrate2,0x38e5c,,rejected,kind unknown (used as address and as a value),2
 WorkDirectKeyRot,0x0,void *,named/typed with a gap,pointer with unknown target,1
 WorkKeyRot,0x0,void *,named/typed with a gap,pointer with unknown target,1
 WorkKeyTimeRot,0x0,void *,named/typed with a gap,pointer with unknown target,2
@@ -1024,6 +1025,7 @@ YmResource,0x10,void *,named/typed with a gap,pointer with unknown target,2
 YmResource,0x30,,rejected,kind unknown (used as address and as a value),1
 YmResourceFile,0x4,void *,named/typed with a gap,pointer with unknown target,2
 YmResourceFile,0x8,,rejected,kind unknown (used as address and as a value),2
+YmResourceFile,0x40004,,rejected,kind unknown (used as address and as a value),2
 YmScheduler,0x14,void *,named/typed with a gap,pointer with unknown target,3
 YmScheduler,0x31,,rejected,kind unknown (used as address and as a value),2
 YmScheduler,0x37,uint8_t,dropped,offset behind a previous member,1

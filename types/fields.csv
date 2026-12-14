@@ -5888,14 +5888,41 @@ CYyVbMng,0x0,4,pointer,,,,,3,1003b080,name:prefix|oracle,vtable0|load:wr32|carri
 CYyVbMng,0x4,4,int,,,,,2,1003b080,name:prefix|oracle,addr|arith(+-~)|load:rd32|wr32|carried,2,4
 CYyVbMng,0x8,4,pointer,,,,,3,1003b080,name:prefix|oracle,addr|load:rd32|wr32|carried,2,4
 CYyVbMng,0x1c,4,int,,,,,1,1003b4a0,oracle,addr|arith(+~)|load:rd32|wr32|carried,1,4
-CowFrameNetClock,0x00,4,int,,tick_last,vendor:structs.h,,3,100dbe50,vendor:structs.h,store:f_100dbe50@0x100dbe8a|store:f_100dbf20@0x100dbf3d|load:f_100dbf20@0x100dbf30,0,4
-CowFrameNetClock,0x04,4,int,,frame_ms_copy,vendor:structs.h,,3,100dbeb0,vendor:structs.h,copy:[clock+0x10]->here@0x100dbedd-0x100dbe80,0,4
-CowFrameNetClock,0x08,4,int,,ms_since_frame,vendor:structs.h,,3,100dc040,vendor:structs.h,store:f_100dbeb0@0x100dbed5|load:f_100dbfe0@0x100dbffa|return:f_100dc040@0x100dc045|xi-on-anything host/frame.c:293,0,4
-CowFrameNetClock,0x0c,4,int,,seconds,vendor:structs.h,,3,100dc080,vendor:structs.h,inc:f_100dbf20@0x100dbfb1|set:f_100dbe30@0x100dbe42|return:f_100dc080,0,4
-CowFrameNetClock,0x10,4,int,,ms_accum,vendor:structs.h,,3,100dc090,vendor:structs.h,add:f_100dbf20@0x100dbf9a|sub-1000-loop@0x100dbfa9-0x100dbfbf|zero:f_100dbe30@0x100dbe44,0,4
-CowFrameNetClock,0x18,4,int,,,code,,2,100dbfe0,vendor:structs.h,indexed word of sample[10]@0x100dbffe-0x100dc004 (array head; no array member in classes.h),0,4
-CowFrameNetClock,0x40,1,int,,,code,,2,100dbfe0,vendor:structs.h,indexed byte of sample_taken[10]@0x100dbff2/0x100dc01e (array head),0,1
-CowFrameNetClock,0x4a,1,int,,,code,,1,100dbe50,vendor:structs.h,opaque_4a[2]; no conversion has read these two bytes,0,1
-CowFrameNetClock,0x4c,4,int,,tick_wrap_count,vendor:structs.h,,3,100dc210,vendor:structs.h,inc+store:f_100dc210@0x100dc233-0x100dc234|clear:f_100dc1f0|return:f_100dc250,0,4
-CowFrameNetClock,0x50,4,int,,tick_ms,vendor:structs.h,,3,100dc210,vendor:structs.h,load:f_100dc210@0x100dc21b|store@0x100dc222|store@0x100dc23d|return:f_100dc260,0,4
-CowFrameNetClock,0x54,4,int,,marked_alive,vendor:structs.h,,3,100dbeb0,vendor:structs.h,set1:f_100dbeb0@0x100dbee8|clear:f_100dbe50|return:f_100dc050,0,4
+FrameNetClock,0x00,4,int,,tick_last,vendor:structs.h,,3,100dbe50,vendor:structs.h:CowFrameNetClock,store:f_100dbe50@0x100dbe8a|store:f_100dbf20@0x100dbf3d|load:f_100dbf20@0x100dbf30,0,4
+FrameNetClock,0x04,4,int,,frame_ms_copy,vendor:structs.h,,3,100dbeb0,vendor:structs.h:CowFrameNetClock,copy:[clock+0x10]->here@0x100dbedd-0x100dbe80,0,4
+FrameNetClock,0x08,4,int,,ms_since_frame,vendor:structs.h,,3,100dc040,vendor:structs.h:CowFrameNetClock,store:f_100dbeb0@0x100dbed5|load:f_100dbfe0@0x100dbffa|return:f_100dc040@0x100dc045|xi-on-anything host/frame.c:293,0,4
+FrameNetClock,0x0c,4,int,,seconds,vendor:structs.h,,3,100dc080,vendor:structs.h:CowFrameNetClock,inc:f_100dbf20@0x100dbfb1|set:f_100dbe30@0x100dbe42|return:f_100dc080,0,4
+FrameNetClock,0x10,4,int,,ms_accum,vendor:structs.h,,3,100dc090,vendor:structs.h:CowFrameNetClock,add:f_100dbf20@0x100dbf9a|sub-1000-loop@0x100dbfa9-0x100dbfbf|zero:f_100dbe30@0x100dbe44,0,4
+FrameNetClock,0x18,4,int,,,code,,2,100dbfe0,vendor:structs.h:CowFrameNetClock,indexed word of sample[10]@0x100dbffe-0x100dc004 (array head; no array member in classes.h),0,4
+FrameNetClock,0x40,1,int,,,code,,2,100dbfe0,vendor:structs.h:CowFrameNetClock,indexed byte of sample_taken[10]@0x100dbff2/0x100dc01e (array head),0,1
+FrameNetClock,0x4a,1,int,,,code,,1,100dbe50,vendor:structs.h:CowFrameNetClock,opaque_4a[2]; no conversion has read these two bytes,0,1
+FrameNetClock,0x4c,4,int,,tick_wrap_count,vendor:structs.h,,3,100dc210,vendor:structs.h:CowFrameNetClock,inc+store:f_100dc210@0x100dc233-0x100dc234|clear:f_100dc1f0|return:f_100dc250,0,4
+FrameNetClock,0x50,4,int,,tick_ms,vendor:structs.h,,3,100dc210,vendor:structs.h:CowFrameNetClock,load:f_100dc210@0x100dc21b|store@0x100dc222|store@0x100dc23d|return:f_100dc260,0,4
+FrameNetClock,0x54,4,int,,marked_alive,vendor:structs.h,,3,100dbeb0,vendor:structs.h:CowFrameNetClock,set1:f_100dbeb0@0x100dbee8|clear:f_100dbe50|return:f_100dc050,0,4
+KO,0x3413c,4,float,,,,,2,10169b40,oracle,float|far|load:wrf32,2,4
+KO,0x34140,4,float,,,,,2,10169b40,oracle,float|far|load:wrf32,2,4
+KO,0x34144,4,float,,,,,2,10169b40,oracle,float|far|load:wrf32,2,4
+KO,0x34148,4,int,,,,,2,10169b40,oracle,far|load:wr32,2,4
+KO,0x3414c,4,int,,,,,2,10169b40,oracle,far|load:wr32,2,4
+KO,0x34150,4,int,,,,,3,10169b40,oracle,far|load:wr32,3,4
+KO,0x34154,4,int,,,,,2,10169b40,oracle,far|load:wr32,2,4
+KO,0x34158,4,int,,,,,2,10169b40,oracle,far|load:wr32,2,4
+KO,0x3415c,1,int,,,,,2,10169b40,oracle,far|load:wr8,2,1
+KO,0x3415d,1,int,,,,,2,10169b40,oracle,far|load:wr8,2,1
+KO,0x3415e,1,int,,,,,2,10169b40,oracle,far|load:wr8,2,1
+KO,0x3415f,1,int,,,,,2,10169b40,oracle,far|load:wr8,2,1
+CTkMsgWinData,0x64020,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64021,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64022,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64023,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64024,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64025,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64027,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64028,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64029,1,int,,,,,4,101271c0,name:prefix|oracle,arith(+|~)|far|load:rd8|wr8,0,1
+CTkMsgWinData,0x64044,4,int,,,,,5,10128740,name:prefix|oracle,far|load:rd32,2,4
+VCalibrate2,0x343e4,4,int,,,,,2,10184c90,oracle,addr|arith(+~)|far|load:rd32,2,4
+VCalibrate2,0x38e5c,,unknown,,,,,2,10183490,oracle,far,2,
+VCalibrate2,0x39598,1,int,,,,,3,10184c90,oracle,arith(+~)|far|load:rd8,3,1
+YmResourceFile,0x40004,,unknown,,,,,2,10074180,name:prefix|oracle,far,0,
+YmResourceFile,0x4000c,4,int,,,,,2,10074140,name:prefix|oracle,arith(+-)|far|load:rd32|wr32,0,4

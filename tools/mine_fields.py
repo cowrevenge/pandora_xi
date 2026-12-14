@@ -42,6 +42,22 @@ OPS = {'rd8': 1, 'rd16': 2, 'rd32': 4, 'wr8': 1, 'wr16': 2, 'wr32': 4, 'wrf32': 
 FLOAT_OPS = {'rdf32', 'rdf64', 'wrf32', 'wrf64'}
 OP_ALTS = '|'.join(sorted(OPS, key=len, reverse=True))
 
+# PASS 132: how far into an object a member may be and still be believed.
+# The pre-pass guard was a flat `off > 0x20000` in mine_unit, in both discovery loops. That silently dropped
+# every access the client makes to a large object - KO's own units do `rd8(self + 0x34139u)`, CTkMsgWinData's
+# do `wr8(self + 0x64020u)` - so those fields never entered types/fields.csv at all, which is worse than being
+# listed unknown: nothing on the board said they were missing, and every unit touching one died with
+# `offset 0x.. not typed on <Class>` (63 panel rows whose ONLY blocker was typing; KO 39 mentions, CTkMsgWinData 24).
+# A bigger flat number alone would believe a single odd access on a mis-attributed `self`, so a FAR offset -
+# one the old guard refused - must be CORROBORATED: at least FAR_MIN_UNITS distinct units have to touch it, and
+# it has to stay under FAR_CEILING. Offsets the old guard allowed are unaffected, so this pass only ADDS fields.
+# PS2 DWARF sizes are deliberately NOT a veto: they are the console build's layout, and the code that touches
+# the field is the authority for this build (see the pass notes). PNX_FAR_CEILING / PNX_FAR_MIN_UNITS are
+# env-overridable so the control can ask the shipping miner the same question both ways.
+FAR_FLOOR = 0x20000
+FAR_CEILING = int(os.environ.get('PNX_FAR_CEILING', '0x400000'), 0)
+FAR_MIN_UNITS = int(os.environ.get('PNX_FAR_MIN_UNITS', '2'))
+
 SELF_ACC = re.compile(r'\b(%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*[,)]' % OP_ALTS)
 ASSIGN_FROM_SELF = re.compile(
     r'\b(\w+)\s*=\s*(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)\s*;' % OP_ALTS)
@@ -277,7 +293,7 @@ def mine_unit(txt):
     acc = {}
     for m in SELF_ACC.finditer(body):
         off = offset_of(m.group(2))
-        if off is None or off < 0 or off > 0x20000:
+        if off is None or off < 0 or off > FAR_CEILING:
             continue
         op = m.group(1)
         rec = acc.setdefault(off, {'widths': set(), 'addr': False, 'float': False,
@@ -287,6 +303,7 @@ def mine_unit(txt):
                                    'arith_ops': set(), 'arith_cmp': False})
         rec['widths'].add(OPS[op])
         rec['ops'].add(op)
+        rec['far'] = off > FAR_FLOOR
         # rd32 is a LOAD WIDTH, not a kind. The kind comes from how the value is USED.
         if op in FLOAT_OPS:
             rec['float'] = True
@@ -305,7 +322,7 @@ def mine_unit(txt):
         if re.search(r'\b(?:%s)\(\s*$' % OP_ALTS, _pre):
             continue
         off = offset_of(' + ' + m.group(1))
-        if off is None or off < 0 or off > 0x20000:
+        if off is None or off < 0 or off > FAR_CEILING:
             continue
         rec = acc.setdefault(off, {'widths': set(), 'addr': False, 'float': False,
                                    'arith': False, 'ops': set(),
@@ -313,6 +330,7 @@ def mine_unit(txt):
                                    # and so the pointer rule can tell + from ^ (see kind_of)
                                    'arith_ops': set(), 'arith_cmp': False})
         rec['subobj'] = True
+        rec['far'] = off > FAR_FLOOR
 
     if not acc:
         return None, len(set(binds))
@@ -507,6 +525,10 @@ def kinds_seen(rec):
         seen.append('addr_strong')
     if rec.get('subobj'):
         seen.append('subobj')
+    if rec.get('far'):
+        # PASS 132: an offset past the pre-pass ceiling. Recorded so every far field can be checked
+        # individually against the corroboration rule instead of the rule being taken on trust.
+        seen.append('far')
     if rec.get('ops'):
         seen.append('load:' + '|'.join(sorted(rec['ops'])))
     return '|'.join(seen)
@@ -608,10 +630,10 @@ def main():
                 'class': cls, 'offset': off, 'widths': set(), 'ops': set(),
                 'addr': False, 'float': False, 'arith': False, 'vtable': False,
                 'arith_ops': set(), 'arith_cmp': False,
-                'fns': set(), 'multi_self': 0, 'csrc': set()})
+                'fns': set(), 'multi_self': 0, 'csrc': set(), 'far': False})
             tgt['widths'] |= rec['widths']
             tgt['ops'] |= rec['ops']
-            for k in ('addr', 'float', 'arith', 'vtable', 'arith_cmp'):
+            for k in ('addr', 'float', 'arith', 'vtable', 'arith_cmp', 'far'):
                 if rec.get(k):
                     tgt[k] = True
             # the operators union rather than overwrite: one unit may only ever add to the field and
@@ -650,8 +672,18 @@ def main():
         w.writerow(['class', 'offset', 'width', 'kind', 'points_to', 'name',
                     'name_source', 'ashita_candidate', 'evidence', 'example_fn',
                     'class_source', 'kinds_seen', 'multi_self', 'widths_seen'])
+        _far_admitted = set()
         for key in sorted(mined, key=lambda k: (k[0], k[1])):
             r = mined[key]
+            # PASS 132: a FAR offset is one the pre-pass guard refused outright. Believe it only when the
+            # corroboration rule holds, so widening the ceiling cannot smuggle a single access on a
+            # mis-attributed `self` into a struct. Rejected fields are counted and printed, not hidden.
+            if r.get('far'):
+                if len(r['fns']) < FAR_MIN_UNITS:
+                    stats['far_rejected'] += 1
+                    continue
+                stats['far_admitted'] += 1
+                _far_admitted.add((r['class'], r['offset']))
             kind = kind_of(r)
             # PASS 71: honour the carried decision (see above) for kind and width only; the evidence
             # columns still describe what this run saw, so nothing is hidden.
@@ -709,6 +741,12 @@ def main():
         stats['class_from_name:prefix']))
     print('classes            : %d' % classes)
     print('field rows         : %d' % rows)
+    print('far offsets        : admitted %d on %d class(es), rejected %d '
+          '(floor 0x%x, ceiling 0x%x, >=%d citing unit(s))' % (
+              stats['far_admitted'], len({c for c, _o in _far_admitted}), stats['far_rejected'],
+              FAR_FLOOR, FAR_CEILING, FAR_MIN_UNITS))
+    for _c132, _o132 in sorted(_far_admitted, key=lambda x: (-x[1]))[:12]:
+        print('   far +0x%x on %s' % (_o132, _c132))
     print('kinds              : %s' % dict(kinds))
     print('named from DWARF   : %d (%.1f%%)' % (named, 100.0 * named / max(1, rows)))
     print('ashita candidates  : %d (NOT used as names)' % len(aaccept))

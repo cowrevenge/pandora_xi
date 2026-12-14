@@ -1,0 +1,25 @@
+Pass 132 rule: the miner capped member offsets at 0x20000, and a vendor brand is not a class name
+
+TYPING (step 1). offset 0x.. not typed was the ONLY blocker for 63 of the 582 live panel rows (KO 39
+mentions, CTkMsgWinData 24), and the cause was tools/mine_fields.py refusing off > 0x20000 in both
+discovery loops - so a field past 128 KB never entered types/fields.csv at all, which is worse than
+unknown because an unknown is at least listed. A FAR offset is now believed when at least two distinct
+units touch it and it stays under 0x400000; admitted 27 fields on 4 classes, rejected 134 printed. PS2
+DWARF sizes were the tempting second gate and are rejected as a gate: they are the console layout, and
+the code that touches the field is the authority for this build. Controls (build/patch_farcap_132.py,
+build/diff_fields_132.py, build/control_farcap_132.py, build/onlytyping_132.py): with corroboration
+unreachable the miner adds 0 rows and changes 0 rows, at >=1 it admits 161, and the four released rows
+were each refused for a not-typed reason with the rule off.
+
+NAMING. CowFrameNetClock was in types/fields.csv as a class because pass 120 took the vendor struct
+wholesale (its rows said class_source=vendor:structs.h). Measured: the game class table has 0 classes
+beginning Cow and 0 beginning cow_, names_lookup has 0 rows matching netclock, PS2 DWARF 0 like it - so
+the prefix is the disassembly project brand and never evidence of a game class. It is now FrameNetClock,
+authored by build/type_netclock_120.py --reclass with the vendor spelling kept in class_source.
+tools/gen_classes.py refuses a branded class (into types/UNKNOWN.csv with the reason, never a silent
+rename), and tools/nativeize.py resolves the branded spelling to the struct the generator emitted in the
+three places that compared class names as strings (layout_tag, _hand_type_of, hand_cross_model) via one
+authority, typed_class_name. Side effect: types/tag_map.json is back to empty, because the pass-125
+C2011 collision was between our struct and the vendor branded one. NAME_FLAGS.md row 14.
+
+x64 errors 0, pointer-width warnings 0, x86 errors 0, DLL LINKED. Native and judged gold stay two numbers.

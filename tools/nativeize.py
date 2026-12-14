@@ -3141,6 +3141,16 @@ def layout_map():
     return _LAYOUT_MAP125
 
 
+# --- PASS 132: a vendor-branded class name is a SPELLING, not a class -------------------------------
+# The hand-written models in the vendor lift name the object the way the disassembly named it
+# (`COW_AS(CowFrameNetClock, ...)`). We type classes under the game word instead of the vendor's project brand
+# (types/gen_classes.py rejects a branded class outright: names/original_names/oracle.jsonl has 0 classes
+# beginning Cow, so the prefix is never evidence of a game class). So when a unit asks for a class that only
+# exists under the branded spelling, the answer is the struct the generator actually emitted - looked up in the
+# layout, never trimmed blind: the unbranded name has to be a typed class, and the branded one must not be.
+# The authority is hand_typed_classes() (it reads types/layout_index.json, the same file that says what
+# members exist, and caches it), so the alias and the member access can never disagree about what is typed.
+# Fail-open - return the name unchanged - when the layout cannot be read, which is the pre-pass behaviour.
 def layout_tag(cls):
     """The struct tag that actually exists in types/classes.h for a class we typed."""
     if not cls:
@@ -3148,7 +3158,13 @@ def layout_tag(cls):
     tag = layout_map().get(cls)
     if isinstance(tag, str) and re.fullmatch(r'[A-Za-z_][A-Za-z_0-9]*', tag):
         return tag
+    # PASS 132: the vendor's brand is not part of the class's name in this tree. Resolve it against the layout
+    # the generator produced, so one class can never be spelled three different ways by three different sites.
+    _key132 = typed_class_name(cls)
+    if _key132:
+        return _key132
     return cls
+
 
 
 def hand_typed_classes():
@@ -3261,6 +3277,26 @@ def _hand_split_top(text):
     return [p.strip() for p in parts]
 
 
+def typed_class_name(cls, typed=None):
+    # The class as types/gen_classes.py actually NAMED it, or None when we never typed it. A vendor-branded
+    # spelling (Cow*, cow_*) resolves to the unbranded class we typed instead: the disassembly puts its own
+    # project name in front of every type it coins, and the game's class table
+    # (vendor/cow_ffxi_disassembly/names/original_names/oracle.jsonl) has 0 classes beginning Cow, so the
+    # brand is a spelling and not a fact. Reused by layout_tag (the struct spelling) and by the three model
+    # sites below (the "did we type this at all" test), so a class can never be resolved one way for its
+    # members and another way for its tag. `typed` is hand_typed_classes(), passed by callers that have it.
+    typed = hand_typed_classes() if typed is None else typed
+    if cls in typed:
+        return cls
+    _c132 = cls or ''
+    if _c132.startswith(('Cow', 'cow_')):
+        _p132 = _c132[3:] if _c132.startswith('Cow') else _c132[4:]
+        if _p132 and _p132 != _c132 and _p132 in typed \
+                and re.fullmatch(r'[A-Za-z_][A-Za-z_0-9]*', _p132):
+            return _p132
+    return None
+
+
 def _hand_type_of(cls, typed):
     """The C type name a native unit may use for a class WE typed, or None if we never typed it.
 
@@ -3268,9 +3304,13 @@ def _hand_type_of(cls, typed):
     classifier refuses a Cow-prefixed type name in a native unit (the tell that keeps the vendor's own
     CowU32/CowAddr out of src/native), so those are reached through an alias the unit's own header declares.
     """
-    if cls not in typed:
+    key = typed_class_name(cls, typed)
+    if key is None:
         return None
     if re.match(r'^Cow[A-Z]', cls):
+        # the classifier refuses a Cow-prefixed type name in a native unit, so the unit reaches the class
+        # through an alias its own header declares; the alias keeps the model's spelling minus the brand and
+        # its typedef line resolves to the struct the generator emitted (layout_tag).
         return 'Pnx' + cls[3:]
     return 'struct %s' % layout_tag(cls)
 
@@ -3300,7 +3340,10 @@ def hand_cross_model(text):
     consts = hand_constants()
     masked0 = _hand_mask(text)
     named = sorted({m.group(0) for m in re.finditer(r'\bCow[A-Z]\w*\b', masked0)})
-    if [c for c in named if c not in typed]:
+    # PASS 132: ask the same authority every other site asks (typed_class_name). `typed` is keyed by what
+    # types/gen_classes.py emitted, which is the game word; the vendor model says the branded spelling. A type
+    # we never typed at all still blocks here - that is what keeps vendor CowU32/CowAddr out of src/native.
+    if [c for c in named if typed_class_name(c, typed) is None]:
         return None, [], [], []           # a Cow type nobody typed: the guard still owns this unit
     tells0 = sorted({m.group(0) for m in MODEL_TELL107.finditer(masked0)})
     renames = {}
@@ -3381,7 +3424,8 @@ def hand_cross_model(text):
                 return _partial([tag])         # an address this rule cannot name
             base, cls, fld = mo.group(1).strip(), mo.group(2), mo.group(3)
             typ = _hand_type_of(cls, typed)
-            if typ is None or fld not in typed[cls]:
+            _key132 = typed_class_name(cls, typed)
+            if typ is None or _key132 is None or fld not in typed[_key132]:
                 return _partial([tag])         # not our class, or that member was never emitted
             renames[cls] = typ
             if typ.startswith('Pnx'):

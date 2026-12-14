@@ -4433,6 +4433,56 @@
    "kind": "int",
    "name": "field_0x4"
   },
+  "0x64020": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64020"
+  },
+  "0x64021": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64021"
+  },
+  "0x64022": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64022"
+  },
+  "0x64023": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64023"
+  },
+  "0x64024": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64024"
+  },
+  "0x64025": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64025"
+  },
+  "0x64027": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64027"
+  },
+  "0x64028": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64028"
+  },
+  "0x64029": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x64029"
+  },
+  "0x64044": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x64044"
+  },
   "0x8": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -6395,63 +6445,6 @@
    "name": "field_0x3c"
   }
  },
- "CowFrameNetClock": {
-  "0x0": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "tick_last"
-  },
-  "0x10": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "ms_accum"
-  },
-  "0x18": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "field_0x18"
-  },
-  "0x4": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "frame_ms_copy"
-  },
-  "0x40": {
-   "c_type": "uint8_t",
-   "kind": "int",
-   "name": "field_0x40"
-  },
-  "0x4a": {
-   "c_type": "uint8_t",
-   "kind": "int",
-   "name": "field_0x4a"
-  },
-  "0x4c": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "tick_wrap_count"
-  },
-  "0x50": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "tick_ms"
-  },
-  "0x54": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "marked_alive"
-  },
-  "0x8": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "ms_since_frame"
-  },
-  "0xc": {
-   "c_type": "uint32_t",
-   "kind": "int",
-   "name": "seconds"
-  }
- },
  "FDtCondition": {
   "0x18": {
    "c_type": "uint32_t",
@@ -8130,6 +8123,63 @@
    "c_type": "uint8_t",
    "kind": "int",
    "name": "field_0xf"
+  }
+ },
+ "FrameNetClock": {
+  "0x0": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "tick_last"
+  },
+  "0x10": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "ms_accum"
+  },
+  "0x18": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x18"
+  },
+  "0x4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "frame_ms_copy"
+  },
+  "0x40": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x40"
+  },
+  "0x4a": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x4a"
+  },
+  "0x4c": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "tick_wrap_count"
+  },
+  "0x50": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "tick_ms"
+  },
+  "0x54": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "marked_alive"
+  },
+  "0x8": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "ms_since_frame"
+  },
+  "0xc": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "seconds"
   }
  },
  "FsAcquaintanceContainer": {
@@ -10968,6 +11018,66 @@
    "kind": "int",
    "name": "field_0x1a11c"
   },
+  "0x3413c": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x3413c"
+  },
+  "0x34140": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x34140"
+  },
+  "0x34144": {
+   "c_type": "float",
+   "kind": "float",
+   "name": "field_0x34144"
+  },
+  "0x34148": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x34148"
+  },
+  "0x3414c": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x3414c"
+  },
+  "0x34150": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x34150"
+  },
+  "0x34154": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x34154"
+  },
+  "0x34158": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x34158"
+  },
+  "0x3415c": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x3415c"
+  },
+  "0x3415d": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x3415d"
+  },
+  "0x3415e": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x3415e"
+  },
+  "0x3415f": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x3415f"
+  },
   "0x38": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -13729,10 +13839,20 @@
    "kind": "int",
    "name": "field_0x34"
   },
+  "0x343e4": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x343e4"
+  },
   "0x38": {
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x38"
+  },
+  "0x39598": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x39598"
   },
   "0x3c": {
    "c_type": "uint32_t",
@@ -24005,6 +24125,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x4"
+  },
+  "0x4000c": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x4000c"
   }
  },
  "YmScheduler": {

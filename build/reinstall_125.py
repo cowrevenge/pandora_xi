@@ -77,9 +77,25 @@ for e in ENTRIES:
     if new_stem == stem:
         st64, errs64, _w = BD.compile_unit(os.path.join(d, '%s.c' % stem), 'x64')
         st32, errs32, _w = BD.compile_unit(os.path.join(d, '%s.c' % stem), 'x86')
-    dead = len(re.findall(r'struct\s+CowFrameNetClock\b', (header or '') + native))
-    emit = len(re.findall(r'struct\s+PnxCowFrameNetClock\b', (header or '') + native))
-    ok = (new_stem == stem and not tells and st64 == 'ok' and st32 == 'ok' and dead == 0 and emit > 0)
+    # PASS 132: the pass-125 gate asked for one specific tag (`struct PnxCowFrameNetClock`), which only made
+    # sense while that was the name. Ask the general question instead: a render may name NO struct, but it may
+    # never name one the generator did not emit - that is what an incomplete-type build error is.
+    _tags132 = set(NZ.hand_typed_classes()) | set(re.findall(
+        r'\bstruct\s+([A-Za-z_]\w*)\s*\{',
+        open(os.path.join(ROOT, 'types', 'classes.h'), encoding='utf-8', errors='replace').read()))
+    _txt132 = (header or '') + native
+    # comments are prose, not code: the first version of this gate called a render dead because the word
+    # "struct" appeared in a remark ("...in this struct instead of repeating the count")
+    _code132 = re.sub(r'/\*.*?\*/', ' ', _txt132, flags=re.S)
+    _code132 = re.sub(r'(?m)//.*$', ' ', _code132)
+    _named132 = re.findall(r'\bstruct\s+([A-Za-z_]\w*)\b', _code132)
+    # a render may declare its OWN file-local struct (pass 128 does exactly that for the net-clock models);
+    # "dead" means named here but declared nowhere - neither in the text nor by the generator
+    _decl132 = set(re.findall(r'\btypedef\s+struct\s+([A-Za-z_]\w*)', _code132)) | \
+        set(re.findall(r'\bstruct\s+([A-Za-z_]\w*)\s*[\{;]', _code132))
+    dead = len([t for t in _named132 if t not in _tags132 and t not in _decl132])
+    emit = len([t for t in _named132 if t in _tags132])
+    ok = (new_stem == stem and not tells and st64 == 'ok' and st32 == 'ok' and dead == 0)
     print('%s: stem=%s/%s tells=%s x64=%s x86=%s dead-tag=%d emitted-tag=%d haz=%d -> %s'
           % (e, stem, new_stem, tells[:2], st64, st32, dead, emit,
              len([h for (en, _c, h) in NZ.UNIT_HAZARDS if en == e]), 'SHIP' if ok else 'WITHDRAW'))

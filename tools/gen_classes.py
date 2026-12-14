@@ -41,6 +41,51 @@ TAG_MAP = os.path.join(ROOT, 'types', 'tag_map.json')
 IDENT = re.compile(r'^[A-Za-z_][A-Za-z_0-9]*$')
 KNOWN_KINDS = ('pointer', 'float', 'int', 'subobject')
 
+# --- PASS 132: the vendor's project brand is not a class name -------------------------------------------
+# vendor/cow_ffxi_disassembly names every type it coins with its own name in front (`typedef struct
+# CowFrameNetClock`, layout/structs.h:722). Those words describe the code, but the prefix describes the
+# PROJECT, and the goal's naming rule takes an external name only when class, offset, width and kind all
+# agree - a brand agrees with nothing. Measured before writing this: the game's own class table
+# (names/original_names/oracle.jsonl) has 0 classes beginning Cow and 0 beginning cow_, so the prefix is
+# never evidence that a class exists. A branded class is therefore REJECTED here and lands in
+# types/UNKNOWN.csv with the reason, which keeps it a listed unknown instead of a struct nobody named; the
+# rename itself belongs to whatever authored the rows (build/type_netclock_120.py --reclass), where the game
+# word is chosen with its evidence. Fail-open if the oracle cannot be read: a missing name table must not
+# stop the typing work, and the difference is one row we would see in the diff.
+BRAND132 = ('Cow', 'cow_')
+ORACLE132 = os.path.join(VENDOR_ROOT, 'names', 'original_names', 'oracle.jsonl')
+_GAME_CLASSES132 = None
+
+
+def game_classes132():
+    global _GAME_CLASSES132
+    if _GAME_CLASSES132 is not None:
+        return _GAME_CLASSES132
+    out = set()
+    try:
+        with open(ORACLE132, encoding='utf-8') as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    o = json.loads(line)
+                except ValueError:
+                    continue
+                if o.get('class'):
+                    out.add(o['class'])
+    except OSError:
+        return set()                     # no table: stand down, type as before
+    _GAME_CLASSES132 = out
+    return out
+
+
+def brand_prefixed132(cls):
+    # True when the name is the vendor's brand, and the game's own class table does not back it.
+    if not (cls or '').startswith(BRAND132):
+        return False
+    return cls not in game_classes132()
+
 
 def norm(n):
     return (n or '').lower().lstrip('c_')
@@ -237,6 +282,12 @@ def main():
     decided, rejected = {}, {}
     for cls, offs in by_class.items():
         if only and cls not in only:
+            continue
+        # PASS 132: a class named with the vendor's brand is not typed (see brand_prefixed132). It is
+        # REJECTED rather than silently renamed, so it stays visible in types/UNKNOWN.csv.
+        if brand_prefixed132(cls):
+            rejected[cls] = ['vendor brand prefix: Cow*/cow_* is the disassembly naming its own coinages; '
+                             'the game class table has no such class']
             continue
         if not offs:
             rejected[cls] = ['no fields']
