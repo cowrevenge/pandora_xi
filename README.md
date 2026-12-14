@@ -4,27 +4,27 @@
 
 ## Pandora XI: 97.2% native, 22.6% judged gold
 
-x64 DLL: LINKED (22,404 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,081 units on disk)
+x64 DLL: LINKED (22,407 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,082 units on disk)
 
 ```
-native   ###################.  97.2%  20,903 / 21,505 functions
+native   ###################.  97.2%  20,904 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,903 | 97.2% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,904 | 97.2% |
 | of which judged gold | 4,852 | 23.2% |
-| compiled x64, not judged yet | 16,229 | 75.5% |
+| compiled x64, not judged yet | 16,230 | 75.5% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 602 | 2.8% |
+| still vendor lift, not native yet | 601 | 2.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,081 |
-| Registry entries (what nativeize shipped) | 21,081 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,082 |
+| Registry entries (what nativeize shipped) | 21,082 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,355 |
 | Unknown fields | 1,192 |
@@ -32,15 +32,15 @@ typed    ##################..  89.9%  462 / 514 classes
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
 | HAZARDS.csv rows | 378,768 |
 
-Biggest blockers (top 6, units each, from live_refusals_91.csv): guest plumbing left after rewrite 61 | esp used beyond a push or a slot 57 | guest call: bridge target not native yet 44 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | writes [sp0], the return address 13 | callee 0x100d9b20 not native yet (cow_cdecl) 8
+Biggest blockers (top 6, units each, from live_refusals_91.csv): guest plumbing left after rewrite 61 | esp used beyond a push or a slot 58 | guest call: bridge target not native yet 44 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | writes [sp0], the return address 13 | callee 0x100d9b20 not native yet (cow_cdecl) 8
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 146 priced the g->esp class (57 rows) with the station instead of a probe: the walk-local rule for `g->esp = sp2` was written and then REVERTED because the A/B showed it changes NOTHING, and the class is now a spec, not a guess. +0 native, x64 errors 0, +0 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 147 retried the dependency lane after the pass 142/143 rules and it is dry WITH CAUSES: 22 liftable callees still uninstalled, 0 render classify-clean, each with the station sentence named. The compile gate is 5 rows across 4 defects, not a class. Two station bugs found and left. +0 native, x64 errors 0, +0 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,081 ok / 0 fail, x86 21,081 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,082 ok / 0 fail, x86 21,082 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
 

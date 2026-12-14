@@ -88,7 +88,6 @@ entry,live_why
 10071fc0,guest plumbing left after rewrite: rd/wr field access ~ left: rd/wr field access[ *out_eax = (uint32_t)(rd64((uint32_t)(param_1 + 0x38))); return; ]
 10072e00,offset 0x40008 not typed on YmTask
 10072ed0,offset 0x40008 not typed on YmResourceFile
-10074380,SHIPS
 100745e0,writes machine ecx
 100748f0,offset 0x22 not typed on YmTask
 10075950,callee 0x1006adb0 not native yet (cow_tailcall)
@@ -399,7 +398,7 @@ entry,live_why
 10321379,g->esp used beyond a push or a slot (the walk could not place it either)
 103214e6,g->esp used beyond a push or a slot (the walk could not place it either)
 10321738,g->esp used beyond a push or a slot (the walk could not place it either)
-10321740,writes machine ebp
+10321740,g->esp used beyond a push or a slot (the walk could not place it either)
 1032179f,g->esp used beyond a push or a slot (the walk could not place it either)
 103217d0,"callee 0x10316675 reads/writes machine registers (n_in 4, n_outs 1): the callee declares ecx, in_eax, old_ebx, out_ebx and callee parameter old_ebx is neither a register slot we model nor a call argument"
 10321868,g->esp used beyond a push or a slot (the walk could not place it either)
