@@ -1,0 +1,13 @@
+100669d0: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+10085820: cls=XiActor                tells=[] x64=ok x86=ok include-ok=True -> SHIP
+100a1860: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+100a1ab0: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1019ad20: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+101a0750: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1021d440: cls=CXiMovie               tells=[] x64=ok x86=ok include-ok=True -> SHIP
+103217d0: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+
+HAZARDS.csv kept 385202, wrote 418 fresh rows
+
+released 8 ['100669d0', '10085820', '100a1860', '100a1ab0', '1019ad20', '101a0750', '1021d440', '103217d0']
+listed 0 []

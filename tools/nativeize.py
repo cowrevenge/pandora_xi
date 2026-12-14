@@ -1797,6 +1797,38 @@ def callee_param_written_first(callee, entry, name):
 _SAVED92 = {}
 
 
+def callee_param_is_register_snapshot(callee_entry, pn):
+    """Does the callees OWN statement say this parameter IS a machine register at its entry?
+
+    PASS 170. Returns a match whose group(1) is the register, or None. This is deliberately the ONLY judge of
+    the question - the rule calls it and the control calls it - so a name can never be admitted by a pattern
+    somewhere else that the test did not exercise.
+
+    What makes it evidence and not a guess:
+      * the name is NOT trusted. Nothing about `eax_in`, `old_esi`, `edx_after_call` or `r` is matched; the
+        callee's lifted text must state `const uint32_t <pn> = g-><reg>;` and that right-hand side must be
+        EXACTLY a bare machine read of one of the seven GPRs. A compound expression, a load, a frame read
+        (`rd32(g->esp + 0x4u)`) or a float register all return None, and the row keeps refusing.
+      * `callee_param_sources` looks names up only among the callees OWN declared parameters, so an unrelated
+        local cannot invent the statement.
+      * names already owned by an earlier spelling (`self`, the seven bare registers, and the in_/machine_/
+        saved_/callee_/entry_ prefixes) return None: those branches run first and this rule must not steal a
+        route that is already decided - `self` in particular has a statement of `g->ecx`, and the OBJECT
+        branch is what owes it, not the register-slot branch.
+    """
+    if not callee_entry or not pn or not re.fullmatch(r'[A-Za-z_]\w*', pn):
+        return None
+    if pn == 'self' or pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp'):
+        return None
+    if pn.startswith(('in_', 'machine_', 'saved_', 'callee_', 'entry_')):
+        return None
+    try:
+        rhs = (callee_param_sources(callee_entry) or {}).get(pn) or ''
+    except Exception:                                            # noqa: BLE001
+        return None
+    return re.fullmatch(r'g->(eax|ecx|edx|ebx|esi|edi|ebp)', rhs.strip())
+
+
 def callee_saved_reg_proved(entry, name, reg):
     """PASS 92: does the callee's OWN lifted unit assign `name` from `g->reg`?
 
@@ -2165,7 +2197,9 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             _m92 = re.fullmatch(r'saved_(eax|ecx|edx|ebx|esi|edi|ebp)', pn)
             if _m92 and callee_saved_reg_proved(callee_entry, pn, _m92.group(1)):
                 _sp92 = _m92
-        if (pn.startswith('in_') or pn.startswith('machine_') or _sp or _sp92
+        _sp170 = callee_param_is_register_snapshot(callee_entry, pn) if (
+            _sp is None and _sp92 is None) else None
+        if (pn.startswith('in_') or pn.startswith('machine_') or _sp or _sp92 or _sp170
                 or pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')):
             if pn in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp'):
                 reg = pn
@@ -2180,6 +2214,13 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                 notes.append('recognised the callee spelling %s as the register slot %s: its own lifted '
                              'unit assigns it from g->%s, so the caller owes exactly what an in_%s '
                              'position owes' % (pn, reg, reg, reg))
+            elif _sp170:
+                reg = _sp170.group(1)
+                notes.append(
+                    'recognised the callee parameter %s as the register slot %s: its own unit states '
+                    '`const uint32_t %s = g->%s;` at the entry, so the caller owes exactly what an in_%s '
+                    'position owes (the name itself was not trusted - the statement was)'
+                    % (pn, reg, pn, reg, reg))
             else:
                 reg = pn.split('_', 1)[1]
             if reg in ('st', 'top', 'fcw') or not re.fullmatch(r'[A-Za-z_]\w*', reg):

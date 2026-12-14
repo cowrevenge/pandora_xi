@@ -81,42 +81,12 @@
   ],
   "beyond_extent": true
  },
- "KO:0x34139": {
-  "rows": [
-   "10169b40"
-  ],
-  "only": [
-   "10169b40"
-  ],
-  "typed_members": 30,
-  "extent": "0x3415f",
-  "example": "10169b40",
-  "accesses": [
-   "rd8(self + 0x34139u) == 0u)\n    {\n    COW_AT(10169c44)\n        i)"
-  ],
-  "beyond_extent": false
- },
- "KO:0x3413a": {
-  "rows": [
-   "1016a990"
-  ],
-  "only": [
-   "1016a990"
-  ],
-  "typed_members": 30,
-  "extent": "0x3415f",
-  "example": "1016a990",
-  "accesses": [
-   "rd8(self + 0x3413au) == 0u)\n    {\n    COW_AT(1016aa94)\n        i)"
-  ],
-  "beyond_extent": false
- },
  "KO:0x3946c": {
   "rows": [
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -130,7 +100,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -144,7 +114,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -158,7 +128,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -172,7 +142,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -186,7 +156,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -199,7 +169,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -212,7 +182,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -225,7 +195,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -238,7 +208,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -251,7 +221,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -265,7 +235,7 @@
    "10178250"
   ],
   "only": [],
-  "typed_members": 30,
+  "typed_members": 32,
   "extent": "0x3415f",
   "example": "10178250",
   "accesses": [
@@ -279,7 +249,7 @@
    "101844c0"
   ],
   "only": [],
-  "typed_members": 28,
+  "typed_members": 29,
   "extent": "0x39598",
   "example": "101844c0",
   "accesses": [
@@ -292,7 +262,7 @@
    "101844c0"
   ],
   "only": [],
-  "typed_members": 28,
+  "typed_members": 29,
   "extent": "0x39598",
   "example": "101844c0",
   "accesses": [
@@ -302,27 +272,12 @@
   ],
   "beyond_extent": false
  },
- "VCalibrate2:0x39498": {
-  "rows": [
-   "10178df0"
-  ],
-  "only": [
-   "10178df0"
-  ],
-  "typed_members": 28,
-  "extent": "0x39598",
-  "example": "10178df0",
-  "accesses": [
-   "rd32(self + 0x39498u) == 0u)"
-  ],
-  "beyond_extent": false
- },
  "VCalibrate2:0x394a4": {
   "rows": [
    "101844c0"
   ],
   "only": [],
-  "typed_members": 28,
+  "typed_members": 29,
   "extent": "0x39598",
   "example": "101844c0",
   "accesses": [
@@ -335,7 +290,7 @@
    "101844c0"
   ],
   "only": [],
-  "typed_members": 28,
+  "typed_members": 29,
   "extent": "0x39598",
   "example": "101844c0",
   "accesses": [
@@ -350,7 +305,7 @@
    "101844c0"
   ],
   "only": [],
-  "typed_members": 28,
+  "typed_members": 29,
   "extent": "0x39598",
   "example": "101844c0",
   "accesses": [
@@ -364,30 +319,13 @@
    "101844c0"
   ],
   "only": [],
-  "typed_members": 28,
+  "typed_members": 29,
   "extent": "0x39598",
   "example": "101844c0",
   "accesses": [
    "rd32(self + 0x394b0u)",
    "rd32(self + 0x394b0u)",
    "rd32(self + 0x394b0u)"
-  ],
-  "beyond_extent": false
- },
- "YmResourceFile:0x40008": {
-  "rows": [
-   "10072ed0"
-  ],
-  "only": [
-   "10072ed0"
-  ],
-  "typed_members": 5,
-  "extent": "0x4000c",
-  "example": "10072ed0",
-  "accesses": [
-   "wr32(self + 0x40008u, t3)",
-   "rd32(self + 0x40008u)",
-   "rd32(self + 0x40008u)"
   ],
   "beyond_extent": false
  },

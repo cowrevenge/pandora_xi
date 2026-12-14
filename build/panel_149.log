@@ -1,14 +1,14 @@
-vendor units 21505 ; installed 21173 ; panel answered 0 ; to ask 332
-   asked 40 this call, 3s, 292 left
-   asked 80 this call, 93s, 252 left
-   asked 120 this call, 101s, 212 left
-   asked 160 this call, 108s, 172 left
-   asked 200 this call, 112s, 132 left
-   asked 240 this call, 122s, 92 left
-   asked 280 this call, 127s, 52 left
-   asked 320 this call, 130s, 12 left
+vendor units 21505 ; installed 21182 ; panel answered 0 ; to ask 323
+   asked 40 this call, 2s, 283 left
+   asked 80 this call, 74s, 243 left
+   asked 120 this call, 83s, 203 left
+   asked 160 this call, 89s, 163 left
+   asked 200 this call, 93s, 123 left
+   asked 240 this call, 103s, 83 left
+   asked 280 this call, 106s, 43 left
+   asked 320 this call, 109s, 3 left
 
-LIVE panel: 332 answered, 1 ship now (written to panel_91_ready.json)
+LIVE panel: 323 answered, 1 ship now (written to panel_91_ready.json)
 live refusal classes (top 20):
      44  g->esp used beyond a push or a slot (the walk could not place it either)
      43  callee 0xX not native yet (cow_tailcall)
@@ -29,5 +29,5 @@ live refusal classes (top 20):
       2  callee 0xX reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machi
       2  the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its declaration)
       2  guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ *out_eax = vtable
-      2  callee 0xX reads/writes machine registers (n_in 2, n_outs 1): the callee declares edx_after_call, in_ecx, out_edx and callee parameter edx_after_call is neither a registe
+      2  a tail call to 0xX cannot give this unit what it must return (the callee returns f64, this unit returns void)
 wrote live_refusals_91.csv

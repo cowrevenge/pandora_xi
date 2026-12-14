@@ -1,0 +1,42 @@
+Pass 170: a callee parameter that states `= g-><reg>` at its entry IS a register slot (+9 native)
+
+Class: the refusal at tools/nativeize.py:2508, "callee parameter %s is neither a register slot we model nor
+a call argument". Nine live census rows sat on it and nothing else, held by names rise invented:
+eax_in, edx_in, old_esi, edx_after_call, eax0/ebx0/edi0/esi0/ebp0, r, old_ebx.
+
+Decision (docs/WORKLOG.md pass 170): do NOT pattern-match the names - they are one lifter's formatting
+habits, and `r` means eax in two different callees. Ask the callee instead, in the callee's own words:
+1021d960 opens with `const uint32_t r = g->eax;`, 0x10316675 with `const uint32_t old_ebx = g->ebx;`. That
+is the same fact an in_<reg> position supplies, from the only source that can speak about a parameter's
+meaning.
+
+Rule (build/patch_regsnapshot170.py, 4 hunks):
+  * callee_param_is_register_snapshot(callee_entry, pn) - module level so the control interrogates the
+    SHIPPING predicate. Reads the callee's own statement via callee_param_sources (which reports only the
+    callee's declared parameter names) and accepts it only on a fullmatch of g->(eax|ecx|edx|ebx|esi|edi|ebp).
+    A compound expression, a load, a frame read or a float register all return None and the row keeps
+    refusing. Excludes self, the seven bare registers, and the in_/machine_/saved_/callee_/entry_ prefixes -
+    each already has an owner, and the control caught `self` having the statement `g->ecx`.
+  * wired in fill_reg_tail as a third spelling behind _sp and _sp92, so the pass-91 typed-zero arm and the
+    pass-92 saved_<reg> arm keep precedence, and the note names the callee that proved it.
+
+Control build/control_regsnapshot170.py, seven arms all PASS. population: the rule fires EXACTLY where the
+evidence exists (winnable requires solo, no other mechanism) - gained 9 == evidence 9, MISSED none, EXTRA
+none. attributable: every gained row refused OFF by the clause itself (OFF = build/nativeize_off170.py).
+shape: 14 admitted names across 9 rows, each "proved by callee 0x...". predicate: 8 YES, and it says NO to
+self, in_eax, the bare eax and the frame reads arg1/arg3. can-fail: 70 rows outside the family identical on
+clean flag AND refusal sentence. no-drift: 49 units byte-identical. compile: 9/9 ok at x64 and x86.
+
+Booked 9 units native: 1004e8d0, 100669d0, 10085820, 100a1860, 100a1ab0, 1019ad20, 101a0750, 1021d440,
+103217d0. notes/PASS170_LISTED.csv empty - nothing withdrawn.
+
+Kept refusing on purpose: the arg1/arg2/arg3/arg4 positional residue (callees 0x1031b137 x4, 0x100016c0,
+0x10095530, 0x1011c1f0) - the site pushed no words behind them, a symbolic-esp question, and
+callee_param_proved_unused was False for every one asked so the pass-91 typed-zero arm cannot fire.
+
+Release-loop bug worth keeping: install_127 writes the unit .c/.h and the shim at lines 96-99 and only then
+dumps the registry at line 106, so a killed per-entry foreach left eight units ON DISK with no registry
+record - and it refuses an entry already on disk ("already installed"), so no later run would ever fix it,
+while a unit with no record is a unit whose signature no later transpile can look up as a callee. The eight
+pairs were deleted and re-run as one process (build/rel170.py). The invariant is now the release gate:
+units on disk == registry records.

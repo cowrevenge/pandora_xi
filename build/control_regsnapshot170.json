@@ -1,0 +1,104 @@
+{
+ "pass": true,
+ "arms": {
+  "population": {
+   "pass": true,
+   "notes": [
+    "gained (9): 1004e8d0 100669d0 10085820 100a1860 100a1ab0 1019ad20 101a0750 1021d440 103217d0",
+    "the evidence says this rule should fire on (9): 1004e8d0 100669d0 10085820 100a1860 100a1ab0 1019ad20 101a0750 1021d440 103217d0",
+    "MISSED (evidence present, row did not ship): none",
+    "EXTRA (shipped with no proving statement found): none",
+    "still held (13):",
+    "10001520: on=False off=False  callee 0x100016c0 reads/writes machine registers (n_in 13, n_outs 7): the callee declares arg4, arg2, arg3, in_eax, in_e",
+    "10057fb0: on=False off=False  callee 0x1005e4a0 not native yet (cow_thiscall); callee 0x1005e4a0 not native yet (cow_thiscall_cdecl); callee 0x1005e4b",
+    "10095430: on=False off=False  callee 0x10095530 reads/writes machine registers (n_in 7, n_outs 3): the callee declares arg3, in_eax, in_ebx, in_ecx, i",
+    "1011c080: on=False off=False  callee 0x1011c1f0 reads/writes machine registers (n_in 2, n_outs 2): the callee declares arg1, arg2, arg3, in_ecx, in_ed",
+    "10127990: on=False off=False  callee 0x101278b0 reads/writes machine registers (n_in 1, n_outs 2): the callee declares target_byte, ecx, edx, out_ecx,",
+    "10139b00: on=False off=False  callee 0x1013e2f0 reads/writes machine registers (n_in 4, n_outs 2): the callee declares arg1, arg2, in_eax, in_ecx, in_",
+    "10159ff0: on=False off=False  callee 0x10155bd0 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg8, arg1, arg2, arg3, in_df, ",
+    "102f8262: on=False off=False  callee 0x102ef234 reads/writes machine registers (n_in 4, n_outs 3): the callee declares arg1, arg2, in_eax, in_ecx, in_",
+    "10306377: on=False off=False  callee 0x10305b42 reads/writes machine registers (n_in 7, n_outs 6): the callee declares arg6, arg7, arg8, in_eax, in_ec",
+    "1031383d: on=False off=False  callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi"
+   ]
+  },
+  "attributable": {
+   "pass": true,
+   "notes": [
+    "every gained row was refused OFF by the clause itself"
+   ]
+  },
+  "shape": {
+   "pass": true,
+   "notes": [
+    "1004e8d0: eax_in -> slot eax proved by callee 0x1003e630",
+    "1004e8d0: edx_in -> slot edx proved by callee 0x1003e630",
+    "100669d0: old_esi -> slot esi proved by callee 0x10067330",
+    "10085820: eax0 -> slot eax proved by callee 0x10074a30",
+    "10085820: ebp0 -> slot ebp proved by callee 0x10074a30",
+    "10085820: ebx0 -> slot ebx proved by callee 0x10074a30",
+    "10085820: edi0 -> slot edi proved by callee 0x10074a30",
+    "10085820: esi0 -> slot esi proved by callee 0x10074a30",
+    "100a1860: edx_after_call -> slot edx proved by callee 0x100a19b0",
+    "100a1ab0: edx_after_call -> slot edx proved by callee 0x100a19b0",
+    "1019ad20: edx_in -> slot edx proved by callee 0x101938d0",
+    "101a0750: r -> slot eax proved by callee 0x101be670",
+    "1021d440: r -> slot eax proved by callee 0x1021d960",
+    "103217d0: old_ebx -> slot ebx proved by callee 0x10316675"
+   ]
+  },
+  "predicate": {
+   "pass": true,
+   "notes": [
+    "YES  callee 0x1003e630 param eax_in           -> eax (expect eax)",
+    "YES  callee 0x10067330 param old_esi          -> esi (expect esi)",
+    "YES  callee 0x100a19b0 param edx_after_call   -> edx (expect edx)",
+    "YES  callee 0x10074a30 param eax0             -> eax (expect eax)",
+    "YES  callee 0x1021d960 param r                -> eax (expect eax)",
+    "YES  callee 0x10316675 param old_ebx          -> ebx (expect ebx)",
+    "YES  callee 0x101938d0 param edx_in           -> edx (expect edx)",
+    "YES  callee 0x101be670 param r                -> eax (expect eax)",
+    "NO   callee 0x1031b137 param arg1             [a frame read, not a bare register           ] -> refused (good)",
+    "NO   callee 0x10095530 param arg3             [a frame read, not a bare register           ] -> refused (good)",
+    "NO   callee 0x10074a30 param no_such_param    [no statement at all                         ] -> refused (good)",
+    "NO   callee 0x1003e630 param self             [an object: the g->ecx there belongs to the object branch] -> refused (good)",
+    "NO   callee 0x1003e630 param in_eax           [an in_ name is owned by the earlier spelling] -> refused (good)",
+    "NO   callee 0x1003e630 param eax              [a bare register is owned by the earlier spelling] -> refused (good)"
+   ]
+  },
+  "can-fail": {
+   "pass": true,
+   "notes": [
+    "rows outside the family compared: 70"
+   ]
+  },
+  "no-drift": {
+   "pass": true,
+   "notes": [
+    "compared 49 units (9 gained + 0 naming the four callees + 40 installed)"
+   ]
+  },
+  "compile": {
+   "pass": true,
+   "notes": [
+    "1004e8d0 x64: ok",
+    "1004e8d0 x86: ok",
+    "100669d0 x64: ok",
+    "100669d0 x86: ok",
+    "10085820 x64: ok",
+    "10085820 x86: ok",
+    "100a1860 x64: ok",
+    "100a1860 x86: ok",
+    "100a1ab0 x64: ok",
+    "100a1ab0 x86: ok",
+    "1019ad20 x64: ok",
+    "1019ad20 x86: ok",
+    "101a0750 x64: ok",
+    "101a0750 x86: ok",
+    "1021d440 x64: ok",
+    "1021d440 x86: ok",
+    "103217d0 x64: ok",
+    "103217d0 x86: ok"
+   ]
+  }
+ }
+}
