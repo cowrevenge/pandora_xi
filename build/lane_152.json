@@ -30,19 +30,9 @@
   "caller word sp0+0x4 used as both double and uint32_t"
  ],
  [
-  "10067cd0",
-  3,
-  "parentheses do not balance after the rewrite (open 68, close 69) - a call rewrit"
- ],
- [
   "10316efb",
   3,
   "callee 0x10321ee0 not native yet (cow_thiscall_cdecl)"
- ],
- [
-  "102a9bb0",
-  3,
-  "free"
  ],
  [
   "102e1026",
@@ -81,11 +71,6 @@
  ],
  [
   "100a19b0",
-  2,
-  "free"
- ],
- [
-  "10136fd0",
   2,
   "free"
  ],
@@ -198,5 +183,20 @@
   "100e8440",
   1,
   "callee 0x100fc3b0 not native yet (cow_cdecl)"
+ ],
+ [
+  "10112900",
+  1,
+  "free"
+ ],
+ [
+  "1011c1f0",
+  1,
+  "free"
+ ],
+ [
+  "1011d530",
+  1,
+  "free"
  ]
 ]
