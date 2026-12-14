@@ -1,0 +1,467 @@
+{
+ "YmScheduler:0x42": {
+  "rows": [
+   "1002d880",
+   "1002d8f0"
+  ],
+  "only": [],
+  "typed_members": 21,
+  "extent": "0x7c",
+  "example": "1002d880",
+  "accesses": [
+   "rd32(self + 0x42u)",
+   "wr32(self + 0x42u, t5)"
+  ],
+  "beyond_extent": false
+ },
+ "YmScheduler:0x4e": {
+  "rows": [
+   "1002d880",
+   "1002d8f0"
+  ],
+  "only": [],
+  "typed_members": 21,
+  "extent": "0x7c",
+  "example": "1002d880",
+  "accesses": [
+   "rd32(self + 0x4eu)",
+   "wr32(self + 0x4eu, t9)"
+  ],
+  "beyond_extent": false
+ },
+ "CTkMsgWinData:0x64026": {
+  "rows": [
+   "101271c0"
+  ],
+  "only": [],
+  "typed_members": 24,
+  "extent": "0x64044",
+  "example": "101271c0",
+  "accesses": [
+   "wr8(self + 0x64026u, 0u)"
+  ],
+  "beyond_extent": false
+ },
+ "CTkMsgWinData:0x64050": {
+  "rows": [
+   "101271c0"
+  ],
+  "only": [],
+  "typed_members": 24,
+  "extent": "0x64044",
+  "example": "101271c0",
+  "accesses": [
+   "wr8(self + 0x64050u, 0u)"
+  ],
+  "beyond_extent": true
+ },
+ "CTkMsgWinData:0x64052": {
+  "rows": [
+   "101271c0"
+  ],
+  "only": [],
+  "typed_members": 24,
+  "extent": "0x64044",
+  "example": "101271c0",
+  "accesses": [
+   "wr16(self + 0x64052u, (uint16_t)t3)"
+  ],
+  "beyond_extent": true
+ },
+ "CTkMsgWinData:0x64054": {
+  "rows": [
+   "101271c0"
+  ],
+  "only": [],
+  "typed_members": 24,
+  "extent": "0x64044",
+  "example": "101271c0",
+  "accesses": [
+   "wr16(self + 0x64054u, (uint16_t)t6)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x34139": {
+  "rows": [
+   "10169b40"
+  ],
+  "only": [
+   "10169b40"
+  ],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10169b40",
+  "accesses": [
+   "rd8(self + 0x34139u) == 0u)\n    {\n    COW_AT(10169c44)\n        i)"
+  ],
+  "beyond_extent": false
+ },
+ "KO:0x3413a": {
+  "rows": [
+   "1016a990"
+  ],
+  "only": [
+   "1016a990"
+  ],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "1016a990",
+  "accesses": [
+   "rd8(self + 0x3413au) == 0u)\n    {\n    COW_AT(1016aa94)\n        i)"
+  ],
+  "beyond_extent": false
+ },
+ "KO:0x3946c": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(sp0 - 0x60u, self + 0x3946cu)",
+   "rd32(self + 0x3946cu)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39470": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(sp0 - 0x60u, self + 0x39470u)",
+   "rd32(self + 0x39470u)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39474": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(sp0 - 0x60u, self + 0x39474u)",
+   "rd32(self + 0x39474u)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39478": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(sp0 - 0x60u, self + 0x39478u)",
+   "rd32(self + 0x39478u)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x3947c": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(sp0 - 0x60u, self + 0x3947cu)",
+   "rd32(self + 0x3947cu)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39480": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(self + 0x39480u, t25)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39484": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(self + 0x39484u, t26)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39488": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(self + 0x39488u, t27)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x3948c": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(self + 0x3948cu, t28)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39490": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(self + 0x39490u, t29)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x39498": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(self + 0x39498u, 0u)",
+   "wr32(self + 0x39498u, 1u)"
+  ],
+  "beyond_extent": true
+ },
+ "KO:0x3949c": {
+  "rows": [
+   "10178250"
+  ],
+  "only": [],
+  "typed_members": 30,
+  "extent": "0x3415f",
+  "example": "10178250",
+  "accesses": [
+   "wr32(self + 0x3949cu, 0u)",
+   "wr32(self + 0x3949cu, 1u)"
+  ],
+  "beyond_extent": true
+ },
+ "VCalibrate2:0x390fc": {
+  "rows": [
+   "101844c0"
+  ],
+  "only": [],
+  "typed_members": 28,
+  "extent": "0x39598",
+  "example": "101844c0",
+  "accesses": [
+   "rd32(self + 0x390fcu) == 0u)"
+  ],
+  "beyond_extent": false
+ },
+ "VCalibrate2:0x39120": {
+  "rows": [
+   "101844c0"
+  ],
+  "only": [],
+  "typed_members": 28,
+  "extent": "0x39598",
+  "example": "101844c0",
+  "accesses": [
+   "wr32(self + 0x39120u, 0u)",
+   "rd16(esi + 0x20u) != rd32(self + 0x39120u))",
+   "wr32(self + 0x39120u, eax)"
+  ],
+  "beyond_extent": false
+ },
+ "VCalibrate2:0x39498": {
+  "rows": [
+   "10178df0"
+  ],
+  "only": [
+   "10178df0"
+  ],
+  "typed_members": 28,
+  "extent": "0x39598",
+  "example": "10178df0",
+  "accesses": [
+   "rd32(self + 0x39498u) == 0u)"
+  ],
+  "beyond_extent": false
+ },
+ "VCalibrate2:0x394a4": {
+  "rows": [
+   "101844c0"
+  ],
+  "only": [],
+  "typed_members": 28,
+  "extent": "0x39598",
+  "example": "101844c0",
+  "accesses": [
+   "rd32(self + 0x394a4u) == 0u)\n        {\n            ecx = rd32(COW)"
+  ],
+  "beyond_extent": false
+ },
+ "VCalibrate2:0x394a8": {
+  "rows": [
+   "101844c0"
+  ],
+  "only": [],
+  "typed_members": 28,
+  "extent": "0x39598",
+  "example": "101844c0",
+  "accesses": [
+   "rd32(self + 0x394a8u)",
+   "rd32(self + 0x394a8u)",
+   "rd32(self + 0x394a8u)"
+  ],
+  "beyond_extent": false
+ },
+ "VCalibrate2:0x394ac": {
+  "rows": [
+   "101844c0"
+  ],
+  "only": [],
+  "typed_members": 28,
+  "extent": "0x39598",
+  "example": "101844c0",
+  "accesses": [
+   "rd32(self + 0x394acu)",
+   "rd32(self + 0x394acu)"
+  ],
+  "beyond_extent": false
+ },
+ "VCalibrate2:0x394b0": {
+  "rows": [
+   "101844c0"
+  ],
+  "only": [],
+  "typed_members": 28,
+  "extent": "0x39598",
+  "example": "101844c0",
+  "accesses": [
+   "rd32(self + 0x394b0u)",
+   "rd32(self + 0x394b0u)",
+   "rd32(self + 0x394b0u)"
+  ],
+  "beyond_extent": false
+ },
+ "YmResourceFile:0x40008": {
+  "rows": [
+   "10072ed0"
+  ],
+  "only": [
+   "10072ed0"
+  ],
+  "typed_members": 5,
+  "extent": "0x4000c",
+  "example": "10072ed0",
+  "accesses": [
+   "wr32(self + 0x40008u, t3)",
+   "rd32(self + 0x40008u)",
+   "rd32(self + 0x40008u)"
+  ],
+  "beyond_extent": false
+ },
+ "YmScheduler:0x38": {
+  "rows": [
+   "1003e6b0"
+  ],
+  "only": [
+   "1003e6b0"
+  ],
+  "typed_members": 21,
+  "extent": "0x7c",
+  "example": "1003e6b0",
+  "accesses": [
+   "rd32(self + 0x38u)",
+   "wr32(sp0 - 0x38u, ebx)"
+  ],
+  "beyond_extent": false
+ },
+ "YmTask:0x22": {
+  "rows": [
+   "100748f0"
+  ],
+  "only": [
+   "100748f0"
+  ],
+  "typed_members": 37,
+  "extent": "0xeb0",
+  "example": "100748f0",
+  "accesses": [
+   "wr16(self + 0x22u, 0u)"
+  ],
+  "beyond_extent": false
+ },
+ "YmTask:0x40008": {
+  "rows": [
+   "10072e00"
+  ],
+  "only": [
+   "10072e00"
+  ],
+  "typed_members": 37,
+  "extent": "0xeb0",
+  "example": "10072e00",
+  "accesses": [
+   "rd32(self + 0x40008u) != 0u)\n    {\n        eax = rd32(self + 0x40)",
+   "wr32(self + 0x40008u, 0u)"
+  ],
+  "beyond_extent": true
+ },
+ "menu_textcol3:0x39": {
+  "rows": [
+   "10198d40"
+  ],
+  "only": [],
+  "typed_members": 13,
+  "extent": "0x40",
+  "example": "10198d40",
+  "accesses": [
+   "rd8(self + 0x39u)"
+  ],
+  "beyond_extent": false
+ },
+ "menu_textcol3:0x3a": {
+  "rows": [
+   "10198d40"
+  ],
+  "only": [],
+  "typed_members": 13,
+  "extent": "0x40",
+  "example": "10198d40",
+  "accesses": [
+   "rd8(self + 0x3au)"
+  ],
+  "beyond_extent": false
+ }
+}

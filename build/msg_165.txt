@@ -1,0 +1,45 @@
+Pass 165: the brief step 1 - four never-mined offsets typed from the code own access (+4 native)
+
+After passes 162-164 the single-mechanism buckets left were the measured-dead ones (44 rows needing a
+symbolic esp, 103 in the dependency lane, 22 literal-target bridge, 13 [sp0]), so this pass takes the
+goal own step 1: type it with evidence into types/classes.h + check32.c, going where the station still
+says offset 0x.. not typed on X.
+
+The dependency lane was re-measured first, one question per callee (build/calleelane_165.py), because
+the lane had only ever been called dry in aggregate: 20 gating callees have NO vendor lift at all (out
+of reach while vendor is read only), 0 gating callees render clean and uninstalled, and 0 rows are
+winnable today. That closes the lane with the reason recorded per callee instead of as a mood.
+
+A missing offset can break at five places and the fix differs at each, so build/typing_165.py and
+build/typechain_165.py put every candidate at its place in the chain (access in the lift -> a
+fields.csv row -> gen_classes keeps it -> layout_index.json has it -> nativeize.member() stops
+refusing). Three results matter:
+
+  - KO 0x34139, KO 0x3413a, VCalibrate2 0x39498, YmResourceFile 0x40008 had NO fields.csv row at all
+    (the miner never saw a 1-byte read) -> typed, with the asking function as the evidence and no
+    invented name, so gen_classes emits code names.
+  - YmScheduler 0x38 and YmTask 0x22 already HAVE rows but gen_classes drops them as offset behind a
+    previous member (a uint32 at 0x36 covers 0x38; a pointer at 0x20 covers 0x22). That is a real
+    OVERLAY and typing it wants a union/split policy that would rename members installed units use,
+    so they stay in types/UNKNOWN.csv.
+  - YmTask 0x40008 is beyond the class typed extent (0xeb0), so typing it claims a size we do not
+    have. Listed, not guessed - that is why this pass ships 4 and not 6.
+
+tools/gen_classes.py regenerated classes.h, check32.c and layout_index.json: 462 classes typed before
+and after, 0 rejected, both gates GREEN. That is the point of check32 - the new offsetof claims are
+compiled facts now.
+
+For a typing pass OFF cannot be a reversed hunk (the rule IS the table), so the control runs the
+SHIPPING station twice with LAYOUT pointed at the current table and at git show
+HEAD:types/layout_index.json. Arms: population 4, each held by that one offset and nothing else;
+gained 4 with OFF refusals naming the typed offset 4/4; shape shows if ((self->field_0x34139) == 0u)
+and verifies the member in the generated classes.h; predicate asks nativeize.member() itself - YES for
+the four typed offsets, NO for three neighbours deliberately not typed; can-fail 40 sampled 0 moved;
+no-drift 51 units byte-identical including every installed unit naming KO (4 of 6), VCalibrate2 (4)
+and YmResourceFile (2), pulled in because a random sample would prove nothing about a widened class;
+compile 4/4 at x64 and x86.
+
+Three bugs in my own arms nearly mis-rated a working pass: install_127 loads one layout at import and
+the control handed it to both stations (so OFF looked like ON); member() keys by norm(class)
+(nativeize.py:3092) so every predicate ask said class KO not typed; and the off_ok arm appended None
+to its own success list then filtered it out, reporting 0/4 while all four sentences were right.

@@ -5979,3 +5979,7 @@ YkWndTrack,0x0,4,int,,,,,1,101fb770,name:prefix,load:wr32,0,4
 YmCameraManager,0xc,,unknown,,,,,1,1001e3f0,oracle,,0,
 YmGenerater,0x17b,4,int,,,,,1,10052980,oracle,load:rd32|wr32,0,4
 YmResource,0x1c,4,pointer,,,,,1,1001b7b0,name:prefix,addr|load:rd32,0,4
+KO,0x34139,1,int,,,,,1,10169b40,oracle,far|load:rd8,0,1
+KO,0x3413a,1,int,,,,,1,1016a990,oracle,far|load:rd8,0,1
+VCalibrate2,0x39498,4,int,,,,,1,10178df0,oracle,far|load:rd32,0,4
+YmResourceFile,0x40008,4,int,,,,,1,10072ed0,oracle,far|load:rd32|wr32,0,4

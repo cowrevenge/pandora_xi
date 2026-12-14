@@ -2432,7 +2432,7 @@ _Static_assert(offsetof(struct JkJobChangeRoot, m_targetShapeY) == 0x2c, "JkJobC
 _Static_assert(offsetof(struct JkJobChangeRoot, m_targetShape) == 0x30, "JkJobChangeRoot.m_targetShape");
 _Static_assert(offsetof(struct JkJobChangeRoot, m_menuRes) == 0x74, "JkJobChangeRoot.m_menuRes");
 _Static_assert(sizeof(struct JkJobChangeRoot) == 120, "size JkJobChangeRoot");
-/* KO (30 fields, size 213344) */
+/* KO (32 fields, size 213344) */
 _Static_assert(offsetof(struct KO, field_0x4) == 0x4, "KO.field_0x4");
 _Static_assert(offsetof(struct KO, field_0x38) == 0x38, "KO.field_0x38");
 _Static_assert(offsetof(struct KO, field_0x40) == 0x40, "KO.field_0x40");
@@ -2449,6 +2449,8 @@ _Static_assert(offsetof(struct KO, field_0x1807c) == 0x1807c, "KO.field_0x1807c"
 _Static_assert(offsetof(struct KO, field_0x1a114) == 0x1a114, "KO.field_0x1a114");
 _Static_assert(offsetof(struct KO, field_0x1a118) == 0x1a118, "KO.field_0x1a118");
 _Static_assert(offsetof(struct KO, field_0x1a11c) == 0x1a11c, "KO.field_0x1a11c");
+_Static_assert(offsetof(struct KO, field_0x34139) == 0x34139, "KO.field_0x34139");
+_Static_assert(offsetof(struct KO, field_0x3413a) == 0x3413a, "KO.field_0x3413a");
 _Static_assert(offsetof(struct KO, field_0x3413c) == 0x3413c, "KO.field_0x3413c");
 _Static_assert(offsetof(struct KO, field_0x34140) == 0x34140, "KO.field_0x34140");
 _Static_assert(offsetof(struct KO, field_0x34144) == 0x34144, "KO.field_0x34144");
@@ -3061,7 +3063,7 @@ _Static_assert(sizeof(struct TkMyroomJobMain) == 24, "size TkMyroomJobMain");
 /* TkMyroomPost (1 fields, size 20) */
 _Static_assert(offsetof(struct TkMyroomPost, field_0x8) == 0x8, "TkMyroomPost.field_0x8");
 _Static_assert(sizeof(struct TkMyroomPost) == 20, "size TkMyroomPost");
-/* VCalibrate2 (28 fields, size 234905) */
+/* VCalibrate2 (29 fields, size 234905) */
 _Static_assert(offsetof(struct VCalibrate2, field_0x8) == 0x8, "VCalibrate2.field_0x8");
 _Static_assert(offsetof(struct VCalibrate2, field_0x30) == 0x30, "VCalibrate2.field_0x30");
 _Static_assert(offsetof(struct VCalibrate2, field_0x34) == 0x34, "VCalibrate2.field_0x34");
@@ -3087,6 +3089,7 @@ _Static_assert(offsetof(struct VCalibrate2, field_0x174) == 0x174, "VCalibrate2.
 _Static_assert(offsetof(struct VCalibrate2, field_0x17c) == 0x17c, "VCalibrate2.field_0x17c");
 _Static_assert(offsetof(struct VCalibrate2, field_0x1807c) == 0x1807c, "VCalibrate2.field_0x1807c");
 _Static_assert(offsetof(struct VCalibrate2, field_0x343e4) == 0x343e4, "VCalibrate2.field_0x343e4");
+_Static_assert(offsetof(struct VCalibrate2, field_0x39498) == 0x39498, "VCalibrate2.field_0x39498");
 _Static_assert(offsetof(struct VCalibrate2, field_0x39598) == 0x39598, "VCalibrate2.field_0x39598");
 /* WorkDirectKeyRot (2 fields, size 8) */
 _Static_assert(offsetof(struct WorkDirectKeyRot, field_0x0) == 0x0, "WorkDirectKeyRot.field_0x0");
@@ -5299,9 +5302,10 @@ _Static_assert(offsetof(struct YmResource, field_0x38) == 0x38, "YmResource.fiel
 _Static_assert(offsetof(struct YmResource, field_0x3c) == 0x3c, "YmResource.field_0x3c");
 _Static_assert(offsetof(struct YmResource, field_0x40) == 0x40, "YmResource.field_0x40");
 _Static_assert(offsetof(struct YmResource, field_0xc4) == 0xc4, "YmResource.field_0xc4");
-/* YmResourceFile (5 fields, size 262160) */
+/* YmResourceFile (6 fields, size 262160) */
 _Static_assert(offsetof(struct YmResourceFile, field_0x4) == 0x4, "YmResourceFile.field_0x4");
 _Static_assert(offsetof(struct YmResourceFile, field_0x24) == 0x24, "YmResourceFile.field_0x24");
+_Static_assert(offsetof(struct YmResourceFile, field_0x40008) == 0x40008, "YmResourceFile.field_0x40008");
 _Static_assert(offsetof(struct YmResourceFile, field_0x4000c) == 0x4000c, "YmResourceFile.field_0x4000c");
 /* YmScheduler (21 fields, size 128) */
 _Static_assert(offsetof(struct YmScheduler, field_0x0) == 0x0, "YmScheduler.field_0x0");

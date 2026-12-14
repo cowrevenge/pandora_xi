@@ -3727,7 +3727,7 @@ struct JkJobChangeRoot {
     uint32_t m_menuRes;
 } PANDORA_PACKED;
 
-/* class KO | fields=30 | size=213344 | size_source=derived(partial) | parent=- | name_sources=code | class_source=oracle */
+/* class KO | fields=32 | size=213344 | size_source=derived(partial) | parent=- | name_sources=code | class_source=oracle */
 struct KO {
     char pad_0[4];
     uint32_t field_0x4;
@@ -3754,7 +3754,10 @@ struct KO {
     uint32_t field_0x1a114;
     uint32_t field_0x1a118;
     uint32_t field_0x1a11c;
-    char pad_1a120[106524];
+    char pad_1a120[106521];
+    uint8_t field_0x34139;
+    uint8_t field_0x3413a;
+    char pad_3413b[1];
     float field_0x3413c;
     float field_0x34140;
     float field_0x34144;
@@ -4697,7 +4700,7 @@ struct TkMyroomPost {
     char tail[8];
 } PANDORA_PACKED;
 
-/* class VCalibrate2 | fields=28 | size=234905 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class VCalibrate2 | fields=29 | size=234905 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct VCalibrate2 {
     char pad_0[8];
     uint32_t field_0x8;
@@ -4731,7 +4734,9 @@ struct VCalibrate2 {
     uint32_t field_0x1807c;
     char pad_18080[115556];
     uint32_t field_0x343e4;
-    char pad_343e8[20912];
+    char pad_343e8[20656];
+    uint32_t field_0x39498;
+    char pad_3949c[252];
     uint8_t field_0x39598;
 } PANDORA_PACKED;
 
@@ -8018,13 +8023,14 @@ struct YmResource {
     uint32_t field_0xc4;
 } PANDORA_PACKED;
 
-/* class YmResourceFile | fields=5 | size=262160 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class YmResourceFile | fields=6 | size=262160 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
 struct YmResourceFile {
     char pad_0[4];
     void * field_0x4;
     char pad_8[28];
     uint8_t field_0x24;
-    char pad_25[262119];
+    char pad_25[262115];
+    uint32_t field_0x40008;
     uint32_t field_0x4000c;
 } PANDORA_PACKED;
 

@@ -11142,6 +11142,16 @@
    "kind": "int",
    "name": "field_0x1a11c"
   },
+  "0x34139": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x34139"
+  },
+  "0x3413a": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x3413a"
+  },
   "0x3413c": {
    "c_type": "float",
    "kind": "float",
@@ -14052,6 +14062,11 @@
    "c_type": "uint32_t",
    "kind": "int",
    "name": "field_0x38"
+  },
+  "0x39498": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x39498"
   },
   "0x39598": {
    "c_type": "uint8_t",
@@ -24458,6 +24473,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x4"
+  },
+  "0x40008": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x40008"
   },
   "0x4000c": {
    "c_type": "uint32_t",

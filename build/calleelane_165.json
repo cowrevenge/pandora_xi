@@ -1,0 +1,212 @@
+{
+ "verdicts": {
+  "1006adb0": {
+   "state": "NO VENDOR LIFT",
+   "n": 43
+  },
+  "10080dc0": {
+   "state": "an indirect bridge with a LITERAL target (COW_IMG(0x10076ab0u)) survived: the site disagrees with the callee by more than the over-supply bound, so th",
+   "n": 7,
+   "winnable": []
+  },
+  "100fc3b0": {
+   "state": "NO VENDOR LIFT",
+   "n": 7
+  },
+  "102abee0": {
+   "state": "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl(g, param_2, 4u, ebp, ebx, edi, param_3)",
+   "n": 5,
+   "winnable": []
+  },
+  "102bc88e": {
+   "state": "NO VENDOR LIFT",
+   "n": 4
+  },
+  "1031f6a5": {
+   "state": "caller word sp0+0x4 used as both double and uint32_t",
+   "n": 4,
+   "winnable": []
+  },
+  "1000fa80": {
+   "state": "g->esp used beyond a push or a slot (the walk could not place it either)",
+   "n": 2,
+   "winnable": []
+  },
+  "100fc3a0": {
+   "state": "NO VENDOR LIFT",
+   "n": 2
+  },
+  "1019fd50": {
+   "state": "callee 0x101a03d0 reads/writes machine registers (n_in 6, n_outs 3): the callee declares arg2, in_eax, in_ecx, in_edx, in_esi, machine_edx, machine_es",
+   "n": 2,
+   "winnable": []
+  },
+  "10257860": {
+   "state": "NO VENDOR LIFT",
+   "n": 2
+  },
+  "10266cd0": {
+   "state": "NO VENDOR LIFT",
+   "n": 2
+  },
+  "10291c80": {
+   "state": "callee 0x10291c80 not native yet (cow_cdecl)",
+   "n": 2,
+   "winnable": []
+  },
+  "102d8019": {
+   "state": "hand-written model, the adapter names 3 of the 4 definitions (cow_102d8019_fcw_of, cow_vector3_cross_component, cow_vector3_dot_product, cow_vector3_d",
+   "n": 2,
+   "winnable": []
+  },
+  "102d90f1": {
+   "state": "NO VENDOR LIFT",
+   "n": 2
+  },
+  "1031454a": {
+   "state": "callee 0x1031f64b reads/writes machine registers (n_in 0, n_outs 1): the callee declares arg_0xa, out_edx and callee parameter arg_0xa has no pushed w",
+   "n": 2,
+   "winnable": []
+  },
+  "1031b22b": {
+   "state": "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, mach",
+   "n": 2,
+   "winnable": []
+  },
+  "10325a60": {
+   "state": "callee 0x103266a5 not native yet (cow_call_regs)",
+   "n": 2,
+   "winnable": []
+  },
+  "1005e4a0": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "1005e4b0": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "1005e4c0": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "100d7450": {
+   "state": "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[nt < ebp) { cow_copy_100d7450(self + 0x",
+   "n": 1,
+   "winnable": []
+  },
+  "100e8440": {
+   "state": "callee 0x100fc3b0 not native yet (cow_cdecl)",
+   "n": 1,
+   "winnable": []
+  },
+  "101185c0": {
+   "state": "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in",
+   "n": 1,
+   "winnable": []
+  },
+  "10123970": {
+   "state": "guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[t_edx = edx; return cow_tailcall(g, arg_",
+   "n": 1,
+   "winnable": []
+  },
+  "1015af60": {
+   "state": "writes [sp0], the return address",
+   "n": 1,
+   "winnable": []
+  },
+  "1015dd50": {
+   "state": "bridge target 0x101185c0 not native yet",
+   "n": 1,
+   "winnable": []
+  },
+  "101a0750": {
+   "state": "bridge target 0x101be670 reads/writes machine registers (n_in 4, n_outs 2): the callee declares eax, edx, in_edx, r, out_eax, out_edx and callee param",
+   "n": 1,
+   "winnable": []
+  },
+  "102641c0": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "102641d0": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "102641e0": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "1026a8b0": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "1027ddb0": {
+   "state": "callee 0x10316efb reads/writes machine registers (n_in 6, n_outs 5): the callee declares in_ebx, in_edx, in_esi, in_fswx, machine_edx, arg_0x4, arg_0x",
+   "n": 1,
+   "winnable": []
+  },
+  "102d79c3": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "102d7a66": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "102d7b02": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "102d7b9f": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "102d8c73": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "1030df72": {
+   "state": "NO VENDOR LIFT",
+   "n": 1
+  },
+  "1031383d": {
+   "state": "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, mach",
+   "n": 1,
+   "winnable": []
+  },
+  "10316e4d": {
+   "state": "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, mach",
+   "n": 1,
+   "winnable": []
+  },
+  "103266a5": {
+   "state": "g->esp used beyond a push or a slot (the walk could not place it either)",
+   "n": 1,
+   "winnable": []
+  }
+ },
+ "no_lift": [
+  "1006adb0",
+  "100fc3b0",
+  "102bc88e",
+  "100fc3a0",
+  "10257860",
+  "10266cd0",
+  "102d90f1",
+  "1005e4a0",
+  "1005e4b0",
+  "1005e4c0",
+  "102641c0",
+  "102641d0",
+  "102641e0",
+  "1026a8b0",
+  "102d79c3",
+  "102d7a66",
+  "102d7b02",
+  "102d7b9f",
+  "102d8c73",
+  "1030df72"
+ ],
+ "winnable_rows": []
+}

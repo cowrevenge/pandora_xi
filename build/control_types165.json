@@ -1,0 +1,180 @@
+{
+ "population": [
+  "10169b40",
+  "1016a990",
+  "10178df0",
+  "10072ed0"
+ ],
+ "added": [
+  [
+   "KO",
+   "0x34139",
+   1,
+   "10169b40"
+  ],
+  [
+   "KO",
+   "0x3413a",
+   1,
+   "1016a990"
+  ],
+  [
+   "VCalibrate2",
+   "0x39498",
+   4,
+   "10178df0"
+  ],
+  [
+   "YmResourceFile",
+   "0x40008",
+   4,
+   "10072ed0"
+  ]
+ ],
+ "gained": [
+  "10169b40",
+  "1016a990",
+  "10178df0",
+  "10072ed0"
+ ],
+ "held": [],
+ "off_names_offset": [
+  "10169b40",
+  "1016a990",
+  "10178df0",
+  "10072ed0"
+ ],
+ "shape": {
+  "10169b40": {
+   "class": "KO",
+   "offset": "0x34139",
+   "member": "field_0x34139",
+   "in_classes_h": true,
+   "lines": [
+    "if ((self->field_0x34139) == 0u)"
+   ]
+  },
+  "1016a990": {
+   "class": "KO",
+   "offset": "0x3413a",
+   "member": "field_0x3413a",
+   "in_classes_h": true,
+   "lines": [
+    "if ((self->field_0x3413a) == 0u)"
+   ]
+  },
+  "10178df0": {
+   "class": "VCalibrate2",
+   "offset": "0x39498",
+   "member": "field_0x39498",
+   "in_classes_h": true,
+   "lines": [
+    "if ((self->field_0x39498) == 0u)"
+   ]
+  },
+  "10072ed0": {
+   "class": "YmResourceFile",
+   "offset": "0x40008",
+   "member": "field_0x40008",
+   "in_classes_h": true,
+   "lines": [
+    "self->field_0x40008 = (uint32_t)(t3);",
+    "*out_eax = (self->field_0x40008);",
+    "t5 = (self->field_0x40008);"
+   ]
+  }
+ },
+ "predicate": {
+  "pass": true,
+  "yes": [
+   {
+    "class": "KO",
+    "offset": "0x34139",
+    "on_accepts": true,
+    "off_refused": true,
+    "off_why": "offset 0x34139 not typed on KO"
+   },
+   {
+    "class": "KO",
+    "offset": "0x3413a",
+    "on_accepts": true,
+    "off_refused": true,
+    "off_why": "offset 0x3413a not typed on KO"
+   },
+   {
+    "class": "VCalibrate2",
+    "offset": "0x39498",
+    "on_accepts": true,
+    "off_refused": true,
+    "off_why": "offset 0x39498 not typed on VCalibrate2"
+   },
+   {
+    "class": "YmResourceFile",
+    "offset": "0x40008",
+    "on_accepts": true,
+    "off_refused": true,
+    "off_why": "offset 0x40008 not typed on YmResourceFile"
+   }
+  ],
+  "no": [
+   {
+    "class": "KO",
+    "offset": "0x3413b",
+    "still_refused": true,
+    "why": "offset 0x3413b not typed on KO"
+   },
+   {
+    "class": "VCalibrate2",
+    "offset": "0x3949c",
+    "still_refused": true,
+    "why": "offset 0x3949c not typed on VCalibrate2"
+   },
+   {
+    "class": "YmResourceFile",
+    "offset": "0x40009",
+    "still_refused": true,
+    "why": "offset 0x40009 not typed on YmResourceFile"
+   }
+  ]
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 0,
+  "moved": []
+ },
+ "no_drift": {
+  "sampled": 51,
+  "moved_text": [],
+  "verdict_only": []
+ },
+ "compile": {
+  "10169b40": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "1016a990": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "10178df0": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "10072ed0": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  }
+ }
+}
