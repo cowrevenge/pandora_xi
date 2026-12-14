@@ -1,15 +1,9 @@
 {
- "invalid operands to binary expression ('X' (aka 'X') and 'X')": [
-  "10074380"
- ],
  "too many arguments to function call, expected N, have N": [
   "100cff40",
   "100ef4c0"
  ],
  "use of undeclared identifier 'X'": [
   "101a1580"
- ],
- "incompatible pointer to integer conversion passing 'X' (aka 'X') to parameter of type 'X' (aka '": [
-  "102d2840"
  ]
 }
