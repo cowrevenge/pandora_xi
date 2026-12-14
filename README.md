@@ -32,11 +32,11 @@ typed    ##################..  89.9%  462 / 514 classes
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
 | HAZARDS.csv rows | 378,768 |
 
-Biggest blockers (top 6, units each): guest call: bridge target not native yet 309 | esp used beyond a push or a slot 58 | guest plumbing left after rewrite 57 | callee 0x10118db0 reads/writes machine registers 51 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | no cow_fn_<e>(Guest*) body 18
+Biggest blockers (top 6, units each, from live_refusals_91.csv): guest plumbing left after rewrite 61 | esp used beyond a push or a slot 58 | guest call: bridge target not native yet 44 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | writes [sp0], the return address 13 | callee 0x100d9b20 not native yet (cow_cdecl) 8
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 143: callee_never_writes_reg stopped treating an assignment to a LOCAL variable named <reg> as a write to the machine register. In a NATIVE unit the only channels to a register at return are out_<reg> (shim-marshalled) and the return value, so a bare `eax = ...` cannot be one. Largest single rule release of the grind: +57 native, x64 errors 0, +57 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 144 shipped no units and priced THREE candidate rules to zero, after discovering the census sentences driving them were stale: the site-ecx thiscall-object rule (written, unit-proven, then REVERTED because it is inert), the 28-row unnameable arg_0xN class (model limit, not a reading gap), and the 21-row unmapped-parameter-name class (the caller really owes the value), +0 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

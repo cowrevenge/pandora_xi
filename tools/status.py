@@ -43,6 +43,7 @@ NOTES = os.path.join(ROOT, 'notes')
 BUILD = os.path.join(ROOT, 'build')
 REGISTRY = os.path.join(NOTES, 'native_registry.json')
 REFUSALS = os.path.join(BUILD, 'native_refusals.csv')
+LIVE_REFUSALS = os.path.join(BUILD, 'live_refusals_91.csv')
 VERDICTS = os.path.join(BUILD, 'judge', 'verdicts.json')
 HISTORY = os.path.join(NOTES, 'status_history.csv')
 LASTPASS = os.path.join(NOTES, 'last_pass.json')
@@ -209,11 +210,39 @@ LABELS = (
 )
 
 
+def refusal_source():
+    """Which census the blockers come from.
+
+    There are two files, and they are not the same claim. `native_refusals.csv` is written by
+    tools/nativeize.py's own sweep and records each row AS IT WAS ASKED, so after any rule pass it keeps
+    blaming classes that no longer gate those rows (I grounded on a 309-row 'bridge target not native yet'
+    line for hours while the station's real live count was 424 refused rows in total).
+    `live_refusals_91.csv` is written by build/panel_91.py, which RE-ASKS every not-installed unit through the
+    shipping transpiler. The brief says every board number comes from the files on disk - it does, but from the
+    fresher file now. Ties go to the live panel, and the board says which file it used.
+    """
+    cands = [p for p in (REFUSALS, LIVE_REFUSALS) if p and os.path.exists(p)]
+    if not cands:
+        return None
+    best = max(cands, key=lambda p: os.path.getmtime(p))
+    # prefer the live panel on a tie: it is the re-asked census, not a snapshot
+    if LIVE_REFUSALS in cands and os.path.getmtime(LIVE_REFUSALS) >= os.path.getmtime(best):
+        return LIVE_REFUSALS
+    return best
+
+
+BLOCKER_SOURCE = [None]
+
+
 def blocker_classes():
     c = collections.Counter()
-    for r in rows(REFUSALS):
-        why = (r.get('why') or '').strip()
-        if not why:
+    src = refusal_source()
+    BLOCKER_SOURCE[0] = src
+    if not src:
+        return c
+    for r in rows(src):
+        why = (r.get('why') or r.get('live_why') or '').strip()
+        if not why or why.upper().startswith('SHIPS'):
             continue
         low = why.lower()
         for needle, label in LABELS:
@@ -397,8 +426,10 @@ def render(m):
     ap('| HAZARDS.csv rows | %s |' % n(t['hazards']))
     ap('')
     if m['blockers']:
-        ap('Biggest blockers (top %d, units each): %s'
-           % (len(m['blockers']), ' | '.join('%s %s' % (k, n(v)) for k, v in m['blockers'])))
+        ap('Biggest blockers (top %d, units each, from %s): %s'
+           % (len(m['blockers']),
+              os.path.basename(BLOCKER_SOURCE[0]) if BLOCKER_SOURCE[0] else 'no census file',
+              ' | '.join('%s %s' % (k, n(v)) for k, v in m['blockers'])))
         ap('')
     it = m['items']
     ap('Open items: judge harness %s | float rule (docs/FLOAT_RULE.md) %s | loaders (step 3) %s | '
