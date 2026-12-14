@@ -1171,10 +1171,15 @@ def bridge_surplus_ceiling(hdr):
             positions.append(off // 4)
         else:
             n_plain += 1
-    if n_plain and positions:
+    if n_plain and positions and not BRIDGE_MIXED_CEIL:
         return None, ('mixes %d plain parameter(s) with %s, so which pushed word each parameter reads is not '
                       'determined by the declaration'
                       % (n_plain, ', '.join(sorted({'arg_0x%x' % (4 * k) for k in positions}))))
+    # PASS 142: the mixed case answers with the smallest ceiling the declaration allows. A plain positional
+    # parameter can reach at most word n_plain (they consume the list in order) and an arg_0xN reads the
+    # absolute word off/4, so the highest word the callee could possibly read is the larger of the two - and a
+    # surplus beyond THAT still proves the site was mis-read, which is the whole purpose of this number.
+    # Anything genuinely undetermined (a non-word offset) has already returned None above.
     return max(positions + ([n_plain] if n_plain else [0]) or [0]), ''
 
 
@@ -1184,6 +1189,12 @@ def bridge_surplus_ceiling(hdr):
 OVERSUPPLY_HELPERS = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_cdecl', 'cow_stdcall',
                       'cow_fastcall', 'cow_call_regs')
 OVERSUPPLY_MAX = 8                # a bigger disagreement is a mis-read of the site, not a callee ignoring words
+# PASS 142: bridge_surplus_ceiling used to refuse a callee whose header mixes plain positional parameters with
+# `arg_0xN` stack words. The ceiling only asks the HIGHEST word the callee could read, and the two spellings
+# answer that independently (a plain parameter consumes the next word in order, an arg_0xN reads the absolute
+# pushed[N/4-1]), so max() is the smallest ceiling consistent with the declaration. PNX_BRIDGE_MIXED_CEIL=0
+# restores the refusal for the control.
+BRIDGE_MIXED_CEIL = (os.environ.get('PNX_BRIDGE_MIXED_CEIL') or '1') != '0'
 # PASS 141: the over-supply guard compares the callee's OWN header with the registry counter `declared`. For a
 # block-entry target `declared` counts the harness entry parameter (`entry_arg`), while the header side used to
 # filter `pnx_entry` out - two vocabularies, off by exactly that one parameter, so every bridge to a
