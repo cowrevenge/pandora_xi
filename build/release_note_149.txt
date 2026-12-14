@@ -1,0 +1,19 @@
+"""PASS 149 release: the esp walk no longer demands that a CALL RESULT be a frame address.
+
+Measured (build/esp149g.py, build/control_espcall_149.py):
+  - population: 58 rows carry the refusal 'g->esp used beyond a push or a slot'
+  - the rule makes the STATION render 13 of them, and all 13 compile clean at x64 AND x86
+  - the other 45 still refuse at the same guard (they need a value-dependent esp, which
+    is a redesign, not this rule)
+  - 600-unit installed sample: the walk's verdict moves in 0 calls; TIGHTENED = 0
+  - the rule sits inside `if v is ESP_UNKNOWN`, so it can only replace a refusal with a
+    continuation
+
+Why this is the right cut and not a loosening: the walk already accepts that a line may
+READ the frame without moving it (_ESP_MEMOP exempts a load or a store for exactly that
+reason). A call argument that names sp0 is the same kind of read; what the variable
+receives is the callee's return value, not a place in the frame, so requiring it to be
+affine in sp0 refused units whose esp the walk could place perfectly well.
+
+Run with TAG=149.
+"""
