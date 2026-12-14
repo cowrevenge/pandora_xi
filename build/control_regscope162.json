@@ -1,0 +1,179 @@
+{
+ "population": [
+  "10015bf0",
+  "10049520",
+  "100ac310",
+  "100d7450",
+  "10129d40",
+  "1018a220",
+  "101ccd20"
+ ],
+ "gained": [
+  "100ac310",
+  "10129d40",
+  "1018a220"
+ ],
+ "free": [],
+ "off_not_gate": [],
+ "shape": {
+  "100ac310": [
+   {
+    "reg": "eax",
+    "use_line": 4,
+    "decl_line": 6,
+    "decl_after_use": true,
+    "fingerprint_on_use_line": true,
+    "decl_is_simple": true,
+    "rhs": "xi_ld32(XI_PTR(unsigned char *, esi) + (104))",
+    "same_indentation": true,
+    "rhs_pure_and_disjoint": true,
+    "nothing_read_declared_between": true,
+    "read_between": [],
+    "no_impure_call_between": true,
+    "impure_calls_between": []
+   },
+   {
+    "reg": "edx",
+    "use_line": 4,
+    "decl_line": 24,
+    "decl_after_use": true,
+    "fingerprint_on_use_line": true,
+    "decl_is_simple": true,
+    "rhs": "xi_ld32(XI_PTR(unsigned char *, esi) + (0))",
+    "same_indentation": true,
+    "rhs_pure_and_disjoint": true,
+    "nothing_read_declared_between": true,
+    "read_between": [],
+    "no_impure_call_between": true,
+    "impure_calls_between": []
+   }
+  ],
+  "100ac310_move_only": {
+   "multiset_equal": true,
+   "pre_len": 32,
+   "post_len": 32
+  },
+  "10129d40": [
+   {
+    "reg": "edx",
+    "use_line": 3,
+    "decl_line": 22,
+    "decl_after_use": true,
+    "fingerprint_on_use_line": true,
+    "decl_is_simple": true,
+    "rhs": "arg_0x4",
+    "same_indentation": true,
+    "rhs_pure_and_disjoint": true,
+    "nothing_read_declared_between": true,
+    "read_between": [],
+    "no_impure_call_between": true,
+    "impure_calls_between": []
+   }
+  ],
+  "10129d40_move_only": {
+   "multiset_equal": true,
+   "pre_len": 30,
+   "post_len": 30
+  },
+  "1018a220": [
+   {
+    "reg": "eax",
+    "use_line": 3,
+    "decl_line": 5,
+    "decl_after_use": true,
+    "fingerprint_on_use_line": true,
+    "decl_is_simple": true,
+    "rhs": "xi_ld32(pnx_sp0 + (-4))",
+    "same_indentation": true,
+    "rhs_pure_and_disjoint": true,
+    "nothing_read_declared_between": true,
+    "read_between": [],
+    "no_impure_call_between": true,
+    "impure_calls_between": []
+   }
+  ],
+  "1018a220_move_only": {
+   "multiset_equal": true,
+   "pre_len": 16,
+   "post_len": 16
+  }
+ },
+ "predicate": {
+  "pass": true,
+  "notes": [],
+  "guards": [
+   {
+    "reg": "eax",
+    "use_line": 4,
+    "decl_line": 6,
+    "decl_after_use": true,
+    "fingerprint_on_use_line": true,
+    "decl_is_simple": true,
+    "rhs": "xi_ld32(XI_PTR(unsigned char *, esi) + (104))",
+    "same_indentation": true,
+    "rhs_pure_and_disjoint": true,
+    "nothing_read_declared_between": true,
+    "read_between": [],
+    "no_impure_call_between": true,
+    "impure_calls_between": []
+   },
+   {
+    "reg": "edx",
+    "use_line": 4,
+    "decl_line": 24,
+    "decl_after_use": true,
+    "fingerprint_on_use_line": true,
+    "decl_is_simple": true,
+    "rhs": "xi_ld32(XI_PTR(unsigned char *, esi) + (0))",
+    "same_indentation": true,
+    "rhs_pure_and_disjoint": true,
+    "nothing_read_declared_between": true,
+    "read_between": [],
+    "no_impure_call_between": true,
+    "impure_calls_between": []
+   }
+  ],
+  "no_case": {
+   "stripped_use_line": "(CXiAtelActor_UnlinkCasterAttachments(0u, 0u, arg, eax, esi, edx, esi, 0u), 0u);",
+   "fingerprint_now_present": false,
+   "all_guards_now": false
+  },
+  "regs_reported_hoisted": [
+   "eax",
+   "edx"
+  ],
+  "all_guards_on_prehoist_text": true
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 0,
+  "moved": []
+ },
+ "no_drift": {
+  "sampled": 40,
+  "differ": []
+ },
+ "compile": {
+  "100ac310": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "10129d40": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "1018a220": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  }
+ }
+}

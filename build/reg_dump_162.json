@@ -1,0 +1,72 @@
+{
+ "10015bf0": {
+  "reg": "eax",
+  "use": 29,
+  "decl": 104,
+  "decl_comma": null,
+  "param": false,
+  "kind": "declaration AFTER the use",
+  "use_text": "fn_10312031(0u, XI_CAST(unsigned char *, buf), 0x1035065cu, v, eax, ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx",
+  "decl_text": "uint32_t eax = (uint32_t)(uintptr_t)(buf);"
+ },
+ "10049520": {
+  "reg": "edx",
+  "use": 6,
+  "decl": 26,
+  "decl_comma": null,
+  "param": false,
+  "kind": "declaration AFTER the use",
+  "use_text": "uint32_t eax = CMoGeneratorClone_FindCmdByType(XI_CAST(unsigned char *, self), 1u, edx, &pnx_callee_edx);",
+  "decl_text": "uint32_t edx = xi_ld32(XI_PTR(unsigned char *, eax3) + (28));"
+ },
+ "100ac310": {
+  "reg": "eax",
+  "use": 5,
+  "decl": 7,
+  "decl_comma": null,
+  "param": false,
+  "kind": "declaration AFTER the use",
+  "use_text": "(CXiAtelActor_UnlinkCasterAttachments(0u, XI_CAST(unsigned char *, esi), arg, eax, esi, edx, esi, &pnx_callee_esi), 0u);",
+  "decl_text": "uint32_t eax = xi_ld32(XI_PTR(unsigned char *, esi) + (104));"
+ },
+ "100d7450": {
+  "reg": "esi",
+  "use": 32,
+  "decl": 41,
+  "decl_comma": null,
+  "param": false,
+  "kind": "declaration AFTER the use",
+  "use_text": "(md5_update_second_copy_inner_step((uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x18u), ebp, 0u, edi, esi, (uint32_t)(uintptr_t)(self + 0x18u)), 0u);",
+  "decl_text": "uint32_t esi = ebp + 0x3fu;"
+ },
+ "10129d40": {
+  "reg": "edx",
+  "use": 4,
+  "decl": 23,
+  "decl_comma": null,
+  "param": false,
+  "kind": "declaration AFTER the use",
+  "use_text": "(fn_10313683(XI_CAST(unsigned char *, param_val), 0x1036f1a0u, (uint32_t)(uintptr_t)(param_addr), 0u, 0u, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);",
+  "decl_text": "const uint32_t edx = arg_0x4;"
+ },
+ "1018a220": {
+  "reg": "eax",
+  "use": 4,
+  "decl": 6,
+  "decl_comma": null,
+  "param": false,
+  "kind": "declaration AFTER the use",
+  "use_text": "(Env_FindPrevKey((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, local_4), (uint32_t)(uintptr_t)((self->field_0x10)), eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, ",
+  "decl_text": "const uint32_t eax = xi_ld32(pnx_sp0 + (-4));"
+ },
+ "101ccd20": {
+  "reg": "edx",
+  "use": 14,
+  "decl": 60,
+  "decl_comma": null,
+  "param": false,
+  "kind": "declaration AFTER the use",
+  "use_text": "eax = diary_entry_read(0u, (unsigned char *)(uintptr_t)(self), eax, 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee",
+  "decl_text": "uint32_t edx = ecx;"
+ }
+}

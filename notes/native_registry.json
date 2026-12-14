@@ -98950,6 +98950,26 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "100ac310": {
+  "arg_types": [
+   "struct YmResource *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmResource_fn_100ac310_100ac310.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "YmResource_fn_100ac310",
+  "ret": "strict",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "100ac320": {
   "arg_types": [
    "struct YmResource *",
@@ -172625,6 +172645,23 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10129d40": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMsgWinData_SetColorFujito_10129d40.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CTkMsgWinData_SetColorFujito",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10129d90": {
   "arg_types": [
    "uint32_t",
@@ -227259,6 +227296,22 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1018a220": {
+  "arg_types": [
+   "struct YmCombineWeather *"
+  ],
+  "block_entries": false,
+  "header": "YmCombineWeather_fn_1018a220_1018a220.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YmCombineWeather_fn_1018a220",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
  },
  "1018a260": {
   "arg_types": [

@@ -1,0 +1,29 @@
+The seven live-census rows blamed by "the body reads the register X with nothing
+declaring it before the use" were not a missing declaration. build/undecl2_162.py
+dumped the text AT the refusal (PNX_DUMP lives downstream, so the first probe saw
+nothing): every USE line carries the fingerprints of this station own call rewrite
+(XI_CAST, xi_ld, &pnx_callee_, (uintptr_t)) and the DECL line below it is a plain
+binding of that register. The pass that turned the guest call into one C expression
+placed the call above the binding that produces the value it passes.
+
+The rule lifts the binding above the call, and only where it cannot change what it
+reads: six fail-closed guards (our own rewrite only, a simple same-indentation
+declaration, a pure expression disjoint from the names the call writes, nothing it
+reads declared or assigned between, and no call between for a loading expression
+except our own pure helpers).
+
+Two probes fixed two bugs in the first cut. build/guardspy_162.py records which test
+stopped each row; build/guarddetail_162.py then showed the no-call-between scan
+included the use line (so it always saw the very callee being lifted over and refused
+every loading binding) and counted if (, while (, for (, switch ( as calls. The
+comparison is also strict now, so the hazard never claims a hoist that did not move
+anything (it had been reporting esi on 0x100ac310).
+
+Arms: population 7; gained 3 (100ac310 YmResource, 10129d40 free, 1018a220
+YmCombineWeather); shape asserts a pure move, multiset-equal, 3/3; predicate asks the
+six guards on the pre-hoist text for exactly the registers the shipping rule reports
+hoisting and flips them by stripping our fingerprints; can-fail 40 sampled 0 moved;
+no-drift 40 installed units byte-identical; compile 3/3 x64 and x86 through the
+release gate. Held: 10049520 (binds via eax3, declared later), 101ccd20 (ecx
+reassigned between), 10015bf0 (different block depth), 100d7450 (now vendor helper
+call, not this class).
