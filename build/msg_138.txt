@@ -1,0 +1,7 @@
+Pass 138: the last two cheap labels priced to zero against the real code
+
+build/indirect_targets_138.py resolved every rt_call_indirect target in the 16 rows: {computed: 19, unparsed: 3}, 0 rows whose every target is a callee we ship. The targets are rd32(vtable + 0x1cu) and rd32(COW_IMG(0x103cc4a4u)) - computed at run time - so a pnx_call_indirect helper would hide a guest call from the classifier AND from the judge. The class needs installed callees plus a provably constant target, or an explicit indirect-call contract (a judge-model ask).
+
+build/entrygraph_138.py tested the structural entry rule for the 6 ambiguous hand models (the entry is the definition the adapter calls that no other definition calls): 0 release, 6 stay ambiguous, and in 4 of them no definition calls another at all, so naming one would be a guess dressed as a rule. They stay refused with pass 137's sentence naming the definitions.
+
+Probe bug kept for the lesson: the first run grepped the census for the label pass 137 introduced, but build/live_refusals_91.csv is the pass-135 snapshot - 0 rows, a confident wrong answer. Board unchanged: native 20,794 of 21,505 (96.7%), judged gold 4,852, x64 errors 0.
