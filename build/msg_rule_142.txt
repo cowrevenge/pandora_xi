@@ -1,0 +1,42 @@
+Pass 142 rule: bridge_surplus_ceiling answers a header that MIXES plain and positional parameters
+
+The bound refused a callee whose declared parameter list used both spellings:
+
+    if n_plain and positions:
+        return None, 'mixes %d plain parameter(s) with %s, so which pushed word each parameter reads
+                      is not determined by the declaration'
+
+But the ceiling is not asking WHICH word each parameter reads - it asks the HIGHEST word the callee could
+possibly read, so a surplus beyond it proves the site was mis-parsed (pass 112's purpose). The two spellings
+answer that independently, per this file's own contract: a plain positional parameter consumes the NEXT word in
+order (so at most word n_plain), and arg_0xN resolves to the ABSOLUTE pushed[N/4 - 1]. So
+ceiling = max(n_plain, max(off/4)) is the smallest bound consistent with the declaration; no mapping is needed
+and nothing is invented. A genuinely undetermined case (non-word offset, no header) still returns (None, reason).
+PNX_BRIDGE_MIXED_CEIL=0 restores the refusal word for word.
+
+Measured (build/litbridge_142.py, build/control_mixedceil_142.py):
+  class        36 rows in the literal-target class have a readable callee header; 6 got a ceiling before,
+               36 now; the census class fell 36 -> 20 (the remaining 20 have a surplus beyond even this bound,
+               which is what the bound is for)
+  predicate    arithmetic right (arg_0x20,arg1 -> 8; arg1,arg2,arg_0x10 -> 4; arg_0x8,arg_0xc -> 3) and the
+               bound STILL refuses 104 headers elsewhere in the tree, so it is not a rubber stamp
+  attributable 12 of 13 released units ship ONLY with the rule; 100293f0 is a FREE ship credited to the pass,
+               not the rule
+  nodrift      0 of 70 sampled installed units change render, 0 judged-gold among them
+  positive ctl 3 of 4 released rows do differ between the two switch states, so the drift zero means something
+  compile      all 13 passed the release gate at x64 AND x86
+
+INSTRUMENT BUG CAUGHT BEFORE BELIEVING IT: the first attributable arm printed "ship ONLY with the rule: 0 ...
+every released unit is a unit the rule moved" - both cannot be true. It drove build/install_127.py, which SKIPS
+already-installed rows, and I had just installed these 13, so it rendered nothing and reported success over an
+empty sample. Fixed by gating in process (transpile + classify + compile both widths) and by making the arm
+print INCONCLUSIVE rather than a clean pass when the ON arm ships nothing. An arm that cannot fail is worse
+than no arm.
+
+Released 10004060 10011a00 1007d9c0 100c63d0 10127c00 10184c90 10184fe0 10185ca0 10284430 102af920 102cc930
+102d1d30 (12 by this rule) + 100293f0 (free). 5 panel-"ready" rows withdrawn at the gate: 10074380, 100cff40,
+100ef4c0, 101a1580, 102d2840 - four of them the known pass-140 compile defects; the panel's ready list is
+classify-only, the release gate is the authority.
+
+Choice, and why: extended the ceiling rather than raising OVERSUPPLY_MAX. Raising the cap would let a mis-read
+site pass for every callee; answering the mixed case keeps the bound per callee and evidence-based.
