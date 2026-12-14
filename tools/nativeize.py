@@ -3089,6 +3089,11 @@ _READS_A_MEMBER = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|rdf80|wr8|wr16|wr3
 # `self` may be the parameter or a variable rise assigned the register into, and rise routinely copies it to
 # a local (`uint32_t p = self;`) before indexing - so a copy of the object counts as the object.
 OPAQUE_CLASS_ON = (os.environ.get('PNX_OPAQUE_CLASS') or '1') != '0'
+# PASS 148: a bitwise operator applied to a FLOAT-typed member is the guest reading the same four bytes as an
+# integer. C would convert the value; the machine kept the pattern, so take the bits through the vendor's own
+# cow_f2bits (src/native/include/xi_native.h:291). Fires only with a bitwise operator in the surrounding text,
+# so the float view is untouched. PNX_FLOAT_BITS=0 restores the old behaviour for the control.
+FLOAT_BITS_ON = (os.environ.get('PNX_FLOAT_BITS') or '1') != '0'
 _OBJ_ACCESS134 = (r'rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wrf32|wrf64')
 
 
@@ -7657,6 +7662,49 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     if _ptr_fixed:
         hazards_frame.append('converts a typed pointer to an integer value %d time(s) where the '
                              'guest used its address as data (through uintptr_t)' % _ptr_fixed)
+    # PASS 148: the OTHER view of the same bytes. A member typed float because the guest loaded it with rdf32
+    # may also be ANDed by the code - the machine held four bytes in a register and both readings are views of
+    # them, but C cannot AND a float (x64: invalid operands to binary expression ('uint32_t' and 'float')). The
+    # code wanted the BIT PATTERN there, so say so at the use site rather than re-typing the class: fields.csv
+    # already recorded `float|arith(&+)|load:rd32|rdf32` for exactly these members (pass 140 measured 239 of
+    # them latent). cow_f2bits is this project's existing authority for the conversion, copied from the vendor
+    # so the judged side agrees; a new helper would be a second source of truth for one fact.
+    _float_members148 = set()
+    if FLOAT_BITS_ON and cls and layout is not None:
+        _hit148 = layout.get(norm(cls))
+        if _hit148:
+            for _off148, _mm148 in ((_hit148[1] or {}) if isinstance(_hit148, tuple) else {}).items():
+                if (_mm148.get('kind') or '') == 'float' and _mm148.get('name'):
+                    _float_members148.add(_mm148['name'])
+    if FLOAT_BITS_ON and _float_members148 and native_body:
+        _base148 = re.escape(self_var or 'self')
+        _wrapped148 = [0]
+        for _n148 in sorted(_float_members148, key=len, reverse=True):
+            _pat148 = re.compile(r'(?<![\w.>])(?:%s)\s*->\s*%s\b(?!\s*(?:\(|\[|->|\.|=))'
+                                 % (_base148, re.escape(_n148)))
+            _src148 = native_body
+
+            def _rep148(m, _nm=_n148, _whole=_src148):
+                # only where a bitwise operator touches it: that is the integer view of those bytes.
+                # Scoped to the ENCLOSING LINE: a character window leaked into the neighbouring line and
+                # wrapped a plain `eax = self->field_0x8;` only because the line above had a `&` - a
+                # different claim, and wrong for a float use sitting next to an integer one.
+                _ls148 = _whole.rfind(chr(10), 0, m.start()) + 1
+                _le148 = _whole.find(chr(10), m.end())
+                _seg = _whole[_ls148:(_le148 if _le148 >= 0 else len(_whole))]
+                if not re.search(r'[&|^]|~\s*\(?', _seg):
+                    return m.group(0)
+                if 'cow_f2bits' in _whole[max(0, m.start() - 14):m.start()]:
+                    return m.group(0)                  # already the pattern view
+                _wrapped148[0] += 1
+                return 'cow_f2bits(%s)' % m.group(0)
+
+            native_body = _pat148.sub(_rep148, native_body)
+        if _wrapped148[0]:
+            hazards_frame.append(
+                'reads %d float-typed member access(es) as their BIT PATTERN (cow_f2bits) because a bitwise '
+                'operator is applied to them: the guest held those four bytes in a register and used both '
+                'views, and a C conversion would change the value' % _wrapped148[0])
     # pass 36: the RETURN register can hold an address too. Six units from the callee install failed x64
     # with `incompatible pointer to integer conversion returning 'struct YmScheduler *'` because the lift
     # ends `return self;` in a function whose contract returns uint32_t - the guest genuinely put the
