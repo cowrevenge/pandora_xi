@@ -5151,7 +5151,22 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if m:
             off = disp_off(m.group(1), m.group(2), m.group(3))
             if off < 0:
-                return None, 'negative offset on self'
+                # PASS 161: the pointer-parameter branch below already answers this question (:5176
+                # - its own comment says "The old code refused here") and this branch simply never
+                # got the same treatment. `self - 0x34u` is a load whose address is below the
+                # object; the class layout cannot speak for memory under offset 0, so the honest
+                # form is the address arithmetic on the typed pointer, with the claim named in a
+                # hazard and the judge deciding it. A leading `&` is the SUBOBJECT-address case,
+                # where the value is the address itself and a deref would read it instead of naming
+                # it - that keeps refusing. Type comes from the access width, never wider.
+                if m.group(0).lstrip().startswith('&'):
+                    return None, 'negative offset on self (address form)'
+                _t161 = OPC.get(op, 'uint32_t')
+                hazards_frame.append(
+                    'accesses %d bytes BELOW the typed object %s (a negative offset on self): the '
+                    'site may be a field of an enclosing structure or out of bounds, and the judge '
+                    'decides' % (-off, self_var))
+                return '*(%s *)((char *)(%s) - %du)' % (_t161, self_var, -off), ''
             key = norm(cls_name)
             mm = layout.get(key)[1].get('0x%x' % off)
             if not mm:

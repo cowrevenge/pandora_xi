@@ -1,0 +1,40 @@
+Pass 161: a negative offset on typed self is the claim the pointer-parameter branch already makes, +5 native
+
+deref() has two branches for an access whose base is a typed object, and they disagreed with each
+other. The pointer-parameter branch (:5176) emits, with its own reasoning written down:
+
+    "The old code refused here. The arithmetic is valid C - the cast to char * already made the
+    displacement BYTES, and subtracting below the base is what the guest did - so what a negative
+    offset really claims is that the unit reads BELOW the object this parameter points at ... the
+    judge is the thing that decides; recording it is what this tree does with a claim it cannot
+    prove."
+
+The typed-self branch (:5153) still said `return None, negative offset on self`. So the same shape
+was a ship elsewhere in the same function and a refusal here, and the rows waiting on it were
+refused for a formatting difference rather than for missing information:
+
+    10084f00   g->eax = rd32(self - 0x34u);
+    10188ca0   if (rd32(self - 0x1cu) == 1u)
+    10195160   eax = rd32(self - 4u) - 1u;
+
+The patch gives self the treatment the file already decided on: emit
+`*(T *)((char *)(self) - N)` with T from OPC (the width the ACCESS means, never wider) and append
+the hazard that names the claim - N bytes BELOW the typed object, may be a field of an enclosing
+structure or out of bounds, the judge decides. The class layout cannot speak for memory under offset
+0, which is exactly why the branch refused; the hazard is how this tree carries a claim it cannot
+prove. Kept refusing on purpose: a leading & (`&self - K`) is the subobject-ADDRESS case, where the
+value is the address itself and a deref would read it instead of naming it; that now refuses with
+its own sentence so the census can see the two cases apart. The positive-offset path is untouched,
+so no unit that reads a real field can drift.
+
+Seven arms, all pass (build/control_negself161.py, build/control_negself161.json): population 7
+live-census rows blamed on a negative offset on self; attributable gained 5 (10084f00, 1017abd0,
+10188ca0, 10195160, 101a0b50), free 0, held 2 (10188e00, 10189120) whose cause is a DIFFERENT
+mechanism - the callee x87-state branch on 0x10311c6c - so they are listed, not pushed. OFF is this
+patch's own hunk reversed in memory and imported as a second module, so it is the pre-pass station
+by construction. Predicate: ON emits the (char *)(self) - N form, OFF refuses with the sentence.
+can-fail 40 census rows, 1 clean OFF, 0 moved. no-drift 40 installed units byte-identical. compile
+5/5 at x64 AND x86, classify clean, include-ok.
+
+Three of the five are typed-class units (XiZone, FsConfig, FsFepPalette). HAZARDS.csv keeps 382,724
+and writes 109 fresh.

@@ -1,0 +1,211 @@
+{
+ "population": [
+  "10084f00",
+  "1017abd0",
+  "10188ca0",
+  "10188e00",
+  "10189120",
+  "10195160",
+  "101a0b50"
+ ],
+ "attributable": {
+  "gained": [
+   "10084f00",
+   "1017abd0",
+   "10188ca0",
+   "10195160",
+   "101a0b50"
+  ],
+  "free": [],
+  "off": {
+   "10084f00": {
+    "ships": false,
+    "why": "negative offset on self"
+   },
+   "1017abd0": {
+    "ships": false,
+    "why": "negative offset on self"
+   },
+   "10188ca0": {
+    "ships": false,
+    "why": "negative offset on self"
+   },
+   "10188e00": {
+    "ships": false,
+    "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw decla"
+   },
+   "10189120": {
+    "ships": false,
+    "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw decla"
+   },
+   "10195160": {
+    "ships": false,
+    "why": "negative offset on self"
+   },
+   "101a0b50": {
+    "ships": false,
+    "why": "negative offset on self"
+   }
+  },
+  "off_why_bad": [
+   "10188e00",
+   "10189120"
+  ],
+  "held": [
+   {
+    "entry": "10188e00",
+    "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw decla"
+   },
+   {
+    "entry": "10189120",
+    "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw decla"
+   }
+  ]
+ },
+ "shape": {
+  "10084f00": [
+   "*out_eax = (*(uint32_t *)((char *)(self) - 52u));",
+   "t1 = (*(uint32_t *)((char *)(self) - 52u));"
+  ],
+  "1017abd0": [
+   "if ((int32_t)((*(uint32_t *)((char *)(self) - 4u)) - 1u) < 0)",
+   "eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;",
+   "ecx = (*(uint32_t *)((char *)(self) - 4u)) * 0x6cu - (*(uint32_t *)((char *)(self) - 4u));",
+   "eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;",
+   "esi = (uint32_t)(uintptr_t)(self) + (*(uint32_t *)((char *)(self) - 4u)) * 0x1acu;"
+  ],
+  "10188ca0": [
+   "if ((*(uint32_t *)((char *)(self) - 28u)) == 1u)"
+  ],
+  "10188e00": [
+   "NOT RENDERED: callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it reads it)"
+  ],
+  "10189120": [
+   "NOT RENDERED: callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it reads it)"
+  ],
+  "10195160": [
+   "if ((int32_t)((*(uint32_t *)((char *)(self) - 4u)) - 1u) < 0)",
+   "eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;",
+   "ecx = (*(uint32_t *)((char *)(self) - 4u)) * 5u;",
+   "edx = (*(uint32_t *)((char *)(self) - 4u)) * 0xbu;",
+   "eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;"
+  ],
+  "101a0b50": [
+   "if ((int32_t)((*(uint32_t *)((char *)(self) - 4u)) - 1u) < 0)",
+   "eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;",
+   "ecx = (uint32_t)(uintptr_t)(self) + (*(uint32_t *)((char *)(self) - 4u)) * 0x124u;",
+   "eax = (*(uint32_t *)((char *)(self) - 4u)) - 1u;",
+   "ecx = (uint32_t)(uintptr_t)(self) + (*(uint32_t *)((char *)(self) - 4u)) * 0x124u;"
+  ]
+ },
+ "predicate": {
+  "first_row_on": [
+   true,
+   2
+  ],
+  "first_row_off": null,
+  "off_refused": true,
+  "entry": "10084f00",
+  "pass": true
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 1,
+  "moved": []
+ },
+ "no_drift": {
+  "n": 40,
+  "diff": []
+ },
+ "compile": {
+  "10084f00": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\t127w\\10084f00\\YmResource_fn_10084f00_10084f00.c:15:14: warning: comparison between pointer and integer ('struct YmResource *' and 'unsigned int') [-Wpointer-integer-compare]"
+     ]
+    ],
+    "x86": [
+     "ok",
+     [],
+     [
+      "D:\\Projects\\Working\\cowrevenge\\pandora_xi\\build\\t127w\\10084f00\\YmResource_fn_10084f00_10084f00.c:15:14: warning: comparison between pointer and integer ('struct YmResource *' and 'unsigned int') [-Wpointer-integer-compare]"
+     ]
+    ]
+   },
+   "gate_ok": true
+  },
+  "1017abd0": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "10188ca0": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "10195160": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  },
+  "101a0b50": {
+   "render": true,
+   "tells": [],
+   "compile": {
+    "x64": [
+     "ok",
+     [],
+     []
+    ],
+    "x86": [
+     "ok",
+     [],
+     []
+    ]
+   },
+   "gate_ok": true
+  }
+ }
+}

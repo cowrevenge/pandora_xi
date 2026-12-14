@@ -1,0 +1,1101 @@
+{
+ "single": {
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg4, arg2, arg3, in_eax, in_e": [
+   "10001520"
+  ],
+  "callee N not native yet (cow_stdcall)": [
+   "100058f0",
+   "1000f870",
+   "1000fbf0",
+   "10054d70",
+   "10179430",
+   "101b36f0",
+   "101b3ae0",
+   "101b3b50",
+   "101b3fc0",
+   "10245e00",
+   "10266dd0",
+   "10266f30",
+   "102d920a",
+   "102d92ad",
+   "102d9eeb"
+  ],
+  "callee N not native yet (cow_thiscall)": [
+   "10007860"
+  ],
+  "hand-written model, N name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h,": [
+   "100083b0"
+  ],
+  "g->esp used beyond a push or a slot (the walk could not place it either)": [
+   "1000d6e0",
+   "1000dad0",
+   "1000de80",
+   "1000ef30",
+   "1000fa80",
+   "10030f30",
+   "1006bf60",
+   "10152150",
+   "101c4d80",
+   "102429a0",
+   "1027c8d0",
+   "102da847",
+   "102dad00",
+   "102e70d7",
+   "102e71e7",
+   "102f4c8d",
+   "102fb8c0",
+   "10315136",
+   "10315da2",
+   "103161a8",
+   "1031629f",
+   "103164b6",
+   "1031edea",
+   "1031eefe",
+   "1031efb2",
+   "10320813",
+   "10320910",
+   "10321379",
+   "103214e6",
+   "10321738",
+   "10321740",
+   "1032179f",
+   "10321868",
+   "103218d6",
+   "10323e15",
+   "10323f05",
+   "10323f62",
+   "103266a5",
+   "10326762",
+   "103267b8",
+   "1032687b",
+   "103268d6",
+   "10326a91",
+   "10326b00"
+  ],
+  "the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its ": [
+   "10015bf0",
+   "100ac310",
+   "1018a220"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares esi, in_eax, in_ecx, in_edx, a": [
+   "100161b0"
+  ],
+  "writes [sp0], the return address": [
+   "10019530",
+   "10071dc0",
+   "10095610",
+   "100eb040",
+   "1015af60",
+   "101d6850",
+   "10204660",
+   "10274020",
+   "102bc760",
+   "102e2293",
+   "10317730",
+   "10327b03",
+   "103280f5"
+  ],
+  "bridge target N declares N input(s), the bridge hands N": [
+   "100294b0",
+   "100da580",
+   "10271050",
+   "102b7ed0"
+  ],
+  "offset N not typed on YmScheduler": [
+   "1002d880",
+   "1002d8f0",
+   "1003e6b0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_eax, in_ebp, in_ebx, in_ecx": [
+   "1003d9a0",
+   "1003db60"
+  ],
+  "callee N not native yet (cow_tailcall)": [
+   "1003db50",
+   "1003ddf0",
+   "1003eb00",
+   "1003eb10",
+   "1003eb20",
+   "1003ee30",
+   "1003ee40",
+   "1003f890",
+   "10040610",
+   "10040620",
+   "10040630",
+   "10040640",
+   "10040650",
+   "10040660",
+   "10040b50",
+   "10040b60",
+   "10040b70",
+   "10040b80",
+   "10040b90",
+   "10040e10",
+   "10041a00",
+   "10041a10",
+   "10041a20",
+   "10041a30",
+   "10041f30",
+   "100424f0",
+   "10042500",
+   "10042cd0",
+   "10042ce0",
+   "100430a0",
+   "10043310",
+   "100439b0",
+   "100467c0",
+   "100467d0",
+   "100472d0",
+   "100473e0",
+   "10056840",
+   "1006c890",
+   "1006c8a0",
+   "10075950",
+   "10075c30",
+   "10075f90",
+   "10075fa0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_eax, in_ebp, in_ebx, in_edi": [
+   "10046550"
+  ],
+  "the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its ": [
+   "10049520",
+   "10129d40",
+   "101ccd20"
+  ],
+  "a rewrite of ours left unbalanced parentheses (line N: uint32_t new_ecx = self - Nu);)": [
+   "100630f0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edx, old_esi, out_esi and c": [
+   "100669d0"
+  ],
+  "callee N not native yet (cow_cdecl)": [
+   "1006ca20",
+   "10094190",
+   "100955d0",
+   "100d7510",
+   "100e5190",
+   "100e8440",
+   "100e8930",
+   "100eadf0",
+   "100eb2b0",
+   "100f9b20",
+   "100fa050",
+   "101131b0",
+   "10123eb0",
+   "1012b880",
+   "10148d00",
+   "1014e7b0",
+   "10157fa0",
+   "1019f960",
+   "1019fb10",
+   "101e3430",
+   "102197f0",
+   "1027b670",
+   "10291c80",
+   "1031b43c"
+  ],
+  "offset N not typed on YmTask": [
+   "10072e00",
+   "100748f0"
+  ],
+  "offset N not typed on YmResourceFile": [
+   "10072ed0"
+  ],
+  "writes machine ecx": [
+   "100745e0"
+  ],
+  "negative offset on self": [
+   "10084f00",
+   "1017abd0",
+   "10188ca0",
+   "10195160",
+   "101a0b50"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares eax0, ebp0, ebx0, edi0, esi0, ": [
+   "10085820"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg3, in_eax, in_ebx, in_ecx, ": [
+   "10095430"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares edx_after_call, in_ecx, out_ed": [
+   "100a1860",
+   "100a1ab0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_ecx, in_edi, in_edx": [
+   "100b7af0",
+   "101b7d00",
+   "102bd9e5"
+  ],
+  "the body reads the register esi with nothing declaring it before the use (a pass removed or never emitted its ": [
+   "100d7450"
+  ],
+  "hand-written model, a guest tell survived the crossing (rd32(, wr32(): the crossing knows COW_AS/offsetof/COW_": [
+   "100dc210"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edx, in_esi, machine_edi, m": [
+   "10110f00",
+   "10253f80"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ecx, in_edi, in_edx, in_esi": [
+   "1011d640",
+   "102f2c9b"
+  ],
+  "a tail call to N cannot give this unit what it must return (the callee returns f64, this unit returns void)": [
+   "101232e0",
+   "10123450"
+  ],
+  "offset N not typed on CTkMsgWinData": [
+   "101271c0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares target_byte, ecx, edx, out_ecx": [
+   "10127990"
+  ],
+  "a rewrite of ours left unbalanced parentheses (line N: uint32_t ecx = buf + 8u));)": [
+   "101303e0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg1, arg2, in_eax, in_ecx, in": [
+   "10139b00"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_eax, out_eax a": [
+   "10151bc0"
+  ],
+  "writes machine ecx,edx": [
+   "10152b60"
+  ],
+  "callee N not native yet (cow_fastcall)": [
+   "10152be0"
+  ],
+  "writes machine edx": [
+   "10152ca0",
+   "10152d20",
+   "103133e3",
+   "10327fa6",
+   "103285e0"
+  ],
+  "bridge target N not native yet": [
+   "1015a670",
+   "1015dd50",
+   "10265900",
+   "10265910",
+   "10265920",
+   "1027dd90",
+   "102aa5a0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_": [
+   "1016e930",
+   "102750b0"
+  ],
+  "offset N not typed on KO": [
+   "10178250"
+  ],
+  "offset N not typed on VCalibrate2": [
+   "10178df0",
+   "101844c0"
+  ],
+  "offset N not typed on menu_textcol3": [
+   "10198d40"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares edx_in, out_edx and cal": [
+   "1019ad20"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_edx and the ca": [
+   "1019c580",
+   "1019c5b0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_eax, in_ecx, i": [
+   "1019d0e0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares eax, edx, in_edx, r, ou": [
+   "101a0750"
+  ],
+  "SHIPS": [
+   "101a1580",
+   "102d2840"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_ime_owner_hwnd, cow_ime_query_composition): ": [
+   "101b3f70"
+  ],
+  "hand-written model, a guest tell survived the crossing (COW_IMG, rd32(): the crossing knows COW_AS/offsetof/CO": [
+   "101b40d0",
+   "101b4140",
+   "101b41f0"
+  ],
+  "hand-written model, a guest tell survived the crossing (COW_IMG): the crossing knows COW_AS/offsetof/COW_ADDR_": [
+   "101b41a0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_entry, self, in_eax": [
+   "101bb740"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_ecx, in_edx, in_esi": [
+   "101bc100"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self and the callee tak": [
+   "101c6c00",
+   "102bc620"
+  ],
+  "callee N not native yet (cow_thiscall_cdecl)": [
+   "101d4d90"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares edi, esi, in_eax, in_ecx, in_e": [
+   "10200bb0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares eax, ecx, r, out_eax, out_ecx ": [
+   "1021d440"
+  ],
+  "no cow_fn_<e>(Guest*) body": [
+   "10247960",
+   "102480e0",
+   "102a2740"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_edi, in_esi, arg_N,": [
+   "10253870"
+  ],
+  "guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image g": [
+   "10281850"
+  ],
+  "the rewritten body declares edi_slot only inside a comment and uses it in code (a pass consumed a comment mark": [
+   "102a9f10"
+  ],
+  "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl": [
+   "102abee0"
+  ],
+  "callee N not native yet (cow_call_regs)": [
+   "102ac050",
+   "102ac130",
+   "102ac3c0",
+   "102b30b0",
+   "10313820",
+   "1031418c",
+   "10314273",
+   "10316e30",
+   "1031f3d8",
+   "1031fc0a",
+   "103224e3",
+   "10322961",
+   "10325a60"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_eax, in_ecx, in_edi, in_edx": [
+   "102bea3f"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edi, in_edx, in_esi, in_of,": [
+   "102bf6a6"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg_N, arg_N, arg_N, arg_N, ar": [
+   "102c4e6e"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_esi, in_zf, machine_ebx, ma": [
+   "102d320f",
+   "102d481d",
+   "102d4efb"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_102d7c47_fcw_of, cow_rotation_axis_weight_m,": [
+   "102d7c47"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_102d8019_fcw_of, cow_vector3_cross_component": [
+   "102d8019"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_face_matrix_cross_component, cow_102d8161_fc": [
+   "102d8161"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru": [
+   "102d8f9b",
+   "102d902c"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_vector4_dot_product, cow_outer_diff_rows, co": [
+   "102da1d8"
+  ],
+  "hand-written model does not compile against our own headers: call to undeclared function 'fr_cw'; ISO C99 and ": [
+   "102da2b2"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_edx, in_esi, in_fsw": [
+   "102dfeb9"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_orient_trig_group, cow_group_address_or_null": [
+   "102e7f5a"
+  ],
+  "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)": [
+   "102eb2c8",
+   "1031ad51",
+   "1031b180"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_cf, in_df, in_eax, in_ebp, ": [
+   "102ec7ae"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ecx, in_edx, arg_N, out_ebp": [
+   "102f7fe0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg6, arg7, arg8, in_eax, in_e": [
+   "10306377"
+  ],
+  "hand-written model, a guest tell survived the crossing (rd16(, rd32(, wr32(): the crossing knows COW_AS/offset": [
+   "10306a9d"
+  ],
+  "writes machine c1,c2,c3": [
+   "10312cf2"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg_N, out_edx and callee para": [
+   "1031454a"
+  ],
+  "hand-written model, a guest tell survived the crossing (COW_IMG, wr32(): the crossing knows COW_AS/offsetof/CO": [
+   "103165a8"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg4, arg1, arg3, ebp, ecx, ed": [
+   "1031b22b"
+  ],
+  "x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule N)": [
+   "1031b269",
+   "1031de3a",
+   "1031e7e6",
+   "1031ea9e"
+  ],
+  "caller word sp0+N used as both double and uint32_t": [
+   "1031b30c",
+   "1031f6a5"
+  ],
+  "caller word sp0+N used as both uint32_t and double": [
+   "1031dfe0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares ecx, in_eax, old_ebx, out_ebx ": [
+   "103217d0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edi, in_edx, in_esi,": [
+   "1032433b"
+  ]
+ },
+ "sets": {
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg4, arg2, arg3, in_eax, in_e": [
+   "10001520"
+  ],
+  "callee N not native yet (cow_stdcall)": [
+   "100058f0",
+   "1000f870",
+   "1000fbf0",
+   "10054d70",
+   "10179430",
+   "101b36f0",
+   "101b3ae0",
+   "101b3b50",
+   "101b3fc0",
+   "10245e00",
+   "10266dd0",
+   "10266f30",
+   "102d920a",
+   "102d92ad",
+   "102d9eeb"
+  ],
+  "callee N not native yet (cow_thiscall)": [
+   "10007860"
+  ],
+  "hand-written model, N name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h,": [
+   "100083b0"
+  ],
+  "g->esp used beyond a push or a slot (the walk could not place it either)": [
+   "1000d6e0",
+   "1000dad0",
+   "1000de80",
+   "1000ef30",
+   "1000fa80",
+   "10030f30",
+   "1006bf60",
+   "10152150",
+   "101c4d80",
+   "102429a0",
+   "1027c8d0",
+   "102da847",
+   "102dad00",
+   "102e70d7",
+   "102e71e7",
+   "102f4c8d",
+   "102fb8c0",
+   "10315136",
+   "10315da2",
+   "103161a8",
+   "1031629f",
+   "103164b6",
+   "1031edea",
+   "1031eefe",
+   "1031efb2",
+   "10320813",
+   "10320910",
+   "10321379",
+   "103214e6",
+   "10321738",
+   "10321740",
+   "1032179f",
+   "10321868",
+   "103218d6",
+   "10323e15",
+   "10323f05",
+   "10323f62",
+   "103266a5",
+   "10326762",
+   "103267b8",
+   "1032687b",
+   "103268d6",
+   "10326a91",
+   "10326b00"
+  ],
+  "the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its ": [
+   "10015bf0",
+   "100ac310",
+   "1018a220"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares esi, in_eax, in_ecx, in_edx, a": [
+   "100161b0"
+  ],
+  "writes [sp0], the return address": [
+   "10019530",
+   "10071dc0",
+   "10095610",
+   "100eb040",
+   "1015af60",
+   "101d6850",
+   "10204660",
+   "10274020",
+   "102bc760",
+   "102e2293",
+   "10317730",
+   "10327b03",
+   "103280f5"
+  ],
+  "bridge target N declares N input(s), the bridge hands N": [
+   "100294b0",
+   "100da580",
+   "10271050",
+   "102b7ed0"
+  ],
+  "offset N not typed on YmScheduler": [
+   "1002d880",
+   "1002d8f0",
+   "1003e6b0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_eax, in_ebp, in_ebx, in_ecx": [
+   "1003d9a0",
+   "1003db60"
+  ],
+  "callee N not native yet (cow_tailcall)": [
+   "1003db50",
+   "1003ddf0",
+   "1003eb00",
+   "1003eb10",
+   "1003eb20",
+   "1003ee30",
+   "1003ee40",
+   "1003f890",
+   "10040610",
+   "10040620",
+   "10040630",
+   "10040640",
+   "10040650",
+   "10040660",
+   "10040b50",
+   "10040b60",
+   "10040b70",
+   "10040b80",
+   "10040b90",
+   "10040e10",
+   "10041a00",
+   "10041a10",
+   "10041a20",
+   "10041a30",
+   "10041f30",
+   "100424f0",
+   "10042500",
+   "10042cd0",
+   "10042ce0",
+   "100430a0",
+   "10043310",
+   "100439b0",
+   "100467c0",
+   "100467d0",
+   "100472d0",
+   "100473e0",
+   "10056840",
+   "1006c890",
+   "1006c8a0",
+   "10075950",
+   "10075c30",
+   "10075f90",
+   "10075fa0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_eax, in_ebp, in_ebx, in_edi": [
+   "10046550"
+  ],
+  "the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its ": [
+   "10049520",
+   "10129d40",
+   "101ccd20"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ecx, in_edx, in_esi, in_fsw ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_": [
+   "1004a980"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares eax_in, edx_in, out_edx and ca ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_": [
+   "1004e8d0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg_N, arg_N, arg_N, arg_N, pn ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_eax, in_ebx, in_ecx, in_edx": [
+   "10056400"
+  ],
+  "callee N not native yet (cow_thiscall) ;; callee N not native yet (cow_thiscall_cdecl) ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares eax0, ebp0, ebx0, edi0, esi0,  ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_": [
+   "10057fb0"
+  ],
+  "a rewrite of ours left unbalanced parentheses (line N: uint32_t new_ecx = self - Nu);)": [
+   "100630f0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edx, old_esi, out_esi and c": [
+   "100669d0"
+  ],
+  "callee N not native yet (cow_cdecl)": [
+   "1006ca20",
+   "10094190",
+   "100955d0",
+   "100d7510",
+   "100e5190",
+   "100e8440",
+   "100e8930",
+   "100eadf0",
+   "100eb2b0",
+   "100f9b20",
+   "100fa050",
+   "101131b0",
+   "10123eb0",
+   "1012b880",
+   "10148d00",
+   "1014e7b0",
+   "10157fa0",
+   "1019f960",
+   "1019fb10",
+   "101e3430",
+   "102197f0",
+   "1027b670",
+   "10291c80",
+   "1031b43c"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target); *out_eax = in_ea] | bare Guest pointer g[ rt_call_indirect(g, target); *out_eax = ;; return in_] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "1006cc40"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target) ;; return in_eax;] | bare Guest pointer g[e ;; return in_eax;] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "1006cc50"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_cpuid(g) ;; eax = in_eax ;; ebx = machine_ebx ;; ecx = in_e] | bare Guest pointer g[out_edx = edx ;; ecx = in_ecx ;; edx =] | waits: runtime helper rt_cpuid (the guest model, not our code)": [
+   "1006cce0",
+   "102ca6b0",
+   "102cd4b0",
+   "102e7517",
+   "102e755d",
+   "102f3ff0",
+   "102f5979"
+  ],
+  "offset N not typed on YmTask": [
+   "10072e00",
+   "100748f0"
+  ],
+  "offset N not typed on YmResourceFile": [
+   "10072ed0"
+  ],
+  "writes machine ecx": [
+   "100745e0"
+  ],
+  "an indirect bridge with a LITERAL target (COW_IMG(Nu)) survived: the site disagrees with the callee by more th ;; bridge target N declares N parameter type(s) for N argument(s): N accounted for by its N register out-paramete": [
+   "10080dc0",
+   "1011ed70",
+   "1011ff70",
+   "10127fa0",
+   "1013cec0",
+   "10156c30",
+   "10156cd0",
+   "1015b410",
+   "101a1fe0",
+   "101b8660",
+   "101c60e0",
+   "10236fe0",
+   "102435f0",
+   "102756c0",
+   "10287fd0",
+   "102a2210",
+   "102ced70",
+   "102d0250"
+  ],
+  "negative offset on self": [
+   "10084f00",
+   "1017abd0",
+   "10188ca0",
+   "10195160",
+   "101a0b50"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares eax0, ebp0, ebx0, edi0, esi0, ": [
+   "10085820"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg3, in_eax, in_ebx, in_ecx, ": [
+   "10095430"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target) ;; return in_eax; ] | bare Guest pointer g[ rt_call_indirect(g, target) ;; return in_eax; } *out_eax =] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "100964d0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares edx_after_call, in_ecx, out_ed": [
+   "100a1860",
+   "100a1ab0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_ecx, in_edi, in_edx": [
+   "100b7af0",
+   "101b7d00",
+   "102bd9e5"
+  ],
+  "callee N not native yet (cow_stdcall) ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_": [
+   "100cbde0"
+  ],
+  "the body reads the register esi with nothing declaring it before the use (a pass removed or never emitted its ": [
+   "100d7450"
+  ],
+  "guest plumbing left after rewrite: image global COW_IMG,guest call helper,guest call (tail call),bare Guest po ;; cow_stdcall(g, w.release_mutex, N, xi_ld32(XI_PTR(unsign] | guest call (tail call)[N(pnx_sp0 + (N))) ;; cow_tailcall(g, COW_IMG(CRT_ENDTHREAD), last, handles, e] | waits: call target w.release_mutex not resolvable ": [
+   "100d8520"
+  ],
+  "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled) ;; (cow_net_clock_total_ms(in_ecx, in_edx, XI_CAST(PnxNetClo]": [
+   "100dc120"
+  ],
+  "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled) ;; cow_net_clock_seconds(in_ecx) ;; return ;; return;]": [
+   "100dc130"
+  ],
+  "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled) ;; cow_net_clock_ms_accum(in_ecx) ;; return ;; return]": [
+   "100dc140"
+  ],
+  "hand-written model, a guest tell survived the crossing (rd32(, wr32(): the crossing knows COW_AS/offsetof/COW_": [
+   "100dc210"
+  ],
+  "guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image g ;; cow_thiscall(g, COW_IMG(] | guest call helper[COW_TEXT_VTABLE))) ;; cow_thiscall(g, COW_IMG(COW_TEXT_CLEAR), self, N) ;; c] | bare Guest pointer g[LE))) ;; cow_thiscall(g] | waits: call target COW_IMG(COW_TEXT_CLEAR) not resolvable (cow_thiscall) | call target COW_I": [
+   "10109180"
+  ],
+  "guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer  ;; count = cow_count_chain_1010e730(self) ;; if (count == 0u) ] | bare Guest pointer g[ stack_addr = cow_frame(g, (uint32_t)(uintptr_t)(pnx_sp0 + (N)), cou": [
+   "1010e730"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edx, in_esi, machine_edi, m": [
+   "10110f00",
+   "10253f80"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, xi_ld32(XI_PTR(unsigned char *, vtab] | bare Guest pointer g[ ;; rt_call_indirect(g, xi_ld32(XI_PTR(unsigned char *, vtable) + (N)));] | waits: runtime helper rt_call_indirect": [
+   "101185c0"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target) ;; return in_eax;] | bare Guest pointer g[) ;; return in_eax;] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "10118f30",
+   "102d8a7c"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg1, arg2, arg3, in_ecx, in_e ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_": [
+   "1011c080"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ecx, in_edi, in_edx, in_esi": [
+   "1011d640",
+   "102f2c9b"
+  ],
+  "a tail call to N cannot give this unit what it must return (the callee returns f64, this unit returns void)": [
+   "101232e0",
+   "10123450"
+  ],
+  "guest plumbing left after rewrite: guest call (tail call),bare Guest pointer g ~ left: guest call (tail call)[ ;; return cow_tailcall(g, arg_N, eax, ecx, edx); L_10123a0b: ; ] | bare Guest pointer g[ return cow_tailcall(g, a ;; if (ecx !=] | waits: guest call shape cow_tailcall (not modelled by this pass)": [
+   "10123970"
+  ],
+  "offset N not typed on CTkMsgWinData": [
+   "101271c0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares target_byte, ecx, edx, out_ecx": [
+   "10127990"
+  ],
+  "a rewrite of ours left unbalanced parentheses (line N: uint32_t ecx = buf + 8u));)": [
+   "101303e0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg1, arg2, in_eax, in_ecx, in": [
+   "10139b00"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target);] | bare Guest pointer g[e ;; rt_call_indirect(g, target);] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "1013f0d0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_eax, out_eax a": [
+   "10151bc0"
+  ],
+  "callee N not native yet (cow_fastcall) ;; callee N not native yet (cow_thiscall)": [
+   "101528a0"
+  ],
+  "writes machine ecx,edx": [
+   "10152b60"
+  ],
+  "callee N not native yet (cow_fastcall)": [
+   "10152be0"
+  ],
+  "writes machine edx": [
+   "10152ca0",
+   "10152d20",
+   "103133e3",
+   "10327fa6",
+   "103285e0"
+  ],
+  "guest plumbing left after rewrite: guest string helper (not modelled) ~ left: guest string helper (not modelle ;; cow_append_string(dst_start, src_start) ;; dst_]": [
+   "10155610"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg8, arg1, arg2, arg3, in_df, ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg9, arg1, arg2, arg3, in_df, ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg9, arg10, arg1, arg2, arg3,": [
+   "10159ff0"
+  ],
+  "bridge target N not native yet": [
+   "1015a670",
+   "1015dd50",
+   "10265900",
+   "10265910",
+   "10265920",
+   "1027dd90",
+   "102aa5a0"
+  ],
+  "an indirect bridge with a LITERAL target (COW_IMG(Nu)) survived: the site disagrees with the callee by more th ;; bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_eax, in_ecx, i": [
+   "10163400"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_ ;; offset N not typed on KO": [
+   "10169b40",
+   "1016a990"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_": [
+   "1016e930",
+   "102750b0"
+  ],
+  "offset N not typed on KO": [
+   "10178250"
+  ],
+  "offset N not typed on VCalibrate2": [
+   "10178df0",
+   "101844c0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_ ;; negative offset on self": [
+   "10188e00",
+   "10189120"
+  ],
+  "offset N not typed on menu_textcol3": [
+   "10198d40"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares edx_in, out_edx and cal": [
+   "1019ad20"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_edx and the ca": [
+   "1019c580",
+   "1019c5b0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_eax, in_ecx, i": [
+   "1019d0e0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg2, in_eax, in_ecx, in_edx,  ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_esi, in_sf, machine_edi, ma ;; callee N not native yet (cow_call_regs)": [
+   "1019fd50"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares eax, edx, in_edx, r, ou": [
+   "101a0750"
+  ],
+  "SHIPS": [
+   "101a1580",
+   "102d2840"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_ime_owner_hwnd, cow_ime_query_composition): ": [
+   "101b3f70"
+  ],
+  "hand-written model, a guest tell survived the crossing (COW_IMG, rd32(): the crossing knows COW_AS/offsetof/CO": [
+   "101b40d0",
+   "101b4140",
+   "101b41f0"
+  ],
+  "hand-written model, a guest tell survived the crossing (COW_IMG): the crossing knows COW_AS/offsetof/COW_ADDR_": [
+   "101b41a0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_entry, self, in_eax": [
+   "101bb740"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_ecx, in_edx, in_esi": [
+   "101bc100"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self and the callee tak": [
+   "101c6c00",
+   "102bc620"
+  ],
+  "an indirect bridge with a LITERAL target (COW_IMG(Nu)) survived: the site disagrees with the callee by more th ;; bridge target N declares N input(s), the bridge hands N": [
+   "101d0c70",
+   "102c8522"
+  ],
+  "callee N not native yet (cow_thiscall_cdecl)": [
+   "101d4d90"
+  ],
+  "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled) ;; edi = cow_repne_scasb_zero(edi, &ecx) ;; xi_st16]": [
+   "101dd650"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares edi, esi, in_eax, in_ecx, in_e": [
+   "10200bb0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares eax, ecx, r, out_eax, out_ecx ": [
+   "1021d440"
+  ],
+  "no cow_fn_<e>(Guest*) body": [
+   "10247960",
+   "102480e0",
+   "102a2740"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_edi, in_esi, arg_N,": [
+   "10253870"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target) ;; return in_eax;] | bare Guest pointer g[t ;; return in_eax;] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "1025cb00"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, t); REGS_LOAD; } { uint32_t A = ] | bare Guest pointer g[STORE ;; rt_call_indirect(g, t); REGS_LOAD; } { uint32_t A = (uint32_t)(edi + ] | waits: runtime helper rt_call_indirec": [
+   "10260880"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_ ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_edx, in_esi, in_fsw": [
+   "1027ddb0",
+   "102dd629"
+  ],
+  "guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image g": [
+   "10281850"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target); }] | bare Guest pointer g[ rt_call_indirect(g, target); }] | waits: runtime helpe": [
+   "10285870"
+  ],
+  "guest plumbing left after rewrite: bare Guest pointer g ~ left: bare Guest pointer g[ = cow_fn_10285f20_norm(g ;; if (eax == 0u) { ret]": [
+   "10285f20"
+  ],
+  "the rewritten body declares edi_slot only inside a comment and uses it in code (a pass consumed a comment mark": [
+   "102a9f10"
+  ],
+  "guest plumbing left after rewrite: guest call helper,bare Guest pointer g ~ left: guest call helper[ cow_cdecl": [
+   "102abee0"
+  ],
+  "callee N not native yet (cow_call_regs)": [
+   "102ac050",
+   "102ac130",
+   "102ac3c0",
+   "102b30b0",
+   "10313820",
+   "1031418c",
+   "10314273",
+   "10316e30",
+   "1031f3d8",
+   "1031fc0a",
+   "103224e3",
+   "10322961",
+   "10325a60"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_eax, in_ecx, in_edi, in_edx": [
+   "102bea3f"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares pnx_st, pnx_top, pnx_fcw, out_ ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ecx, in_edi, in_edx, in_esi": [
+   "102beba8"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edi, in_edx, in_esi, in_of,": [
+   "102bf6a6"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg_N, arg_N, arg_N, arg_N, ar": [
+   "102c4e6e"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target) ;; return in_eax;] | bare Guest pointer g[m ;; return in_eax;] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "102cd450"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_esi, in_zf, machine_ebx, ma": [
+   "102d320f",
+   "102d481d",
+   "102d4efb"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, target) ;; return in_eax;] | bare Guest pointer g[ rt_call_indirect(g, target) ;; return in_eax;] | waits: runtime helper rt_call_indirect (the guest model, not our code)": [
+   "102d6280"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, (XI_GLOBAL(uint32_t, Nu)));] | bare Guest pointer g[ ;; rt_call_indirect(g, (XI_GLOBAL(uint32_t, Nu)));] | waits: runtime helper rt_call_indirect (the guest model, no": [
+   "102d715f"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_102d7c47_fcw_of, cow_rotation_axis_weight_m,": [
+   "102d7c47"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_call_indirect(g, (XI_GLOBAL(uint32_t, Nu)));] | bare Guest pointer g[ rt_call_indirect(g, (XI_GLOBAL(uint32": [
+   "102d7d49"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_102d8019_fcw_of, cow_vector3_cross_component": [
+   "102d8019"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_face_matrix_cross_component, cow_102d8161_fc": [
+   "102d8161"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru": [
+   "102d8f9b",
+   "102d902c"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_vector4_dot_product, cow_outer_diff_rows, co": [
+   "102da1d8"
+  ],
+  "hand-written model does not compile against our own headers: call to undeclared function 'fr_cw'; ISO C99 and ": [
+   "102da2b2"
+  ],
+  "an indirect bridge with a LITERAL target (COW_IMG(Nu)) survived: the site disagrees with the callee by more th ;; bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, in_edx, out_edx a ;; bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares self, out_edx and the c": [
+   "102df604"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ebx, in_edx, in_esi, in_fsw": [
+   "102dfeb9"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_cpuid(g) ;; const uint32_t result = (in_edx ] | bare Guest pointer g[1u ;; const uint32_t result = (in_edx & N] | waits: runtime helper rt_cpuid (the guest model, not our code)": [
+   "102e7421"
+  ],
+  "guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: ru ;; rt_cpuid(g) ;; if (in_eax >= Nu) {] | bare Guest pointer g[80000000u ;; if (in_eax >= Nu) { ] | waits: runtime helper rt_cpuid (the guest model, not our code)": [
+   "102e74df"
+  ],
+  "hand-written model, the adapter names N of the N definitions (cow_orient_trig_group, cow_group_address_or_null": [
+   "102e7f5a"
+  ],
+  "guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)": [
+   "102eb2c8",
+   "1031ad51",
+   "1031b180"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_cf, in_df, in_eax, in_ebp, ": [
+   "102ec7ae"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ecx, in_edx, arg_N, out_ebp": [
+   "102f7fe0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg1, arg2, in_eax, in_ecx, in ;; callee N reads/writes machine registers (n_in N, n_outs N): the callee declares in_ecx, in_edx, arg_N, out_ebp": [
+   "102f8262"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg6, arg7, arg8, in_eax, in_e": [
+   "10306377"
+  ],
+  "hand-written model, a guest tell survived the crossing (rd16(, rd32(, wr32(): the crossing knows COW_AS/offset": [
+   "10306a9d"
+  ],
+  "guest plumbing left after rewrite: image global COW_IMG,guest call helper,bare Guest pointer g ~ left: image g ;; if (xi] | guest call helper[) ;; total = (int32_t)cow_cdecl(g, COW_IMG(SELECT_NCOLORS), N, cinfo, ncolors)] | bare Guest pointer g[al = (int32_ ;; if ] | waits: call target COW_IMG(SELECT_NCOLORS) not resolvable (cow_cdecl) | call target xi_ld32(XI_PTR(unsi": [
+   "10307b3c"
+  ],
+  "writes machine c1,c2,c3": [
+   "10312cf2"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg4, arg1, arg3, ebp, ecx, ed ;; callee N not native yet (cow_tailcall)": [
+   "1031383d",
+   "10316e4d"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg_N, out_edx and callee para": [
+   "1031454a"
+  ],
+  "hand-written model, a guest tell survived the crossing (COW_IMG, wr32(): the crossing knows COW_AS/offsetof/CO": [
+   "103165a8"
+  ],
+  "guest plumbing left after rewrite: guest call (tail call),vendor helper call (not modelled),bare Guest pointer ;; return cow_tailcall(g, xi_ld32(XI_PTR(unsigned char *, in_edx +] | vendor helper call (not modelled)[ in_ebp)  ;; cow_fxam(g, xin0) ;; xi_st32(XI_PTR(unsigned char *, i] | bare Guest pointer g[+ (-N)) ;; xi_st32(XI_PTR(unsigned char *, in_ebp) + ] | waits: guest call shape cow_tailcall (not modelled by this pass)": [
+   "1031af50",
+   "1031afb7"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares arg4, arg1, arg3, ebp, ecx, ed": [
+   "1031b22b"
+  ],
+  "x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule N)": [
+   "1031b269",
+   "1031de3a",
+   "1031e7e6",
+   "1031ea9e"
+  ],
+  "caller word sp0+N used as both double and uint32_t": [
+   "1031b30c",
+   "1031f6a5"
+  ],
+  "caller word sp0+N used as both uint32_t and double": [
+   "1031dfe0"
+  ],
+  "callee N reads/writes machine registers (n_in N, n_outs N): the callee declares ecx, in_eax, old_ebx, out_ebx ": [
+   "103217d0"
+  ],
+  "bridge target N reads/writes machine registers (n_in N, n_outs N): the callee declares in_edi, in_edx, in_esi,": [
+   "1032433b"
+  ]
+ }
+}

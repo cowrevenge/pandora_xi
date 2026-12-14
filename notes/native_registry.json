@@ -79514,6 +79514,27 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10084f00": {
+  "arg_types": [
+   "struct YmResource *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmResource_fn_10084f00_10084f00.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YmResource_fn_10084f00",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10084f20": {
   "arg_types": [
    "struct YmResource *",
@@ -223534,6 +223555,29 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "1017abd0": {
+  "arg_types": [
+   "struct CYyObject *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CYyObject_fn_1017abd0_1017abd0.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CYyObject_fn_1017abd0",
+  "ret": "u32",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "1017ac40": {
   "arg_types": [
    "struct VCalibrate2 *",
@@ -226652,6 +226696,35 @@
   "n_plain": 0,
   "n_stack": 2,
   "name": "XiZone_fn_10188b70",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10188ca0": {
+  "arg_types": [
+   "struct XiZone *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "XiZone_fn_10188ca0_10188ca0.h",
+  "n_in": 5,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "XiZone_fn_10188ca0",
   "ret": "void",
   "self": true,
   "typed_class": true,
@@ -234365,6 +234438,40 @@
   "name": "FsConfig_FsConfig_deleting_dtor",
   "ret": "void",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10195160": {
+  "arg_types": [
+   "uint32_t",
+   "struct FsConfig *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "FsConfig_FsConfig_vector_deleting_dtor_10195160.h",
+  "n_in": 11,
+  "n_outs": 5,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "FsConfig_FsConfig_vector_deleting_dtor",
+  "ret": "u32",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },
@@ -242581,6 +242688,26 @@
   "name": "FsFepPalette_fn_101a0b30",
   "ret": "void",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "101a0b50": {
+  "arg_types": [
+   "struct FsFepPalette *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsFepPalette_fn_101a0b50_101a0b50.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "FsFepPalette_fn_101a0b50",
+  "ret": "u32",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },

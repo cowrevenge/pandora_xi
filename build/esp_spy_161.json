@@ -1,0 +1,486 @@
+{
+ "1000d6e0": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x228u - ((eax * 2u + 5u & 0xffffff00u) | (eax * 2u + 5u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1000dad0": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x1048u - ((t4 + 3u & 0xffffff00u) | (t4 + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1000de80": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x10u - ((t4 + 3u & 0xffffff00u) | (t4 + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1000ef30": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x2020u - ((eax * 2u + 5u & 0xffffff00u) | (eax * 2u + 5u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1000fa80": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x120u - ((t10 + 3u & 0xffffff00u) | (t10 + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10030f30": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1006bf60": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = esp;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10152150": {
+  "sites": [
+   2776
+  ],
+  "lines": [
+   "uint32_t esp = sp0, eax, ecx, edx = g->edx;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "101c4d80": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = t.calls;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "102429a0": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "edi = ecx * 0x30u + sp1 - 0x60u;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1027c8d0": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = stack_arg_addr - 20u;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "102da847": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x40cu - (eax + 3u & 0xfffffffcu);"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "102dad00": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0xcu - (edi + 3u & 0xfffffffcu);"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "102e70d7": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0xa8u - (eax + 3u & 0xfffffffcu);"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "102e71e7": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0xa8u - (eax + 3u & 0xfffffffcu);"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "102f4c8d": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x128u - (eax + 3u & 0xfffffffcu);"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "102fb8c0": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "cf = sp1 < 0xa0u;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10315136": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10315da2": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "103161a8": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2 + 4u;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1031629f": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "103164b6": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1031edea": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x3cu - ((ebx * 2u + 3u & 0xffffff00u) | (ebx * 2u + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1031eefe": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1031efb2": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10320813": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x38u - ((eax * 2u + 3u & 0xffffff00u) | (eax * 2u + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10320910": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10321379": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "103214e6": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2 - 4u;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10321738": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10321740": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = esp;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1032179f": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10321868": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2 - 4u;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "103218d6": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2 - 4u;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10323e15": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x3cu - ((eax + 3u & 0xffffff00u) | (eax + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10323f05": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10323f62": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "103266a5": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x34u - ((eax + 3u & 0xffffff00u) | (eax + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10326762": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "103267b8": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x34u - ((eax * 2u + 3u & 0xffffff00u) | (eax * 2u + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "1032687b": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "103268d6": {
+  "sites": [
+   2798
+  ],
+  "lines": [
+   "sp2 = sp0 - 0x50u - ((eax * 2u + 3u & 0xffffff00u) | (eax * 2u + 3u & 0xfcu));"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10326a91": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ },
+ "10326b00": {
+  "sites": [
+   2752
+  ],
+  "lines": [
+   "g->esp = sp2;"
+  ],
+  "rendered": false,
+  "why": "g->esp used beyond a push or a slot (the walk could not place it either)",
+  "tells": null
+ }
+}
