@@ -1,0 +1,1551 @@
+{
+ "1004a980": {
+  "callees": [
+   [
+    "100152c0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10021ba0",
+    "in_eax,in_fswx,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1003c7d0",
+    "in_eax,in_ebx,in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1003de80",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1003df10",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1003e0d0",
+    "in_ecx,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_ecx,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1003e500",
+    "in_ecx,in_edx,pnx_st,pnx_top,pnx_fcw,out_ecx,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10044c40",
+    "in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10044f10",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10047bb0",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100496f0",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004a870",
+    "in_ecx,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ecx,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e200",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e220",
+    "in_eax,in_ecx,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e310",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e380",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e3d0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e3e0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e440",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e450",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e4a0",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e4e0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e530",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e570",
+    "in_edx,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e5c0",
+    "in_edx,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e620",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1004e630",
+    "in_ecx,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ecx,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100544d0",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10054500",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100546f0",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100547a0",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10312cd0",
+    "in_eax,pnx_st,pnx_top,pnx_fcw,out_eax",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1047cf7c",
+    "no registry entry",
+    "",
+    ""
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x1004a870 reads/writes machine registers (n_in 4, n_outs 3): the callee declares in_ecx, in_edx, in_esi, in_fswx, arg_0x4, arg_0xc, pnx_st, pnx_top, pnx_fcw, out_eax, out_ecx, out_edx and call",
+  "caller_x87_use": true
+ },
+ "1004e8d0": {
+  "callees": [
+   [
+    "1003c7d0",
+    "in_eax,in_ebx,in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10044c40",
+    "in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10044d40",
+    "pnx_entry,in_eax,in_ebp,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10044f10",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10047960",
+    "pnx_entry,in_eax,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100496f0",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052820",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052a00",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052a40",
+    "in_eax,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052a50",
+    "in_eax,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052b70",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052b80",
+    "in_eax,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052b90",
+    "in_eax,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10052d20",
+    "in_eax,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100530a0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100530b0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10053e60",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10056160",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10064010",
+    "pnx_entry,in_eax,in_ebx,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1006bf60",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "1006bf80",
+    "in_eax,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1006bfd0",
+    "in_eax,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1047cf7c",
+    "no registry entry",
+    "",
+    ""
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x1003e630 reads/writes machine registers (n_in 0, n_outs 1): the callee declares eax_in, edx_in, out_edx and callee parameter eax_in is neither a register slot we model nor a call argument; ca",
+  "caller_x87_use": true
+ },
+ "10057fb0": {
+  "callees": [
+   [
+    "1001e780",
+    "in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ecx,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10021280",
+    "in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100496f0",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100538e0",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10053a00",
+    "in_af,in_cf,in_ebp,in_ebx,in_edi,in_edx,in_esi,in_fswx,in_of,in_pf,in_sf,in_zf,pnx_st,pnx_top,pnx_fcw,out_af,out_cf,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi,out_of,out_pf,out_sf,out_zf",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10053e60",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10056bb0",
+    "in_eax,in_ecx,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10057fb0",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "1005dff0",
+    "in_eax,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e170",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e4a0",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "1005e4b0",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "1005e4c0",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "1005e550",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e570",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e590",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e5b0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e620",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e660",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e790",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005e890",
+    "in_ecx,in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1005fa20",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10060940",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100615b0",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10062de0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100683f0",
+    "in_df,in_ebx,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100685f0",
+    "in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10068890",
+    "in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10068ae0",
+    "in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10068ce0",
+    "in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10068ef0",
+    "pnx_entry,in_eax,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10068f80",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10069010",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100690a0",
+    "in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10069130",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100691c0",
+    "in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1006bf60",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "100748f0",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "10085e40",
+    "pnx_entry,in_eax,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100aa940",
+    "in_ebx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100abea0",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100c3bc0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100c3bd0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100c8bb0",
+    "pnx_entry,in_eax,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100cdd60",
+    "in_ebp,in_ebx,in_edx,in_esi,in_of,in_pf,in_sf,in_zf,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100ce180",
+    "pnx_entry,in_eax,in_ecx,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ecx,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10186fe0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10186ff0",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x1005e4a0 not native yet (cow_thiscall); callee 0x1005e4a0 not native yet (cow_thiscall_cdecl); callee 0x1005e4b0 not native yet (cow_thiscall); callee 0x1005e4c0 not native yet (cow_thiscall)",
+  "caller_x87_use": true
+ },
+ "100cbde0": {
+  "callees": [
+   [
+    "10027b80",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10027bd0",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10027c20",
+    "in_edx,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100282c0",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1002b6e0",
+    "pnx_entry,in_df,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10033ea0",
+    "in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebx,out_ecx,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100843b0",
+    "in_fswx,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100cb4e0",
+    "pnx_entry,in_df,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100cce60",
+    "in_ecx,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ecx,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100d54c0",
+    "pnx_entry,in_eax,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100d5b10",
+    "pnx_entry,in_eax,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "100d6d30",
+    "in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebx,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "102d8019",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x102d8019 not native yet (cow_stdcall); callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we",
+  "caller_x87_use": true
+ },
+ "1011c080": {
+  "callees": [
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x1011c1f0 reads/writes machine registers (n_in 2, n_outs 2): the callee declares arg1, arg2, arg3, in_ecx, in_edx, out_eax, out_edx and callee parameter arg2 is neither a register slot we mode",
+  "caller_x87_use": true
+ },
+ "10169b40": {
+  "callees": [
+   [
+    "1016c390",
+    "in_eax,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "1016a990": {
+  "callees": [
+   [
+    "1016c390",
+    "in_eax,in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "1016e930": {
+  "callees": [
+   [
+    "1016d580",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": true,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1016dfd0",
+    "in_eax,in_fswx,pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1016f0e0",
+    "pnx_entry,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1016fa20",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "10188e00": {
+  "callees": [
+   [
+    "10017100",
+    "pnx_st,pnx_top,pnx_fcw",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "10189120": {
+  "callees": [
+   [
+    "101892b0",
+    "in_edx,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "102750b0": {
+  "callees": [
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "103291ac",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "103292ec",
+    "no registry entry",
+    "",
+    ""
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "1027ddb0": {
+  "callees": [
+   [
+    "102750b0",
+    "no registry entry",
+    "",
+    ""
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10316efb",
+    "in_ebp,in_ebx,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "102beba8": {
+  "callees": [
+   [
+    "102c20d9",
+    "pnx_entry,in_cf,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,in_of,in_pf,in_sf,in_zf,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_ecx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "1031731c",
+    "pnx_entry,in_eax,in_ecx,in_edi,in_edx,in_esi,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "102dd629": {
+  "callees": [
+   [
+    "10311c6c",
+    "pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "10316efb",
+    "in_ebp,in_ebx,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edx,out_esi",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x10311c6c reads/writes machine registers (n_in 0, n_outs 1): the callee declares pnx_st, pnx_top, pnx_fcw, out_edx and callee reads x87 state we do not model (pnx_fcw declared uint32_t, and it",
+  "caller_x87_use": true
+ },
+ "102f2c9b": {
+  "callees": [
+   [
+    "102f21af",
+    "in_eax,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "102f22ef",
+    "in_fcw,out_fcw",
+    {},
+    "x87_rewrite"
+   ],
+   [
+    "102f2331",
+    "in_eax,in_ebp,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_edx",
+    {
+     "pnx_fcw": false,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ],
+   [
+    "102f2730",
+    "pnx_entry,in_df,in_eax,in_ebp,in_ebx,in_ecx,in_edi,in_edx,in_esi,in_fswx,pnx_st,pnx_top,pnx_fcw,out_eax,out_ebp,out_ebx,out_edi,out_edx,out_esi",
+    {
+     "pnx_fcw": true,
+     "pnx_st": false,
+     "pnx_top": false
+    },
+    "x87_rewrite"
+   ]
+  ],
+  "fcw_call101_today": false,
+  "why": "callee 0x102f2730 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_ecx, in_edi, in_edx, in_esi, in_fswx, machine_eax, machine_ebx, machine_edi, machine_esi, arg_0x4, arg_0x8,",
+  "caller_x87_use": true
+ }
+}

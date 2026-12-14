@@ -2264,6 +2264,24 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                 notes.append('gives the callee 0u for pnx_fcw: its own unit never reads it outside the '
                              'declaration, so the value cannot reach a branch, a store or a return')
                 continue
+            # PASS 163: the pnx_ spelling of the fact pass 101 already acts on for in_fcw (:2115).
+            # The callee declares the control word BY VALUE and its own unit reads it, so 0u would be
+            # a guess - but if this unit is on the x87 path (caller_fcw) then its own signature
+            # carries pnx_fcw, seeded by the shim from g->fcw, and THAT is what to hand down: the
+            # machine has one control word, so the callee sees the control word its caller had. The
+            # arm sits AFTER the proved-unused arm so a callee that never reads the word keeps the
+            # 0u text it ships with today, and it requires the callee's header to declare the slot as
+            # a value: a pointer means the callee WRITES it, which is the scratch-local question
+            # above. Anything else still refuses.
+            if (pn == 'pnx_fcw' and caller_fcw and _ty.strip()
+                    and not _ty.rstrip().endswith('*')):
+                vals.append('pnx_fcw')
+                notes.append(
+                    'gives the callee its %s from the own pnx_fcw of this unit: it declares the control '
+                    'word by value (%s) and reads it, and this unit is on the x87 path, so the word '
+                    'passed is the one the shim seeded from g->fcw (the machine has one control word, so '
+                    'the callee sees the control word its caller had)' % (pn, _ty.strip()))
+                continue
             return None, ('callee reads x87 state we do not model (%s declared %s%s)'
                           % (pn, _ty.strip() or 'an unknown type',
                              '' if pn != 'pnx_fcw' else ', and it reads it'))

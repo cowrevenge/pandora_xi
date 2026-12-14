@@ -4,43 +4,43 @@
 
 ## Pandora XI: 97.5% native, 22.6% judged gold
 
-x64 DLL: LINKED (22,644 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,152 units on disk)
+x64 DLL: LINKED (22,656 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,156 units on disk)
 
 ```
-native   ####################  97.5%  20,974 / 21,505 functions
+native   ####################  97.5%  20,978 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,974 | 97.5% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,978 | 97.5% |
 | of which judged gold | 4,852 | 23.1% |
-| compiled x64, not judged yet | 16,300 | 75.8% |
+| compiled x64, not judged yet | 16,304 | 75.8% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 531 | 2.5% |
+| still vendor lift, not native yet | 527 | 2.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,152 |
-| Registry entries (what nativeize shipped) | 21,152 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,156 |
+| Registry entries (what nativeize shipped) | 21,156 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,355 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 382,894 |
+| HAZARDS.csv rows | 383,210 |
 
-Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest plumbing left after rewrite 44 | guest call: bridge target not native yet 43 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | x87 opcode not modelled 19 | writes [sp0], the return address 13
+Biggest blockers (top 6, units each, from live_refusals_91.csv): guest plumbing left after rewrite 45 | esp used beyond a push or a slot 44 | guest call: bridge target not native yet 43 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | writes [sp0], the return address 13 | callee 0x10080dc0 not native yet (cow_cdecl) 7
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 161: deref() disagreed with itself. The pointer-parameter branch (:5176) already emits a NEGATIVE offset as *(T *)((char *)(p) - N) with a hazard and the written reasoning that the judge decides the claim; the typed-self branch (:5153) still said return None, negative offset on self. Gave self the same treatment, T from OPC (the width the access means, never wider), hazard naming the bytes-below-the-object claim; the &self-K subobject-address case still refuses with its own sentence so the census can tell them apart. +5 native, x64 errors 0, +5 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 162: the register gate was right, the ordering was ours. build/undecl2_162.py dumped the text AT the refusal (PNX_DUMP lives downstream, so the first probe saw nothing) and all 7 rows blamed by "the body reads the register X with nothing declaring it before the use" have one shape: the USE line is a call THIS station rewrote (XI_CAST/, xi_ld*_, &pnx_callee_) and the DECL line below it is a plain binding of that register. Lift the binding above the call, but only where it cannot change what it reads: 6 fail-closed guards. +3 native, x64 errors 0, +3 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,152 ok / 0 fail, x86 21,152 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,156 ok / 0 fail, x86 21,156 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
 

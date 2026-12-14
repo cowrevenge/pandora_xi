@@ -1,0 +1,153 @@
+{
+ "population": [
+  "1004a980",
+  "1004e8d0",
+  "10057fb0",
+  "100cbde0",
+  "1011c080",
+  "10169b40",
+  "1016a990",
+  "1016e930",
+  "10188e00",
+  "10189120",
+  "102750b0",
+  "1027ddb0",
+  "102beba8",
+  "102dd629",
+  "102f2c9b"
+ ],
+ "gained": [
+  "10188e00",
+  "10189120",
+  "102750b0",
+  "102f2c9b"
+ ],
+ "free": [],
+ "held": [
+  "1004a980",
+  "1004e8d0",
+  "10057fb0",
+  "100cbde0",
+  "1011c080",
+  "10169b40",
+  "1016a990",
+  "1016e930",
+  "1027ddb0",
+  "102beba8",
+  "102dd629"
+ ],
+ "off_not_clause": [],
+ "shape": {
+  "10188e00": {
+   "notes": [
+    "0x10311c6c: gives the callee its pnx_fcw from the own pnx_fcw of this unit: it declares the control word by value (uint32_t) and reads it, and this unit is on the x87 path, so the word passed is the one the shim seeded from g->fcw (the machine has one control word, so the callee sees the control word its caller had)"
+   ],
+   "call_lines": [
+    "void XiZone_fn_10188e00(uint32_t pnx_entry, struct XiZone *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)",
+    "t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);",
+    "t19 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);",
+    "t23 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);"
+   ]
+  },
+  "10189120": {
+   "notes": [
+    "0x10311c6c: gives the callee its pnx_fcw from the own pnx_fcw of this unit: it declares the control word by value (uint32_t) and reads it, and this unit is on the x87 path, so the word passed is the one the shim seeded from g->fcw (the machine has one control word, so the callee sees the control word its caller had)"
+   ],
+   "call_lines": [
+    "void XiZone_fn_10189120(struct XiZone *self, uint32_t arg4, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0xd, uint32_t arg_0xe, uint32_t arg_0xf, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)",
+    "t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);",
+    "t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);",
+    "t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);"
+   ]
+  },
+  "102750b0": {
+   "notes": [
+    "0x10311c6c: gives the callee its pnx_fcw from the own pnx_fcw of this unit: it declares the control word by value (uint32_t) and reads it, and this unit is on the x87 path, so the word passed is the one the shim seeded from g->fcw (the machine has one control word, so the callee sees the control word its caller had)"
+   ],
+   "call_lines": [
+    "uint32_t sqTimerNow(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)",
+    "t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);"
+   ]
+  },
+  "102f2c9b": {
+   "notes": [
+    "0x102f22ef: gives the callee its in_fcw from the own pnx_fcw of this unit: the unit calls a callee that reads the control word into a store, so x87_state carries that word in, seeded by the shim from g->fcw, and the callee sees the control word its caller had (declared uint32_t)",
+    "0x102f2730: gives the callee its pnx_fcw from the own pnx_fcw of this unit: it declares the control word by value (uint32_t) and reads it, and this unit is on the x87 path, so the word passed is the one the shim seeded from g->fcw (the machine has one control word, so the callee sees the control word its caller had)"
+   ],
+   "call_lines": [
+    "uint32_t EncodeDXT1(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)",
+    "(D3DX_dxtn_fpu_set_truncate(XI_CAST(unsigned char *, ecx), pnx_fcw, &pnx_fcw), 0u);",
+    "t48 = (OptimizeRGB(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-724)), t47, in_ecx, edi, in_edx, esi, in_fswx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), ebx, edi, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-724)), t47, &pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);",
+    "(D3DX_dxtn_fpu_set_truncate(XI_CAST(unsigned char *, ecx), pnx_fcw, &pnx_fcw), 0u);"
+   ]
+  }
+ },
+ "predicate": {
+  "pass": true,
+  "row": "10188e00",
+  "callee_asks": [
+   {
+    "callee": "10017100",
+    "declared": "uint32_t",
+    "is_pointer": false,
+    "proved_unused": true
+   },
+   {
+    "callee": "10311c6c",
+    "declared": "uint32_t",
+    "is_pointer": false,
+    "proved_unused": false
+   }
+  ],
+  "caller_header_names_pnx_fcw": true,
+  "arm_admissible": [
+   "10311c6c"
+  ],
+  "no_case_proved_unused": [
+   "10017100"
+  ],
+  "no_case": "callee 10017100 proved_unused=True -> the shipping path answers 0u (the arm below it cannot be reached)"
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 0,
+  "moved": []
+ },
+ "no_drift": {
+  "sampled": 40,
+  "differ": [
+   "101c77b0",
+   "10037dd0"
+  ]
+ },
+ "compile": {
+  "10188e00": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "10189120": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "102750b0": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "102f2c9b": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  }
+ }
+}
