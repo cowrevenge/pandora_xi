@@ -1,0 +1,45 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019d0e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "FsShortcutConfigMenuSubA_do_YmSePlayBeep_1019d0e0.h"
+#include "FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc_1019c820.h"
+#include "YmSePlayBeep_10037c50.h"
+
+void FsShortcutConfigMenuSubA_do_YmSePlayBeep(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+{
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint8_t bVar1;
+    bVar1 = xi_ld8(XI_PTR(unsigned char *, param_1) + (40));
+      if (bVar1 == 0) {
+        return;
+      }
+      if ((1 < bVar1) && (bVar1 < 0xc)) {
+    switchD_1019d114_caseD_47:
+        (YmSePlayBeep(XI_CAST(unsigned char *, param_1), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        xi_st8(XI_PTR(unsigned char *, param_1) + (40), (uint8_t)(0));
+        return;
+      }
+      switch(bVar1) {
+      case 0x47:
+      case 0x48:
+      case 0x49:
+      case 0x4b:
+      case 0x4c:
+      case 0x4d:
+      case 0x4f:
+      case 0x50:
+      case 0x51:
+      case 0x52:
+        goto switchD_1019d114_caseD_47;
+      default:
+        (FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        xi_st8(XI_PTR(unsigned char *, param_1) + (40), (uint8_t)(0));
+        return;
+      }
+/* COW_LIFTED END */
+}

@@ -1,0 +1,37 @@
+"""PASS 171 release, run as ONE process so the registry write cannot be half-lost.
+
+The first release attempt fired install_127 once per entry from a PowerShell foreach and the shell died partway:
+eight pairs of unit files landed under src/native but only 1004e8d0 reached the json.dump at the end of
+install_127's loop, because that dump runs after the file writes and a killed process leaves the registry
+untouched. install_127 also refuses an entry it already sees on disk ('already installed'), so the pairs were
+deleted and this driver re-runs them in one invocation with no pipeline in front of them.
+"""
+import os
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+ENTRIES = ['10151bc0', '10163400', '1019c580', '1019c5b0', '1019d0e0', '101bb740', '101c6c00', '102bc620']
+LOG = os.path.join(HERE, 'rel171.log')
+
+if '--start' in sys.argv:
+    if os.path.exists(LOG):
+        os.remove(LOG)
+    fh = open(LOG, 'w', encoding='utf-8', errors='replace')
+    cmd = [sys.executable, os.path.join(HERE, 'install_127.py')] + ENTRIES + ['--write']
+    proc = subprocess.Popen(cmd, stdout=fh, stderr=subprocess.STDOUT, cwd=ROOT,
+                            env=dict(os.environ, TAG='171', PYTHONIOENCODING='utf-8'),
+                            creationflags=0x08000000)
+    open(os.path.join(HERE, 'rel171.pid'), 'w').write(str(proc.pid))
+    print('started', proc.pid)
+else:
+    pid = int(open(os.path.join(HERE, 'rel171.pid')).read().strip())
+    alive = str(pid) in subprocess.run(['tasklist', '/FI', 'PID eq %d' % pid],
+                                       capture_output=True, text=True).stdout
+    print('pid %d alive=%s' % (pid, alive))
+    if os.path.exists(LOG):
+        print(open(LOG, encoding='utf-8', errors='replace').read()[-4000:])
+    if not alive:
+        print('FINISHED')
+

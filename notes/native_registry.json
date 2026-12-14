@@ -200789,6 +200789,28 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "10151bc0": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkTrade_CTkTrade_OnTargetLost_10151bc0.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 1,
+  "name": "CTkTrade_CTkTrade_OnTargetLost",
+  "ret": "u32",
+  "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10151bf0": {
   "arg_types": [
    "uint32_t *",
@@ -216917,6 +216939,28 @@
   "n_plain": 2,
   "n_stack": 0,
   "name": "password_window_open_set_member_helper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10163400": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "Gfx_DrawSolidRect2D_10163400.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "Gfx_DrawSolidRect2D",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -240334,6 +240378,25 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1019c580": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_11d0_wrapper_1019c580.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_11d0_wrapper",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "1019c590": {
   "arg_types": [
    "uint32_t",
@@ -240348,6 +240411,25 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "TextInputFiles_GetSetting41",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "1019c5b0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "pol_viewer_api_slot_11f0_wrapper_1019c5b0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "pol_viewer_api_slot_11f0_wrapper",
   "ret": "void",
   "self": false,
   "typed_class": false,
@@ -240822,6 +240904,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "1019d0e0": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "FsShortcutConfigMenuSubA_do_YmSePlayBeep_1019d0e0.h",
+  "n_in": 3,
+  "n_outs": 0,
+  "n_plain": 2,
+  "n_stack": 0,
+  "name": "FsShortcutConfigMenuSubA_do_YmSePlayBeep",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "1019d150": {
   "arg_types": [
@@ -258689,6 +258791,30 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "101bb740": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "FsWordCompletion_SetupActive_101bb740.h",
+  "n_in": 7,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "FsWordCompletion_SetupActive",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "101bb7a0": {
   "arg_types": [
    "uint32_t",
@@ -266180,6 +266306,26 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101c6c00": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "XiTextInputManager_do_read_members_101c6c00.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "XiTextInputManager_do_read_members",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
  },
  "101c6c30": {
   "arg_types": [
@@ -416104,6 +416250,26 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "sqshQuadMeshCalcVertexIndices_logic_small_m",
+  "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "102bc620": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "sqshQuadMeshCalcVertexIndices_logic_small_n_102bc620.h",
+  "n_in": 4,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_n",
   "ret": "void",
   "self": false,
   "typed_class": false,

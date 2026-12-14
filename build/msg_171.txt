@@ -1,0 +1,50 @@
+Pass 171: the callee says what its OBJECT is, so a caller with no object can still hand one over (+8 native)
+
+Class: the refusal in tools/nativeize.py fill_reg_tail (:2174), "the callee takes an object (self) and the
+caller names none". Nine live census rows sat on it. The arm's instinct is right (an object we cannot name is
+not something to invent) but it asked the WRONG PARTY: whether a value is the object is a fact about the
+CALLEE, and the callee states it.
+
+Evidence, measured with two hand-read known answers asserted first (build/selfsrc171.py):
+  void cow_fn_101c68e0(Guest* g, uint32_t self)  adapter: cow_fn_101c68e0(g, g->ecx)            -> ecx
+  void cow_fn_102bc4c0(Guest* g, uint32_t self)   adapter: const uint32_t self = rd32(sp0 + 4u)  -> a pushed word
+Two vendor conventions answer in two shapes - a RISE unit says it inside cow_fn, a CONVEYOR unit in the
+adapter. Eight of nine callees name ecx; the ninth names the word the caller pushed at [esp+0x4]. All nine
+sites are bridges. build/selftype171.py then answered the question that decides the emitted C: every installed
+callee DECLARES its object a POINTER (unsigned char * x8, struct XiTextInputManager * x1), because that is how
+the station natives an object, and the installed body uses it as a host address (xi_ld32(self + (112))).
+
+Rule (build/patch_object171.py, 2 hunks):
+  * callee_object_is_register_snapshot(callee_entry) - module level so the control interrogates the SHIPPING
+    predicate. Asks both shapes (the assignment via callee_param_sources, restricted to the callee's own
+    declared parameters, and the adapter call at the position the signature declares for the object) and
+    accepts only a fullmatch of g-><one of the seven GPRs>. Compound rhs, load, unaligned word, x87 -> None,
+    and the row keeps refusing with the reason recorded.
+  * the arm sits BEHIND the caller's own self/this lookup, so every unit shipping today keeps its exact text.
+    The register value comes from pass 57A _machine_reg_input, which registers in_<reg> on THIS caller and
+    refuses if the caller declares or assigns that register - the same claim an in_<reg> position already has
+    to satisfy, made by the same code. A cdecl callee whose first pushed word IS the object is served by the
+    pass-93 authority callee_param_frame_offset plus the word this site pushed at element N/4-1 (the pass-58
+    reading; last pushed is first argument, vendor layout/cow_call.h). The type is the callees: a pointer
+    declaration crosses an integer value with XI_CAST(T, v), the crossing conv_args already makes at :5973.
+
+The defect the control caught: the first release gained NOTHING - every row raised NameError(name
+_is_ptr_expr is not defined). It exists at :4612 but INSIDE the station's giant def (~:3892), so the
+module-level fill_reg_tail cannot see it. REACHABILITY IS PART OF A RULE. The replacement
+_obj171_plain_value says yes only to a plain identifier or an integer literal, and a value that is already
+XI_CAST/XI_PTR/XI_GLOBAL goes over UNCAST, because re-casting a host pointer through XI_CAST adds the base
+twice - the failure that compiles. Second instrument fix: the population arm filtered other-mechanism against
+the STALE census and condemned a legitimate ship (0x10163400); it now reads the LIVE OFF refusal, and EXTRA
+asks the safety question that matters (shipped with no callee statement).
+
+Control build/control_object171.py, seven arms all PASS: 8 gained, MISSED none, EXTRA none, 1 still held;
+attributable (OFF = the patch's own hunks reversed in memory); shape (each object re-proved by the shipping
+helpers, incl. pushed word at [esp+0x4] proved by callee 0x102bc4c0); predicate (8 YES on hand-read callees,
+NO on the pushed-word callee, a missing lift, a malformed key, None); can-fail 70 rows identical; no-drift 48
+units byte-identical; compile 8/8 ok at x64 AND x86. Emitted lines read back, not just compiled:
+  CTkTrade_TradeCancel(XI_CAST(unsigned char *, in_ecx), 0u, &pnx_callee_eax);
+  XiTextInputManager_XiTextInputManager_read_members(XI_CAST(struct XiTextInputManager *, in_ecx));
+
+Booked 8 units native: 10151bc0, 10163400, 1019c580, 1019c5b0, 1019d0e0, 101bb740, 101c6c00, 102bc620.
+notes/PASS171_LISTED.csv empty; registry invariant held (21,190 files == 21,190 records, 0 orphans). Kept
+refusing: 0x102df604 - an indirect bridge with a LITERAL target, raised before arguments are converted.

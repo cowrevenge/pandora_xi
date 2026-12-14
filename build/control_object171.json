@@ -1,0 +1,87 @@
+{
+ "pass": true,
+ "arms": {
+  "population": {
+   "pass": true,
+   "notes": [
+    "gained (8): 10151bc0 10163400 1019c580 1019c5b0 1019d0e0 101bb740 101c6c00 102bc620",
+    "the evidence says this rule should fire on (7): 10151bc0 1019c580 1019c5b0 1019d0e0 101bb740 101c6c00 102bc620",
+    "MISSED (evidence present, row did not ship): none",
+    "EXTRA / shipped with NO callee statement behind it: none",
+    "shipped although the STALE census named another mechanism (the station disagrees with the snapshot): 10163400",
+    "still held (1):",
+    "102df604: on=False off=False  an indirect bridge with a LITERAL target (COW_IMG(0x102de39fu)) survived: the site disagrees with the callee by more than the over"
+   ]
+  },
+  "attributable": {
+   "pass": true,
+   "notes": [
+    "every gained row was refused OFF by the clause itself"
+   ]
+  },
+  "shape": {
+   "pass": true,
+   "notes": [
+    "10151bc0: object from in_ecx proved by callee 0x10151340",
+    "10163400: object from in_ecx proved by callee 0x10009920",
+    "1019c580: object from in_ecx proved by callee 0x103113c6",
+    "1019c5b0: object from in_ecx proved by callee 0x10311408",
+    "1019d0e0: object from in_ecx proved by callee 0x1019c820",
+    "101bb740: object from in_ecx proved by callee 0x101bc520",
+    "101c6c00: object from in_ecx proved by callee 0x101c68e0",
+    "102bc620: object = pushed word at [esp+0x4] proved by callee 0x102bc4c0"
+   ]
+  },
+  "predicate": {
+   "pass": true,
+   "notes": [
+    "YES  callee 0x101c68e0 -> ecx (expect ecx)",
+    "YES  callee 0x103113c6 -> ecx (expect ecx)",
+    "YES  callee 0x10311408 -> ecx (expect ecx)",
+    "YES  callee 0x1019c820 -> ecx (expect ecx)",
+    "YES  callee 0x10151340 -> ecx (expect ecx)",
+    "YES  callee 0x101bc520 -> ecx (expect ecx)",
+    "YES  callee 0x10009920 -> ecx (expect ecx)",
+    "YES  callee 0x102de39f -> ecx (expect ecx)",
+    "NO   callee 0x102bc4c0 (object is a PUSHED word) -> reg=None  and the frame authority says 4",
+    "NO   'ffffffff'   [a callee with no lifted unit] -> None (the callee has no lifted unit to ask)",
+    "NO   'zzzzzzzz'   [not a hex entry             ] -> None (no callee entry to ask)",
+    "NO   ''           [no callee at all            ] -> None (no callee entry to ask)",
+    "NO   None         [None                        ] -> None (no callee entry to ask)"
+   ]
+  },
+  "can-fail": {
+   "pass": true,
+   "notes": [
+    "rows outside the family compared: 70"
+   ]
+  },
+  "no-drift": {
+   "pass": true,
+   "notes": [
+    "compared 48 units (8 gained + 0 naming the nine callees + 40 installed)"
+   ]
+  },
+  "compile": {
+   "pass": true,
+   "notes": [
+    "10151bc0 x64: ok",
+    "10151bc0 x86: ok",
+    "10163400 x64: ok",
+    "10163400 x86: ok",
+    "1019c580 x64: ok",
+    "1019c580 x86: ok",
+    "1019c5b0 x64: ok",
+    "1019c5b0 x86: ok",
+    "1019d0e0 x64: ok",
+    "1019d0e0 x86: ok",
+    "101bb740 x64: ok",
+    "101bb740 x86: ok",
+    "101c6c00 x64: ok",
+    "101c6c00 x86: ok",
+    "102bc620 x64: ok",
+    "102bc620 x86: ok"
+   ]
+  }
+ }
+}

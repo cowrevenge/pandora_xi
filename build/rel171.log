@@ -1,0 +1,13 @@
+10151bc0: cls=CTkTrade               tells=[] x64=ok x86=ok include-ok=True -> SHIP
+10163400: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1019c580: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1019c5b0: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1019d0e0: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+101bb740: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+101c6c00: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102bc620: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+
+HAZARDS.csv kept 385620, wrote 213 fresh rows
+
+released 8 ['10151bc0', '10163400', '1019c580', '1019c5b0', '1019d0e0', '101bb740', '101c6c00', '102bc620']
+listed 0 []
