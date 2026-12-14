@@ -20,49 +20,51 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 96.9% native, 22.6% judged gold
 
-x64 DLL: LINKED (22,187 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,008 units on disk)
+x64 DLL: LINKED (22,226 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,021 units on disk)
 
 ```
-native   ###################.  96.9%  20,830 / 21,505 functions
+native   ###################.  96.9%  20,843 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,830 | 96.9% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,843 | 96.9% |
 | of which judged gold | 4,852 | 23.3% |
-| compiled x64, not judged yet | 16,156 | 75.1% |
+| compiled x64, not judged yet | 16,169 | 75.2% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 675 | 3.1% |
+| still vendor lift, not native yet | 662 | 3.1% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,008 |
-| Registry entries (what nativeize shipped) | 21,008 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,021 |
+| Registry entries (what nativeize shipped) | 21,021 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,355 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 370,683 |
+| HAZARDS.csv rows | 374,377 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 309 | esp used beyond a push or a slot 58 | guest plumbing left after rewrite 57 | callee 0x10118db0 reads/writes machine registers 51 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | no cow_fn_<e>(Guest*) body 18
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 140 grouped the population nobody had grouped - rows the station RENDERS classify-clean that then fail the COMPILE gate (build/compilegate_140.py). 16 of 20 compile and shipped (a stale census, not a new rule: passes 132-139 unblocked them and nothing had re-asked); the other 4 are four SEPARATE defects, one unit each, so "the compile gate" was the wrong frame. x64 errors 0, +16 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 141 fixed a vocabulary mismatch in the bridge over-supply guard: declared counts the harness pnx_entry parameter for a block-entry callee but the header-side filter removed it, so every bridge to a block-entry target was refused for bookkeeping rather than a mis-read. +13 native, x64 errors 0, +13 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,008 ok / 0 fail, x86 21,008 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,021 ok / 0 fail, x86 21,021 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
