@@ -8790,6 +8790,86 @@ Judged gold is unchanged this pass (4,852) and stays a separate number.
 
 <!-- PANDORA-PASS-149:END -->
 
+<!-- PANDORA-PASS-150:BEGIN -->
+## Pass 150 — the over-supply cap may be overruled by the callee's own declaration
+
+**Class taken:** the dependency lane. The fresh live census (404 rows to ask) put
+`callee not native yet` at ~110 rows across six helper families, so this pass went after
+the lane rather than another guard.
+
+### First finding: the biggest blocker in that lane is DEAD, and one label hid three guards
+
+| gate | rows | verdict |
+| :-- | --: | :-- |
+| `callee 0x1006adb0 not native yet` (cow_tailcall) | 43 | **dead** — `vendor lift exists? False`. A fragment the recompiler never emitted, in `.text`, called as `cow_tailcall(g, COW_IMG(0x1006adb0u), in_eax, COW_IMG(0x1047b988u), in_edx)`. We cannot reverse a library from scratch and call it faithful, so this stays refused and is recorded, not chased. Same for `0x100fc3b0` (7) and `0x102bc88e` (4). |
+| `callee reads/writes machine registers` | 58 | splits by WHAT the callee demands: **47 need only GPRs** (nameable from the caller's own locals), 7 need a **flag** (`in_df`, `in_zf` — a native unit has no flags), 2 need x87. The flag/x87 rows belong on the ask list, not in a rule. |
+| `declares N input(s), the call site supplies M` | 15 | **this pass** |
+
+Five of the "gating callees" turned out to be *installed already* — their rows were
+refusing on a stale census sentence and the real reason was one of the two guards above.
+That is why the census is re-run after every rule pass.
+
+### The rule
+
+`oversupply_split` refuses when the call site carries more values than the callee declares
+by more than `OVERSUPPLY_MAX` (8). The cap exists to catch a **mis-parsed site** — and
+pass 112 already established that the callee's own header answers that question better than
+a number does: `bridge_surplus_ceiling` reads the highest pushed word the callee could
+possibly read, from the parameter names this generator itself writes (`arg_0xN` means
+`pushed[N/4-1]`). Nothing above that can be one of its parameters. Pass 112 gave that
+answer to a **bridge**; the positional helper family has only ever had the cap.
+
+Alignment was verified before writing anything (`build/align_150.py`): for the failing
+calls the emitted arguments line up position-by-position with the callee's declared
+parameters — `self` at [0], the stack words, the register slots, the x87 plumbing, and
+`&pnx_callee_*` exactly at the header's `out_` positions — and everything past the declared
+count has **no parameter at all**. That is what the C compiler was objecting to.
+
+It sits at the call site, not inside `oversupply_split`, because the hazard two lines below
+prints the count it believes was kept; trimming inside the pure function would leave that
+sentence lying. `_keep_n` is reset to the ceiling so one number is the truth everywhere.
+
+### The bug the arms caught (this is why the arms exist)
+
+The first version gated on `len(supplied) > _keep_n` and passed predicate and no-drift —
+but the strengthened can-fail found **6 installed units whose text changed**. The cause:
+`oversupply_split` returns `None` for *four* different reasons (helper outside the family,
+no counter, no supplied list, **and** the cap), and my test treated all four as "the cap
+refused" — so the rule trimmed helper families that have no left-to-right list to trim.
+Tightened to `helper in OVERSUPPLY_HELPERS and len(supplied) - _keep_n > OVERSUPPLY_MAX`,
+it now fires only where the cap was about to refuse. Re-measured: **0 of 250** installed
+units change text, **0 of 120** installed GOLD renders differ.
+
+A second arm failure was in the arms, not the rule: the shape arm read `UNIT_HAZARDS`
+*after* the population loop had rendered other rows (the list is cleared per render) and
+reported `hazard=False` for every row, and the "can say NO" variant was built from the
+already-reversed OFF text, so it asserted. Both were arm bugs that would have condemned a
+working rule; fixed by rendering per row and building the negation from the shipped text.
+
+### Numbers
+
+native 20,917 → **20,923** (+6), x64 errors 0 before and after, 470 fresh HAZARDS rows.
+Judged gold unchanged (4,852) — separate number, on purpose.
+
+Released: `100151f0`, `100d9b20`, `10129980`, `101299f0`, `10147ac0`, `101f80b0` — each
+carrying the hazard that names the callee, the ceiling, and the dropped words.
+
+### Also found, priced, and deliberately NOT acted on
+
+- **The dropped-register-declaration class (7 rows) is mislabelled.** The label says "a
+  pass removed or never emitted its declaration"; the condemned text shows the declaration
+  **is present** — a rewritten call simply *uses the register above it*. So the fix is not
+  "stop the removal" (the queue's note) but a scope question in the call-rewrite path, and
+  the gate at `nativeize.py:7160` is correct. Recorded so the next pass does not go looking
+  for a deletion that never happened.
+- **The esp class is now 45 rows** and the remaining shape is a genuinely **data-dependent
+  frame** (the MSVC stack probe: `sp2 = sp0 - N - ((size+3) & mask)`). An affine walk cannot
+  place that; the walk would have to carry a symbolic expression. One guard rewrite, wide
+  blast radius — pass 146 shipped an inert version of exactly this, so it waits for proper
+  validation rather than a second try on the same guess.
+
+<!-- PANDORA-PASS-150:END -->
+
 
 
 

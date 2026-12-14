@@ -1,27 +1,27 @@
-vendor units 21505 ; installed 21095 ; panel answered 0 ; to ask 410
-   asked 40 this call, 2s, 370 left
-   asked 80 this call, 68s, 330 left
-   asked 120 this call, 75s, 290 left
-   asked 160 this call, 77s, 250 left
-   asked 200 this call, 83s, 210 left
-   asked 240 this call, 87s, 170 left
-   asked 280 this call, 91s, 130 left
-   asked 320 this call, 98s, 90 left
-   asked 360 this call, 102s, 50 left
-   asked 400 this call, 103s, 10 left
+vendor units 21505 ; installed 21101 ; panel answered 0 ; to ask 404
+   asked 40 this call, 2s, 364 left
+   asked 80 this call, 66s, 324 left
+   asked 120 this call, 73s, 284 left
+   asked 160 this call, 75s, 244 left
+   asked 200 this call, 80s, 204 left
+   asked 240 this call, 84s, 164 left
+   asked 280 this call, 88s, 124 left
+   asked 320 this call, 95s, 84 left
+   asked 360 this call, 98s, 44 left
+   asked 400 this call, 99s, 4 left
 
-LIVE panel: 410 answered, 4 ship now (written to panel_91_ready.json)
+LIVE panel: 404 answered, 13 ship now (written to panel_91_ready.json)
 live refusal classes (top 20):
      44  g->esp used beyond a push or a slot (the walk could not place it either)
      43  callee 0xX not native yet (cow_tailcall)
-     31  callee 0xX not native yet (cow_cdecl)
+     23  callee 0xX not native yet (cow_cdecl)
      22  an indirect bridge with a LITERAL target (COW_IMG(0xXu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pus
      15  callee 0xX not native yet (cow_stdcall)
      13  writes [sp0], the return address
      13  callee 0xX not native yet (cow_call_regs)
-      8  bridge target 0xX not native yet
       7  guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx =
       7  negative offset on self
+      7  bridge target 0xX not native yet
       5  writes machine edx
       5  callee 0xX not native yet (cow_thiscall_cdecl)
       4  callee 0xX not native yet (cow_thiscall)
