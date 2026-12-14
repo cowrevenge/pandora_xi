@@ -1,0 +1,734 @@
+{
+ "10001520": {
+  "why": "callee 0x100016c0 reads/writes machine registers (n_in 13, n_outs 7): the callee declares arg4, arg2, arg3, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_eax, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_e",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "100161b0": {
+  "why": "callee 0x101201c0 reads/writes machine registers (n_in 4, n_outs 1): the callee declares esi, in_eax, in_ecx, in_edx, arg_0x0, out_esi and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 0 word(s) this site pushed)",
+  "writes": [
+   "eax",
+   "ecx",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1003d9a0": {
+  "why": "callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, ou",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "1003db60": {
+  "why": "callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, ou",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "10046550": {
+  "why": "callee 0x1006ae30 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0",
+  "writes": [
+   "eax",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1004a980": {
+  "why": "callee 0x1004a870 reads/writes machine registers (n_in 4, n_outs 3): the callee declares in_ecx, in_edx, in_esi, in_fswx, arg_0x4, arg_0xc, pnx_st, pnx_top, pnx_fcw, out_eax, out_ecx, out_edx and callee parameter arg_0xc has no pushed word behind it ([esp+0xc] needs element 2 of the 2 word(s) this s",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "1004e8d0": {
+  "why": "callee 0x1003e630 reads/writes machine registers (n_in 0, n_outs 1): the callee declares eax_in, edx_in, out_edx and callee parameter eax_in is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "10056400": {
+  "why": "callee 0x10178530 reads/writes machine registers (n_in 1, n_outs 0): the callee declares arg_0x4, arg_0xd, arg_0xe, arg_0x10, pnx_st, pnx_top, pnx_fcw and callee parameter arg_0xd has no pushed word behind it ([esp+0xd] needs element an unaligned offset of the 5 word(s) this site pushed); callee 0x1",
+  "writes": [
+   "eax",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10057fb0": {
+  "why": "callee 0x1005e4a0 not native yet (cow_thiscall); callee 0x1005e4a0 not native yet (cow_thiscall_cdecl); callee 0x1005e4b0 not native yet (cow_thiscall); callee 0x1005e4c0 not native yet (cow_thiscall); callee 0x10074a30 reads/writes machine registers (n_in 5, n_outs 5): the callee declares eax0, ebp",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "100669d0": {
+  "why": "callee 0x10067330 reads/writes machine registers (n_in 2, n_outs 1): the callee declares in_edx, old_esi, out_esi and callee parameter old_esi is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "100745e0": {
+  "why": "writes machine ecx",
+  "writes": [
+   "ecx",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10085820": {
+  "why": "callee 0x10074a30 reads/writes machine registers (n_in 5, n_outs 5): the callee declares eax0, ebp0, ebx0, edi0, esi0, out_eax, out_ebp, out_ebx, out_edi, out_esi and callee parameter eax0 is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebx",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10095430": {
+  "why": "callee 0x10095530 reads/writes machine registers (n_in 7, n_outs 3): the callee declares arg3, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_edx, out_eax, out_ebx, out_edx and callee parameter arg3 is neither a register slot we model nor a call argument",
+  "writes": [
+   "ecx",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "100a1860": {
+  "why": "callee 0x100a19b0 reads/writes machine registers (n_in 2, n_outs 1): the callee declares edx_after_call, in_ecx, out_edx and callee parameter edx_after_call is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "100a1ab0": {
+  "why": "callee 0x100a19b0 reads/writes machine registers (n_in 2, n_outs 1): the callee declares edx_after_call, in_ecx, out_edx and callee parameter edx_after_call is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebp",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "100b7af0": {
+  "why": "callee 0x10035bc0 reads/writes machine registers (n_in 12, n_outs 6): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has n",
+  "writes": [
+   "eax",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10110f00": {
+  "why": "callee 0x10112900 reads/writes machine registers (n_in 9, n_outs 4): the callee declares in_edx, in_esi, machine_edi, machine_edx, machine_esi, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1c, out_eax, out_edi, out_edx, out_esi and callee parameter arg_0x10 has no pushed word behind it ([es",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1011c080": {
+  "why": "callee 0x1011c1f0 reads/writes machine registers (n_in 2, n_outs 2): the callee declares arg1, arg2, arg3, in_ecx, in_edx, out_eax, out_edx and callee parameter arg2 is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1011d640": {
+  "why": "callee 0x1011d530 reads/writes machine registers (n_in 7, n_outs 7): the callee declares in_ecx, in_edi, in_edx, in_esi, machine_edx, arg_0x4, arg_0xc, arg_0xe, out_eax, out_ebp, out_ebx, out_ecx, out_edi, out_edx, out_esi and callee parameter arg_0xe has no pushed word behind it ([esp+0xe] needs el",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10127990": {
+  "why": "callee 0x101278b0 reads/writes machine registers (n_in 1, n_outs 2): the callee declares target_byte, ecx, edx, out_ecx, out_edx and callee parameter target_byte is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10139b00": {
+  "why": "callee 0x1013e2f0 reads/writes machine registers (n_in 4, n_outs 2): the callee declares arg1, arg2, in_eax, in_ecx, in_edx, machine_edx, out_ecx, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10151bc0": {
+  "why": "bridge target 0x10151340 reads/writes machine registers (n_in 1, n_outs 1): the callee declares self, in_eax, out_eax and the callee takes an object (self) and the caller names none",
+  "writes": [
+   "eax",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10152b60": {
+  "why": "writes machine ecx,edx",
+  "writes": [
+   "ecx",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10152ca0": {
+  "why": "writes machine edx",
+  "writes": [
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10152d20": {
+  "why": "writes machine edx",
+  "writes": [
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10159ff0": {
+  "why": "callee 0x10155bd0 reads/writes machine registers (n_in 1, n_outs 1): the callee declares arg8, arg1, arg2, arg3, in_df, out_edx and callee parameter arg8 is neither a register slot we model nor a call argument; callee 0x10155c70 reads/writes machine registers (n_in 1, n_outs 1): the callee declares ",
+  "writes": [
+   "eax",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10163400": {
+  "why": "an indirect bridge with a LITERAL target (COW_IMG(0x10009920u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10009920 reads/writes machine registers (n_in 4, n_outs 2): the callee decla",
+  "writes": [
+   "eax",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "1019ad20": {
+  "why": "bridge target 0x101938d0 reads/writes machine registers (n_in 1, n_outs 1): the callee declares edx_in, out_edx and callee parameter edx_in is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1019c580": {
+  "why": "bridge target 0x103113c6 reads/writes machine registers (n_in 1, n_outs 0): the callee declares self, in_edx and the callee takes an object (self) and the caller names none",
+  "writes": [
+   "ecx"
+  ],
+  "registry_decl": ""
+ },
+ "1019c5b0": {
+  "why": "bridge target 0x10311408 reads/writes machine registers (n_in 1, n_outs 0): the callee declares self, in_edx and the callee takes an object (self) and the caller names none",
+  "writes": [
+   "ecx"
+  ],
+  "registry_decl": ""
+ },
+ "1019d0e0": {
+  "why": "bridge target 0x1019c820 reads/writes machine registers (n_in 4, n_outs 2): the callee declares self, in_eax, in_ecx, in_edx, machine_edx, out_ecx, out_edx and the callee takes an object (self) and the caller names none",
+  "writes": [
+   "eax",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1019fd50": {
+  "why": "callee 0x101a03d0 reads/writes machine registers (n_in 6, n_outs 3): the callee declares arg2, in_eax, in_ecx, in_edx, in_esi, machine_edx, machine_esi, arg_0x114, out_eax, out_edx, out_esi and callee parameter arg_0x114 has no pushed word behind it ([esp+0x114] needs element 68 of the 4 word(s) thi",
+  "writes": [
+   "eax",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "101a0750": {
+  "why": "bridge target 0x101be670 reads/writes machine registers (n_in 4, n_outs 2): the callee declares eax, edx, in_edx, r, out_eax, out_edx and callee parameter r is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ecx"
+  ],
+  "registry_decl": ""
+ },
+ "101b7d00": {
+  "why": "callee 0x101b72f0 reads/writes machine registers (n_in 14, n_outs 7): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_eax, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xa, out_eax, out_ebp, out_ebx, out_ecx, out_edi, out_edx, out_esi and",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "101bb740": {
+  "why": "bridge target 0x101bc520 reads/writes machine registers (n_in 12, n_outs 6): the callee declares pnx_entry, self, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and the call",
+  "writes": [
+   "eax",
+   "ebx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "101bc100": {
+  "why": "callee 0x101bae40 reads/writes machine registers (n_in 6, n_outs 3): the callee declares in_ebx, in_ecx, in_edx, in_esi, machine_ebx, arg_0x4, arg_0x7, out_ebx, out_edx, out_esi and callee parameter arg_0x7 has no pushed word behind it ([esp+0x7] needs element an unaligned offset of the 1 word(s) th",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "101c6c00": {
+  "why": "bridge target 0x101c68e0 reads/writes machine registers (n_in 0, n_outs 0): the callee declares self and the callee takes an object (self) and the caller names none",
+  "writes": [
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10200bb0": {
+  "why": "callee 0x101f6870 reads/writes machine registers (n_in 6, n_outs 2): the callee declares edi, esi, in_eax, in_ecx, in_edi, in_edx, arg_0x0, out_edi, out_esi and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 0 word(s) this site pushed)",
+  "writes": [
+   "ecx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1021d440": {
+  "why": "callee 0x1021d960 reads/writes machine registers (n_in 3, n_outs 2): the callee declares eax, ecx, r, out_eax, out_ecx and callee parameter r is neither a register slot we model nor a call argument",
+  "writes": [],
+  "registry_decl": ""
+ },
+ "10253870": {
+  "why": "callee 0x1030fe80 reads/writes machine registers (n_in 4, n_outs 0): the callee declares in_ebx, in_edi, in_esi, arg_0x8, arg_0xa and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs element an unaligned offset of the 2 word(s) this site pushed)",
+  "writes": [
+   "eax",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10253f80": {
+  "why": "callee 0x10026c70 reads/writes machine registers (n_in 7, n_outs 4): the callee declares in_edx, in_esi, machine_edi, machine_esi, arg_0xc, arg_0x1c, arg_0x2c, pnx_st, pnx_top, pnx_fcw, out_eax, out_edi, out_edx, out_esi and callee parameter arg_0x2c has no pushed word behind it ([esp+0x2c] needs el",
+  "writes": [
+   "eax"
+  ],
+  "registry_decl": ""
+ },
+ "1027ddb0": {
+  "why": "callee 0x10316efb reads/writes machine registers (n_in 6, n_outs 5): the callee declares in_ebx, in_edx, in_esi, in_fswx, machine_edx, arg_0x4, arg_0xa, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edx, out_esi and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs el",
+  "writes": [
+   "eax",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "102bc620": {
+  "why": "bridge target 0x102bc4c0 reads/writes machine registers (n_in 0, n_outs 0): the callee declares self and the callee takes an object (self) and the caller names none",
+  "writes": [
+   "eax",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "102bd9e5": {
+  "why": "callee 0x102c4adb reads/writes machine registers (n_in 11, n_outs 7): the callee declares in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0xc, arg_0xd, arg_0xe, out_eax, out_ebp, out_ebx, out_ecx, out_edi, out_edx, out_esi and callee parameter",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "102bea3f": {
+  "why": "callee 0x1031731c reads/writes machine registers (n_in 7, n_outs 5): the callee declares in_eax, in_ecx, in_edi, in_edx, in_esi, machine_edi, machine_edx, arg_0x4, arg_0xa, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_edi, out_edx, out_esi and callee parameter arg_0xa has no pushed word behind it",
+  "writes": [
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "102beba8": {
+  "why": "callee 0x1031731c reads/writes machine registers (n_in 7, n_outs 5): the callee declares in_ecx, in_edi, in_edx, in_esi, machine_edi, machine_edx, arg_0x4, arg_0xa, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_edi, out_edx, out_esi and callee parameter arg_0xa has no pushed word behind it ([esp+0",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "102bf6a6": {
+  "why": "callee 0x102c0272 reads/writes machine registers (n_in 8, n_outs 4): the callee declares in_edi, in_edx, in_esi, in_of, arg_0x4, arg_0x7, arg_0x8, arg_0xb, arg_0xc, arg_0xf, out_ebp, out_ebx, out_edi, out_esi and callee parameter arg_0xf has no pushed word behind it ([esp+0xf] needs element an unali",
+  "writes": [
+   "cf",
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "of"
+  ],
+  "registry_decl": ""
+ },
+ "102c4e6e": {
+  "why": "callee 0x102c7b2e reads/writes machine registers (n_in 5, n_outs 2): the callee declares arg_0x24, arg_0x2c, arg_0x34, arg_0x3c, arg_0x44, pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx and callee parameter arg_0x2c has no pushed word behind it ([esp+0x2c] needs element 10 of the 10 word(s) this site pu",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "102d320f": {
+  "why": "callee 0x102e1026 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_esi, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1a, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter ar",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "102d481d": {
+  "why": "callee 0x102e1026 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_esi, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1a, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter ar",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "102d4efb": {
+  "why": "callee 0x102e1026 reads/writes machine registers (n_in 13, n_outs 6): the callee declares in_esi, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x14, arg_0x18, arg_0x1a, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter ar",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "102dd629": {
+  "why": "callee 0x10316efb reads/writes machine registers (n_in 6, n_outs 5): the callee declares in_ebx, in_edx, in_esi, in_fswx, machine_edx, arg_0x4, arg_0xa, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edx, out_esi and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs el",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "102df604": {
+  "why": "an indirect bridge with a LITERAL target (COW_IMG(0x102de39fu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; an indirect bridge with a LITERAL target (COW_IMG(0x102de4efu)) survived: the site disagrees",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "102dfeb9": {
+  "why": "callee 0x10316efb reads/writes machine registers (n_in 6, n_outs 5): the callee declares in_ebx, in_edx, in_esi, in_fswx, machine_edx, arg_0x4, arg_0xa, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edx, out_esi and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs el",
+  "writes": [
+   "eax",
+   "ebp",
+   "ecx",
+   "edx",
+   "esi",
+   "fcw",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "102ec7ae": {
+  "why": "callee 0x102ebe77 reads/writes machine registers (n_in 18, n_outs 6): the callee declares in_cf, in_df, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x6, arg_0x7, pnx_st, pnx_top, pnx_fcw, out_eax",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "102f7fe0": {
+  "why": "callee 0x102f7710 reads/writes machine registers (n_in 4, n_outs 1): the callee declares in_ecx, in_edx, arg_0x0, out_ebp and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 5 word(s) this site pushed)",
+  "writes": [
+   "eax",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "102f8262": {
+  "why": "callee 0x102ef234 reads/writes machine registers (n_in 4, n_outs 3): the callee declares arg1, arg2, in_eax, in_ecx, in_edx, machine_edx, out_eax, out_edx, out_esi and callee parameter arg1 is neither a register slot we model nor a call argument; callee 0x102f7710 reads/writes machine registers (n_i",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "ecx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10306377": {
+  "why": "callee 0x10305b42 reads/writes machine registers (n_in 7, n_outs 6): the callee declares arg6, arg7, arg8, in_eax, in_ecx, in_edi, in_edx, in_esi, machine_eax, machine_edx, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg6 is neither a register slot we model nor a call a",
+  "writes": [
+   "eax",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10312cf2": {
+  "why": "writes machine c1,c2,c3",
+  "writes": [
+   "c0",
+   "c1",
+   "c2",
+   "c3",
+   "eax",
+   "ebp",
+   "ecx",
+   "edx",
+   "fcw",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "103133e3": {
+  "why": "writes machine edx",
+  "writes": [
+   "ebx",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1031383d": {
+  "why": "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument; callee 0x1031b2",
+  "writes": [
+   "eax",
+   "ecx",
+   "edx",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "1031454a": {
+  "why": "callee 0x1031f64b reads/writes machine registers (n_in 0, n_outs 1): the callee declares arg_0xa, out_edx and callee parameter arg_0xa has no pushed word behind it ([esp+0xa] needs element an unaligned offset of the 2 word(s) this site pushed)",
+  "writes": [
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "10316e4d": {
+  "why": "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument; callee 0x1031b2",
+  "writes": [
+   "eax",
+   "ecx",
+   "edx",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "1031b22b": {
+  "why": "callee 0x1031b137 reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, pnx_fcw, out_eax, out_edx and callee parameter arg1 is neither a register slot we model nor a call argument",
+  "writes": [
+   "edx",
+   "fcw"
+  ],
+  "registry_decl": ""
+ },
+ "1031b269": {
+  "why": "callee 0x1031b120 reads/writes machine registers (n_in 4, n_outs 2): the callee declares sp0, eax, ebp, in_eax, old_ebp, arg_0x4, arg_0x8, arg_0xc, arg_0x10, out_eax, out_ebp and callee parameter arg_0x4 has no pushed word behind it ([esp+0x4] needs element 0 of the 0 word(s) this site pushed); call",
+  "writes": [
+   "eax",
+   "ebp",
+   "edx",
+   "fcw",
+   "top"
+  ],
+  "registry_decl": ""
+ },
+ "103217d0": {
+  "why": "callee 0x10316675 reads/writes machine registers (n_in 4, n_outs 1): the callee declares ecx, in_eax, old_ebx, out_ebx and callee parameter old_ebx is neither a register slot we model nor a call argument",
+  "writes": [
+   "eax",
+   "ebp",
+   "ebx",
+   "edi",
+   "edx",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "1032433b": {
+  "why": "bridge target 0x1032435e reads/writes machine registers (n_in 10, n_outs 4): the callee declares in_edi, in_edx, in_esi, machine_eax, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x6, out_eax, out_ebp, out_edi, out_esi and callee parameter arg_0x6 has no pushed word behind it ([esp+0x6] needs",
+  "writes": [
+   "eax",
+   "edi",
+   "esi"
+  ],
+  "registry_decl": ""
+ },
+ "10327fa6": {
+  "why": "writes machine edx",
+  "writes": [
+   "ecx",
+   "edx"
+  ],
+  "registry_decl": ""
+ },
+ "103285e0": {
+  "why": "writes machine edx",
+  "writes": [
+   "edx"
+  ],
+  "registry_decl": ""
+ }
+}

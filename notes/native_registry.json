@@ -202094,6 +202094,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10152b60": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fs_free_owned_pointer_thunk_on_static_object_n_10152b60.h",
+  "n_in": 6,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fs_free_owned_pointer_thunk_on_static_object_n",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "10152b70": {
   "arg_types": [
    "uint32_t",
@@ -202415,6 +202436,27 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10152ca0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fs_free_owned_pointer_thunk_on_static_object_s_10152ca0.h",
+  "n_in": 5,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fs_free_owned_pointer_thunk_on_static_object_s",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10152cb0": {
   "arg_types": [
    "uint32_t",
@@ -202541,6 +202583,27 @@
   "n_stack": 0,
   "name": "atexit_with_fs_free_owned_pointer_thunk_on_static_object_u",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10152d20": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "fs_free_owned_pointer_thunk_on_static_object_u_10152d20.h",
+  "n_in": 6,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "fs_free_owned_pointer_thunk_on_static_object_u",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -453694,6 +453757,29 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "103133e3": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "fn_103133e3_103133e3.h",
+  "n_in": 5,
+  "n_outs": 2,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "fn_103133e3",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "103133e9": {
   "arg_types": [
    "uint32_t",
@@ -470511,6 +470597,28 @@
   "n_plain": 1,
   "n_stack": 0,
   "name": "CCmdQueue_dtor_eh_unwind_1",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "10327fa6": {
+  "arg_types": [
+   "uint32_t *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CCmdQueue_dtor_eh_unwind_2_10327fa6.h",
+  "n_in": 5,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CCmdQueue_dtor_eh_unwind_2",
   "ret": "strict",
   "self": false,
   "typed_class": false,

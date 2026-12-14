@@ -1,0 +1,204 @@
+{
+ "100745e0": {
+  "raw": [
+   "g->ecx =",
+   "g->edx =",
+   "g->ecx =",
+   "g->esp ="
+  ],
+  "blanked": [
+   "g->ecx =",
+   "g->esp ="
+  ],
+  "regs_raw": [
+   "ecx",
+   "edx",
+   "esp"
+  ],
+  "regs_after_blanking": [
+   "ecx",
+   "esp"
+  ],
+  "only_prose": 2
+ },
+ "10152b60": {
+  "raw": [
+   "g->edx =",
+   "g->edx =",
+   "g->ecx =",
+   "g->edx =",
+   "g->esp ="
+  ],
+  "blanked": [
+   "g->esp ="
+  ],
+  "regs_raw": [
+   "ecx",
+   "edx",
+   "esp"
+  ],
+  "regs_after_blanking": [
+   "esp"
+  ],
+  "only_prose": 4
+ },
+ "10152ca0": {
+  "raw": [
+   "g->edx =",
+   "g->edx =",
+   "g->esp ="
+  ],
+  "blanked": [
+   "g->esp ="
+  ],
+  "regs_raw": [
+   "edx",
+   "esp"
+  ],
+  "regs_after_blanking": [
+   "esp"
+  ],
+  "only_prose": 2
+ },
+ "10152d20": {
+  "raw": [
+   "g->edx =",
+   "g->edx =",
+   "g->edx =",
+   "g->edx =",
+   "g->edx =",
+   "g->esp =",
+   "g->esp =",
+   "g->esp ="
+  ],
+  "blanked": [
+   "g->esp ="
+  ],
+  "regs_raw": [
+   "edx",
+   "esp"
+  ],
+  "regs_after_blanking": [
+   "esp"
+  ],
+  "only_prose": 13
+ },
+ "10312cf2": {
+  "raw": [
+   "g->top =",
+   "g->eax =",
+   "g->ecx =",
+   "g->esp =",
+   "g->eax =",
+   "g->ecx =",
+   "g->esp =",
+   "g->eax ="
+  ],
+  "blanked": [
+   "g->top =",
+   "g->eax =",
+   "g->ecx =",
+   "g->esp =",
+   "g->eax =",
+   "g->ecx =",
+   "g->esp =",
+   "g->eax ="
+  ],
+  "regs_raw": [
+   "c0",
+   "c1",
+   "c2",
+   "c3",
+   "eax",
+   "ebp",
+   "ecx",
+   "edx",
+   "esp",
+   "fcw",
+   "top"
+  ],
+  "regs_after_blanking": [
+   "c0",
+   "c1",
+   "c2",
+   "c3",
+   "eax",
+   "ebp",
+   "ecx",
+   "edx",
+   "esp",
+   "fcw",
+   "top"
+  ],
+  "only_prose": 0
+ },
+ "103133e3": {
+  "raw": [
+   "g->esi =",
+   "g->ebx =",
+   "g->edx =",
+   "g->edx =",
+   "g->esp =",
+   "g->esp ="
+  ],
+  "blanked": [
+   "g->esi =",
+   "g->ebx =",
+   "g->esp ="
+  ],
+  "regs_raw": [
+   "ebx",
+   "edx",
+   "esi",
+   "esp"
+  ],
+  "regs_after_blanking": [
+   "ebx",
+   "esi",
+   "esp"
+  ],
+  "only_prose": 3
+ },
+ "10327fa6": {
+  "raw": [
+   "g->ecx =",
+   "g->ecx =",
+   "g->edx =",
+   "g->esp ="
+  ],
+  "blanked": [
+   "g->ecx =",
+   "g->esp ="
+  ],
+  "regs_raw": [
+   "ecx",
+   "edx",
+   "esp"
+  ],
+  "regs_after_blanking": [
+   "ecx",
+   "esp"
+  ],
+  "only_prose": 2
+ },
+ "103285e0": {
+  "raw": [
+   "g->edx =",
+   "g->edx =",
+   "g->esp ="
+  ],
+  "blanked": [
+   "g->edx =",
+   "g->esp ="
+  ],
+  "regs_raw": [
+   "edx",
+   "esp"
+  ],
+  "regs_after_blanking": [
+   "edx",
+   "esp"
+  ],
+  "only_prose": 1
+ }
+}

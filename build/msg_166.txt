@@ -1,0 +1,39 @@
+Pass 166: the machine-write guard was reading the lift prose (+5 native)
+
+Eight live rows were refused by 'writes machine <reg>', the largest single-mechanism class left after
+the typing pass. Five ship now, and the cause was not the machine. build/machw_prose_166.py ran the
+guard's own question twice, on the body and on the body with comments blanked, and in the five winning
+rows the only surviving g-><reg> = is ENGLISH. These lifts quote the instructions that produced them:
+
+    // The prompt says: "Leave in eax and edx exactly what the original leaves"; assign g->edx = ...
+    The adapter will set g->edx? No, the instructions say: "assign g->edx = <value> in cow_fn ...".
+
+The guard at :4911 and the left list at :4912 both asked rest WITH the comments in it, so a unit that
+never writes edx was condemned for a sentence about edx.
+
+There is a second, nastier defect on the same two lines. The rewrite above uses a greedy [^;]+, so a
+prose assignment reaches past the end of its own comment to the next ; in the file, and _w replaces
+that whole span and registers out_edx - inventing a through-parameter the shim will fill for a
+register nobody writes. A comment was allowed to change the unit ABI.
+
+The file already owns the scanner for this mistake (_strip_c_and_strings, whose docstring says a vendor
+lift is covered in comments that quote the guest disassembly, so a test that counts them refuses good
+units for reasons that are not defects) and applies it deliberately for the x87 names at :4863. This
+pass asks the machine-write rule the same way, with two choices that matter: comments ONLY, not string
+literals (blanking a string would make the guard flag a real write whose expression contains one), and
+the rewrite skips any match that overlaps a comment, so neither an invented out_ nor a rewritten
+sentence can happen. _blank_comments166 replaces comment characters with spaces and preserves length,
+so one scan answers both questions. Fail-closed: anything skipped that really was a write is still seen
+by the guard on the same blanked text, so the row keeps its refusal with its own sentence.
+
+Arms: population 8; gained 5 (10152b60, 10152ca0, 10152d20, 103133e3, 10327fa6); held 3, each a REAL
+write the guard should still refuse (100745e0 ecx, 10312cf2 c1,c2,c3, 103285e0 edx); every OFF refusal
+names the guard. shape is the ABI claim per row: 103133e3 emits *out_ebx and *out_esi, the two writes
+that are real code, and NO *out_edx, which is exactly the prose that used to become a parameter;
+10152d20 emits no *out_<reg> at all. predicate asks the shipping helpers on synthetic text with a known
+answer: prose found as a comment and hidden by blanking, a plain-code write with no comment SURVIVING
+blanking so the guard can still say YES, both together keeping the real write, and lengths preserved.
+can-fail 40 sampled 0 moved; no-drift 40 installed units 0 text moved; compile 5/5 x64 and x86.
+
+One arm bug of my own, same lesson again: the shape arm was a comprehension referencing a variable from
+an enclosing generator and died with NameError - an arm that crashes is an arm that did not run.

@@ -1483,6 +1483,62 @@ def header_arity_fix(helper, ent, supplied, declared, tgt=None):
     return declared, None, False, False
 
 
+def _comment_spans166(text):
+    """(start, end) of every // and /* */ comment in `text`, stepping over string literals.
+
+    PASS 166. The companion `_strip_c_and_strings` blanks comments AND strings and is right for balance
+    checks; the machine-write rule needs the comments ONLY, because a real write may contain a string
+    and blanking it would make the guard condemn a write the rewrite has stopped converting. Strings are
+    skipped (not blanked) here so a `//` inside a string cannot start a comment, and a quote inside a
+    comment cannot start a string.
+    """
+    spans = []
+    i, n = 0, len(text)
+    while i < n:
+        c = text[i]
+        if c == '"' or c == "'":
+            q = c
+            i += 1
+            while i < n:
+                if text[i] == '\\':
+                    i += 2
+                    continue
+                if text[i] == q:
+                    i += 1
+                    break
+                i += 1
+            continue
+        if c == '/' and i + 1 < n and text[i + 1] == '/':
+            j = text.find(chr(10), i)
+            j = n if j < 0 else j
+            spans.append((i, j))
+            i = j
+            continue
+        if c == '/' and i + 1 < n and text[i + 1] == '*':
+            j = text.find('*/', i + 2)
+            j = n if j < 0 else j + 2
+            spans.append((i, j))
+            i = j
+            continue
+        i += 1
+    return spans
+
+
+def _blank_comments166(text, spans=None):
+    """`text` with every comment character replaced by a SPACE - same length, so offsets still address
+    the original (the trick _strip_c_and_strings uses and the reason the machine-write rule can compare
+    the two)."""
+    spans = _comment_spans166(text) if spans is None else spans
+    if not spans:
+        return text
+    out = list(text)
+    for a, b in spans:
+        for k in range(a, min(b, len(out))):
+            if out[k] != chr(10):
+                out[k] = ' '
+    return ''.join(out)
+
+
 def _strip_c_and_strings(text):
     """The body with comments and string/char literals blanked, for balance checks only.
 
@@ -4907,9 +4963,32 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # x87 pass's, mm/xmm are SIMD state we have not modelled, and both now refuse by name below.
     _scalar = (r'cf|pf|af|zf|sf|of|df|c0|c1|c2|c3|fswx|fs_base|mxcsr|top|fcw|eip')
     _mach = _gpr + '|' + _scalar
-    rest = re.sub(r'g->(' + _mach + r')\s*=(?!=)\s*([^;]+);', _w, rest)
-    if re.search(r'g->\w+\s*=[^=]', rest):
-        left = sorted(set(re.findall(r'g->(\w+)\s*=', rest)))
+    # PASS 166: ask the machine, not the prose. These lifts quote the instructions that produced
+    # them (`// The prompt says: "assign g->edx = <value> in cow_fn before returning"`), so a
+    # `g->edx =` sits in a COMMENT in a unit that never writes edx - and the guard below condemned the
+    # unit for English. Worse, `[^;]+` is greedy, so a prose assignment reached past the end of its own
+    # comment to the next `;` and `_w` replaced that whole span, registering an out_ parameter for a
+    # register nobody writes: a comment was allowed to invent an ABI. Both questions are now asked on
+    # the body with its comments blanked (offset-preserving, comments only - strings stay, so a write
+    # containing a string is still converted exactly as before), and a rewrite whose span overlaps a
+    # comment is skipped entirely. Fail-closed: anything skipped that was in fact a write is still seen
+    # by the guard on the same blanked text, so the row keeps its refusal with its own sentence.
+    _spans166 = _comment_spans166(rest)
+    _blank166 = _blank_comments166(rest, _spans166)
+    _parts166 = []
+    _pos166 = 0
+    for _m166 in re.finditer(r'g->(' + _mach + r')\s*=(?!=)\s*([^;]+);', rest):
+        _a166, _b166 = _m166.start(), _m166.end()
+        if any(_a166 < _sb and _sa < _b166 for _sa, _sb in _spans166):
+            continue                                  # touches a comment: not a write
+        _parts166.append(rest[_pos166:_a166])
+        _parts166.append(_w(_m166))
+        _pos166 = _b166
+    _parts166.append(rest[_pos166:])
+    rest = ''.join(_parts166)
+    _guard166 = _blank_comments166(rest)
+    if re.search(r'g->\w+\s*=[^=]', _guard166):
+        left = sorted(set(re.findall(r'g->(\w+)\s*=', _guard166)))
         if left == ['esp']:
             return None, None, None, 'rebases g->esp (needs the stack-to-locals pass)'
         if 'esp' in left:

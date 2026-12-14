@@ -1,0 +1,148 @@
+{
+ "population": [
+  "100745e0",
+  "10152b60",
+  "10152ca0",
+  "10152d20",
+  "10312cf2",
+  "103133e3",
+  "10327fa6",
+  "103285e0"
+ ],
+ "gained": [
+  "10152b60",
+  "10152ca0",
+  "10152d20",
+  "103133e3",
+  "10327fa6"
+ ],
+ "free": [],
+ "held": [
+  "100745e0",
+  "10312cf2",
+  "103285e0"
+ ],
+ "off_not_clause": [],
+ "shape": {
+  "10152b60": {
+   "prose": [
+    "g->edx =",
+    "g->edx =",
+    "g->ecx =",
+    "g->edx ="
+   ],
+   "out_regs": [],
+   "prose_survives": false
+  },
+  "10152ca0": {
+   "prose": [
+    "g->edx =",
+    "g->edx ="
+   ],
+   "out_regs": [],
+   "prose_survives": false
+  },
+  "10152d20": {
+   "prose": [
+    "g->edx =",
+    "g->edx =",
+    "g->edx =",
+    "g->edx ="
+   ],
+   "out_regs": [],
+   "prose_survives": false
+  },
+  "103133e3": {
+   "prose": [
+    "g->esi =",
+    "g->ebx =",
+    "g->edx =",
+    "g->edx ="
+   ],
+   "out_regs": [
+    "ebx",
+    "esi"
+   ],
+   "prose_survives": false
+  },
+  "10327fa6": {
+   "prose": [
+    "g->ecx =",
+    "g->ecx =",
+    "g->edx ="
+   ],
+   "out_regs": [
+    "ecx"
+   ],
+   "prose_survives": false
+  }
+ },
+ "predicate": {
+  "pass": true,
+  "prose_spans": [
+   [
+    11,
+    84
+   ]
+  ],
+  "prose_hidden": true,
+  "real_spans": [],
+  "real_survives": true,
+  "both_comment": [
+   [
+    12,
+    42
+   ]
+  ],
+  "both_real_write_kept": true,
+  "offsets_preserved": true,
+  "guard_says_yes_to_real_write": true
+ },
+ "can_fail": {
+  "sampled": 40,
+  "clean_off": 0,
+  "moved": []
+ },
+ "no_drift": {
+  "sampled": 40,
+  "moved_text": [],
+  "verdict_only": []
+ },
+ "compile": {
+  "10152b60": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "10152ca0": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "10152d20": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "103133e3": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  },
+  "10327fa6": {
+   "tells": [],
+   "x64": "ok",
+   "x86": "ok",
+   "include_ok": true,
+   "ship": true
+  }
+ }
+}
