@@ -1,0 +1,26 @@
+Pass 134 rule: a class the unit never indexes needs a name, not a layout
+
+24 rows were refused by one clause of tools/nativeize.py: if cls and (self_var or
+_READS_A_MEMBER.search(body)): return 'class %s not typed'. That regex is (rd8|rd16|rd32|...)\s*\(\s*<not-an-
+object>[A-Za-z_]\w*\s*[-+] - ANY base with a displacement: rd32(t5 + 0xfcu), rd8(ecx + 1u), even rd32(sp0 + 4u).
+Right question for the classifier, wrong question for a struct. Measured on the live rows: none of the 24 reads
+a member through the object, and the released renders name struct X zero times, so every one of them was
+charged to a layout it never touches.
+
+The rule: refuse only when the OBJECT is indexed - through self, through a local rise copied it into
+(p = self; rd32(p + 8u)), or with ->. One module-level predicate, object_member_uses(body, self_var), so the
+control asks the shipping function. A row that needs the layout keeps a precise reason with the count; a row
+whose object is only passed around ships and carries a hazard saying it names its class as a pointer only,
+because a pointer to an incomplete type is legal C and an empty struct in types/classes.h would be a layout
+claim with no evidence behind it (0 sizeof(struct hits across src/native). PNX_OPAQUE_CLASS=0 restores the old
+clause WORD FOR WORD, because the census groups rows by the station's reason sentence.
+
+Controls: predicate 5 shapes (must say no to a this handed to a callee and to a read through a non-object
+local, and it does); population 24 live rows re-asked through transpile, all classify clean and compiling at
+x64 and x86; attributable 24 ship ON, 0 OFF with the old sentence preserved; no-drift 90 installed units
+rendered in two processes and compared byte for byte on .c and .h - 0 differ.
+
+Two instrument bugs worth keeping: the first hunk appended to a `hazards` list that is only created inside a
+branch, so every affected row died with UnboundLocalError and py_compile was blind to it (build/scope_134.py
+now asks which names are bound above the clause first); and that probe first matched the WRONG clause because
+the sentence appears twice (a helper at 3027 and the ordinary path at 4872).

@@ -3045,6 +3045,44 @@ _NOT_AN_OBJECT = r'(?!sp0\b|sp1\b|pnx_sp)'
 _READS_A_MEMBER = re.compile(r'\b(?:rd8|rd16|rd32|rdf32|rdf64|rdf80|wr8|wr16|wr32|wr64|wrf32|wrf64|wrf80)\s*\(\s*'
                              + _NOT_AN_OBJECT + r'[A-Za-z_]\w*\s*[-+]')
 
+# --- PASS 134: does this unit need the LAYOUT, or only the NAME? -------------------------------------
+# `_READS_A_MEMBER` asks whether the unit does pointer arithmetic anywhere (any base with a displacement),
+# which is the right question for the classifier and the wrong one for a struct. A member access through the
+# OBJECT is what needs types/classes.h to define it; a POINTER to a type nobody laid out is legal C. This is
+# the narrower predicate, at module level so the control asks the shipping function and not a copy of it.
+# `self` may be the parameter or a variable rise assigned the register into, and rise routinely copies it to
+# a local (`uint32_t p = self;`) before indexing - so a copy of the object counts as the object.
+OPAQUE_CLASS_ON = (os.environ.get('PNX_OPAQUE_CLASS') or '1') != '0'
+_OBJ_ACCESS134 = (r'rd8|rd16|rd32|rdf32|rdf64|wr8|wr16|wr32|wrf32|wrf64')
+
+
+def object_member_uses(body, self_var):
+    # The offsets this unit takes through the object itself: `rd32(self + 4u)`, `wr8(p + 1u)` where p was
+    # copied from self, and the arrow forms `self->field` / `p->field`. Returns the list of (name, offset)
+    # pairs it saw - empty means the object is only ever passed around, which needs no layout.
+    body = body or ''
+    names = set()
+    if self_var:
+        names.add(self_var)
+    for m in re.finditer(r'\b(?:%s)\s+(?:const\s+)?(\w+)\s*=\s*(\w+)\s*;' % _DECL_TYPE_MULTI.strip(),
+                         body):
+        if m.group(2) in names:
+            names.add(m.group(1))
+    for m in re.finditer(r'\b(?:const\s+)?(?:uint32_t|unsigned\s+int|int)\s+(\w+)\s*=\s*(\w+)\s*;', body):
+        if m.group(2) in names:
+            names.add(m.group(1))
+    if not names:
+        return []
+    alt = '|'.join(sorted((re.escape(n) for n in names), key=len, reverse=True))
+    hits = []
+    for m in re.finditer(r'\b(?:%s)\s*\(\s*(%s)\s*([-+])\s*(0x[0-9a-fA-F]+|\d+)u?' % (_OBJ_ACCESS134, alt),
+                         body):
+        hits.append((m.group(1), m.group(2) + m.group(3)))
+    for m in re.finditer(r'\b(%s)\s*->\s*([A-Za-z_]\w*)' % alt, body):
+        hits.append((m.group(1), '->' + m.group(2)))
+    return hits
+
+
 _DECL_TYPE_ALT = (r'_Bool|bool|u?int(?:8|16|32|64)_t|long|unsigned(?:\s+long)?'
                   r'|unsigned(?:\s+int)?|size_t|short|int|char|float|double')
 _DECL_TYPE_MULTI = r'(?:const\s+)?(?:(?:' + _DECL_TYPE_ALT + r')\s+)+'
@@ -4869,7 +4907,27 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # - a this pointer, or a load/store through a base with a displacement - the layout really is the
         # requirement and we still refuse, naming the class, which is what 37 of those rows do.
         if cls and (self_var or _READS_A_MEMBER.search(body or '')):
-            return None, None, None, 'class %s not typed' % cls
+            # PASS 134: ask whether the OBJECT is indexed, not whether the unit does pointer arithmetic. A
+            # member access through self (or through a local rise copied it into) needs types/classes.h to
+            # define the struct; a `struct X *` naming a class nobody laid out is legal C with an incomplete
+            # type, and the release gate compiles both widths, so nothing here is taken on trust.
+            # PNX_OPAQUE_CLASS=0 puts the old refusal back WORD FOR WORD, because the census groups rows by the
+            # station's exact reason sentence - a reworded refusal would look like a new class of failure.
+            _uses134 = object_member_uses(body or '', self_var) if OPAQUE_CLASS_ON else None
+            if _uses134 is None:
+                return None, None, None, 'class %s not typed' % cls
+            if _uses134:
+                return None, None, None, ('class %s not typed (%d member access(es) through the object, '
+                                          'e.g. %s %s)' % (cls, len(_uses134), _uses134[0][0], _uses134[0][1]))
+            _note134 = ('names its class as a POINTER only: %s has no layout in types/classes.h and this unit '
+                        'takes no member access through the object, so the render uses the incomplete type '
+                        'rather than inventing offsets (the release gate compiled it at x64 and x86)' % cls)
+            # the two local hazard lists here (hazards at 3913, hazards_frame at 3927) are each created inside
+            # a branch, so the first cut of this hunk appending to `hazards` raised UnboundLocalError for
+            # exactly the rows this rule is meant to release - the control caught it before anything shipped.
+            # UNIT_HAZARDS is module level and always bound, and it is what the release writer reads.
+            if (entry, cls, _note134) not in UNIT_HAZARDS:
+                UNIT_HAZARDS.append((entry, cls, _note134))
         # Class-less and PURE (the caller checked: no field accesses it cannot express), so there
         # is no struct to name. Such a function is a plain computation, and it is exactly what a
         # caller's `cow_stdcall(g, COW_IMG(0x...), 0)` wants to reach: without these, no callee is
