@@ -1,0 +1,16 @@
+Pass 134 release: 24 units the pointer-only-class rule released
+
+Released through the station gate (classify clean AND compile ok at x64 AND x86 AND the include names the
+stem), never by hand: KzMOD 10019b00, YyMcb 100295a0 and 100384b0, KzNode 1002c7e0, YmSepRes 10036c10,
+YmMusicServer 100372e0, POL 100f1410 and 100f9db0, YkWndItemCtrlDelivery 1012e1a0, FFwNormalFont 10131110,
+menu_chatctrl 101414b0, menu_levmerit 10149860 and 1021e670, XiColorEnv 10189750, menu_comyn 101e3200 and
+101e3250, menu_conq3pts 101e8500, YkWndFriendMenuStat 101ebd10, YkWndFriendMenuLv 101ebd80, menu_rmlo1
+101f44b0, Create 10234f90 and 102352d0, XiInfo 10253480 and 10253510.
+
+build/control_opaqueclass_134.py: ships 24 with the rule ON, 0 with it OFF, and each of the 24 was refused OFF
+with the old `class X not typed` sentence preserved word for word. Free ships 0, so all 24 are credited to the
+rule. Each released render also carries the hazard naming its class as a POINTER only, so the claim is recorded
+per unit rather than believed per rule.
+
+Native 20,766 -> 20,790 of 21,505; judged gold stays a separate number at 4,852. types/HAZARDS.csv refreshed the
+way nativeize writes it (484 fresh rows, the touched entries replaced not appended).
