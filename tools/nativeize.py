@@ -6867,6 +6867,34 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                             % (tgt, ent.get('n_in'), ent.get('n_outs'),
                                _conv_reason.pop() if _conv_reason else 'no reason recorded'))
             return None
+        # PASS 154: the C compiler counts the callee's DECLARED parameter list, and this
+        # path built the call from whatever conv_args returned. Passes 150/152 gave the
+        # positional helper family the right to be bounded by the callee's own header; the
+        # bridge emitter never got the matching check, so 100cff40 emitted 17 arguments to a
+        # callee declaring 13 and 100ef4c0 emitted 3 to one declaring 2. Verified first
+        # (build/align_150.py): the leading len(header) arguments ARE the declared
+        # parameters, position by position - self, the stack words, the register slots, the
+        # x87 plumbing, then out_* at the header's own out_ positions - and everything past
+        # that has no parameter at all. So the surplus is dropped from the END only (the head
+        # carries the object and the entry selector the callee must receive), and only within
+        # OVERSUPPLY_MAX, because beyond that a surplus means the site was mis-parsed. The
+        # header is the callee saying what its arguments are; no header, no change.
+        _hdr154 = callee_params(ent.get('header'), ent.get('name'))
+        if _hdr154 and len(_conv) > len(_hdr154):
+            _surplus154 = len(_conv) - len(_hdr154)
+            if _surplus154 <= OVERSUPPLY_MAX:
+                hazards.append(
+                    '0x%x: the bridge emits %d argument(s) for %s, whose own header declares %d '
+                    'parameter(s), so the native call passes the leading %d and drops the trailing %d '
+                    '(%s). The proof is the declaration, not a cap: the C compiler counts the callee\'s '
+                    'parameter list, the dropped values sit past its end, and the leading ones line up '
+                    'position by position with self / the stack words / the register slots / the x87 '
+                    'plumbing / the out_ pointers. Who pops the dropped words is the C compiler, as it '
+                    'already is for cow_call_regs'
+                    % (tgt, len(_conv), ent.get('name') or ('0x%08x' % tgt), len(_hdr154),
+                       len(_hdr154), _surplus154,
+                       ', '.join(v[:24] for v in _conv[len(_hdr154):])[:150]))
+                _conv = _conv[:len(_hdr154)]
         _call = '%s(%s)' % (ent['name'], ', '.join(_conv))
         if ent.get('ret') == 'void':
             return '(%s, 0u)' % _call
