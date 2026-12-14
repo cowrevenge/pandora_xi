@@ -3580,6 +3580,13 @@ def address_allows_ternary(ch, depth):
     return True
 
 
+# PASS 137: a decline that names no cause is a label, not a diagnosis. This gate produces ONE census sentence
+# (`no cow_fn_<e>(Guest*) body`) for six different reasons; build/why_nocowfn_137.py showed 16 live rows
+# splitting into a crossing-residue class and an ambiguous-entry class. Name the cause so the next pass aims at
+# one of them. PNX_HAND_DETAIL=0 puts the silent None back for the control arm.
+HAND_DETAIL_ON = (os.environ.get('PNX_HAND_DETAIL') or '1') != '0'
+
+
 def adopt_hand_model(entry, txt, registry=None):
     """Adopt a hand-written typed-C model, or refuse it with the names step 1 still owes.
 
@@ -3614,6 +3621,14 @@ def adopt_hand_model(entry, txt, registry=None):
         if len(ret_calls) == 1:
             called = ret_calls
     if len(called) != 1:
+        # the adapter names more than one of the file's definitions (a hand-written model factors helpers next
+        # to its entry, and the helper naming rule above could not separate them without guessing). Name them:
+        # the row stays refused, but the census now says WHICH definitions, which is the thing a rule needs.
+        if HAND_DETAIL_ON:
+            _names137 = ', '.join(d.group(2) for d in defs)[:150]
+            return None, None, None, ('hand-written model, the adapter names %d of the %d definitions (%s): '
+                                      'which one is the entry could not be settled without guessing'
+                                      % (len(called), len(defs), _names137))
         return None                                   # the adapter does not name exactly one of them
     rtype, name, params = called[0].group(1).strip(), called[0].group(2), called[0].group(3)
     # PASS 120: a hand-written model is typed C that was written to be TRACED, so its author used the guest
@@ -3630,6 +3645,16 @@ def adopt_hand_model(entry, txt, registry=None):
         return None, None, None, ('hand-written model, %d guest form(s) still to cross: %s'
                                   % (len(_left120), ', '.join(_left120)[:160]))
     if MODEL_TELL107.search(_strip_comments107(region)):
+        # a guest tell survived the crossing. This is the class the notes call "make it say why first": the
+        # forms are enumerable (COW_IMG on an address we may not have published, or a bare guest read/write
+        # through a local), and the fix is different for each, so the census has to carry them.
+        if HAND_DETAIL_ON:
+            _tells137 = sorted({t.group(0) for t in
+                                MODEL_TELL107.finditer(_strip_comments107(region))})
+            return None, None, None, ('hand-written model, a guest tell survived the crossing (%s): the '
+                                      'crossing knows COW_AS/offsetof/COW_ADDR_ forms only, and it takes an '
+                                      'address constant this tree publishes'
+                                      % ', '.join(_tells137)[:150])
         return None                                   # a guest tell survived: not native, not this rule
     # the model is the whole region with the includes dropped: helper definitions and file-scope statics stay
     # with the entry, and the disassembly quote in the header comment is the evidence a reviewer keeps
