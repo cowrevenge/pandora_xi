@@ -210058,6 +210058,45 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "1015f3e0": {
+  "arg_types": [
+   "uint32_t",
+   "struct CTkMenuMng *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": true,
+  "header": "CTkMenuMng_CTkMenuMng_OnMenuSwitchCtrl_1015f3e0.h",
+  "n_in": 14,
+  "n_outs": 7,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "CTkMenuMng_CTkMenuMng_OnMenuSwitchCtrl",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "1015f6a0": {
   "arg_types": [
    "uint32_t",
@@ -210293,6 +210332,28 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101601d0": {
+  "arg_types": [
+   "struct CTkMenuMng *",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h",
+  "n_in": 0,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CTkMenuMng_CTkMenuMng_GetWinCoefficient",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10160210": {
   "arg_types": [
    "unsigned char *",
@@ -210313,6 +210374,27 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "10160250": {
+  "arg_types": [
+   "struct CTkMenuMng *",
+   "uint32_t",
+   "uint32_t",
+   "double *",
+   "unsigned *",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CTkMenuMng_fn_10160250_10160250.h",
+  "n_in": 0,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 2,
+  "name": "CTkMenuMng_fn_10160250",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
  },
  "10160290": {
   "arg_types": [
@@ -273807,6 +273889,28 @@
   "typed_class": true,
   "untyped_self": false
  },
+ "101d82c0": {
+  "arg_types": [
+   "struct YkWndItemCtrlAuction *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndItemCtrlAuction_fn_101d82c0_101d82c0.h",
+  "n_in": 3,
+  "n_outs": 3,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlAuction_fn_101d82c0",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "101d83b0": {
   "arg_types": [
    "uint32_t",
@@ -273825,6 +273929,26 @@
   "name": "YkWndItemCtrlAuction_fn_101d83b0",
   "ret": "u32",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "101d8450": {
+  "arg_types": [
+   "struct YkWndItemCtrlAuction *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndItemCtrlAuction_fn_101d8450_101d8450.h",
+  "n_in": 3,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YkWndItemCtrlAuction_fn_101d8450",
+  "ret": "void",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },
@@ -274265,6 +274389,35 @@
   "self": true,
   "typed_class": false,
   "untyped_self": true
+ },
+ "101d9330": {
+  "arg_types": [
+   "struct YkWndAuctionMain *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YkWndAuctionMain_fn_101d9330_101d9330.h",
+  "n_in": 7,
+  "n_outs": 5,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YkWndAuctionMain_fn_101d9330",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
  },
  "101d9500": {
   "arg_types": [
@@ -284649,6 +284802,28 @@
   "ret": "void",
   "self": false,
   "typed_class": false,
+  "untyped_self": false
+ },
+ "101e7ef0": {
+  "arg_types": [
+   "struct menu_cnqframe *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_cnqframe_fn_101e7ef0_101e7ef0.h",
+  "n_in": 4,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "menu_cnqframe_fn_101e7ef0",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
   "untyped_self": false
  },
  "101e8000": {
