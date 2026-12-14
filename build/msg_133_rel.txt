@@ -1,0 +1,20 @@
+Pass 133 release: 15 units the self-as-parameter typing released; 5 judged units deliberately left alone
+
+Released through the station gate (classify clean AND compile ok at x64 AND x86), never by hand: CEnv 1000d3e0
+and 1000d660, CalcMove 10095680 and 100956a0, CTkMoney 101408a0, CTkMsgWinData 10127f00, FDtSubSlot 10110b20,
+KmItem 1021ccb0, YmGenerater 10052980, YkWndFriendMenuMess 101eb840, YkWndNetStat 10201670, menu_conf1
+10228b40, menu_conf2win 101978c0, menu_level 101447e0, menu_lootope 1013ebc0.
+
+build/control_pself_133.py ran the release gate over the 63 typing-blocked rows in two processes (nativeize
+caches the layout at import): ships 15 ON, 0 OFF, and each of the 15 was refused OFF for a `not typed` reason
+read from the OFF run itself. Free ships 0, so all 15 are credited to the rule. Native 20,751 -> 20,766 of
+21,505; judged gold stays a separate number at 4,852.
+
+The no-drift arm (build/nodrift_133.py) re-rendered every installed unit of the 41 classes the rule touched and
+compared ON with OFF: 92 moved ON, 102 moved OFF, 5 moved ONLY ON. Those 5 (1000d600, 1000d620, 10015690,
+1013f0f0, 101be280) moved because typing their class lets the station rename them and this pass made their
+callees native, so their raw calls become real calls. build/regen_133.py asked the station for each; every
+render failed the gate and the tool KEPT the installed file. Two of the five are judged gold and renaming a gold
+unit makes its verdict stale, so they were left exactly as the judge proved them and recorded as a backlog
+(build/rename_pending_133.json with file hashes and store tiers) for a supervised regenerate + re-judge. types/
+HAZARDS.csv refreshed the way nativeize writes it.

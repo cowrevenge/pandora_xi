@@ -167,7 +167,9 @@ CTkInspect,0x140,void *,named/typed with a gap,pointer with unknown target,2
 CTkInspect,0x144,void *,named/typed with a gap,pointer with unknown target,2
 CTkItemCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkItemCtrl,0x344,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),1
+CTkItemCtrl,0x3a8,,rejected,kind unknown (used as address and as a value),1
 CTkItemData,0x14c0,void *,named/typed with a gap,pointer with unknown target,1
+CTkItemData,0x14cc,void *,named/typed with a gap,pointer with unknown target,1
 CTkItemData,0x150c,void *,named/typed with a gap,pointer with unknown target,1
 CTkItemInfo,0x0,void *,named/typed with a gap,pointer with unknown target,4
 CTkItemInfo,0x8,void *,named/typed with a gap,pointer with unknown target,2
@@ -215,7 +217,6 @@ CTkMsgWinData,0x0,void *,named/typed with a gap,pointer with unknown target,5
 CTkMsgWinData,0x9,uint8_t,dropped,offset behind a previous member,1
 CTkMsgWinData,0xc,void *,named/typed with a gap,pointer with unknown target,2
 CTkMsgWinData,0x10,void *,named/typed with a gap,pointer with unknown target,4
-CTkMsgWinData,0x78,,rejected,kind unknown (used as address and as a value),1
 CTkMyRoom,0x4,,rejected,kind unknown (used as address and as a value),2
 CTkMyRoom2,0x0,void *,named/typed with a gap,pointer with unknown target,1
 CTkPersona,0x4,,rejected,kind unknown (used as address and as a value),2
@@ -292,6 +293,7 @@ FDtDataSet,0x56,uint16_t,named/typed with a gap,pointer claim dropped (widths [2
 FDtDataSet,0x64,void *,named/typed with a gap,pointer with unknown target,3
 FDtDataSet,0x68,void *,named/typed with a gap,pointer with unknown target,3
 FDtDataSet,0x80c,void *,named/typed with a gap,pointer with unknown target,1
+FDtDataSet,0x8e8,,rejected,kind unknown (used as address and as a value),1
 FDtDataSet,0x1004,void *,named/typed with a gap,pointer with unknown target,1
 FDtDataSet,0x100e,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 FDtDataSet,0x1010,,rejected,kind unknown (used as address and as a value),2
@@ -480,7 +482,6 @@ FsTextColorCategoryMenu,0x20,,rejected,kind unknown (used as address and as a va
 FsTextColorColorMenu,0x8,void *,named/typed with a gap,pointer with unknown target,3
 FsTextColorColorMenu,0x3c,,rejected,kind unknown (used as address and as a value),1
 FsTextInput,0x0,void *,named/typed with a gap,pointer with unknown target,16
-FsTextInput,0x8,,rejected,kind unknown (used as address and as a value),1
 FsTextInput,0x3c,void *,named/typed with a gap,pointer with unknown target,1
 FsTextInput,0x21cc,void *,named/typed with a gap,pointer with unknown target,1
 FsTextInput,0x21d0,void *,named/typed with a gap,pointer with unknown target,2
@@ -565,6 +566,7 @@ KaMenuBuff,0x290,,rejected,kind unknown (used as address and as a value),1
 KaMenuBuff,0x2f0,,rejected,kind unknown (used as address and as a value),1
 KaMenuEvitemSub,0x74,,rejected,kind unknown (used as address and as a value),1
 KaMenuMagicSel,0x0,void *,named/typed with a gap,pointer with unknown target,1
+KaMenuMagicSel,0x4,,rejected,kind unknown (used as address and as a value),1
 KaMenuMagicSel,0x70,void *,named/typed with a gap,pointer with unknown target,2
 KaMenuMagicSel,0x74,,rejected,kind unknown (used as address and as a value),1
 KaMenuMagicSel,0x98,,rejected,kind unknown (used as address and as a value),1
@@ -620,6 +622,7 @@ OnMove,0x42,uint16_t,dropped,offset behind a previous member,2
 OnMove,0x45,uint8_t,dropped,offset behind a previous member,1
 OnMove,0x46,uint8_t,dropped,offset behind a previous member,2
 OnMove,0x47,uint8_t,dropped,offset behind a previous member,1
+OnMove,0xa0c,,rejected,kind unknown (used as address and as a value),1
 PathDriveActorTask,0x0,void *,named/typed with a gap,pointer with unknown target,3
 PathDriveActorTask,0x8,void *,named/typed with a gap,pointer with unknown target,2
 TkMyroomJobKind,0x1c,,rejected,kind unknown (used as address and as a value),2
@@ -768,13 +771,14 @@ XiSkeletonActor,0x770,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x7a8,,rejected,kind unknown (used as address and as a value),5
 XiSkeletonActor,0x810,void *,named/typed with a gap,pointer with unknown target,2
 XiSkeletonActor,0x82c,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x83c,,rejected,kind unknown (used as address and as a value),1
+XiSkeletonActor,0x83e,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x8f0,,rejected,kind unknown (used as address and as a value),4
 XiSkeletonActor,0x998,,rejected,kind unknown (used as address and as a value),2
 XiSkeletonActor,0xa00,void *,named/typed with a gap,pointer with unknown target,2
 XiSkeletonActor,0xa08,void *,named/typed with a gap,pointer with unknown target,3
 XiString,0x0,void *,named/typed with a gap,pointer with unknown target,5
 XiString,0x4,void *,named/typed with a gap,pointer with unknown target,6
-XiString,0x14,,rejected,kind unknown (used as address and as a value),1
 XiTextInputContext,0x0,void *,named/typed with a gap,pointer with unknown target,3
 XiTextInputContext,0xc4,void *,named/typed with a gap,pointer with unknown target,1
 XiTextInputContext,0x1d5,,rejected,kind unknown (used as address and as a value),4
@@ -864,6 +868,7 @@ YkWndConquestPow,0x18,,rejected,kind unknown (used as address and as a value),1
 YkWndFriendMain,0x50,void *,named/typed with a gap,pointer with unknown target,2
 YkWndFriendMain,0x5c,void *,named/typed with a gap,pointer with unknown target,3
 YkWndFriendMain,0x90,,rejected,kind unknown (used as address and as a value),1
+YkWndFriendMenuMain,0x8,void *,named/typed with a gap,pointer with unknown target,1
 YkWndFriendMenuMess,0x14,,rejected,kind unknown (used as address and as a value),2
 YkWndFriendMenuMess,0x28,,rejected,kind unknown (used as address and as a value),2
 YkWndGuildBuyCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,1
@@ -976,6 +981,7 @@ YmAttachments,0x84,void *,named/typed with a gap,pointer with unknown target,1
 YmAttachments,0xc4,,rejected,kind unknown (used as address and as a value),8
 YmCamera,0x30,,rejected,kind unknown (used as address and as a value),1
 YmCameraManager,0x4,,rejected,kind unknown (used as address and as a value),1
+YmCameraManager,0xc,,rejected,kind unknown (used as address and as a value),1
 YmCameraManager,0xa8,,rejected,kind unknown (used as address and as a value),1
 YmCameraManager,0xf8,,rejected,kind unknown (used as address and as a value),2
 YmCameraManager,0x104,,rejected,kind unknown (used as address and as a value),2
@@ -1022,6 +1028,7 @@ YmMusicLoadTask,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YmResource,0x0,void *,named/typed with a gap,pointer with unknown target,8
 YmResource,0x4,void *,named/typed with a gap,pointer with unknown target,1
 YmResource,0x10,void *,named/typed with a gap,pointer with unknown target,2
+YmResource,0x1c,void *,named/typed with a gap,pointer with unknown target,1
 YmResource,0x30,,rejected,kind unknown (used as address and as a value),1
 YmResourceFile,0x4,void *,named/typed with a gap,pointer with unknown target,2
 YmResourceFile,0x8,,rejected,kind unknown (used as address and as a value),2
@@ -1151,6 +1158,7 @@ menu_raid2,0x0,void *,named/typed with a gap,pointer with unknown target,1
 menu_rem4line,0x14,,rejected,kind unknown (used as address and as a value),3
 menu_rem4line,0x30,,rejected,kind unknown (used as address and as a value),1
 menu_roomlist,0x0,void *,named/typed with a gap,pointer with unknown target,4
+menu_roomlist,0x4,,rejected,kind unknown (used as address and as a value),1
 menu_roomlist,0x8,void *,named/typed with a gap,pointer with unknown target,4
 menu_roomlist,0x1c,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),2
 menu_roomlist,0x26,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1

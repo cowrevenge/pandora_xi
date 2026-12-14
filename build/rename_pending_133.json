@@ -1,0 +1,32 @@
+{
+ "1000d600": {
+  "path": "src\\native\\CEnv\\CEnv_UpdateStereoMode_wrapper_1000d600.c",
+  "sha": "b7d8008a98f4272b",
+  "store_tier": "fail",
+  "store_verified": true
+ },
+ "1000d620": {
+  "path": "src\\native\\CEnv\\CEnv_Nop_1000d620.c",
+  "sha": "5952107fa413ca13",
+  "store_tier": "gold",
+  "store_verified": true
+ },
+ "10015690": {
+  "path": "src\\native\\CEnv\\app_get_bg_height_10015690.c",
+  "sha": "a386e6d838325350",
+  "store_tier": "gold",
+  "store_verified": false
+ },
+ "1013f0f0": {
+  "path": "src\\native\\menu_lootope\\CTkLoot_destroy_notice_menu_1013f0f0.c",
+  "sha": "4e9d12c251f70335",
+  "store_tier": "fail",
+  "store_verified": true
+ },
+ "101be280": {
+  "path": "src\\native\\XiFileStat\\XiFileStat_deleting_dtor_101be280.c",
+  "sha": "9ab88e2e0a9a0f1e",
+  "store_tier": "fail",
+  "store_verified": true
+ }
+}

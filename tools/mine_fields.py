@@ -62,6 +62,13 @@ SELF_ACC = re.compile(r'\b(%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)
 ASSIGN_FROM_SELF = re.compile(
     r'\b(\w+)\s*=\s*(?:%s)\(\s*self((?:\s*[-+]\s*(?:0x[0-9a-fA-F]+|\d+)u?)?)\s*\)\s*;' % OP_ALTS)
 SELF_BIND = re.compile(r'\bself\s*=\s*([^;]+);')
+# PASS 133: `self` as a declared PARAMETER. rise and Ghidra both emit the this pointer as a plain argument
+# (`static uint32_t cow_fn_10095680(Guest *g, uint32_t self, uint32_t arg)`), and the binding test in mine_unit
+# only recognised an assignment, so a unit that uses the object as it arrived contributed no fields at all. The
+# match is anchored on `(` or `,` and requires an integer type, so a use site or a local cannot satisfy it.
+# PNX_PARAM_SELF=0 restores the pre-pass behaviour for the control arm.
+PARAM_SELF_DECL = re.compile(r'[(,]\s*(?:const\s+)?(?:uint32_t|unsigned\s+int|u32|CowU32)\s+self\b')
+PARAM_SELF_ON = (os.environ.get('PNX_PARAM_SELF') or '1') != '0'
 ENTRY_IN_NAME = re.compile(r'cow_(?:fn_|lift_)?([0-9a-f]{8})\b')
 HEXOFF = re.compile(r'0x([0-9a-fA-F]+)u?')
 
@@ -288,6 +295,11 @@ def mine_unit(txt):
     """Return {offset: {'widths':set,'kinds':set,'ops':set}} for accesses on this unit's `self`."""
     body = txt.split('/* COW_ADAPTER BEGIN')[0]
     binds = SELF_BIND.findall(body)
+    if not binds and PARAM_SELF_ON and PARAM_SELF_DECL.search(body):
+        # PASS 133: it never ASSIGNED self, it was HANDED self. One binding, so multi_self keeps meaning (a
+        # unit that rebinds `self` to several objects is still distinguishable from one method on one object),
+        # and this fires only where the old test found nothing, so no unit mined today changes.
+        binds = ['self']
     if not binds:
         return None, 0
     acc = {}

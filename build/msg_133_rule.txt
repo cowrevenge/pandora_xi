@@ -1,0 +1,19 @@
+Pass 133 rule: mine the units whose self arrives as the thiscall parameter
+
+tools/mine_fields.py opened mine_unit with binds = SELF_BIND.findall(body); if not binds: return None, 0, so a
+lift whose body never ASSIGNS self contributed no fields at all - while the rise/Ghidra shape for a method is
+cow_fn_10095680(Guest *g, uint32_t self, uint32_t arg). That is the 5,949 class_but_no_self_fields the run has
+been reporting, and why CalcMove had 4 rows while its own unit does rd32(self + 0x170u).
+
+Narrow: fires only where the old test found nothing; needs self declared as an integer parameter anchored on
+( or , (a use site or a local cannot satisfy it); counts as ONE binding so multi_self keeps its meaning.
+PNX_PARAM_SELF=0 restores the pre-pass state for the control arm.
+
+Measured: the shipping miner mines 3,324 units instead of 3,117 and emits 5,969 rows instead of 5,916; with the
+rule off it reproduces the old numbers exactly. ON vs OFF diff: ADDED 53, LOST 0, CHANGED 3 - the three are
+unknown -> int (CTkMsgWinData +0x78, FsTextInput +0x8, XiString +0x14), which is what the tool itself does
+because the pass-71 carry rule protects only DECIDED kinds and an unknown is a listing, not a decision.
+build/adopt_rows_133.py applies exactly those two kinds of change and never touches a decided row. gen_classes:
+classes typed 454 -> 462, rejected 0; check32 ok at both widths, 0 errors 0 warnings.
+
+x64 errors 0, pointer-width warnings 0, x86 errors 0, DLL LINKED.
