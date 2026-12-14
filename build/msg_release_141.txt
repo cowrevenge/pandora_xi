@@ -1,0 +1,10 @@
+Pass 141 release: 13 units the bridge pnx_entry alignment releases, all attributable (0 free ships)
+
+Shipped through the release gate (classify clean AND x64 ok AND x86 ok AND include check):
+10004d80 10029450 10039830 100a0b60 100fd8d0 1010a200 10155dc0 101c3db0 101c3de0 101c3e10 101c3f40
+101d0c40 101e2880
+
+283 fresh types/HAZARDS.csv rows. The other 11 of the 24 rows the guard released are listed, not shipped:
+they advance only to the next named blocker (an indirect bridge with a LITERAL target whose site disagrees with
+the callee by more than the over-supply bound), with their target names now recorded: 0x1025b6e0, 0x10312031,
+0x102364e0, 0x10243ff0, 0x102d0ed0.

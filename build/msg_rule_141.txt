@@ -1,0 +1,43 @@
+Pass 141 rule: the bridge over-supply guard counts the block-entry parameter on both sides
+
+The guard at tools/nativeize.py:6627 authorises a bridge to drop surplus pushed words only when the callee's
+OWN header agrees with the registry counter `declared`:
+
+    _plain94 = [p for p in _hdr94 if not (p.startswith(('in_','machine_','out_')) or p == 'pnx_entry')]
+    ... or len(_plain94) != declared  ->  'bridge target 0xX declares 4 input(s), the bridge hands 5'
+
+But `declared` is `len(entry_arg) + self + n_plain + n_stack`, and for a BLOCK-ENTRY target `entry_arg` is the
+harness `pnx_entry` parameter the callee declares first. The header side filtered that name out: two
+vocabularies, off by exactly one parameter, so every bridge to a block-entry callee was refused for
+bookkeeping rather than for the mis-read the cap exists to catch. The comment above the filter even says why it
+excluded it ("the block-entry selector are not ours to hand") - true about HANDING it, false about COUNTING it,
+since `head` already carries it and `declared` already counts it.
+
+Fix aligns the comparison; nothing about the emitted call changes (same words, same `_keep94` trim), only the
+evidence test that authorises the trim. `PNX_BRIDGE_ENTRY_ALIGN=0` restores the old filter word for word.
+
+Measured (build/depmap_141.py, build/pnxentry_141.py, build/control_bridgeentry_141.py, six arms):
+  dependency map    203 targets the census waits on: 152 installed / 31 liftable / 20 with NO vendor lift.
+                    The biggest single lane blocker is DEAD, not slow: 0x1006adb0 gates 43 rows and has no lift
+                    (needs an external-call wrapper, a subsystem not a rule); 0x100fc3b0 and 0x102bc88e likewise.
+                    That is why "install the callees" is not the cheap win the board's 309 suggests.
+  population        48 live rows carry the sentence; 24 released by aligning pnx_entry; 24 still fail
+  attributable      switch OFF ships 0 and reproduces the pre-pass sentence; ON ships 13; ZERO free ships
+  shape             OFF refuses the whole row, so the change is confined to the guard that authorises the bridge
+  predicate         asked of the shipping arithmetic: 29 yes / 24 no - it can still refuse and those stay listed
+  nodrift           0 of 60 installed units that call a block-entry callee change render; 0 now refuse
+  compile           the 13 released rows ok at x64 AND x86
+
+Two honesty notes. The 24 rows the guard releases are not 24 units: 11 advance only to the NEXT named blocker
+(indirect bridge with a LITERAL target, target names now recorded: 0x1025b6e0, 0x10312031, 0x102364e0,
+0x10243ff0, 0x102d0ed0), so they ship 13 and list 11. And the nodrift arm found 8 sampled units whose fresh
+render differs from the file on disk - both switch states agree, so it is not this rule; build/drift_detail_141.py
+shows newer text (an extra #include for a callee that became native since, a dropped bare return) and NO
+refusals, which is what a regression would have looked like.
+
+The 24 the predicate refuses share a distinct shape - header-plain is exactly 3 more than declared (2/5, 4/7,
+6/9): the callee declares MORE plain parameters than the registry counts, so the call is short rather than
+long. Different mismatch, its own rule, next in the queue.
+
+Released 13: 10004d80 10029450 10039830 100a0b60 100fd8d0 1010a200 10155dc0 101c3db0 101c3de0 101c3e10
+101c3f40 101d0c40 101e2880.
