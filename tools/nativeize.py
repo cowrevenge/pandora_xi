@@ -1189,6 +1189,16 @@ def bridge_surplus_ceiling(hdr):
 OVERSUPPLY_HELPERS = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_cdecl', 'cow_stdcall',
                       'cow_fastcall', 'cow_call_regs')
 OVERSUPPLY_MAX = 8                # a bigger disagreement is a mis-read of the site, not a callee ignoring words
+# PASS 143: a unit that reached src/native is NATIVE, so the only channels by which a value can be in a machine
+# register when the callee returns are an out_<reg> parameter (the shim marshals it) or the return value. A
+# bare `eax = ...` is a plain local. The never-writes proof used to treat that as a write; it may now ignore it,
+# but ONLY for a unit with no remaining channel at all (see _MACHINE_CHANNEL143). PNX_TAIL_LOCAL_WRITES=0
+# restores the old refusal for the control.
+TAIL_LOCAL_WRITES = (os.environ.get('PNX_TAIL_LOCAL_WRITES') or '1') != '0'
+# what would still let a callee touch the machine: the guest model itself, or a guest accessor we have not
+# rewritten away. If any of this survives in the unit's text, the local-assignment leniency is off.
+_MACHINE_CHANNEL143 = re.compile(r'\bg\s*->|\bGuest\s*\*|\brd(?:8|16|32|rdf32|rdf64)\s*\('
+                                 r'|\bwr(?:8|16|32|rdf32|rfrf64)\s*\(|COW_IMG|\bsp0\b|\bcow_call_')
 # PASS 142: bridge_surplus_ceiling used to refuse a callee whose header mixes plain positional parameters with
 # `arg_0xN` stack words. The ceiling only asks the HIGHEST word the callee could read, and the two spellings
 # answer that independently (a plain parameter consumes the next word in order, an arg_0xN reads the absolute
@@ -1586,6 +1596,15 @@ def callee_never_writes_reg(callee, entry, reg):
     # %-formatting reads as a broken conversion and raises 'not enough arguments for format string'
     # at every transpile (that is what this line cost a full measure run to catch).
     if re.search(r'(?<![\w.])' + re.escape(reg) + r'\s*(?:[-+*/%|&^]?|<<|>>)=', t):
+        # PASS 143: a write to a VARIABLE named <reg> is only a write to the REGISTER if the unit has a
+        # channel from that variable to the machine. In a native unit it does not: the classifier has already
+        # removed Guest*, g->, rd/wr, COW_IMG and sp0, this generator spells a machine-register output as an
+        # out_<reg> parameter (checked just above), and the return value is answered by the tail path from the
+        # registry's `ret`. So an assignment is a local, and the register keeps the value the shim seeded at
+        # entry - the same fact this function states when the name never appears at all. Fail closed: if ANY
+        # guest channel survives in the text, this leniency is off and the row keeps refusing.
+        if TAIL_LOCAL_WRITES and not _MACHINE_CHANNEL143.search(t):
+            return True
         return False
     return True
 
