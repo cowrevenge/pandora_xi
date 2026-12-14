@@ -5857,6 +5857,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             hazards.append(_ar_hazard)
         if _drop_object:
             supplied = supplied[1:]
+        # PASS 150: set only inside the branch below, so initialised here - a name first
+        # read in a branch that did not run is an UnboundLocalError (pass 134).
+        _ceil150 = None
         if declared != len(supplied):
             # pass 52: the OVER-supply direction. The callee's declaration says which of the call site's
             # values are its parameters, and vendor layout/cow_call.h says the helper's list is left to
@@ -5889,6 +5892,25 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                        len(supplied)))
             else:
                 _osplit = oversupply_split(helper, _keep_n, supplied)
+                # PASS 150: the cap guards a MIS-PARSED site, and pass 112 established
+                # that the callee's OWN declaration answers that question better than a
+                # number does. bridge_surplus_ceiling reads the highest pushed word the
+                # callee could possibly read, from the parameter names this generator
+                # itself writes (`arg_0xN` means pushed[N/4 - 1]); nothing above it can be
+                # an argument of that callee, so a surplus above it is words the guest
+                # pushed and this callee does not read - a reading of the callee, not a
+                # licence to trim. Only where the cap refused, only in the over-supply
+                # direction (an under-supplied site owes values, and pass 91's delegation
+                # decides those untouched), only when the header speaks. `_keep_n` is reset
+                # to the ceiling so the hazard below names the count actually passed.
+                if (_osplit is None and _hdr is not None
+                        and helper in OVERSUPPLY_HELPERS
+                        and len(supplied) - _keep_n > OVERSUPPLY_MAX):
+                    _c150, _why150 = bridge_surplus_ceiling(_hdr)
+                    if _c150 is not None and _keep_n <= _c150 < len(supplied):
+                        _ceil150 = _c150
+                        _keep_n = _c150
+                        _osplit = (list(supplied[:_c150]), list(supplied[_c150:]))
                 # PASS 91: the under-supply direction used to be refused HERE, on the theory that the
                 # site owes values. Measured, it does not always: the callee's own header declares the
                 # positions, and fill_reg_tail names them from the pushed words, the register slots, or -
@@ -6015,6 +6037,19 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                           # and an arg_0xN position died at 'no pushed word behind it' with zero words to
                           # look in. A cow_tailcall site has no push list by construction.
                           tail_frame=(helper == 'cow_tailcall'))
+        if _ceil150 is not None:
+            hazards.append(
+                '0x%x: the call site carries %d value(s) and the over-supply cap (%d) refused, but %s\'s '
+                'own header says it reads no pushed word above %d, so the native call passes the leading %d '
+                'and drops the trailing %d (%s). The proof is the declaration, not a cap: this generator '
+                'names a callee stack argument arg_0xN, resolved to pushed[N/4 - 1], so nothing above the '
+                'ceiling can be one of its parameters. Pass 112 accepts that argument for a bridge; this '
+                'passes it for the positional helper family, where the same left-to-right list applies '
+                '(vendor layout/cow_call.h). Who pops the dropped words is the C compiler, as it already '
+                'is for cow_call_regs'
+                % (tgt, len(supplied) + len(_odrop), OVERSUPPLY_MAX,
+                   ent.get('name') or ('0x%08x' % tgt), _ceil150, _ceil150, len(_odrop),
+                   ', '.join(v[:24] for v in _odrop)[:150]))
         if _conv is None:
             for _k57 in [k for k in in_regs if k not in _inreg_snapshot]:
                 del in_regs[_k57]
