@@ -13,37 +13,38 @@
 
 
 
+
 <!-- PANDORA-STATUS:BEGIN -->
 
 ## Pandora XI: 96.5% native, 22.6% judged gold
 
-x64 DLL: LINKED (21,965 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 20,925 units on disk)
+x64 DLL: LINKED (21,976 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 20,929 units on disk)
 
 ```
-native   ###################.  96.5%  20,747 / 21,505 functions
+native   ###################.  96.5%  20,751 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.0%  454 / 510 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 20,747 | 96.5% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,751 | 96.5% |
 | of which judged gold | 4,852 | 23.4% |
-| compiled x64, not judged yet | 16,073 | 74.7% |
+| compiled x64, not judged yet | 16,077 | 74.8% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 758 | 3.5% |
+| still vendor lift, not native yet | 754 | 3.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 20,925 |
-| Registry entries (what nativeize shipped) | 20,925 |
+| Units on disk (generated, incl. 178 still guest-shaped and listed) | 20,929 |
+| Registry entries (what nativeize shipped) | 20,929 |
 | Classes typed / total known | 454 / 510 |
-| Fields typed (pointer / float / int) | 668 / 467 / 4,288 |
-| Unknown fields | 1,182 |
+| Fields typed (pointer / float / int) | 668 / 470 / 4,310 |
+| Unknown fields | 1,184 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 368,488 |
+| HAZARDS.csv rows | 368,676 |
 
 Biggest blockers (top 6, units each): guest call: bridge target not native yet 309 | esp used beyond a push or a slot 58 | guest plumbing left after rewrite 57 | callee 0x10118db0 reads/writes machine registers 51 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | no cow_fn_<e>(Guest*) body 18
 
@@ -53,9 +54,10 @@ Last pass: pass 130 established that the 20-row rt_call_indirect class is a miss
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 20,925 ok / 0 fail, x86 20,925 ok / 0 fail.
+sabotage control. Compiled is a third: x64 20,929 ok / 0 fail, x86 20,929 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
+
 
 
 
