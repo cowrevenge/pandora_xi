@@ -196,6 +196,34 @@ def renamed125():
     return {c: t for c, t in _TAGS125.items() if c != t}
 
 
+# --- PASS 139: two names for the same bytes -------------------------------------------------------------
+# A decided member that sits inside a wider decided member is not a conflict to drop: the guest addresses the
+# bytes both ways, and C can say so with an anonymous union. Only this generator decides what the struct claims,
+# so the shape lives here; render_union is module level so the control can put the same question to the shipping
+# renderer instead of to a copy of it. PNX_UNION_MEMBERS=0 restores the old 'dropped' behaviour.
+UNION_MEMBERS_ON = (os.environ.get('PNX_UNION_MEMBERS') or '1') != '0'
+
+
+def render_union(base_off, base_ctype, base_name, base_w, arms):
+    # The base member keeps its own arm (that is the four-byte read the guest demonstrably makes), and every
+    # absorbed member becomes an inner anonymous struct padded from the base offset to its own offset and
+    # padded back out to the base width - so the union's size is the base member's size and the offsets the
+    # check32 asserts will claim are exactly the ones the code uses.
+    lines = ['union {', '        %s %s;' % (base_ctype, base_name)]
+    for (_o0, off, ctype, name, width) in arms:
+        pad = off - _o0
+        tail = base_w - off - width + _o0
+        inner = []
+        if pad > 0:
+            inner.append('uint8_t pad_%x_%x[%d];' % (_o0, off, pad))
+        inner.append('%s %s;' % (ctype, name))
+        if tail > 0:
+            inner.append('uint8_t tail_%x_%x[%d];' % (_o0, off, tail))
+        lines.append('        struct { %s };' % ' '.join(inner))
+    lines.append('    }')
+    return '\n'.join(lines)
+
+
 def c_size(ctype):
     """Size the emitted C type occupies in the 32-bit layout. The layout advances by THIS, never
     by a separately tracked width - when the two disagree the struct silently corrupts itself."""
@@ -327,6 +355,9 @@ def main():
         members = []
         emitted = {}                     # offset -> member name actually in the struct
         used = set()
+        # PASS 139: the slots a collision can be absorbed into, keyed by the base member's offset: its index in
+        # `members`, its declared text, its width, and the arms absorbed so far.
+        union_groups = {}
         # parent as first member, when the parent is typed and we have no field at offset 0
         parent = bases[0] if bases and 0 not in offs else None
         cur = 0
@@ -358,6 +389,37 @@ def main():
                         ctype = _fit
                         w = c_size(_fit)
             if off < cur:
+                # PASS 139: before calling this a drop, ask whether the member fits INSIDE one member already
+                # emitted. If it does, the guest reads those bytes at two widths and C can carry both names;
+                # if it does not (a partial overlap, or a pointer, which is a different claim), keep the old
+                # listed drop. Everything about this is fail-closed.
+                _absorbed = False
+                if UNION_MEMBERS_ON and '*' not in ctype and 0 < w <= 8:
+                    for _o0 in sorted(union_groups):
+                        _g = union_groups[_o0]
+                        if _o0 <= off and off + w <= _o0 + _g['w']:
+                            _name = field_name(rec, off)[0]
+                            if _name in used or _name in [a[3] for a in _g['arms']]:
+                                _name = 'field_0x%x' % off
+                            used.add(_name)
+                            _g['arms'].append((_o0, off, ctype, _name, w))
+                            _bc, _bn = _g['decl'].rsplit(' ', 1)
+                            members[_g['i']] = (render_union(_o0, _bc.strip(), _bn.strip(), _g['w'],
+                                                             _g['arms']), 'union')
+                            emitted[off] = _name
+                            _absorbed = True
+                            if off + w > cur:
+                                cur = off + w
+                            unknown_rows.append([cls, '0x%x' % off, ctype,
+                                                 'recovered as an anonymous union member',
+                                                 'folded into 0x%x (%s) so both widths the code uses are '
+                                                 'named; offsetof is asserted for each in check32'
+                                                 % (_o0, _g['decl']), rec['ev']])
+                            break
+                if _absorbed:
+                    # the arm inside the union IS the member; falling through here emitted it a second time
+                    # (the first run of this rule produced `duplicate member 'field_0x82'` in exactly that way)
+                    continue
                 unknown_rows.append([cls, '0x%x' % off, ctype, 'dropped',
                                      'offset behind a previous member', rec['ev']])
                 continue
@@ -371,6 +433,12 @@ def main():
                                                                      else ''), name),
                             nsrc))
             emitted[off] = name
+            # PASS 139: remember where this member went so a member that lands inside it can be folded into an
+            # anonymous union here instead of being dropped below.
+            member_decl = '%s %s' % (ctype.rstrip('* ').strip() + (' *' if ctype.endswith('*') else ''), name)
+            if '*' not in ctype:
+                union_groups[off] = {'i': len(members) - 1, 'decl': member_decl,
+                                     'w': w, 'arms': []}
             if note:
                 unknown_rows.append([cls, '0x%x' % off, ctype, 'named/typed with a gap',
                                      note, rec['ev']])

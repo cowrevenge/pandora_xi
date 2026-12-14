@@ -735,7 +735,7 @@ struct CTkDrawCtrlButton {
     char tail[3];
 } PANDORA_PACKED;
 
-/* class CTkDrawMessageWindow | fields=29 | size=96 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:prefix */
+/* class CTkDrawMessageWindow | fields=29 | size=96 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:prefix */
 struct CTkDrawMessageWindow {
     void * field_0x0;
     char pad_4[4];
@@ -756,8 +756,14 @@ struct CTkDrawMessageWindow {
     uint32_t field_0x34;
     uint32_t field_0x38;
     uint32_t field_0x3c;
-    uint32_t field_0x40;
-    uint32_t field_0x44;
+    union {
+        uint32_t field_0x40;
+        struct { uint8_t pad_40_42[2]; uint16_t field_0x42; };
+    };
+    union {
+        uint32_t field_0x44;
+        struct { uint8_t pad_44_46[2]; uint16_t field_0x46; };
+    };
     float field_0x48;
     uint8_t field_0x4c;
     char pad_4d[1];
@@ -1329,7 +1335,7 @@ struct CTkMenuData {
     char tail[66];
 } PANDORA_PACKED;
 
-/* class CTkMenuMng | fields=51 | size=200 | size_source=ps2 CTkMenuMng | parent=- | name_sources=code,dwarf | class_source=name:prefix */
+/* class CTkMenuMng | fields=51 | size=200 | size_source=ps2 CTkMenuMng | parent=- | name_sources=code,dwarf,union | class_source=name:prefix */
 struct CTkMenuMng {
     void * field_0x0;
     uint32_t field_0x4;
@@ -1373,12 +1379,21 @@ struct CTkMenuMng {
     uint32_t field_0x74;
     uint32_t field_0x78;
     float field_0x7c;
-    float field_0x80;
-    float field_0x84;
+    union {
+        float field_0x80;
+        struct { uint8_t pad_80_82[2]; uint16_t field_0x82; };
+    };
+    union {
+        float field_0x84;
+        struct { uint8_t pad_84_86[2]; uint8_t field_0x86; uint8_t tail_84_86[1]; };
+    };
     float field_0x88;
     char pad_8c[26];
     uint16_t field_0xa6;
-    float field_0xa8;
+    union {
+        float field_0xa8;
+        struct { uint8_t pad_a8_aa[2]; uint8_t field_0xaa; uint8_t tail_a8_aa[1]; };
+    };
     uint8_t field_0xac;
     char pad_ad[1];
     uint8_t field_0xae;
@@ -1505,11 +1520,14 @@ struct CTkMouse {
     char tail[3];
 } PANDORA_PACKED;
 
-/* class CTkMsgWinData | fields=24 | size=409672 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class CTkMsgWinData | fields=24 | size=409672 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct CTkMsgWinData {
     void * field_0x0;
     uint32_t field_0x4;
-    uint32_t field_0x8;
+    union {
+        uint32_t field_0x8;
+        struct { uint8_t pad_8_9[1]; uint8_t field_0x9; uint8_t tail_8_9[2]; };
+    };
     void * field_0xc;
     void * field_0x10;
     uint16_t field_0x14;
@@ -1733,13 +1751,16 @@ struct CTkSocial {
     char tail[8];
 } PANDORA_PACKED;
 
-/* class CTkSpoolMsg | fields=12 | size=110 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class CTkSpoolMsg | fields=12 | size=110 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct CTkSpoolMsg {
     char pad_0[8];
     uint32_t field_0x8;
     char pad_c[36];
     uint32_t field_0x30;
-    uint32_t field_0x34;
+    union {
+        uint32_t field_0x34;
+        struct { uint8_t pad_34_36[2]; uint16_t field_0x36; };
+    };
     char pad_38[22];
     uint16_t field_0x4e;
     uint32_t field_0x50;
@@ -3344,7 +3365,7 @@ struct FsReadingPages {
     char tail[88];
 } PANDORA_PACKED;
 
-/* class FsShortcutConfigMenu | fields=36 | size=160 | size_source=ps2 FsShortcutConfigMenu | parent=- | name_sources=code | class_source=name:prefix */
+/* class FsShortcutConfigMenu | fields=36 | size=160 | size_source=ps2 FsShortcutConfigMenu | parent=- | name_sources=code,union | class_source=name:prefix */
 struct FsShortcutConfigMenu {
     char pad_0[8];
     uint32_t field_0x8;
@@ -3352,7 +3373,12 @@ struct FsShortcutConfigMenu {
     uint32_t field_0x20;
     uint8_t field_0x24;
     char pad_25[3];
-    uint32_t field_0x28;
+    union {
+        uint32_t field_0x28;
+        struct { uint8_t pad_28_29[1]; uint8_t field_0x29; uint8_t tail_28_29[2]; };
+        struct { uint8_t pad_28_2a[2]; uint8_t field_0x2a; uint8_t tail_28_2a[1]; };
+        struct { uint8_t pad_28_2b[3]; uint8_t field_0x2b; };
+    };
     uint8_t field_0x2c;
     uint8_t field_0x2d;
     uint8_t field_0x2e;
@@ -3591,14 +3617,17 @@ struct FsWindowConfigMenu {
     uint32_t field_0x40;
 } PANDORA_PACKED;
 
-/* class FsWordCategory | fields=16 | size=496 | size_source=ps2 FsWordCategory | parent=- | name_sources=code,dwarf | class_source=name:prefix */
+/* class FsWordCategory | fields=16 | size=496 | size_source=ps2 FsWordCategory | parent=- | name_sources=code,dwarf,union | class_source=name:prefix */
 struct FsWordCategory {
     void * field_0x0;
     uint32_t field_0x4;
     uint32_t field_0x8;
     uint32_t field_0xc;
     uint32_t field_0x10;
-    uint32_t field_0x14;
+    union {
+        uint32_t field_0x14;
+        struct { uint8_t pad_14_15[1]; uint8_t field_0x15; uint8_t tail_14_15[2]; };
+    };
     uint32_t m_wordHead;
     uint32_t m_wordNum;
     uint32_t m_sortedListHead;
@@ -3915,7 +3944,7 @@ struct KaHelpMes {
     uint8_t field_0x3a1;
 } PANDORA_PACKED;
 
-/* class KaListBox | fields=29 | size=154 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:prefix */
+/* class KaListBox | fields=29 | size=154 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:prefix */
 struct KaListBox {
     void * field_0x0;
     char pad_4[4];
@@ -3934,7 +3963,10 @@ struct KaListBox {
     uint32_t field_0x44;
     void * field_0x48;
     uint32_t field_0x4c;
-    uint32_t field_0x50;
+    union {
+        uint32_t field_0x50;
+        struct { uint8_t pad_50_52[2]; uint16_t field_0x52; };
+    };
     void * field_0x54;
     uint32_t field_0x58;
     uint8_t field_0x5c;
@@ -4497,7 +4529,7 @@ struct OnDrawCalc {
     uint32_t field_0xb0;
 } PANDORA_PACKED;
 
-/* class OnKeyDown | fields=27 | size=148 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class OnKeyDown | fields=27 | size=148 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct OnKeyDown {
     void * field_0x0;
     char pad_4[4];
@@ -4525,8 +4557,14 @@ struct OnKeyDown {
     char pad_71[3];
     uint32_t field_0x74;
     uint32_t field_0x78;
-    uint32_t field_0x7c;
-    uint32_t field_0x80;
+    union {
+        uint32_t field_0x7c;
+        struct { uint8_t pad_7c_7e[2]; uint16_t field_0x7e; };
+    };
+    union {
+        uint32_t field_0x80;
+        struct { uint8_t pad_80_82[2]; uint16_t field_0x82; };
+    };
     uint32_t field_0x84;
     uint8_t field_0x88;
     uint8_t field_0x89;
@@ -4535,15 +4573,28 @@ struct OnKeyDown {
     uint32_t field_0x90;
 } PANDORA_PACKED;
 
-/* class OnMove | fields=28 | size=152 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class OnMove | fields=28 | size=152 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct OnMove {
     void * field_0x0;
     char pad_4[48];
     float field_0x34;
     float field_0x38;
-    float field_0x3c;
-    float field_0x40;
-    float field_0x44;
+    union {
+        float field_0x3c;
+        struct { uint8_t pad_3c_3d[1]; uint8_t field_0x3d; uint8_t tail_3c_3d[2]; };
+        struct { uint8_t pad_3c_3e[2]; uint8_t field_0x3e; uint8_t tail_3c_3e[1]; };
+        struct { uint8_t pad_3c_3f[3]; uint8_t field_0x3f; };
+    };
+    union {
+        float field_0x40;
+        struct { uint8_t pad_40_42[2]; uint16_t field_0x42; };
+    };
+    union {
+        float field_0x44;
+        struct { uint8_t pad_44_45[1]; uint8_t field_0x45; uint8_t tail_44_45[2]; };
+        struct { uint8_t pad_44_46[2]; uint8_t field_0x46; uint8_t tail_44_46[1]; };
+        struct { uint8_t pad_44_47[3]; uint8_t field_0x47; };
+    };
     float field_0x48;
     float field_0x4c;
     uint32_t field_0x50;
@@ -4787,7 +4838,7 @@ struct XiAtelActor {
     char tail[64];
 } PANDORA_PACKED;
 
-/* class XiAtelBuff | fields=154 | size=684 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:mangled_this */
+/* class XiAtelBuff | fields=154 | size=684 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:mangled_this */
 struct XiAtelBuff {
     void * field_0x0;
     float field_0x4;
@@ -4855,7 +4906,11 @@ struct XiAtelBuff {
     char pad_121[1];
     uint8_t field_0x122;
     uint8_t field_0x123;
-    uint32_t field_0x124;
+    union {
+        uint32_t field_0x124;
+        struct { uint8_t pad_124_126[2]; uint8_t field_0x126; uint8_t tail_124_126[1]; };
+        struct { uint8_t pad_124_127[3]; uint8_t field_0x127; };
+    };
     uint8_t field_0x128;
     char pad_129[2];
     uint8_t field_0x12b;
@@ -5208,7 +5263,7 @@ struct XiDoorActor {
     uint32_t field_0x888;
 } PANDORA_PACKED;
 
-/* class XiEvent | fields=62 | size=3089 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:mangled_this */
+/* class XiEvent | fields=62 | size=3089 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:mangled_this */
 struct XiEvent {
     void * field_0x0;
     uint16_t field_0x4;
@@ -5223,7 +5278,10 @@ struct XiEvent {
     uint8_t field_0x1c;
     char pad_1d[1];
     uint16_t field_0x1e;
-    uint32_t EventData;
+    union {
+        uint32_t EventData;
+        struct { uint8_t pad_20_22[2]; uint8_t field_0x22; uint8_t tail_20_22[1]; };
+    };
     uint16_t field_0x24;
     uint16_t field_0x26;
     uint32_t field_0x28;
@@ -5407,7 +5465,7 @@ struct XiPng {
     void * field_0x208;
 } PANDORA_PACKED;
 
-/* class XiSkeletonActor | fields=244 | size=2572 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:mangled_this */
+/* class XiSkeletonActor | fields=244 | size=2572 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:mangled_this */
 struct XiSkeletonActor {
     float sema;
     float field_0x4;
@@ -5418,7 +5476,10 @@ struct XiSkeletonActor {
     float field_0x18;
     char pad_1c[4];
     float field_0x20;
-    float field_0x24;
+    union {
+        float field_0x24;
+        struct { uint8_t pad_24_25[1]; uint8_t field_0x25; uint8_t tail_24_25[2]; };
+    };
     float field_0x28;
     char pad_2c[4];
     float field_0x30;
@@ -6004,7 +6065,7 @@ struct YkWndAuctionItem {
     uint32_t field_0x8c4;
 } PANDORA_PACKED;
 
-/* class YkWndAuctionMain | fields=9 | size=48 | size_source=ps2 YkWndAuctionMain | parent=- | name_sources=code | class_source=name:prefix */
+/* class YkWndAuctionMain | fields=9 | size=48 | size_source=ps2 YkWndAuctionMain | parent=- | name_sources=code,union | class_source=name:prefix */
 struct YkWndAuctionMain {
     uint32_t field_0x0;
     char pad_4[4];
@@ -6013,7 +6074,10 @@ struct YkWndAuctionMain {
     char pad_d[1];
     uint16_t field_0xe;
     char pad_10[4];
-    float field_0x14;
+    union {
+        float field_0x14;
+        struct { uint8_t pad_14_15[1]; uint8_t field_0x15; uint8_t tail_14_15[2]; };
+    };
     uint32_t field_0x18;
     float field_0x1c;
     char tail[16];
@@ -6198,11 +6262,14 @@ struct YkWndClinkItemMenuEq {
     char tail[2];
 } PANDORA_PACKED;
 
-/* class YkWndClinkList | fields=14 | size=2197 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class YkWndClinkList | fields=14 | size=2197 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct YkWndClinkList {
     uint32_t field_0x0;
     char pad_4[16];
-    uint32_t field_0x14;
+    union {
+        uint32_t field_0x14;
+        struct { uint8_t pad_14_16[2]; uint16_t field_0x16; };
+    };
     uint32_t field_0x18;
     uint32_t field_0x1c;
     char pad_20[6];
@@ -6636,7 +6703,7 @@ struct YkWndItem {
     uint32_t field_0x98;
 } PANDORA_PACKED;
 
-/* class YkWndItemCtrlAuction | fields=12 | size=2240 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class YkWndItemCtrlAuction | fields=12 | size=2240 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct YkWndItemCtrlAuction {
     void * field_0x0;
     uint8_t field_0x4;
@@ -6648,7 +6715,10 @@ struct YkWndItemCtrlAuction {
     char pad_3c[2140];
     uint16_t field_0x898;
     uint16_t field_0x89a;
-    uint32_t field_0x89c;
+    union {
+        uint32_t field_0x89c;
+        struct { uint8_t pad_89c_89e[2]; uint16_t field_0x89e; };
+    };
     uint16_t field_0x8a0;
     char pad_8a2[22];
     uint32_t field_0x8b8;
@@ -6729,7 +6799,7 @@ struct YkWndItemUse {
     uint32_t field_0x151c;
 } PANDORA_PACKED;
 
-/* class YkWndList | fields=34 | size=157 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:prefix */
+/* class YkWndList | fields=34 | size=157 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:prefix */
 struct YkWndList {
     void * field_0x0;
     char pad_4[4];
@@ -6762,7 +6832,10 @@ struct YkWndList {
     uint8_t field_0x49;
     char pad_4a[2];
     uint32_t field_0x4c;
-    uint32_t field_0x50;
+    union {
+        uint32_t field_0x50;
+        struct { uint8_t pad_50_51[1]; uint8_t field_0x51; uint8_t tail_50_51[2]; };
+    };
     uint32_t field_0x54;
     void * field_0x58;
     uint32_t field_0x5c;
@@ -7224,13 +7297,16 @@ struct YkWndSearchList {
     uint8_t field_0x894;
 } PANDORA_PACKED;
 
-/* class YkWndSearchMain | fields=17 | size=2308 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class YkWndSearchMain | fields=17 | size=2308 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct YkWndSearchMain {
     uint32_t field_0x0;
     char pad_4[4];
     uint32_t field_0x8;
     char pad_c[8];
-    uint32_t field_0x14;
+    union {
+        uint32_t field_0x14;
+        struct { uint8_t pad_14_16[2]; uint16_t field_0x16; };
+    };
     char pad_18[8];
     uint32_t field_0x20;
     char pad_24[2];
@@ -7709,10 +7785,13 @@ struct YmElem {
     uint32_t field_0x9c4;
 } PANDORA_PACKED;
 
-/* class YmGenerater | fields=50 | size=383 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class YmGenerater | fields=50 | size=383 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct YmGenerater {
     void * field_0x0;
-    uint32_t field_0x4;
+    union {
+        uint32_t field_0x4;
+        struct { uint8_t pad_4_6[2]; uint8_t field_0x6; uint8_t tail_4_6[1]; };
+    };
     char pad_8[12];
     uint32_t field_0x14;
     char pad_18[2];
@@ -7723,7 +7802,11 @@ struct YmGenerater {
     uint32_t field_0x28;
     uint32_t field_0x2c;
     uint32_t field_0x30;
-    uint32_t field_0x34;
+    union {
+        uint32_t field_0x34;
+        struct { uint8_t pad_34_36[2]; uint8_t field_0x36; uint8_t tail_34_36[1]; };
+        struct { uint8_t pad_34_37[3]; uint8_t field_0x37; };
+    };
     char pad_38[56];
     float field_0x70;
     float field_0x74;
@@ -7945,7 +8028,7 @@ struct YmResourceFile {
     uint32_t field_0x4000c;
 } PANDORA_PACKED;
 
-/* class YmScheduler | fields=21 | size=128 | size_source=derived(partial) | parent=- | name_sources=code,dwarf | class_source=name:prefix */
+/* class YmScheduler | fields=21 | size=128 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:prefix */
 struct YmScheduler {
     uint32_t field_0x0;
     char pad_4[16];
@@ -7955,7 +8038,10 @@ struct YmScheduler {
     char pad_31[1];
     uint16_t field_0x32;
     uint16_t field_0x34;
-    uint32_t field_0x36;
+    union {
+        uint32_t field_0x36;
+        struct { uint8_t pad_36_37[1]; uint8_t field_0x37; uint8_t tail_36_37[2]; };
+    };
     char pad_3a[2];
     uint32_t field_0x3c;
     uint32_t field_0x40;
@@ -8510,13 +8596,16 @@ struct menu_cmbhwin {
     void * field_0x58;
 } PANDORA_PACKED;
 
-/* class menu_cnqframe | fields=36 | size=348 | size_source=derived(partial) | parent=- | name_sources=code | class_source=oracle */
+/* class menu_cnqframe | fields=36 | size=348 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=oracle */
 struct menu_cnqframe {
     void * field_0x0;
     char pad_4[4];
     uint32_t field_0x8;
     char pad_c[8];
-    uint16_t field_0x14;
+    union {
+        uint16_t field_0x14;
+        struct { uint8_t pad_14_15[1]; uint8_t field_0x15; };
+    };
     uint16_t field_0x16;
     uint16_t field_0x18;
     uint16_t field_0x1a;
