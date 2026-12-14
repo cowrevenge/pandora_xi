@@ -36,7 +36,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): guest plumbing 
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 145 fixed the BOARD, not the build: tools/status.py blocker_classes() read the stale native_refusals.csv snapshot ("as asked") instead of the re-asked live census, so the biggest class was overstated 7x (309 printed vs 44 live) and every pass that picked a target from that line was steering by it. +0 native, x64 errors 0, +0 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 146 priced the g->esp class (57 rows) with the station instead of a probe: the walk-local rule for `g->esp = sp2` was written and then REVERTED because the A/B showed it changes NOTHING, and the class is now a spec, not a guess. +0 native, x64 errors 0, +0 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

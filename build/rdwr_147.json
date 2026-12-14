@@ -1,0 +1,6 @@
+{
+ "kinds": {
+  "needs the contract (g->/call arguments)": 5,
+  "absolute + local bases (partly a rule)": 3
+ }
+}

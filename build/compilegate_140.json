@@ -3,25 +3,8 @@
   "10074380"
  ],
  "too many arguments to function call, expected N, have N": [
+  "100cff40",
   "100ef4c0"
- ],
- "COMPILES (free ship)": [
-  "10118f70",
-  "10119020",
-  "101193f0",
-  "10119550",
-  "10119ad0",
-  "10119c00",
-  "10119fb0",
-  "1011a250",
-  "1012e0c0",
-  "1012e130",
-  "10141a60",
-  "10158480",
-  "101c95f0",
-  "101c9a30",
-  "102394c0",
-  "10252140"
  ],
  "use of undeclared identifier 'X'": [
   "101a1580"

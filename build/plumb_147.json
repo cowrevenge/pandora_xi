@@ -1,0 +1,95 @@
+{
+ "families": {
+  "rd/wr field access": 8,
+  "bare Guest pointer g + guest frame cow_frame": 4,
+  "bare Guest pointer g + runtime helper": 25,
+  "COW_IMG + bare Guest pointer g": 4,
+  "vendor helper call": 7,
+  "bare Guest pointer g + guest frame cow_frame + vendor helper call": 1,
+  "bare Guest pointer g": 8,
+  "other": 1,
+  "bare Guest pointer g + vendor helper call": 3
+ },
+ "biggest": "bare Guest pointer g + runtime helper",
+ "rows_by_family": {
+  "rd/wr field access": [
+   "100193b0",
+   "10019430",
+   "10019480",
+   "10071fc0",
+   "100e7660",
+   "10268410",
+   "10268490",
+   "102750b0"
+  ],
+  "bare Guest pointer g + guest frame cow_frame": [
+   "10067b70",
+   "1011dfa0",
+   "102afcb0",
+   "102ef28c"
+  ],
+  "bare Guest pointer g + runtime helper": [
+   "1006cc40",
+   "1006cc50",
+   "1006cce0",
+   "100964d0",
+   "101185c0",
+   "10118f30",
+   "1013f0d0",
+   "1025cb00",
+   "10260880",
+   "10285870",
+   "102ca6b0",
+   "102cd450",
+   "102cd4b0",
+   "102d6280",
+   "102d715f",
+   "102d7d49",
+   "102d8a7c",
+   "102d8f9b",
+   "102d902c",
+   "102e7421",
+   "102e74df",
+   "102e7517",
+   "102e755d",
+   "102f3ff0",
+   "102f5979"
+  ],
+  "COW_IMG + bare Guest pointer g": [
+   "100d8520",
+   "10109180",
+   "10281850",
+   "10307b3c"
+  ],
+  "vendor helper call": [
+   "100dc120",
+   "100dc130",
+   "100dc140",
+   "1016e930",
+   "101dd650",
+   "102eb2c8",
+   "1031ad51"
+  ],
+  "bare Guest pointer g + guest frame cow_frame + vendor helper call": [
+   "1010e730"
+  ],
+  "bare Guest pointer g": [
+   "10123970",
+   "10285f20",
+   "102abee0",
+   "10311c6c",
+   "10312ec5",
+   "1031ae9e",
+   "1031aee1",
+   "10321ee0"
+  ],
+  "other": [
+   "10155610"
+  ],
+  "bare Guest pointer g + vendor helper call": [
+   "1031af50",
+   "1031afb7",
+   "1031b180"
+  ]
+ }
+}
