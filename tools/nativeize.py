@@ -1184,6 +1184,12 @@ def bridge_surplus_ceiling(hdr):
 OVERSUPPLY_HELPERS = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_cdecl', 'cow_stdcall',
                       'cow_fastcall', 'cow_call_regs')
 OVERSUPPLY_MAX = 8                # a bigger disagreement is a mis-read of the site, not a callee ignoring words
+# PASS 141: the over-supply guard compares the callee's OWN header with the registry counter `declared`. For a
+# block-entry target `declared` counts the harness entry parameter (`entry_arg`), while the header side used to
+# filter `pnx_entry` out - two vocabularies, off by exactly that one parameter, so every bridge to a
+# block-entry callee was refused for bookkeeping rather than a mis-read. Count it on both sides; the row is
+# still refused when the header genuinely disagrees. PNX_BRIDGE_ENTRY_ALIGN=0 restores the old filter.
+BRIDGE_ENTRY_ALIGN = (os.environ.get('PNX_BRIDGE_ENTRY_ALIGN') or '1') != '0'
 
 
 def oversupply_split(helper, declared, supplied):
@@ -6626,7 +6632,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _hdr94 = callee_params(ent.get('header'), ent.get('name'))
             _plain94 = None if _hdr94 is None else [
                 p for p in _hdr94
-                if not (p.startswith(('in_', 'machine_', 'out_')) or p == 'pnx_entry')]
+                if not p.startswith(('in_', 'machine_', 'out_'))
+                # PASS 141: `declared` counts the harness entry parameter for a block-entry target, so the
+                # header side must count it too or the two sides are never comparable (24 rows were refused
+                # for that, with the callee's declaration in agreement). A non-block-entry callee declares no
+                # such parameter, so it stays excluded there and the old behaviour is untouched.
+                and (p != 'pnx_entry' or (BRIDGE_ENTRY_ALIGN and bool(ent.get('block_entries'))))]
             # PASS 112: the cap guards a MIS-PARSED site, and for a bridge the callee's own declaration can
             # settle that instead of capping it. Read the highest pushed word the callee could read (see
             # bridge_surplus_ceiling) and only then let the surplus be larger than OVERSUPPLY_MAX.
