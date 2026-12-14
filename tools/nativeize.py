@@ -5907,7 +5907,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                         and helper in OVERSUPPLY_HELPERS
                         and len(supplied) - _keep_n > OVERSUPPLY_MAX):
                     _c150, _why150 = bridge_surplus_ceiling(_hdr)
-                    if _c150 is not None and _keep_n <= _c150 < len(supplied):
+                    # PASS 152: the floor `_keep_n <= _c150` that pass 150 added is
+                    # removed. It compared two different quantities: _keep_n counts
+                    # PARAMETERS (the registry counter and the header's own plain
+                    # parameters), while the ceiling counts the highest PUSHED WORD the
+                    # callee could read. A callee may declare three parameters and read one
+                    # pushed word, because the other two arrive in registers and conv_args
+                    # names those from the call site - or refuses the call with its own
+                    # reason. Pass 112, the rule this ceiling came from, never had the
+                    # floor; requiring the word count to reach the parameter count was my
+                    # caution, not the authority's. Measured (build/floor_152.py): 8 rows
+                    # released, 0 rows lost across the 396-row live census, all 8 clean at
+                    # x64 and x86. Fail-closed where it matters: no header, or a header the
+                    # ceiling cannot read, still keeps the refusal this row already had.
+                    if _c150 is not None and 0 <= _c150 < len(supplied):
                         _ceil150 = _c150
                         _keep_n = _c150
                         _osplit = (list(supplied[:_c150]), list(supplied[_c150:]))
