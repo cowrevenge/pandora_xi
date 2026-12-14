@@ -1,0 +1,62 @@
+{
+ "10067b70": {
+  "seen": [
+   [
+    "const uint32_t buf = cow_frame(g, g->esp, 0x400u);",
+    false,
+    true
+   ]
+  ],
+  "rendered": false,
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = ",
+  "tells": null
+ },
+ "1010e730": {
+  "seen": [
+   [
+    "stack_addr = cow_frame(g, sp0, count * 4u);",
+    false,
+    true
+   ]
+  ],
+  "rendered": false,
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer g ~ left: guest fram",
+  "tells": null
+ },
+ "1011dfa0": {
+  "seen": [
+   [
+    "const uint32_t buf = cow_frame(g, g->esp, 4u);",
+    false,
+    true
+   ]
+  ],
+  "rendered": false,
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = ",
+  "tells": null
+ },
+ "102afcb0": {
+  "seen": [
+   [
+    "const uint32_t local_addr = cow_frame(g, sp0, 4u); /* [ebp-4] equivalent: the local float buffer */",
+    false,
+    true
+   ]
+  ],
+  "rendered": false,
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[t uint32_t local_addr ",
+  "tells": null
+ },
+ "102ef28c": {
+  "seen": [
+   [
+    "const uint32_t buf = cow_frame(g, sp0, 0x54u);   /* ebp - 0x50 == sp0 - 4 - 0x50 */",
+    false,
+    true
+   ]
+  ],
+  "rendered": false,
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint32_t buf = ",
+  "tells": null
+ }
+}

@@ -1,0 +1,29 @@
+Pass 158: model the two x87 helpers that are pure functions of the control word, +5 native
+
+The station rewrite table (tools/nativeize.py x87_rewrite) modelled fr, fist32 and fpush and left
+the two that the vendor defines the same way: runtime/guest.h:247 frnd(Guest* g, double x) is
+frnd_cw(g->fcw, x), and :267 fist64(g, x) is fist64_cw(g->fcw, x). Both use the Guest only to
+reach g->fcw, which a native unit owns as pnx_fcw, so they join the table with the vendor lines as
+the authority. xi_frnd_cw was already transcribed in src/native/include/xi_native.h (xi_fist32
+calls it); its int64 twin xi_fist64 is copied line for line from guest.h:260-263, integer
+INDEFINITE case included - that case is why a plain C cast is not an acceptable paraphrase.
+
+Population came from the live census (build/pop2_158.py, build/pop3_158.py): 6 rows call
+frnd(g,...) or fist64(g,...), all refused by the leftover-plumbing gate. 5 ship; 1031b180 stays
+held by cow_fscale, a different vendor helper, listed not forced.
+
+Scope kept narrow on purpose: X87_USE and the leftover report were NOT touched. X87_USE both sets
+x87_state and is a hard refusal over text whose comments are still in it, so folding a new name
+into it would let a lift that only quotes frnd( in a comment lose its unit - the reason the file
+already keeps X87_COW_NAMES separate. Every row here is already in the x87 path (each also uses
+fr, fpush or ST(0)), so nothing needed the wider change.
+
+Seven control arms (build/control_frnd158.py, all pass, build/control_frnd158.json): population 6;
+attributable gained 5 with OFF built by removing this rule from its own function in memory and all
+6 OFF refusals verifying as the pre-pass guest-plumbing sentence; shape shows only the helper
+calls changed; predicate asks the shipping x87_rewrite and the NO case (frnd(cw, x)) stays put;
+can-fail 0 of 1 clean-OFF rows moved; no-drift 40 installed units byte-identical; compile ok at
+x64 and x86 for all 5.
+
+Also carries the pass-157 instruments (the station-gap split of the 61 guest-plumbing rows: 25 on
+the rt_call_indirect / rt_cpuid contract ask, 20 a station gap, and the x87 family inside it).

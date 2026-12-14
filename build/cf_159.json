@@ -1,0 +1,32 @@
+{
+ "10067b70": {
+  "rendered": false,
+  "lines": [],
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint3",
+  "tells": null
+ },
+ "1010e730": {
+  "rendered": false,
+  "lines": [],
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,vendor helper call (not modelled),bare Guest pointer g ~ left: ",
+  "tells": null
+ },
+ "1011dfa0": {
+  "rendered": false,
+  "lines": [],
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint3",
+  "tells": null
+ },
+ "102afcb0": {
+  "rendered": false,
+  "lines": [],
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[t uint32_t l",
+  "tells": null
+ },
+ "102ef28c": {
+  "rendered": false,
+  "lines": [],
+  "why": "guest plumbing left after rewrite: guest frame cow_frame,bare Guest pointer g ~ left: guest frame cow_frame[ const uint3",
+  "tells": null
+ }
+}
