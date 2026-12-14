@@ -7469,16 +7469,25 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         def sub_decl(m):
             r = _fix_assign(m.group(1), m.group(2))
             return r if r else m.group(0)
-        text = re.sub(r'^\s*(?:const\s+)?uint32_t\s+(\w+)\s*=(?!=)\s*([^;]+);\s*$',
+        # PASS 153: [^\S\n] and [^;\n], not \s and [^;]. re.M makes `^` match at each
+        # line start, which is what this rule wants, but \s also matches NEWLINES and
+        # [^;]+ crosses them freely - so a match could begin on one line and end at a `;`
+        # on a later one. The replacement emits a SINGLE line built from the two captured
+        # groups, so anything else inside that span silently disappeared, and
+        # _fix_assign then wrapped whatever rhs survived in (uint32_t)(uintptr_t)(...):
+        # a rhs of `self)` shipped `*out_ecx = (uint32_t)(uintptr_t)(self));`, which is the
+        # unbalanced body the paren gate rightly refuses. Constrained to one line, the rule
+        # can only ever be narrower - it removes a rewrite, it cannot invent one.
+        text = re.sub(r'^[^\S\n]*(?:const\s+)?uint32_t\s+(\w+)\s*=(?!=)\s*([^;\n]+);\s*$',
                       sub_decl, text, flags=re.M)
-        text = re.sub(r'^\s*(\w+)\s*=(?!=)\s*([^;]+);\s*$', sub_decl, text, flags=re.M)
+        text = re.sub(r'^[^\S\n]*(\w+)\s*=(?!=)\s*([^;\n]+);\s*$', sub_decl, text, flags=re.M)
         if ret_kind != 'void':
             def sub_ret(m):
                 if _is_ptr_expr(m.group(1)):
                     hazards.append('returns an address from a function that hands back uint32_t')
                     return '    return (uint32_t)(uintptr_t)(%s);' % m.group(1).strip()
                 return m.group(0)
-            text = re.sub(r'^\s*return\s+([^;]+);\s*$', sub_ret, text, flags=re.M)
+            text = re.sub(r'^[^\S\n]*return\s+([^;\n]+);\s*$', sub_ret, text, flags=re.M)
         return text
 
     out = _fix_int_casts(out)
