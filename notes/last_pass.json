@@ -1,51 +1,33 @@
 {
-  "class": "pass 125 fixed the judge-tree struct tag collision (C2011) and pass 125b fixed the judge tree copying more than the prover compiled (LNK2019)",
-  "native_delta": 0,
-  "gold_delta": 6,
+  "class": "pass 126 made the judge compile set come from the registry instead of the copy set; pass 127 stopped the object rebind reading `self == 0x34u` as an assignment and iterated the link closure to a real fixed point (+15 native)",
+  "native_delta": 15,
+  "gold_delta": 0,
   "x64_before": 0,
   "x64_after": 0,
-  "rows_asked": 401,
-  "units_released": 0,
+  "rows_asked": 333,
+  "units_released": 15,
   "withdrawn": 0,
   "measured": {
-    "collision": "the honest census walks the six includes the chunk actually pulls in and their closure: 54 vendor tags in the translation unit, exactly ONE collision (CowFrameNetClock) - the same tag the compiler named. Two earlier scans (layout/*.h = 49, whole vendor tree = 454 of 454) were both wrong answers to different questions.",
-    "rule": "gen_classes emits struct Pnx<Name> for a colliding tag and publishes types/tag_map.json in the same run; nativeize.layout_tag() is consulted at all seven `struct %s` sites; _tag_note125 records the rename against the finished native AND header text before each return, on both paths.",
-    "link_closure": "assemble() copies the entries, callee_closure AND the include-driven closure; run() compiled only callee_closure. link_closure admits a copied unit when the compiled set references its exported name and does not define it, iterating to a fixed point; the entries own .c stays out because the shim includes it.",
-    "control": "seven arms PASS for the tag rule (attributable is the strongest: the three units do not even render with layout_tag silenced). No-drift for the harness rule: 12 installed gold re-graded through the changed judge_native.py, 12/12 identical tier/blocks/clean/verified.",
-    "regrade": {
-      "rows_regraded": 401,
-      "tiers": {
-        "gold": 6,
-        "error": 138,
-        "fail": 59,
-        "nocompile": 195,
-        "hang": 3
-      },
-      "gold_recovered": [
-        "1000d620",
-        "100552f0",
-        "10097a40",
-        "10097a60",
-        "10124010",
-        "10200aa0"
-      ]
-    },
-    "layout_gates": "gate x86 (asserts) ok 0 errors 0 warnings; gate x64 (compiles) ok"
+    "pass126": "candidates now come from notes/native_registry.json, not from the files assemble() copied (6 of 6 missing symbols were installed units); admitted units are copied into the tree too. Controls caught three bugs before shipping: the reference scan read only the extras, so a name referenced solely by the row own unit never counted; PNX_CANDIDATES=copied only changed the initialisation so OFF equalled ON; and resolving 20,908 paths through native_files_for re-walked src/native each time - nine minutes before a chunk rendered.",
+    "pass127": "the rebind pattern needed `=(?!=)`: if (self == 0x34u) was captured as an assignment and the unit refused for a value that was never assigned. The cast half was REJECTED by the shape arm (hazard says 1, text has 0) and every row compiles without it, so it was trimmed. The 18-row class was stale: 15 rows ship with the rule off too (recorded as free), and 3 are refused by other mechanisms (literal-target indirect bridge, callee not native yet, callee reads/writes machine registers).",
+    "fixed_point": "link_closure rounds 4 -> 12: eight rows were still error/link_error for one installed unit five hops down a caller chain. rounds=4 admitted its caller on the last round and never scanned it; the chunk converges at six and all eight became fail.",
+    "prover_race": "two prover processes sharing build/lift_pnx and the pnx tag booked all fifteen new rows as nocompile/compile_blocked; run alone they give real verdicts. The queue and single-row experiments now take turns.",
+    "queue": "the 318-row error+nocompile queue drained through the fixed harness: nocompile>fail 140, error>fail 85, error>error 37, nocompile>nocompile 35, nocompile>error 18, plus 3 hang. Store now {'fail': 6945, 'gold': 4880, 'error': 55, 'silver': 51, 'timeout': 38, 'nocompile': 35, 'weak': 12, 'hang': 6, 'noisy': 2}."
   },
-  "findings": "The session did not move judged gold until the harness stopped lying about the rows. Two bugs, both ours, both invisible to every gate we own: classes.h and the vendor layout headers are compiled in ONE translation unit only by the judge, so a tag the vendor also declares is a C2011 booked against the row; and the judge tree copied units through the include closure that the prover then never compiled, so a call into one linked as LNK2019 and the row was booked error. Our gates compile classes.h alone and trust the copy set, which is exactly why neither showed up. Re-grading the condemned rows is converting them into verdicts - the first six gold of the session came out of that queue, and the same 120 rows moved 27 more to fail.",
-  "choices": "Renamed OUR tag rather than guard it with the vendor include guard: a guard is order dependent and would leave our units compiling against a DIFFERENT struct in the judge tree than in our own build (our member names are not the vendor s), which is a divergence only the judge would ever see. Renaming keeps every unit naming our layout in both worlds, so the compile gate predicts the judge. Added to the compile set only what the call graph references, because compiling every copied file is wrong the other way (LNK2005 already defined) - the first version of that rule proved it by turning three LNK2019s into three LNK2005s. Re-rendered the three affected headers through the station rather than hand editing, so the installed tree stays producible from the generator.",
-  "next": "Drain the remaining ~260 error/nocompile rows through the fixed harness. The two buckets still failing there are the next named targets: 79 `error / link_error` (unresolved externals whose callee is not an installed native unit at all - the not-native-yet lane at link time) and 23 `nocompile / compile:C2084` (a function that already has a body: the same copy/compile tension at compile). Then back to native: 58 esp (needs the esp-as-a-value redesign), 33 literal-target bridges, 25 guest-plumbing runtime helpers, 22+6 tail register outputs, 16 bridge arity, 16 no cow_fn body, 13 writes to [sp0].",
+  "findings": "Three of the four blockers removed today were not unit bugs at all - they were our harness condemning rows: a struct tag defined twice in one translation unit (pass 125), a callee copied into the tree and never compiled (pass 125b/126), and a fixed point that stopped one hop short (pass 127). The unifying shape is a station pre-judging a decision an authority further down makes better - here, deciding what to compile from what a COPY happened to include rather than from the registry that says what is installed. `error` fell 207 to 55 and `nocompile` 195 to 35 across the queue, and judged gold rose to 4,880 in the store / 4,852 on the board.",
+  "choices": "Kept only the earned half of the pass-127 rule: the regex guard stays, the uint32_t cast and its hazard are gone because the shipped text never contained the cast and nothing needed it to compile. Admit-what-is-referenced rather than compile-everything-copied, because a surplus object is LNK2005 and turns a good verdict into a bad one. Judge runs are serialised on the shared chunk namespace. judge_native.py is our harness (not a hashed judge file) but it decides verdicts, so every arm ends with installed-gold no-drift before anything is believed.",
   "board": {
-    "native": 20702,
+    "native": 20745,
     "universe": 21505,
-    "native_pct": 96.3,
-    "judged_gold": 4846,
-    "dll": "LINKED (21,865 objects)",
+    "native_pct": 96.5,
+    "judged_gold": 4852,
+    "dll": "LINKED (21,961 objects)",
     "x64_errors": 0,
     "ptrw_warnings": 0,
     "x86_errors": 0,
-    "units_on_disk": 20880
+    "units_on_disk": 20923
   },
-  "recorded_at": "2026-12-14 07:57 JST",
-  "recorded_at_commit": "78026a6e"
+  "next": "Refresh the panel census (it is stale and lied about the pass-127 class), then the named blockers: 137 callee not native yet, 77 callee reads/writes machine registers, 61 guest plumbing left after rewrite, 58 esp (needs the esp-as-a-value redesign), 33 literal-target indirect bridges, 31 arity, 16 no cow_fn body, 13 writes to [sp0]. Keep the queue draining: 55 error and 35 nocompile rows remain.",
+  "recorded_at": "2026-12-14 10:57 JST",
+  "recorded_at_commit": "43f169f4"
 }
