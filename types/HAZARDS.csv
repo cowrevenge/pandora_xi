@@ -369186,3 +369186,72 @@ entry,class,hazard,why_it_matters
 10253510,XiInfo,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, st8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
 10253510,XiInfo,2 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
 10253510,XiInfo,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,"0x100384b0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,"0x10313507: the call site carries 6 value(s) and the registry counts 5 input(s) for free_snprintf_10313507, but its own header declares 6 parameter(s) - the header is the callee saying what its arguments are, so all 6 are passed and nothing was dropped",pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,COW_IMG used as a value became the guest address 0x10351064u,pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,COW_IMG used as a value became the guest address 0x10351070u,pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,COW_IMG used as a value became the guest address 0x1035107cu,pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,COW_IMG used as a value became the guest address 0x1035108cu,pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,"cow_call_regs to 0x100384b0: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,image global 0x1032a1acu,pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,"pass 55 prefer the installed callee: the site stated the address 0x10313507, the registry has it as free_snprintf_10313507, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,real cdecl to 0x10313507 (free_snprintf_10313507) with 6 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,real cow_call_regs to 0x100384b0 (Font_QueueText) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,8 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,"caller word sp0+0x8 is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,"dropped the guest stack probe cow_frame(g, sp0, 1100): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+1001a2b0,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,"0x100384b0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,"0x10313507: the call site carries 6 value(s) and the registry counts 5 input(s) for free_snprintf_10313507, but its own header declares 6 parameter(s) - the header is the callee saying what its arguments are, so all 6 are passed and nothing was dropped",pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x10351284u,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x10351298u,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x103512a8u,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x103512b8u,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x103512c8u,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x103512dcu,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x103512ecu,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x103512fcu,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x1035130cu,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x1035131cu,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,COW_IMG used as a value became the guest address 0x10351330u,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,"cow_call_regs to 0x100384b0: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,image global 0x1032a1acu,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,"pass 55 prefer the installed callee: the site stated the address 0x10313507, the registry has it as free_snprintf_10313507, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,real cdecl to 0x10313507 (free_snprintf_10313507) with 6 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,real cow_call_regs to 0x100384b0 (Font_QueueText) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,22 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,"caller word sp0+0x8 is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,"dropped the guest stack probe cow_frame(g, sp0, 1100): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+10021dd0,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+10034190,,"0x100384b0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10034190,,"0x10313507: the call site carries 6 value(s) and the registry counts 5 input(s) for free_snprintf_10313507, but its own header declares 6 parameter(s) - the header is the callee saying what its arguments are, so all 6 are passed and nothing was dropped",pointer width: 32-bit guest code moved addresses in ints
+10034190,,COW_IMG used as a value became the guest address 0x1035108cu,pointer width: 32-bit guest code moved addresses in ints
+10034190,,COW_IMG used as a value became the guest address 0x103516c0u,pointer width: 32-bit guest code moved addresses in ints
+10034190,,"cow_call_regs to 0x100384b0: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+10034190,,image global 0x1032a1acu,pointer width: 32-bit guest code moved addresses in ints
+10034190,,"pass 55 prefer the installed callee: the site stated the address 0x10313507, the registry has it as free_snprintf_10313507, so this is a real call to the native unit rather than a raw call through the constant (which would have reached the original code and faulted under the judge)",pointer width: 32-bit guest code moved addresses in ints
+10034190,,real cdecl to 0x10313507 (free_snprintf_10313507) with 6 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10034190,,real cow_call_regs to 0x100384b0 (Font_QueueText) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10034190,,4 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10034190,,"caller word sp0+0x8 is used as both float and uint32_t: it crosses as raw bits (uint32_t) and each use takes its view through xi_as_f32/xi_as_u32, so the bits survive - a conversion would not have preserved them",pointer width: 32-bit guest code moved addresses in ints
+10034190,,"dropped the guest stack probe cow_frame(g, sp0, 1084): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+10034190,,models x87 with a local st[]/top and an fcw input (docs/FLOAT_RULE.md rule 2: the store is the contract),pointer width: 32-bit guest code moved addresses in ints
+10034190,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
+10034190,,"writes its own argument word sp0+0x8; the native unit updates a copy, the original updated the frame",pointer width: 32-bit guest code moved addresses in ints
+10252400,,"0x100384b0: gives the callee 0u for its register input df (the call helper never modelled it, so the caller has no such value)",pointer width: 32-bit guest code moved addresses in ints
+10252400,,COW_IMG used as a value became the guest address 0x10314d45u,pointer width: 32-bit guest code moved addresses in ints
+10252400,,"cow_call_regs to 0x100384b0: the guest put eax/ecx/edx in those registers here and the caller popped the stack; the native call carries each value only where the callee declares it, and who pops is now the C compiler",pointer width: 32-bit guest code moved addresses in ints
+10252400,,image global 0x103899e8u,pointer width: 32-bit guest code moved addresses in ints
+10252400,,image global 0x103899ecu,pointer width: 32-bit guest code moved addresses in ints
+10252400,,"no load: the callee IS the address 0x10314d45, so the site states the callee itself rather than a word holding it (pass 55 asks the registry whether that address is one of our native units and makes a real call when it is; only when it is not does the call reach the original code at that address in the judge build): calls through COW_IMG(0x10314d45u) as a function of 6 argument(s) (the target is stated at the site, not through a local). no load: the callee IS the address 0x10314d45, so the site states the callee itself rather than a word holding it (pass 55 asks the registry whether that address is one of our native units and makes a real call when it is; only when it is not does the call reach the original code at that address in the judge build) The address is a compile-time constant and in the 32-bit judge build the value is a real pointer; what the guest also put in eax/ecx/edx before the call does not travel, which is why the judge and not this rule decides the row",pointer width: 32-bit guest code moved addresses in ints
+10252400,,real cow_call_regs to 0x100384b0 (Font_QueueText) with 4 argument(s),pointer width: 32-bit guest code moved addresses in ints
+10252400,,"treats (pnx_sp0 + (0)) + ~ecx - 0x102u as an address (the displacement is a value, not a constant); converted at the single boundary in xi_native.h",pointer width: 32-bit guest code moved addresses in ints
+10252400,,"treats edi as an address (the guest kept a pointer in an int); the boundary macro at that point, ld8 at offset +0",pointer width: 32-bit guest code moved addresses in ints
+10252400,,2 frame-to-frame word copy(ies) turned into a store,pointer width: 32-bit guest code moved addresses in ints
+10252400,,"dropped the guest stack probe cow_frame(g, sp0, 280): the native frame is a local array, so the probe protected nothing (it wrote no memory on either side)",pointer width: 32-bit guest code moved addresses in ints
+10252400,,"reads frame bytes at sp0-256 before any dominating write; the buffer holds 0, the machine held whatever the caller left",pointer width: 32-bit guest code moved addresses in ints
+10252400,,uses the frame address at sp0 as a VALUE (the guest held the stack pointer in a 32-bit register),pointer width: 32-bit guest code moved addresses in ints
