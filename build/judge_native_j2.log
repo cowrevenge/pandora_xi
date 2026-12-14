@@ -1,0 +1,10 @@
+  tree: 7 entries, 109 files
+  link_closure: registry candidates: 20923
+  link_closure: +29 unit(s) the call graph needs and the compile list lacked
+  link_closure: copied 32 admitted source(s) into the tree
+   TIERS  fail 7
+   LIFT PROOF  0/7 pass (0.0%)  in 12s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6937, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 55, 'nocompile': 43, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 7 entries, 109 files
+  poison control: 0 of 7 still gold after sabotage
+judged gold: 4880   TRUSTED (survived the poison control): 4861

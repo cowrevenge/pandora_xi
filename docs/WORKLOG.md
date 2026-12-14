@@ -6849,6 +6849,149 @@ runtime helpers, 22+6 tail register outputs, 16 bridge arity, 16 no-`cow_fn`-bod
 
 <!-- PANDORA-PASS-125:END -->
 
+<!-- PANDORA-PASS-126:BEGIN -->
+## Pass 126 - the judge's compile set was decided by the wrong authority
+
+### The finding
+
+Pass 125b made `link_closure()` admit a unit the chunk calls, but it looked for candidates **only among the files
+`assemble()` had copied** into the tree - and a unit is copied only when `callee_closure()` reaches it through the
+registry call graph, or when some file `#include`s its header. A unit that is *called* and never *included* was
+therefore invisible to the very rule written to rescue it. That is the same mistake this session keeps meeting: a
+station pre-narrowing a decision an authority further down already makes better. Here the authority is
+`notes/native_registry.json` - it is what says a unit is installed - so candidates now come from it, and an
+admitted unit is **also copied** into the tree (the prover compiles the chunk with the tree on the include path,
+so pulling in a definition without its header would trade LNK2019 for C2065).
+
+Evidence, not inference: the six names the sampled rows were missing - `MathVector_ReturnThis`,
+`YmCameraManager_fn_1001e2f0`, `YmDB_SetCamera_P15YmCameraManager`, `CTkMenuCtrlData_ReqWindowClose`,
+`CTkMenuMng_fn_10123ea0`, `MemBlock_CallEnabledEntries` - are **6 of 6** installed native units in the registry.
+
+### Three bugs the controls caught before it shipped
+
+1. **The reference scan read only the extras.** `referenced` was computed from `compiled + added`, but the
+   entries' own units are deliberately *not* in `compiled` (the shim `#include`s them). So a name referenced only
+   by the row's own unit - precisely the case the rule exists for - was never a reference. The predicate arm, on
+   synthetic data, said `admitted [], expected exactly callee_e2.c`. The scan now reads the extras, the entries'
+   own sources, and the shims; admission still refuses the entries' own `.c`, so nothing is compiled twice.
+2. **The OFF switch was not an OFF switch.** `PNX_CANDIDATES=copied` changed only how `_cand` was *initialised*;
+   the loop below refilled it from the registry either way. OFF equalled ON, and `attributable` would have
+   compared the rule against itself and reported a pass regardless. Caught by arm (d) of the predicate, which
+   asserts that copied-only mode admits nothing from an empty copy set - it admitted a unit.
+3. **Widening the candidates made the harness crawl.** Building the candidate map called `native_files_for()` once
+   per installed unit (20,908), and that function re-walks `src/native` on every call - deliberately, it is the
+   staleness guard, not mine to weaken. A judge invocation spent **nine minutes before it even rendered the
+   chunk**. Candidates now carry a tagged `('entry', e)` and resolve their path only at admission. And because a
+   path and an entry are *both strings*, the tag has to be checked: the first version handed the compiler the bare
+   text `10028bf0` as a file name, printed `+5 admitted`, and the row still failed to link.
+
+A fourth, older trap had to be cleared to measure anything at all: the prover reuses a chunk by name, so the
+experiments delete `lift_target_pnx*`, `lift_pnx*.exe/.rsp`, `compile_pnx*.log` and `obj_pnx*` per row - without
+that, the verdict read is the one the *previous* chunk earned.
+
+### Controls
+
+Six arms measured, **CONTROL PASS**: population (6/6 missing symbols are installed; 106 rows still `error /
+link_error`); predicate (adds nothing when nothing references the unit, admits exactly the one unit when it does,
+never admits an entry's own source, and honours the copied-only switch); attributable (**8/8** rows booked
+`error / link_error` by the pre-rule code became real verdicts `fail/fault`, and stayed `error` with the rule
+off; **zero free ships**, so none of it is credited that did not need the rule); shape; can-fail; no-drift (**12
+installed gold rows re-graded through the changed harness, 0 drift** in tier, blocks, clean and verified).
+
+### What it is worth
+
+`error / link_error` in the store fell 113 -> 106 from the eight sampled rows alone. The whole
+`error`+`nocompile` queue (318 rows now) is being re-graded through the fixed harness, which is how condemned
+rows become verdicts - and, as pass 125 showed, occasionally gold.
+
+### Decision recorded
+
+`judge_native.py` is our harness, not a vendor judge file, so changing it does not move any judge id - but it
+*decides verdicts*, which is why every arm above ends with installed-gold no-drift before anything is believed.
+
+<!-- PANDORA-PASS-126:END -->
+
+<!-- PANDORA-PASS-127:BEGIN -->
+## Pass 127 - a rebind pattern that read `self == 0x34u` as an assignment, and the rule the control refused
+
+### The defect
+
+At the block-entry rebind site (`tools/nativeize.py:4856+`) the object is rebound with
+
+```python
+rest = re.sub(r'(?<![\w>.])%s\s*=\s*([^;]+);' % re.escape(self_var), _rebind, rest)
+```
+
+The lookbehind is there for good reasons - it stops `x->self =` and `a.self =` being read as rebinding the object.
+But nothing stopped a **second `=`**. The case line
+
+```c
+if (self == 0x34u)
+{
+    eax = in_eax;
+}
+```
+
+matches that pattern with `self =`, and the captured "right-hand side" is `= 0x34u)\n{\n eax = in_eax;` - running to
+the next semicolon. That is why the stored refusal quotes a **fragment of the case body** as if it were an assigned
+value. The rule then could not prove the fragment was an address, so it refused the unit for a value that was never
+assigned. `=(?!=)`, plus a return-unchanged bail-out if a captured rhs still begins with `=`, makes the rule answer
+only real assignments. This is the eighth instance of the session's through-line: a station deciding with a
+**shape** a question that the **syntax** - or an authority further down - answers better.
+
+### What the control would not let me ship
+
+The first version also cast the object to `uint32_t` wherever a case compared it against a value (a pointer
+compared with an integer is a different question on a 64-bit host, and the pointer-width family is `-Werror`
+here), with a hazard claiming the cast. The shape arm caught it:
+
+```
+! 10043a70: hazard says 1, text has 0
+```
+
+The region the cast was applied to is not the last word on those lines, and all fifteen rows compile at x64 and
+x86 **without** it. So the cast, its helper, and its hazard are gone - removed by a line-anchored trim script that
+refuses to write unless both blocks are found and the result still compiles. A claim nobody can read in the shipped
+file is not a claim; that is the same lesson pass 123 learned from the other direction.
+
+### The population was stale, and that is a result
+
+The census blamed 18 rows on this sentence. Asked directly, the station says: **15 of them render classify-clean
+with the rule OFF too** - they are `free` ships, installed by this pass and explicitly *not* credited to the rule -
+and the other 3 are refused by three entirely different mechanisms:
+
+| row | the refusal the station actually gives |
+| :-- | :-- |
+| 100c63d0 | an indirect bridge with a LITERAL target (`COW_IMG(0x1003ba20u)`) survived |
+| 10157fa0 | callee `0x10080dc0` not native yet (cow_cdecl) |
+| 102d481d | callee `0x102e1026` reads/writes machine registers (n_in 13, n_outs 6) |
+
+So `attributable` is judged the only honest way a hygiene rule can be: no row that shipped before may fail now
+(0 regressions), and the misparse itself is demonstrated on a synthetic case line - pre-pass captures
+`'= 0x34u)\n{\n eax = in_ea'`, shipping captures only `'g->ecx'`.
+
+### Controls
+
+Seven arms, **CONTROL PASS**: population, attributable (no regression), misparse, shape (the trim is verified in
+the shipped text), can-fail, no-drift (68 installed units including 25 gold render byte-identical with the rule
+on and off), compile (x64 and x86 for the 15 released rows).
+
+### Released
+
+15 native units (`10043a70, 10060ac0, 10060ef0, 10061bf0, 10063110, 1008e4d0, 10110700, 10125360, 1018a260,
+102160a0, 10256f20, 10265500, 102671d0, 10268e10, 102dce64`), installed through the station with the harvest gate
+(classify clean AND compile ok at both widths) and the registry + hazard rows written the way `nativeize.py`'s own
+loop writes them.
+
+### Next
+
+The panel census is 3.5h stale and demonstrably wrong about this class, so it gets a `--reset` before the next
+class is chosen. The three named blockers above, plus the panel's real top classes - 137 `callee not native yet`,
+77 `callee reads/writes machine registers`, 61 `guest plumbing left after rewrite`, 58 `esp`, 33 literal-target
+bridges - are the queue.
+
+<!-- PANDORA-PASS-127:END -->
+
 
 
 

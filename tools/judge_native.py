@@ -222,7 +222,11 @@ def assemble(entries):
     return n > 0
 
 
-def link_closure(entries, copied, cap=400, rounds=4):
+# a fixed point that stops because it ran out of rounds is not a fixed point: eight rows were still booked
+# error/link_error for want of one installed unit five hops down a caller chain (rounds=4 admitted its caller on
+# the last round and never scanned it; this chunk converges at six). Nothing is paid for the headroom - the loop
+# breaks as soon as nothing is admitted.
+def link_closure(entries, copied, cap=400, rounds=12):
     """The .c files the prover must compile for this chunk: the entries' callees PLUS any copied unit the
     chunk really calls (references are read from the extra sources AND the entries' own units and their shims).
 

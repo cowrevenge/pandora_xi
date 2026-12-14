@@ -1,0 +1,26 @@
+318 rows carry a harness-suspect tier; 318 left to re-grade (budget 60000s, chunk 25)
+    25/ 318  error>fail:14 error>error:6 nocompile>nocompile:4 error>hang:1  | link_closure: registry candidates: 20908
+    50/ 318  error>fail:31 nocompile>nocompile:12 error>error:6 error>hang:1  | link_closure: registry candidates: 20908
+    75/ 318  error>fail:50 nocompile>nocompile:13 error>error:11 error>hang:1  | link_closure: registry candidates: 20908
+   100/ 318  error>fail:56 nocompile>fail:18 nocompile>nocompile:14 error>error:11  | link_closure: registry candidates: 20908
+   125/ 318  error>fail:56 nocompile>fail:41 nocompile>nocompile:14 error>error:11  | link_closure: registry candidates: 20908
+   150/ 318  nocompile>fail:66 error>fail:56 nocompile>nocompile:14 error>error:11  | link_closure: registry candidates: 20908
+   175/ 318  nocompile>fail:88 error>fail:56 nocompile>nocompile:14 error>error:11  | link_closure: registry candidates: 20923
+   200/ 318  nocompile>fail:112 error>fail:56 nocompile>nocompile:14 error>error:11  | link_closure: registry candidates: 20923
+   225/ 318  nocompile>fail:131 error>fail:56 nocompile>nocompile:14 error>error:11  | link_closure: registry candidates: 20923
+   250/ 318  nocompile>fail:132 error>fail:68 nocompile>error:18 error>error:15  | link_closure: registry candidates: 20923
+   275/ 318  nocompile>fail:140 error>fail:75 error>error:25 nocompile>error:18  | link_closure: registry candidates: 20923
+   300/ 318  nocompile>fail:140 error>fail:83 error>error:37 nocompile>nocompile:19  | link_closure: registry candidates: 20923
+   318/ 318  nocompile>fail:140 error>fail:85 error>error:37 nocompile>nocompile:35  | link_closure: registry candidates: 20923
+
+transitions:
+   nocompile -> fail              140
+   error -> fail                  85
+   error -> error                 37
+   nocompile -> nocompile         35
+   nocompile -> error             18
+   nocompile -> hang              2
+   error -> hang                  1
+
+store tiers now: {'fail': 6930, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 55, 'nocompile': 50, 'hang': 6, 'silver': 51}
+gold 4880, trusted 4861

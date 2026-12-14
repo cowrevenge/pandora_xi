@@ -1,0 +1,27 @@
+  tree: 8 entries, 232 files
+  link_closure: registry candidates: 20923
+  link_closure: +69 unit(s) the call graph needs and the compile list lacked
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   XiAtelBuff_fn_100956c0_100956c0.obj : error LNK2019: unresolved external symbol XiAtelBuff_fn_100956f0 referenced in function XiAtelBuff_fn_100956c0
+   D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything\build\lift_pnx\lift_pnxc000r1.exe : fatal error LNK1120: 1 unresolved externals
+   TIERS  error 8
+   LIFT PROOF  0/8 pass (0.0%)  in 39s   -> ..\..\Working\cowrevenge\pandora_xi\build\judge\proof.json
+  verdicts: {'fail': 6937, 'gold': 4880, 'weak': 12, 'noisy': 2, 'timeout': 38, 'error': 63, 'nocompile': 35, 'hang': 6, 'silver': 51}  -> build\judge\verdicts.json
+  tree: 8 entries, 232 files
+  poison control: 0 of 8 still gold after sabotage
+judged gold: 4880   TRUSTED (survived the poison control): 4861
