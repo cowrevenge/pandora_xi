@@ -66190,6 +66190,24 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "100748f0": {
+  "arg_types": [
+   "struct YmTask *",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmTask_fn_100748f0_100748f0.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "YmTask_fn_100748f0",
+  "ret": "void",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
  "10074920": {
   "arg_types": [
    "uint32_t",
@@ -237636,6 +237654,26 @@
   "name": "FsChatFilterConfigMenu_fn_10198d10",
   "ret": "void",
   "self": false,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10198d40": {
+  "arg_types": [
+   "struct menu_textcol3 *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "menu_textcol3_fn_10198d40_10198d40.h",
+  "n_in": 2,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "menu_textcol3_fn_10198d40",
+  "ret": "void",
+  "self": true,
   "typed_class": true,
   "untyped_self": false
  },

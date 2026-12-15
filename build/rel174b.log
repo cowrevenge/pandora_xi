@@ -1,0 +1,6 @@
+100748f0: cls=YmTask                 tells=[] x64=ok x86=ok include-ok=True -> SHIP
+
+HAZARDS.csv kept 386017, wrote 2 fresh rows
+
+released 1 ['100748f0']
+listed 0 []

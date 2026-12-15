@@ -323,7 +323,7 @@ FDtNode,0x14,,rejected,kind unknown (used as address and as a value),1
 FDtNode,0x18,,rejected,kind unknown (used as address and as a value),2
 FDtNode,0x1c,,rejected,kind unknown (used as address and as a value),1
 FDtNode,0x28,void *,named/typed with a gap,pointer with unknown target,1
-FDtNode,0x2a,uint16_t,dropped,offset behind a previous member,1
+FDtNode,0x2a,uint16_t,recovered as an anonymous union member,folded into 0x28 (void * field_0x28) so both widths the code uses are named; offsetof is asserted for each in check32,1
 FDtNode,0x38,,rejected,kind unknown (used as address and as a value),1
 FDtNode,0x54,void *,named/typed with a gap,pointer with unknown target,2
 FDtQuestionNode,0x0,void *,named/typed with a gap,pointer with unknown target,4
@@ -340,7 +340,7 @@ FDtSelectionNode,0xc,,rejected,kind unknown (used as address and as a value),1
 FDtSelectionNode,0x18,void *,named/typed with a gap,pointer with unknown target,9
 FDtSelectionNode,0x1c,void *,named/typed with a gap,pointer with unknown target,10
 FDtSelectionNode,0x28,void *,named/typed with a gap,pointer with unknown target,1
-FDtSelectionNode,0x2a,uint16_t,dropped,offset behind a previous member,2
+FDtSelectionNode,0x2a,uint16_t,recovered as an anonymous union member,folded into 0x28 (void * field_0x28) so both widths the code uses are named; offsetof is asserted for each in check32,2
 FDtSelectionNode,0x38,void *,named/typed with a gap,pointer with unknown target,2
 FDtSelectionNode,0x3c,void *,named/typed with a gap,pointer with unknown target,2
 FDtSelectionNode,0x44,void *,named/typed with a gap,pointer with unknown target,1
@@ -632,9 +632,9 @@ VCalibrate2,0x38e5c,,rejected,kind unknown (used as address and as a value),2
 WorkDirectKeyRot,0x0,void *,named/typed with a gap,pointer with unknown target,1
 WorkKeyRot,0x0,void *,named/typed with a gap,pointer with unknown target,1
 WorkKeyTimeRot,0x0,void *,named/typed with a gap,pointer with unknown target,2
-WorkKeyTimeRot,0x1,uint8_t,dropped,offset behind a previous member,1
-WorkKeyTimeRot,0x2,uint8_t,dropped,offset behind a previous member,1
-WorkKeyTimeRot,0x3,uint8_t,dropped,offset behind a previous member,1
+WorkKeyTimeRot,0x1,uint8_t,recovered as an anonymous union member,folded into 0x0 (void * field_0x0) so both widths the code uses are named; offsetof is asserted for each in check32,1
+WorkKeyTimeRot,0x2,uint8_t,recovered as an anonymous union member,folded into 0x0 (void * field_0x0) so both widths the code uses are named; offsetof is asserted for each in check32,1
+WorkKeyTimeRot,0x3,uint8_t,recovered as an anonymous union member,folded into 0x0 (void * field_0x0) so both widths the code uses are named; offsetof is asserted for each in check32,1
 XiActor,0x0,void *,named/typed with a gap,pointer with unknown target,20
 XiActor,0x5c,,rejected,kind unknown (used as address and as a value),1
 XiActor,0x814,void *,named/typed with a gap,pointer with unknown target,1
@@ -702,7 +702,7 @@ XiDoorActor,0x870,void *,named/typed with a gap,pointer with unknown target,2
 XiDoorActor,0x874,void *,named/typed with a gap,pointer with unknown target,2
 XiDoorActor,0x88c,,rejected,kind unknown (used as address and as a value),2
 XiEvent,0x0,void *,named/typed with a gap,pointer with unknown target,5
-XiEvent,0x2,uint16_t,dropped,offset behind a previous member,21
+XiEvent,0x2,uint16_t,recovered as an anonymous union member,folded into 0x0 (void * field_0x0) so both widths the code uses are named; offsetof is asserted for each in check32,21
 XiEvent,0x14,void *,named/typed with a gap,pointer with unknown target,3
 XiEvent,0x22,uint8_t,recovered as an anonymous union member,folded into 0x20 (uint32_t EventData) so both widths the code uses are named; offsetof is asserted for each in check32,1
 XiEvent,0x3c,,rejected,kind unknown (used as address and as a value),1
@@ -958,7 +958,7 @@ YkWndSearchMenuName,0x18,,rejected,kind unknown (used as address and as a value)
 YkWndSearchMenuZone,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YkWndSearchMenuZone,0x54,void *,named/typed with a gap,pointer with unknown target,1
 YkWndShop,0x14,void *,named/typed with a gap,pointer with unknown target,1
-YkWndShop,0x16,uint16_t,dropped,offset behind a previous member,1
+YkWndShop,0x16,uint16_t,recovered as an anonymous union member,folded into 0x14 (void * field_0x14) so both widths the code uses are named; offsetof is asserted for each in check32,1
 YkWndShopBuyCtrl,0x0,void *,named/typed with a gap,pointer with unknown target,2
 YkWndShopBuyCtrl,0x6,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
 YkWndShopCtrl,0x4,uint16_t,named/typed with a gap,pointer claim dropped (widths [2]),1
@@ -1056,7 +1056,7 @@ YmSpecularVumElem,0xa0,,rejected,kind unknown (used as address and as a value),1
 YmSpline,0x20,void *,named/typed with a gap,pointer with unknown target,1
 YmTask,0x0,void *,named/typed with a gap,pointer with unknown target,9
 YmTask,0x20,void *,named/typed with a gap,pointer with unknown target,2
-YmTask,0x22,uint16_t,dropped,offset behind a previous member,1
+YmTask,0x22,uint16_t,recovered as an anonymous union member,folded into 0x20 (void * field_0x20) so both widths the code uses are named; offsetof is asserted for each in check32,1
 YmTask,0x34,void *,named/typed with a gap,pointer with unknown target,4
 YmTask,0x54,,rejected,kind unknown (used as address and as a value),1
 YmTask,0x6c,void *,named/typed with a gap,pointer with unknown target,2
@@ -1169,8 +1169,8 @@ menu_roomlist,0x2f,uint8_t,named/typed with a gap,pointer claim dropped (widths 
 menu_sortyn,0x20,void *,named/typed with a gap,pointer with unknown target,2
 menu_textcol3,0x8,void *,named/typed with a gap,pointer with unknown target,2
 menu_textcol3,0x38,void *,named/typed with a gap,pointer with unknown target,2
-menu_textcol3,0x39,uint8_t,dropped,offset behind a previous member,1
-menu_textcol3,0x3a,uint8_t,dropped,offset behind a previous member,1
+menu_textcol3,0x39,uint8_t,recovered as an anonymous union member,folded into 0x38 (void * field_0x38) so both widths the code uses are named; offsetof is asserted for each in check32,1
+menu_textcol3,0x3a,uint8_t,recovered as an anonymous union member,folded into 0x38 (void * field_0x38) so both widths the code uses are named; offsetof is asserted for each in check32,1
 menu_textcol3,0x40,,rejected,kind unknown (used as address and as a value),1
 menu_tskill2,0x15,,rejected,kind unknown (used as address and as a value),2
 menu_tskill2,0x22,,rejected,kind unknown (used as address and as a value),1

@@ -1,0 +1,42 @@
+Pass 174: a pointer member may host an anonymous union - the same four bytes, two honest names (+2 native)
+
+Class: the `not typed` census rows. Pass 168 typed two classes and stopped at a policy it named but did not
+decide; the real blocker for two of the four rows was pass 139's conservatism, not the both-uses problem it
+guarded. The fold-into-anonymous-union rule (recover a member sitting INSIDE one already emitted) excluded
+pointer hosts - "a pointer, which is a different claim" - and dropped the inner member as `offset behind a
+previous member`.
+
+Evidence first (build/typeuse_174.py), asking per occurrence of `base + off` whether it is the ADDRESSED OPERAND
+of an accessor (value use) or another argument / a bare flow-out (address use) by walking the parentheses to the
+enclosing call and argument position. Two controls reproduce the answers pass 168 trusted (VCalibrate2 0x390fc
+value-only; KO 0x3946c address+value), which is what makes the table usable:
+  - menu_textcol3 0x39/0x3a: value-only, inside the 4-byte `void *` at 0x38  -> only the pointer-host exclusion blocked it
+  - YmTask 0x22: value-only, inside a wider member                            -> same
+  - YmScheduler 0x42/0x4e: value-only but PARTIALLY overlapping two neighbours -> needs a split policy, stays held
+  - KO 0x3946c..0x3947c: genuinely both-use (the address is stored AND the value read) -> the kind question stays open
+
+Rule (tools/gen_classes.py, two lines behind a switch): UNION_POINTER_HOSTS (PNX_UNION_POINTER_HOSTS=0 restores
+pass 139 for the control arm) registers a pointer member as a fold host, while the ARM must still be a plain
+integer, so a pointer inside a pointer - the claim pass 139 was really guarding - is still refused. The pointer
+keeps its own name and type, so installed units writing ->field_0x38 are untouched:
+  union { void * field_0x38;
+          struct { uint8_t pad_38_39[1]; uint8_t field_0x39; uint8_t tail_38_39[2]; };
+          struct { uint8_t pad_38_3a[2]; uint8_t field_0x3a; uint8_t tail_38_3a[1]; }; };
+gen_classes: 0 classes rejected; gate x86 (asserts) ok 0 errors 0 warnings; gate x64 (compiles) ok 0 errors 0
+warnings; 45 rows moved from dropped to `recovered as an anonymous union member`; layout_index gained 50 lines,
+including menu_textcol3 0x39/0x3a as uint8_t.
+
+Control build/control_unionhost174.py, six arms all PASS. OFF = the station against `git show
+HEAD:types/layout_index.json` (the house way for a typing pass) and the predicate asks the SHIPPING generator
+with the switch off. population 2 gained / 2 held by design; attributable, predicate (dropped off, recovered on,
+YmScheduler unchanged both ways), can-fail 60 rows identical, no-drift 46 units byte-identical across the two
+indices (the arm the brief demands, since this can re-shape a struct), compile ok at x64 AND x86. Two bugs in my
+own instruments were caught this way: a fixed text window mis-classified value uses as address uses, and an OFF
+built by hand from raw JSON raised KeyError(0), which I had been reading as a refusal.
+
+Booked 2 units native: 0x10198d40 (menu_textcol3) and 0x100748f0 (YmTask). Registry invariant held (21,209 files
+== 21,209 records, 0 orphans); nothing withdrawn by the gate.
+
+Next in the typing lane, named precisely: the partial-overlap SPLIT policy (YmScheduler 0x42/0x4e), then the
+both-uses kind question - deref() choosing the emitted C per SITE rather than by layout kind - which is what the
+KO row needs.

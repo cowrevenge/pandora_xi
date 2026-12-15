@@ -7099,6 +7099,11 @@
    "kind": "pointer",
    "name": "field_0x28"
   },
+  "0x2a": {
+   "c_type": "uint16_t",
+   "kind": "pointer",
+   "name": "field_0x2a"
+  },
   "0x2c": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -7262,6 +7267,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x28"
+  },
+  "0x2a": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x2a"
   },
   "0x30": {
    "c_type": "uint32_t",
@@ -14234,6 +14244,21 @@
    "kind": "pointer",
    "name": "field_0x0"
   },
+  "0x1": {
+   "c_type": "uint8_t",
+   "kind": "pointer",
+   "name": "field_0x1"
+  },
+  "0x2": {
+   "c_type": "uint8_t",
+   "kind": "pointer",
+   "name": "field_0x2"
+  },
+  "0x3": {
+   "c_type": "uint8_t",
+   "kind": "pointer",
+   "name": "field_0x3"
+  },
   "0x4": {
    "c_type": "uint8_t",
    "kind": "int",
@@ -16162,6 +16187,11 @@
    "c_type": "uint16_t",
    "kind": "int",
    "name": "field_0x1e"
+  },
+  "0x2": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "ActorIndex"
   },
   "0x20": {
    "c_type": "uint32_t",
@@ -22741,6 +22771,11 @@
    "kind": "pointer",
    "name": "field_0x14"
   },
+  "0x16": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x16"
+  },
   "0x30": {
    "c_type": "uint32_t",
    "kind": "int",
@@ -24957,6 +24992,11 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x20"
+  },
+  "0x22": {
+   "c_type": "uint16_t",
+   "kind": "int",
+   "name": "field_0x22"
   },
   "0x24": {
    "c_type": "uint32_t",
@@ -27785,6 +27825,16 @@
    "c_type": "void *",
    "kind": "pointer",
    "name": "field_0x38"
+  },
+  "0x39": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x39"
+  },
+  "0x3a": {
+   "c_type": "uint8_t",
+   "kind": "int",
+   "name": "field_0x3a"
   },
   "0x3c": {
    "c_type": "uint8_t",

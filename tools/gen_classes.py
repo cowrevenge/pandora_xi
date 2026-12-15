@@ -203,6 +203,16 @@ def renamed125():
 # renderer instead of to a copy of it. PNX_UNION_MEMBERS=0 restores the old 'dropped' behaviour.
 UNION_MEMBERS_ON = (os.environ.get('PNX_UNION_MEMBERS') or '1') != '0'
 
+# PASS 174: may a POINTER member be the host of an anonymous union? Pass 139 said no ("a pointer, which is a
+# different claim") and dropped the inner member instead. The claim is not different: `menu_textcol3` 0x38 is
+# four bytes the code reads as `void *` at 0x38 AND as `uint8_t` at 0x39 and 0x3a (three separate accesses,
+# build/typeuse_174.py, whose two controls agree with the answers pass 168 trusted). A union is exactly what C
+# says when the same bytes carry two names, the pointer keeps its own name and type so every installed unit
+# that writes `->field_0x38` still compiles, and check32 asserts offsetof for each arm. The ARM must still be a
+# plain integer (a pointer inside a pointer would be a different claim after all), and PNX_UNION_POINTER_HOSTS=0
+# puts pass 139's drop back for the control arm.
+UNION_POINTER_HOSTS = (os.environ.get('PNX_UNION_POINTER_HOSTS') or '1') != '0'
+
 
 def render_union(base_off, base_ctype, base_name, base_w, arms):
     # The base member keeps its own arm (that is the four-byte read the guest demonstrably makes), and every
@@ -436,7 +446,7 @@ def main():
             # PASS 139: remember where this member went so a member that lands inside it can be folded into an
             # anonymous union here instead of being dropped below.
             member_decl = '%s %s' % (ctype.rstrip('* ').strip() + (' *' if ctype.endswith('*') else ''), name)
-            if '*' not in ctype:
+            if '*' not in ctype or UNION_POINTER_HOSTS:
                 union_groups[off] = {'i': len(members) - 1, 'decl': member_decl,
                                      'w': w, 'arms': []}
             if note:

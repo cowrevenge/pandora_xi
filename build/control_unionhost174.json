@@ -1,0 +1,53 @@
+{
+ "pass": true,
+ "arms": {
+  "population": {
+   "pass": true,
+   "notes": [
+    "gained (2): 10198d40 100748f0",
+    "still held (2):",
+    "1002d880: on=False off=False  offset 0x42 not typed on YmScheduler; offset 0x4e not typed on YmScheduler",
+    "1002d8f0: on=False off=False  offset 0x42 not typed on YmScheduler; offset 0x4e not typed on YmScheduler"
+   ]
+  },
+  "attributable": {
+   "pass": true,
+   "notes": [
+    "every gained row was refused OFF by an untyped member of the class this fold types"
+   ]
+  },
+  "predicate": {
+   "pass": true,
+   "notes": [
+    "menu_textcol3   0x39     OFF=menu_textcol3,0x39,uint8_t,dropped,offset   ON=menu_textcol3,0x39,uint8_t,recovered as an anonymous union m",
+    "menu_textcol3   0x3a     OFF=menu_textcol3,0x3a,uint8_t,dropped,offset   ON=menu_textcol3,0x3a,uint8_t,recovered as an anonymous union m",
+    "YmScheduler     0x42     OFF=YmScheduler,0x42,uint32_t,dropped,offset b  ON=YmScheduler,0x42,uint32_t,dropped,offset behind a previous m",
+    "YmScheduler     0x4e     OFF=YmScheduler,0x4e,uint32_t,dropped,offset b  ON=YmScheduler,0x4e,uint32_t,dropped,offset behind a previous m",
+    "YmScheduler     0x42     OFF=YmScheduler,0x42,uint32_t,dropped,offset b  ON=YmScheduler,0x42,uint32_t,dropped,offset behind a previous m",
+    "YmScheduler     0x4e     OFF=YmScheduler,0x4e,uint32_t,dropped,offset b  ON=YmScheduler,0x4e,uint32_t,dropped,offset behind a previous m",
+    "YmTask          0x22     OFF=YmTask,0x22,uint16_t,dropped,offset behind  ON=YmTask,0x22,uint16_t,recovered as an anonymous union member,"
+   ]
+  },
+  "can-fail": {
+   "pass": true,
+   "notes": [
+    "refused rows outside the family compared: 60"
+   ]
+  },
+  "no-drift": {
+   "pass": true,
+   "notes": [
+    "compared 46 units (2 gained + 44 installed) across the two indices"
+   ]
+  },
+  "compile": {
+   "pass": true,
+   "notes": [
+    "10198d40 x64: ok",
+    "10198d40 x86: ok",
+    "100748f0 x64: ok",
+    "100748f0 x86: ok"
+   ]
+  }
+ }
+}

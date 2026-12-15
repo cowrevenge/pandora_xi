@@ -1,0 +1,6 @@
+10198d40: cls=menu_textcol3          tells=[] x64=ok x86=ok include-ok=True -> SHIP
+
+HAZARDS.csv kept 385989, wrote 28 fresh rows
+
+released 1 ['10198d40']
+listed 0 []
