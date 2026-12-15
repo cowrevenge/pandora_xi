@@ -34,19 +34,33 @@ H1_AFTER = """VENDOR_WORKING = os.environ.get(
 # PHASE 1: reference stubs. In the JUDGE BUILD ONLY, every call the unit under test makes to another native unit is
 # answered by a stub that runs the vendor's PROVEN version through the vendor's own call helpers, so a failing
 # callee can no longer fail its callers and the judge queue can run in any order. The stubs live in THIS file's
-# copy of the shim: src/native and the x64 DLL never see them. PNX_REF_STUBS=0 restores linking the real bodies.
+# copy of the shim: src/native and the x64 DLL never see them.
+# DEFAULT OFF, MEASURED. On the exposed sample (gold units that call another installed unit) reference stubs took
+# 10 gold -> 9: 101cc4c0 is gold with the real callee body and faults at state 17 with the stub, so the stub is not
+# yet a faithful stand-in for the callee's guest state. Gold stays gold outranks the convenience of any queue order,
+# so the mechanism ships switched off and becomes the default when the fidelity gap is closed (101cc4c0 is the
+# minimal case). PNX_REF_STUBS=1 turns it on for experiments; 0 (the default) is today's proven behaviour.
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import judge_stubs as STUBS                                        # noqa: E402
-REF_STUBS = (os.environ.get('PNX_REF_STUBS', '1').strip().lower()
-             not in ('0', 'off', 'no', 'false'))
+REF_STUBS = (os.environ.get('PNX_REF_STUBS', '0').strip().lower()
+             in ('1', 'on', 'yes', 'true'))
 LAST_STUBBED = set()
 
 
-def _ref_stub_block(entry, caller_text):
-    \"\"\"Stubs for the callees this unit calls by name, the entries covered, and why the rest are not.\"\"\"
+def _ref_stub_block(entry, caller_text, under_test=()):
+    \"\"\"Stubs for the callees this unit calls by name, the entries covered, and why the rest are not.
+
+    A callee that is ITSELF being judged in this chunk is never stubbed: its own unit file is compiled into this
+    exe, so a stub carrying the same name would collide with it (LNK2005, and five rows were booked link_error by
+    exactly that before this exclusion). It keeps its real body, which is also the honest reading - it is under test.
+    \"\"\"
+    skip = set(under_test) | {entry}
     texts, covered, refused = [], set(), {}
     for ce in STUBS.caller_callees(caller_text, exclude=entry):
+        if ce in skip:
+            refused[ce] = 'under test in this chunk'
+            continue
         t, reason = STUBS.stub_for(ce)
         if t:
             texts.append(t)
@@ -92,7 +106,7 @@ H2_AFTER = """        shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % e)
             for _up in native_files_for(e):
                 if _up.endswith('.c'):
                     caller_txt += open(_up, encoding='utf-8', errors='replace').read()
-            stub_src, covered, refused = _ref_stub_block(e, caller_txt)
+            stub_src, covered, refused = _ref_stub_block(e, caller_txt, entries)
             if stub_src:
                 bound = _paste_stubs(shim_txt, e, stub_src)
                 if bound is None:
@@ -101,7 +115,8 @@ H2_AFTER = """        shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % e)
                     covered = set()
                 else:
                     shim_txt = bound
-                    LAST_STUBBED |= covered
+                    LAST_STUBBED.update(covered)   # .update, not |=: augmented assignment would make the
+                                                   # module global local and raise UnboundLocalError here
             elif refused:
                 print('  stubs %s: %d callee(s) kept their real body (%s)'
                       % (e, len(refused), list(refused.values())[0][:60]))
@@ -136,14 +151,67 @@ H4_AFTER = """    for _e126, _x126 in ({} if _off126 else (reg or {})).items():
         if REF_STUBS and _e126 in LAST_STUBBED:
             continue        # covered by a stub: admitting its body would collide with it"""
 
+H5_BEFORE = """    del LAST_COPIED[:]"""
+
+H5_AFTER = """    del LAST_COPIED[:]
+    if REF_STUBS:
+        # which callees are stubbed is a property of THIS chunk: link_closure is asked about this chunk's
+        # symbols, and carrying a previous chunk's stub set would withhold a body this chunk really needs
+        LAST_STUBBED.clear()"""
+
+H6_BEFORE = """    for p in copied:
+        m = re.search(r'_([0-9a-f]{8})\\.c$', os.path.basename(p))
+        if m:
+            _cand[m.group(1)] = p"""
+
+H6_AFTER = """    for p in copied:
+        m = re.search(r'_([0-9a-f]{8})\\.c$', os.path.basename(p))
+        if m:
+            # THE SECOND ADMISSION PATH. assemble() follows `#include "x.h"` into that unit's own .c, so a stubbed
+            # callee can still arrive here as a copied file - and then it is admitted, because the "does anything
+            # define it" scan looks at the compiled sources while the stub lives in the shim. That is the
+            # LNK2005 that booked five rows as link_error: XiFileBase_dtor's body compiled next to the stub that
+            # already defines it in cow_10018410.obj.
+            if REF_STUBS and m.group(1) in LAST_STUBBED:
+                continue
+            _cand[m.group(1)] = p"""
+
+H7_BEFORE = """    _extras, _seen = [], set()
+    for e in entries:
+        for p in callee_closure(e):
+            if p.endswith('.c') and p not in _seen:
+                _seen.add(p)
+                _extras.append(p)"""
+
+H7_AFTER = """    _extras, _seen = [], set()
+    for e in entries:
+        for p in callee_closure(e):
+            if p.endswith('.c') and p not in _seen:
+                # THE PATH THAT MATTERS. judge_x86 does not use link_closure() at all - it feeds the prover
+                # COW_LIFT_EXTRA_SRCS straight from callee_closure(), which is why the LNK2005 survived every
+                # filter added inside link_closure. A callee covered by a reference stub must not be compiled
+                # here or the exe gets two definitions of it.
+                _me185 = re.search(r'_([0-9a-f]{8})\\.c$', os.path.basename(p))
+                if REF_STUBS and _me185 and _me185.group(1) in LAST_STUBBED:
+                    _seen.add(p)
+                    continue
+                _seen.add(p)
+                _extras.append(p)"""
+
 HUNKS = [(H1_BEFORE, H1_AFTER, 1), (H2_BEFORE, H2_AFTER, 1),
-         (H3_BEFORE, H3_AFTER, 1), (H4_BEFORE, H4_AFTER, 1)]
+         (H3_BEFORE, H3_AFTER, 1), (H4_BEFORE, H4_AFTER, 1),
+         (H5_BEFORE, H5_AFTER, 1), (H6_BEFORE, H6_AFTER, 1),
+         (H7_BEFORE, H7_AFTER, 1)]
 MARKERS = [
     "import judge_stubs as STUBS",
-    "def _ref_stub_block(entry, caller_text):",
+    "def _ref_stub_block(entry, caller_text, under_test=()):",
     "pnx_ref_guest = g;   /* reference stubs run the vendor version in THIS guest */",
     "if REF_STUBS and _me and _me.group(1) in LAST_STUBBED:",
     "if REF_STUBS and _e126 in LAST_STUBBED:",
+    "which callees are stubbed is a property of THIS chunk",
+    "already defines it in cow_10018410.obj",
+    "if REF_STUBS and m.group(1) in LAST_STUBBED:",
+    "judge_x86 does not use link_closure() at all",
 ]
 
 

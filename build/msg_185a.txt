@@ -1,0 +1,39 @@
+Pass 185 (Phase 1, in flight): reference stubs built, gated off by a measured gold loss
+
+Goal moved from converting units to judged gold, so this pass is about the judge, not the station.
+
+WHAT WAS BUILT. The judge links the REAL native body of every callee, which is why a caller of a bad callee can
+never pass (leaf 87.6%, calls by name 0.5%, raw address 0%, and only 8 gold of 706 callers whose callees were all
+gold). tools/judge_stubs.py now answers each call the unit under test makes, IN THE JUDGE BUILD ONLY, with a stub
+carrying the callee's own C signature whose body calls the vendor's proven version through the vendor's own call
+helpers (cow_thiscall / cow_thiscall_cdecl / cow_stdcall / cow_cdecl). Nothing is written into src/native and
+nothing goes into the x64 DLL: the stubs are pasted into this file's own copy of the shim, and one line binds the
+guest (pnx_ref_guest = g) so the stub runs in the same guest as the unit under test.
+
+The stub is only faithful if it can put back the state the guest actually passed, so it reads the callee's own
+generated header for parameter names and the callee's own shim for the vendor's return contract (rt_return(g, r,
+Nu) is who-pops and the cleanup size). It FAILS CLOSED to the real body for anything it cannot prove: x87/frame
+parameters, float/double parameters and returns (f32/f64/u64/strict), flag inputs (in_df/in_af/in_cf...), a
+parameter name outside the vocabulary, and a callee that pops more words than our signature can hand it. Coverage
+measured on a 300-callee sample: 201 stub-able, 99 refused with the reason counted per row. pnx_entry is accepted
+and dropped because it is our own harness parameter, not guest state.
+
+THREE BUGS OF MINE, each found by measuring rather than reasoning.
+  1. The prototype regex asked for a literal '?' (I wrote `*?` as `\*\?` in a raw string), so 278 of 300 callees
+     read as 'prototype unreadable' and the rule looked inert.
+  2. LAST_STUBBED |= covered inside a function makes the module global local: UnboundLocalError. Use .update().
+  3. The duplicate-definition guard was added in the wrong function. judge_x86 never calls link_closure(): it feeds
+     the prover COW_LIFT_EXTRA_SRCS straight from callee_closure(), so five rows stayed link_error
+     (LNK2005: _XiFileBase_dtor already defined in cow_10018410.obj) after three rounds of 'fixed' filters. Read the
+     flow, then the log, then the code - in that order.
+
+MEASURED, AND WHY IT IS OFF. On the exposed population - the gold units that call another installed unit - turning
+stubs on took 10 gold -> 9. 101cc4c0 is gold with the real callee body and faults at state 17 against the stub, so
+the stub is not yet a faithful stand-in for the callee's guest state. Gold stays gold outranks the ability to run
+the queue in any order, so the mechanism is committed switched off (PNX_REF_STUBS default 0 = today's proven
+behaviour) and 101cc4c0 is recorded as the minimal case to fix before it becomes the default. It is not deleted:
+the link errors are gone, the call-count dispute disappears with it (10152e80 moves from `call count` to
+`memory`), and it is the route to every caller row.
+
+Next: drain the 9,021 never-judged with the proven judge (the largest untapped gold pool), and work the stub
+fidelity gap as its own cause group.
