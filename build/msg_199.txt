@@ -1,0 +1,34 @@
+Pass 199: a rule may not move an installed signature while its callers compile against the old one
+
+THE MISTAKE, MINE, AND WHAT CAUGHT IT. Pass 197 adds trailing parameters (the marshalled caller words)
+to the unit it renders; I gated the pass-197 release on "no installed caller" but the pass-198 release
+list was rendered by the same station with both rules on, so a number of those rows also grew parameters
+while installed callers kept the old call. The per-unit release gate cannot see that. The board could:
+x64 errors 79 / x86 errors 79, every one `too few arguments to function call, expected N, have 3`
+(verified with the corrected instrument build/whole188.py, which reads the key full_build actually
+returns - and with nothing else writing to the tree).
+
+THE FIX IS A GUARD IN THE STATION, not a hand-edit and not a revert of the rules.
+`installed_callers_197(entry)` answers, once per process, "how many installed units call this entry by
+name", and `frame_input_197` refuses to register a parameter when the answer is not zero: a rule that
+adds a parameter is only safe when the callers are re-rendered in the same pass. It walks src/native once
+against the registry's own names and caches the index (3.1 s). It failed twice on the way and both
+failures are the lesson:
+
+  - first shape: ONE regex with 21,280 alternatives, which burned 40 minutes of CPU without printing a
+    row. The pass-141 "compile one alternation" advice was for 152 names. Now: one cheap pattern for the
+    call tokens and a set for the names.
+  - second shape: at the two fill_reg_tail sites I threaded `entry='%08x' % tgt` - the CALLEE's entry -
+    so the guard asked "who calls the function I am calling?" while the parameters were being added to
+    the function being RENDERED. The known-answer control on the row that slipped through
+    (101815b0, called by free/YmCameraManager_Follow_1001ee60.c, whose header grew arg_0x4/arg_0x8) is
+    now in the patch script: the index must say > 0 for it and the re-render must no longer declare
+    arg_0x4. It does, and 0 of the 116 rows that still grow arity has an installed caller.
+
+Re-rendered all 235 rows released by passes 197/198 through the gate under the guard (build/rel199.py,
+TAG 199): 235 reshipped, 0 listed, and the whole tree compiles clean - x64 21,280 ok / 0 fail,
+x86 21,280 ok / 0 fail, pointer-width warnings 0.
+
+Instruments: build/patch_callerguard199.py, build/patch_callerfast199.py, build/patch_callerfix199.py
+(each with .bakNNN and --revert), build/arity199.py (compares every released header with its HEAD
+version), build/callers199.py, build/rel199.py, build/pool199.json.

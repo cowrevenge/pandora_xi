@@ -113,3 +113,74 @@ this pass is the link fix the drain found: a seamed callee is no longer compiled
 `judge_native.callee_closure` reading it, and the 32-bit judge lane (`build/queue32.py`, store
 `build/judge/verdicts_x86.json` mirrored to `notes/judged_x86.json`) which is where the goal's number is now
 measured, with the sabotage control run on that judge.
+
+### Update - pass 197 and pass 198 (2026-12-16): two more fixes on this group, 0 gold each; CLOSED again
+
+**Fix 4 - pass 197, the words above sp0 are marshalled inputs (shipped, kept).** Three sites in the station
+invent a read of `[sp0+0x4k]` for a callee stack argument the call site does not carry (pass 77 in `bridge_sub`,
+passes 78 and 93 in `fill_reg_tail`) and emit `xi_ld32(pnx_sp0 + (N))` - a read of this unit's OWN frame buffer,
+which the unit memsets to zero. The callee is therefore handed `0u` where side A reads the word its caller
+pushed: same address, wrong source. The rule registers the offset in `frame_args` instead, which is the route
+the frame pass already uses for a caller word the body reads (`nativeize.py:5313`) - the unit gets a plain
+parameter and the shim seeds it with `rd32(g->esp + 0xNu)`. No new authority.
+Measured: 129 of 130 priced rows moved; 7 arms clean (unattributable 0, shape 0, predicate 11/11 including the
+refusals, can-fail 0/150, no-drift 0/120 installed gold, compile 40/40 both widths); 114 rows released, 16 held
+because the rule adds a trailing parameter and they have installed callers (`notes/PASS197_HELD.csv`).
+**Gold added: 0** (352 before, 352 after; 0 lost). The reason it is kept is not the gold: the vendor's own
+`layout/lifted_bridges.c` shows the original handing the callee real values, so the previous text was a known
+infidelity and the tree now agrees with the bridge.
+
+**Fix 5 - pass 198, the seam owes the target its own `ret` (shipped, kept).** Every row in the family ends with
+side B BELOW side A and then faulting through `00000000`, and the gap is not arbitrary: for **104 of 104** rows
+the esp delta the harness printed equals **4 + N** exactly, where N is what the callee's own lift says it pops
+(`rt_return(g, r, 0x10u)`, cross-checked against its banner `cleanup N bytes`; `build/retn198.py`). Pass
+188/189 pop only the return-address slot, because a host C call does not do the machine's `ret`. The rule reads
+the target's own two statements (they must agree, or the row keeps today's text) and emits `g->esp += (4+N)u`,
+plus the other half the same `ret` leaves: when the target's `COW_CONTRACT` and this tree's signature both say
+it returns a value, the seam now does `g->eax = target(...)` instead of dropping it.
+Measured: 234 rows move (149 of them judged fail with first mismatch fault or esp, 17 gold on the watch list),
+7 arms clean (population 232/234 with 2 left alone, shape 0, predicate 6/6 including the refusals, can-fail
+0/150, no-drift 0/115, compile 40/40); all 234 released through the gate. **Gold added: 0** (352 before, 352
+after; 0 lost).
+
+**WHY IT DID NOT PAY, and that is the finding.** Reading the released shim of the smallest row
+(`build/judge_src/cow_10070020.c`) shows the pop line present and correct, and the row still reports
+`esp=0fbc37f0/0fbc37d0` - because side B never REACHES the pop: its tail call is a plain host C call, not a
+seamed one, so B executes our native callee's body and faults inside it (`fault 0/-1073741819 @00000000`)
+while side A's call is logged and may be ANSWERED by the harness so no body runs there. The pass-198 pop is
+therefore inert until the call goes through `cow_stub_call`. Both fixes are prerequisites, not the blocker.
+
+**Reopen this group only when:** the pass-189 seam guard accepts a tail call whose callee takes x87 state and
+out-parameters (`0x10070020` -> `CMoProcessor_CMoProcessor_CalcScreenBoundsAndVisible(..., &pnx_callee_st,
+&pnx_callee_top, 0u, &pnx_callee_edi, &pnx_callee_esi)` is declined today) - the guard compares the call's
+argument count to the registry's `arg_types`, which does not include the outputs and the x87 pair, so the
+shapes that most need the seam are exactly the ones it refuses. Then re-judge this family: the pop, the eax,
+and the marshalled frame words are all already in place and waiting.
+
+### Update - pass 199 (2026-12-16): the guard the two prerequisites needed, and they then paid +10 gold
+
+Passes 197 and 198 were released and scored 0 gold each. They had also quietly broken the build: the full
+compile came back x64 errors 79 / x86 errors 79, all `too few arguments to function call, expected N, have
+3`, because pass 197 adds trailing parameters and the pass-198 release list was rendered by the same
+station with both rules on, under callers that still compiled against the old header. The per-unit release
+gate cannot see that; the board can, and it is the reason the goal says to run it before a commit.
+
+Fix: `installed_callers_197(entry)` in the station - a rule may not register a new parameter on a unit
+somebody already calls by name. It walks src/native once (3.1 s cached). Two of my own bugs were in the
+way and are recorded in the pass-199 worklog: one 21,280-alternative regex (40 minutes of CPU, no output)
+and threading the CALLEE's entry where the question was about the row being rendered; the row that slipped
+through (101815b0) is now the known-answer control in the patch script. After the guard, 0 of the 116 rows
+that still grow arity has an installed caller, and the whole tree compiles: x64 21,280 ok / 0 fail, x86
+21,280 ok / 0 fail.
+
+**Then the same rows, re-judged unchanged in intent, scored gold 353 -> 363 with 0 lost.** So the standing
+lesson for this group is not "the seam family is dead" - it is that a rule which changes a signature is
+only measured after the callers agree with it, and the 0-gold readings of passes 197/198 were taken while
+the tree was inconsistent.
+
+**Still walled, with the same reopening condition:** the tail-call group's fault cell is behind the
+pass-189 type whitelist refusing a callee's declared `float` parameters. Priced across the lane
+(`build/floatseam199.py`): only **7 rows** are held up by float alone, so the rule
+(`build/patch_seamfloat199.py`, which crosses a float as bits through `xi_as_f32` rather than converting
+it) is written and held until it has a population worth a rule - not because it is wrong, but because 7
+rows is below the bar this file holds itself to.

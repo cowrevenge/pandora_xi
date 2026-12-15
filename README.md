@@ -2,13 +2,13 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 1.6% judged gold on the 32-bit judge (352 gold of 1,187 judged there), pass rate 29.7% (gold / judged). 340 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.2% native, 1.7% judged gold on the 32-bit judge (363 gold of 1,269 judged there), pass rate 28.6% (gold / judged). 352 of that gold survived the sabotage control on that judge.
 
-x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
+x64 DLL: LINKED (24,014 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #...................   1.6%  352 / 21,505  (32-bit judge; 1,187 rows judged there)
+judged   #...................   1.7%  363 / 21,505  (32-bit judge; 1,269 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,9 +25,9 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 352 |
-| of those, survived the sabotage control on THAT judge | 340 |
-| rows judged on the 32-bit judge so far | 1,187 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 363 |
+| of those, survived the sabotage control on THAT judge | 352 |
+| rows judged on the 32-bit judge so far | 1,269 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
@@ -53,13 +53,13 @@ Classes offset-free / total: 0 / 514
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 394,156 |
+| HAZARDS.csv rows | 394,041 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 195: not a rule - the standing drain was pointed at the wrong pool. build/pool32.py had excluded any row judged on EITHER judge, which threw away the 4,882 rows that are gold on the x64 prover and have NEVER been judged on the 32-bit harness the goal counts, while the queue spent its time on rows no judge has seen (4.6% gold) instead of those (62%). Pool rebuilt as all 20,777 rows without a 32-bit verdict, ordered by measured yield. Gold on the counted judge 64 -> 243, 0 lost. | group taken: coverage on the counted judge, taken instead of a Phase 3 group because the measurement said the queue was wasting its time there. The Phase 3 target is unchanged and still queued: the fail x fault cell (361 of 929 rows judged here); next group from build/groups194.py is pnx_frame x fault (150 rows) then leaf x fault (117). | rule changed: build/queue32.py (the drain, not the judge): certification is per ROW now - it stamped one bool over the whole chunk from poison_x86(gold), which is sound when every row fails but throws away the earned certifications of the other five when one row is immune, and can trust a row falsely when its CALLEE sits in the same chunk and carries the scribble. A row whose committed record matches (tier, why, blocks, clean) keeps its certification so a resumed queue re-runs no control it already won. build/certify195.py (FORCE=1) re-certifies the backlog the old way produced. | +0 native, +179 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
+Last pass: pass 198: the seam owes the target its own `ret` - the words it pops AND the eax it leaves. A tail call is the machine's jmp, so the target's ret returns to OUR caller and pops the return slot plus the N bytes its ret N names; passes 188/189 substituted a host C call and popped only the one word they could see. | group taken: same group, second fix in a row under 20 gold -> notes/WALL.md now carries it with the reopening condition. THE FINDING: the released shim has the correct g->esp += 32u and the row still reports esp 0fbc37f0/0fbc37d0, because side B never reaches the pop - its tail call is not seamed at all, and build/whyseam199.py shows the only guard that refuses it is the type whitelist rejecting the callee's declared float parameters (58 rows). | rule changed: tools/nativeize.py: tail_stack_effect_198(target) + _ret_cleanup_198 read the TARGET's own vendor lift - rt_return(g, <value>, Nu) split on top-level commas, agreed against its banner `cleanup N bytes`, and COW_CONTRACT ret=<kind> cross-checked against the recorded signature. Both halves emit only when the authorities agree; PNX_SEAMPOP198=0 restores g->esp += 4u and the bare call statement. | +0 native, +0 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

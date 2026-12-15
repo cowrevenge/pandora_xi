@@ -1,0 +1,24 @@
+Pass 199 stores: the guard's re-judge pays +10 gold - 363 gold of 1,269 judged, 352 control-trusted, 0 lost
+
+Refreshed stores and the board after re-rendering the 235 rows released by passes 197/198 under the new
+caller guard, then re-judging them on the counted 32-bit judge.
+
+- notes/judged_x86.json (the committed mirror of the counted store): 1,207 -> 1,269 rows judged, gold
+  353 -> 363, control-trusted 341 -> 352. Checked against the PREVIOUS committed mirror for loss: 0
+  committed gold rows went non-gold.
+- README.md rewritten by tools/status.py from a full build of all 21,280 units: x64 errors 0, pointer-width
+  warnings 0, x86 errors 0, DLL LINKED (24,014 objects). This is the number that caught the arity break the
+  per-unit release gate could not see (it had read x64 errors 79 / x86 errors 79 before the guard).
+- native 98.2% (21,108 / 21,505) unchanged - no unit was newly converted; the pass changed how existing
+  rows are rendered, and the goal's number moved.
+- notes/last_pass.json records the pass (group taken, rule changed, +10 gold) and notes/status_history.csv
+  carries the day's three headline numbers.
+- docs/WORKLOG.md gains the pass-199 section: the break, the guard, the two bugs in my own instrument with
+  the known-answer controls that caught them, and the reading that the 0-gold verdicts of passes 197/198
+  were taken while the tree was inconsistent with its callers.
+- notes/WALL.md: the tail-call group stays walled with its reopening condition (the pass-189 type whitelist
+  refusing a callee's declared float parameters, priced at 7 rows - written and held at
+  build/patch_seamfloat199.py, below the bar this file holds itself to).
+- Instruments: build/worklog_199.md, build/record_199.py, build/wall199.py, build/msg_199.txt.
+
+Judge id unchanged (1650084a7206); nothing hand-booked; units on disk 21,280 == registry 21,280.

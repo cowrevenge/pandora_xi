@@ -12783,6 +12783,321 @@ arguments, so the next group is taken from `build/groups194.py` (`pnx_frame x fa
 
 <!-- PANDORA-PASS-195:END -->
 
+<!-- PANDORA-PASS-196:BEGIN -->
+# Pass 196 - priced, not shipped: 124 failed rows read the caller's words above sp0 out of a zeroed buffer
+
+This section records the measurement and the choice. When the rule itself lands, this pass section is
+re-landed with the rule, the control and the gold count (the lander replaces an existing pass block).
+
+## What the drain did first (still running, committed)
+
+`build/pool195.json` + the two drain fixes (per-row certification; the file pool filtered by the store) took
+the counted judge from **929 rows / 243 gold / 231 trusted** to **1,205 rows / 352 gold / 340 trusted**, with
+20,093 rows still queued. `native` is unchanged at 98.2% by design: no unit was regenerated for this.
+
+## The next group, chosen on numbers
+
+`build/above196.py` (read-only, so it ran while the drain kept going) looked at the store's dominant cell -
+`fail x fault` - and asked one question of each row's own text: does it read the frame ABOVE sp0, i.e.
+`xi_ld32(pnx_sp0 + (N))` with `N >= 4`?
+
+```
+rows that read the frame ABOVE sp0 (>= +4): 124 of the failed ones, out of 1,205 judged here
+   fail / fault        121        fail / eax 2        fail / esp 1        noisy / eax 1
+   offsets seen:   +4 x129   +8 x123   +16 x105   +12 x11   +24 x4   +28 x4
+   gold rows that also read above sp0: 5      <- so the gold blast radius is known BEFORE the rule
+```
+
+## Why that is a false zero, on the smallest example
+
+`101c46d0` (`XiFileManager_readFile`, 20 lines) is a tail forward. Its body is one call:
+
+```c
+    pnx_tail_101beba0_101c46d0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)),
+                               (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_eax),
+                               (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))),      <-- caller's word
+                               (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))),      <-- caller's word
+                               ... (0u), (0u), (0u), (0u), &pnx_callee_eax, &pnx_callee_edx);
+```
+
+and the frame is `unsigned char pnx_frame[76]; memset(pnx_frame, 0, sizeof pnx_frame);` with
+`pnx_sp0 = pnx_frame + 32`. A tail `jmp` leaves esp alone, so the callee's stack arguments ARE this entry's
+incoming words at `[sp0+4]`, `[sp0+8]` - the words its own caller pushed. Side A's machine reads them off the
+guest stack; side B reads them out of a buffer that was just zeroed. The harness line agrees:
+`fault 0/-1073741819 @00000000` - side B walks a null the original never saw, and 121 of the 124 rows are in
+exactly that cell.
+
+The entry's own contract says `0 stack word(s)`, which is why nothing seeded those slots: the station models
+the entry's declared arguments, and this entry declares none - the words belong to the callee one level down.
+
+## The choice, and why it stays inside the rules
+
+Seed those words by MARSHALLING, in the shim, from the guest stack the entry arrived with - the same thing the
+shim already does for `in_<reg>` (`const uint32_t in_eax = g->eax;`) and what the adapter's own argument reads
+do (`rd32(sp0 + 0x4u)`). Concretely: for a read at `pnx_sp0 + N` with `N >= 4`, name a marshalled input the
+shim fills from the incoming stack, instead of letting the unit read a slot it zeroed itself.
+
+* the vendor tree stays read only;
+* no unit is hand-edited - it is a station rule over all 129 reader rows;
+* nothing the judge compares is weakened: we add a value the original genuinely had, we do not relax a check;
+* the shim only marshals, which is exactly the role the goal allows it.
+
+It is also the missing half of two blocked lanes recorded earlier: the `arg_0xN has no pushed word behind it`
+rows and the `callee reads [ebp-4]`/out-param rows all stop at the same question - what does the shim seed for
+a word the contract does not declare. So the decision is taken once here, with evidence, rather than patched
+around per row.
+
+## Left to do before the rule is credible
+
+Confirm the mechanism on one row with the unmasked harness line (stop the drain first - it shares the vendor
+prover scratch), then write the rule with its seven arms (population 129, attributable, shape, predicate that
+can say NO for a word the guest stack does not carry, can-fail, no-drift on the 5 gold readers, compile at
+both widths), release, and re-judge - keeping the 5 gold rows gold. If two fixes in a row on this group add
+fewer than 20 gold, it goes in `notes/WALL.md` and the next group is the `pnx_frame x fault` name families
+already tabulated in `build/frame196.json` (MSVC EH fragments 91, file-manager forwarders 15, thunks 9).
+
+<!-- PANDORA-PASS-196:END -->
+
+<!-- PANDORA-PASS-197:BEGIN -->
+# Pass 197 - the words above sp0 the station invents are marshalled inputs, not buffer reads
+
+## What the board said before the pass
+From `README.md` (written only by `tools/status.py`): 98.2% native, 1.6% judged gold on the 32-bit
+judge (352 gold of 1,205 judged there), pass rate 29.7%, 340 control-trusted; x64 DLL LINKED
+(23,921 objects) over 21,280 units == 21,280 registry records; x64 errors 0, pointer-width 0, x86
+errors 0.
+
+## The group and how it was chosen
+Phase 3, by cause. `build/above196.py` (landed last pass) found 124 of the rows the counted judge
+failed reading the frame ABOVE sp0 - `xi_ld32(pnx_sp0 + (4))`, `+ (8)`, `+ (16)` - out of the
+`pnx_frame` buffer the unit memsets to zero. Three sites in the station invent such a read:
+
+| site | why it exists |
+|---|---|
+| `bridge_sub` pass 77 | a tail bridge's missing stack inputs |
+| `fill_reg_tail` pass 78 | a callee parameter this generator itself spells `arg_0xN` |
+| `fill_reg_tail` pass 93 | the same fact spelled with the callee's own parameter names |
+
+All three widen the buffer span and then read it. The callee is therefore handed `0u` where side A
+reads the word its caller pushed: **the same address with the wrong source.** The vendor's own
+`layout/lifted_bridges.c` proves the original handed real values
+(`cow_bridge_tail_101590a0(g, ecx_in, edx_in, eax_in)`).
+
+## The rule, and why it adds no authority
+`tools/nativeize.py` gains one module-level helper, `frame_input_197(frame_args, text, off)`, and the
+three sites consult it before emitting a buffer read. It registers the offset in `frame_args`, which
+is the route the frame pass already uses for a caller word the body reads
+(`nativeize.py:5313`): `build_signature` (called later, at `:8472`) turns the registration into BOTH
+halves - a plain parameter on the unit and a shim load `const uint32_t arg_0x4 = (uint32_t)(rd32(g->esp
++ 0x4u));`. `PNX_FRAMEIN197=0` restores the three lines word for word.
+
+Fail-closed, so an unprovable word keeps the text it has today: no dict; an offset that is not a whole
+word at least one above sp0; a slot the unit already writes through (the frame pass sets the `wrote`
+flag when it emits a store there) or that crosses as another type; or a parameter name the body text
+already uses for something else. No push-count guard was added on purpose - both routes read the same
+address, so the parameter route is strictly closer to the machine, and a guard there would only choose
+which of two same-address readings ships.
+
+## Control - seven arms, all gated in process (`build/control_framein197.py`)
+| arm | result |
+|---|---|
+| population | 129 of the 130 priced rows move |
+| attributable | 0 unexplained (OFF has the buffer read and no such parameter; ON has the parameter AND the shim load) |
+| shape | 0 (classify-clean with comments blanked; the only changed text is the argument and the new load) |
+| predicate | 11/11 against the shipping helper, including the NOs: a written slot, a float slot, `[sp0]`, an unaligned offset, below sp0, a name taken in the text, a name owned by another offset, no dict, switch off |
+| can-fail | 0 of 150 installed rows outside the family move |
+| no-drift | 0 of 120 installed GOLD rows move |
+| compile | 40/40 clean at x64 AND x86 |
+
+## Released
+114 rows through the release gate (`build/rel197.py` -> `build/reship_184.py --write`, TAG 197): every
+one `tells=[] x64=ok x86=ok include-ok=True`, 0 listed. 16 rows are HELD, listed in
+`notes/PASS197_HELD.csv`, because the rule adds a trailing parameter and they have installed callers
+(one has 52) - `build/callers197.py` counted them before releasing, so the cross-caller compile could
+not break. They go in a pass that takes them together with their callers.
+
+## Gold: none, and that is recorded rather than hidden
+Re-judged all 114 rows on the counted judge (`XPOOL=pool197.json XREFRESH=1`): **gold gained 0, gold
+lost 0** - 352 before, 352 after, 340 trusted. Only 2 verdicts moved at all, both fail -> fail with a
+different first-mismatch clause. An orphaned `lift_pnx32c000` left behind by a killed run also held the
+link file (`LNK1104 cannot open ... lift_pnx32c000.exe`); killing it fixed the lane, and the standing
+habit is now to kill a killed run's `lift_pnx*` children too.
+
+## Why the rule stays
+The rule is not what makes these rows fault. The raw lines say the fault is elsewhere: side B ends BELOW
+side A and then faults through `00000000`, e.g. `esp=0fbc37f0/0fbc37d0` (32 bytes) on 10070020, and
+`blocks=0/6` - it never reaches the tail. But the previous text was a proven infidelity against the
+vendor bridge, the seven arms show it moves nothing else, and keeping it means the next rule on this
+family starts from a frame that is faithful. It joins pass 188 (`+0`, kept) as a landed prerequisite.
+
+## Instruments added (`build/`, committed)
+`patch_framein197.py` (+ `.bak197`, `--revert`), `control_framein197.py` (+ its JSON), `smoke197.py`
+(+ JSON), `callers197.py` (+ JSON), `rel197.py`, `pool197.json`, `judge197.py`,
+`notes/PASS197_HELD.csv`.
+
+<!-- PANDORA-PASS-197:END -->
+
+<!-- PANDORA-PASS-198:BEGIN -->
+# Pass 198 - the seam owes the target its own `ret`: the words it pops AND the eax it leaves
+
+## The measurement that picked the fix
+`build/retn198.py` read the harness's own number for the pass-197 family's failing rows. Every one ends
+with side B BELOW side A and then faults reading through `00000000`:
+
+```
+10070020  first at state 49 (fault)  esp=0fbc37f0/0fbc37d0   B is 0x20 low
+1006fa30  first at state 2  (eax)    esp=0fbc37e4/0fbc37d4   B is 0x10 low
+10070ad0  first at state 2  (fault)  esp=0fbc37e4/0fbc37d0   B is 0x14 low
+```
+
+For **104 of 104** of them the gap equals **4 + N** exactly, where N is what the callee's own lift says
+it pops. That is not a correlation, it is an arithmetic identity, and it names the missing thing: a
+tail call is the machine's `jmp`, so the target's `ret` returns to OUR caller - it pops the
+return-address slot and the N bytes of caller words its `ret N` names, and eax is whatever the target
+left. Passes 188 and 189 substitute a host C call and pop only the one word they could see.
+
+## The rule, with the vendor's own words as the authority
+`tools/nativeize.py` gains `tail_stack_effect_198(target)` (plus `_ret_cleanup_198`), which reads the
+TARGET's vendor lift (read only) and asks it the same two questions twice:
+
+- the epilogue `rt_return(g, <value>, Nu)` - split on TOP-LEVEL commas so a value with parentheses of
+  its own cannot invent a cleanup; `rt_return(g, v)` means 0; two returns with different amounts refuse
+- the adapter banner `cleanup N bytes`
+
+Either alone is a statement the vendor made about that function; when both are present they must agree
+or the row keeps today's text. The return kind comes from the target's own `COW_CONTRACT ret=<kind>`,
+cross-checked against what this tree recorded for its signature, so the eax half only fires when both
+authorities say the target returns a value. `PNX_SEAMPOP198=0` restores both emitted lines exactly
+(`g->esp += 4u;`, the callee call as a bare statement).
+
+Two sites consume it: pass 188's shim tail (`g->esp += (4+N)u`) and pass 189's `real()`, which now also
+does `g->eax = <callee>(...)` when the target returns a value. Pass 189's guard, which tested for the
+literal text `'g->esp += 4u;' in tail`, had to become a pattern or the bigger pop would have made the
+seam unreachable - and the line that removes pass 188's advance when the seam takes over matched the
+same literal, so both were widened together.
+
+## Population first, from the shipping reader
+`build/stackeffect198.py` - and it began as a second implementation of the parser that under-counted
+(25 rows instead of 234). Rewritten to call `nativeize.tail_stack_effect_198`, with a known-answer
+control: the three targets read by hand must return their stated cleanup, an injected contradiction
+(banner `cleanup 4 bytes` against `rt_return(g, r, 16u)`) must be REFUSED, and the banner alone must be
+accepted. Over the lane (650 seamed + 13 plain no-epilogue rows): **234 rows the rule changes**, 404 it
+leaves alone, 25 refuse; 149 of the moved rows are judged `fail` with first mismatch fault or esp, 180
+get the eax half, and **17 are gold today** (the watch list, re-proven below).
+
+## Control - seven arms (`build/control_seampop198.py`)
+| arm | result |
+|---|---|
+| population | 232 of 234 move; the 2 that do not are left alone rather than shipped blind |
+| attributable | 0 unexplained - OFF pops exactly `[4]`, ON pops `[4+N]` |
+| shape | 0 added lines outside what the rule may write (`g->esp +=`, `g->eax =`, the callee call); unit classify-clean |
+| predicate | 6/6 against the shipping reader, including the refusals (not-a-hex-entry, no such lift, switch off) |
+| can-fail | 0 of 150 installed rows outside the family move |
+| no-drift | 0 of 115 installed gold rows move (sampled from rows the rule cannot reach) |
+| compile | 40/40 clean at x64 AND x86 |
+
+## Released and re-judged
+All 234 rows through the gate (`build/rel198.py`, TAG 198): `tells=[] x64=ok x86=ok include-ok=True` for
+every row, 0 listed, 2,448 fresh HAZARDS rows. Re-judged on the counted judge: **gold 352 -> 352, 0
+gained, 0 lost**, trusted 340.
+
+## The finding worth more than the gold
+The released shim of the smallest row shows the correct `g->esp += 32u` in place, and the row STILL
+reports `esp=0fbc37f0/0fbc37d0` - because side B never reaches the pop. Its tail call is not seamed at
+all: `build/whyseam199.py` reproduces the pass-189 guard on the shipping render and every condition
+passes (no epilogue, 0 pushes, no esp write, callee in the registry, exactly one call, arity equal)
+except the TYPE WHITELIST, which refuses the callee's declared `float` parameters:
+
+```
+=== 1006fa30  target 1006d980 CMoProcessorX87_Vec3Lerp
+  arguments at the site: 7 vs declared 7 -> match
+  types the guard would refuse: ['float']
+```
+
+Without the seam, side B executes our callee's body and faults through a NULL while side A's call is
+logged and may be ANSWERED, so no body runs there. So passes 197 and 198 are prerequisites for this
+cell, not its cure - the cure is admitting `float` to the seam, and it has to cross as BITS
+(`xi_as_f32`, the union in `xi_native.h`) rather than as a C conversion, which is why the next pass
+starts by finding the float-param crossing the station already uses elsewhere.
+
+## Wall
+Two fixes in a row on this group (197, 198) added fewer than 20 gold, so `notes/WALL.md` carries the
+group, both fixes, the evidence, and the exact reopening condition. The next Phase 3 group is priced in
+`build/floatseam199.py`.
+
+<!-- PANDORA-PASS-198:END -->
+
+<!-- PANDORA-PASS-199:BEGIN -->
+# Pass 199 - a rule may not move an installed signature while its callers compile against the old one
+
+## What the board caught that the release gate could not
+After the pass-197 and pass-198 releases, the full build came back **x64 errors 79 / x86 errors 79**,
+every failure the same sentence:
+
+```
+FAIL free/CTkItemData_GetItemDataMenber_1015b9e0.c | too few arguments to function call, expected 7, have 3
+FAIL CTkBattleMode/CTkBattleMode_CTkBattleMode_OnActive_1012ad40.c | too few arguments to function call, expected 5, have 3
+```
+
+The per-unit release gate cannot see that: it compiles one unit with its own header. Pass 197 adds
+trailing parameters (the marshalled caller words), I gated its own release on "no installed caller", but
+the pass-198 release list was rendered by the same station with both rules on, so more rows grew
+parameters while their installed callers kept the old call. Verified with the corrected instrument
+(`build/whole188.py`, which reads the key `full_build` actually returns) and with nothing else writing to
+the tree, so the number is not a concurrency artifact.
+
+## The fix is a guard in the station, not a revert and not a hand-edit
+`installed_callers_197(entry)` answers, once per process, "how many installed units call this entry by
+name", and `frame_input_197` refuses to register a parameter when the answer is not zero: a rule that
+adds a parameter is only safe when the callers are re-rendered in the same pass. It walks `src/native`
+once against the registry's own names, caches the index, and answers in 3.1 s.
+
+It failed twice before it worked, and both failures are worth keeping:
+
+1. **the wrong shape of fast.** Its first form compiled ONE regex with 21,280 alternatives; it burned 40
+   minutes of CPU without printing a row. The pass-141 advice "compile one alternation" was written for
+   152 names. Now it takes the call tokens with one cheap pattern and asks a set.
+2. **the wrong question.** At the two `fill_reg_tail` sites I threaded `entry='%08x' % tgt` - the
+   CALLEE's entry - so the guard asked "who calls the function I am calling?" while the parameters were
+   being added to the function being **rendered**. The row that slipped through
+   (`101815b0`, whose header grew `arg_0x4, arg_0x8` while `free/YmCameraManager_Follow_1001ee60.c` still
+   calls it with 7 of 9) is now the known-answer control inside the patch script: the index must report
+   `> 0` for it, and the re-render must no longer declare `arg_0x4`. Both hold.
+
+Safety check before any re-judge: of the 116 released rows that still grow arity, **0** has an installed
+caller (`build/arity199.py` compares every released header with its `HEAD` version; `build/callers199.py`
+is the independent scan).
+
+## Released and re-verified
+All 235 rows that passes 197/198 touched were re-rendered through the gate under the guard
+(`build/rel199.py`, TAG 199): 235 reshipped, 0 listed. Whole tree:
+
+```
+x64: ok 21280 fail 0 unmeasured 0 pointer-width 0
+x86: ok 21280 fail 0 unmeasured 0 pointer-width 0
+```
+
+## The two rules from last pass finally pay, because of this guard
+Re-judged all 235 rows on the counted judge, one chunk at a time: **gold 353 -> 363, trusted 341 -> 352,
+0 committed gold rows lost** (checked against the committed `notes/judged_x86.json`, not just the live
+store). Passes 197 and 198 recorded 0 gold each while the arity was broken under the callers' feet; with
+the station refusing to move a signature its callers still compile against, the same released rows score
++10 gold. That is the honest reading of "a prerequisite, not the cure": the prerequisite also had to be
+*safe*, and the board is the only place that says so.
+
+## Board after the pass
+98.2% native (21,108 / 21,505); on the counted 32-bit judge **363 gold of 1,269 judged**, pass rate 28.6%,
+**352 of that gold survived the sabotage control**; x64 errors 0, pointer-width warnings 0, x86 errors 0,
+DLL LINKED; 21,280 units on disk == 21,280 registry records; judge id unchanged (`1650084a7206`); nothing
+hand-booked.
+
+## Instruments added
+`build/patch_callerguard199.py`, `build/patch_callerfast199.py`, `build/patch_callerfix199.py` (each with
+`.bakNNN` and `--revert`), `build/arity199.py` (+ JSON), `build/callers199.py`, `build/rel199.py`,
+`build/pool199.json`.
+
+<!-- PANDORA-PASS-199:END -->
+
 
 
 
