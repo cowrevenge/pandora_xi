@@ -2085,11 +2085,29 @@ def fix_cast_lvalue(native_body, cls):
                                 % (cls or '?')]
     fixed = [0]
     left_overs = []
-    pat = re.compile(r'^([ \t]*)\(uint32_t\)\(uintptr_t\)([A-Za-z_]\w*(?:->|\.)'
-                     r'field_0x([0-9a-fA-F]+)(?:\s*\+\s*\w+)?)(\s*=\s*)(.+?;)$', re.M)
+    # PASS 183: the station also emits the target WRAPPED - (uint32_t)(uintptr_t)(self->field_0x5c) = ... -
+    # and the old pattern only matched it bare, so the crossing cast stayed on the left and clang said
+    # `expression is not assignable`. The parens are captured (not silently allowed) so the substitution can
+    # insist they are balanced, and the index part is captured separately so an INDEXED target can be left
+    # alone: `self->field_0x5c + i = v` is not an lvalue, and that shape needs pointer arithmetic rather than
+    # a rule that was only ever about parentheses.
+    # GROUP LAYOUT (the substitution below must stay in step with this):
+    #   1 indent  2 '('  3 lhs  4 hex offset  5 index tail  6 ')'  7 '='  8 right hand side
+    pat = re.compile(r'^([ \t]*)\(uint32_t\)\(uintptr_t\)(\()?'
+                     r'([A-Za-z_]\w*(?:->|\.)field_0x([0-9a-fA-F]+))'
+                     r'((?:\s*\+\s*\w+)?)(\)?)(\s*=\s*)(.+?;)$', re.M)
 
     def _sub(m):
-        indent, lhs, off, eq, rhs = m.group(1), m.group(2), int(m.group(3), 16), m.group(4), m.group(5)
+        # groups: 1 indent, 2 '(', 3 lhs, 4 hex, 5 index tail, 6 ')', 7 '=', 8 rhs (see the pattern above)
+        (indent, _lp183, lhs, off, _idx183, _rp183, _eq,
+         rhs) = (m.group(1), m.group(2), m.group(3).strip(), int(m.group(4), 16),
+                 m.group(5), m.group(6), m.group(7), m.group(8))
+        if bool(_lp183) != bool(_rp183):
+            left_overs.append('0x%x:unbalanced parens' % off)
+            return m.group(0)                           # only claim a line whose shape we actually saw
+        if _idx183.strip():
+            left_overs.append('0x%x:indexed target' % off)
+            return m.group(0)                           # not an lvalue; needs arithmetic, not a cast move
         ent = kinds.get(off)
         if ent is None:
             left_overs.append('0x%x' % off)
@@ -8845,7 +8863,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # cast, the member rewrite makes it a typed field, and the int/pointer crossing then wraps the lvalue.
     # The crossing belongs on the value, and whether ANY crossing is needed is answered by the kind
     # types/fields.csv records for that field - goal step 1's own table, not a guess.
-    if re.search(r'^[ \t]*\(uint32_t\)\(uintptr_t\)[A-Za-z_]\w*(?:->|\.)field_0x', native_body,
+    # PASS 183 (part 1): this admission test had the SAME blind spot as the pattern inside the function -
+    # it only matched a BARE target, so `(uint32_t)(uintptr_t)(self->field_0x5c) = ...` never got as far as
+    # fix_cast_lvalue and the crossing stayed on the left. The optional `(` here only decides whether we
+    # ASK; the function still fail-closes line by line.
+    if re.search(r'^[ \t]*\(uint32_t\)\(uintptr_t\)\(?[A-Za-z_]\w*(?:->|\.)field_0x', native_body,
                  flags=re.M):
         # The class comes from the DECLARATIONS, not the body: at this point the parameters live in `args`
         # and are only spliced into the text at assembly, and the lift's body never repeats `struct X *self`.

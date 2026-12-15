@@ -1,0 +1,21 @@
+Pass 183: a wrapped assignment target is still an assignment target
+
+The station emits `(uint32_t)(uintptr_t)(self->field_0x5c) = (uint32_t)(0u);` when the int/pointer crossing
+wraps the member, and clang rightly refuses it: the crossing belongs on the VALUE, and for a field that
+types/fields.csv declares `kind=int` it was never needed on the left at all.
+
+fix_cast_lvalue already knew both of those things and still missed this row, for the reason it keeps tripping
+over: the rule lives in two places and only one was widened. The admission test that decides whether to call
+it matched a BARE target only, so a wrapped one never reached the function. Both now accept an optional `(`.
+
+Two fail-closed guards come with the widening, because an optional pair of parens is easy to match and easy to
+misuse: unbalanced parens are refused (we only claim a line whose shape we actually saw), and an INDEXED target
+is left alone and reported - `self->field_0x5c + i = v` is not an lvalue and needs real pointer arithmetic, not
+a rule that was written about parentheses.
+
+Measured, not assumed: of the 281 vendor units not yet native, exactly 1 carries the shape (101d6850, the row
+pass 182's gate withheld), 0 carry the bare form, and no installed unit contains either pattern, so nothing
+already shipped can move. Seven-arm control green: attributable (OFF leaves the cast, ON moves it), shape (2
+lines changed, 0 new tells), predicate (6 hand-built known-answer lines, PASS ON / FAIL OFF), can-fail (120
+census rows identical in clean flag and refusal), no-drift (80 installed units byte-identical), compile (x64
+and x86 ok).
