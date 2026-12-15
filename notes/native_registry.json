@@ -14136,6 +14136,27 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10019530": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "frame_global_state_small_10019530.h",
+  "n_in": 3,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "frame_global_state_small",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10019550": {
   "arg_types": [
    "uint32_t",
@@ -64014,6 +64035,30 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10071dc0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmHandlerResource_dtor_10071dc0.h",
+  "n_in": 5,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 1,
+  "name": "YmHandlerResource_dtor",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10071de0": {
   "arg_types": [
    "unsigned char *",
@@ -85843,6 +85888,24 @@
   "self": false,
   "typed_class": false,
   "untyped_self": false
+ },
+ "10095610": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "ZoneSetUp_wraps_send_0x118_unity_toggle_10095610.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "ZoneSetUp_wraps_send_0x118_unity_toggle",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
  },
  "10095630": {
   "arg_types": [
@@ -128686,6 +128749,27 @@
   "n_stack": 0,
   "name": "gcGuildGetList_shared_step_wrapper",
   "ret": "void",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
+ "100eb040": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "game_do_gcGuildGetList_shared_step_100eb040.h",
+  "n_in": 2,
+  "n_outs": 1,
+  "n_plain": 3,
+  "n_stack": 0,
+  "name": "game_do_gcGuildGetList_shared_step",
+  "ret": "strict",
   "self": false,
   "typed_class": false,
   "untyped_self": false
@@ -210747,6 +210831,29 @@
   "n_stack": 1,
   "name": "GetStrITEMRACE",
   "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "1015af60": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "CTkItemData_LoadItemDataNow_NOICON_shared_step_1015af60.h",
+  "n_in": 5,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 0,
+  "name": "CTkItemData_LoadItemDataNow_NOICON_shared_step",
+  "ret": "strict",
   "self": true,
   "typed_class": false,
   "untyped_self": true
@@ -305780,6 +305887,34 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10204660": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "AllianceList1Menu_close_10204660.h",
+  "n_in": 9,
+  "n_outs": 2,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "AllianceList1Menu_close",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10204683": {
   "arg_types": [
    "uint32_t",
@@ -379323,6 +379458,26 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "10274020": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "Chn_ReleaseIfSet_wrapper_10274020.h",
+  "n_in": 1,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 2,
+  "name": "Chn_ReleaseIfSet_wrapper",
+  "ret": "void",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10274040": {
   "arg_types": [
    "unsigned char *",
@@ -416856,6 +417011,28 @@
   "typed_class": false,
   "untyped_self": false
  },
+ "102bc760": {
+  "arg_types": [
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "sqshQuadMeshCalcVertexIndices_logic_small_w_102bc760.h",
+  "n_in": 4,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 1,
+  "name": "sqshQuadMeshCalcVertexIndices_logic_small_w",
+  "ret": "strict",
+  "self": false,
+  "typed_class": false,
+  "untyped_self": false
+ },
  "102bc780": {
   "arg_types": [
    "uint32_t",
@@ -432170,6 +432347,25 @@
   "n_stack": 3,
   "name": "CD3DXCodec_ctor",
   "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "102e2293": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t"
+  ],
+  "block_entries": false,
+  "header": "CD3DXCodec_scalar_deleting_dtor_102e2293.h",
+  "n_in": 2,
+  "n_outs": 0,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "CD3DXCodec_scalar_deleting_dtor",
+  "ret": "strict",
   "self": true,
   "typed_class": false,
   "untyped_self": true

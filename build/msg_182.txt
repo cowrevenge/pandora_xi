@@ -1,0 +1,38 @@
+Pass 182: where the unit writes [sp0], the slot travels its own frame buffer, +9 native
+
+The guard was ours, not the vendor's (tools/nativeize.py:5119), and pass 103 left its reason on record: the write
+"would be writing a parameter copy and the change would be lost rather than recorded". That reason holds only
+while the slot travels the shim-seeded parameter route (frame_args[0], seeded with rd32(g->esp + 0x0u)). The
+emitted unit also owns a real frame buffer - pnx_frame with pnx_sp0 inside it - and that is already the route the
+accesses below sp0 use. So the write is not lost if it goes there.
+
+Decide once, over the whole text, before any rewrite: if the unit writes [sp0] and no read of [sp0] precedes the
+first write, offset-0 accesses at sp take the buffer route (xi_st32(pnx_sp0 + (0), v) / xi_ld32). Otherwise the
+refusal stands, sentence unchanged. A read that comes first needs the entry word - the return address the caller
+left - which a zeroed buffer cannot give, so those units stay listed. The pre-scan uses the station own
+find_accesses and _frame_addr, so the classification is the same one the rewrite makes, and
+PNX_SP0_182_DEBUG=1 prints the write line, the first read line and the verdict per row.
+
+Seven-arm control PASS with OFF = git show HEAD:tools/nativeize.py as a second module: population 10 GAIN / 3
+same / 0 worse of 13; predicate - the three rows that read [sp0] before writing it STILL carry the sentence
+(10317730 write 22 read 1, 10327b03 29/23, 103280f5 34/22); shape - the write became a buffer access and NOT an
+assignment to the shim parameter arg_0x0, one hazard each, classify-clean with comments blanked; no-drift - 40
+installed units byte-identical, none gained the hazard; can-fail - 16 outside rows identical; compile - 9
+gate-clean and 1 withdrawn.
+
+Released 10019530, 10071dc0, 10095610, 100eb040, 1015af60, 10204660, 10274020, 102bc760, 102e2293. Units on disk
+21224 == registry 21224, no orphans. Native 21037 -> 21046 of 21505 (97.9%). x64 errors 0, pointer-width
+warnings 0, x86 errors 0, DLL LINKED with all 21224 units. Judged gold 4852 (deferred). Census 291 -> 282 rows;
+the writes-[sp0] bucket is down to the three that legitimately stay listed. HAZARDS.csv +126 rows.
+
+The withdrawn row is a DIFFERENT class and is now priced: 101d6850 fails on
+(uint32_t)(uintptr_t)(self->field_0x5c) = (uint32_t)(0u); - a store through a typed member with the crossing cast
+left on the TARGET, which fix_cast_lvalue exists to move. Its pattern allows X->field_0xNNN but not a
+parenthesised (self->field_0x5c). fields.csv says those offsets are kind=int, and an integer field needs no
+crossing at all. Zero installed units contain that pattern, so widening it cannot move anything shipped. That is
+the next pass.
+
+I also went after the bigger 31-row no-pushed-word block first and closed it honestly: measured against the
+caller own COW_CONTRACT stack_args, in 9 of 10 parseable rows the word the callee wants is at [sp0] itself,
+outside the declared window, and the station has no callee proof of the offset at all - the M comes from our own
+arg_0xN naming. It needs a shim/contract decision, not a rule.

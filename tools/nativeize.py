@@ -5100,6 +5100,32 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             else:
                 _keep = '    const unsigned char *%s = pnx_sp0 + (%d);' % (m.group(1), _o159)
             text = text[:m.start()] + _keep + text[m.end():]
+        # PASS 182: decide ONCE, over the whole text, whether [sp0] may travel the frame BUFFER route.
+        # Pass 103 admitted the READ as a shim-seeded parameter and refused the WRITE because the write would
+        # land on a parameter copy and be lost. The unit also owns a real frame buffer (pnx_frame, with
+        # pnx_sp0 inside it) and that is the route the accesses below sp0 already use: through the buffer the
+        # write is recorded and a later read of the same slot sees it, which is what the guest did. Admit it
+        # only when no READ of [sp0] precedes the first WRITE - a read that comes first needs the entry word
+        # (the return address the caller left there), which a zeroed buffer cannot supply, and those units keep
+        # today's refusal. Uses the station's own find_accesses/_frame_addr, so this classification is the same
+        # one the rewrite below will make.
+        _w0_182 = _r0_182 = None
+        for _op182, _args182, _s182, _e182 in find_accesses(text):
+            if not _args182:
+                continue
+            _tup182 = _frame_addr(_args182[0], text.count('\n', 0, _s182))
+            if not _tup182 or _tup182[1] != 0 or _tup182[2] != 'sp':
+                continue
+            _li182 = text.count('\n', 0, _s182)
+            if _op182 in _ST:
+                _w0_182 = _li182 if _w0_182 is None else min(_w0_182, _li182)
+            elif _op182 in _LD:
+                _r0_182 = _li182 if _r0_182 is None else min(_r0_182, _li182)
+        _buf_sp0_182 = _w0_182 is not None and (_r0_182 is None or _r0_182 >= _w0_182)
+        if os.environ.get('PNX_SP0_182_DEBUG'):
+            print('  [182] sp0 write line=%s first read line=%s -> buffer route=%s'
+                  % (_w0_182, _r0_182, _buf_sp0_182))
+
         # 3. the accesses themselves, innermost first so a nested base is a number by the time the
         #    outer access needs it
         for _round in range(8):
@@ -5116,10 +5142,12 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     continue
                 if op in _ST and len(args) != 2:
                     return None, 'frame write with the wrong number of arguments'
-                if off == 0 and root == 'sp' and op in _ST:
+                if off == 0 and root == 'sp' and op in _ST and not _buf_sp0_182:
                     # PASS 103: only the WRITE still refuses. Repointing the return is something the
                     # original did to the real frame; this unit would be writing a parameter copy and the
                     # change would be lost rather than recorded, which is what the refusal protected.
+                    # PASS 182 keeps that sentence for the units the buffer cannot serve - a read of [sp0]
+                    # before the first write still needs the shim-seeded entry word.
                     return None, 'writes [sp0], the return address'
                 if root == 'sp':
                     frame_used[0] = True
@@ -5129,7 +5157,14 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 # Measured (build/price_sp0ret_103.py): 50 live rows are gated on the line above, 12 of
                 # them READ only and are opened here, 18 WRITE and stay refused by design, 20 are blocked
                 # by something else and are not claimed.
-                if root == 'sp' and off >= 0:
+                if _buf_sp0_182 and off == 0 and root == 'sp':
+                    hazards_frame.append(
+                        'routes [sp0] through this unit\'s own frame buffer (pnx_frame) instead of a '
+                        'shim-seeded parameter, because this text WRITES that slot: the value is recorded '
+                        'and a later read of the same slot sees it, which a parameter copy would lose; no '
+                        'read of [sp0] precedes the first write, so nothing needed the entry word the shim '
+                        'would have seeded (the judge decides the row)')
+                if root == 'sp' and off >= 0 and not (_buf_sp0_182 and off == 0):
                     ctype = ('float' if op in ('rdf32', 'wrf32')
                              else 'double' if op in ('rdf64', 'wrf64', 'rdf80', 'wrf80')
                              else 'uint32_t')
