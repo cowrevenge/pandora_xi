@@ -1,0 +1,33 @@
+Pass 184: a call to a jmp thunk is a call to where the thunk jumps
+
+The census's biggest classes are all `callee 0xX not native yet`, each gated on ONE address - and some of those
+addresses are not functions at all. Measured against the vendor's own generated/FFXiMain.unpacked.dll (the file
+its ledger notes name as what it scanned; the SHIPPED image is protected and its .text has SizeOfRawData 0, so
+reading code from it returns zeros and proves nothing):
+
+    0x1006adb0  e9 0b 00 00 00  ->  jmp 0x1006adc0   gates 43 rows, target already native
+    0x100fc3b0  e9 bb ff ff ff  ->  jmp 0x100fc370   gates  7 rows, target already native
+
+A tail call to a jump is transitive: the guest runs nothing of the thunk's own, so answering the call at the
+target is what the guest actually reaches. 86 distinct proven thunks exist among the 10,055 call targets in the
+installed tree.
+
+Both sources must agree and every unknown returns None, so an unproven shape still refuses exactly as before:
+the vendor ledger row must say thunk=true AND status=thunk AND size=5, the bytes must be E9 rel32, the computed
+target must land in .text (not a data section we would be inventing), and the target must have a recorded
+signature. That is why the `ff 25 9c 90 32 10` import thunk at 0x102bc88e is NOT claimed, and neither are the
+real 193/254/1105-byte functions at 0x1031f6a5 / 0x102abee0 / 0x10080dc0 that share the same census label.
+PNX_THUNK184=0 restores today's behaviour word for word.
+
+Measured (build/price_thunk184.py over all 279 not-installed rows): +54 rows become classify-clean, 0 regress.
+Seven-arm control green (build/control_thunk184.py, OFF = git show HEAD:tools/nativeize.py as a second module):
+population 50/50 family rows gained, attributable (OFF refuses naming the thunk, ON renders), shape (emitted call
+names the TARGET's own C function, hazard present, thunk address no longer present, 0 new tells), predicate (9
+known-answer addresses incl. 7 that must be refused, PASS on and off), can-fail (120 outside rows: 0 regressions,
+every change in scope), no-drift (movers all still shippable), compile (16/16 gate-clean at x64 and x86).
+
+Two of my own arms were wrong before they were right and are recorded in the control: can-fail demanded that
+rows OUTSIDE the sampled family be identical, which punished the rule for reaching a 51st row (10057fb0, which
+calls three more proven thunks) - the invariant is no regressions plus every change in scope; and no-drift
+demanded byte-identity from installed units, which found 202 movers that are simply better renders - they had
+been shipped with pass 34's raw-call compromise - so they must be re-shipped, not used to veto the rule.
