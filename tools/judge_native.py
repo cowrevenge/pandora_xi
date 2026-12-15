@@ -592,23 +592,23 @@ def judge_x86(entries):
         print('  could not assemble the scratch tree for the 32-bit run')
         return {}
     _extras, _seen = [], set()
-    for e in entries:
-        for p in callee_closure(e):
-            if p.endswith('.c') and p not in _seen:
-                # THE PATH THAT MATTERS. judge_x86 does not use link_closure() at all - it feeds the prover
-                # COW_LIFT_EXTRA_SRCS straight from callee_closure(), which is why the LNK2005 survived every
-                # filter added inside link_closure. A callee covered by a reference stub must not be compiled
-                # here or the exe gets two definitions of it.
-                _me185 = re.search(r'_([0-9a-f]{8})\.c$', os.path.basename(p))
-                if REF_STUBS and _me185 and _me185.group(1) in LAST_STUBBED:
-                    _seen.add(p)
-                    continue
-                _seen.add(p)
-                _extras.append(p)
-            if len(_extras) >= 300:
-                break
-        if len(_extras) >= 300:
-            break
+    # PASS 191: the x64 lane has used link_closure() for this since the queue produced 12,446
+    # verdicts with it; this lane was hand-rolling the source set from callee_closure(), whose
+    # 24-file/depth-3 budget returns early once the cap is reached, so a row a few calls deep into
+    # the menu system lost a callee and was filed link_error - an answer about OUR link being
+    # booked as a verdict about the UNIT. Same instrument as run() now, so the only difference
+    # between the two harnesses is the target again.
+    for p in link_closure(entries, LAST_COPIED) or []:
+        if not p.endswith('.c') or p in _seen:
+            continue
+        _seen.add(p)
+        # A callee covered by a reference stub must not be compiled here or the exe gets two
+        # definitions of it (the LNK2005 this filter exists for).
+        _me185 = re.search(r'_([0-9a-f]{8})' + chr(92) + chr(92) + '.c$', os.path.basename(p))
+        if REF_STUBS and _me185 and _me185.group(1) in LAST_STUBBED:
+            continue
+        _extras.append(p)
+
     os.environ['COW_LIFT_EXTRA_SRCS'] = ','.join(
         ['layout/calls.c'] + _extras) if _extras else 'layout/calls.c'
     os.environ['COW_LIFT_SRC'] = TREE

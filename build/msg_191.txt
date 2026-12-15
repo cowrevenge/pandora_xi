@@ -1,0 +1,43 @@
+Pass 191: the 32-bit lane links with link_closure() now - 32 rows stop being our link and become verdicts, +4 gold
+
+What was measured first, not fixed. build/which191.py judged a row ALONE and printed the
+compiler's own lines: 10004060 (closure 64 files) died with unresolved _SetPctypeEquip,
+_XiEvent_CodeEntityRenderFlagsMulti_shared_step, _ZoneSetUp_do_npc_table_set_name_display_mode;
+100013c0 (24 files) with unresolved _free_unlock_1031d077. Every one of those names resolves to
+an INSTALLED native unit in notes/native_registry.json, so this was neither the dependency lane
+nor a station rule - the prover was never told to compile the callee. build/why191d.py showed
+why: judge_x86 built COW_LIFT_EXTRA_SRCS from callee_closure(), whose budget is 24 files at
+depth 3 and returns early once the cap is hit, so a row four calls into the menu system loses
+the fifth; the x64 path had been using link_closure() (cap 400, rounds 12, follows #include, and
+reads references from the units AND their shims, which is what a seamed row needs since after
+pass 189 only the shim names the callee) for all 12,446 of its verdicts.
+
+The change is one hunk in tools/judge_native.py (build/patch_linkclosure191c.py): judge_x86 asks
+link_closure() for its source set. Nothing the judge compares moved; only which .c files go into
+a link. I first tried just raising the budget (build/patch_linkbudget191.py, depth 5 / cap 64 /
+link cap 600) - applied, measured, bought compile_blocked instead of link_error and 0 gold, so it
+is REVERTED and the structural change is what stayed.
+
+Result on the number the goal counts: 32 no-answer rows re-asked ONE ROW PER CALL
+(build/link191e.py) gave 25 verdicts - 18 fault, 3 eax, and 4 gold (10016580 3/3, 10054450 3/3,
+10070f80 3/3, 1011d970 4/4, each clean=100). 7 rows still have no answer (4 link_error, 3
+no_row_output) and stay listed, not guessed. 32-bit judge: 170 judged, gold 52 -> 56, 51
+control-trusted. No gold lost, checked against BOTH the live store and the committed
+notes/judged_x86.json. x64 errors 0, pointer-width 0, x86 errors 0, DLL LINKED (23,921 objects),
+21,280 units == 21,280 registry records.
+
+Three of my own instruments were wrong before one was right, and the fixes are in the tools:
+poison_x86(entries) asserts `still == 0`, so over 56 rows it could only ever report FAILED -
+certification is per row now; a store row is REPLACED when re-judged and my loop reloaded the
+file, so an in-memory carry-over of the 43 existing certifications was silently dropped (it
+writes before the loop now, and tests verdict identity (tier, blocks, clean) because `src` in
+this store is the constant label 'native-x86', not a hash); and the extra sources must be
+computed for the same entry list the prover links, which is why a 32-row call still booked
+link_error after the fix while a single-row call returned a verdict. 5 rows are listed as
+gold-without-certification (10009720, 10016580, 10054450, 10054470, 1006a060): the poison does
+not move them because their shim has no reachable native call for the states that pass - exactly
+what the control refuses to vouch for.
+
+WALL.md: the tail-call group stays walled, but its step 1 (land and MEASURE the judge link fix)
+is done, so step 2 - re-apply build/patch_seamguard190.py with build/gain190.py, 202 rows already
+proven seamed - is unblocked for the next pass. Vendor tree untouched.

@@ -2,13 +2,13 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 0.2% judged gold on the 32-bit judge (52 gold of 158 judged there), pass rate 32.9% (gold / judged). 43 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.2% native, 0.3% judged gold on the 32-bit judge (56 gold of 170 judged there), pass rate 32.9% (gold / judged). 51 of that gold survived the sabotage control on that judge.
 
-x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
+x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #...................   0.2%  52 / 21,505  (32-bit judge; 158 rows judged there)
+judged   #...................   0.3%  56 / 21,505  (32-bit judge; 170 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,10 +25,10 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 52 |
-| of those, survived the sabotage control on THAT judge | 43 |
-| rows judged on the 32-bit judge so far | 158 |
-| pass 189 tail-call seam group (650 rows): gold 52, control-trusted 43, judged there 112 | 52 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 56 |
+| of those, survived the sabotage control on THAT judge | 51 |
+| rows judged on the 32-bit judge so far | 170 |
+| pass 189 tail-call seam group (650 rows): gold 56, control-trusted 51, judged there 113 | 56 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
 
