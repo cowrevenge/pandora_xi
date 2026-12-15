@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBaseVideoRenderer_ctor_eh_handler(uint32_t in_ecx, uint32_t in_edx);
+void CBaseVideoRenderer_ctor_eh_handler(uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10);
 extern void pnx_tail_10316337_10327858(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9);

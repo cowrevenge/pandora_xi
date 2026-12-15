@@ -2395,9 +2395,56 @@ def unmapped_callee_param_proof(callee, entry, name):
     return ''
 
 
+
+def frame_input_197(frame_args, text, off, entry=None):
+    """Register an INVENTED above-sp0 callee word as a marshalled input, or return None.
+
+    Three sites in this file read [sp0+0xN] for a callee stack argument the call site does not
+    carry (pass 77 in bridge_sub, passes 78 and 93 in fill_reg_tail). They emit
+    `xi_ld32(pnx_sp0 + (N))`, which reads this unit's OWN frame buffer - and that buffer is memset
+    to zero, so the callee is handed 0u where side A reads the word its caller pushed. Same
+    address, wrong source.
+
+    Registering the offset in frame_args instead takes the route the frame pass already uses for a
+    caller word the body reads (nativeize.py:5313): the unit receives a plain parameter and the
+    shim seeds it from the real frame at entry (`const uint32_t arg_0x4 = rd32(g->esp + 0x4u);`),
+    which is the word the machine reads at that address. build_signature (nativeize.py:7012, called
+    at :8472 after all three sites) is what turns the registration into both halves, so this adds no
+    new mechanism - it only admits a word the station invented by itself.
+
+    Fail closed: no dict, an offset that is not a whole word above sp0, a slot the unit already
+    writes through or that crosses as another type, or a name the text uses for something else, and
+    the caller keeps the buffer read exactly as it emits it today.
+    """
+    if os.environ.get('PNX_FRAMEIN197', '1') == '0':
+        return None
+    if not isinstance(frame_args, dict):
+        return None
+    if entry is not None and installed_callers_197(str(entry)) > 0:
+        # PASS 199: this would add a parameter to a function somebody already calls. Re-render the
+        # callers in the same pass, or keep the buffer read - the board is not the place to find out.
+        return None
+    if not isinstance(off, int) or off < 4 or off % 4:
+        return None
+    ent = frame_args.get(off)
+    if ent is not None:
+        _nm, _ty, _wrote = ent
+        if _wrote or _ty != 'uint32_t':
+            return None                      # the unit stores through that slot: keep the buffer
+        return _nm
+    _name = 'arg_0x%x' % off
+    if any(_n == _name for _n, _c, _w in frame_args.values()):
+        return None                          # another slot owns the name; do not share it
+    if isinstance(text, str) and re.search(r'(?<![\w.])' + re.escape(_name) + r'\b', text):
+        return None                          # the name is taken in this body
+    frame_args[off] = [_name, 'uint32_t', False]
+    return _name
+
+
 def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=None,
                   callee=None, callee_entry=None, strict_inputs=False, reg_fallback=None,
-                  pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False):
+                  pushed=None, tail_outs=None, tail_frame=False, frame=None, caller_fcw=False,
+                  frame_args=None, entry=None):
     """Values for a callee's register parameters, from what the CALLER has.
 
     Returns (values, notes) or (None, reason) when something cannot be named - an x87 parameter or
@@ -2749,6 +2796,15 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
                     pushed is not None and _k58 is not None and 0 <= _k58 < len(pushed)):
                 # only when the site does not already carry the word: the pushed route above still wins
                 _sp, _used = frame
+                _nm197 = frame_input_197(frame_args, body_text, _off58, entry)
+                if _nm197 is not None:
+                    vals.append(_nm197)
+                    notes.append(
+                        'gives the callee its stack argument %s the word the SHIM marshalled from '
+                        'the real frame at [esp+0x%x]: %s is a parameter this unit receives, not a '
+                        'read of the buffer it zeroes, and a tail call never touched esp so that '
+                        'word is what the callee reads there' % (pn, _off58, _nm197))
+                    continue
                 vals.append('xi_ld32(pnx_sp0 + (%d))' % _off58)
                 # the buffer is sized from the ACCESSES (nativeize.py:5366) and this one is being invented
                 # here, so the span and the used flag have to move with it or the call compiles and reads
@@ -2806,6 +2862,15 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
             _off93 = callee_param_frame_offset(callee_entry, pn)
             if _off93 is not None:
                 _sp93, _used93 = frame
+                _nm197c = frame_input_197(frame_args, body_text, _off93, entry)
+                if _nm197c is not None:
+                    vals.append(_nm197c)
+                    notes.append(
+                        'gives the callee its stack argument %s the word the SHIM marshalled from '
+                        'the real frame at [esp+0x%x]: %s is a parameter this unit receives, not a '
+                        'read of the buffer it zeroes, and the callee own adapter assigns that '
+                        'parameter from sp0+0x%x' % (pn, _off93, _nm197c, _off93))
+                    continue
                 vals.append('xi_ld32(pnx_sp0 + (%d))' % _off93)
                 if _off93 + 4 > _sp93[1]:
                     _sp93[1] = _off93 + 4
@@ -4589,6 +4654,151 @@ def adopt_hand_model(entry, txt, registry=None):
            'n_in': 0, 'n_outs': 0, 'ret': 'void' if rtype == 'void' else 'u32'}
     _tag_note125(entry, '', None, native, header)
     return native, header, shim, '', sig
+
+
+
+
+_CALLED_INDEX_197 = None
+
+
+def installed_callers_197(entry):
+    """How many installed units call this entry BY NAME - so a rule can avoid moving its signature.
+
+    A rule that adds a parameter is only safe while the callers are re-rendered too. The station cannot
+    see the callers of the row it is rendering, so this asks the tree: one walk of src/native, matched
+    against the registry's own function names in a single compiled alternation (scanning 21k files
+    against N separate name patterns blows the shell's wall clock; one alternation does not). Built once
+    per process and cached. When the registry or the tree cannot be read it answers "there might be
+    callers" - the conservative side, because the cost of being wrong is a broken build.
+    """
+    global _CALLED_INDEX_197
+    if _CALLED_INDEX_197 is None:
+        idx = {}
+        try:
+            reg = json.load(open(os.path.join(ROOT, 'notes', 'native_registry.json'),
+                                 encoding='utf-8'))
+            by_name = {}
+            for _e, _r in reg.items():
+                _n = (_r or {}).get('name')
+                if _n:
+                    by_name.setdefault(_n, set()).add(_e)
+            # NOT one 21,000-alternative regex (measured: 40 minutes of CPU, no row printed).
+            # One cheap pattern for the candidate call tokens, and a set for the names.
+            call = re.compile(r'(?<![\w])([A-Za-z_]\w*)\s*\(')
+            if by_name:
+                for _dp, _d, _fs in os.walk(os.path.join(ROOT, 'src', 'native')):
+                    for _f in _fs:
+                        if not _f.endswith('.c'):
+                            continue
+                        me = re.search(r'_([0-9a-f]{8})\.c$', _f)
+                        caller = me.group(1) if me else ''
+                        try:
+                            t = open(os.path.join(_dp, _f), encoding='utf-8',
+                                     errors='replace').read()
+                        except OSError:
+                            continue
+                        for nm in set(call.findall(t)):
+                            for e2 in by_name.get(nm, ()):
+                                if e2 != caller:
+                                    idx[e2] = idx.get(e2, 0) + 1
+        except Exception:                                            # noqa: BLE001
+            idx = None
+        _CALLED_INDEX_197 = idx
+    if _CALLED_INDEX_197 is None:
+        return 1 << 30                                               # unknown: refuse to move it
+    return _CALLED_INDEX_197.get(entry, 0)
+
+
+_TAIL_EFFECT_CACHE = {}
+_RT198 = re.compile(r'rt_return\s*\(\s*g\s*,([^;]*)\)\s*;')
+_CLEANUP198 = re.compile(r'cleanup\s+(\d+)\s+bytes')
+_CONTRACT198 = re.compile(r'COW_CONTRACT\s+ret=(\w+)')
+_JMP198 = re.compile(r'ends in `?jmp 0x([0-9a-f]{8})', re.I)
+
+
+def _ret_cleanup_198(txt):
+    """The byte count this lift's own returns name, or None when they disagree or are absent.
+
+    `rt_return(g, <value>)` is the machine's `ret` (pops the return slot only, cleanup 0) and
+    `rt_return(g, <value>, Nu)` is `ret N`, which also pops N bytes of the caller's words. Split on
+    TOP-LEVEL commas so a value that carries parentheses of its own cannot invent a cleanup, and
+    refuse rather than pick one when a lift returns two different amounts.
+    """
+    ns, seen = set(), False
+    for m in _RT198.finditer(txt):
+        seen = True
+        parts, depth, cur = [], 0, ''
+        for ch in m.group(1):
+            if ch == '(':
+                depth += 1
+            elif ch == ')':
+                depth -= 1
+            if ch == ',' and depth == 0:
+                parts.append(cur)
+                cur = ''
+            else:
+                cur += ch
+        parts.append(cur)
+        parts = [p.strip() for p in parts if p.strip() != '']
+        if len(parts) == 1:
+            ns.add(0)
+        elif len(parts) == 2:
+            _num = parts[1].strip().rstrip('uUlL')
+            try:
+                ns.add(int(_num, 0))
+            except ValueError:
+                return None                 # not a byte count we can read
+        else:
+            return None
+    if not seen or len(ns) != 1:
+        return None
+    return ns.pop()
+
+
+def tail_stack_effect_198(target):
+    """What a tail-jmp target's own `ret` does to esp and eax, read off the target's vendor lift.
+
+    A tail call is the machine's `jmp`: the target's `ret` returns to OUR caller, so it pops the
+    return-address slot plus the N bytes of caller words its `ret N` names, and eax is whatever the
+    target left there. The shim substitutes a host C call, which does none of that - pass 188/189 pop
+    the one word they could see. Measured (build/retn198.py): 104 of 104 rows in the pass-197 family
+    have the harness's own esp gap equal to 4+N exactly, every one first mismatch fault or esp.
+
+    The authority is the vendor's own words about the target: the epilogue
+    `rt_return(g, <value>, Nu)` and the adapter banner `cleanup N bytes`. Either alone is a statement
+    the vendor made about that function; when BOTH are present they must agree or the row keeps the
+    text it has today. The return kind comes from the target's own `COW_CONTRACT ret=<kind>`,
+    cross-checked against what this tree recorded for its signature at the call site. Returns
+    (cleanup_bytes_beyond_the_return_slot, ret_kind) or None.
+    """
+    if os.environ.get('PNX_SEAMPOP198', '1').strip().lower() in ('0', 'off', 'no', 'false'):
+        return None
+    try:
+        key = '%08x' % target if isinstance(target, int) else str(target)
+    except Exception:                                            # noqa: BLE001
+        return None
+    if not re.fullmatch(r'[0-9a-f]{8}', key):
+        return None
+    if key in _TAIL_EFFECT_CACHE:
+        return _TAIL_EFFECT_CACHE[key]
+    out = None
+    try:
+        txt = open(os.path.join(LIFTED, 'cow_%s.c' % key), encoding='utf-8', errors='replace').read()
+    except OSError:
+        txt = ''
+    if txt:
+        n = _ret_cleanup_198(txt)
+        banner = _CLEANUP198.search(txt)
+        bn = int(banner.group(1)) if banner else None
+        if n is not None and bn is not None and bn != n:
+            n = None                                  # the two disagree: refuse, and stay refused
+        elif n is None:
+            n = bn                                    # the banner alone is still the vendor's statement
+        if n is not None:
+            k = _CONTRACT198.search(txt)
+            out = (n, (k.group(1) if k else ''))
+    _TAIL_EFFECT_CACHE[key] = out
+    return out
 
 
 def transpile(entry, txt, layout, names, cls, registry=None):
@@ -6379,6 +6589,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                                         pushed=pushed, tail_outs=tail_outs,
                                         tail_frame=tail_frame,
                                         frame=(frame_span, frame_used),
+                                        frame_args=frame_args, entry=entry,
                                         # the control word this unit may hand over: the SAME flag that
                                         # decides whether pnx_fcw is in its signature, not a guess about
                                         # what the body happens to mention
@@ -7535,6 +7746,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     return None
                 for _k in range(1, _short + 1):
                     _off = 4 * _k
+                    _nm197b = frame_input_197(frame_args, locals().get('body'), _off, entry)
+                    if _nm197b is not None:
+                        _from_frame.append(_nm197b)
+                        continue
                     _from_frame.append('xi_ld32(pnx_sp0 + (%d))' % _off)
                     # the buffer is sized from the ACCESSES (see nativeize.py:5366), and this access is being
                     # invented here, so the span and the used flag have to be set from here too - otherwise the
@@ -9151,10 +9366,24 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             and not re.search(r'g->esp\s*(?:\+=|-=|\|=|&=|\^=|\*=|/=|<<=|>>=|=[^=])', adapter)):
         _pm188 = re.search(r'(\d+) push\(es\)', adapter)
         if _pm188 and _pm188.group(1) == '0':
-            tail += ('    g->esp += 4u;   /* the target\'s own `ret` popped our caller\'s return-address slot:'
-                     ' this entry ends in a jmp, so the word is gone when the caller resumes */\n')
-            hazards.append('tail-call entry: advanced g->esp by one word in the shim so the caller resumes '
-                           'where the target\'s ret left it (the lift did this by jumping, we call and return)')
+            # PASS 198: the one word pass 188 could see is the return-address slot; the target's own
+            # `ret N` also pops the caller words it was given, and its lift says how many.
+            _jm198 = _JMP198.search(adapter)
+            _te198 = tail_stack_effect_198(int(_jm198.group(1), 16)) if _jm198 else None
+            _pop198 = 4 + (_te198[0] if _te198 else 0)
+            tail += ('    g->esp += %uu;   /* the target\'s own `ret` popped our caller\'s return-address'
+                     ' slot%s: this entry ends in a jmp, so those words are gone when the caller'
+                     ' resumes */\n'
+                     % (_pop198,
+                        (' and the %d bytes of caller words its ret names' % _te198[0])
+                        if _te198 and _te198[0] else ''))
+            hazards.append('tail-call entry: advanced g->esp by %d bytes in the shim so the caller '
+                           'resumes where the target\'s ret left it (the lift did this by jumping, we '
+                           'call and return)%s'
+                           % (_pop198,
+                              (', the amount read off the target\'s own lift (cleanup %d bytes / '
+                               'rt_return agree)' % _te198[0]) if _te198 else ', one word - the '
+                               'target\'s lift does not state a cleanup both ways'))
 
     # PASS 189: a tail call to a NAMED native callee goes through the harness's own call seam instead of a
     # direct host call. Evidence in the module docstring of build/patch_tailseam189.py and in
@@ -9168,7 +9397,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     seam_target = None
     if (os.environ.get('PNX_TAILSEAM189', '1').strip().lower()
             not in ('0', 'off', 'no', 'false')
-            and tail and 'g->esp += 4u;' in tail
+            and tail and re.search(r'g->esp \+= \d+u;', tail)
             and (re.search(r'ends in `?jmp 0x([0-9a-f]{8})', adapter, re.I)
                  or re.search(r'TAIL CALL: this entry ends in `?jmp 0x([0-9a-f]{8})', adapter, re.I))):
         _t189 = re.search(r'ends in `?jmp 0x([0-9a-f]{8})', adapter, re.I)
@@ -9242,6 +9471,21 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                              for i in range(len(_args189)))
             _fwd = ', '.join('(%s)(uintptr_t)pnx_seam_a%d_%s' % (_ctypes[i] or 'uint32_t', i, entry)
                              for i in range(len(_args189)))
+            # PASS 198: the seam substitutes a host C call for the machine's call+jmp, so it owes the
+            # target's `ret`: the words it pops AND the eax it leaves. Both read off the target's own
+            # lift and cross-checked against what this tree recorded for its signature; when either
+            # disagrees, or the lift does not state it, the lines below stay exactly what they were.
+            _te189 = tail_stack_effect_198(_tgt189)
+            _pop198s = 4 + (_te189[0] if _te189 else 0)
+            _leaves198 = (bool(_te189) and _te189[1] == 'u32'
+                          and (_csign.get('ret') or '') == 'u32')
+            _call198 = (('    g->eax = %s(%s);' % (_cname, _fwd)) if _leaves198
+                        else '    %s(%s);' % (_cname, _fwd))
+            _pop198_lines = ('    g->esp += %uu;   /* we ran the target ourselves, so we pop its '
+                             'return-address slot%s the way its ret would have */'
+                             % (_pop198s,
+                                (' and the %d bytes of caller words its ret names' % _te189[0])
+                                if _te189 and _te189[0] else ''))
             _L = chr(10)
             seam_block = _L.join([
                 '/* PASS 189: the tail call to 0x%08x goes through the harness\'s own call seam, exactly as'
@@ -9255,9 +9499,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 'static void pnx_seam_real_%s(Guest *g)' % entry,
                 '{',
                 '    (void)g;',
-                '    %s(%s);' % (_cname, _fwd),
-                '    g->esp += 4u;   /* we ran the target ourselves, so we pop our caller\'s return-address',
-                '                      slot the way its ret would have */',
+                _call198,
+                _pop198_lines,
                 '}',
                 'void %s(%s)' % (_nm, _decl),
                 '{',
@@ -9271,7 +9514,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             marsh = ['    pnx_seam_g_%s = g;   /* PASS 189: the seam wrapper needs the guest */' % entry] + marsh
             # pass 188's bare advance is now WRONG on this path: the harness's answer applies the pop, and
             # real() applies it when it runs. Keep exactly one.
-            tail = ''.join(ln for ln in tail.splitlines(True) if 'g->esp += 4u;' not in ln)
+            tail = ''.join(ln for ln in tail.splitlines(True)
+                           if not re.search(r'g->esp \+= \d+u;', ln))
             hazards.append('tail call to 0x%08x routed through the harness call seam cow_stub_call so the'
                            ' call is logged and may be answered on both sides (the lift reached it the same'
                            ' way); our native callee runs only when nothing answers, and then pops the word'

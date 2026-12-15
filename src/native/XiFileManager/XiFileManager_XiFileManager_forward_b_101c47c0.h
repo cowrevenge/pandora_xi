@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiFileManager_XiFileManager_forward_b(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void XiFileManager_XiFileManager_forward_b(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8);
 extern void pnx_tail_101bf640_101c47c0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7);
