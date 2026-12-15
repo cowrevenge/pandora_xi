@@ -1,0 +1,1 @@
+Phase 3 opening: failed units grouped by kind x first mismatch; pnx_frame x fault is the biggest group (2,009)
