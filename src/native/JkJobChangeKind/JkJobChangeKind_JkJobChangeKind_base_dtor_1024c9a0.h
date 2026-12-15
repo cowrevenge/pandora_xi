@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void JkJobChangeKind_base_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void JkJobChangeKind_JkJobChangeKind_base_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);

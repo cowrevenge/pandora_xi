@@ -1340,7 +1340,7 @@ E_100112ed:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t171 = (MenuPanels_InitMenuShapes(eax, ecx, edx), 0u);
+    t171 = (MenuPanels_InitMenuShapes(eax, ebp, 0u, ecx, edi, edx, 0u), 0u);
     t172 = in_ecx;
     t173 = machine_edx;
     *out_edx = t173;

@@ -23,8 +23,8 @@ void XiDoorActor_SetDoorSlide(uint32_t param_1, uint32_t param_2, uint32_t *para
       xi_st32(XI_PTR(unsigned char *, iVar1) + (1576), (uint32_t)((*(uint32_t *)((char *)(param_3) + 4u))));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (1580), (uint32_t)((*(uint32_t *)((char *)(param_3) + 8u))));
       /* 0x100acedd: pop edi / 0x100acede: pop esi. The entry has its OWN epilogue, and it runs before the
-         last store and before the tail jmp. The machine lift assumed the tail target's `ret` would return; (uint32_t)(uintptr_t)(pnx_sp0 + (0)) += 4u; *out_edi = v_; }
-      { uint32_t v_ = arg_0x0; (uint32_t)(uintptr_t)(pnx_sp0 + (0)) += 4u; *out_esi = v_; }
+         last store and before the tail jmp. The machine lift assumed the tail target's `ret` would return; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_edi = v_; }
+      { uint32_t v_ = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v_; }
       /* 0x100aced7: lea eax, [edx + 0x63] / 0x100aceda: shl eax, 4. Base of the store below, and the eax the
          tail jmp hands to 0x100acef0 - the lift passed the first eax ((edx<<4)+ecx) instead. */
       *out_eax = (uint32_t)((in_edx + 0x63u) << 4);

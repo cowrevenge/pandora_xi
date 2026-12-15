@@ -49,7 +49,7 @@ void game_do_sqgxShapeBegin(uint32_t param_1, uint32_t param_2, uint32_t esi, ui
         (sqshSuQuadMeshCalcFaceNormals(XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, param_2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       (sqgxContext_BatchIndices(0u, 0u, xi_ld32(XI_PTR(unsigned char *, param_2) + (4)), xi_ld32(XI_PTR(unsigned char *, param_2) + (0)), 0x109aebe0u, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      { uint32_t v = arg_0x0;  *out_esi = v; } /* pop esi */
+      { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
       game_in_file_sqshDraw_shared_step(0u, 0u, 0u, 0u, 0u, 0u);
     return;
       return;

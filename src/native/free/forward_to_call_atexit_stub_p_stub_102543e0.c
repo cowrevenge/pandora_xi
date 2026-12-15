@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "forward_to_call_atexit_stub_p_stub_102543e0.h"
 #include "call_atexit_stub_p_10254420.h"
+#include "png_invalid_dmsg_102543f0.h"
 
 void forward_to_call_atexit_stub_p_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
@@ -9,7 +10,7 @@ void forward_to_call_atexit_stub_p_stub(uint32_t in_eax, uint32_t in_ecx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x102543f0u)();
+    (png_invalid_dmsg(in_ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
       (call_atexit_stub_p(in_ecx, 0u, 0u), 0u);
     return;
       return;

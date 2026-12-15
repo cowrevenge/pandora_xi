@@ -25,7 +25,7 @@ void CTkObList_ctor_wrapper_shared_step(uint32_t param_1, uint32_t esi, uint32_t
       } while (iVar2 != 0);
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
-      { uint32_t v = arg_0x0;  *out_esi = v; } /* pop esi */
+      { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
       (CTkObList_RemoveAll(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u), 0u);
     return;
       return;

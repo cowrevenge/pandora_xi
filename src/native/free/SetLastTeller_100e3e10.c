@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SetLastTeller_100e3e10.h"
 #include "ntSysGetLastTeller_100d9b00.h"
+#include "ntSysSetLastTeller_100d9ae0.h"
 
 void SetLastTeller(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
@@ -10,7 +11,7 @@ void SetLastTeller(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100d9ae0u)(in_eax);
+    (ntSysSetLastTeller(in_eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
       (ntSysGetLastTeller(0u, 0u, 0u, &pnx_callee_eax), 0u);
     return;
       return;

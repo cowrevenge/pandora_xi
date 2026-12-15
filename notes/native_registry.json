@@ -324335,11 +324335,15 @@
   "arg_types": [
    "uint32_t",
    "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
    "uint32_t"
   ],
   "block_entries": false,
   "header": "MenuPanels_InitMenuShapes_102217a0.h",
-  "n_in": 3,
+  "n_in": 7,
   "n_outs": 0,
   "n_plain": 0,
   "n_stack": 0,
@@ -348458,15 +348462,15 @@
    "uint32_t"
   ],
   "block_entries": false,
-  "header": "JkJobChangeKind_base_dtor_1024c9a0.h",
+  "header": "JkJobChangeKind_JkJobChangeKind_base_dtor_1024c9a0.h",
   "n_in": 3,
   "n_outs": 0,
   "n_plain": 1,
   "n_stack": 0,
-  "name": "JkJobChangeKind_base_dtor",
+  "name": "JkJobChangeKind_JkJobChangeKind_base_dtor",
   "ret": "void",
   "self": false,
-  "typed_class": false,
+  "typed_class": true,
   "untyped_self": false
  },
  "1024c9b0": {

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneSetUp_forward_helper_10095650.h"
 #include "ZoneSetUp_forward_helper_step_config_flag_get_10095630.h"
+#include "ZoneSetUp_wraps_send_0x118_unity_toggle_10095610.h"
 
 void ZoneSetUp_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
@@ -10,7 +11,7 @@ void ZoneSetUp_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ((uint32_t (*)(void))(uintptr_t)0x10095610u)();
+    (ZoneSetUp_wraps_send_0x118_unity_toggle(XI_CAST(unsigned char *, in_ecx), in_edx, 0u), 0u);
       (ZoneSetUp_forward_helper_step_config_flag_get(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_edx), 0u);
     return;
       return;

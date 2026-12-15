@@ -24,8 +24,8 @@ void YkSoldierSubA_deleting_dtor_step_album_index_filename(uint32_t *param_1, ui
       }
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10333360u);
 ;
-      { uint32_t v = arg_0x0;  *out_edi = v; } /* pop edi */
-      { uint32_t v = arg_0x0;  *out_esi = v; } /* pop esi */
+      { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_edi = v; } /* pop edi */
+      { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
       (CTkObject_dtor(), 0u);
     return;
       return;
