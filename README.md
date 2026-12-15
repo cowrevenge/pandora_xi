@@ -2,29 +2,29 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 22.5% judged gold (4,849 / 21,505), pass rate 39.8% (gold / judged)
+## Pandora XI: 98.2% native, 22.6% judged gold (4,850 / 21,505), pass rate 39.4% (gold / judged)
 
-x64 DLL: LINKED (23,242 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
+x64 DLL: LINKED (23,920 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #####...............  22.5%  4,849 / 21,505
+judged   #####...............  22.6%  4,850 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 21,108 | 98.2% |
-| of which judged gold | 4,849 | 23.0% |
-| compiled x64, not judged yet | 16,431 | 76.4% |
-| judged, failed (vendor lift is the reference) | 7,388 | 34.4% |
+| of which judged gold | 4,850 | 23.0% |
+| compiled x64, not judged yet | 16,430 | 76.4% |
+| judged, failed (vendor lift is the reference) | 7,516 | 35.0% |
 | still vendor lift, not native yet | 397 | 1.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 | | |
 | :-- | --: |
-| **judged gold** (32-bit judge, survived the sabotage control) | 4,881 |
-| judged, failed | 7,388 |
-| not judged yet | 9,236 |
+| **judged gold** (32-bit judge, survived the sabotage control) | 4,882 |
+| judged, failed | 7,516 |
+| not judged yet | 9,107 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
 
@@ -49,7 +49,7 @@ Classes offset-free / total: 0 / 514
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 394,091 |
+| HAZARDS.csv rows | 394,156 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 

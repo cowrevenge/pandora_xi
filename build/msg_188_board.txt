@@ -1,0 +1,16 @@
+Pass 188 board: x64 errors 0, x86 errors 0, pointer-width 0, DLL LINKED - the tail-call family re-rendered
+
+Board written by tools/status.py after the release (full build, all 21,280 units on disk):
+
+  Pandora XI: 98.2% native, 22.6% judged gold (4,850 / 21,505), pass rate 39.4% (gold / judged)
+  x64 DLL: LINKED (23,920 objects) | x64 errors 0 | pointer-width warnings 0 | x86 errors 0
+
+Native is unchanged on purpose: this pass ships a GENERATOR rule, not conversions. The unit files that moved
+came from the gate re-rendering rows whose station output had drifted (including the two that failed the whole
+tree, App_InitScene_10010d20 and JkJobChangeKind_dtor_1024c980).
+
+Also carries: docs/WORKLOG.md pass 188 section, notes/last_pass.json (group taken, rule changed, and the
+measurements), notes/judged.json (the verdict store copied from build/judge/verdicts.json), and
+notes/status_history.csv. The group's gold count on the 32-bit judge is being measured by build/x86lane188.py
+into its own store; this pass books the esp fix (coverage 0/3 -> 3/3 on the family) and names the call-record
+rule as the next one, per the wall rule.
