@@ -82,6 +82,17 @@ because the first version cost a gold row by also replacing the SCANNED text). I
 as pass 193; if it does not move the number, Phase 3 takes **pnx_frame x fault (2,009 units)** from
 `build/groups186.json` and this file stops being about the tail call.
 
+**Pass 193: the prerequisite is CLOSED.** The seamed-callee shim was wired but UNREACHABLE for half the
+candidates - the admission loop takes candidates from two sources, the registry (tagged, routed through
+link_files_for) and the copy set (plain paths, which skipped it). One hunk
+(uild/patch_shimlink193.py) sends the path branch through the same accessor; measured with
+uild/shimlink193.py on exactly those rows: **50 of 50 went link_error -> fault (a real verdict), 0 gold
+lost, 0 gold gained**. The tail-call family (678 rows, 202 of them seamed by the relaxation) is now fully
+answered: 6 gold, 193 fault, 2 eax, 1 memory. The group stays walled and will not be reopened for machinery
+reasons again. Its failures are one shape: 144 of 202 rows have **zero coverage** (locks=0/3), i.e. side B
+faults before the first instrumented site - the same cell as the store-wide ail x fault (274 of 371
+judged), which is the next Phase 3 group.
+
 **Still shipped from this group.** the pass-188 esp rule and the pass-189 seam rule (`PNX_TAILESP188=0` /
 `PNX_TAILSEAM189=0` restore the old shim), the registry `tail_seam` field with
 `judge_native.callee_closure` reading it, and the 32-bit judge lane (`build/queue32.py`, store

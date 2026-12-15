@@ -146,9 +146,9 @@ def callee_closure(entry, depth=3, cap=24):
             _ts189 = (reg.get(e) or {}).get('tail_seam')
             if isinstance(_ts189, str) and _ts189 in reg and _ts189 not in seen:
                 seen.add(_ts189)
-                out.extend(native_files_for(_ts189))
+                out.extend(link_files_for(_ts189))       # PASS 190: same reason, the tail_seam callee
                 nxt.append(_ts189)
-            for p in native_files_for(e):
+            for p in link_files_for(e):          # PASS 190: what to COMPILE, not what to copy
                 if not p.endswith('.c'):
                     continue
                 try:
@@ -160,7 +160,7 @@ def callee_closure(entry, depth=3, cap=24):
                         if ce in seen:
                             continue
                         seen.add(ce)
-                        out.extend(native_files_for(ce))
+                        out.extend(link_files_for(ce))   # PASS 190: the seamed callee's wrapper is in its shim
                         nxt.append(ce)
                         if len(out) >= cap:
                             return out
@@ -188,6 +188,42 @@ def native_files_for(entry):
                 if m:
                     _NATIVE_INDEX.setdefault(m.group(1), []).append(os.path.join(dirpath, fn))
     return _NATIVE_INDEX.get(entry, [])
+
+
+def link_files_for(entry):
+    """The sources to COMPILE for one entry - which is not always the sources to COPY.
+
+    A unit whose tail call was routed through the harness seam calls a wrapper (`pnx_tail_<target>_<entry>`)
+    that the SHIM defines. The prover compiles a shim only for rows under test, so a seamed unit linked in as
+    somebody else's callee arrives as just its unit source and the link dies with
+    `unresolved external symbol _pnx_tail_<target>_<entry>` (measured on 10010340; 50 of 78 judged rows in the
+    pass-190 batch were exactly this machinery gap). For those entries compile the shim instead: it `#include`s
+    the unit's own .c, so the unit is still compiled - once - and the wrapper is defined beside it.
+    """
+    files = list(native_files_for(entry))
+    unit = next((f for f in files if f.endswith('.c')), None)
+    if not unit or not entry:
+        return files
+    try:
+        if 'pnx_tail_' not in open(unit, encoding='utf-8', errors='replace').read():
+            return files
+    except OSError:
+        return files
+    shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % entry)
+    if not os.path.exists(shim):
+        return files                       # nothing better to compile; keep what we have
+    # the shim `#include`s the unit's own .c, so THAT file must not also be compiled on its own (the
+    # definitions would appear twice). But an entry can own more than one .c - the station emits a sibling
+    # for a shared step - and the shim does not include those, so they stay in the list (measured: dropping
+    # the whole list lost `_App_SetGlobalAndClearCamera_set_global_helper`, an entry's own sibling).
+    try:
+        _st = open(shim, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return files
+    _inc = set(re.findall(r'#include\s+"([\w.]+\.c)"', _st))
+    keep = [f for f in files
+            if not (f.endswith('.c') and os.path.basename(f) in _inc)]
+    return [shim] + keep
 
 
 LAST_COPIED = []
@@ -444,10 +480,21 @@ def link_closure(entries, copied, cap=400, rounds=12):
             # are strings, so the tag has to be checked, or the bare hex text is handed to the compiler as a
             # file name and the row keeps linking as error while the rule believes it admitted the unit
             if isinstance(cand, tuple) and cand and cand[0] == 'entry':
-                _hits = [q for q in native_files_for(cand[1]) if q.endswith('.c')]
+                # PASS 190: an admitted candidate that was seamed needs the file that defines its wrapper
+                _hits = [q for q in link_files_for(cand[1]) if q.endswith('.c')]
                 p126 = _hits[0] if _hits else None
             else:
                 p126 = cand if isinstance(cand, str) else None
+                # PASS 193: a candidate from the COPY set is a plain path, so it skipped the accessor above
+                # entirely - and a seamed unit compiled from its own .c references the wrapper that only its
+                # shim defines (LNK2019 _pnx_tail_10257880_10258cf0 in _construct_static_rect_clear_stub_b).
+                # Send the path through the same rule, keyed by the entry its file name carries.
+                if p126 and p126.endswith('.c'):
+                    _me193 = re.search(r'_([0-9a-f]{8})\.c$', os.path.basename(p126))
+                    if _me193:
+                        _alt193 = [q for q in link_files_for(_me193.group(1)) if q.endswith('.c')]
+                        if _alt193:
+                            p126 = _alt193[0]
             if not p126 or p126 in seen:
                 continue
             if os.path.basename(p126) in own:
