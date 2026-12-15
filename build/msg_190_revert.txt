@@ -1,0 +1,35 @@
+Pass 190 (reverted): the seam guard relaxed correctly, then taken out on value - group walled
+
+What was tried, and the honest outcome. Pass 189's seam rule declined 230 of the 678 tail rows, and
+build/decline190.py named every reason: ~99 were refused by `body has 2..7 call statement(s), not 1` where the
+other "calls" are the frame buffer the station emits itself
+(`memset(pnx_frame, 0, sizeof pnx_frame);`) and macros like `XI_GLOBAL(uint32_t, 0x..u) = (uint32_t)(0);` - my
+guard counted the station's own output as rival calls. ~110 were `the body calls cow_bridge_tail_<target>`,
+which is the raw-call problem and was left alone rather than guessed.
+
+The relaxation (require exactly one call to the CALLEE, last in the body, and no installed callee after it) was
+correct: build/gain190.py, gated IN PROCESS with OFF = git show HEAD:tools/nativeize.py, reported 678 rows both
+ways, GAINED 202, LOST 0, SHAPE violations 0, UNEXPLAINED 0, 0 drift over 120 installed non-tail rows. All 202
+passed the release gate.
+
+It is reverted, on value. Of the 78 gained rows judged on the 32-bit judge: 2 gold, 24 fail, 2 eax and 50
+`error / link_error`. The error is one symbol -
+
+    LNK2019: unresolved external symbol _pnx_tail_10027990_10010340
+
+- because the seam wrapper lives in the SHIM (the right home for anything that reaches for the harness) and the
+prover compiles a shim only for the rows UNDER TEST: a seamed unit pulled in as somebody else's callee is
+missing its own wrapper. Two judge-side fixes were written (compile the seamed entry from its shim; then a
+version that keeps the entry's sibling .c files, which the first dropped, giving
+`unresolved _App_SetGlobalAndClearCamera_set_global_helper`) and neither is shipped: that is prover plumbing
+spent so a rule can ship, in the wrong order, on the second fix in a row at ~2 gold after a 50-gold fix. The
+wall rule says take the next group; notes/WALL.md records what reopening needs.
+
+Rollback verified in this commit: tools/nativeize.py back to pass 189 (the seam and esp rules are unchanged),
+the 202 rows re-rendered to the pass-189 output with the gate (202 reshipped, 0 kept-old), their provisional
+verdicts cleared from the 32-bit store (78 removed), units on disk 21,280 == registry 21,280, and the whole tree
+compiles 21,280 ok / 0 fail / 0 unmeasured / 0 pointer-width at x64 AND x86.
+
+Kept for re-application instead of re-derivation: build/patch_seamguard190.py (+ build/gain190.py control),
+build/patch_shimlink190.py, build/patch_shimlink190b.py, build/decline190.py, build/queue32.py (the standing
+32-bit judge drain), build/record_190.py, notes/WALL.md.

@@ -1,0 +1,65 @@
+# WALL
+
+Groups where the wall rule fired: two fixes in a row on the same group adding fewer than 20 gold, or a fix that
+was net-negative and taken back out. Evidence, what was tried, and what reopening would need - kept so a later
+pass does not re-derive the same thing.
+
+---
+
+## Tail-call family inside 'clean callers whose callees are all gold' - CLOSED after 3 fixes (2026-12-15)
+
+**Group.** Phase 3 selection (`build/clean_callers188.py`): units that are not gold, call at least one installed
+unit BY NAME, have no raw call, and whose every callee is judged gold - 1,286 rows. The head of the
+smallest-first list is the tail-call family: 678 entries whose vendor adapter declares
+`TAIL CALL: this entry ends in jmp 0x...`, `0 push(es)`, `no pops, no ret`.
+
+**Fix 1 - pass 188, the esp advance (shipped, kept).** The lift jumps, so the target's `ret` pops our caller's
+return-address slot; our native body turns the jump into a C call and returns, so nothing pops and side B ends
+four bytes low. The shim now advances `g->esp += 4u` for that shape.
+Measured: the esp dispute gone (`0fbc37d4/0fbc37d0` -> equal), coverage `blocks 0/3 -> 3/3`. **Gold added: 0.**
+Control: 678 rows both ways, 664 gain exactly the one line, 14 declined by the guards, 0 drift over 297
+installed non-tail rows.
+
+**Fix 2 - pass 189, the harness call seam (shipped, kept).** Side A's instrumented original reaches the callee
+through `cow_stub_call(g, target, real)` (vendor `tools/cow/cowdiff.c`), which LOGS the call and lets the
+harness's stub table ANSWER it, so the callee body never runs there. Side B called our callee directly: nothing
+logged it, and it always executed. `COWDIFF CALLS` before: `A made 1, B made 0`; after: `A made 1, B made 1`
+with the same target and the same four argument words. The shim emits
+`pnx_tail_<target>_<entry>(...) -> cow_stub_call(g, target, real)` and `real()` runs our callee and pops.
+**Gold added: 52** on the 32-bit judge (43 survived the sabotage control run on that judge). 448 of 678 rows
+seamed, 0 of them gold before, 0 drift over 297 installed non-tail rows.
+
+**Fix 3 - pass 190, relaxing the one-call guard (TRIED, REVERTED).** 230 rows were declined; the two biggest
+reasons were `body has 2..7 call statement(s), not 1` (~99 rows - the other "calls" are the frame `memset` and
+macros like `XI_GLOBAL(...)`, so my guard counted the station's own output as rivals) and
+`the body calls cow_bridge_tail_<target>` (~110 rows - a generated bridge, i.e. the raw-call problem).
+I relaxed the first so the requirement is about the CALLEE (exactly one call to it, last in the body). Its own
+control said **202 rows newly seamed, 0 lost, 0 shape violations, 0 drift over 120 installed non-tail rows** -
+the rule was correct. Reverted anyway, on value: of the 78 such rows judged on the 32-bit judge, **2 went gold
+and 50 came back `error / link_error`**. The link failure is judge machinery, not the unit: a seamed unit linked
+in as somebody else's CALLEE brings only its unit source, and the wrapper it calls is defined in its SHIM, which
+the prover compiles only for rows under test -
+`LNK2019: unresolved external symbol _pnx_tail_10027990_10010340`. Two fixes in a row at/below ~2 gold after a
+50-gold fix is the wall; spending the next passes on prover plumbing so a rule can ship is the wrong order.
+The 202 rows were re-rendered back to the pass-189 output (all 202 gated clean, 0 kept-old), their provisional
+verdicts were cleared from the 32-bit store, and the patches (`build/patch_seamguard190.py`,
+`build/patch_shimlink190.py`, `build/patch_shimlink190b.py`) are kept with their controls so they can be
+re-applied rather than re-derived.
+
+**What reopening this group needs.**
+1. The judge-side link fix landed and measured first: in `tools/judge_native.py`, a seamed entry must be
+   COMPILED from the file that defines its wrapper (the shim, which `#include`s the unit's .c), while the
+   entry's sibling .c files (the station emits a sibling for a shared step) stay in the compile list. Both
+   attempts are written: `link_files_for()` in `build/patch_shimlink190.py` (+ the sibling-preserving
+   `build/patch_shimlink190b.py`). Prove it by taking rows that today return `error / link_error` and showing
+   they return a real tier, with no gold row moving.
+2. Then re-run the relaxation (`build/patch_seamguard190.py --apply`, control `build/gain190.py`) and count
+   gold. Expect ~202 more rows in the family.
+3. Separately, the ~110 `cow_bridge_tail_<target>` rows need the raw-call rule - read the bridge's push array
+   (`g, target, retaddr, npush, args[], ecx, edx, eax, cleanup`), do not guess it. That is Phase 2's work.
+
+**Still shipped from this group.** the pass-188 esp rule and the pass-189 seam rule (`PNX_TAILESP188=0` /
+`PNX_TAILSEAM189=0` restore the old shim), the registry `tail_seam` field with
+`judge_native.callee_closure` reading it, and the 32-bit judge lane (`build/queue32.py`, store
+`build/judge/verdicts_x86.json` mirrored to `notes/judged_x86.json`) which is where the goal's number is now
+measured, with the sabotage control run on that judge.

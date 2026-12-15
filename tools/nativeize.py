@@ -9196,25 +9196,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             out.append(cur.strip())
             return [a for a in out if a]
 
-        # PASS 190: the guard used to demand that the body contain exactly ONE call statement, which counted
-        # the frame memset and the station's own macros as rivals and declined ~97 rows whose only real callee
-        # call IS the tail. The honest requirement is about the CALLEE: exactly one call to it, and it is the
-        # last call to it in the body, so what we route through the seam is the tail and not something earlier.
-        _mine190 = [m for m in _calls if m.group(1) == _cname]
-        _other190 = [m for m in _calls if m.group(1) != _cname]
-        # a rival call to ANOTHER installed unit AFTER the tail would mean the tail is not last - refuse that
-        _ok189 = bool(_cname and len(_mine190) == 1)
-        if _ok189 and _other190:
-            _pos190 = native.find(_mine190[0].group(0))
-            for _o in _other190:
-                _pn = native.find(_o.group(0))
-                _nm_o = _o.group(1)
-                _installed = any((x or {}).get('name') == _nm_o for x in (registry or {}).values())
-                if _installed and _pn > _pos190:
-                    _ok189 = False
-                    break
+        _ok189 = bool(_cname and len(_calls) == 1 and _calls[0].group(1) == _cname)
         if _ok189:
-            _args189 = _split189(_mine190[0].group(2))
+            _args189 = _split189(_calls[0].group(2))
             _ok189 = (len(_args189) == len(_ctypes) > 0 or (not _args189 and not _ctypes))
         if _ok189:
             for _t in _ctypes:
@@ -9229,7 +9213,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             # the unit calls ONE function by name with plain uint32_t arguments - no Guest*, no cow_*, no
             # COW_IMG, so the classifier still calls this native typed C
             _pass = ', '.join('(uint32_t)(uintptr_t)(%s)' % a for a in _args189)
-            native = native.replace(_mine190[0].group(0),
+            native = native.replace(_calls[0].group(0),
                                     ('    %s(%s);' % (_nm, _pass)) if _args189 else ('    %s();' % _nm),
                                     1)
             # the declaration goes in the unit's HEADER, not above its definition: the release gate names the

@@ -30,8 +30,13 @@ out = {}
 out['x64_store'] = stat(os.path.join(ROOT, 'build', 'judge', 'verdicts.json'))
 out['x86_store'] = stat(os.path.join(ROOT, 'build', 'judge', 'verdicts_x86.json'))
 seamed = []
-if os.path.isfile(SEAM):
-    seamed = json.load(open(SEAM, encoding='utf-8')).get('seamed') or []
+for _f in ('control_tailseam189.json', 'gain190.json'):
+    _p = os.path.join(HERE, _f)
+    if not os.path.isfile(_p):
+        continue
+    _d = json.load(open(_p, encoding='utf-8'))
+    seamed += _d.get('seamed') or _d.get('gained') or []
+seamed = sorted(set(seamed))
 x86 = json.load(open(os.path.join(ROOT, 'build', 'judge', 'verdicts_x86.json'), encoding='utf-8')) \
     if os.path.isfile(os.path.join(ROOT, 'build', 'judge', 'verdicts_x86.json')) else {}
 out['seam'] = {'rows': len(seamed),
