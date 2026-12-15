@@ -5498,7 +5498,7 @@ struct XiPng {
     void * field_0x208;
 } PANDORA_PACKED;
 
-/* class XiSkeletonActor | fields=244 | size=2572 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:mangled_this */
+/* class XiSkeletonActor | fields=244 | size=2572 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,rununion,union | class_source=name:mangled_this */
 struct XiSkeletonActor {
     float sema;
     float field_0x4;
@@ -5516,16 +5516,20 @@ struct XiSkeletonActor {
     float field_0x28;
     char pad_2c[4];
     float field_0x30;
-    float field_0x34;
-    float field_0x38;
+    union {
+        struct { float field_0x34; float field_0x38; };
+        struct { uint8_t pad_34_36[2]; uint32_t field_0x36; uint8_t tail_36_3c[2]; };
+    };
     uint32_t field_0x3c;
     char pad_40[2];
-    uint32_t field_0x42;
-    char pad_46[2];
-    float field_0x48;
-    float field_0x4c;
-    char pad_50[4];
-    uint32_t field_0x54;
+    union {
+        struct { uint32_t field_0x42; uint8_t pad_46_48[2]; float field_0x48; };
+        struct { uint8_t pad_42_44[2]; float field_0x44; uint8_t tail_44_4c[4]; };
+    };
+    union {
+        struct { float field_0x4c; uint8_t pad_50_54[4]; uint32_t field_0x54; };
+        struct { uint8_t pad_4c_4e[2]; uint32_t field_0x4e; uint8_t tail_4e_58[6]; };
+    };
     char pad_58[6];
     uint32_t field_0x5e;
     char pad_62[14];
@@ -8065,7 +8069,7 @@ struct YmResourceFile {
     uint32_t field_0x4000c;
 } PANDORA_PACKED;
 
-/* class YmScheduler | fields=21 | size=128 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,union | class_source=name:prefix */
+/* class YmScheduler | fields=21 | size=128 | size_source=derived(partial) | parent=- | name_sources=code,dwarf,rununion | class_source=name:prefix */
 struct YmScheduler {
     uint32_t field_0x0;
     char pad_4[16];
@@ -8076,17 +8080,21 @@ struct YmScheduler {
     uint16_t field_0x32;
     uint16_t field_0x34;
     union {
+        struct { union {
         uint32_t field_0x36;
         struct { uint8_t pad_36_37[1]; uint8_t field_0x37; uint8_t tail_36_37[2]; };
+    }; uint8_t pad_3a_3c[2]; uint32_t field_0x3c; };
+        struct { uint8_t pad_36_38[2]; uint32_t field_0x38; uint8_t tail_38_40[4]; };
     };
-    char pad_3a[2];
-    uint32_t field_0x3c;
-    uint32_t field_0x40;
-    void * field_0x44;
+    union {
+        struct { uint32_t field_0x40; void * field_0x44; };
+        struct { uint8_t pad_40_42[2]; uint32_t field_0x42; uint8_t tail_42_48[2]; };
+    };
     uint32_t field_0x48;
-    uint32_t field_0x4c;
-    char pad_50[4];
-    uint32_t field_0x54;
+    union {
+        struct { uint32_t field_0x4c; uint8_t pad_50_54[4]; uint32_t field_0x54; };
+        struct { uint8_t pad_4c_4e[2]; uint32_t field_0x4e; uint8_t tail_4e_58[6]; };
+    };
     char pad_58[6];
     uint32_t field_0x5e;
     char pad_62[18];

@@ -13,14 +13,11 @@ entry,live_why
 100161b0,"callee 0x101201c0 reads/writes machine registers (n_in 4, n_outs 1): the callee declares esi, in_eax, in_ecx, in_edx, arg_0x0, out_esi and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 0 word(s) this site pushed)"
 10019530,"writes [sp0], the return address"
 100294b0,"bridge target 0x100295a0 declares 4 input(s), the bridge hands 5"
-1002d880,offset 0x42 not typed on YmScheduler; offset 0x4e not typed on YmScheduler
-1002d8f0,offset 0x42 not typed on YmScheduler; offset 0x4e not typed on YmScheduler
 10030f30,g->esp used beyond a push or a slot (the walk could not place it either)
 1003d9a0,"callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
 1003db50,callee 0x1006adb0 not native yet (cow_tailcall)
 1003db60,"callee 0x1003d640 reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, arg_0x8, arg_0x10, arg_0x14, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_edi, out_edx, out_esi and callee parameter arg_0x8 has no pushed word behind it ([esp+0x8] needs element 1 of the 1 word(s) this site pushed)"
 1003ddf0,callee 0x1006adb0 not native yet (cow_tailcall)
-1003e6b0,offset 0x38 not typed on YmScheduler
 1003eb00,callee 0x1006adb0 not native yet (cow_tailcall)
 1003eb10,callee 0x1006adb0 not native yet (cow_tailcall)
 1003eb20,callee 0x1006adb0 not native yet (cow_tailcall)

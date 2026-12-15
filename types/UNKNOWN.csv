@@ -750,9 +750,9 @@ XiPng,0x0,void *,named/typed with a gap,pointer with unknown target,1
 XiPng,0xc,uint8_t,named/typed with a gap,pointer claim dropped (widths [1]),1
 XiPng,0x208,void *,named/typed with a gap,pointer with unknown target,1
 XiSkeletonActor,0x25,uint8_t,recovered as an anonymous union member,folded into 0x24 (float field_0x24) so both widths the code uses are named; offsetof is asserted for each in check32,1
-XiSkeletonActor,0x36,uint32_t,dropped,offset behind a previous member,1
-XiSkeletonActor,0x44,float,dropped,offset behind a previous member,3
-XiSkeletonActor,0x4e,uint32_t,dropped,offset behind a previous member,1
+XiSkeletonActor,0x36,uint32_t,recovered as a run union arm,"covered by the run 0x34..0x3c: a chain of 2 members this class emitted (holes between them were already padding), the union is their sole holder and both its arms span the same bytes, so no offset and no size moved; offsetof asserted in check32",1
+XiSkeletonActor,0x44,float,recovered as a run union arm,"covered by the run 0x42..0x4c: a chain of 2 members this class emitted (holes between them were already padding), the union is their sole holder and both its arms span the same bytes, so no offset and no size moved; offsetof asserted in check32",3
+XiSkeletonActor,0x4e,uint32_t,recovered as a run union arm,"covered by the run 0x4c..0x58: a chain of 2 members this class emitted (holes between them were already padding), the union is their sole holder and both its arms span the same bytes, so no offset and no size moved; offsetof asserted in check32",1
 XiSkeletonActor,0x74,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x90,,rejected,kind unknown (used as address and as a value),1
 XiSkeletonActor,0x9c,,rejected,kind unknown (used as address and as a value),1
@@ -1036,10 +1036,10 @@ YmResourceFile,0x40004,,rejected,kind unknown (used as address and as a value),2
 YmScheduler,0x14,void *,named/typed with a gap,pointer with unknown target,3
 YmScheduler,0x31,,rejected,kind unknown (used as address and as a value),2
 YmScheduler,0x37,uint8_t,recovered as an anonymous union member,folded into 0x36 (uint32_t field_0x36) so both widths the code uses are named; offsetof is asserted for each in check32,1
-YmScheduler,0x38,uint32_t,dropped,offset behind a previous member,1
-YmScheduler,0x42,uint32_t,dropped,offset behind a previous member,2
+YmScheduler,0x38,uint32_t,recovered as a run union arm,"covered by the run 0x36..0x40: a chain of 2 members this class emitted (holes between them were already padding), the union is their sole holder and both its arms span the same bytes, so no offset and no size moved; offsetof asserted in check32",1
+YmScheduler,0x42,uint32_t,recovered as a run union arm,"covered by the run 0x40..0x48: a chain of 2 members this class emitted (holes between them were already padding), the union is their sole holder and both its arms span the same bytes, so no offset and no size moved; offsetof asserted in check32",2
 YmScheduler,0x44,void *,named/typed with a gap,pointer with unknown target,2
-YmScheduler,0x4e,uint32_t,dropped,offset behind a previous member,2
+YmScheduler,0x4e,uint32_t,recovered as a run union arm,"covered by the run 0x4c..0x58: a chain of 2 members this class emitted (holes between them were already padding), the union is their sole holder and both its arms span the same bytes, so no offset and no size moved; offsetof asserted in check32",2
 YmScheduler,0x50,,rejected,kind unknown (used as address and as a value),1
 YmSchedulerTask,0x0,void *,named/typed with a gap,pointer with unknown target,5
 YmSchedulerTask,0x38,,rejected,kind unknown (used as address and as a value),2

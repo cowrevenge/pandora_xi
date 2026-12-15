@@ -1,0 +1,20 @@
+Pass 178: the straddling run union lands as a removal pass, +3 native (YmScheduler)
+
+A dropped member that crosses a boundary now gets an anonymous union whose other arm is a CHAIN of members the
+class already emitted. The measurement that moved it: the repair cannot run at the drop site, because offsets go
+out in order and the chain member on the far side of the candidate has not been emitted yet - so it is a
+post-pass over the completed class, and the UNKNOWN dropped row is rewritten in place.
+
+The chain must reach past the candidate last byte on its own, so the union is exactly as wide as the members it
+replaces: no offset moves and no size changes. Chain members, and the padding slots the chain stepped over,
+leave the struct (they stay as inert removed placeholders because other structures index that list by position);
+a pass-139 host may be nested as an arm element so folding a host loses no name.
+
+The first draft bounded drift with a directory heuristic (fire only where the class has no installed units). That
+would have shipped nothing: YmScheduler and YmTask both have installed units and are the only classes needing
+this. The safety argument is the byte claim instead, and the control asserts types/layout_index.json is additive
+(0 existing keys changed, 6 added) rather than trusting the prose. Seven-arm control PASS including both gates.
+
+Native 21031 -> 21034 of 21505. x64 errors 0, pointer-width warnings 0, x86 errors 0, DLL LINKED with all 21212
+units on disk. Judged gold 4852 (deferred to 100 percent native). Census not-typed family 5 -> 2. The two left are
+FAR offsets failing pass 132 corroboration in the miner, not layout policy: listed, not guessed.

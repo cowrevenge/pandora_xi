@@ -1,28 +1,28 @@
 {
- "class": "pass 177: the straddling (partial-overlap) rule now FIRES; what remains is a removal pass, not a coverage rule. Kept the promise from pass 176 and printed before writing policy: 0x42 reaches the drop site with w=4 cur=0x44, so pass 81 look-ahead narrowing is innocent, and the recorded neighbourhood is [0x40 uint32_t, 0x42 uint32_t, 0x44 void *] - which also shows why pass 176 never fired: the CANDIDATE sits in the middle of the run it needs, so the contiguity test broke on it. Conceptual fix: the candidate is not a run member, it is the thing being covered, so it extends the covered span instead of breaking it. With that, types/UNKNOWN.csv gained two recovered as a run union arm rows where pass 176 had zero. The x64 gate then names the real remaining defect exactly: classes.h:5521 and :8089 error member of anonymous union redeclares field_0x34 / field_0x40 - the union must be the SOLE holder of the run bytes, so run members already emitted as standalone struct members must be REMOVED (record each normally emitted member index in members, put the union text at the first covered index, delete the other covered entries before the join; emptying them is not an option because the join emits \"    %s;\" and an empty entry is an illegal empty declaration). Reverted gen_classes and the four generated tables; gates green on the restored tree.",
- "native_delta": 0,
+ "class": "pass 178: the straddling run union LANDS as a removal pass, and one measurement moved it out of the emit loop. build/probe_rununion178.py wraps the shipping run_union_plan so the drop site reports its own candidates (control inside the probe: 0x42 and 0x4e must appear, and they did). The report named what pass 177 could not see: the repair cannot run at the drop site, because offsets are emitted in order and the chain member on the far side of the candidate (0x44 for candidate 0x42) has not been emitted yet. So it is a POST-PASS over the completed class, and the UNKNOWN dropped row is rewritten in place rather than duplicated. run_union_plan requires a chain of already emitted members that starts at or before the candidate and reaches past its last byte ON ITS OWN (the run arm lays members in order, so it must be at least as wide as the candidate or later offsets shift); candidate must be a plain integer; holes allowed only where the emitter already inserted char pad_..[] (a wide hole is a different region); <=16 bytes, <=6 members; no member already in the window outside the chain, except an arm pass 139 folded into a chain member (that comes with its host - it is what let 0x38 in). render_run_union emits two arms both measuring [start,end), the run arm padding itself, and a pass-139 host may be NESTED so folding a host loses no name. Removal: chain members AND the padding slots the chain stepped over leave the struct, but stay in `members` as inert removed placeholders because other structures index that list by position. THE HEURISTIC THAT WOULD HAVE SHIPPED NOTHING: the first draft fired only for classes with no installed units (directory listing of src/native/<class>/) - but YmScheduler and YmTask both HAVE installed units and are the only classes needing this rule, so it refused every gain while looking safe. Gone; the safety argument is the byte claim, and the control asserts types/layout_index.json is ADDITIVE (0 existing keys changed, 6 added) instead of trusting the paragraph. Seven-arm control PASS.",
+ "native_delta": 3,
  "gold_delta": 0,
  "x64_before": 0,
  "x64_after": 0,
- "rows_asked": 2,
- "units_released": 0,
+ "rows_asked": 5,
+ "units_released": 3,
  "withdrawn": 0,
  "measured": {
-  "pass177_print_before_policy": "worklog 176 named one question and this pass answered it with a print instead of another rule: does 0x42 reach the drop site, and was pass 81 narrowing it. Answer: it reaches, w=4, cur=0x44, narrowing innocent. The same print then revealed the actual blocker (the candidate inside its own run). Prints, not guesses, moved this lane two steps in two passes.",
-  "pass177_remaining_defect": "removal, not coverage: member of anonymous union redeclares field_0x34 / field_0x40 (x64 gate, classes.h 5521/8089). Fix shape is written in worklog 177: an index map for normally emitted members, union text at the first covered index, other covered entries deleted before the join, check32 still asserting offsetof for the names that survive inside the union.",
-  "pass177_honesty": "nothing shipped so nothing moved; no board re-run needed. tools/gen_classes.py and types/ are byte-identical to HEAD and the gates were re-proved on the restored tree. Native 21031 / 21505 (97.8%), x64 errors 0, pointer-width warnings 0, x86 errors 0, judged gold 4852. Step 6 assets zip already applied (107417ed), not re-applied.",
-  "pass177_next": "(1) the removal pass in gen_classes (2 rows, fully specified). (2) the scope-aware declaration hoist (releases the three undeclared-register rows plus 0x101a1580). (3) the both-uses kind question for the KO row (deref() choosing emitted C per SITE). (4) the adapter-body crossing for the five adapter-inline hand models (build/patch_handentry173.py). (5) the rename backlog."
+  "pass178_probe_over_guess": "the drop site itself reported that candidate 0x42 was offered [...0x40] and refused because 0x44 was not emitted yet. pass 177 had the right idea (sole holder) and the wrong place (the drop site). Instruments, not re-reads.",
+  "pass178_control_arms": "population 6 recovered ON / 0 OFF and drops only ever decreasing; attributable OFF = PNX_RUN_UNIONS=0; shape = every offset the layout claims in the span declared exactly once, arms byte-compared when flat and carried by check32 offsetof when nested; predicate 12 known-answer cases against the shipping plan, 5 refusals; can-fail/no-drift classes moved == classes recovered, asserts added 6 removed 0, layout index additive; compile both gates ok 0/0. Two of my own arms were wrong first: positional line-diff (the rule ADDS lines, so 168 classes looked moved) and a marker-based union search that stopped at a nested union brace.",
+  "pass178_two_rows_are_mining_not_layout": "0x40008 on YmTask and 0x3946c..7c on KO are FAR offsets above FAR_FLOOR 0x20000 in tools/mine_fields.py and fail pass 132 corroboration FAR_MIN_UNITS=2. They are in neither fields.csv nor UNKNOWN.csv - the silence pass 132 complained about. Do not bring them back to the union rule; list uncorroborated far offsets in UNKNOWN.csv (a list creates no field, so no drift), and release the two units only via a second corroborating unit or a per-SITE deref() decision.",
+  "pass178_released": "1002d880, 1002d8f0, 1003e6b0 (all YmScheduler), each classify-clean with tells=[], x64 ok and x86 ok at the gate. census not-typed family 5 -> 2; callee not native yet 108 -> 102."
  },
  "board": {
-  "native": 21031,
+  "native": 21034,
   "universe": 21505,
   "native_pct": 97.8,
   "judged_gold": 4852,
-  "dll": "LINKED (22,813 objects)",
+  "dll": "LINKED (22,819 objects)",
   "x64_errors": 0,
   "ptrw_warnings": 0,
   "x86_errors": 0,
-  "units_on_disk": 21209
+  "units_on_disk": 21212
  },
- "next": "(1) gen_classes removal pass for run unions. (2) scope-aware declaration hoist. (3) deref() per-site kind for KO. (4) adapter-body crossing. (5) rename backlog. (6) WHEN native hits 100%: build -m32 and judge every unit, copying build/judge/verdicts.json to notes/judged.json each push."
+ "next": "(1) scope-aware declaration hoist in nativeize (three undeclared-register rows plus 101a1580; textual before-the-use rules are banned there). (2) list uncorroborated far offsets in UNKNOWN.csv. (3) adapter-body crossing for the five adapter-inline hand models (build/patch_handentry173.py). (4) the 5-unit rename backlog. (5) XI_GLOBAL-always-uint32_t fidelity before judging. (6) WHEN native hits 100%: build -m32 and judge every unit, copying build/judge/verdicts.json to notes/judged.json each push."
 }

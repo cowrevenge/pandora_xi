@@ -213,6 +213,122 @@ UNION_MEMBERS_ON = (os.environ.get('PNX_UNION_MEMBERS') or '1') != '0'
 # puts pass 139's drop back for the control arm.
 UNION_POINTER_HOSTS = (os.environ.get('PNX_UNION_POINTER_HOSTS') or '1') != '0'
 
+# PASS 178: the STRADDLING case. Pass 139 folds a member that sits inside ONE member already emitted; a member
+# that crosses a boundary has no single host, and because offsets are emitted in order the member after it has
+# not been emitted yet when the drop fires - so the repair runs as a POST-PASS, once the class is complete, and
+# it asks for a CHAIN of emitted members that covers the candidate (run_union_plan). Print-before-policy
+# (worklog 176/177/178) is what made this writable: 0x42 does reach the drop site with w=4, pass 81's narrowing
+# is innocent, the candidate sits in the MIDDLE of the run it needs (so it is covered by the run, not a member
+# of it), and the x64 gate named the rest - "member of anonymous union redeclares field_0x40" - which is why the
+# union must be the SOLE holder: run members, and any padding slot the chain stepped over, leave the struct.
+# Drift is bounded STRUCTURALLY, not by trust, and not by a directory listing either (that first draft asked
+# whether the class had installed units, which refused the rule for YmScheduler and YmTask - the two classes
+# holding the only rows that needed it, so it would have shipped nothing). What makes it safe is what the rule
+# does to the BYTES: the chain must reach past the candidate's last byte on its own, so the union is exactly as
+# wide as the members it replaces; no offset moves, no size changes, and every name that was reachable at struct
+# level is still reachable - an anonymous union's members are members of the enclosing struct, which is the fact
+# pass 139 and pass 174 already rely on, and check32 asserts offsetof for each of them. The only NEW keys in
+# types/layout_index.json are the candidates' own offsets, which were dropped (so unknown) before, and
+# nativeize.member() can therefore only gain knowledge, never lose or change it. The control proves that claim by
+# diffing the layout index between the rule on and off rather than by trusting this paragraph.
+# PNX_RUN_UNIONS=0 restores pass 139's 'dropped' for the control arm.
+RUN_UNIONS_ON = (os.environ.get('PNX_RUN_UNIONS') or '1') != '0'
+_PRE178 = set()
+
+
+def decl_text(ctype, name):
+    """The one way a member declaration string is built, so a run arm and a normally emitted member agree."""
+    return '%s %s' % (ctype.rstrip('* ').strip() + (' *' if ctype.endswith('*') else ''), name)
+
+
+def run_union_plan(off, ctype, width, plain, emitted=None, owner=None):
+    """Can the candidate's bytes be covered by a RUN of members already emitted?
+
+    Pass 139 folds a member that sits inside ONE emitted member. A member that crosses a boundary has no single
+    host, and because offsets go out in order the member after it had not been emitted when the drop fired. This
+    asks the wider question: is there a chain of emitted members, starting at or before the candidate and ending
+    at or after its last byte, that the candidate fits inside? If so the chain and the candidate are two ways of
+    naming the same span, and one anonymous union can hold both.
+
+    Fail closed on every point. The candidate must be a plain integer (the claim that four bytes are also a
+    pointer at an odd offset is a different kind of statement). The chain must reach past the candidate's last
+    byte ON ITS OWN: the run's own arm lays its members out in order, so it has to be at least as wide as the
+    candidate, otherwise the union would be wider than the members it replaces and every later offset would
+    shift. A hole between chain members is allowed only because the emitter already put a `char pad_..[]` there
+    - those bytes are unnamed either way - and it must be narrow, since a wide hole is a different region rather
+    than padding. The chain spans at most 16 bytes and at most 6 members, because wider than that is a sign the
+    layout, not the naming, is wrong. With `emitted` given, any member already inside the window that is not
+    part of the chain (one pass 139 folded, or a candidate an earlier union took) refuses the plan, so two
+    unions never overlap. The candidate is deliberately NOT a chain member: it is the thing being covered.
+    Returns (start, end, [offset...]) or None.
+    """
+    if '*' in ctype or not 0 < width <= 8:
+        return None
+    end = off + width
+    _holds = [_o for _o in sorted(plain) if _o != off and _o <= off < _o + plain[_o]['w']]
+    if not _holds:
+        return None                        # nothing holds the candidate's first byte: pass 139's job, not this
+    start = _holds[0]
+    run = [start]
+    _re = start + plain[start]['w']
+    _after = [_o for _o in sorted(plain) if _o > start]
+    while _re < end:
+        _nxt = [_o for _o in _after if _o >= _re and _o not in run]
+        if not _nxt:
+            return None                    # nothing left to extend the chain with
+        _o = _nxt[0]
+        if _o - _re > 8:
+            return None                    # a wide hole is not padding, it is a different region
+        run.append(_o)
+        _re = _o + plain[_o]['w']
+        if len(run) > 6 or _re - start > 16:
+            return None
+    if not run or _re < end or _re - start > 16:
+        return None
+    if emitted is not None:
+        for _o in emitted:
+            if start <= _o < _re and _o not in run and _o != off:
+                # an offset inside the window that the chain does not own belongs to another member or another
+                # union. The one exception is an arm pass 139 folded INTO a chain member: that name lives inside
+                # the host's own union text, so it comes along with it.
+                if not owner or owner.get(_o) not in run:
+                    return None
+    return (start, _re, run)
+
+
+def render_run_union(start, end, run, ctype, name, off):
+    """Emit the two arms: the run laid out in order (with its own padding), and padding + candidate + padding.
+
+    Both arms measure exactly [start, end), which is why the struct's size and every later offset are untouched.
+    The run arm has to pad itself where the chain skipped bytes, because inside `struct { a; b; }` the members
+    abut - those gap bytes exist in the struct today only as a `char pad_..[]` the emitter inserted, and the
+    caller removes those slots when it installs the union. A chain member arrives as the TEXT that declares it,
+    which is either a plain declaration or a pass-139 union this class already emitted: nesting an anonymous
+    union inside an anonymous union keeps its members reachable at struct level, so folding a host into a run
+    loses no name. Module level for the same reason render_union is: the control puts the question to the
+    shipping renderer.
+    """
+    lines = ['union {']
+    inner, _cur = [], start
+    for (_o, _text, _w) in run:
+        if _o > _cur:
+            inner.append('uint8_t pad_%x_%x[%d];' % (_cur, _o, _o - _cur))
+        inner.append('%s;' % _text)
+        _cur = _o + _w
+    if _cur < end:
+        inner.append('uint8_t tail_%x_%x[%d];' % (_cur, end, end - _cur))
+    lines.append('        struct { %s };' % ' '.join(inner))
+    inner = []
+    if off > start:
+        inner.append('uint8_t pad_%x_%x[%d];' % (start, off, off - start))
+    inner.append('%s;' % decl_text(ctype, name))
+    _tail = end - off - c_size(ctype)
+    if _tail > 0:
+        inner.append('uint8_t tail_%x_%x[%d];' % (off, end, _tail))
+    lines.append('        struct { %s };' % ' '.join(inner))
+    lines.append('    }')
+    return '\n'.join(lines)
+
 
 def render_union(base_off, base_ctype, base_name, base_w, arms):
     # The base member keeps its own arm (that is the four-byte read the guest demonstrably makes), and every
@@ -368,6 +484,17 @@ def main():
         # PASS 139: the slots a collision can be absorbed into, keyed by the base member's offset: its index in
         # `members`, its declared text, its width, and the arms absorbed so far.
         union_groups = {}
+        # PASS 178: every member this class has emitted as a plain standalone declaration, keyed by offset: its
+        # index in `members`, its ctype, its name and its width. The run rule reads ONLY this map, so a member
+        # that was itself absorbed into a pass-139 union (and is therefore no longer a plain declaration) is not
+        # eligible to be a run arm - it is removed from here at the moment it stops being plain.
+        plain = {}
+        # PASS 178: the straddling candidates this class dropped, as (offset, ctype, width, record, unknown-row)
+        # so the post-pass can build a run union and rewrite that same row instead of adding a second one.
+        _drop178 = []
+        # PASS 178: which offsets pass 139 folded INTO a host, so the run rule knows an arm comes along with the
+        # member that contains it instead of treating it as a stranger in the window.
+        _armowner = {}
         # parent as first member, when the parent is typed and we have no field at offset 0
         parent = bases[0] if bases and 0 not in offs else None
         cur = 0
@@ -407,6 +534,8 @@ def main():
                 if UNION_MEMBERS_ON and '*' not in ctype and 0 < w <= 8:
                     for _o0 in sorted(union_groups):
                         _g = union_groups[_o0]
+                        if (cls, _o0) in _PRE178:
+                            continue       # these bytes belong to a run union now, not to a foldable member
                         if _o0 <= off and off + w <= _o0 + _g['w']:
                             _name = field_name(rec, off)[0]
                             if _name in used or _name in [a[3] for a in _g['arms']]:
@@ -416,7 +545,10 @@ def main():
                             _bc, _bn = _g['decl'].rsplit(' ', 1)
                             members[_g['i']] = (render_union(_o0, _bc.strip(), _bn.strip(), _g['w'],
                                                              _g['arms']), 'union')
+                            # it is no longer a plain declaration, so it cannot be a run arm either
+                            plain.pop(_o0, None)
                             emitted[off] = _name
+                            _armowner[off] = _o0
                             _absorbed = True
                             if off + w > cur:
                                 cur = off + w
@@ -430,8 +562,17 @@ def main():
                     # the arm inside the union IS the member; falling through here emitted it a second time
                     # (the first run of this rule produced `duplicate member 'field_0x82'` in exactly that way)
                     continue
-                unknown_rows.append([cls, '0x%x' % off, ctype, 'dropped',
-                                     'offset behind a previous member', rec['ev']])
+                # PASS 178: not a single host, so this is the straddling case. The repair cannot run HERE:
+                # offsets are emitted in order, so the member the chain needs on the far side of the candidate
+                # has not been emitted yet and the contiguity walk correctly finds a hole (measured: candidate
+                # 0x42 sees plain[...0x40] and refuses because 0x44 is not in `plain` at that moment, although it
+                # is emitted four lines later). So the drop is recorded, its UNKNOWN row is kept by reference so
+                # the post-pass below can rewrite it in place, and the plan is asked once the class is complete.
+                _row178 = [cls, '0x%x' % off, ctype, 'dropped',
+                           'offset behind a previous member', rec['ev']]
+                unknown_rows.append(_row178)
+                if RUN_UNIONS_ON:
+                    _drop178.append((off, ctype, w, rec, _row178))
                 continue
             if off > cur:
                 members.append(('char pad_%x[%d]' % (cur, off - cur), 'padding'))
@@ -439,13 +580,13 @@ def main():
             if name in used:
                 name = 'field_0x%x' % off
             used.add(name)
-            members.append(('%s %s' % (ctype.rstrip('* ').strip() + (' *' if ctype.endswith('*')
-                                                                     else ''), name),
-                            nsrc))
+            _norm178 = ctype.rstrip('* ').strip() + (' *' if ctype.endswith('*') else '')
+            members.append((decl_text(ctype, name), nsrc))
             emitted[off] = name
+            plain[off] = {'i': len(members) - 1, 'ctype': _norm178, 'name': name, 'w': w}
             # PASS 139: remember where this member went so a member that lands inside it can be folded into an
             # anonymous union here instead of being dropped below.
-            member_decl = '%s %s' % (ctype.rstrip('* ').strip() + (' *' if ctype.endswith('*') else ''), name)
+            member_decl = decl_text(ctype, name)
             if '*' not in ctype or UNION_POINTER_HOSTS:
                 union_groups[off] = {'i': len(members) - 1, 'decl': member_decl,
                                      'w': w, 'arms': []}
@@ -453,14 +594,80 @@ def main():
                 unknown_rows.append([cls, '0x%x' % off, ctype, 'named/typed with a gap',
                                      note, rec['ev']])
             cur = off + w
+        # PASS 178: the straddling repair, asked once the class is COMPLETE, which is the whole point of doing it
+        # here rather than at the drop site. `plain` now holds every member this class emitted, so the contiguity
+        # walk can see the member on the far side of the candidate. A run union replaces exactly the members it
+        # covered: their slots become inert 'removed' placeholders (the join skips them) and the union text goes
+        # at the first one, so no offset moves and the struct size is untouched. Its arms both span [start, end),
+        # and check32 asserts offsetof for the candidate name, which is reachable at struct level because the
+        # union is anonymous - the same fact passes 139 and 174 already stand on.
+        for (_off, _ctype, _w, _rec, _row) in _drop178:
+            if (cls, _off) in _PRE178 or _off in emitted:
+                continue
+            # the chain may step over a member that pass 139 already folded into an anonymous union: that host
+            # still declares exactly the bytes its base member did (every arm is padded to the base width), so it
+            # can be NESTED into this union as one arm element and lose no name. `plain` alone cannot see it, so
+            # the eligibility map for this rule is plain plus those hosts.
+            _cover = dict(plain)
+            for _o0, _g in union_groups.items():
+                if _o0 not in _cover and members[_g['i']][1] == 'union':
+                    _cover[_o0] = {'i': _g['i'], 'ctype': None, 'name': None, 'w': _g['w'],
+                                   'text': members[_g['i']][0]}
+            _plan = run_union_plan(_off, _ctype, _w, _cover, emitted, _armowner)
+            if not _plan:
+                continue
+            _rs, _re, _run = _plan
+            _name = field_name(_rec, _off)[0]
+            if _name in used or _name in [(_cover[_r].get('name') or '') for _r in _run]:
+                _name = 'field_0x%x' % _off
+            used.add(_name)
+            _idxs = [_cover[_r]['i'] for _r in _run]
+            _first = min(_idxs)
+            # everything the union now owns has to leave the struct: the chain members, and any padding slot the
+            # chain stepped over (those bytes are named inside the union's own arm, so leaving the old `char
+            # pad_..[]` in place would count them twice). Anything else in between means the window is not ours.
+            _bad = False
+            for _k in range(_first, max(_idxs) + 1):
+                if _k in _idxs or members[_k][1] in ('padding', 'removed'):
+                    continue
+                _bad = True
+                break
+            if _bad:
+                continue
+            members[_first] = (
+                render_run_union(_rs, _re,
+                                 sorted((_r, _cover[_r].get('text')
+                                         or decl_text(_cover[_r]['ctype'], _cover[_r]['name']),
+                                         _cover[_r]['w']) for _r in _run),
+                                 _ctype, _name, _off),
+                'rununion')
+            for _r in _run:
+                if _cover[_r]['i'] != _first:
+                    members[_cover[_r]['i']] = ('', 'removed')
+                _PRE178.add((cls, _r))
+                union_groups.pop(_r, None)
+                plain.pop(_r, None)
+            for _k in range(_first, max(_idxs) + 1):
+                if members[_k][1] == 'padding':
+                    members[_k] = ('', 'removed')
+            emitted[_off] = _name
+            if _re > cur:
+                cur = _re
+            _row[3] = 'recovered as a run union arm'
+            _row[4] = ('covered by the run 0x%x..0x%x: a chain of %d members this class emitted (holes between '
+                       'them were already padding), the union is their sole holder and both its arms span the '
+                       'same bytes, so no offset and no size moved; offsetof asserted in check32'
+                       % (_rs, _re, len(_run)))
         emitted_all[cls] = emitted
         total = declared_size if declared_size else cur
         if cur > total:
             total = cur
         if total > cur:
             members.append(('char tail[%d]' % (total - cur), 'tail'))
-        body = '\n'.join('    %s;' % m for m, _s in members) or '    char empty[1];'
-        srcs = sorted({s for _m, s in members if s not in ('padding', 'tail')})
+        # PASS 178: a member the run union took over is inert (kept in place only so that other structures which
+        # index `members` by position stay valid), so it must not be emitted.
+        body = '\n'.join('    %s;' % m for m, _s in members if _s != 'removed') or '    char empty[1];'
+        srcs = sorted({s for _m, s in members if s not in ('padding', 'tail', 'removed')})
         decls.append('/* class %s | fields=%d | size=%d | size_source=%s | parent=%s | '
                      'name_sources=%s | class_source=%s */\nstruct %s {\n%s\n} PANDORA_PACKED;\n'
                      % (cls, len(offs), total, size_src or 'derived(partial)', parent or '-',
