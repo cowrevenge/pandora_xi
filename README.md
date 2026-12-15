@@ -2,13 +2,13 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 0.3% judged gold on the 32-bit judge (63 gold of 419 judged there), pass rate 15.0% (gold / judged). 55 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.2% native, 1.1% judged gold on the 32-bit judge (243 gold of 929 judged there), pass rate 26.2% (gold / judged). 231 of that gold survived the sabotage control on that judge.
 
 x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #...................   0.3%  63 / 21,505  (32-bit judge; 419 rows judged there)
+judged   #...................   1.1%  243 / 21,505  (32-bit judge; 929 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,9 +25,9 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 63 |
-| of those, survived the sabotage control on THAT judge | 55 |
-| rows judged on the 32-bit judge so far | 419 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 243 |
+| of those, survived the sabotage control on THAT judge | 231 |
+| rows judged on the 32-bit judge so far | 929 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
