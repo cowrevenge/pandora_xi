@@ -1,0 +1,35 @@
+{
+ "10015bf0": {
+  "reg": "eax",
+  "use": 28,
+  "writes_before_use": [],
+  "in_reg": false,
+  "out_reg": false,
+  "decl_lines": [
+   103
+  ],
+  "verdict": "NO in_eax: the unit never declares what the guest had in that register - MISSING BINDING, stays listed"
+ },
+ "10049520": {
+  "reg": "edx",
+  "use": 5,
+  "writes_before_use": [],
+  "in_reg": false,
+  "out_reg": true,
+  "decl_lines": [
+   25
+  ],
+  "verdict": "NO in_edx: the unit never declares what the guest had in that register - MISSING BINDING, stays listed"
+ },
+ "101ccd20": {
+  "reg": "edx",
+  "use": 13,
+  "writes_before_use": [],
+  "in_reg": false,
+  "out_reg": true,
+  "decl_lines": [
+   59
+  ],
+  "verdict": "NO in_edx: the unit never declares what the guest had in that register - MISSING BINDING, stays listed"
+ }
+}
