@@ -1,0 +1,36 @@
+Pass 183: a wrapped assignment target is still an assignment target, +2 native
+
+x64 errors 0 -> 0 | native 21,046 -> 21,048 / 21,505 | judged gold 4,852 (deferred)
+
+101d6850 rendered classify-clean and died in clang:
+
+    (uint32_t)(uintptr_t)(self->field_0x5c) = (uint32_t)(0u);   error: expression is not assignable
+
+fix_cast_lvalue already had the answer - its kind=int branch DROPS the crossing, and fields.csv declares
+menu_roomlist 0x5c/0x60 int - but the line never reached it, because the rule lives in TWO places and both had
+the same blind spot: the admission test at tools/nativeize.py:8866 matched a BARE target only, and so did the
+pattern inside the function. Widening only the inner one (what pass 182 prescribed) is a no-op, which
+build/smoke183.py proved by rendering the row and finding the cast still on the left. Both now allow an optional
+"(".
+
+Two guards fail closed with an optional parenthesis: unbalanced parens are refused, and an INDEXED target is
+left alone and reported - self->field_0x5c + i = v is not an lvalue and needs pointer arithmetic, not a rule that
+was written about parentheses.
+
+Measured, not assumed (build/pop_casttarget183.py renders every NOT-installed unit through the HEAD station): of
+281, only 3 render clean at all and exactly 1 carries the shape; 0 carry the bare form. The rows this rule is for
+are the GATE-WITHDRAWN set, which the census never records - they are classify-clean and fail in clang. Two of my
+own arms were wrong before they were right: the census-entry regex required digits and so saw 44 of 281 rows
+(entries carry hex letters), and the first population arm scanned census rows, which are REFUSED rows with no
+body, and reported 0 - which looks exactly like an inert rule.
+
+Seven-arm control green (build/control_casttarget183.py, OFF = git show HEAD:tools/nativeize.py as a second
+module): attributable (OFF carries the cast, ON moves it, 2 lines), shape (2 lines changed, 0 new tells),
+predicate (6 hand-built known-answer lines PASS on / FAIL off, incl. the bare shape not regressing), can-fail
+(120 census rows identical in clean flag AND refusal), no-drift (80 installed units byte-identical), compile
+(101d6850 ok at x64 AND x86).
+
+Shipped: 101d6850 (the rule's row) and 1015a670 - recorded as a FREE SHIP, it renders clean either way and
+carries neither shape, so it is not credited here. 101a1580 withdrew at the gate with `undeclared identifier
+dest` (the comment-marker lane, next pass's target), which is not this rule failing. Units on disk 21,226 ==
+registry 21,226, no orphans; HAZARDS.csv 386,366 rows; census 282 -> 279.

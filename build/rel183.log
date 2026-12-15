@@ -1,0 +1,11 @@
+101d6850: cls=menu_roomlist          tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1015a670: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+101a1580: cls=free                   tells=[] x64=fail x86=fail include-ok=True -> WITHDRAW
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101a1580\FsHistory_setString_101a1580.c:129:5: error: use of undeclared identifier 'dest'
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101a1580\FsHistory_setString_101a1580.c:136:20: error: use of undeclared identifier 'dest'; did 
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101a1580\FsHistory_setString_101a1580.c:129:5: error: use of undeclared identifier 'dest'
+
+HAZARDS.csv kept 386345, wrote 21 fresh rows
+
+released 2 ['101d6850', '1015a670']
+listed 1 [('101a1580', 'gate')]
