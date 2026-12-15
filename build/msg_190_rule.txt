@@ -1,0 +1,33 @@
+Pass 190 rule: the seam's 'exactly one call' guard counted the frame memset as a rival call
+
+Same group (the 678-entry tail-call family inside 'clean callers whose callees are all gold'). Pass 189's seam
+produced the family's first gold (52 on the 32-bit judge), but it fired on only 448 of 678 rows, and
+build/decline190.py named the reason for the rest: my guard demanded the body contain EXACTLY ONE call
+statement, and counted things that are not rival calls - typically
+
+    memset(pnx_frame, 0, sizeof pnx_frame);        // the frame buffer the station itself emits
+    XI_GLOBAL(uint32_t, 0x103d3c88u) = (uint32_t)(0);
+
+so a unit whose only callee call IS the tail was declined ~97 times (and the 2..7-call buckets are the same
+defect with more lines).
+
+The honest requirement is about the CALLEE, not about the file: exactly one call to that callee, and it is the
+last call to it in the body - so what we route through the seam really is the tail. A rival call to ANOTHER
+installed unit appearing AFTER it still refuses the row, because then the tail is not last. Everything else is
+unchanged: pass 188's shape, the adapter must name the jmp target, that target must be a registry callee whose
+recorded name is what we call, the argument count must equal the callee's recorded positional types, and every
+type must be an integer or a pointer. PNX_TAILSEAM189=0 still restores pass 188's shim.
+
+DELIBERATELY NOT TAKEN, with the count: ~110 declines are `the body calls cow_bridge_tail_<target>` while the
+adapter names <target>. Taking a bridge apart (g, target, retaddr, npush, args[], ecx, edx, eax, cleanup) is
+the raw-call problem, not this guard - reading the push array here would be a guess that produces a wrong call,
+so it is listed here and left for its own rule with its own control.
+
+Control build/gain190.py, gated IN PROCESS with OFF = `git show HEAD:tools/nativeize.py` (that is pass 189):
+  tail rows asked 678 | GAINED 202 | LOST 0 | unchanged 476 | SHAPE violations 0 | UNEXPLAINED 0
+  no-drift over 120 installed non-tail rows: 0 moved
+The shape arm asks the shipping function (the registry record it returns decides 'seamed'), and for each gained
+row checks: the wrapper call is in the unit, the seam call is in the shim, classify is still clean, at most ONE
+esp advance, the declaration is in the header, and no other call line was disturbed.
+Regression gate before releasing: 0 of the 202 gained rows is gold on either store (67 of them have verdicts,
+none gold), so the relaxation can only add.
