@@ -11,6 +11,15 @@ A row that fails the gate keeps the file it has and is listed, never left half-w
 
 Writes exactly what install_127 writes: src/native/<class|free>/<stem>.{c,h}, build/judge_src/cow_<entry>.c,
 the registry record, and fresh HAZARDS.csv rows for the entries it touched.
+
+CALLER CLOSURE (added after pass 201). The gate above is a per-ROW test: it cannot see that an INSTALLED CALLER
+still hands the old argument list, and the tree only says so at the next full build. That break happened twice -
+pass 199 ('x64 errors 79 / too few arguments, expected N, have 3') and pass 201 (10011a00, 100149b0, 10014a30
+against callees 10014120 and 10014c90, which grew in_* machine-register inputs). So a release now also re-renders
+the units that call anything whose SIGNATURE it just moved, to a bounded depth, and reports each round. The callee
+keeps the honest signature (the vendor lift is the authority for what a function reads); the callers are brought
+up to date. The full cross-unit build afterwards is still the proof - this only means the release stops being the
+thing that silently breaks it.
 """
 import csv
 import json
@@ -52,66 +61,149 @@ def unit_files_for(entry):
     return out
 
 
+def header_on_disk(entry):
+    """the signature this entry currently publishes, '' if it has no unit yet (so a first ship is 'changed')."""
+    for p in unit_files_for(entry):
+        if p.endswith('.h'):
+            try:
+                return open(p, encoding='utf-8', errors='replace').read()
+            except OSError:
+                return ''
+    return ''
+
+
+def installed_files():
+    """(entry, path, text) for every native unit now on disk - re-read each round, since we are writing them."""
+    out = []
+    for dp, _d, fs in os.walk(os.path.join(ROOT, 'src', 'native')):
+        for f in fs:
+            if not f.endswith('.c'):
+                continue
+            m = re.search(r'_([0-9a-f]{8})\.c$', f)
+            p = os.path.join(dp, f)
+            try:
+                out.append((m.group(1) if m else None, p,
+                            open(p, encoding='utf-8', errors='replace').read()))
+            except OSError:
+                pass
+    return out
+
+
+def callers_of(entries, processed):
+    """installed rows that CALL one of `entries` by a name that entry owns (registry name, or the on-disk stem:
+    a renamed unit can leave the old spelling in a caller). One walk, one compiled alternation."""
+    if not entries:
+        return []
+    nset = set()
+    for t in entries:
+        rec = REG.get(t) or {}
+        if rec.get('name'):
+            nset.add(rec['name'])
+        for _e, _p, _t in FILES:
+            base = os.path.basename(_p)[:-2]
+            if base.endswith('_' + t):
+                nset.add(base[:-(len(t) + 1)])
+    nset = {n for n in nset if re.fullmatch(r'[A-Za-z_]\w*', n or '')}
+    if not nset:
+        print('  %d changed callees have no name a caller could use' % len(entries))
+        return []
+    hit = re.compile(r'(?<![\w])(%s)\s*\(' % '|'.join(re.escape(n) for n in sorted(nset)))
+    out = []
+    for e, _p, text in FILES:
+        if e is None or e in entries or e in processed:
+            continue
+        if hit.search(text):
+            out.append(e)
+    return sorted(set(out))
+
+
 reshipped, listed = [], []
 NEW_HAZ = []
-for e in ENTRIES:
-    text = vendor(e)
-    if not text:
-        listed.append((e, 'no lift'))
-        continue
-    del NZ.UNIT_HAZARDS[:]
-    try:
-        r = NZ.transpile(e, text, layout, names, oracle.get(e, ''), REG)
-    except Exception as ex:                                      # noqa: BLE001
-        print('%s: station raised %r' % (e, ex))
-        listed.append((e, 'exception'))
-        continue
-    if not r or not r[0]:
-        why = (r[3] if r and len(r) > 3 else '?') or '?'
-        print('%s: refused - %s' % (e, why[:100]))
-        listed.append((e, why[:90]))
-        continue
-    native, header, shim, sig = r[0], r[1], r[2], (r[4] if len(r) > 4 else None)
-    tells = BD.classify(native)
-    m = re.search(r'(?:uint32_t|void)\s+(\w+)\(', native)
-    if not m:
-        listed.append((e, 'no fname'))
-        print('%s: no function name' % e)
-        continue
-    fname, cls = m.group(1), (oracle.get(e) or '')
-    stem = '%s_%s' % (fname, e)
-    d = os.path.join(HERE, 't184w', e)
-    os.makedirs(d, exist_ok=True)
-    hp, cp = os.path.join(d, '%s.h' % stem), os.path.join(d, '%s.c' % stem)
-    open(hp, 'w', encoding='utf-8').write(header or '')
-    open(cp, 'w', encoding='utf-8').write(native)
-    st64, e64, _w = BD.compile_unit(cp, 'x64')
-    st32, e32, _w = BD.compile_unit(cp, 'x86')
-    inc = re.search(r'#include\s+"([\w.]+\.h)"', native)
-    ok = (not tells and st64 == 'ok' and st32 == 'ok' and inc and inc.group(1) == '%s.h' % stem)
-    print('%s: cls=%-20s tells=%s x64=%s x86=%s include-ok=%s -> %s'
-          % (e, cls[:20] or 'free', tells[:2], st64, st32, bool(inc and inc.group(1) == '%s.h' % stem),
-             'RESHIP' if ok else 'KEEP OLD'))
-    if not ok:
-        for x in (e64 + e32)[:2]:
-            print('     ! %s' % x[:140])
-        listed.append((e, 'gate'))
-        continue
-    reshipped.append(e)
+PROCESSED = set()
+CHANGED = set()
+QUEUE = list(ENTRIES)
+ROUNDS = 0
+FILES = installed_files()
+
+while QUEUE and ROUNDS < 6:
+    if ROUNDS:
+        print('\n--- caller round %d: %d installed caller rows must follow the new signatures ---'
+              % (ROUNDS, len(QUEUE)), flush=True)
+    batch, QUEUE = QUEUE, []
+    for e in batch:
+        if e in PROCESSED:
+            continue
+        PROCESSED.add(e)
+        text = vendor(e)
+        if not text:
+            listed.append((e, 'no lift'))
+            continue
+        was = header_on_disk(e)
+        del NZ.UNIT_HAZARDS[:]
+        try:
+            r = NZ.transpile(e, text, layout, names, oracle.get(e, ''), REG)
+        except Exception as ex:                                  # noqa: BLE001
+            print('%s: station raised %r' % (e, ex))
+            listed.append((e, 'exception'))
+            continue
+        if not r or not r[0]:
+            why = (r[3] if r and len(r) > 3 else '?') or '?'
+            print('%s: refused - %s' % (e, why[:100]))
+            listed.append((e, why[:90]))
+            continue
+        native, header, shim, sig = r[0], r[1], r[2], (r[4] if len(r) > 4 else None)
+        tells = BD.classify(native)
+        m = re.search(r'(?:uint32_t|void)\s+(\w+)\(', native)
+        if not m:
+            listed.append((e, 'no fname'))
+            print('%s: no function name' % e)
+            continue
+        fname, cls = m.group(1), (oracle.get(e) or '')
+        stem = '%s_%s' % (fname, e)
+        d = os.path.join(HERE, 't184w', e)
+        os.makedirs(d, exist_ok=True)
+        hp, cp = os.path.join(d, '%s.h' % stem), os.path.join(d, '%s.c' % stem)
+        open(hp, 'w', encoding='utf-8').write(header or '')
+        open(cp, 'w', encoding='utf-8').write(native)
+        st64, e64, _w = BD.compile_unit(cp, 'x64')
+        st32, e32, _w = BD.compile_unit(cp, 'x86')
+        inc = re.search(r'#include\s+"([\w.]+\.h)"', native)
+        ok = (not tells and st64 == 'ok' and st32 == 'ok' and inc and inc.group(1) == '%s.h' % stem)
+        print('%s: cls=%-20s tells=%s x64=%s x86=%s include-ok=%s -> %s'
+              % (e, cls[:20] or 'free', tells[:2], st64, st32,
+                 bool(inc and inc.group(1) == '%s.h' % stem), 'RESHIP' if ok else 'KEEP OLD'))
+        if not ok:
+            for x in (e64 + e32)[:2]:
+                print('     ! %s' % x[:140])
+            listed.append((e, 'gate'))
+            continue
+        reshipped.append(e)
+        if WRITE:
+            # the gate passed, so the old files may go; delete by entry suffix so a renamed function cannot orphan
+            for p in unit_files_for(e):
+                os.remove(p)
+            outdir = os.path.join(NZ.NATIVE, cls if cls else 'free')
+            os.makedirs(outdir, exist_ok=True)
+            open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header or '')
+            open(os.path.join(outdir, '%s.c' % stem), 'w', encoding='utf-8').write(native)
+            os.makedirs(NZ.JUDGE_SRC, exist_ok=True)
+            open(os.path.join(NZ.JUDGE_SRC, 'cow_%s.c' % e), 'w', encoding='utf-8').write(shim or '')
+            if sig:
+                REG[e] = sig
+            NEW_HAZ.extend([[e, c, h, 'pointer width: 32-bit guest code moved addresses in ints']
+                            for (c_ens, c, h) in NZ.UNIT_HAZARDS if c_ens == e])
+            if (not was) or (header or '') != was:
+                CHANGED.add(e)
+    ROUNDS += 1
+    FILES = installed_files()
     if WRITE:
-        # the gate passed, so the old files may go; delete by entry suffix so a renamed function cannot orphan
-        for p in unit_files_for(e):
-            os.remove(p)
-        outdir = os.path.join(NZ.NATIVE, cls if cls else 'free')
-        os.makedirs(outdir, exist_ok=True)
-        open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header or '')
-        open(os.path.join(outdir, '%s.c' % stem), 'w', encoding='utf-8').write(native)
-        os.makedirs(NZ.JUDGE_SRC, exist_ok=True)
-        open(os.path.join(NZ.JUDGE_SRC, 'cow_%s.c' % e), 'w', encoding='utf-8').write(shim or '')
-        if sig:
-            REG[e] = sig
-        NEW_HAZ.extend([[e, c, h, 'pointer width: 32-bit guest code moved addresses in ints']
-                        for (c_ens, c, h) in NZ.UNIT_HAZARDS if c_ens == e])
+        nxt = callers_of(CHANGED, PROCESSED)
+        if nxt:
+            print('  %d changed signature(s) -> %d caller row(s) queued' % (len(CHANGED), len(nxt)), flush=True)
+        CHANGED = set()
+        QUEUE = nxt
+    else:
+        break
 
 if WRITE and reshipped:
     json.dump(REG, open(REGPATH, 'w'), indent=1, sort_keys=True)
@@ -132,5 +224,5 @@ if WRITE and reshipped:
         w = csv.writer(fh)
         w.writerow(['entry', 'action'])
         w.writerows([(e, 'reshipped') for e in reshipped] + [(e, 'kept-old') for (e, _y) in listed])
-print('\nreshipped %d (of %d)' % (len(reshipped), len(ENTRIES)))
+print('\nreshipped %d (of %d asked, %d rounds)' % (len(reshipped), len(PROCESSED), ROUNDS))
 print('kept old / listed %d %s%s' % (len(listed), listed[:6], '' if WRITE else '   (dry run)'))

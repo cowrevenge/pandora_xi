@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100149b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MainFlow_fn_100149b0_100149b0.h"
+#include "LobbyThread_SendCmd6_102463e0.h"
 #include "NT_NT_SYS_modeGet_100db140.h"
 #include "WinMain_ShutdownActorsAndTables_10014c90.h"
 
@@ -25,7 +26,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x102463e0u)(0xffffffffu);
+        (LobbyThread_SendCmd6(0xffffffffu, eax, 0u, ecx, 0u, edx, 0u), 0u);
         t1 = machine_edx;
         edx = t1;
     }
@@ -39,7 +40,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x103601bcu))), &pnx_callee_eax), 0u);
     t2 = machine_edx;
-    t3 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), t2, &pnx_callee_eax), 0u);
+    t3 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, t2, 0u, 0u, &pnx_callee_eax), 0u);
     if ((uint8_t)t3 != 0u)
     {
         eax = t3;

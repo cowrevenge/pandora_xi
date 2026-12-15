@@ -3427,7 +3427,7 @@ E_100120e3:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
 
-    t89 = (MainFlow_open_item_data_and_picture(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t89 = (MainFlow_open_item_data_and_picture(eax, 0u, ecx, edi, edx, 0u, 0u, &pnx_callee_eax), 0u);
     t90 = machine_edx;
     eax = t89;
     edx = t90;

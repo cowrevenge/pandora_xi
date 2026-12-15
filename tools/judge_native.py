@@ -205,9 +205,14 @@ def link_files_for(entry):
     if not unit or not entry:
         return files
     try:
-        if 'pnx_tail_' not in open(unit, encoding='utf-8', errors='replace').read():
-            return files
+        _u201 = open(unit, encoding='utf-8', errors='replace').read()
     except OSError:
+        return files
+    # PASS 201: pass 189 introduced `pnx_tail_`; pass 201 added `pnx_call_` for ordinary calls. Either
+    # wrapper means the callee is named only in the shim, so the shim (which #includes the unit .c) is the
+    # TU that must be compiled - otherwise the call is unresolved and the row is booked link_error for a
+    # prover gap, not a unit defect.
+    if 'pnx_tail_' not in _u201 and 'pnx_call_' not in _u201:
         return files
     shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % entry)
     if not os.path.exists(shim):

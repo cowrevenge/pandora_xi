@@ -6,10 +6,18 @@
 #include "registry_save_pad_config_noop_helper_10017d40.h"
 #include "registry_save_pad_config_shared_step_10018fc0.h"
 #include "registry_save_pad_config_step_mbstowcs_10019060.h"
+#include "registry_save_pad_config_step_strtok_10005490.h"
+#include "registry_save_pad_config_step_strtok_a_10005320.h"
+#include "registry_save_pad_config_step_strtok_b_10005130.h"
 
 void registry_save_pad_config(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[412];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 372;
@@ -93,7 +101,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-304), (uint32_t)(0u));
         t5 = (XI_GLOBAL(uint32_t, 0x10455c20u));
         xi_st32(pnx_sp0 + (292), xi_ld32(pnx_sp0 + (-292)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10005490u)(0u, 0u, arg1);
+        t6 = (registry_save_pad_config_step_strtok(0u, 0u, arg1, eax, t5, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t7 = in_ecx;
         t8 = in_edx;
         xi_st32(pnx_sp0 + (-296), (uint32_t)(0x1034f430u));
@@ -114,7 +122,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-300), (uint32_t)(0x100u));
         xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
         xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-292)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10005490u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u, arg1);
+        (registry_save_pad_config_step_strtok((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u, arg1, 0x100u, (XI_GLOBAL(uint32_t, 0x10455c20u)), t4, 0u, t4, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     eax = 0u;
@@ -150,7 +158,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-300), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     *out_ebp = arg1;
     xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-292)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10005130u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u);
+    (registry_save_pad_config_step_strtok_b((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u, 0u, eax, 0u, 0u, ecx, edi, edx, 0u, 0u, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_10002952: ;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     eax = 0u;
@@ -187,7 +195,7 @@ L_10002952: ;
     xi_st32(pnx_sp0 + (-296), (uint32_t)(0x100u));
     xi_st32(pnx_sp0 + (-300), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-292)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10005320u)((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u);
+    (registry_save_pad_config_step_strtok_a((uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x100u, 0u, t18, 0u, in_ecx, edi, in_edx, 0u, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_100029cf: ;
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-272), (uint32_t)((XI_GLOBAL(uint32_t, 0x1034a11cu))));
     xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-276), (uint32_t)((XI_GLOBAL(uint32_t, 0x1034a118u))));
@@ -253,7 +261,7 @@ L_10002936: ;
     *out_edx = edx;
     t11 = (XI_GLOBAL(uint32_t, 0x10455c20u));
     xi_st32(pnx_sp0 + (292), xi_ld32(pnx_sp0 + (-292)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10005130u)(0u, 0u);
+    t12 = (registry_save_pad_config_step_strtok_b(0u, 0u, 0u, eax, 0u, 0u, ecx, edi, edx, 0u, 0u, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t13 = in_ecx;
     t14 = in_edx;
     xi_st32(pnx_sp0 + (-296), (uint32_t)(0x1034f3dcu));
@@ -267,7 +275,7 @@ L_100029b3: ;
     *out_edx = edx;
     t19 = (XI_GLOBAL(uint32_t, 0x10455c20u));
     xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-292)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10005320u)(0u, 0u);
+    t20 = (registry_save_pad_config_step_strtok_a(0u, 0u, 0u, eax, 0u, in_ecx, edi, in_edx, 0u, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t21 = in_ecx;
     t22 = in_edx;
     xi_st32(pnx_sp0 + (-296), (uint32_t)(0x1034f380u));

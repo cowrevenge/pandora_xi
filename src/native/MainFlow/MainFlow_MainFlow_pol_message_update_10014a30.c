@@ -39,7 +39,7 @@ uint32_t eax;
     return 0;
 L_10014a43: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), in_edx, &pnx_callee_eax), 0u);
+    t8 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, 0u, &pnx_callee_eax), 0u);
     if ((uint8_t)t8 == 0u)
     {
         eax = t8;

@@ -75,7 +75,7 @@ E_100013c0:
     xi_st32(self + (0), (uint32_t)(0x103295a0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), eax, (XI_GLOBAL(uint32_t, 0x104568fcu)), edx, &pnx_callee_eax), 0u);
+    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), eax, 0u, 0u, (XI_GLOBAL(uint32_t, 0x104568fcu)), edi, edx, 0u, 0u, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x104568fcu)) == 0u)
     {
