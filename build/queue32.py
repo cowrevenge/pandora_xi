@@ -70,7 +70,13 @@ def units_on_disk():
 def pool(have):
     mode = os.environ.get('XPOOL', 'todo')
     if mode.endswith('.json') and os.path.isfile(os.path.join(HERE, mode)):
-        return sorted(json.load(open(os.path.join(HERE, mode), encoding='utf-8')))
+        rows = sorted(json.load(open(os.path.join(HERE, mode), encoding='utf-8')))
+        # filter by what the store already holds. The file is a PLAN, not a queue position: without this a
+        # restart re-asks the rows it already judged (it burned 330 rows of work and reported no growth,
+        # because the printed 'judged' count and the pool both ignored the store). XREFRESH=1 re-asks anyway.
+        if os.environ.get('XREFRESH', '') != '1':
+            rows = [e for e in rows if e not in have]
+        return rows
     u = units_on_disk()                                # only rows we can actually judge
     if mode == 'changed':
         import hashlib

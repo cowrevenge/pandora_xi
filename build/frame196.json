@@ -1,0 +1,2981 @@
+[
+ {
+  "entry": "1000d8f0",
+  "loc": 15,
+  "blocks": "0/17",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "cpu_do_malloc_wrapper_inner_step_b"
+ },
+ {
+  "entry": "1000d920",
+  "loc": 15,
+  "blocks": "0/19",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "cpu_do_malloc_wrapper_inner_step_a"
+ },
+ {
+  "entry": "101c47b0",
+  "loc": 18,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngSubmitPath3F4Kind1"
+ },
+ {
+  "entry": "101c47c0",
+  "loc": 18,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "XiFileManager_XiFileManager_forward_b"
+ },
+ {
+  "entry": "1000d950",
+  "loc": 19,
+  "blocks": "0/12",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_1000d950"
+ },
+ {
+  "entry": "1000de00",
+  "loc": 19,
+  "blocks": "0/12",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "call_CoTaskMemAlloc"
+ },
+ {
+  "entry": "10019590",
+  "loc": 19,
+  "blocks": "0/15",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiTimerLow_CXiTimerLow_GetElapsed"
+ },
+ {
+  "entry": "101c46f0",
+  "loc": 19,
+  "blocks": "2/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "XiFileManager_readUserFile"
+ },
+ {
+  "entry": "101c4790",
+  "loc": 19,
+  "blocks": "2/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngSubmitPathKind1"
+ },
+ {
+  "entry": "101c47a0",
+  "loc": 19,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngSubmitPath2F4Kind1"
+ },
+ {
+  "entry": "101c48e0",
+  "loc": 19,
+  "blocks": "2/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngQueuePathKind3"
+ },
+ {
+  "entry": "101c48f0",
+  "loc": 19,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngQueuePath2F4Kind3"
+ },
+ {
+  "entry": "101c4920",
+  "loc": 19,
+  "blocks": "2/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngSubmitPathKind3"
+ },
+ {
+  "entry": "101c4930",
+  "loc": 19,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngSubmitPath2F4Kind3"
+ },
+ {
+  "entry": "101c46d0",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "XiFileManager_readFile"
+ },
+ {
+  "entry": "101c46e0",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "XiFileManager_fn_101c46e0"
+ },
+ {
+  "entry": "101c4a10",
+  "loc": 20,
+  "blocks": "2/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngFindFileNumKind1"
+ },
+ {
+  "entry": "10327540",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_string_Copy_eh_handler"
+ },
+ {
+  "entry": "1032756e",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_ctor_eh_handler"
+ },
+ {
+  "entry": "103275d0",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_dtor_eh_handler"
+ },
+ {
+  "entry": "103275f3",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_GetMediaPositionInterface_"
+ },
+ {
+  "entry": "10327608",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_Stop_eh_handler"
+ },
+ {
+  "entry": "10327628",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_Pause_eh_handler"
+ },
+ {
+  "entry": "10327648",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_Run_eh_handler"
+ },
+ {
+  "entry": "10327673",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_GetPin_eh_handler"
+ },
+ {
+  "entry": "10327688",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_GetCurrentSample_eh_handle"
+ },
+ {
+  "entry": "103276b0",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_PrepareReceive_eh_handler"
+ },
+ {
+  "entry": "103276f8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_ClearPendingSample_eh_hand"
+ },
+ {
+  "entry": "10327718",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_TimerCallback_eh_handler"
+ },
+ {
+  "entry": "10327738",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_NotifyEndOfStream_eh_handl"
+ },
+ {
+  "entry": "10327758",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_StartStreaming_eh_handler"
+ },
+ {
+  "entry": "10327778",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_StopStreaming_eh_handler"
+ },
+ {
+  "entry": "10327798",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_SendRepaint_eh_handler"
+ },
+ {
+  "entry": "103277b8",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseRenderer_OnDisplayChange_eh_handler"
+ },
+ {
+  "entry": "103277e0",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CRendererInputPin_EndOfStream_eh_handler"
+ },
+ {
+  "entry": "10327800",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CRendererInputPin_BeginFlush_eh_handler"
+ },
+ {
+  "entry": "10327820",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CRendererInputPin_EndFlush_eh_handler"
+ },
+ {
+  "entry": "10327840",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CRendererInputPin_Receive_eh_handler"
+ },
+ {
+  "entry": "10327858",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseVideoRenderer_ctor_eh_handler"
+ },
+ {
+  "entry": "10327878",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseVideoRenderer_GetStdDev_eh_handler"
+ },
+ {
+  "entry": "10327938",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseFilter_SetSyncSource_eh_handler"
+ },
+ {
+  "entry": "10327958",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseFilter_GetSyncSource_eh_handler"
+ },
+ {
+  "entry": "10327978",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseFilter_Stop_eh_handler"
+ },
+ {
+  "entry": "10327998",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseFilter_Pause_eh_handler"
+ },
+ {
+  "entry": "103279b8",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseFilter_Run_eh_handler"
+ },
+ {
+  "entry": "103279f8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseFilter_FindPin_eh_handler"
+ },
+ {
+  "entry": "10327a18",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseFilter_JoinFilterGraph_eh_handler"
+ },
+ {
+  "entry": "10327a3b",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CEnumPins_ctor_eh_handler"
+ },
+ {
+  "entry": "10327a5b",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CEnumPins_dtor_eh_handler"
+ },
+ {
+  "entry": "10327a7b",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CEnumPins_Clone_eh_handler"
+ },
+ {
+  "entry": "10327b23",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBasePin_dtor_eh_handler"
+ },
+ {
+  "entry": "10327b38",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBasePin_Connect_eh_handler"
+ },
+ {
+  "entry": "10327b58",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBasePin_ReceiveConnection_eh_handler"
+ },
+ {
+  "entry": "10327b78",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBasePin_Disconnect_eh_handler"
+ },
+ {
+  "entry": "10327b98",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBasePin_ConnectionMediaType_eh_handler"
+ },
+ {
+  "entry": "10327bd8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseInputPin_dtor_eh_handler"
+ },
+ {
+  "entry": "10327bf8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseInputPin_GetAllocator_eh_handler"
+ },
+ {
+  "entry": "10327c18",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseInputPin_NotifyAllocator_eh_handler"
+ },
+ {
+  "entry": "10327c46",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CDynamicOutputPin_ctor_eh_handler"
+ },
+ {
+  "entry": "10327c58",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CDynamicOutputPin_Disconnect_eh_handler"
+ },
+ {
+  "entry": "10327c78",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CDynamicOutputPin_block_sync_eh_handler"
+ },
+ {
+  "entry": "10327c98",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CDynamicOutputPin_StartUsingOutputPin_eh"
+ },
+ {
+  "entry": "10327cd8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CDynamicOutputPin_change_media_type_eh_h"
+ },
+ {
+  "entry": "10327d1f",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseAllocator_dtor_eh_handler"
+ },
+ {
+  "entry": "10327d38",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseAllocator_ReleaseBuffer_eh_handler"
+ },
+ {
+  "entry": "10327d58",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseAllocator_SetNotify_eh_handler"
+ },
+ {
+  "entry": "10327d78",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseAllocator_Commit_eh_handler"
+ },
+ {
+  "entry": "10327d98",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CBaseAllocator_Decommit_eh_handler"
+ },
+ {
+  "entry": "10327dd8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CMemAllocator_Alloc_eh_handler"
+ },
+ {
+  "entry": "10327df8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CMemAllocator_dtor_eh_handler"
+ },
+ {
+  "entry": "10327e26",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CMsgThread_dtor_eh_handler"
+ },
+ {
+  "entry": "10327e38",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CMsgThread_GetThreadMsg_eh_handler"
+ },
+ {
+  "entry": "10327e78",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CUnknown_dtor_eh_handler"
+ },
+ {
+  "entry": "10327eb8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CRendererPosPassThru_dtor_eh_handler"
+ },
+ {
+  "entry": "10327ed8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CRendererPosPassThru_RegisterMediaTime_e"
+ },
+ {
+  "entry": "10327ef8",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CRendererPosPassThru_GetMediaTime_eh_han"
+ },
+ {
+  "entry": "10327f2e",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CDeferredCommand_ctor_eh_handler"
+ },
+ {
+  "entry": "10327f81",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_ctor_eh_handler"
+ },
+ {
+  "entry": "10327fbc",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_dtor_eh_handler"
+ },
+ {
+  "entry": "10327fe3",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_New_eh_handler"
+ },
+ {
+  "entry": "10327ff8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_Insert_eh_handler"
+ },
+ {
+  "entry": "10328018",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_Remove_eh_handler"
+ },
+ {
+  "entry": "10328038",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_SetSyncSource_eh_handler"
+ },
+ {
+  "entry": "10328058",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_Run_eh_handler"
+ },
+ {
+  "entry": "10328078",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_EndRun_eh_handler"
+ },
+ {
+  "entry": "10328098",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CCmdQueue_GetDueCommand_eh_handler"
+ },
+ {
+  "entry": "103280db",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CGenericList_dtor_eh_handler"
+ },
+ {
+  "entry": "1032810f",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "SaveVolumeToFile_eh_handler"
+ },
+ {
+  "entry": "1032814c",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "SaveTextureToFile_eh_handler"
+ },
+ {
+  "entry": "10328161",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CreateTextureFromFileInMemoryEx_eh_handl"
+ },
+ {
+  "entry": "1032817b",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXImage_Save_eh_handler"
+ },
+ {
+  "entry": "103281a3",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltTriangle3D_eh_handler"
+ },
+ {
+  "entry": "103281b7",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltCopy_eh_handler"
+ },
+ {
+  "entry": "103281d5",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltNone_eh_handler"
+ },
+ {
+  "entry": "103281f3",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltPoint_eh_handler"
+ },
+ {
+  "entry": "1032821b",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltBox2D_eh_handler"
+ },
+ {
+  "entry": "10328243",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltBox3D_eh_handler"
+ },
+ {
+  "entry": "10328261",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltLinear2D_eh_handler"
+ },
+ {
+  "entry": "1032827f",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltLinear3D_eh_handler"
+ },
+ {
+  "entry": "103282a7",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXBlt_BltTriangle2D_eh_handler"
+ },
+ {
+  "entry": "103282b9",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXCodecDXT_dtor_eh_handler"
+ },
+ {
+  "entry": "103282e1",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXCodec_ConvertFrom_eh_handler"
+ },
+ {
+  "entry": "103282fd",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXCodecYUV_ctor_eh_handler"
+ },
+ {
+  "entry": "10328311",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXCodecDXT_Decode_eh_handler"
+ },
+ {
+  "entry": "10328323",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXCodecYUV_dtor_eh_handler"
+ },
+ {
+  "entry": "1032849f",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXCodec_Create_eh_handler"
+ },
+ {
+  "entry": "103284a9",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "D3DX_isSSEprocessor_eh_handler"
+ },
+ {
+  "entry": "10328508",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXAssembler_ctor_eh_handler"
+ },
+ {
+  "entry": "10328567",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXAssembler_dtor_eh_handler"
+ },
+ {
+  "entry": "10328585",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CD3DXAssembler_Assemble_eh_handler"
+ },
+ {
+  "entry": "103285ac",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_Xlen_eh_handler"
+ },
+ {
+  "entry": "103285c0",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_logic_error_ctor_eh_handler"
+ },
+ {
+  "entry": "103285d4",
+  "loc": 20,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_logic_error_dtor_eh_handler"
+ },
+ {
+  "entry": "103285e8",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_logic_error_copy_ctor_eh_handler"
+ },
+ {
+  "entry": "103285fc",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_length_error_dtor_eh_handler"
+ },
+ {
+  "entry": "10328610",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_Xran_eh_handler"
+ },
+ {
+  "entry": "10328624",
+  "loc": 20,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "std_out_of_range_dtor_eh_handler"
+ },
+ {
+  "entry": "10070ad0",
+  "loc": 21,
+  "blocks": "0/4",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CMoProcessor_fn_10070ad0"
+ },
+ {
+  "entry": "101c4940",
+  "loc": 21,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "TextInputFiles_FileMngSubmitPath3F4Kind3"
+ },
+ {
+  "entry": "10017bf0",
+  "loc": 22,
+  "blocks": "9/13",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "SetLocate_6SPoint"
+ },
+ {
+  "entry": "10008e70",
+  "loc": 23,
+  "blocks": "8/11",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CApp_ctor_inner_step_inner_step"
+ },
+ {
+  "entry": "1000a550",
+  "loc": 23,
+  "blocks": "0/18",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000a550"
+ },
+ {
+  "entry": "10019030",
+  "loc": 23,
+  "blocks": "0/22",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Shader_do__snprintf_shared_step"
+ },
+ {
+  "entry": "10070020",
+  "loc": 23,
+  "blocks": "0/6",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CMoProcessor_fn_10070020"
+ },
+ {
+  "entry": "10070e40",
+  "loc": 23,
+  "blocks": "0/6",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CMoProcessor_fn_10070e40"
+ },
+ {
+  "entry": "10136430",
+  "loc": 24,
+  "blocks": "0/10",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "NpcDialogueMenu_dtor"
+ },
+ {
+  "entry": "1013a320",
+  "loc": 25,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CTkHelp_SetHelpString"
+ },
+ {
+  "entry": "101815b0",
+  "loc": 25,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "VCalibrate2_fn_101815b0"
+ },
+ {
+  "entry": "101c4950",
+  "loc": 25,
+  "blocks": "3/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "XiFileManager_copyFileToHost"
+ },
+ {
+  "entry": "101c4d20",
+  "loc": 25,
+  "blocks": "2/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "XiFileManager_fn_101c4d20"
+ },
+ {
+  "entry": "10181590",
+  "loc": 26,
+  "blocks": "0/3",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "KO_LineCollision_PfPfiii_10181590"
+ },
+ {
+  "entry": "100027f0",
+  "loc": 27,
+  "blocks": "0/11",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "AppMainLoopSubB_deleting_dtor_inner_step"
+ },
+ {
+  "entry": "10009ea0",
+  "loc": 27,
+  "blocks": "0/20",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_10009ea0"
+ },
+ {
+  "entry": "10009ee0",
+  "loc": 27,
+  "blocks": "0/20",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_10009ee0"
+ },
+ {
+  "entry": "1000feb0",
+  "loc": 27,
+  "blocks": "0/11",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DebugHandler10"
+ },
+ {
+  "entry": "1000a070",
+  "loc": 28,
+  "blocks": "0/18",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000a070"
+ },
+ {
+  "entry": "10019000",
+  "loc": 28,
+  "blocks": "0/16",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Shader_do__snprintf_shared_step_a"
+ },
+ {
+  "entry": "10009e20",
+  "loc": 29,
+  "blocks": "0/20",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_10009e20"
+ },
+ {
+  "entry": "10009e60",
+  "loc": 29,
+  "blocks": "0/20",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_PushRenderTargetTexture_wrapper"
+ },
+ {
+  "entry": "10010100",
+  "loc": 29,
+  "blocks": "0/10",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAppClassFactory_global_state_small"
+ },
+ {
+  "entry": "100194f0",
+  "loc": 30,
+  "blocks": "0/18",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiTimerLow_fn_100194f0"
+ },
+ {
+  "entry": "10009680",
+  "loc": 31,
+  "blocks": "0/18",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_virtual_call_small"
+ },
+ {
+  "entry": "1000a360",
+  "loc": 31,
+  "blocks": "0/18",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_virtual_call_small"
+ },
+ {
+  "entry": "1000a4f0",
+  "loc": 31,
+  "blocks": "0/24",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000a4f0"
+ },
+ {
+  "entry": "1000ec90",
+  "loc": 31,
+  "blocks": "9/12",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "call_RegCloseKey"
+ },
+ {
+  "entry": "100151a0",
+  "loc": 31,
+  "blocks": "0/22",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "YmDB_SetCamera_P15YmCameraManager"
+ },
+ {
+  "entry": "10015f50",
+  "loc": 31,
+  "blocks": "5/13",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "XiExit"
+ },
+ {
+  "entry": "10003040",
+  "loc": 32,
+  "blocks": "5/13",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_DestroyD3DHolder"
+ },
+ {
+  "entry": "100150d0",
+  "loc": 32,
+  "blocks": "0/14",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "YmDB_set_camera_from_manager"
+ },
+ {
+  "entry": "10019490",
+  "loc": 32,
+  "blocks": "0/16",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiTimerLow_ctor"
+ },
+ {
+  "entry": "1001b7d0",
+  "loc": 32,
+  "blocks": "11/16",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzResfList_KzResfList_release_owned"
+ },
+ {
+  "entry": "10015360",
+  "loc": 33,
+  "blocks": "5/17",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_InitScene_shared_step"
+ },
+ {
+  "entry": "10018b00",
+  "loc": 33,
+  "blocks": "11/16",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "OpeningSubtitleSubA_wraps_ReleaseChain"
+ },
+ {
+  "entry": "101201c0",
+  "loc": 33,
+  "blocks": "0/16",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "tail",
+  "name": "CTkObList_ctor_wrapper_shared_step"
+ },
+ {
+  "entry": "10008ea0",
+  "loc": 34,
+  "blocks": "9/16",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Frame_Render_step_sys_get_frame_delta_cl"
+ },
+ {
+  "entry": "10008ed0",
+  "loc": 34,
+  "blocks": "9/16",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DirectInput_ApplyRumble_inner_step"
+ },
+ {
+  "entry": "10008f00",
+  "loc": 34,
+  "blocks": "9/14",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Frame_Render_step_sys_get_frame_delta_cl"
+ },
+ {
+  "entry": "100141c0",
+  "loc": 34,
+  "blocks": "0/20",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Game_InGameSubState0"
+ },
+ {
+  "entry": "1000ed20",
+  "loc": 35,
+  "blocks": "0/28",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys_inner_"
+ },
+ {
+  "entry": "10015490",
+  "loc": 35,
+  "blocks": "0/27",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "YmDB_set_perspective_projection"
+ },
+ {
+  "entry": "10009dc0",
+  "loc": 36,
+  "blocks": "0/20",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_10009dc0"
+ },
+ {
+  "entry": "10014c60",
+  "loc": 36,
+  "blocks": "5/14",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Camera_wraps_DeleteLowPriority"
+ },
+ {
+  "entry": "10014cb0",
+  "loc": 36,
+  "blocks": "5/14",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAtelIdleTask_class_name"
+ },
+ {
+  "entry": "10019430",
+  "loc": 36,
+  "blocks": "0/26",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiTimer_CXiTimer_get_elapsed_ticks"
+ },
+ {
+  "entry": "1000e0a0",
+  "loc": 37,
+  "blocks": "16/20",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DebugHandler1"
+ },
+ {
+  "entry": "10016f10",
+  "loc": 37,
+  "blocks": "5/12",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "main_inner_step_b"
+ },
+ {
+  "entry": "10002e80",
+  "loc": 40,
+  "blocks": "0/13",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_ApplyAspectScale"
+ },
+ {
+  "entry": "1000fe50",
+  "loc": 41,
+  "blocks": "25/30",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAppClassFactory_CreateInstance"
+ },
+ {
+  "entry": "1001b1f0",
+  "loc": 41,
+  "blocks": "15/26",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMotionQueList_NotifyAll"
+ },
+ {
+  "entry": "1000e070",
+  "loc": 42,
+  "blocks": "14/23",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_1000e070"
+ },
+ {
+  "entry": "10019550",
+  "loc": 43,
+  "blocks": "0/19",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiTimerLow_CXiTimerLow_GetFrameRate"
+ },
+ {
+  "entry": "1001a8c0",
+  "loc": 43,
+  "blocks": "12/12",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMotionQue_dtor"
+ },
+ {
+  "entry": "10004cc0",
+  "loc": 44,
+  "blocks": "13/24",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_10004cc0"
+ },
+ {
+  "entry": "10004d00",
+  "loc": 44,
+  "blocks": "13/24",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_10004d00"
+ },
+ {
+  "entry": "10004d40",
+  "loc": 44,
+  "blocks": "13/24",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_10004d40"
+ },
+ {
+  "entry": "1000f320",
+  "loc": 44,
+  "blocks": "0/30",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys_inner_"
+ },
+ {
+  "entry": "100096b0",
+  "loc": 45,
+  "blocks": "0/33",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_100096b0"
+ },
+ {
+  "entry": "1001b360",
+  "loc": 47,
+  "blocks": "8/19",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMotionQueList_IsExistZombiQue"
+ },
+ {
+  "entry": "10019530",
+  "loc": 48,
+  "blocks": "0/11",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "frame_global_state_small"
+ },
+ {
+  "entry": "10009870",
+  "loc": 49,
+  "blocks": "26/43",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_10009870"
+ },
+ {
+  "entry": "1001d8e0",
+  "loc": 49,
+  "blocks": "0/37",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CMoBpRes_find_texture_by_name_shared_ste"
+ },
+ {
+  "entry": "1000add0",
+  "loc": 50,
+  "blocks": "0/28",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_float_math_routine"
+ },
+ {
+  "entry": "1001a760",
+  "loc": 51,
+  "blocks": "19/49",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzObject_do_GetMotStop"
+ },
+ {
+  "entry": "10001c40",
+  "loc": 52,
+  "blocks": "0/21",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CApp_start_worker_thread"
+ },
+ {
+  "entry": "100196e0",
+  "loc": 53,
+  "blocks": "21/21",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CYyBlendQue_CYyBlendQue_ctor_alt"
+ },
+ {
+  "entry": "1000c050",
+  "loc": 55,
+  "blocks": "0/24",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "debug_print_value"
+ },
+ {
+  "entry": "1000df30",
+  "loc": 55,
+  "blocks": "12/37",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "cpu_do_malloc_wrapper_inner_step"
+ },
+ {
+  "entry": "100149b0",
+  "loc": 55,
+  "blocks": "0/31",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "MainFlow_fn_100149b0"
+ },
+ {
+  "entry": "100087d0",
+  "loc": 58,
+  "blocks": "18/29",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Input_SetActive"
+ },
+ {
+  "entry": "10001bb0",
+  "loc": 60,
+  "blocks": "0/22",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_CreateInputSystem"
+ },
+ {
+  "entry": "1000a0a0",
+  "loc": 60,
+  "blocks": "0/84",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_InitCubeMapTextures_shared_step_inne"
+ },
+ {
+  "entry": "1000e030",
+  "loc": 62,
+  "blocks": "0/26",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_1000e030"
+ },
+ {
+  "entry": "1001b230",
+  "loc": 63,
+  "blocks": "12/56",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CYyMotionQue_SampleInto"
+ },
+ {
+  "entry": "100106c0",
+  "loc": 64,
+  "blocks": "7/18",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAtelIdleTask_OnMove"
+ },
+ {
+  "entry": "1000b3f0",
+  "loc": 65,
+  "blocks": "0/38",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_do_CopyName16"
+ },
+ {
+  "entry": "100175e0",
+  "loc": 65,
+  "blocks": "11/32",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Shader_do__snprintf_shared_step_a_wrappe"
+ },
+ {
+  "entry": "10018e90",
+  "loc": 65,
+  "blocks": "17/26",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Shader_forward_indirect_shared_step"
+ },
+ {
+  "entry": "10019300",
+  "loc": 65,
+  "blocks": "0/39",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiTimer_CXiTimer_start_high_resolution"
+ },
+ {
+  "entry": "10009f20",
+  "loc": 66,
+  "blocks": "0/96",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_10009f20"
+ },
+ {
+  "entry": "100193b0",
+  "loc": 66,
+  "blocks": "0/40",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiTimer_CXiTimer_update_high_resolution"
+ },
+ {
+  "entry": "10001e30",
+  "loc": 67,
+  "blocks": "8/32",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "main_forward_helper_inner_step"
+ },
+ {
+  "entry": "1001b820",
+  "loc": 68,
+  "blocks": "17/23",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzAfterImage_dtor"
+ },
+ {
+  "entry": "100030c0",
+  "loc": 69,
+  "blocks": "15/26",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_virtual_call_routine"
+ },
+ {
+  "entry": "10008770",
+  "loc": 69,
+  "blocks": "9/26",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DirectInput_ReleaseDevice"
+ },
+ {
+  "entry": "10009780",
+  "loc": 69,
+  "blocks": "11/31",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_10009780"
+ },
+ {
+  "entry": "1000ff70",
+  "loc": 69,
+  "blocks": "0/27",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAppClassFactory_AddRef"
+ },
+ {
+  "entry": "1000da80",
+  "loc": 71,
+  "blocks": "0/36",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_1000da80"
+ },
+ {
+  "entry": "1001b0b0",
+  "loc": 71,
+  "blocks": "10/29",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMotionQueList_KzMotionQueList_remove_b"
+ },
+ {
+  "entry": "10017590",
+  "loc": 72,
+  "blocks": "14/32",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "registry_create_ffxi_key_wrapper_wrapper"
+ },
+ {
+  "entry": "1000de20",
+  "loc": 73,
+  "blocks": "0/39",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_1000de20"
+ },
+ {
+  "entry": "100180d0",
+  "loc": 73,
+  "blocks": "0/37",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "ErrorReport_DispatchErrorCode"
+ },
+ {
+  "entry": "1001d170",
+  "loc": 73,
+  "blocks": "27/33",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "ModelTranslucent_Construct"
+ },
+ {
+  "entry": "1001d1f0",
+  "loc": 73,
+  "blocks": "21/37",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CYyModel_Destructor_shared_step_b"
+ },
+ {
+  "entry": "10015b80",
+  "loc": 74,
+  "blocks": "0/44",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_copy_block_string_scan_routine"
+ },
+ {
+  "entry": "1000bb30",
+  "loc": 75,
+  "blocks": "0/36",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_virtual_call_routine"
+ },
+ {
+  "entry": "10014170",
+  "loc": 75,
+  "blocks": "6/22",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_DispatchSubState"
+ },
+ {
+  "entry": "10001c80",
+  "loc": 80,
+  "blocks": "12/25",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CApp_CApp_start_main_loop_flag"
+ },
+ {
+  "entry": "10014220",
+  "loc": 80,
+  "blocks": "0/41",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_InitCamera"
+ },
+ {
+  "entry": "1001b890",
+  "loc": 80,
+  "blocks": "0/64",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzAfterImage_KzAfterImage_init_trail"
+ },
+ {
+  "entry": "1001d0a0",
+  "loc": 81,
+  "blocks": "0/29",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Model_CreateTranslucentTargets"
+ },
+ {
+  "entry": "1001ac50",
+  "loc": 82,
+  "blocks": "0/32",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMotionQueList_KzMotionQueList_append_s"
+ },
+ {
+  "entry": "1000f370",
+  "loc": 86,
+  "blocks": "0/57",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys_inner_"
+ },
+ {
+  "entry": "100089d0",
+  "loc": 87,
+  "blocks": "15/73",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DirectInput_PollMouse"
+ },
+ {
+  "entry": "10008e10",
+  "loc": 87,
+  "blocks": "6/31",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "xinput_load_functions"
+ },
+ {
+  "entry": "1000a3b0",
+  "loc": 87,
+  "blocks": "0/66",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000a3b0"
+ },
+ {
+  "entry": "10016150",
+  "loc": 87,
+  "blocks": "0/32",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "YmSoundElem_init_globals_wrapper"
+ },
+ {
+  "entry": "1000fee0",
+  "loc": 88,
+  "blocks": "6/46",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAppClassFactory_global_state_virtual_ca"
+ },
+ {
+  "entry": "1000ffb0",
+  "loc": 89,
+  "blocks": "0/44",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAppClassFactory_Release"
+ },
+ {
+  "entry": "10008d90",
+  "loc": 91,
+  "blocks": "9/48",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "XInput_ProbeDll"
+ },
+ {
+  "entry": "100142b0",
+  "loc": 92,
+  "blocks": "0/35",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAtelIdleTask_ctor"
+ },
+ {
+  "entry": "1000a5a0",
+  "loc": 93,
+  "blocks": "0/77",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000a5a0"
+ },
+ {
+  "entry": "1000cf20",
+  "loc": 93,
+  "blocks": "0/35",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000cf20"
+ },
+ {
+  "entry": "10004a10",
+  "loc": 94,
+  "blocks": "10/34",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "evb_open_zsu_file"
+ },
+ {
+  "entry": "10001000",
+  "loc": 95,
+  "blocks": "0/45",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "game_global_state_routine"
+ },
+ {
+  "entry": "1000ecb0",
+  "loc": 95,
+  "blocks": "0/41",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys_inner_"
+ },
+ {
+  "entry": "1000fdc0",
+  "loc": 97,
+  "blocks": "0/55",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_global_state_virtual_call_routine_a"
+ },
+ {
+  "entry": "10018ee0",
+  "loc": 97,
+  "blocks": "0/49",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "registry_create_ffxi_key"
+ },
+ {
+  "entry": "1000bf30",
+  "loc": 98,
+  "blocks": "56/93",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000bf30"
+ },
+ {
+  "entry": "100034b0",
+  "loc": 100,
+  "blocks": "0/97",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_CreateDevice"
+ },
+ {
+  "entry": "100171b0",
+  "loc": 104,
+  "blocks": "0/34",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "GammaRamp_compute_curve"
+ },
+ {
+  "entry": "1001dc70",
+  "loc": 105,
+  "blocks": "0/54",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Tex_DrawNamedTexturePreview"
+ },
+ {
+  "entry": "10007e20",
+  "loc": 108,
+  "blocks": "0/74",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DirectInput_InstallKeyboard"
+ },
+ {
+  "entry": "10009120",
+  "loc": 109,
+  "blocks": "0/44",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_dtor"
+ },
+ {
+  "entry": "10016f60",
+  "loc": 109,
+  "blocks": "0/43",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "keyinput_load_library"
+ },
+ {
+  "entry": "1001b2e0",
+  "loc": 109,
+  "blocks": "10/43",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMotionQueList_KzMotionQueList_CheckSta"
+ },
+ {
+  "entry": "100014a0",
+  "loc": 110,
+  "blocks": "7/54",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_ForceForegroundWindow"
+ },
+ {
+  "entry": "10014a30",
+  "loc": 111,
+  "blocks": "15/48",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "MainFlow_MainFlow_pol_message_update"
+ },
+ {
+  "entry": "1000d080",
+  "loc": 112,
+  "blocks": "27/51",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAcc_fn_1000d080"
+ },
+ {
+  "entry": "10004830",
+  "loc": 113,
+  "blocks": "16/52",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "evb_open_rec_file"
+ },
+ {
+  "entry": "100048d0",
+  "loc": 113,
+  "blocks": "16/52",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "evb_open_recn_file"
+ },
+ {
+  "entry": "10004970",
+  "loc": 113,
+  "blocks": "16/52",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "evb_open_recs_file"
+ },
+ {
+  "entry": "1000c7c0",
+  "loc": 115,
+  "blocks": "26/50",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000c7c0"
+ },
+ {
+  "entry": "1000cb20",
+  "loc": 115,
+  "blocks": "0/77",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000cb20"
+ },
+ {
+  "entry": "100033c0",
+  "loc": 118,
+  "blocks": "0/66",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_TryCreateDeviceForMode"
+ },
+ {
+  "entry": "1000cc00",
+  "loc": 118,
+  "blocks": "0/89",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_DrawBGModelMIME"
+ },
+ {
+  "entry": "1001a2b0",
+  "loc": 118,
+  "blocks": "0/82",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMo2_debug_print_header"
+ },
+ {
+  "entry": "100160c0",
+  "loc": 119,
+  "blocks": "0/47",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "registry_read_region_code"
+ },
+ {
+  "entry": "10017b00",
+  "loc": 120,
+  "blocks": "23/63",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Shader_do__snprintf"
+ },
+ {
+  "entry": "10015fc0",
+  "loc": 122,
+  "blocks": "0/67",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "os_version_service_pack_string"
+ },
+ {
+  "entry": "1000df80",
+  "loc": 123,
+  "blocks": "21/78",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_1000df80"
+ },
+ {
+  "entry": "10002b20",
+  "loc": 125,
+  "blocks": "0/43",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "parse_sound_command_line"
+ },
+ {
+  "entry": "1000cd00",
+  "loc": 126,
+  "blocks": "0/83",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000cd00"
+ },
+ {
+  "entry": "10002480",
+  "loc": 127,
+  "blocks": "0/41",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "AppMainLoop_do_fopen"
+ },
+ {
+  "entry": "10017d90",
+  "loc": 127,
+  "blocks": "0/51",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "XiErrMsgGetErrCode"
+ },
+ {
+  "entry": "1000be50",
+  "loc": 134,
+  "blocks": "8/64",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Light_ApplyTimeOfDayTint"
+ },
+ {
+  "entry": "1000cdf0",
+  "loc": 135,
+  "blocks": "0/107",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_BgDmaSend"
+ },
+ {
+  "entry": "10004760",
+  "loc": 136,
+  "blocks": "25/68",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "evb_make_rcn_filename"
+ },
+ {
+  "entry": "10002f20",
+  "loc": 138,
+  "blocks": "0/79",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_CreateD3DHolder"
+ },
+ {
+  "entry": "10003710",
+  "loc": 139,
+  "blocks": "15/62",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DebugOverlay_Update"
+ },
+ {
+  "entry": "100139e0",
+  "loc": 144,
+  "blocks": "11/64",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "movie_dir_resolve"
+ },
+ {
+  "entry": "1001df60",
+  "loc": 145,
+  "blocks": "0/50",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "YmScheduler_fn_1001df60"
+ },
+ {
+  "entry": "100179e0",
+  "loc": 148,
+  "blocks": "18/97",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Shader_do__snprintf_a"
+ },
+ {
+  "entry": "10001d20",
+  "loc": 149,
+  "blocks": "0/34",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "wide_string_duplicate"
+ },
+ {
+  "entry": "10001f40",
+  "loc": 154,
+  "blocks": "96/103",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "AppMainLoop_FindTokenCopy"
+ },
+ {
+  "entry": "1000a6e0",
+  "loc": 155,
+  "blocks": "0/112",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000a6e0"
+ },
+ {
+  "entry": "1000bb90",
+  "loc": 155,
+  "blocks": "51/98",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000bb90"
+ },
+ {
+  "entry": "10001cc0",
+  "loc": 159,
+  "blocks": "0/36",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CApp_CopyTextToClipboard"
+ },
+ {
+  "entry": "100088f0",
+  "loc": 162,
+  "blocks": "54/72",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "MainFlow_mouse_button_up_dispatch"
+ },
+ {
+  "entry": "10018d00",
+  "loc": 164,
+  "blocks": "0/104",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CXiOpening_do_sys_get_frame_delta_clampe"
+ },
+ {
+  "entry": "1000abe0",
+  "loc": 174,
+  "blocks": "0/149",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_CompositeUITarget"
+ },
+ {
+  "entry": "10001e70",
+  "loc": 175,
+  "blocks": "12/74",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "AppMainLoop_AppendWithSpace"
+ },
+ {
+  "entry": "10005490",
+  "loc": 182,
+  "blocks": "27/70",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "registry_save_pad_config_step_strtok"
+ },
+ {
+  "entry": "10016e40",
+  "loc": 183,
+  "blocks": "0/62",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "imeui_load_functions"
+ },
+ {
+  "entry": "1001af60",
+  "loc": 183,
+  "blocks": "16/110",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KzMotionQueList_KzMotionQueList_insert_b"
+ },
+ {
+  "entry": "10010020",
+  "loc": 190,
+  "blocks": "53/98",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAppClassFactory_QueryInterface"
+ },
+ {
+  "entry": "10010170",
+  "loc": 190,
+  "blocks": "49/98",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAppObject_QueryInterface"
+ },
+ {
+  "entry": "1000f790",
+  "loc": 196,
+  "blocks": "58/88",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_global_state_virtual_call_routine"
+ },
+ {
+  "entry": "10004bd0",
+  "loc": 200,
+  "blocks": "0/79",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "evb_open_numbered_file"
+ },
+ {
+  "entry": "10007ef0",
+  "loc": 202,
+  "blocks": "14/112",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DirectInput_InstallMouse"
+ },
+ {
+  "entry": "10001100",
+  "loc": 216,
+  "blocks": "0/118",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CApp_global_state_routine"
+ },
+ {
+  "entry": "1000e0f0",
+  "loc": 231,
+  "blocks": "22/124",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys_shared"
+ },
+ {
+  "entry": "100185a0",
+  "loc": 238,
+  "blocks": "0/81",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "StOverlayRequest"
+ },
+ {
+  "entry": "10005320",
+  "loc": 242,
+  "blocks": "7/110",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "registry_save_pad_config_step_strtok_a"
+ },
+ {
+  "entry": "10002040",
+  "loc": 250,
+  "blocks": "0/93",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_CopySurfaceRectToTexture"
+ },
+ {
+  "entry": "100013c0",
+  "loc": 255,
+  "blocks": "0/75",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CApp_ctor"
+ },
+ {
+  "entry": "10001240",
+  "loc": 256,
+  "blocks": "0/108",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "check_file_version_and_install_hook"
+ },
+ {
+  "entry": "100024f0",
+  "loc": 258,
+  "blocks": "0/138",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "debug_print_icon_positions"
+ },
+ {
+  "entry": "1000ca00",
+  "loc": 264,
+  "blocks": "14/104",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_GetStereoSecondEyeTarget"
+ },
+ {
+  "entry": "10015ab0",
+  "loc": 265,
+  "blocks": "0/54",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_RunWithCOM"
+ },
+ {
+  "entry": "10004a80",
+  "loc": 267,
+  "blocks": "19/108",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "sound_copy_se_file_to_cache"
+ },
+ {
+  "entry": "10017f10",
+  "loc": 268,
+  "blocks": "8/91",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "XiErrDisposeReboot_show_error_message_bo"
+ },
+ {
+  "entry": "10012f40",
+  "loc": 280,
+  "blocks": "10/264",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Post_Afterimage"
+ },
+ {
+  "entry": "10015510",
+  "loc": 280,
+  "blocks": "0/48",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "MainFlow_update_camera_and_view_transfor"
+ },
+ {
+  "entry": "10008020",
+  "loc": 286,
+  "blocks": "0/193",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "ime_identify_installed_version"
+ },
+ {
+  "entry": "1000ed70",
+  "loc": 287,
+  "blocks": "0/111",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys_shared"
+ },
+ {
+  "entry": "1000a820",
+  "loc": 296,
+  "blocks": "0/209",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000a820"
+ },
+ {
+  "entry": "10002840",
+  "loc": 302,
+  "blocks": "0/208",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "registry_save_pad_config"
+ },
+ {
+  "entry": "10018850",
+  "loc": 319,
+  "blocks": "15/136",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "music_resolve_bgw_path"
+ },
+ {
+  "entry": "10005130",
+  "loc": 326,
+  "blocks": "10/151",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "registry_save_pad_config_step_strtok_b"
+ },
+ {
+  "entry": "1000f420",
+  "loc": 353,
+  "blocks": "38/144",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys_inner_"
+ },
+ {
+  "entry": "1000f5a0",
+  "loc": 364,
+  "blocks": "0/129",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DllMain"
+ },
+ {
+  "entry": "1001a420",
+  "loc": 389,
+  "blocks": "0/182",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "MotionQueue_UpdateAllChannels"
+ },
+ {
+  "entry": "1001d3b0",
+  "loc": 395,
+  "blocks": "22/306",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Model_CompositeTranslucentPass"
+ },
+ {
+  "entry": "10003d70",
+  "loc": 401,
+  "blocks": "0/175",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "debug_draw_error_overlay"
+ },
+ {
+  "entry": "10007860",
+  "loc": 401,
+  "blocks": "0/198",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Input_HandleChar"
+ },
+ {
+  "entry": "10007ae0",
+  "loc": 426,
+  "blocks": "0/229",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DirectInput_ApplyRumble"
+ },
+ {
+  "entry": "10009920",
+  "loc": 465,
+  "blocks": "0/346",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_SetDefaultRenderState"
+ },
+ {
+  "entry": "100165b0",
+  "loc": 475,
+  "blocks": "0/187",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "main_inner_step_d"
+ },
+ {
+  "entry": "1001a8e0",
+  "loc": 480,
+  "blocks": "0/196",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CYyMotionQue_ComputeFrameAdvance"
+ },
+ {
+  "entry": "10002130",
+  "loc": 481,
+  "blocks": "0/241",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Gfx_ProbeDeviceCaps"
+ },
+ {
+  "entry": "100083d0",
+  "loc": 492,
+  "blocks": "0/277",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "DirectInput_InstallJoystick"
+ },
+ {
+  "entry": "1000b460",
+  "loc": 530,
+  "blocks": "0/292",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CDx_do_CopyName16_step_GetRenderTargetTo"
+ },
+ {
+  "entry": "100157e0",
+  "loc": 632,
+  "blocks": "0/194",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "fn_100157e0"
+ },
+ {
+  "entry": "1000b7c0",
+  "loc": 697,
+  "blocks": "0/253",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CAcc_draw"
+ },
+ {
+  "entry": "100091b0",
+  "loc": 747,
+  "blocks": "0/328",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_100091b0"
+ },
+ {
+  "entry": "1000c0b0",
+  "loc": 795,
+  "blocks": "0/508",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "KO_MapLocation_fn_1000c0b0"
+ },
+ {
+  "entry": "10014390",
+  "loc": 917,
+  "blocks": "0/417",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "MainFlow_enter_zone_as_client"
+ },
+ {
+  "entry": "10016870",
+  "loc": 938,
+  "blocks": "0/372",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "App_WndProc"
+ },
+ {
+  "entry": "100016c0",
+  "loc": 1071,
+  "blocks": "0/340",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "CApp_RunMainLoop_step_call_ImmGetVirtual"
+ },
+ {
+  "entry": "1000e250",
+  "loc": 2881,
+  "blocks": "0/945",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "com_registrar_update_typelib_keys"
+ },
+ {
+  "entry": "10005a40",
+  "loc": 4310,
+  "blocks": "0/2084",
+  "esp_gap": null,
+  "fault_at": "?",
+  "family": "frame",
+  "name": "Frame_Render_step_sys_get_frame_delta_cl"
+ }
+]
