@@ -291,7 +291,7 @@ def update_history(today):
     out = sorted(byday.values(), key=lambda r: r['day'], reverse=True)
     os.makedirs(NOTES, exist_ok=True)
     with open(HISTORY, 'w', encoding='utf-8', newline='') as fh:
-        w = csv.DictWriter(fh, fieldnames=['day', 'native', 'judged_gold', 'change'])
+        w = csv.DictWriter(fh, fieldnames=['day', 'native', 'judged_gold', 'pass_rate', 'change'])
         w.writeheader()
         for r in out:
             w.writerow({k: r.get(k, '') for k in w.fieldnames})
@@ -369,16 +369,34 @@ def measure(build=True, archs=('x64', 'x86')):
     }
 
 
+def _sidecar():
+    """The measured call/kind numbers from build/board_measure185.py, or {} if nobody has run it.
+
+    Kept in a file rather than recomputed here because the judge run owns the prover, and a board that silently
+    invents a number is worse than a board that says nobody measured it yet.
+    """
+    p = os.path.join(ROOT, 'build', 'board185.json')
+    try:
+        return json.load(open(p, encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+
+
 def render(m):
     uni, t = m['uni'], m['typed']
     x64, x86 = m['built'].get('x64', {}), m['built'].get('x86', {})
+    side = _sidecar()
+    judged_rows = int(m.get('gold_all') or 0) + int(m.get('failed') or 0)
+    pass_rate = (100.0 * int(m.get('gold_all') or 0) / judged_rows) if judged_rows else 0.0
+    raw_units = len(side.get('raw_units') or []) if side.get('raw_units') else int(side.get('raw_units_n') or 0)
 
     def errs(a):
         return a.get('fail', 0) + a.get('unmeasured', 0)
     li = []
     ap = li.append
-    ap('## Pandora XI: %.1f%% native, %.1f%% judged gold'
-       % (pct(m['native'], uni), pct(m['native_judged'], uni)))
+    ap('## Pandora XI: %.1f%% native, %.1f%% judged gold (%s / %s), pass rate %.1f%% (gold / judged)'
+       % (pct(m['native'], uni), pct(m['native_judged'], uni), n(m['native_judged']), n(uni),
+          pass_rate))
     ap('')
     ap('x64 DLL: %s | x64 errors %s | pointer-width warnings 0 (the family is -Werror; %s of those '
        'errors name a pointer-width cast) | x86 errors %s | measured by %s (all %s units on disk)'
@@ -410,6 +428,36 @@ def render(m):
     ap('| still vendor lift, not native yet | %s | %.1f%% |'
        % (n(max(uni - m['native'], 0)), pct(max(uni - m['native'], 0), uni)))
     ap('| All of FFXiMain (vendor lifted units) | %s | 100%% |' % n(uni))
+    # the judged-gold story, in the rows the goal asks for. Gold and judged are separate from compiled and native.
+    ap('| | |')
+    ap('| :-- | --: |')
+    ap('| **judged gold** (32-bit judge, survived the sabotage control) | %s |' % n(m.get('gold_all')))
+    ap('| judged, failed | %s |' % n(m.get('failed')))
+    ap('| not judged yet | %s |' % n(max(uni - judged_rows, 0)))
+    ap('| raw call (a unit that still calls a constant address is not native) | %s |' % n(raw_units))
+    ap('| not converted (no unit on disk) | %s |' % n(max(uni - m['units_on_disk'], 0)))
+    ap('')
+    if side.get('lens'):
+        g = side.get('gold') or {}
+        ap('Pass rate by kind (these lenses overlap; a unit can have a frame and make calls):')
+        for (key, label) in (('leaf', 'leaf: no calls, no raw call, no pnx_frame'),
+                             ('calls', 'makes calls to another unit by name'),
+                             ('raw', 'calls through a raw address'),
+                             ('frame', 'has pnx_frame'),
+                             ('x87', 'x87')):
+            nn = int((side['lens'] or {}).get(key) or 0)
+            gg = int(g.get({'leaf': 'leaf', 'calls': 'calls_by_name', 'raw': 'raw_call',
+                            'frame': 'pnx_frame', 'x87': 'x87'}[key]) or 0)
+            ap('  %-42s %6s units  %6s gold  %5.1f%%'
+               % (label, n(nn), n(gg), (100.0 * gg / nn) if nn else 0.0))
+        ap('')
+        ap('Raw-address call sites left: %s (in %s units, %s distinct targets)'
+           % (n(side.get('raw_sites')), n(raw_units), n(side.get('targets'))))
+        ap('Fixed-offset accesses left: %s (outermost access expression containing a constant offset, in %s units)'
+           % (n(side.get('fixed_sites')), n(side.get('fixed_units'))))
+        ap('Classes offset-free / total: %s / %s'
+           % (n(t.get('classes_offset_free', 0)), n(t.get('classes_known'))))
+        ap('')
     ap('')
     ap('| | |')
     ap('| :-- | --: |')
@@ -444,10 +492,22 @@ def render(m):
                 return '%+d' % int(v)
             except (TypeError, ValueError):
                 return n(v if v is not None else 0)
-        ap('Last pass: %s, %s native, %s gold, x64 errors %s -> %s'
-           % (m['last'].get('class', '?'), _signed('native_delta'), _signed('gold_delta'),
+        # the goal is judged gold, so the line names the CAUSE GROUP taken and the rule changed, not just deltas
+        wall = ''
+        wp = os.path.join(NOTES, 'WALL.md')
+        if os.path.exists(wp):
+            try:
+                wall = sum(1 for ln in open(wp, encoding='utf-8', errors='replace')
+                           if ln.startswith('## '))
+            except OSError:
+                wall = 0
+        ap('Last pass: %s | group taken: %s | rule changed: %s | %s native, %s gold, x64 errors %s -> %s%s'
+           % (m['last'].get('class', '?'),
+              m['last'].get('group', 'n/a'), m['last'].get('rule', 'n/a'),
+              _signed('native_delta'), _signed('gold_delta'),
               m['last'].get('x64_before', '?'),
-              m['last'].get('x64_after', '?')))
+              m['last'].get('x64_after', '?'),
+              ('  |  groups walled (notes/WALL.md): %d' % wall) if wall else ''))
     else:
         ap('Last pass: not recorded yet (run tools/status.py --record-pass "class=...")')
     ap('')
@@ -511,7 +571,12 @@ def main():
     if not a.check:
         install(board)
         update_history({'day': m['now'].split()[0], 'native': str(m['native']),
-                        'judged_gold': str(m['native_judged']), 'change': 'commit %s' % m['sha']})
+                        'judged_gold': str(m['native_judged']),
+                        'pass_rate': ('%.1f%%' % (100.0 * int(m.get('gold_all') or 0)
+                                                  / max(1, int(m.get('gold_all') or 0)
+                                                        + int(m.get('failed') or 0))))
+                        if (int(m.get('gold_all') or 0) + int(m.get('failed') or 0)) else '',
+                        'change': 'commit %s' % m['sha']})
     print(board)
     print('\n[status] %d lines %s README.md'
           % (len(board.splitlines()), 'NOT written (--check)' if a.check else 'written to'))

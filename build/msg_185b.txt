@@ -1,0 +1,49 @@
+Pass 185: reference stubs built and gated off by measurement; board retargeted to judged gold
+
+native 21,108/21,505 (98.2%) | judged gold 4,881 | pass rate ~39.9% (gold/judged) | x64 errors 0 | x86 0
+
+The goal is judged gold now, so this pass worked on the judge and the board, not the station.
+
+WHY THE CALL IS THE PROBLEM (measured from files, build/board_measure185.py): leaf 6,257 units / 4,821 gold /
+77.0%; calls another unit by name 11,663 / 13 / 0.1%; calls through a raw address 6,315 / 0 / 0.0%; has pnx_frame
+10,090 / 30 / 0.3%; x87 1,751 / 80 / 4.6%. Raw-address calls 16,515 sites in 6,315 units over 4,034 targets - and
+the top target 0x10152ef0 measures 1,129 sites, EXACTLY the brief's figure (0x100fc4d0 163 vs 162), which is the
+control that says my counter measures the same population.
+
+PHASE 1 BUILT. The judge links the real native body of every callee, so a caller of a bad callee cannot pass.
+tools/judge_stubs.py now answers each call the unit under test makes, IN THE JUDGE BUILD ONLY, with a stub carrying
+the callee's own C signature whose body calls the vendor's proven version through the vendor's own call helpers
+(cow_thiscall / cow_thiscall_cdecl / cow_stdcall / cow_cdecl); judge_native.py pastes the stubs into its own copy of
+the shim and binds the guest (pnx_ref_guest = g). Nothing lands in src/native and nothing enters the x64 DLL. To be
+faithful it restores the state the guest passed, reading the callee's own header for parameter names and the callee's
+own shim for the vendor contract (rt_return(g, r, Nu) = who pops + cleanup), and it FAILS CLOSED to the real body for
+x87/frame params, float/double params and returns, flag inputs, names outside the vocabulary, and a callee that pops
+more words than we can hand it. Coverage on a 300-callee sample: 201 stub-able, 99 refused with reasons counted.
+
+OFF BY DEFAULT, BECAUSE MEASURED. On the exposed population - gold units that call another installed unit - stubs
+took 10 gold -> 9 (101cc4c0 is gold with the real body and faults at state 17 against the stub). Gold stays gold
+outranks running the queue in any order, so PNX_REF_STUBS defaults to 0 (today's proven behaviour) and 101cc4c0 is
+recorded as the minimal case. It is kept, not deleted: with it on the link errors vanish and 10152e80 moves from
+`call count` to `memory`, so the call-count dispute is resolved by it - it is the route to every caller row.
+
+THREE BUGS OF MINE, all caught by measuring: a raw-string escaping slip (`*?` written as `\*\?`) demanded a literal
+'?' and made 278/300 callees read 'prototype unreadable'; LAST_STUBBED |= covered made the module global local
+(UnboundLocalError, use .update()); and the duplicate-definition guard was added twice in the WRONG FUNCTION -
+judge_x86 never calls link_closure(), it feeds the prover COW_LIFT_EXTRA_SRCS straight from callee_closure(), so five
+rows stayed link_error (LNK2005: _XiFileBase_dtor already defined in cow_10018410.obj) until I read the flow, then the
+log, then the code. My first raw-call regex matched nothing and my first leaf test matched everything because I never
+looked at the real spelling: a counter with no known-answer control is a number waiting to lie.
+
+QUEUE DRAINING. Started the 9,021 never-judged with the proven judge (16/batch, one row per chunk, poison control per
+batch); gold 4,852 -> 4,881 while it ran. Never-judged batches return 0 gold (they are the ~0% caller/raw population)
+and fail as LNK1120 unresolved externals - the callee-dependency problem stubs exist to solve, which argues for fixing
+the stub rather than abandoning it.
+
+BOARD RETARGETED. Three headline numbers separately (native, judged gold n/21,505, pass rate gold/judged), rows gold
+| judged failed | not judged yet | raw call | not converted, pass rate by kind WITH definitions, raw sites left,
+fixed-offset left, classes offset-free/total, Last pass naming group taken + rule changed + notes/WALL.md count, and a
+pass_rate column in status_history.csv. CHOICE RECORDED: fixed-offset = one site per OUTERMOST access expression
+containing a constant offset (734,997 in 14,515 units), printed with that definition, because the brief's 153,183
+method is not in the repo and my alternatives bracketed it (per line 259k credited unrelated arithmetic; macro-only
+17k missed the common xi_ld32(XI_PTR(...) + (8)); every-call 839k re-counted nested macros). Vendor stayed read only
+and nothing was weakened to improve a figure.
