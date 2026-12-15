@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiControlActor_XiControlActor_forward_to_atexit_with_XiControlActor_set_timer_const_on_static_object(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_100a5710_100a56f0(uint32_t a0, uint32_t a1, uint32_t a2);

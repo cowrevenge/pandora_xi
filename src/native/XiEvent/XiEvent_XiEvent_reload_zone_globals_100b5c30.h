@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiEvent_XiEvent_reload_zone_globals(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10081a50_100b5c30(uint32_t a0, uint32_t a1);

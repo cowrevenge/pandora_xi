@@ -15,7 +15,7 @@ void YkWndNetStat_YkWndNetStat_OnInitialUpdatePrimitive(uint32_t param_1, uint32
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
       gcPolMessageRestart(0u, 0u, 0u, 0u, 0u, 0u);
-      gcUserMessageReady(0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    pnx_tail_100e57c0_10201640((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

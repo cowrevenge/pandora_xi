@@ -13,7 +13,7 @@ void forward_to_call_atexit_stub_e_stub(uint32_t in_eax, uint32_t in_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (XiAtelBuff_return_this_wrapper(0u, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
-      (call_atexit_stub_e(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10086f90_10086f60((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

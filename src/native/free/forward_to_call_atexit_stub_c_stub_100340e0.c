@@ -13,7 +13,7 @@ void forward_to_call_atexit_stub_c_stub(uint32_t in_eax, uint32_t in_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (Quat_SetIdentityChained_wrapper(0u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
-      (call_atexit_stub_c(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10034110_100340e0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

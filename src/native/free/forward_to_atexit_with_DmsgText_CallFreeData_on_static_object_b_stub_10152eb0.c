@@ -11,7 +11,7 @@ void forward_to_atexit_with_DmsgText_CallFreeData_on_static_object_b_stub(uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (construct_static_rect_clear_stub_a(0u, 0u), 0u);
-      (atexit_with_DmsgText_CallFreeData_on_static_object_b(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10152ed0_10152eb0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

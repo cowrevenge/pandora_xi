@@ -11,7 +11,7 @@ void XiControlActor_XiControlActor_static_init_ActorHandle_Constructor_a(uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (XiControlActor_fn_100a56b0(0u, 0u), 0u);
-      (XiControlActor_XiControlActor_call_atexit_a(in_ecx, 0u, 0u), 0u);
+    pnx_tail_100a56c0_100a56a0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

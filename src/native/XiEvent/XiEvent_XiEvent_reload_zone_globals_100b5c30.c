@@ -17,7 +17,7 @@ void XiEvent_XiEvent_reload_zone_globals(uint32_t in_eax, uint32_t in_ecx, uint3
     (CAtelIdleTask_class_name(0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
       (XiZone_GetInstance(0u, 0u), 0u);
       (CYyCamMng2_CreateGlobal(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (Actor_ResetDrawLists(0u, 0u), 0u);
+    pnx_tail_10081a50_100b5c30((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

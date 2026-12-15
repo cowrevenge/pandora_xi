@@ -11,7 +11,7 @@ void static_init_TargetMenu_Init_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (TargetMenu_Init_on_static_object(0u, 0u), 0u);
-      (call_atexit_stub_k(in_ecx, 0u, 0u), 0u);
+    pnx_tail_1015a660_1015a640((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

@@ -11,7 +11,7 @@ void main_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 
     XI_GLOBAL(uint32_t, 0x103d3c88u) = (uint32_t)(0);
 ;
-      main_forward_helper_inner_step(in_ecx, 0u, 0u, 0u, 0u, 0u, 0u);
+    pnx_tail_10001e30_10001e00((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

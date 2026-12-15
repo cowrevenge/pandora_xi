@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void forward_to_atexit_with_DmsgText_CallFreeData_on_static_object_c_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10258d00_10258ce0(uint32_t a0, uint32_t a1, uint32_t a2);

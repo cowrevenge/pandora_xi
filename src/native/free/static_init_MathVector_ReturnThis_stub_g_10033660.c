@@ -11,7 +11,7 @@ void static_init_MathVector_ReturnThis_stub_g(uint32_t in_eax, uint32_t in_ecx, 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (MathVector_ReturnThis_on_static_object_h(0u, 0u), 0u);
-      (call_atexit_stub_a(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10033680_10033660((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

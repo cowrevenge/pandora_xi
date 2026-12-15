@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void menu_holdtime_fn_10211340(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_1012cad0_10211340(uint32_t a0);

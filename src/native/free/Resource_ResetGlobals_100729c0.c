@@ -11,7 +11,7 @@ void Resource_ResetGlobals(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (Resource_ResetGlobals_clear_global_helper(), 0u);
-      (Resource_clear_type_table(), 0u);
+    pnx_tail_10072970_100729c0();
     return;
       return;
 /* COW_LIFTED END */

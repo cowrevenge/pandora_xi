@@ -11,7 +11,7 @@ void static_init_XiFileBase_ctor_thunk_stub(uint32_t in_eax, uint32_t in_ecx, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (XiFileBase_ctor_thunk(0u, 0u), 0u);
-      (call_atexit_stub_l(in_ecx, 0u, 0u), 0u);
+    pnx_tail_1019f6c0_1019f6a0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

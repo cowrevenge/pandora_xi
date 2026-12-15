@@ -12,7 +12,7 @@ void KzOSM_KzOSM_forward_to_Gfx_ApplyCachedVertexShader(uint32_t param_1, uint32
 
     XI_GLOBAL(uint32_t, 0x1045b6a0u) = (uint32_t)(param_1);
 ;
-      KzOSM_fn_1002f1a0(&pnx_callee_eax);
+    pnx_tail_1002f1a0_1002f1c0((uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

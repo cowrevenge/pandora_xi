@@ -12,7 +12,7 @@ void YmScheduler_LoadAndExecute_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (YmScheduler_LoadAndExecute(33193u, 1953457779u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (Iw_wraps_WaitForState1(0u, 0u, 0u), 0u);
+    pnx_tail_1023e5b0_1023e5f0((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

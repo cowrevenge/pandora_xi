@@ -11,7 +11,7 @@ void static_init_rect_clear_stub_v(uint32_t in_eax, uint32_t in_ecx, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (rect_clear_on_static_object_w(0u, 0u), 0u);
-      (atexit_with_fs_free_owned_pointer_thunk_on_static_object_w(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10152d90_10152d70((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

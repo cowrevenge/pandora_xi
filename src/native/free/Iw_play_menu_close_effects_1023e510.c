@@ -13,7 +13,7 @@ void Iw_play_menu_close_effects(uint32_t in_eax, uint32_t in_ecx, uint32_t in_ed
 
     (YmScheduler_LoadAndExecute(33193u, 1852401267u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
       (YmScheduler_LoadAndExecute(33193u, 1852401254u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
-      (lobby_wait_eight_frames(0u, 0u, 0u), 0u);
+    pnx_tail_1023e550_1023e510((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

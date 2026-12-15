@@ -11,7 +11,7 @@ void DialogAutoOfflineCB(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (Camera_ClearByte0A(), 0u);
-      (EnableXiErr(), 0u);
+    pnx_tail_100182a0_1019c4e0();
     return;
       return;
 /* COW_LIFTED END */

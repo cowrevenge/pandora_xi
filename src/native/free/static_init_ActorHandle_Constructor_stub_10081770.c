@@ -11,7 +11,7 @@ void static_init_ActorHandle_Constructor_stub(uint32_t in_eax, uint32_t in_ecx, 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (ActorHandle_Constructor_on_static_object_a(0u, 0u), 0u);
-      (call_atexit_stub_d(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10081790_10081770((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

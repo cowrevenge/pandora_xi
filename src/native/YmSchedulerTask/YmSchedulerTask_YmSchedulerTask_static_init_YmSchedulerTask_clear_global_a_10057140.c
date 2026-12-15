@@ -11,7 +11,7 @@ void YmSchedulerTask_YmSchedulerTask_static_init_YmSchedulerTask_clear_global_a(
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (YmSchedulerTask_YmSchedulerTask_clear_global_a(), 0u);
-      (YmSchedulerTask_YmSchedulerTask_call_atexit_b(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10057160_10057140((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

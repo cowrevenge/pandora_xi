@@ -11,7 +11,7 @@ void CTkPost_PhaseEnd(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(0));
-      CTkPost_RequestExitPostMode(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_edx);
+    pnx_tail_1014d000_1014d8a0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

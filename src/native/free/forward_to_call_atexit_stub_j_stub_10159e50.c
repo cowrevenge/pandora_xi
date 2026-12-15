@@ -11,7 +11,7 @@ void forward_to_call_atexit_stub_j_stub(uint32_t in_eax, uint32_t in_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (TargetMenu_Init_wrapper(0u, 0u), 0u);
-      (call_atexit_stub_j(in_ecx, 0u, 0u), 0u);
+    pnx_tail_10159e80_10159e50((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

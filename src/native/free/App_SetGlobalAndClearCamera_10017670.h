@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void App_SetGlobalAndClearCamera(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10014ce0_10017670();

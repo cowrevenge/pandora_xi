@@ -12,7 +12,7 @@ void ZoneSetUp_forward_helper(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (ZoneSetUp_wraps_send_0x118_unity_toggle(XI_CAST(unsigned char *, in_ecx), in_edx, 0u), 0u);
-      (ZoneSetUp_forward_helper_step_config_flag_get(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_edx), 0u);
+    pnx_tail_10095630_10095650((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

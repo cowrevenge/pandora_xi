@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void static_init_rect_clear_stub_f(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10152990_10152970(uint32_t a0, uint32_t a1, uint32_t a2);

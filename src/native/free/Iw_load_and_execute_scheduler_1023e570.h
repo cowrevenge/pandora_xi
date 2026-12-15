@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void Iw_load_and_execute_scheduler(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_1023e5b0_1023e570(uint32_t a0, uint32_t a1, uint32_t a2);

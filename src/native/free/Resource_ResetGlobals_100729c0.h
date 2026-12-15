@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void Resource_ResetGlobals(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10072970_100729c0();

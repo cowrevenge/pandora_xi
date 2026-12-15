@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void static_init_YkCommon_Clear_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_100bd740_100bd720(uint32_t a0, uint32_t a1, uint32_t a2);

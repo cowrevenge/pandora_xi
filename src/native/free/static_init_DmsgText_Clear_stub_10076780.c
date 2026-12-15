@@ -11,7 +11,7 @@ void static_init_DmsgText_Clear_stub(uint32_t in_eax, uint32_t in_ecx, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (DmsgText_Clear_on_static_object(0u, 0u), 0u);
-      (atexit_with_file_buffer_release_data_on_static_object(in_ecx, 0u, 0u), 0u);
+    pnx_tail_100767a0_10076780((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */
