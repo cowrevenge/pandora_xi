@@ -2,13 +2,13 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 1.1% judged gold on the 32-bit judge (243 gold of 929 judged there), pass rate 26.2% (gold / judged). 231 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.2% native, 1.6% judged gold on the 32-bit judge (352 gold of 1,187 judged there), pass rate 29.7% (gold / judged). 340 of that gold survived the sabotage control on that judge.
 
 x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #...................   1.1%  243 / 21,505  (32-bit judge; 929 rows judged there)
+judged   #...................   1.6%  352 / 21,505  (32-bit judge; 1,187 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,9 +25,9 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 243 |
-| of those, survived the sabotage control on THAT judge | 231 |
-| rows judged on the 32-bit judge so far | 929 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 352 |
+| of those, survived the sabotage control on THAT judge | 340 |
+| rows judged on the 32-bit judge so far | 1,187 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
@@ -59,7 +59,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 194: two things, only one kept. KEPT: the standing drain exposed LNK2005 - a seamed callee was compiled from its shim AND its unit .c, because the shim #includes the unit - so the 32-bit lane now keeps the shim and drops the unit .c for that entry (build/patch_double194.py, tools/judge_native.py). REVERTED: the theory that the tail family faults because the station passes 0u where the vendor's own bridge passes the caller's live eax/edx. The rule was controlled and released over 393 rows and measured +0 gold / -1 gold, so it came out. | group taken: tail-call family inside "clean callers whose callees are all gold" (notes/WALL.md). Its dominant cell is fail x fault with ZERO coverage: 203 rows in the 32-bit store, 161 of them in this family. That cell is now known NOT to be caused by the zeroed register arguments, so the next group is taken from the store's kind table (build/groups194.py): pnx_frame x fault 150 rows (95 zero-coverage) and leaf x fault 117 (85 zero-coverage). | rule changed: tools/judge_native.py (build/patch_double194.py) shipped. tools/nativeize.py: build/patch_tailreg194.py REVERTED (PNX_TAILREG194 no longer exists in the station); the patch script, its control and the price are kept so nobody re-derives the theory. | +0 native, +1 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
+Last pass: pass 195: not a rule - the standing drain was pointed at the wrong pool. build/pool32.py had excluded any row judged on EITHER judge, which threw away the 4,882 rows that are gold on the x64 prover and have NEVER been judged on the 32-bit harness the goal counts, while the queue spent its time on rows no judge has seen (4.6% gold) instead of those (62%). Pool rebuilt as all 20,777 rows without a 32-bit verdict, ordered by measured yield. Gold on the counted judge 64 -> 243, 0 lost. | group taken: coverage on the counted judge, taken instead of a Phase 3 group because the measurement said the queue was wasting its time there. The Phase 3 target is unchanged and still queued: the fail x fault cell (361 of 929 rows judged here); next group from build/groups194.py is pnx_frame x fault (150 rows) then leaf x fault (117). | rule changed: build/queue32.py (the drain, not the judge): certification is per ROW now - it stamped one bool over the whole chunk from poison_x86(gold), which is sound when every row fails but throws away the earned certifications of the other five when one row is immune, and can trust a row falsely when its CALLEE sits in the same chunk and carries the scribble. A row whose committed record matches (tier, why, blocks, clean) keeps its certification so a resumed queue re-runs no control it already won. build/certify195.py (FORCE=1) re-certifies the backlog the old way produced. | +0 native, +179 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
