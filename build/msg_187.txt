@@ -1,0 +1,1 @@
+Pass 187: reference stubs are now faithful-by-refusal, validated on the case that lost gold

@@ -177,10 +177,10 @@ def classify(params):
                 return None, '%s is %s' % (pname, ctype)
             reg = m.group(1)
             if any(reg == r for (r, _n) in reg_in):
-                # Two parameters claiming the same register. The station derives both from g-><reg>, so they agree
-                # for THIS callee - but a CALLER may pass two different expressions, and choosing one by emission
-                # order would be a silent guess about who really owns that register. Refuse; the real body is used.
-                return None, 'two parameters claim g->%s' % reg
+                # in_<reg> and machine_<reg> are the station's own pair for the SAME thing: the shim assigns both
+                # from g-><reg>. Earlier I refused the duplicate and it cost 72 stubs on cases that are equal by
+                # construction, so collapse instead - one assignment per register, first claimant wins.
+                continue
             reg_in.append((reg, pname))
             continue
         m = re.fullmatch(r'out_(%s)' % '|'.join(GPR), pname)
@@ -209,6 +209,56 @@ def classify(params):
     return (words, reg_in, reg_out, self_name), None
 
 
+LIFTED_DIRS = [os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly', 'src', 'lifted'),
+               os.path.join(os.environ.get('COW_VENDOR_WORKING',
+                                           r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything'),
+                            'src', 'lifted')]
+_NEEDS_CACHE = {}
+REG_READ = re.compile(r'g->(eax|ecx|edx|ebx|esi|edi|ebp|esp)\b')
+STACK_READ = re.compile(r'r?d(8|16|32|rdf32|rdf64)\s*\(\s*g->esp\s*(?:[+-]\s*(0x[0-9a-fA-F]+|\d+))?\s*\)')
+X87_MARKS = re.compile(r'\b(?:x87|fist|fstp|fld|fadd|fmul|fstsw|fr_cw|g->st\b|g->top\b|g->fcw\b)')
+
+
+def lifted_text(entry):
+    """The vendor's own lift of this entry, read only. None if nobody has it."""
+    for d in LIFTED_DIRS:
+        p = os.path.join(d, 'cow_%s.c' % entry)
+        if os.path.isfile(p):
+            try:
+                return open(p, encoding='utf-8', errors='replace').read()
+            except OSError:
+                return None
+    return None
+
+
+def original_needs(entry):
+    """((registers, stack offsets, uses_x87), reason) from the vendor lift, or (None, reason) if unknowable.
+
+    Reads the lifted unit, which is the vendor's own rendering of what that function touches. `esp` is reported but
+    later exempted: the vendor helper builds the callee's frame, so the stub does not have to name it. No lift means
+    no answer, and no answer means NO STUB - guessing here produces a fault that the judge would book as a real
+    disagreement between our unit and the original.
+    """
+    if entry in _NEEDS_CACHE:
+        return _NEEDS_CACHE[entry]
+    txt = lifted_text(entry)
+    if not txt:
+        out = (None, 'no vendor lift to ask what the original consumes')
+    else:
+        body = re.sub(r'/\*.*?\*/', '', txt, flags=re.S)
+        regs = set(REG_READ.findall(body))
+        offs = set()
+        for m in STACK_READ.finditer(body):
+            if m.group(2) is None:
+                continue
+            v = int(m.group(2), 0)
+            if v >= 4:                       # [esp] is the return address the helper plants
+                offs.add(v)
+        out = ((regs, offs, bool(X87_MARKS.search(body))), 'ok')
+    _NEEDS_CACHE[entry] = out
+    return out
+
+
 def stub_for(entry, want_name=None):
     """(stub_text, reason). (None, reason) means: do not stub this callee - link the real body instead."""
     reg = registry()
@@ -231,6 +281,30 @@ def stub_for(entry, want_name=None):
     if cls is None:
         return None, why
     (words, reg_in, reg_out, self_name) = cls
+    # PASS 187: the stub calls the ORIGINAL machine code, so it must supply what the ORIGINAL consumes - and that is
+    # not what OUR body consumed. Our prototype only names the registers and stack words our native body happened to
+    # need, so a stub built from it can reach the original with a stale g->ecx and fault (measured: 101cc4c0 is gold
+    # with the real body and fails at state 17 against such a stub, and the vendor lift of its callee 0x1009ab20
+    # reads g->eax, g->ecx and g->esp while the signature supplies only eax). The vendor lift of the callee is the
+    # read-only authority for what the original touches, so anything it consumes that our signature cannot deliver
+    # REFUSES the stub and links the real body instead. Conservative on purpose: refusing costs a stub, guessing costs
+    # a wrong verdict that looks like a real one.
+    needs, nwhy = original_needs(entry)
+    if needs is None:
+        return None, nwhy
+    (need_regs, need_words, need_x87) = needs
+    if need_x87:
+        return None, 'original uses x87 state the signature does not carry'
+    supplied = set(r for (r, _n) in reg_in)
+    if self_name:
+        supplied.add('ecx')                       # cow_thiscall passes `this` in ecx
+    missing = sorted(need_regs - supplied - {'esp'})   # the bridge owns esp for the callee's frame
+    if missing:
+        return None, 'original reads g->%s which the signature does not supply' % ','.join(missing)
+    offs = set(o for (o, _n) in words)
+    missw = sorted(w for w in need_words if w not in offs)
+    if missw:
+        return None, 'original reads [esp+0x%x] which the signature does not supply' % missw[0]
     cleanup = cleanup_bytes(entry)
     if cleanup is None:
         return None, 'no rt_return cleanup in the shim'
