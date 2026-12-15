@@ -1,0 +1,338 @@
+"""Reference stubs for the 32-bit judge (Phase 1).
+
+WHY.  Judged gold is the goal, and the pass rate says the call is what fails: a leaf with no calls passes 87.6%,
+a unit that calls another unit by name passes 0.5%, a unit that calls through a raw address passes 0%. Today the
+judge links the REAL native body of every callee, so one bad callee fails every caller and the queue cannot be run
+in any order (8 gold out of 706 callers whose callees were all gold). In the judge build only, each call the unit
+under test makes to another function is re-pointed at a REFERENCE STUB: the same name and the same C signature as
+the native callee, and a body that calls the VENDOR's proven version of that function through the vendor's own
+call helpers. The unit under test then never runs another native unit's body.
+
+WHAT IS FAITHFUL HERE.  The guest does not pass C arguments; it passes registers, stack words and x87 state. Our
+station renders that as named parameters (self, argN/param_N, arg_0xN, in_<reg>, machine_<reg>, out_<reg>,
+pnx_st/pnx_top/pnx_fcw), so a stub is only faithful if it can put every one of those back where the guest had it.
+This module therefore READS the callee's own generated header for the parameter names and the callee's own shim for
+how the vendor returns (`rt_return(g, r, Nu)`, which is who-pops and the cleanup size), and calls the original via
+the matching vendor helper (cow_thiscall / cow_thiscall_cdecl / cow_stdcall / cow_cdecl).
+
+FAIL CLOSED.  Anything this module is not sure about returns (None, reason) and the caller keeps today's behaviour
+for that callee - the real body is linked, so no unit can be made worse by a bad stub. It refuses: float/double
+parameters and x87 state (pnx_st/pnx_top/pnx_fcw) because the x87 marshalling is a separate, larger question; a
+return kind the shim's contract does not settle (f32/f64/u64/strict); a parameter name outside the vocabulary
+above; ecx claimed by both `self` and `in_ecx`; and more stack words than COW_CALL_MAX_ARGS (16), which the vendor
+helper would turn into rt_fatal. Refusals are counted and printed, never silently swallowed.
+
+Stubs live ONLY in the judge tree (tools/judge_native.py pastes them into its own copy of the shim). They are
+never written into src/native and never compiled into the x64 DLL.
+"""
+import json
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NATIVE = os.path.join(ROOT, 'src', 'native')
+JUDGE_SRC = os.path.join(ROOT, 'build', 'judge_src')
+REGPATH = os.path.join(ROOT, 'notes', 'native_registry.json')
+
+GPR = ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi', 'ebp')
+RET_OK = ('void', 'u32', 'u8', 'u16')
+MAX_WORDS = 16                      # COW_CALL_MAX_ARGS in vendor layout/cow_call.h
+
+_REG = None
+_INDEX = None
+
+
+def registry():
+    global _REG
+    if _REG is None:
+        try:
+            _REG = json.load(open(REGPATH, encoding='utf-8'))
+        except (OSError, ValueError):
+            _REG = {}
+    return _REG
+
+
+def native_index():
+    """entry -> {'.c': path, '.h': path} for the generated units (built once per process)."""
+    global _INDEX
+    if _INDEX is None:
+        _INDEX = {}
+        for dp, _d, fs in os.walk(NATIVE):
+            for fn in fs:
+                m = re.search(r'_([0-9a-f]{8})\.(c|h)$', fn)
+                if m:
+                    _INDEX.setdefault(m.group(1), {})[m.group(2)] = os.path.join(dp, fn)
+    return _INDEX
+
+
+# NOTE the pointer star lives inside the type character class: writing `\*?` as `\*\?` in a raw string asks for a
+# LITERAL '?' after the star, which matches no prototype at all (that mistake made 278 of 300 callees read as
+# 'prototype unreadable').
+PROTOTYPE = re.compile(r'^(?:static\s+)?([A-Za-z_][\w\s\*]*?)\s*(\w+)\s*\(([^)]*)\)\s*;', re.M)
+
+
+def prototype(header_path):
+    """[(ctype, pname)] from the callee's own generated header, or None if it is not readable."""
+    if not header_path or not os.path.isfile(header_path):
+        return None
+    txt = open(header_path, encoding='utf-8', errors='replace').read()
+    # drop comments and the pragma/include lines so only declarations can match
+    txt = re.sub(r'/\*.*?\*/', '', txt, flags=re.S)
+    for m in PROTOTYPE.finditer(txt):
+        ctype, _fname, arglist = m.group(1).strip(), m.group(2), m.group(3).strip()
+        if not arglist or arglist == 'void':
+            return []
+        params = []
+        for raw in _split_args(arglist):
+            raw = raw.strip()
+            if not raw:
+                return None                       # a malformed list is a refusal, not a guess
+            # `unsigned char *self` -> ('unsigned char *', 'self'); a K&R-ish or array param -> refuse
+            mm = re.fullmatch(r'((?:const\s+)?[A-Za-z_][\w\s]*?\s*\**)\s*([A-Za-z_]\w*)', raw)
+            if not mm:
+                return None
+            params.append((re.sub(r'\s+', ' ', mm.group(1)).strip(), mm.group(2)))
+        return params
+    return None
+
+
+def _split_args(arglist):
+    out, depth, cur = [], 0, ''
+    for ch in arglist:
+        if ch == '(':
+            depth += 1
+        elif ch == ')':
+            depth -= 1
+        if ch == ',' and depth == 0:
+            out.append(cur)
+            cur = ''
+        else:
+            cur += ch
+    out.append(cur)
+    return out
+
+
+ADAPTER_CLEANUP = re.compile(r'rt_return\s*\(\s*g\s*,\s*[\w()<>.\-\+ ]+?\s*,\s*(0x[0-9a-fA-F]+|\d+)u?\s*\)')
+
+
+def cleanup_bytes(entry):
+    """The callee's own `ret N` cleanup, read from its generated shim's adapter, or None."""
+    p = os.path.join(JUDGE_SRC, 'cow_%s.c' % entry)
+    if not os.path.isfile(p):
+        return None
+    txt = open(p, encoding='utf-8', errors='replace').read()
+    m = ADAPTER_CLEANUP.search(txt)
+    if not m:
+        return None
+    try:
+        return int(m.group(1), 0)
+    except ValueError:
+        return None
+
+
+def _is_int_type(ctype):
+    c = ctype.replace('const', '').strip()
+    if 'float' in c or 'double' in c or '__int64' in c or re.search(r'\b\d{2}\b', c):
+        return False
+    if c.endswith('*'):
+        return True
+    return bool(re.fullmatch(r'(unsigned\s+|signed\s+)?(u?int(8|16|32|64)_t|char|short|int|long|bool)', c))
+
+
+def classify(params):
+    """(words, reg_in, reg_out, self_name, reason). words = [(offset, pname)] ascending."""
+    words, reg_in, reg_out, self_name = [], [], [], None
+    ecx_from = None
+    for (ctype, pname) in params:
+        pointer = ctype.endswith('*')
+        if re.fullmatch(r'self|this', pname):
+            if self_name is not None:
+                return None, 'two self parameters'
+            self_name = pname
+            ecx_from = 'self'
+            if not _is_int_type(ctype):
+                return None, 'self type %s' % ctype
+            continue
+        m = re.fullmatch(r'(?:arg|param)_?(\d+)', pname)
+        if m:
+            n = int(m.group(1))
+            if n < 1:
+                return None, '%s below arg1' % pname
+            if not _is_int_type(ctype):
+                return None, 'stack word %s is %s' % (pname, ctype)
+            words.append((4 * n, pname))
+            continue
+        m = re.fullmatch(r'arg_0x([0-9a-fA-F]+)', pname)
+        if m:
+            off = int(m.group(1), 16)
+            if off < 4 or off % 4:
+                return None, 'arg_0x%x is not a word above the return address' % off
+            if not _is_int_type(ctype):
+                return None, 'stack word %s is %s' % (pname, ctype)
+            words.append((off, pname))
+            continue
+        m = re.fullmatch(r'(?:in|machine)_(%s)' % '|'.join(GPR), pname)
+        if m:
+            if not _is_int_type(ctype):
+                return None, '%s is %s' % (pname, ctype)
+            reg = m.group(1)
+            if any(reg == r for (r, _n) in reg_in):
+                # Two parameters claiming the same register. The station derives both from g-><reg>, so they agree
+                # for THIS callee - but a CALLER may pass two different expressions, and choosing one by emission
+                # order would be a silent guess about who really owns that register. Refuse; the real body is used.
+                return None, 'two parameters claim g->%s' % reg
+            reg_in.append((reg, pname))
+            continue
+        m = re.fullmatch(r'out_(%s)' % '|'.join(GPR), pname)
+        if m:
+            if not pointer:
+                return None, 'out_%s is not a pointer (%s)' % (m.group(1), ctype)
+            reg_out.append((m.group(1), pname))
+            continue
+        if pname == 'pnx_entry':
+            # NOT guest state: our own harness parameter, which the station adds so a block-entry unit knows the
+            # entry it models. The ORIGINAL at that address never takes it, so the stub drops it - that is the
+            # faithful reading, not a guess.
+            if not _is_int_type(ctype):
+                return None, 'pnx_entry is %s' % ctype
+            continue
+        if pname.startswith('pnx_'):
+            return None, 'x87/frame parameter %s' % pname
+        return None, 'parameter %s is outside the vocabulary' % pname
+    if len(words) > MAX_WORDS:
+        return None, '%d stack words exceeds the vendor helper limit' % len(words)
+    offs = [o for (o, _n) in words]
+    if len(set(offs)) != len(offs):
+        return None, 'two stack words at the same offset'
+    if sorted(offs) != offs:
+        words = sorted(words)
+    return (words, reg_in, reg_out, self_name), None
+
+
+def stub_for(entry, want_name=None):
+    """(stub_text, reason). (None, reason) means: do not stub this callee - link the real body instead."""
+    reg = registry()
+    info = reg.get(entry)
+    if not info:
+        return None, 'not in the registry'
+    name = info.get('name')
+    if not name:
+        return None, 'no name'
+    if want_name is not None and want_name != name:
+        return None, 'name disagreement (%s vs %s)' % (name, want_name)
+    ret = info.get('ret')
+    if ret not in RET_OK:
+        return None, 'return kind %s' % ret
+    idx = native_index().get(entry) or {}
+    params = prototype(idx.get('h'))
+    if params is None:
+        return None, 'prototype unreadable'
+    cls, why = classify(params)
+    if cls is None:
+        return None, why
+    (words, reg_in, reg_out, self_name) = cls
+    cleanup = cleanup_bytes(entry)
+    if cleanup is None:
+        return None, 'no rt_return cleanup in the shim'
+    if cleanup % 4:
+        return None, 'cleanup %d is not a word multiple' % cleanup
+    # The adapter's `ret N` IS the vendor contract, so it wins over my own count of stack words: a callee can pop
+    # fewer words than our signature names (the station sometimes keeps a register-passed value as argN). Passing
+    # more words than the callee pops is safe because the helper lays the frame and the target's own `ret N` pops
+    # it. The reverse is not: if the callee pops MORE than we can hand it, some word is missing and the call would
+    # silently read garbage, so that shape stays unstubbed.
+    if cleanup > 4 * len(words):
+        return None, 'callee pops %d but only %d word(s) are available' % (cleanup, len(words))
+    if self_name:
+        helper = 'cow_thiscall' if cleanup else 'cow_thiscall_cdecl'
+    else:
+        helper = 'cow_stdcall' if cleanup else 'cow_cdecl'
+    # the callee reads ecx: from `self` for a thiscall, from g->ecx otherwise (which we set above)
+    lines = []
+    prot = ', '.join('%s %s' % (c, n) for (c, n) in params) or 'void'
+    retctype = 'uint32_t' if ret != 'void' else 'void'
+    lines.append('%s %s(%s) {' % (retctype, name, prot))
+    lines.append('    Guest *g = pnx_ref_guest;   /* the guest the unit under test is running */')
+    for (regname, pname) in reg_in:
+        lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
+    args = ', '.join('(uint32_t)%s' % n for (_o, n) in words)
+    if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
+        head = 'g, COW_IMG(0%su), (uint32_t)(uintptr_t)%s, %u%s' % (
+            'x' + entry, self_name, len(words), (', ' + args) if args else '')
+    else:
+        head = 'g, COW_IMG(0%su), %u%s' % ('x' + entry, len(words), (', ' + args) if args else '')
+    if ret == 'void':
+        lines.append('    %s(%s);' % (helper, head))
+    else:
+        lines.append('    uint32_t pnx_ref_r = %s(%s);' % (helper, head))
+    for (regname, pname) in reg_out:
+        lines.append('    if (%s) *%s = g->%s;' % (pname, pname, regname))
+    if ret == 'void':
+        lines.append('    return;')
+    elif ret == 'u32':
+        lines.append('    return pnx_ref_r;')
+    else:
+        lines.append('    return (%s)pnx_ref_r;' % ('uint8_t' if ret == 'u8' else 'uint16_t'))
+    lines.append('}')
+    return '\n'.join(lines), 'stubbed %s via %s (%d word(s), cleanup %d, ret %s)' % (
+        name, helper, len(words), cleanup, ret)
+
+
+def caller_callees(caller_text, exclude=None):
+    """Entries this caller calls by name (a name the registry says some OTHER installed unit exports)."""
+    reg = registry()
+    by_name = {}
+    for e, x in reg.items():
+        nm = (x or {}).get('name')
+        if nm:
+            by_name.setdefault(nm, e)
+    call = re.compile(r'(?<![\w.])([A-Za-z_]\w*)\s*\(')
+    out = []
+    for nm in dict.fromkeys(call.findall(caller_text)):
+        e = by_name.get(nm)
+        if e and e != exclude and e not in out:
+            out.append(e)
+    return out
+
+
+def stubs_for_calls(caller_text, entries):
+    """The stub sources this caller needs: every name it calls that is a registry callee among `entries`."""
+    reg = registry()
+    call = re.compile(r'(?<![\w.])([A-Za-z_]\w*)\s*\(')
+    names = set(call.findall(caller_text))
+    out, refused = [], {}
+    by_name = {}
+    for e in entries:
+        nm = (reg.get(e) or {}).get('name')
+        if nm:
+            by_name.setdefault(nm, e)
+    for nm in sorted(names):
+        e = by_name.get(nm)
+        if e is None:
+            continue
+        text, reason = stub_for(e, want_name=nm)
+        if text is None:
+            refused[nm] = reason
+        else:
+            out.append(text)
+    return out, refused
+
+
+if __name__ == '__main__':
+    import sys
+    from collections import Counter
+    reg = registry()
+    sample = sys.argv[1:] or list(reg)[:300]
+    ok, bad = 0, Counter()
+    for e in sample:
+        text, reason = stub_for(e)
+        if text:
+            ok += 1
+        else:
+            bad[reason] += 1
+    print('sampled %d callees: stub-able %d, refused %d' % (len(sample), ok, len(sample) - ok))
+    for (r, n) in bad.most_common(12):
+        print('  %5d  %s' % (n, r))
+    for e in sample[:2]:
+        t, r = stub_for(e)
+        print('\n--- %s: %s\n%s' % (e, r, t if t else '(not stubbed)'))

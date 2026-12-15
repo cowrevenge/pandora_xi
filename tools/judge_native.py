@@ -39,6 +39,53 @@ PROVER = os.path.join('tools', 'cow', 'ghidra', 'lift_proof.py')
 VENDOR_WORKING = os.environ.get(
     'COW_VENDOR_WORKING', r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything')
 
+# PHASE 1: reference stubs. In the JUDGE BUILD ONLY, every call the unit under test makes to another native unit is
+# answered by a stub that runs the vendor's PROVEN version through the vendor's own call helpers, so a failing
+# callee can no longer fail its callers and the judge queue can run in any order. The stubs live in THIS file's
+# copy of the shim: src/native and the x64 DLL never see them. PNX_REF_STUBS=0 restores linking the real bodies.
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import judge_stubs as STUBS                                        # noqa: E402
+REF_STUBS = (os.environ.get('PNX_REF_STUBS', '1').strip().lower()
+             not in ('0', 'off', 'no', 'false'))
+LAST_STUBBED = set()
+
+
+def _ref_stub_block(entry, caller_text):
+    """Stubs for the callees this unit calls by name, the entries covered, and why the rest are not."""
+    texts, covered, refused = [], set(), {}
+    for ce in STUBS.caller_callees(caller_text, exclude=entry):
+        t, reason = STUBS.stub_for(ce)
+        if t:
+            texts.append(t)
+            covered.add(ce)
+        else:
+            refused[ce] = reason
+    if not texts:
+        return '', covered, refused
+    head = ('\n/* ===== judge-only REFERENCE STUBS (tools/judge_stubs.py) =====\n'
+            '   The unit under test never runs another native unit\'s body: each call it makes is answered by a'
+            ' stub\n   carrying the callee\'s own C signature whose body calls the vendor\'s proven version'
+            ' through the\n   vendor\'s own call helpers. Judge build only - never in src/native, never in the'
+            ' x64 DLL. */\n'
+            'Guest *pnx_ref_guest;\n')
+    return head + '\n\n'.join(texts) + '\n/* ===== end reference stubs ===== */\n', covered, refused
+
+
+def _paste_stubs(shim_txt, entry, stub_src):
+    """Stubs after the shim's includes but before cow_fn_<entry>, plus the one line that binds the guest."""
+    m = re.search(r'^[A-Za-z_][\w\s\*]*\bcow_fn_%s\s*\(' % entry, shim_txt, re.M)
+    if not m:
+        return None                              # nothing to bind to: leave the shim exactly as the station wrote it
+    out = shim_txt[:m.start()] + stub_src + shim_txt[m.start():]
+    m2 = (re.search(r'^[A-Za-z_][\w\s\*]*\bcow_fn_%s\s*\([^)]*\)\s*\{' % entry, out, re.M)
+          or re.search(r'^[A-Za-z_][\w\s\*]*\bcow_fn_%s\s*\([^)]*\)\s*\n\s*\{' % entry, out, re.M))
+    if not m2:
+        return None
+    return (out[:m2.end()]
+            + '\n    pnx_ref_guest = g;   /* reference stubs run the vendor version in THIS guest */'
+            + out[m2.end():])
+
 
 _NATIVE_INDEX = None
 _NATIVE_COUNT = -1
@@ -148,7 +195,27 @@ def assemble(entries):
         shim = os.path.join(JUDGE_SRC, 'cow_%s.c' % e)
         if not os.path.exists(shim):
             continue
-        shutil.copy(shim, os.path.join(TREE, 'cow_%s.c' % e))
+        shim_txt = open(shim, encoding='utf-8', errors='replace').read()
+        if REF_STUBS:
+            caller_txt = ''
+            for _up in native_files_for(e):
+                if _up.endswith('.c'):
+                    caller_txt += open(_up, encoding='utf-8', errors='replace').read()
+            stub_src, covered, refused = _ref_stub_block(e, caller_txt)
+            if stub_src:
+                bound = _paste_stubs(shim_txt, e, stub_src)
+                if bound is None:
+                    # no cow_fn to bind g to means the stub could not see a guest: use the real body instead of
+                    # emitting a stub that would read an uninitialised pointer
+                    covered = set()
+                else:
+                    shim_txt = bound
+                    LAST_STUBBED |= covered
+            elif refused:
+                print('  stubs %s: %d callee(s) kept their real body (%s)'
+                      % (e, len(refused), list(refused.values())[0][:60]))
+        with open(os.path.join(TREE, 'cow_%s.c' % e), 'w', encoding='utf-8') as _fh:
+            _fh.write(shim_txt)
         # the unit may #include a native CALLEE's header (real calls are real now). The prover
         # compiles a flat tree, so a header that resolves on disk would still be 'file not found'
         # here, and the prover files that as nocompile for the whole chunk.
@@ -246,6 +313,12 @@ def link_closure(entries, copied, cap=400, rounds=12):
     for e in entries:
         for p in callee_closure(e):
             if p.endswith('.c') and p not in seen:
+                # a callee covered by a reference stub must NOT be compiled here: the stub in the shim already
+                # defines that name, and two definitions of it is LNK2005 - which books a good verdict as bad
+                _me = re.search(r'_([0-9a-f]{8})\.c$', os.path.basename(p))
+                if REF_STUBS and _me and _me.group(1) in LAST_STUBBED:
+                    seen.add(p)
+                    continue
                 seen.add(p)
                 base.append(p)
         for p in native_files_for(e):
@@ -288,6 +361,8 @@ def link_closure(entries, copied, cap=400, rounds=12):
     for _e126, _x126 in ({} if _off126 else (reg or {})).items():
         if _e126 in _cand:
             continue
+        if REF_STUBS and _e126 in LAST_STUBBED:
+            continue        # covered by a stub: admitting its body would collide with it
         _nm126 = (_x126 or {}).get('name')
         if not _nm126:
             continue
