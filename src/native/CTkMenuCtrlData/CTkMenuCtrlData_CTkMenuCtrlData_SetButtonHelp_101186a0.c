@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101186a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.h"
 #include "CTkMenuCtrlData_fn_101185e0_101185e0.h"
 #include "CTkMenuCtrlData_fn_10118640_10118640.h"
 #include "Menu_GetFocusedItem_10160c90.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(uint32_t pnx_entry, struct CTkMenuCtrlData *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -169,7 +171,7 @@ E_10118714:
 L_10118730: ;
 E_10118730:
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(loc_18, 1u);
+    (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
     t10 = in_ecx;
     self->field_0x6d = (uint8_t)(1u);
 ;
@@ -211,7 +213,7 @@ E_10118760:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 1u);
+    t11 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 1u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     self->field_0x6c = (uint8_t)(1u);
 ;
@@ -252,7 +254,7 @@ E_10118778:
         t13 = CTkMenuCtrlData_fn_10118640(XI_PTRP(struct CTkMenuCtrlData *, self), eax, (uint32_t)(uintptr_t)(self), edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
         t14 = machine_edx;
         *out_edx = t14;
-        t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t13, 1u);
+        t15 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t13, 1u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
         t16 = machine_edx;
         self->field_0x6c = (uint8_t)(1u);
 ;

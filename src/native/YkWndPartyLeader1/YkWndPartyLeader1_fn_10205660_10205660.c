@@ -3,6 +3,7 @@
 #include "YkWndPartyLeader1_fn_10205660_10205660.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "FsTextInput_fn_10202d10_10202d10.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void YkWndPartyLeader1_fn_10205660(struct YkWndPartyLeader1 *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -89,7 +90,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t11 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     *out_edx = t12;
     return;

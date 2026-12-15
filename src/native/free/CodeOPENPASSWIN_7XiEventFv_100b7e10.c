@@ -15,7 +15,9 @@
 #include "YkWndClinkItem_OpenClinkItem_101e4470.h"
 #include "YkWndPasswd_Open_10206540.h"
 #include "fn_103128b2_103128b2.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "password_window_is_closed_10163310.h"
+#include "password_window_open_set_member_helper_101633f0.h"
 #include "password_window_set_text_101632f0.h"
 
 void CodeOPENPASSWIN_7XiEventFv(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -548,7 +550,7 @@ E_100b81f0:
             d17 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t15 * (double)(int32_t)loc_c) * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
             xi_fpush(pnx_st, pnx_top, d17);
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t18 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t19 = in_ecx;
             t20 = in_edx;
             ecx = t19;
@@ -580,7 +582,7 @@ E_100b822d:
             d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t21 * (double)(int32_t)loc_8) * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
             xi_fpush(pnx_st, pnx_top, d23);
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t25 = in_ecx;
             t26 = in_edx;
             ecx = t25;
@@ -604,7 +606,7 @@ E_100b826c:
             d28 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t27 * (double)(int32_t)loc_18) * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
             xi_fpush(pnx_st, pnx_top, d28);
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t29 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t29 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t30 = in_ecx;
             t31 = in_edx;
             eax = t29;
@@ -627,7 +629,7 @@ E_100b829f:
             d32 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)edi * (double)(int32_t)loc_4) * (double)(XI_GLOBAL(uint32_t, 0x10329a18u)));
             xi_fpush(pnx_st, pnx_top, d32);
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t33 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t33 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t34 = in_edx;
             edx = t34;
             loc_10 = (uint16_t)loc_10 | (uint32_t)(uint16_t)t33 << 0x10u;
@@ -661,7 +663,7 @@ E_100b82f3:
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-32)));
     t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
         t5 = in_edx;
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10163340u)(t4);
+        (password_window_open_set_member_helper(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10621944u))), t4), 0u);
     }
     goto L_100b8308;
 }

@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210f10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_holdtime_fn_10210f10_10210f10.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "YkWndYesno_close_102112b0.h"
 
 uint32_t menu_holdtime_fn_10210f10(struct menu_holdtime *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -63,7 +66,7 @@ L_10210f22: ;
             *out_eax = arg5;
             *out_edx = arg3;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(arg5, 2u);
+            t1 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), arg5, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
             t2 = in_edx;
             eax = t1;
             edx = t2;
@@ -88,7 +91,7 @@ L_10210f22: ;
     t4 = -((uint8_t)eax != 0u) + 2u;
     *out_eax = t4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102112b0u)(t4);
+    t5 = (YkWndYesno_close(XI_PTRP(unsigned char *, self), t4, edx, t4, &pnx_callee_edx), 0u);
     return (t5 & 0xffffff00u) | 1u;
     return eax;
 }

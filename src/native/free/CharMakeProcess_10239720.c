@@ -58,6 +58,7 @@
 #include "clearmenuall_1023ac60.h"
 #include "config_get_value_10193850.h"
 #include "free_IwGetPolIrcStts_1023e4c0_1023e4c0.h"
+#include "gcLoginGetXiError_100ef920.h"
 #include "menu_keytops3_fn_10239480_10239480.h"
 #include "sqGetLocalTime_10310b0d.h"
 #include "srand_103149d3.h"
@@ -3129,7 +3130,7 @@ E_1023a3f5:
     *out_edx = edx;
     t245 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (1908), xi_ld32(pnx_sp0 + (-2188)));
-    t246 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t246 = (gcLoginGetXiError(t245, edx, &pnx_callee_eax), 0u);
     t247 = in_ecx;
     t248 = in_edx;
     if (t246 == 0x14bu)
@@ -3148,7 +3149,7 @@ E_1023a40b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t250 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t250 = (gcLoginGetXiError(t249, edx, &pnx_callee_eax), 0u);
     t251 = in_ecx;
     t252 = in_edx;
     if (t250 == 0x139u)
@@ -3163,7 +3164,7 @@ E_1023a427:
     *out_edx = edx;
     t253 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t254 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t254 = (gcLoginGetXiError(t253, edx, &pnx_callee_eax), 0u);
     t255 = in_ecx;
     t256 = in_edx;
     if (t254 != 0x142u)
@@ -3208,7 +3209,7 @@ E_1023a470:
     *out_edx = edx;
     t259 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t260 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t260 = (gcLoginGetXiError(t259, edx, &pnx_callee_eax), 0u);
     t261 = in_ecx;
     t262 = in_edx;
     xi_st32(pnx_sp0 + (-2168), (uint32_t)(t260));
@@ -3373,7 +3374,7 @@ E_1023a579:
     *out_edx = edx;
     t277 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (1908), xi_ld32(pnx_sp0 + (-2188)));
-    t278 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t278 = (gcLoginGetXiError(t277, edx, &pnx_callee_eax), 0u);
     t279 = in_ecx;
     t280 = in_edx;
     if (t278 == 0x14bu)
@@ -3392,7 +3393,7 @@ E_1023a58f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t282 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t282 = (gcLoginGetXiError(t281, edx, &pnx_callee_eax), 0u);
     t283 = in_edx;
     if (t282 == 0x139u) goto L_1023a5bd;
     eax = t282;
@@ -3402,7 +3403,7 @@ E_1023a5ab:
     *out_edx = edx;
     t284 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t285 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t285 = (gcLoginGetXiError(t284, edx, &pnx_callee_eax), 0u);
     t286 = in_ecx;
     t287 = in_edx;
     if (t285 != 0x142u)
@@ -3447,7 +3448,7 @@ E_1023a5f5:
     *out_edx = edx;
     t290 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (2188), xi_ld32(pnx_sp0 + (-2188)));
-    t291 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t291 = (gcLoginGetXiError(t290, edx, &pnx_callee_eax), 0u);
     t292 = in_ecx;
     t293 = in_edx;
     xi_st32(pnx_sp0 + (-2168), (uint32_t)(t291));
@@ -3633,7 +3634,7 @@ E_1023a937:
     *out_edx = edx;
     t379 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (1924), xi_ld32(pnx_sp0 + (-2188)));
-    t380 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t380 = (gcLoginGetXiError(t379, edx, &pnx_callee_eax), 0u);
     t381 = in_ecx;
     t382 = in_edx;
     if (t380 == 0x14bu)

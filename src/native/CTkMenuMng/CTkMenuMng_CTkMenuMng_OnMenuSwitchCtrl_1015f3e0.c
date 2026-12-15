@@ -319,7 +319,7 @@ E_1015f504:
             *out_edx = edx;
             t12 = (XI_GLOBAL(uint32_t, 0x1057876cu));
             xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-            t13 = ((uint32_t (*)(void))(uintptr_t)0x10157610u)();
+            t13 = (CTkInputCtrl_ResetAllFlg(XI_CAST(uint32_t *, t12), eax, edx), 0u);
             t14 = in_ecx;
             t15 = machine_edx;
             if ((xi_ld8(XI_PTR(unsigned char *, esi) + (4)) & 4u) == 0u)

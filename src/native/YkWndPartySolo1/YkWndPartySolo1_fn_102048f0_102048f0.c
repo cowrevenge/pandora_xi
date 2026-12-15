@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartySolo1_fn_102048f0_102048f0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "menu_holdtime_fn_10210fc0_10210fc0.h"
 
-void YkWndPartySolo1_fn_102048f0(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndPartySolo1_fn_102048f0(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -41,7 +44,7 @@ L_1020490b: ;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10210fc0u)(0u);
+        t1 = (menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, ecx), 0u, edx, in_esi, edx, in_esi, 0u, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t2 = machine_edx;
         eax = t1;
         edx = t2;
@@ -53,7 +56,7 @@ L_10204912: ;
     t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385474u, edx, 0u, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t6 = machine_edx;
     *out_edx = t6;
     return;

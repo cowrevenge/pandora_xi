@@ -3,12 +3,17 @@
 #include "CTkEquip_OnInitialUpdatePrimitive_10131b70.h"
 #include "CTkEquip_OnInitialUpdatePrimitive_shared_step_10131df0.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "get_font_by_index_101c8c30.h"
 
 void CTkEquip_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -125,7 +130,7 @@ E_10131b92:
             xi_st16(pnx_sp0 + (-18), (uint16_t)(0u));
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-48)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-24)));
+            (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), edi, machine_edx, esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t1 = in_ecx;
             t2 = machine_edx;
             t3 = xi_ld32(self + (120));
@@ -337,7 +342,7 @@ E_10131dd0:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t37));
         *out_edx = t38;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
-        t39 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t37, 2u);
+        t39 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t37, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
         t40 = machine_edx;
         eax = t39;
         edx = t40;

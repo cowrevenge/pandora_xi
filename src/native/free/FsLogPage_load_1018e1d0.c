@@ -5,8 +5,10 @@
 #include "FsLogPage__check_1018e6a0.h"
 #include "FsLogPage__clear_1018e660.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
+#include "TextInputFiles_FileMngSubmitPath2F4Kind1_101c47a0.h"
 #include "XiFileManager_getTempFileSize_101c4b70.h"
 #include "XiFileManager_isWritingTempFile_101c4a90.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t FsLogPage_load(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -205,7 +207,7 @@ E_1018e251:
     *out_edx = arg1;
     t19 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c47a0u)(arg1, t18, esi, 0u);
+    t20 = (TextInputFiles_FileMngSubmitPath2F4Kind1(eax, t19, edx), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     if (t20 != esi)
@@ -249,7 +251,7 @@ E_1018e272:
     xi_st16(self + (216), (uint16_t)((uint16_t)t29));
     *out_eax = t27;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101907d0u)(t28);
+    t30 = operator_delete(t28, in_eax);
     t31 = machine_edx;
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = t31;
@@ -267,7 +269,7 @@ E_1018e2eb:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t33));
     *out_eax = t33;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t34 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101907d0u)(t33);
+    t34 = operator_delete(t33, in_eax);
     t35 = machine_edx;
     eax = t34;
     edx = t35;

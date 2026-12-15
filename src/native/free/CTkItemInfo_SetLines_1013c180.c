@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013c180.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkItemInfo_SetLines_1013c180.h"
+#include "CTkItemInfo_OnInitialUpdatePrimitive_1013e590.h"
 #include "CTkMenuCtrlData_RestoreWindow_1011a8f0.h"
 #include "UI_DockReset_1015f760.h"
 
@@ -100,7 +101,7 @@ E_1013c1eb:
 L_1013c203: ;
 E_1013c203:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1013bfb0u)();
+    (CTkItemInfo_OnInitialUpdatePrimitive((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, edi, edx, 0u, edx), 0u);
     xi_st32(self + (876), (uint32_t)(edi));
 L_1013c210: ;
 E_1013c210:

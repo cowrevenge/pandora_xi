@@ -1,17 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101336d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_OnDestroyPrimitive_101336d0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "KmItem_SortSet_1021c7a0.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "YkMyroom_ChangeMode_101d3380.h"
 #include "YkWndBazarMessage_fn_101ddac0_101ddac0.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-void CTkInspect_OnDestroyPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void CTkInspect_OnDestroyPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -65,7 +70,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t4 = machine_edx;
         eax = t3;
         edx = t4;
@@ -76,7 +81,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 2u);
+        t5 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
         t6 = machine_edx;
         eax = t5;
         edx = t6;
@@ -145,7 +150,7 @@ L_10133784: ;
             t18 = (uint32_t)(int8_t)xi_ld8(self + (335));
             *out_eax = t18;
             *out_edx = t17;
-            t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101d3380u)(1u, t18, t17);
+            t19 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 1u, t18, t17, (XI_GLOBAL(uint32_t, 0x106631d4u)), in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, 1u, t18, t17, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t20 = machine_edx;
             eax = t19;
             edx = t20;

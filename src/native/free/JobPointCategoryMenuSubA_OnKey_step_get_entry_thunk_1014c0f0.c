@@ -1,8 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014c0f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "JobPointCategoryMenuSubA_OnKey_step_get_entry_thunk_1014c0f0.h"
+#include "CTkMenuMng_fn_10161720_10161720.h"
 #include "CTkMenuMng_fn_101617a0_101617a0.h"
 #include "CTkMenuMng_fn_101617b0_101617b0.h"
+#include "CTkMenuResource_get_entry_101c8020.h"
 #include "XiStrSnprintfStr_10153180.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
@@ -45,10 +47,10 @@ E_1014c0f0:
 E_1014c0fb:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161760u)(arg1);
+        t1 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578448u)), arg1, eax, (XI_GLOBAL(uint32_t, 0x10578448u)), in_edx), 0u);
         t2 = machine_edx;
         *out_edx = t2;
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161720u)(arg1);
+        t3 = (CTkMenuMng_fn_10161720(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10578448u))), arg1, 0u, edi, edx, 0u, arg1), 0u);
         t4 = machine_edx;
         *out_edx = t4;
         t5 = (CTkMenuMng_fn_101617a0(&pnx_callee_eax), 0u);

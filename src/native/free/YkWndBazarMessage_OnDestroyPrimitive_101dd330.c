@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBazarMessage_OnDestroyPrimitive_101dd330.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndBazarMessage_DisableEdit_101dd1c0.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 #include "gcGroupSetComlinkMessage_100eace0.h"
@@ -345,7 +346,7 @@ E_101dd460:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-144)));
-        t28 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t28 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t29 = machine_edx;
         eax = t28;
         edx = t29;

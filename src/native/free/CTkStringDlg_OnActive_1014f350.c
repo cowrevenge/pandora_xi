@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014f350.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkStringDlg_OnActive_1014f350.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void CTkStringDlg_OnActive(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,7 +59,7 @@ uint32_t eax;
     }
     if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -69,7 +72,7 @@ uint32_t eax;
         *out_edx = t3;
         t4 = (XI_GLOBAL(uint32_t, 0x1057847cu));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t2, 2u);
+        (TargetMenu_SetText(XI_CAST(unsigned char *, t4), t2, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         ecx = t5;
@@ -90,14 +93,14 @@ L_1014f3fd: ;
     t13 = machine_edx;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t12, 2u);
+    t14 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
     t15 = machine_edx;
     *out_edx = t15;
     return;
 L_1014f3cd: ;
     if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -110,7 +113,7 @@ L_1014f3cd: ;
         *out_edx = t8;
         t9 = (XI_GLOBAL(uint32_t, 0x1057847cu));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t7, 2u);
+        (TargetMenu_SetText(XI_CAST(unsigned char *, t9), t7, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t10 = in_ecx;
         t11 = machine_edx;
         ecx = t10;
@@ -140,7 +143,7 @@ L_1014f416: ;
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t17 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t18 = machine_edx;
         eax = t17;
         edx = t18;
@@ -151,7 +154,7 @@ L_1014f416: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 2u);
+        t19 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
         t20 = machine_edx;
         eax = t19;
         edx = t20;

@@ -6,6 +6,7 @@
 #include "IwErrorConst_1023e4a0.h"
 #include "NT_NT_SYS_modeGet_100db140.h"
 #include "NT_NT_SYS_modeSet_100db170.h"
+#include "gcLoginGetXiError_100ef920.h"
 
 uint32_t IwNetPolOperationPhase(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -334,7 +335,7 @@ E_1023bddb:
     t54 = machine_edx;
     *out_edx = t54;
     t55 = (XI_GLOBAL(uint32_t, 0x103601bcu));
-    t56 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t56 = (gcLoginGetXiError(t55, edx, &pnx_callee_eax), 0u);
     t57 = in_ecx;
     t58 = machine_edx;
     *out_edx = t58;

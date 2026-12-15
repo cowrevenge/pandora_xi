@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CEnumPins_dtor_eh_unwind_10327a50.h"
+#include "CGenericList_dtor_10269ac0.h"
 
 uint32_t CEnumPins_dtor_eh_unwind(uint32_t *ebp, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
 {
@@ -16,7 +17,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) +
     // and the original is a pure jump, the state of eax/edx after the jump is whatever the target leaves.
     // By calling cow_thiscall, we delegate to the target which will update in_eax/in_edx appropriately.
     
-    ((uint32_t (*)(void))(uintptr_t)0x10261cb0u)();
+    (CGenericList_dtor(XI_CAST(unsigned char *, ecx), 0u, ecx, 0u, 0u, 0u, 0u), 0u);
     
     return in_eax;
     return 0u;

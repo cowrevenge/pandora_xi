@@ -7,11 +7,14 @@
 #include "IwErrorConst_1023e4a0.h"
 #include "IwLoadCharInfo_1023dbb0.h"
 #include "IwNetLoginPhase_wait_mode_1023bb60.h"
+#include "IwSetCharInfo_1023df20.h"
 #include "NT_NT_SYS_modeGet_100db140.h"
 #include "NT_NT_SYS_modeSet_100db170.h"
 #include "NT_SYS_getChrName_100db6d0.h"
 #include "NT_SYS_getTotalModePhase_100dbac0.h"
 #include "NT_SYS_setChrName_100db810.h"
+#include "gcLoginGetXiError_100ef920.h"
+#include "gcLoginIsConnect_100ed7a0.h"
 
 uint32_t IwNetLoginPhase(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -651,7 +654,7 @@ E_1023bb24:
     t208 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
 
-    t209 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t209 = (gcLoginGetXiError(t208, edx, &pnx_callee_eax), 0u);
     t210 = in_ecx;
     t211 = machine_edx;
     eax = t209;
@@ -690,7 +693,7 @@ E_1023b5aa:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-276)));
 
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x100dbc50u)();
+    t5 = (gcLoginIsConnect(eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t6 = machine_edx;
     eax = t5;
     edx = t6;
@@ -1155,7 +1158,7 @@ E_1023b838:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
 
-    t72 = ((uint32_t (*)(void))(uintptr_t)0x1023df20u)();
+    t72 = IwSetCharInfo(0u, 0u, 0u, 0u, eax, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t73 = in_ecx;
     t74 = machine_edx;
     eax = t72;
@@ -1366,7 +1369,7 @@ E_1023bab4:
     t186 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
 
-    t187 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t187 = (gcLoginGetXiError(t186, edx, &pnx_callee_eax), 0u);
     t188 = in_ecx;
     t189 = machine_edx;
     eax = t187;
@@ -1470,7 +1473,7 @@ E_1023b938:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
 
-    t117 = ((uint32_t (*)(void))(uintptr_t)0x1023df20u)();
+    t117 = IwSetCharInfo(0u, 0u, 0u, 0u, eax, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t118 = in_ecx;
     t119 = machine_edx;
     eax = t117;

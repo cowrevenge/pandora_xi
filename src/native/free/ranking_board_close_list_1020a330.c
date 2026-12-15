@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ranking_board_close_list_1020a330.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndList_SetItem_101f7020.h"
 
 void ranking_board_close_list(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx, uint32_t *out_esi)
@@ -21,7 +22,7 @@ uint32_t t1;
     t1 = (uint32_t)(uintptr_t)((YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t2 = machine_edx;
     *out_edx = t2;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     t4 = xi_ld32(self + (8));
     (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t4, 1u, t4, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);

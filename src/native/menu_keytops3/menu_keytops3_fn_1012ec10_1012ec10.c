@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012ec10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_keytops3_fn_1012ec10_1012ec10.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "menu_keytops3_fn_1012eb40_1012eb40.h"
 #include "menu_keytops3_fn_1012eba0_1012eba0.h"
 
 void menu_keytops3_fn_1012ec10(struct menu_keytops3 *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -59,7 +62,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 2u);
+            t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
             t6 = machine_edx;
             eax = t5;
             edx = t6;
@@ -92,7 +95,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(eax, 2u);
+    t9 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
     t10 = machine_edx;
     *out_edx = t10;
     return;
@@ -114,7 +117,7 @@ L_1012ec93: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t14 = machine_edx;
         eax = t13;
         edx = t14;
@@ -125,7 +128,7 @@ L_1012ec93: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 2u);
+        t15 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
         t16 = machine_edx;
         eax = t15;
         edx = t16;

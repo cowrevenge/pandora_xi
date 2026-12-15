@@ -3,9 +3,11 @@
 #include "FsTextInput_FsTextInput_ime_update_candidate_list_101b38a0.h"
 #include "FsPs2TextInput_do_rept_101243b0.h"
 #include "FsTextInput_FsTextInput_getCandidateList_101b56d0.h"
+#include "FsTextInput_alloc_candidate_list_101b47b0.h"
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 #include "FsTextInput_ime_update_candidate_list_inner_step_101b4a60.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t FsTextInput_FsTextInput_ime_update_candidate_list(uint32_t pnx_entry, struct FsTextInput *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -224,7 +226,7 @@ E_101b3942:
     xi_st32(pnx_sp0 + (-292), (uint32_t)(t23));
     t24 = xi_ld32(pnx_sp0 + (-268));
     xi_st32(pnx_sp0 + (284), xi_ld32(pnx_sp0 + (-284)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101b47b0u)(t23, esi * 3u);
+    (FsTextInput_alloc_candidate_list(0u, XI_CAST(unsigned char *, arg1), t23, esi * 3u, t23, ebp, in_ebx, arg1, edi, t24, esi, t23, ebp, in_ebx, t24, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t25 = machine_edx;
     edx = t25;
 E_101b395c:
@@ -296,7 +298,7 @@ E_101b39be:
 E_101b39c2:
     xi_st32(pnx_sp0 + (-288), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (284), xi_ld32(pnx_sp0 + (-284)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101907d0u)(eax);
+    operator_delete(eax, machine_eax);
     t31 = machine_edx;
     edx = t31;
 E_101b39c8:

@@ -3,9 +3,11 @@
 #include "MenuPanels_do_FreeBuffer_101c8050.h"
 #include "YkCommon_FreeBuffer_101c80a0.h"
 #include "file_buffer_release_data_10257b40.h"
+#include "file_request_list_cancel_and_free_101c5950.h"
 
 void MenuPanels_do_FreeBuffer(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -21,7 +23,7 @@ void MenuPanels_do_FreeBuffer(unsigned char *self, uint32_t ecx, uint32_t esi, u
 
     /* lea ecx, [esi + 0x5c] / call 0x101c5910 */
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x101c5910u)();
+    (file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x5cu), 0u, 0u, 0u, &pnx_callee_edx), 0u);
 
     /* mov ecx, esi / pop esi */
     *out_esi = saved_esi;

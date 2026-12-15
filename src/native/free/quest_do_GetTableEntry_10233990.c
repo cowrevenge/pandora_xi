@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "quest_do_GetTableEntry_10233990.h"
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
+#include "KaListBox_fn_10233910_10233910.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_roe_get_timed_record_id_shared_step_10230ad0.h"
 #include "Menu_GetTableEntry_10220cf0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "fn_10312031_10312031.h"
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
 #include "menu_sortyn_fn_102225f0_102225f0.h"
+#include "quest_window_draw_text_10233560.h"
 #include "roe_get_timed_record_id_100990c0.h"
 #include "roe_touch_globals_indirect_100990d0.h"
 
@@ -15,6 +18,7 @@ void quest_do_GetTableEntry(uint32_t pnx_entry, unsigned char *self, uint32_t ar
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -173,7 +177,7 @@ E_10233a0b:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-        t20 = ((uint32_t (*)(void))(uintptr_t)0x10233910u)();
+        t20 = (KaListBox_fn_10233910(XI_CAST(struct KaListBox *, ecx), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t21 = machine_edx;
         eax = t20;
         edx = t21;
@@ -233,11 +237,11 @@ E_10233ace:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-164)));
-        t39 = ((uint32_t (*)(void))(uintptr_t)0x10233560u)();
+    t39 = (uint32_t)(uintptr_t)((quest_window_draw_text((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, ebp, 0u, (uint32_t)(uintptr_t)(self), edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u));
         t40 = machine_edx;
         xi_st32(pnx_sp0 + (-168), (uint32_t)(2u));
         xi_st32(pnx_sp0 + (-172), (uint32_t)(0u));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
     }
 E_10233ae4:
     *out_ebx = xi_ld32(pnx_sp0 + (-152));

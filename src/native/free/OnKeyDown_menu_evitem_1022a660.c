@@ -3,6 +3,7 @@
 #include "OnKeyDown_menu_evitem_1022a660.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "KaMenuEvitem_lock_list_1022a7b0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void OnKeyDown_menu_evitem(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -56,7 +57,7 @@ L_1022a69a: ;
         t5 = machine_edx;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t4, 2u);
+        t6 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t4, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t7 = machine_edx;
         eax = t6;
         edx = t7;

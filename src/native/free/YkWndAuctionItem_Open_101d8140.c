@@ -1,11 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d8140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndAuctionItem_Open_101d8140.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "YkWndAuctionItem_MakeListOwn_101d7e50.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndAuctionItem_Open(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndAuctionItem_Open(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -91,9 +100,9 @@ E_101d81cf:
     t10 = machine_edx;
     *out_edx = t10;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t9, 2u);
+    t11 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t9, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t12 = machine_edx;
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x101d7e50u)();
+    t13 = (uint32_t)(uintptr_t)((YkWndAuctionItem_MakeListOwn(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (112))))((uint32_t)(uintptr_t)(self));
     *out_esi = in_esi;
     return;
@@ -102,13 +111,13 @@ E_101d81fb:
     if ((uint8_t)arg2 == 0u) goto L_101d821f;
 E_101d820b:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(8u, (uint32_t)(uintptr_t)(self + 0x7ecu), 0u, 1u, 0u, 0u);
+    (YkWndSearchList_OpenSearch(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 8u, (uint32_t)(uintptr_t)(self + 0x7ecu), 0u, 1u, 0u, 0u, in_df, (uint32_t)(uintptr_t)(self + 0x7ecu), in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, (uint32_t)(uintptr_t)(self + 0x7ecu), machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_esi = in_esi;
     return;
 L_101d821f: ;
 E_101d821f:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(5u, (uint32_t)(uintptr_t)(self + 0x7ecu), 0u, 1u, 0u, 0u);
+    (YkWndSearchList_OpenSearch(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 5u, (uint32_t)(uintptr_t)(self + 0x7ecu), 0u, 1u, 0u, 0u, in_df, ((uint32_t)(int8_t)arg1 & 0xffffff00u) | (uint8_t)arg2, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, ((uint32_t)(int8_t)arg1 & 0xffffff00u) | (uint8_t)arg2, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_101d822f: ;
 E_101d822f:
     *out_esi = in_esi;

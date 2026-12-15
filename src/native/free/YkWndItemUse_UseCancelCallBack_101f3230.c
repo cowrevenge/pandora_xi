@@ -3,6 +3,7 @@
 #include "YkWndItemUse_UseCancelCallBack_101f3230.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndItemUse_restore_item_menu_101f2700.h"
 #include "YkWndItemUse_wraps_SetFields78D0_101f3570.h"
 
@@ -35,7 +36,7 @@ uint32_t eax;
     t1 = (YkWndItemUse_wraps_SetFields78D0(0xffffffffu), 0u);
     t2 = machine_edx;
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     t5 = (XI_GLOBAL(uint32_t, 0x105781f8u));

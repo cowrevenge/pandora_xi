@@ -4,8 +4,11 @@
 #include "CodeCHOCOBO_7XiEventFv_100b8b80.h"
 #include "CodeDEFCAMERA_7XiEventFv_100b6440.h"
 #include "CodeMOVE_7XiEventFv_100b2ea0.h"
+#include "CodeOPENPASSWIN_7XiEventFv_100b7e10.h"
+#include "CodeQUERY_7XiEventFv_100b25f0.h"
 #include "CodeREQEW_7XiEventFv_100b3ff0.h"
 #include "CodeSMOVE_7XiEventFv_100b5630.h"
+#include "EventOp_LoadWeather_100b84b0.h"
 #include "XiEvent_CodeAdd_100b0170.h"
 #include "XiEvent_CodeAnd_100b03d0.h"
 #include "XiEvent_CodeAtan2_100b06c0.h"
@@ -22,6 +25,7 @@
 #include "XiEvent_CodeClearMotionQueue_100b7140.h"
 #include "XiEvent_CodeClearUcOffContinue_100b5620.h"
 #include "XiEvent_CodeCloseMap_100b93c0.h"
+#include "XiEvent_CodeCompareClearBit_100b02f0.h"
 #include "XiEvent_CodeCompareSetBit_100b02a0.h"
 #include "XiEvent_CodeCopyString_100bc000.h"
 #include "XiEvent_CodeCos_100b0660.h"
@@ -143,6 +147,7 @@
 #include "XiEvent_CodeSetEventDir_100b6140.h"
 #include "XiEvent_CodeSetEventHideFlag_100b3500.h"
 #include "XiEvent_CodeSetEventModeLocal_100b6180.h"
+#include "XiEvent_CodeSetEventNpc_100b9c20.h"
 #include "XiEvent_CodeSetEventPosAndDir_100b5dd0.h"
 #include "XiEvent_CodeSetEventPos_100b5c50.h"
 #include "XiEvent_CodeSetExecEnd_100b34e0.h"
@@ -176,6 +181,7 @@
 #include "XiEvent_CodeShowItemInfo_100b9d30.h"
 #include "XiEvent_CodeSin_100b0600.h"
 #include "XiEvent_CodeStopEntityAction_100b7070.h"
+#include "XiEvent_CodeStopOwnAction_100b71e0.h"
 #include "XiEvent_CodeStringMulti_100ba190.h"
 #include "XiEvent_CodeSub_100b01a0.h"
 #include "XiEvent_CodeSwapEndian_100b0720.h"
@@ -205,6 +211,7 @@
 #include "XiEvent_CodeWaitTimer_100b07f0.h"
 #include "XiEvent_CodeWaitZoneLoad_100b8630.h"
 #include "XiEvent_CodeWait_100b0870.h"
+#include "XiEvent_CodeWorldPass2_100b9220.h"
 #include "XiEvent_CodeWorldPass_100b9140.h"
 #include "XiEvent_CodeXor_100b0430.h"
 #include "XiEvent_CodeYawToByte_100b2c80.h"
@@ -592,7 +599,7 @@ L_100bc3a7: ;
     return;
 L_100bc3af: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b2270u)();
+    CodeQUERY_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(int16_t)arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, (uint32_t)(int16_t)arg1, in_ebp, in_ebx, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return;
 L_100bc3b7: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -692,7 +699,7 @@ L_100bc46f: ;
     return;
 L_100bc477: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b02f0u)();
+    (XiEvent_CodeCompareClearBit((uint32_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
     return;
 L_100bc47f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -824,7 +831,7 @@ L_100bc577: ;
     return;
 L_100bc57f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b71e0u)();
+    (XiEvent_CodeStopOwnAction((uint32_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
     return;
 L_100bc587: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -900,11 +907,11 @@ L_100bc60f: ;
     return;
 L_100bc617: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b7e10u)();
+    (CodeOPENPASSWIN_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(int16_t)arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, (uint32_t)(int16_t)arg1, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc61f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b84b0u)();
+    (EventOp_LoadWeather(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc627: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -992,7 +999,7 @@ L_100bc6c7: ;
     return;
 L_100bc6cf: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b9220u)();
+    (XiEvent_CodeWorldPass2((uint32_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u), 0u);
     return;
 L_100bc6d7: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -1044,7 +1051,7 @@ L_100bc72f: ;
     return;
 L_100bc737: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(void))(uintptr_t)0x100b9c20u)();
+    (XiEvent_CodeSetEventNpc((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     return;
 L_100bc73f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

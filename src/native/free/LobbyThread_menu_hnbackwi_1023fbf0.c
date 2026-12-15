@@ -5,6 +5,9 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "HnMenuProc_1023fde0.h"
 #include "IwNetLoginPhase_1023b550.h"
+#include "Iw_load_and_execute_scheduler_1023e570.h"
+#include "Iw_play_menu_close_effects_1023e510.h"
+#include "gcLoginGetXiError_100ef920.h"
 
 uint32_t LobbyThread_menu_hnbackwi(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -135,7 +138,7 @@ E_1023fc1e:
     t7 = in_edx;
     *out_ecx = t6;
     *out_edx = t7;
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x1023e510u)();
+    t8 = (Iw_play_menu_close_effects(eax, ecx, edx), 0u);
     t9 = in_ecx;
     t10 = in_edx;
     *out_ecx = t9;
@@ -175,7 +178,7 @@ E_1023fc92:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t17 = (gcLoginGetXiError((XI_GLOBAL(uint32_t, 0x103601bcu)), edx, &pnx_callee_eax), 0u);
     t18 = in_edx;
     if (t17 != 0x14bu)
     {
@@ -214,7 +217,7 @@ E_1023fca8:
     t33 = in_ecx;
     t34 = in_edx;
     *out_edx = t34;
-    t35 = ((uint32_t (*)(void))(uintptr_t)0x1023e570u)();
+    t35 = (Iw_load_and_execute_scheduler(eax, ecx, edx), 0u);
     t36 = in_edx;
     *out_edx = t36;
     t37 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388510u, edx, esi, &pnx_callee_edx), 0u);
@@ -283,7 +286,7 @@ E_1023fda9:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t62 = ((uint32_t (*)(void))(uintptr_t)0x1023e570u)();
+    t62 = (Iw_load_and_execute_scheduler(eax, ecx, edx), 0u);
     t63 = in_edx;
     *out_edx = t63;
     t64 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388510u, edx, esi, &pnx_callee_edx), 0u);

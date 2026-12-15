@@ -4,6 +4,7 @@
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
 #include "operator_delete_10311bf0.h"
@@ -150,7 +151,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t25 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t25 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t26 = machine_edx;
     *out_edx = t26;
     return;

@@ -1,13 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152ce0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_t_10152ce0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_t(uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_edx)
 {
 uint32_t ecx_val = 0x105785c8u;
     // Tail call to 0x10257860. The callee is __fastcall, so it expects ecx (and edx).
     // We pass the current in_edx as the second register argument.
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t result = (fs_free_owned_pointer(ecx_val, 0u, in_edx), 0u);
     
     // The judge compares eax and edx. 
     // In a tail call, the callee's return value is in eax.

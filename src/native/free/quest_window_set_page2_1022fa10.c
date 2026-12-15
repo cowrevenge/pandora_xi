@@ -6,6 +6,7 @@
 #include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "menu_button_rect_get_10117020.h"
 #include "menu_button_rect_set_10117070.h"
 
@@ -119,7 +120,7 @@ uint32_t t1;
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t23));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t23, 2u);
+    (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t23, 2u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

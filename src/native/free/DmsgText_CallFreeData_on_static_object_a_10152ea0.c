@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152ea0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_CallFreeData_on_static_object_a_10152ea0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t DmsgText_CallFreeData_on_static_object_a(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx)
 {
@@ -11,7 +12,7 @@ const uint32_t target_ecx = 0x10578498u;
        We pass the current in_edx as the second fastcall argument.
        The callee's ret will pop its own stack arguments and return to our caller.
     */
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t result = (fs_free_owned_pointer(target_ecx, 0u, in_edx), 0u);
     
     /* Preserve edx as it was on entry (or whatever the callee left in in_edx if it modified it, 
        but typically fastcall callees preserve edx or we just return what's there. 

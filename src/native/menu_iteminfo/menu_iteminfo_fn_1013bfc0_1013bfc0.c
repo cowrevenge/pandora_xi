@@ -2,8 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_iteminfo_fn_1013bfc0_1013bfc0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkItemInfo_OnInitialUpdatePrimitive_1013e590.h"
 #include "CTkItemInfo_OnUpdatePrimitive_1013e560.h"
+#include "CTkItemInfo_SetLines_1013c180.h"
 #include "Scene_GetTableValue_1025b580.h"
+#include "YkCommon_Init_101c8260.h"
 #include "file_buffer_alloc_and_read_101c8290.h"
 #include "file_read_whole_now_101c8380.h"
 #include "get_font_by_index_101c8c30.h"
@@ -120,7 +123,7 @@ E_1013c005: ;
     }
 E_1013c007:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(void))(uintptr_t)0x1013bfb0u)();
+    (CTkItemInfo_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, edx, 0u, edx), 0u);
     t7 = in_ecx;
     t8 = ((uint32_t)(uintptr_t)self->field_0x8);
     xi_st16(XI_PTRP(unsigned char *, pnx_sp0) + (-6), (uint16_t)((self->field_0x372)));
@@ -132,7 +135,7 @@ E_1013c007:
     xi_st32(XI_PTR(unsigned char *, t8) + (188), (uint32_t)(t9));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, t8) + (192), (uint32_t)(t10));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1013c180u)(0u);
+    (CTkItemInfo_SetLines(0u, XI_PTRP(unsigned char *, self), 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, t8, in_esi, in_edi, t8, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t11 = machine_edx;
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
     {
@@ -179,7 +182,7 @@ E_1013c096:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-            t14 = ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
+            t14 = (YkCommon_Init(eax, eax, 0u, 0u, eax, 0u, edx, 0u, &pnx_callee_eax), 0u);
             t15 = machine_edx;
             eax = t14;
             edx = t15;
@@ -230,7 +233,7 @@ E_1013c0d5:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-            t26 = ((uint32_t (*)(void))(uintptr_t)0x101c8260u)();
+            t26 = (YkCommon_Init(eax, eax, 0u, 0u, eax, 0u, edx, 0u, &pnx_callee_eax), 0u);
             t27 = machine_edx;
             eax = t26;
             edx = t27;

@@ -4,9 +4,11 @@
 #include "KaHelpMes_ClearHelpMes_102211b0.h"
 #include "KaListBox_DisableDrawCursor_10221cd0.h"
 #include "KaListBox_EnableDrawCursor_10221ce0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void KaMenuBuff_LBoxOnActive(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -65,7 +67,7 @@ E_10227a85:
     t8 = (KaHelpMes_ClearHelpMes((XI_GLOBAL(uint32_t, 0x105781f8u)) + 0x20u, 2u, edx), 0u);
     t9 = machine_edx;
     *out_edx = t9;
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t10 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t11 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

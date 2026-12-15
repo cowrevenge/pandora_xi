@@ -2,16 +2,28 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_keytops3_fn_1012e880_1012e880.h"
 #include "CTkDelivery_PhaseAddressInit_1012f570.h"
+#include "CTkDelivery_PhaseAddressQueryWait_1012f7e0.h"
 #include "CTkDelivery_PhaseAddressQuery_1012f790.h"
+#include "CTkDelivery_PhaseAddressSet_1012f620.h"
+#include "CTkDelivery_PhaseCheckPostReceiptWait_1012f450.h"
 #include "CTkDelivery_PhaseCheckPostReceipt_1012f410.h"
+#include "CTkDelivery_PhaseConfirmationWait_1012f500.h"
 #include "CTkDelivery_PhaseConfirmation_1012f4b0.h"
 #include "CTkDelivery_PhaseGetbackKick_1012fd90.h"
+#include "CTkDelivery_PhaseGetbackWait_1012fe20.h"
+#include "CTkDelivery_PhaseGiveup_1012fe80.h"
 #include "CTkDelivery_PhaseSendCancelKick_1012fc80.h"
 #include "CTkDelivery_PhaseSendCancelLoop_1012fb90.h"
+#include "CTkDelivery_PhaseSendCancelWait_1012fd00.h"
 #include "CTkDelivery_PhaseSendCancel_1012fb30.h"
+#include "CTkDelivery_PhaseSendRequestCheck_1012faa0.h"
 #include "CTkDelivery_PhaseSendRequest_1012fa10.h"
+#include "CTkDelivery_PhaseSetRequestCheck_1012f980.h"
 #include "CTkDelivery_PhaseSetRequest_1012f8e0.h"
 #include "CTkDelivery_PhaseSetbackCheck_10130000.h"
+#include "CTkDelivery_PhaseSetbackKick_1012ff30.h"
+#include "CTkDelivery_SetSendToName_10130170.h"
+#include "CTkDelivery_checkErrForMessage_10130290.h"
 #include "CTkDelivery_updateDeliveryWork_10130080.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMenuCtrlData_SetCursolShape_1011aaf0.h"
@@ -19,12 +31,17 @@
 #include "SendReq_Post_Delivery_Control_100f7fa0.h"
 #include "YmSePlayBeep_10037c50.h"
 #include "checkPostBoxCli_dirty_outgo_100f7fe0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "get_font_by_index_101c8c30.h"
+#include "menu_keytops3_fn_1012f1b0_1012f1b0.h"
 #include "menu_keytops3_fn_1012fec0_1012fec0.h"
 
-void menu_keytops3_fn_1012e880(uint32_t pnx_entry, struct menu_keytops3 *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_keytops3_fn_1012e880(uint32_t pnx_entry, struct menu_keytops3 *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -172,7 +189,7 @@ E_1012e8ec:
         d11 = xi_fpop(pnx_st, pnx_top);
         *out_edx = t10;
         xi_fpush(pnx_st, pnx_top, d11);
-        t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t13 = machine_edx;
         self->field_0x1c0 = (uint32_t)((self->field_0x1c0) - t12);
 ;
@@ -194,7 +211,7 @@ E_1012e905:
     self->field_0x1b4 = (uint16_t)(0x18u);
 ;
     *out_edx = t15;
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x1012f1b0u)();
+    t16 = menu_keytops3_fn_1012f1b0(XI_PTRP(struct menu_keytops3 *, self), 0u, t14, machine_edx, machine_edx, &pnx_callee_edx);
     t17 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -323,7 +340,7 @@ E_1012ea93:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t29 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10130290u)(eax);
+        t29 = (CTkDelivery_checkErrForMessage(0u, eax, ecx, edx, eax, &pnx_callee_edx), 0u);
         t30 = in_ecx;
         t31 = machine_edx;
         (YmSePlayBeep(XI_CAST(unsigned char *, t30), t30, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
@@ -352,7 +369,7 @@ E_1012eac4:
 L_1012e978: ;
 E_1012e978:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012f450u)();
+    (CTkDelivery_PhaseCheckPostReceiptWait(XI_PTRP(unsigned char *, self), &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012e984: ;
 E_1012e984:
@@ -362,7 +379,7 @@ E_1012e984:
 L_1012e990: ;
 E_1012e990:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012f500u)();
+    (CTkDelivery_PhaseConfirmationWait(XI_PTRP(unsigned char *, self), &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012e99c: ;
 E_1012e99c:
@@ -372,7 +389,7 @@ E_1012e99c:
 L_1012e9a8: ;
 E_1012e9a8:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012f620u)();
+    (CTkDelivery_PhaseAddressSet(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     goto L_1012ea6c;
 L_1012e9b4: ;
 E_1012e9b4:
@@ -382,12 +399,12 @@ E_1012e9b4:
 L_1012e9c0: ;
 E_1012e9c0:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012f7e0u)();
+    (CTkDelivery_PhaseAddressQueryWait(XI_PTRP(unsigned char *, self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012e9cc: ;
 E_1012e9cc:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012f8c0u)();
+    (CTkDelivery_SetSendToName(0u, XI_PTRP(unsigned char *, self), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     goto L_1012ea6c;
 L_1012e9d8: ;
 E_1012e9d8:
@@ -397,7 +414,7 @@ E_1012e9d8:
 L_1012e9e4: ;
 E_1012e9e4:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012f980u)();
+    (CTkDelivery_PhaseSetRequestCheck(XI_PTRP(unsigned char *, self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012e9ed: ;
 E_1012e9ed:
@@ -407,7 +424,7 @@ E_1012e9ed:
 L_1012e9f6: ;
 E_1012e9f6:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012faa0u)();
+    (CTkDelivery_PhaseSendRequestCheck(XI_PTRP(unsigned char *, self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012e9ff: ;
 E_1012e9ff:
@@ -427,7 +444,7 @@ E_1012ea11:
 L_1012ea1a: ;
 E_1012ea1a:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012fd00u)();
+    (CTkDelivery_PhaseSendCancelWait(XI_PTRP(unsigned char *, self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012ea23: ;
 E_1012ea23:
@@ -437,7 +454,7 @@ E_1012ea23:
 L_1012ea2c: ;
 E_1012ea2c:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012fe20u)();
+    (CTkDelivery_PhaseGetbackWait(XI_PTRP(unsigned char *, self), &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012ea35: ;
 E_1012ea35:
@@ -447,7 +464,7 @@ E_1012ea35:
 L_1012ea3e: ;
 E_1012ea3e:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012ff30u)();
+    (CTkDelivery_PhaseSetbackKick(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     goto L_1012ea6c;
 L_1012ea47: ;
 E_1012ea47:
@@ -457,7 +474,7 @@ E_1012ea47:
 L_1012ea50: ;
 E_1012ea50:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012fe80u)();
+    (CTkDelivery_PhaseGiveup((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
     goto L_1012ea6c;
 L_1012ea59: ;
 E_1012ea59:

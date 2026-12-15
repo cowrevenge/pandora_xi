@@ -16,10 +16,12 @@
 #include "CTkMenuMng_CTkMenuMng_dispatch_button_key_1015de50.h"
 #include "CTkMenuMng_DeleteDrawMenu_1015e8a0.h"
 #include "CTkMenuMng_GetDrawNext_1015ee00.h"
+#include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 #include "CTkMenuMng_OnCalc_forward_helper_10222df0.h"
 #include "CTkMenuMng_OnCalc_forward_helper_a_10226540.h"
 #include "CTkMenuMng_OnCalc_inner_step_1021edc0.h"
 #include "CTkMenuMng_OnCalc_shared_step_1021edd0.h"
+#include "CTkMenuMng_OnLButtonDown_10125360.h"
 #include "CTkMenuMng_OnPhaseCtrl_1015ef60.h"
 #include "CTkMenuMng_SearchCurMCD_1015e7e0.h"
 #include "CTkMenuMng_SetCurMCD_1015e850.h"
@@ -48,9 +50,10 @@
 #include "TargetMenu_GetNodeIfNotClosed_1015ee20.h"
 #include "TargetMenu_IsField8Zero_10150d90.h"
 #include "TargetMenu_MenuGetLayoutWord_1015f9c0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "magic_get_spell_recast_1022b290.h"
 
-void CTkMenuMng_CTkMenuMng_OnCalc(uint32_t pnx_entry, struct CTkMenuMng *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkMenuMng_CTkMenuMng_OnCalc(uint32_t pnx_entry, struct CTkMenuMng *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -556,7 +559,7 @@ E_1015fa5c:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x1015dee0u)();
+        t16 = CTkMenuMng_HaveActiveWindow(XI_PTRP(unsigned char *, self), &pnx_callee_ecx);
         t17 = in_ecx;
         t18 = machine_edx;
         eax = t16;
@@ -1121,7 +1124,7 @@ E_1015fd9a:
 E_1015fda4:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t102 = ((uint32_t (*)(void))(uintptr_t)0x10125360u)();
+    t102 = (CTkMenuMng_OnLButtonDown(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x104e1d4cu)), edi, machine_edx, esi, in_fswx, in_zf, eax, in_ebp, in_ebx, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t103 = machine_edx;
     *out_edx = t103;
     t104 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), 0u);
@@ -1399,7 +1402,7 @@ E_1015ff0a:
             d138 = xi_fpop(pnx_st, pnx_top);
             *out_edx = t137;
             xi_fpush(pnx_st, pnx_top, d138);
-            t139 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t139 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t140 = machine_edx;
             t141 = (self->field_0x78) - (uint32_t)(int16_t)t139;
             self->field_0x78 = (uint32_t)(t141);

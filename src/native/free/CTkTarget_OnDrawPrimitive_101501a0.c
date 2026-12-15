@@ -9,6 +9,7 @@
 #include "CTkTarget_fn_101cb090_101cb090.h"
 #include "CTkTarget_get_name_color_101505a0.h"
 #include "KaMenuBuff_fn_10193890_10193890.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_get_target_actor_1008e220.h"
 #include "XiAtelBuff_GetHeadIcon_100977a0.h"
@@ -488,7 +489,7 @@ E_101504a4:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t67 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 2u);
+            t67 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), eax, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
             t68 = machine_edx;
             eax = t67;
             edx = t68;

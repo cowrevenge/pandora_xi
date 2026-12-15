@@ -1,19 +1,24 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010c190.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtBrowser_do_IsDone_1010c190.h"
+#include "FDtBrowser_do_IsDone_step_free_do_realloc_1010c440.h"
+#include "FDtBrowser_do__InputCB_shared_step_1010bda0.h"
 #include "FDtCondition_MakeAttrString_1010abb0.h"
 #include "FDtCondition_MakeOpeString_1010acd0.h"
 #include "FDtNodeSlotIter_IsDone_10112420.h"
 #include "FDtNodeSlotIter_Next_10112440.h"
+#include "FDtNodeSlotIter_Slot_101124b0.h"
 #include "FDtNodeSlotIter_do__fixPosition_10112320.h"
 #include "FDtNodeSlotIter_dtor_101122b0.h"
 #include "FDtSubSlot_fn_10110b00_10110b00.h"
 #include "NetCellFont_Release_101090a0.h"
+#include "fn_1010c7c0_1010c7c0.h"
 #include "std_string_assign_cstr_101093b0.h"
 
-void FDtBrowser_do_IsDone(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FDtBrowser_do_IsDone(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -134,7 +139,7 @@ L_1010c1c2: ;
         xi_st32(pnx_sp0 + (-72), (uint32_t)(8u));
         xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-68)));
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010c7c0u)(0u, 8u);
+        t6 = fn_1010c7c0(0u, XI_CAST(unsigned char *, arg2), 0u, 8u, in_df, eax, in_ebp, ebx, arg2, edi, edx, esi, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t7 = machine_edx;
         if (t6 == 0u)
         {
@@ -159,7 +164,7 @@ L_1010c1c2: ;
             xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
             xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0xff000201u));
             xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-            t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010c7c0u)(0u, 0x1cu);
+            t8 = fn_1010c7c0(0u, XI_CAST(unsigned char *, arg2), 0u, 0x1cu, in_df, eax, in_ebp, ebx, arg2, edi, edx, esi, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t9 = machine_edx;
             if (t8 == 0u)
             {
@@ -172,46 +177,46 @@ L_1010c1c2: ;
                 esi = t8;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                t10 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t10 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t11 = in_ecx;
                 t12 = machine_edx;
                 xi_st16(XI_PTR(unsigned char *, esi) + (2), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t10) + (4))));
                 *out_edx = t12;
-                t13 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t13 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t14 = machine_edx;
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t13 + 0xcu));
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg3));
                 *out_edx = t14;
-                t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg3, t13 + 0xcu);
+                t15 = FDtBrowser_do__InputCB_shared_step(0u, arg3, t13 + 0xcu, in_df, eax, ebx, ecx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t16 = machine_edx;
                 xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t15));
                 *out_edx = t16;
-                t17 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t17 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t18 = machine_edx;
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t17 + 0x14u));
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg3));
                 *out_edx = t18;
-                t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg3, t17 + 0x14u);
+                t19 = FDtBrowser_do__InputCB_shared_step(0u, arg3, t17 + 0x14u, in_df, eax, ebx, ecx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t20 = machine_edx;
                 xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(t19));
                 *out_edx = t20;
-                t21 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t21 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t22 = machine_edx;
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t21 + 0x1cu));
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg3));
                 *out_edx = t22;
-                t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg3, t21 + 0x1cu);
+                t23 = FDtBrowser_do__InputCB_shared_step(0u, arg3, t21 + 0x1cu, in_df, eax, ebx, ecx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t24 = machine_edx;
                 xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(t23));
                 *out_edx = t24;
-                t25 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t25 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t26 = machine_edx;
                 *out_edx = t26;
                 t27 = (FDtSubSlot_fn_10110b00(t25, &pnx_callee_eax), 0u);
                 t28 = machine_edx;
                 xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(t27));
                 *out_edx = t28;
-                t29 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t29 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t30 = machine_edx;
                 if (xi_ld32(XI_PTR(unsigned char *, t29) + (36)) == 0u)
                 {
@@ -279,7 +284,7 @@ L_1010c1c2: ;
                     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))));
                     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg3));
                     *out_edx = t42;
-                    t43 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)));
+                    t43 = FDtBrowser_do__InputCB_shared_step(0u, arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)), in_df, eax, ebx, ecx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                     t44 = machine_edx;
                     xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(t43));
                     *out_edx = t44;
@@ -290,7 +295,7 @@ L_1010c1c2: ;
                 }
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                t47 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t47 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t48 = machine_edx;
                 if (xi_ld32(XI_PTR(unsigned char *, t47) + (40)) == 0u)
                 {
@@ -358,7 +363,7 @@ L_1010c1c2: ;
                     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44))));
                     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg3));
                     *out_edx = t60;
-                    t61 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44)));
+                    t61 = FDtBrowser_do__InputCB_shared_step(0u, arg3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44)), in_df, eax, ebx, ecx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                     t62 = machine_edx;
                     xi_st32(XI_PTR(unsigned char *, esi) + (24), (uint32_t)(t61));
                     *out_edx = t62;
@@ -369,7 +374,7 @@ L_1010c1c2: ;
                 }
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                t65 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+                t65 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), &pnx_callee_eax), 0u);
                 t66 = machine_edx;
                 edx = t66;
                 esi = xi_ld32(XI_PTR(unsigned char *, t65) + (64));
@@ -380,7 +385,7 @@ L_1010c3bc: ;
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg2));
                 xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-80), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
                 xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1010c440u)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), arg2, arg3);
+                (FDtBrowser_do_IsDone_step_free_do_realloc(0u, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), arg2, arg3, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, arg2, esi, ebx, arg2, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t67 = machine_edx;
                 if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 0u)
                 {
@@ -398,7 +403,7 @@ L_1010c3e9: ;
             xi_st32(pnx_sp0 + (-72), (uint32_t)(4u));
             xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-            t68 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010c7c0u)(0u, 4u);
+            t68 = fn_1010c7c0(0u, XI_CAST(unsigned char *, arg2), 0u, 4u, in_df, eax, in_ebp, ebx, arg2, edi, edx, esi, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             if (t68 != 0u)
             {
                 eax = t68;

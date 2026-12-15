@@ -9,6 +9,7 @@
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetXY_10231c60.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_roe_get_timed_record_id_10231fa0.h"
 #include "MenuPanelsSubD_wraps_SetButtonStatus_102324f0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "menu_abisortw_fn_10221f50_10221f50.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
 
@@ -217,7 +218,7 @@ E_102317b4:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 2u);
+    (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), eax, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
     t23 = machine_edx;
     edx = t23;
 E_102317c3:
@@ -488,7 +489,7 @@ E_10232589:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 2u);
+    (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), eax, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
     t53 = machine_edx;
     edx = t53;
 E_10232598:

@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_quest00_OnDestroyPrimitive_10230370.h"
 #include "FsConfig_setConfigValue_wrapper_10230350.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "menu_abisortw_fn_10221f20_10221f20.h"
 
 void menu_quest00_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -45,7 +48,7 @@ E_1023037e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t4 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -53,5 +56,5 @@ E_1023038d:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    menu_abisortw_fn_10221f20((struct menu_abisortw *)(uintptr_t)(uintptr_t)(self), edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
 }

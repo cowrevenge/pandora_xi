@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101529a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_g_101529a0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_g(uint32_t ecx, uint32_t edx, uint32_t in_edx)
 {
@@ -20,7 +21,7 @@ uint32_t ecx_val = 0x105784A8u;
     // The decompiler says `int *param_1`, which maps to ecx in fastcall.
     // If the target has no stack arguments, it pops 0 bytes.
     
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t result = (fs_free_owned_pointer(ecx_val, 0u, in_edx), 0u);
     return result;
     return 0u;
 }

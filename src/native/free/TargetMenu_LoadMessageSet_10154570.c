@@ -17,6 +17,7 @@
 #include "XiString_c_str_1018d470.h"
 #include "XiString_dtor_1018d250.h"
 #include "XiString_get_length_1018d490.h"
+#include "fs_free_owned_pointer_10257870.h"
 #include "operator_delete_10311bf0.h"
 #include "rect_clear_10257880.h"
 
@@ -603,7 +604,7 @@ E_101547a7:
     }
 E_101547b5:
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    (fs_free_owned_pointer((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, edx), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-36));
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));

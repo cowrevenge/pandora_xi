@@ -4,14 +4,20 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "fn_100644a0_100644a0.h"
 #include "fn_103128b2_103128b2.h"
+#include "fn_10313922_10313922.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "operator_delete_10311bf0.h"
 #include "script_eval_logical_expression_shared_step_b_10064440.h"
 #include "script_eval_logical_expression_shared_step_c_10064410.h"
+#include "toupper_10313bb4.h"
 
 uint32_t fn_10064510(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -185,14 +191,14 @@ E_10064584:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10064490u)(loc_34);
+        t6 = fn_10313922(XI_CAST(unsigned char *, ecx), loc_34, ebp, ebx, ecx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t7 = in_ecx;
         t8 = machine_edx;
         d9 = xi_fpop(pnx_st, pnx_top);
         *out_ecx = t7;
         *out_edx = t8;
         xi_fpush(pnx_st, pnx_top, d9);
-        t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t11 = in_ecx;
         t12 = machine_edx;
         eax = t10;
@@ -246,7 +252,7 @@ E_100645e2:
             t20 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edi + esi));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-            t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10313bb4u)(t20);
+            t21 = toupper(XI_CAST(unsigned char *, ecx), t20, ebp, ecx, edi, t20, esi, in_eax, t20, t20, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             if (t21 != (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, loc_14) + (0)))))
             {
                 ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, loc_14) + (0))));

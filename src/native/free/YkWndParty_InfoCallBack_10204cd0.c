@@ -4,10 +4,18 @@
 #include "FFWCaInitQueryGroupInfo_10103f60.h"
 #include "FFWCaSetAllianceID_10107650.h"
 #include "FFWCaSetPartyID_10107640.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
 
-void YkWndParty_InfoCallBack(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndParty_InfoCallBack(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -110,7 +118,7 @@ E_10204d0e:
             *out_edx = edx;
             t11 = (XI_GLOBAL(uint32_t, 0x10664494u));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(3u, esi, 0u, 0u, 0u, 0u);
+            t12 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t11), 3u, esi, 0u, 0u, 0u, 0u, in_df, eax, in_ebp, in_ebx, t11, in_edi, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t13 = in_ecx;
             t14 = machine_edx;
             *out_edx = t14;
@@ -119,7 +127,7 @@ E_10204d0e:
             t16 = machine_edx;
             *out_edx = t16;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-            t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t15, 2u);
+            t17 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t15, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
             t18 = machine_edx;
             eax = t17;
             edx = t18;

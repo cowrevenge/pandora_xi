@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012fb30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDelivery_PhaseSendCancel_1012fb30.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "menu_keytops3_fn_1012eb40_1012eb40.h"
 #include "menu_keytops3_fn_1012eba0_1012eba0.h"
 
@@ -42,7 +44,7 @@ uint32_t eax;
             ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 2u);
+            (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
             t5 = machine_edx;
             edx = t5;
         }
@@ -56,7 +58,7 @@ uint32_t eax;
     t6 = (uint32_t)(uintptr_t)((menu_keytops3_fn_1012eba0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx), 0u));
         t7 = machine_edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t6, 2u);
+        (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
     }
     xi_st16(self + (436), (uint16_t)(0x10u));
     return;

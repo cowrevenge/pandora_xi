@@ -4,6 +4,7 @@
 #include "CTkItemCtrl_CTkItemCtrl_DestroyMenu_1013a910.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMoneyCtrl_Close_10140e40.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndItem_Close_101f2600.h"
 
 void CTkHandOver_CTkHandOver_OnDestroyPrimitive(uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -51,7 +52,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t6 = machine_edx;
         eax = t5;
         edx = t6;

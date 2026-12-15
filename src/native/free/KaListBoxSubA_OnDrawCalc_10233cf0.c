@@ -9,6 +9,8 @@
 #include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "menu_abisortw_fn_10222110_10222110.h"
 
 void KaListBoxSubA_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -93,7 +95,7 @@ L_10233d19: ;
 E_10233d19:
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10222110u)(arg1);
+    t4 = (uint32_t)(uintptr_t)((menu_abisortw_fn_10222110((uint32_t)(uintptr_t)(self), arg1, eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t5 = machine_edx;
     t6 = xi_ld32(self + (8));
     *out_edx = t5;
@@ -125,7 +127,7 @@ E_10233d40:
             t11 = machine_edx;
             *out_edx = t11;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t10, 1u);
+            t12 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t10, 1u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
             t13 = machine_edx;
             eax = t12;
             edx = t13;

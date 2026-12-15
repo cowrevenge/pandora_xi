@@ -8,14 +8,18 @@
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.h"
 #include "CTkMenuWind_CTkMenuWind_send_trade_reply_10140850.h"
+#include "CTkMenuWind_DoTrade_1013fd30.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-uint32_t CTkMenuWind_OpenTrade(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuWind_OpenTrade(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -186,7 +190,7 @@ E_1013ff08:
     t19 = (XI_GLOBAL(uint32_t, 0x1057847cu));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
 
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 2u);
+    t20 = (TargetMenu_SetText(XI_CAST(unsigned char *, t19), eax, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     eax = t20;
@@ -244,7 +248,7 @@ E_1013ff7f:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
 
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1013fd30u)(edi);
+    t30 = CTkMenuWind_DoTrade(0u, edi, eax, in_ebp, in_ebx, ecx, edi, edx, esi, in_ebx, esi, edi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     eax = t30;
 E_1013ff87:
     *out_ebx = in_ebx;

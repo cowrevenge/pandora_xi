@@ -2,14 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndParty_Search_10204c60.h"
 #include "FFWCaSetQueryStatus_10107e70.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndSearchList_InitInfo_1020a600.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 
-void YkWndParty_Search(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndParty_Search(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -61,7 +65,7 @@ E_10204c7c:
                 t6 = machine_edx;
                 *out_edx = t6;
                 t7 = (XI_GLOBAL(uint32_t, 0x10664494u));
-                t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, t3, 1u, 0u, 0u, 0u);
+                t8 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t7), 1u, t3, 1u, 0u, 0u, 0u, in_df, t5, in_ebp, in_ebx, t7, in_edi, machine_edx, in_esi, t5, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t9 = in_ecx;
                 t10 = machine_edx;
                 *out_edx = t10;
@@ -69,7 +73,7 @@ E_10204c7c:
                 t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, 0x13u);
                 t12 = machine_edx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t11, 2u);
+                (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t11, 2u, eax, 0u, 0u, 0u, &pnx_callee_edx), 0u);
             }
         }
     }

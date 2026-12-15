@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_k_10152aa0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_k(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
 {
@@ -13,7 +14,7 @@ uint32_t ecx_val = (uint32_t)(0x105784F8u);
        We must ensure in_edx is preserved as per judge rules ("If the original never writes a register, leave it alone").
        cow_fastcall will set in_ecx and in_edx before calling. We pass current in_edx to keep it unchanged.
     */
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t result = (fs_free_owned_pointer(ecx_val, 0u, in_edx), 0u);
     
     /* The judge compares ALL of eax and edx. 
        The original instruction sequence:

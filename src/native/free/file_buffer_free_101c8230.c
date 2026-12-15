@@ -31,6 +31,6 @@ uint32_t t1;
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t7;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c5910u)(t6, (uint32_t)(uintptr_t)(self + 0xcu), t7); return;
+    file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0xcu), t6, t7, t7, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

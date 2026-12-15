@@ -4,6 +4,7 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 #include "CTkMouse_ResetMouseMoveCenter_101262a0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndImage_SetAnimeCursor_101efc60.h"
 #include "menu_phase_mode_set_101236e0.h"
 
@@ -44,7 +45,7 @@ uint32_t t1;
     t8 = (CTkHelp_SetHelpString(0u, (XI_GLOBAL(uint32_t, 0x105781f8u)), 0u), 0u);
     t9 = machine_edx;
     *out_edx = t9;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     t11 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578478u))) + (8));
     (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t11, in_ebp, in_ebx, 0x10621838u, in_edi, machine_edx, in_esi, (XI_GLOBAL(uint32_t, 0x10578478u)), in_ebp, in_ebx, in_edi, machine_edx, in_esi, t11, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

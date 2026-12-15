@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10154040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TargetMenu_wraps_file_buffer_release_data_10154040.h"
+#include "MenuPanels_forward_indirect_f_shared_step_1022ed10.h"
 #include "file_buffer_release_data_10257b40.h"
 #include "operator_delete_10311bf0.h"
 
@@ -34,6 +35,6 @@ uint32_t t1;
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t8;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1022ecf0u)(t7, (uint32_t)(uintptr_t)(self + 8u), t8); return;
+    MenuPanels_forward_indirect_f_shared_step((uint32_t)(uintptr_t)(self + 8u), t7, t8); return;
     return;
 }

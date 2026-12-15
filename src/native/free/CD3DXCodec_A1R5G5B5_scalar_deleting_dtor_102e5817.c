@@ -1,8 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e5817.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXCodec_A1R5G5B5_scalar_deleting_dtor_102e5817.h"
+#include "CD3DXCodec_dtor_102e1799.h"
+#include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(uint32_t sp0, unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t in_esi, uint32_t saved_esi, uint32_t *out_esi)
+uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_edx, uint32_t in_esi, uint32_t saved_esi, uint32_t *out_esi)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -18,7 +20,7 @@ uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(uint32_t sp0, unsigned char *s
      * At this point ecx still contains self.  The callee is a thunk with no stack
      * arguments at the call site; use thiscall so ecx is the object/first argument.
      */
-    ((uint32_t (*)(void))(uintptr_t)0x102e5833u)();
+    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
 
     /*
      * The original leaves esp at (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) after the call (the pushed esi is still
@@ -37,7 +39,7 @@ uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(uint32_t sp0, unsigned char *s
          * FUN_10311bf0 is cdecl with one stack argument: the saved esi/(uint32_t)(uintptr_t)(self).
          * cow_cdecl pushes the argument and performs the caller-side pop.
          */
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+        operator_delete((uint32_t)(uintptr_t)(self), 0u);
 
         /* Restore the caller stack position after the original pop ecx. */
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));

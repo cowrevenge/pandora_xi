@@ -1,14 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210720.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShop_OnDestroy_10210720.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "CTkItemCtrl_CTkItemCtrl_Close_1013a8d0.h"
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void YkWndShop_OnDestroy(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -54,7 +58,7 @@ E_10210720:
     t2 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))))((uint32_t)(uintptr_t)(xi_ld32(self + (84))));
     t3 = machine_edx;
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1013a8d0u)(0xffffffffu);
+    t4 = (CTkItemCtrl_CTkItemCtrl_Close(0u, XI_CAST(struct CTkItemCtrl *, (XI_GLOBAL(uint32_t, 0x10578200u))), 0xffffffffu, eax, edx, in_esi, edx, in_esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t5 = machine_edx;
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))) + (8));
     *out_edx = t5;
@@ -90,7 +94,7 @@ E_10210796:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t17 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t18 = machine_edx;
         eax = t17;
         edx = t18;
@@ -103,7 +107,7 @@ E_102107a8:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 2u);
+        t19 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
         t20 = machine_edx;
         eax = t19;
         edx = t20;

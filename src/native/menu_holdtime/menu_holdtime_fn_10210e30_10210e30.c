@@ -3,6 +3,8 @@
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect_10118e90.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "YkWndYesno_close_102112b0.h"
 
 uint32_t menu_holdtime_fn_10210e30(struct menu_holdtime *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
@@ -70,7 +72,7 @@ L_10210e40: ;
             ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
             *out_eax = arg5;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(arg5, 2u);
+            t1 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), arg5, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
             eax = t1;
         }
     }
@@ -115,7 +117,7 @@ L_10210ebf: ;
     *out_ebx = t6;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102112b0u)(t6);
+    t7 = (YkWndYesno_close(XI_PTRP(unsigned char *, self), t6, edx, t6, &pnx_callee_edx), 0u);
     *out_ebx = in_ebx;
     return (t7 & 0xffffff00u) | 1u;
     return eax;

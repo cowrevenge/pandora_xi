@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMacroEditTwo_OnKeyDown_101a5010.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "CTkTitle_SetMessageNoUpper_10150cd0.h"
 #include "FsMacroContainer_getName_101a1c30.h"
 #include "FsMacroContainer_setPage_relative_101a2a50.h"
 #include "FsMacroEditOne_OnKeyDown_reset_member_helper_101a47d0.h"
@@ -11,6 +12,7 @@
 #include "FsMacroEdit_OpenSubMenu_101a4540.h"
 #include "FsMacroEdit_close_edit_menus_101a4590.h"
 #include "FsMacroEdit_switch_menu_101a45c0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
 void FsMacroEditTwo_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
@@ -21,7 +23,7 @@ void FsMacroEditTwo_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t 
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[84];
+    unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
 uint32_t eax;
@@ -107,7 +109,7 @@ E_101a5037:
     t29 = machine_edx;
     *out_edx = t29;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cd0u)(t28, 2u);
+    t30 = (CTkTitle_SetMessageNoUpper(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t28, 2u, 2u), 0u);
     t31 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -127,7 +129,7 @@ E_101a5067:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t24;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t23, t25, t24); return;
+    TargetMenu_SetText(XI_CAST(unsigned char *, t25), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t23, t24, 0u, t24, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_101a508f: ;
 E_101a508f:
     *out_ebx = ebx;

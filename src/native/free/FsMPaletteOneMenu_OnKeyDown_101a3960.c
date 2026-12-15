@@ -2,18 +2,20 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMPaletteOneMenu_OnKeyDown_101a3960.h"
 #include "FsMPaletteOneMenu_SetAnime_101a3cf0.h"
+#include "FsMPaletteOneMenu_fn_101a3d00_101a3d00.h"
 #include "FsMPaletteOneMenu_menu_mcr_pall_101a3350.h"
 #include "FsMPalette_close_palette_menu_101a3390.h"
 #include "FsMacroContainer_runMacro_101a3300.h"
 #include "FsMacroContainer_setPage_relative_101a2a50.h"
 #include "FsMacroEditTwo_SetAnime_101a2a70.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void FsMPaletteOneMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
 uint32_t eax;
@@ -99,7 +101,7 @@ E_101a3996:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = t16;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t15, t17, t16); return;
+    TargetMenu_SetText(XI_CAST(unsigned char *, t17), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t15, t16, 0u, t16, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_101a39c3: ;
 E_101a39c3:
     if (xi_ld8(self + (40)) == 0u)
@@ -116,7 +118,7 @@ E_101a39ca:
     t8 = (FsMacroEditTwo_SetAnime(XI_CAST(unsigned char *, xi_ld32(self + (32))), 2u, &pnx_callee_edx), 0u);
     t9 = machine_edx;
     *out_edx = t9;
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a3d00u)(1u);
+    t10 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, t8, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t11 = machine_edx;
     *out_edx = t11;
     t12 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_SetAnime((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
@@ -141,7 +143,7 @@ E_101a39ef:
         t2 = (FsMacroContainer_setPage_relative(XI_CAST(unsigned char *, xi_ld32(self + (32))), 2u, &pnx_callee_edx), 0u);
         t3 = machine_edx;
         *out_edx = t3;
-        t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101a3d00u)(1u);
+    t4 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_fn_101a3d00((struct FsMPaletteOneMenu *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, t2, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
         t5 = machine_edx;
         *out_edx = t5;
     t6 = (uint32_t)(uintptr_t)((FsMPaletteOneMenu_SetAnime((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));

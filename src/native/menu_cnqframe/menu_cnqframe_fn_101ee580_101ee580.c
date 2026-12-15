@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ee580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cnqframe_fn_101ee580_101ee580.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndImage_SetAlphaAuto_101efad0.h"
 #include "xiGetTime_100dbe10.h"
 
@@ -68,10 +70,10 @@ E_101ee5b5:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 2u);
+        t4 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
         t5 = machine_edx;
         *out_edx = t5;
-        t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t6 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t7 = machine_edx;
         self->field_0xb4 = (uint32_t)(0u);
 ;

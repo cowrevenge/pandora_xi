@@ -1,26 +1,33 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d3380.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_ChangeMode_101d3380.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "CTkInputCtrl_FreeNotice_10157660.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "MyRoom_StartWithCallbackOnce_101d6c90.h"
 #include "PlantMenu_GetWord58_101cd990.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "VCalibrate2_fn_1017a590_1017a590.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "YkFurniture_ChangeMode_101ce1e0.h"
 #include "YkMyroom_CreateCursor_101d3f60.h"
 #include "YkMyroom_DestroyCursor_101d3fb0.h"
+#include "YkMyroom_GetAnyFurniture_101d3e70.h"
 #include "YkMyroom_SetFurnitureColor_101d39a0.h"
 #include "YkMyroom_StartMogAnm_101d55d0.h"
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 #include "YkMyroom_YkMyroom_change_furniture_mode_101d3910.h"
 #include "YkMyroom_YkMyroom_has_no_located_furniture_101d6020.h"
 #include "YkWndItemCtrlPlnt_Init_10207360.h"
+#include "YkWndItem_Open_101f23a0.h"
 #include "gm_debug_prefix_wrapper_10097b40.h"
 #include "menu_phase_mode_set_101236e0.h"
+#include "send_0x0FA_myroom_layout_100f0c80.h"
+#include "system_message_decode_and_put_100a1860.h"
 
-void YkMyroom_ChangeMode(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkMyroom_ChangeMode(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -326,7 +333,7 @@ E_101d3419:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t97 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1860u)(0x3bu);
+    t97 = (system_message_decode_and_put(0u, 0x3bu, in_df, eax, ebp, ebx, ecx, in_edi, edx, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t98 = in_ecx;
     t99 = machine_edx;
     arg_0x4 = (uint32_t)(0u);
@@ -436,10 +443,10 @@ E_101d349a:
         xi_st8(XI_PTR(unsigned char *, t82) + (116), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t82) + (116)) & 0xefu));
         *out_eax = t82;
         *out_edx = t81;
-        t83 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 0u);
+        t83 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 0u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
         t84 = machine_edx;
         *out_edx = t84;
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 0u);
+        (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
         t85 = machine_edx;
         if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105782b4u))) + (8)) != 0u)
         {
@@ -470,7 +477,7 @@ E_101d3505:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t89 = ((uint32_t (*)(void))(uintptr_t)0x100f0c80u)();
+            t89 = (send_0x0FA_myroom_layout(eax, ecx, edx, &pnx_callee_eax), 0u);
             t90 = machine_edx;
             eax = t89;
             edx = t90;
@@ -606,7 +613,7 @@ E_101d3593:
         *out_eax = t46;
         *out_edx = (t45 & 0xffffff00u) | t47 | 0x10u;
         t48 = (XI_GLOBAL(uint32_t, 0x1057876cu));
-        t49 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10157660u)(0u);
+        t49 = (CTkInputCtrl_FreeNotice(XI_CAST(unsigned char *, t48), 0u, t48, edx, edx, &pnx_callee_edx), 0u);
         t50 = in_ecx;
         t51 = machine_edx;
         *out_edx = t51;
@@ -616,7 +623,7 @@ E_101d3593:
         *out_edx = t53;
         t54 = (XI_GLOBAL(uint32_t, 0x1057847cu));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-        t55 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t52, 0u);
+        t55 = (TargetMenu_SetText(XI_CAST(unsigned char *, t54), t52, 0u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
         t56 = in_ecx;
         t57 = machine_edx;
         *out_edx = t57;
@@ -625,7 +632,7 @@ E_101d3593:
         t59 = machine_edx;
         *out_edx = t59;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-        t60 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t58, 0u);
+        t60 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
         t61 = machine_edx;
         if ((int32_t)ebx < 0)
         {
@@ -661,7 +668,7 @@ E_101d3682:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t64 = ((uint32_t (*)(void))(uintptr_t)0x101d3e70u)();
+    t64 = (uint32_t)(uintptr_t)(YkMyroom_GetAnyFurniture((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax, &pnx_callee_edx));
     t65 = machine_edx;
     t66 = xi_ld16(self + (72));
     xi_st16(self + (2022), (uint16_t)((uint16_t)t64));
@@ -746,7 +753,7 @@ E_101d36ef:
     t106 = (uint32_t)(uintptr_t)((YkMyroom_StartMogAnm((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t107 = machine_edx;
     *out_edx = t107;
-    t108 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10157660u)(0u);
+    t108 = (CTkInputCtrl_FreeNotice(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, (XI_GLOBAL(uint32_t, 0x1057876cu)), edx, edx, &pnx_callee_edx), 0u);
     t109 = machine_edx;
     eax = t108;
     edx = t109;
@@ -779,10 +786,10 @@ E_101d3705:
     *out_eax = (XI_GLOBAL(uint32_t, 0x10664420u));
     *out_edx = t110;
     t111 = (XI_GLOBAL(uint32_t, 0x10664420u));
-    t112 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101f23a0u)(t111);
+    t112 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t111, eax, ebx, (XI_GLOBAL(uint32_t, 0x10663740u)), in_edi, edx, esi, in_zf, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t113 = machine_edx;
     *out_edx = t113;
-    t114 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10157660u)(0u);
+    t114 = (CTkInputCtrl_FreeNotice(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, (XI_GLOBAL(uint32_t, 0x1057876cu)), edx, edx, &pnx_callee_edx), 0u);
     t115 = machine_edx;
     eax = t114;
     edx = t115;

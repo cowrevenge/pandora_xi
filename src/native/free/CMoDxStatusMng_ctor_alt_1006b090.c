@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006b090.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDxStatusMng_ctor_alt_1006b090.h"
+#include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_1006adc0.h"
 
-void CMoDxStatusMng_ctor_alt(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CMoDxStatusMng_ctor_alt(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,7 +35,7 @@ L_1006b0a1: ;
         *out_edx = edx;
         t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x1006adc0u)();
+        t3 = (CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, ecx), ecx, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t4 = machine_edx;
         if (t2 != 0u)
         {
@@ -45,6 +49,6 @@ L_1006b0a1: ;
     }
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1006adb0u)(eax, (uint32_t)(uintptr_t)(self + 4u), edx); return;
+    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (uint32_t)(uintptr_t)(self + 4u), edx, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

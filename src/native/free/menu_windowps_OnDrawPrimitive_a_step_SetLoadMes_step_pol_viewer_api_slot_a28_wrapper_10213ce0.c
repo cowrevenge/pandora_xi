@@ -2,9 +2,22 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slot_a28_wrapper_10213ce0.h"
 #include "XiTextInputContext_do_quest_number_format_reset_shared_step_10212120.h"
+#include "game_call_helper_indirect_h_shared_step_102140a0.h"
+#include "game_forward_indirect_t_step_sys_get_frame_delta_clamped_102164c0.h"
+#include "pol_do_sys_get_frame_delta_clamped_102160a0.h"
+#include "pol_viewer_api_slot_a28_wrapper_10216090.h"
 
-uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slot_a28_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slot_a28_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[4380];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 4340;
@@ -150,7 +163,7 @@ E_10214024:
     xi_st32(pnx_sp0 + (-4304), (uint32_t)(0x80404040u));
     xi_st32(pnx_sp0 + (-4308), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4312), xi_ld32(pnx_sp0 + (-4300)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102140a0u)(0u, 0x80404040u);
+    (game_call_helper_indirect_h_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0x80404040u, in_af, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, sf, zf, in_ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-4288));
     *out_esi = xi_ld32(pnx_sp0 + (-4296));
     *out_edi = xi_ld32(pnx_sp0 + (-4300));
@@ -176,7 +189,7 @@ E_10213d39:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4300), xi_ld32(pnx_sp0 + (-4300)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10216090u)(eax);
+    t1 = (pol_viewer_api_slot_a28_wrapper(eax, eax, ecx, edx), 0u);
     t2 = machine_edx;
     if (t1 == 0u)
     {
@@ -220,7 +233,7 @@ E_10213d6e:
     xi_st8(pnx_sp0 + (-4), (uint8_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4300), xi_ld32(pnx_sp0 + (-4300)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102160a0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4284)), t4);
+    t5 = (uint32_t)(uintptr_t)(pol_do_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4284)), t4, in_df, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4284)), in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, in_esi, sf, zf, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4284)), in_ebp, in_ebx, edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t6 = machine_edx;
     if ((int32_t)t5 < 0)
     {
@@ -379,7 +392,7 @@ E_10213eed:
     xi_st32(self + (308), (uint32_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4300), xi_ld32(pnx_sp0 + (-4300)));
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x10216080u)();
+    t23 = (uint32_t)(uintptr_t)(game_forward_indirect_t_step_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edi, machine_edx, in_esi, eax, edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t24 = machine_edx;
     xi_st32(self + (304), (uint32_t)(t23));
     if ((int32_t)t23 < 0)

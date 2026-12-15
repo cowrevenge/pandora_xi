@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Acter_UpdateFrame_10096640.h"
 #include "Acter_StartAutoRunFromZoneMap_1008b100.h"
+#include "Acter_UpdateFrame_forward_helper_step_IsEvent_10087230.h"
 #include "Acter_UpdateFrame_shared_step_1008b170.h"
 #include "Acter_UpdateFrame_step_OpenMyroomMenu_10097af0.h"
 #include "Acter_UpdateFrame_step_is_dead_status_10096c90.h"
@@ -28,9 +29,12 @@
 #include "XiAtelBuff_EventInitInvis_100973b0.h"
 #include "XiAtelBuff_Idle_1008e9a0.h"
 #include "XiAtelBuff_SendCharPos_100983f0.h"
+#include "XiAtelBuff_fn_10092900_10092900.h"
 #include "XiEvent_XiEvent_flush_pending_frame_100bd0e0.h"
 #include "XiEvent_XiEvent_get_current_frame_kind_100b37a0.h"
 #include "YkMyroom_fn_100fc300_100fc300.h"
+#include "ZoneSetUp_10094190.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "player_set_last_target_index_100fc320.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
@@ -325,7 +329,7 @@ E_10096653:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10094190u)();
+        t4 = ZoneSetUp(0u, 0u, 0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, zf, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t5 = in_ecx;
         t6 = machine_edx;
         if ((uint8_t)t4 != 0u)
@@ -431,7 +435,7 @@ E_1009670d:
                 t22 = machine_edx;
                 d23 = xi_fpop(pnx_st, pnx_top);
                 xi_fpush(pnx_st, pnx_top, d23);
-                t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t25 = (XI_GLOBAL(uint32_t, 0x1047fb3cu)) - t24;
                 t26 = (XI_GLOBAL(uint32_t, 0x1047fb3cu));
                 XI_GLOBAL(uint32_t, 0x1047fb3cu) = (uint32_t)(t25);
@@ -670,7 +674,7 @@ E_100968ed:
                                             t52 = (XiAtelBuff_EventDelete(XI_CAST(unsigned char *, ecx), eax, ecx, machine_edx, eax, &pnx_callee_eax), 0u);
                                             t53 = machine_edx;
                                             t54 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u));
-                                            t55 = ((uint32_t (*)(void))(uintptr_t)0x10092900u)();
+                                            t55 = (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, t54), t53, esi, t53, &pnx_callee_edx), 0u);
                                             t56 = in_ecx;
                                             t57 = machine_edx;
                                             eax = t55;
@@ -1155,7 +1159,7 @@ E_10096baa:
                     t113 = machine_edx;
                     *out_ecx = t112;
                     *out_edx = t113;
-                    t114 = ((uint32_t (*)(void))(uintptr_t)0x10087220u)();
+                    t114 = (Acter_UpdateFrame_forward_helper_step_IsEvent(XI_CAST(unsigned char *, in_ecx), t111, in_ecx, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                     t115 = in_ecx;
                     t116 = machine_edx;
                     *out_ecx = t115;

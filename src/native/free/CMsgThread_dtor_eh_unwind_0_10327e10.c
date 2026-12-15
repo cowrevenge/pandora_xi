@@ -1,13 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327e10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMsgThread_dtor_eh_unwind_0_10327e10.h"
+#include "CGenericList_dtor_10269ac0.h"
 
 uint32_t CMsgThread_dtor_eh_unwind_0(uint32_t *ebp, uint32_t edx_in, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t ecx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 16u)) + 0xCu));
     /* Pass both ecx and edx to the callee via fastcall convention */
-    const uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10266830u)();
+    const uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), 0u, ecx, edx_in, 0u, 0u, edx_in), 0u);
     /* Set edx on g so it's visible after return ? the callee may or may not have modified it;
        if it didn't touch edx, we need to restore/ensure the original value is present. */
     *out_edx = edx_in;

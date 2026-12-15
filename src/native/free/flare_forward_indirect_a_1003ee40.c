@@ -1,0 +1,14 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003ee40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "flare_forward_indirect_a_1003ee40.h"
+#include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_1006adc0.h"
+
+void flare_forward_indirect_a(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+;
+
+    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, 0x1047b9acu), 0x1047b9acu, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi); return;
+}

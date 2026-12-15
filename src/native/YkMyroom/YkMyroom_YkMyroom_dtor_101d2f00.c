@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d2f00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_YkMyroom_dtor_101d2f00.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInputCtrl_SetTargetMyroomCallBack_101594d0.h"
 #include "CTkMenuMng_DeleteDrawMenu_1015e8a0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkMyroom_FreeFurniture_101d3dc0.h"
+#include "YkMyroom_YkMyroom_FreeMyroomFile_101d31b0.h"
+#include "YkMyroom_YkMyroom_ReleaseObject38_101d30b0.h"
 #include "operator_delete_10311bf0.h"
 
 void YkMyroom_YkMyroom_dtor(struct YkMyroom *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -56,7 +60,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
     t1 = (YkMyroom_FreeFurniture(XI_PTRP(unsigned char *, self), in_eax, (uint32_t)(uintptr_t)(self), machine_edx, machine_edx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101d30b0u)();
+    t3 = (YkMyroom_YkMyroom_ReleaseObject38((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), t2), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     t5 = (XI_GLOBAL(uint32_t, 0x1057876cu));
@@ -165,11 +169,11 @@ uint32_t eax;
     t27 = operator_delete(t26, machine_eax);
     t28 = machine_edx;
     *out_edx = t28;
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x101d31b0u)();
+    t29 = (YkMyroom_YkMyroom_FreeMyroomFile(XI_PTRP(struct YkMyroom *, self), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t30 = machine_edx;
     *out_edx = t30;
-    t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 0u);
+    t31 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 0u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t32 = machine_edx;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(0u, 0u);
+    (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
     return;
 }

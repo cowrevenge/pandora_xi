@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ce250.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_XiSkeletonActor_load_motion_resource_100ce250.h"
+#include "XiSkeletonActor_fn_100742b0_100742b0.h"
 #include "YmResourceFile_FindFile_10072270.h"
 #include "YmResource_fn_10071060_10071060.h"
 
@@ -232,7 +233,7 @@ E_100ce2c9:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ce470u)(eax, 0x2bu, edi, arg3);
+    (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), XI_CAST(uint32_t *, eax), 0x2bu, edi, arg3, eax, 0u, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), edx, esi), 0u);
     t8 = in_edx;
     if (xi_ld32(pnx_sp0 + (-8)) != 0u)
     {
@@ -336,7 +337,7 @@ E_100ce358:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100742b0u)(eax, 0x2bu, arg2, arg3);
+    (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), XI_CAST(uint32_t *, eax), 0x2bu, arg2, arg3, eax, 0u, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), edx, esi), 0u);
     t21 = in_edx;
     if (xi_ld32(pnx_sp0 + (-8)) != 0u)
     {
@@ -454,7 +455,7 @@ E_100ce402:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(eax));
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100742b0u)(eax, 0x2bu, arg2, arg3);
+    (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), XI_CAST(uint32_t *, eax), 0x2bu, arg2, arg3, eax, 0u, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), edx, esi), 0u);
     t32 = in_edx;
     if (xi_ld32(pnx_sp0 + (-8)) != 0u)
     {

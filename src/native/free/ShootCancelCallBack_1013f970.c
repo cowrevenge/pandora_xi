@@ -3,6 +3,7 @@
 #include "ShootCancelCallBack_1013f970.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void ShootCancelCallBack(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -23,7 +24,7 @@ uint32_t t1;
     uint32_t t9;
 
     *out_edx = in_edx;
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t1 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     *out_edx = t2;
     (CTkHelp_SetHelpString(0u, (XI_GLOBAL(uint32_t, 0x105781f8u)), 0u), 0u);

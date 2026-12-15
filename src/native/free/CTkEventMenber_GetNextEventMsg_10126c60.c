@@ -2,16 +2,20 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEventMenber_GetNextEventMsg_10126c60.h"
 #include "CTkEventMenber_GetNextEventMsg_clear_global_helper_1012a340.h"
+#include "CTkMsgWinData_copy_line_with_wrap_1012a4f0.h"
 #include "CTkMsgWinData_get_line_count_1012a4e0.h"
+#include "NetCellFont_ClearBuffers_1012a3b0.h"
 #include "NetCellFont_GetByte9_1012a410.h"
 #include "NetCellFont_GetWord1A_1012a400.h"
+#include "NetCellFont_InitTextLayout_1012a360.h"
 #include "NetCellFont_SetString_1012a420.h"
 #include "fn_10312090_10312090.h"
 #include "free_allmul_10315c20_10315c20.h"
 
-uint32_t CTkEventMenber_GetNextEventMsg(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkEventMenber_GetNextEventMsg(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -202,7 +206,7 @@ E_10126ca9:
     xi_st32(pnx_sp0 + (-552), (uint32_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-592), xi_ld32(pnx_sp0 + (-572)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012a360u)();
+    NetCellFont_InitTextLayout(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548))), (uint32_t)(uintptr_t)(pnx_sp0 + (-548)), edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t1 = machine_edx;
     edx = t1;
 E_10126cb6:
@@ -252,7 +256,7 @@ L_10126d1f: ;
 E_10126d1f:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (572), xi_ld32(pnx_sp0 + (-572)));
-    ((uint32_t (*)(void))(uintptr_t)0x1012a350u)();
+    (NetCellFont_ClearBuffers(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548))), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-548)), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t93 = machine_edx;
     edx = t93;
 E_10126d28:
@@ -336,7 +340,7 @@ E_10126db7:
     *out_edx = (XI_GLOBAL(uint32_t, 0x1062193cu));
     t64 = (XI_GLOBAL(uint32_t, 0x1062193cu));
     xi_st32(pnx_sp0 + (572), xi_ld32(pnx_sp0 + (-572)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1012a4f0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u, t63);
+    CTkMsgWinData_copy_line_with_wrap(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-548))), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), 0x200u, t63, in_df, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-548)), edi, edx, esi, in_of, in_pf, in_sf, zf, ebp, in_ebx, edi, edx, esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), t63, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t65 = machine_edx;
     edx = t65;
 E_10126dd5:

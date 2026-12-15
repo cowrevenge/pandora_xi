@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndAuctionMain_OnKeyDown_101da630.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndAuctionMain_fn_100dfa20_100dfa20.h"
+#include "YkWndItem_Open_101f23a0.h"
 #include "YmSePlayBeep_10037c50.h"
 
 void YkWndAuctionMain_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -98,12 +100,12 @@ E_101da657:
     t7 = machine_edx;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t6, 2u);
+    (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t6, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t8 = machine_edx;
     *out_eax = (XI_GLOBAL(uint32_t, 0x10663440u));
     *out_edx = t8;
     t9 = (XI_GLOBAL(uint32_t, 0x10663440u));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101f23a0u)(t9);
+    t10 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t9, eax, in_ebx, (XI_GLOBAL(uint32_t, 0x10663740u)), in_edi, edx, in_esi, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t11 = machine_edx;
     *out_edx = t11;
     return;

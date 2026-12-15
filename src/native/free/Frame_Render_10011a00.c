@@ -12,7 +12,9 @@
 #include "CDx_CompositeUITarget_1000abe0.h"
 #include "CDx_SetDefaultRenderState_10009920.h"
 #include "CEnv_CEnv_IsStereoMode_1000d660.h"
+#include "CEnv_UpdateStereoMode_1000d630.h"
 #include "CMoTaskMng_DrawAll_10074c30.h"
+#include "CTkInputCtrl_Loop_101579c0.h"
 #include "CTkMenuMng_CTkMenuMng_OnCalc_1015fa00.h"
 #include "CTkMenuMng_CTkMenuMng_OnDraw_1015f6a0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
@@ -96,6 +98,7 @@
 #include "frame_set_skip_draw_flag_100163c0.h"
 #include "frame_set_skip_update_flag_100163e0.h"
 #include "frame_set_timer_slot_101037f0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "free_snprintf_10313507_10313507.h"
 #include "gamepad_config_is_running_101bce30.h"
 #include "item_data_files_close_10010520.h"
@@ -1035,7 +1038,7 @@ E_10011a3f:
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (-632), xi_ld32(pnx_sp0 + (-592)));
 
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t3 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t4 = machine_edx;
         eax = t3;
         edx = t4;
@@ -1045,7 +1048,7 @@ E_10011a44:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
 
-        t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1000d3f0u)(eax);
+        t5 = (CEnv_UpdateStereoMode(edi, eax), 0u);
         t6 = machine_edx;
         eax = t5;
         edx = t6;
@@ -1598,6 +1601,7 @@ E_100123fd:
                             *out_eax = eax;
                             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-568));
                             xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t219 = (uint32_t)(uintptr_t)((KzObject_SetPosFromVec((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x294u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-568)), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
                             t220 = machine_edx;
                             eax = t219;
@@ -1616,6 +1620,7 @@ E_10012428:
                             xi_st32(pnx_sp0 + (-600), (uint32_t)(2u));
                             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x94u);
                             xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t222 = (uint32_t)(uintptr_t)((KO_MapLocation_fn_1000bd50((XI_GLOBAL(uint32_t, 0x1045666cu)), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x94u), (XI_GLOBAL(uint32_t, 0x1045666cu)), edx), 0u));
                             eax = t222;
 E_1001243c:
@@ -1659,6 +1664,7 @@ E_1001246a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t231 = (uint32_t)(uintptr_t)((Frame_Render_step_GetRenderTargetTop((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, 0u, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t232 = in_ecx;
     t233 = machine_edx;
@@ -2125,7 +2131,7 @@ E_1001289a:
         *out_ebx = 0u;
         xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-572)));
 
-        t319 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101579c0u)(xi_ld32(pnx_sp0 + (-592)), xi_ld32(pnx_sp0 + (-588)), xi_ld32(pnx_sp0 + (-584)), xi_ld32(pnx_sp0 + (-580)), xi_ld32(pnx_sp0 + (-576)));
+        t319 = (CTkInputCtrl_Loop(XI_CAST(unsigned char *, ecx), ebp, 0u, ecx, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         eax = t319;
     }
 E_1001289f:
@@ -2528,7 +2534,7 @@ E_10012ab0:
             xi_fpush(pnx_st, pnx_top, d388);
             xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
 
-            t389 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t389 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             eax = t389;
             edi = t387;
 E_10012acd:
@@ -2810,6 +2816,7 @@ E_10011d0f:
     *out_eax = t172;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t174 = (uint32_t)(uintptr_t)(MainFlow_wait_menu_ok((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx));
     t175 = machine_edx;
     eax = t174;
@@ -3032,6 +3039,7 @@ E_10011e83:
 E_10011e8b:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t141 = (uint32_t)(uintptr_t)(movie_dir_resolve((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t142 = machine_edx;
     eax = t141;
@@ -3204,6 +3212,7 @@ E_10011fb2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t97 = (uint32_t)(uintptr_t)(Frame_Render_step_XiPowerThreadResume((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, ebp, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t98 = in_ecx;
     t99 = machine_edx;
@@ -3347,6 +3356,7 @@ E_10012080:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t95 = (uint32_t)(uintptr_t)(App_StepGameState6(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_zf, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
     t96 = machine_edx;
     eax = t95;
@@ -3369,6 +3379,7 @@ E_100120a1:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t93 = (uint32_t)(uintptr_t)(MainFlow_open_title_picture_menu((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx));
     t94 = machine_edx;
     eax = t93;
@@ -3391,6 +3402,7 @@ E_100120c2:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t91 = (uint32_t)(uintptr_t)(App_StepGameState8(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_zf, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
     t92 = machine_edx;
     eax = t91;
@@ -3491,6 +3503,7 @@ E_1001214e:
     *out_eax = t74;
     *out_edx = t73;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
+
     t75 = (uint32_t)(uintptr_t)((MainFlow_fn_10014a20(eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
     t76 = in_ecx;
     t77 = machine_edx;
@@ -3656,7 +3669,7 @@ E_10012bce:
     xi_fpush(pnx_st, pnx_top, d432);
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
 
-    t433 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t433 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t434 = machine_edx;
     eax = t433;
     edx = t434;
@@ -3699,7 +3712,7 @@ E_10012c30:
     xi_fpush(pnx_st, pnx_top, d441);
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
 
-    t442 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t442 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t443 = machine_edx;
     eax = t442;
     edx = t443;

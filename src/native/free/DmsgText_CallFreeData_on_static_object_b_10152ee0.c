@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152ee0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_CallFreeData_on_static_object_b_10152ee0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
 {
@@ -37,7 +38,7 @@ const uint32_t target_ecx = 0x10578608u;
      * Standard behavior for tail call: registers other than those explicitly set are preserved from entry.
      */
      
-    uint32_t ret_eax = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t ret_eax = (fs_free_owned_pointer(target_ecx, 0u, in_edx), 0u);
     
     /* The judge compares ALL of eax and edx. 
      * cow_fastcall returns EAX. It also updates in_edx (and other regs) inside the guest state.

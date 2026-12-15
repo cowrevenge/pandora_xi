@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_forward_indirect_inner_step_10223980.h"
 #include "MenuPanels_do_FreeBuffer_101c8050.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 void MenuPanels_forward_indirect_inner_step(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi)
 {
@@ -11,5 +12,5 @@ void MenuPanels_forward_indirect_inner_step(unsigned char *self, uint32_t ecx, u
 
     /* 1022398b: mov ecx, esi; 1022398d: pop esi; 1022398e: jmp 0x10257860 */
     *out_esi = saved_esi;
-    ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    (fs_free_owned_pointer((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
 }

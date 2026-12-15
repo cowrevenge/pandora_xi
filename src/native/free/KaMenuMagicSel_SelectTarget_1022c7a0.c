@@ -10,6 +10,7 @@
 #include "KaMenuMagicSel_SelectTarget_inner_step_101022e0.h"
 #include "MenuPanels_GetRowFirstCell_1022bf00.h"
 #include "MenuPanels_SetTargetValuesFromList7A70_1022b850.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "XiAtelMess_fn_1022bda0_1022bda0.h"
 #include "menu_miss00_fn_1022c730_1022c730.h"
 #include "menu_miss00_fn_1022c770_1022c770.h"
@@ -219,7 +220,7 @@ E_1022c881:
     t42 = (MenuPanels_GetRowFirstCell(edi, eax, t40, edx, esi), 0u);
     t43 = machine_edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t44 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t42, 2u);
+    t44 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t42, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return (t44 & 0xffffff00u) | 1u;

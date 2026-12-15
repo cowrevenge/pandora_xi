@@ -7,6 +7,7 @@
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndItemUse_close_and_reopen_list_101f2740.h"
 #include "YkWndItemUse_wraps_SetFields78D0_101f3570.h"
 #include "YkWndItem_GetCurData_101f1120.h"
@@ -172,7 +173,7 @@ E_101f334d:
         *out_edx = t26;
         t27 = (XI_GLOBAL(uint32_t, 0x1057847cu));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        t28 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t25, 2u);
+        t28 = (TargetMenu_SetText(XI_CAST(unsigned char *, t27), t25, 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
         t29 = in_ecx;
         t30 = machine_edx;
         *out_edx = t30;

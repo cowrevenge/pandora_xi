@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152ca0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_s_10152ca0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_s(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
 {
@@ -31,7 +32,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_s(unsigned char *self, uin
        In our model, we should call the guest function at 0x10257860.
     */
     
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t result = (fs_free_owned_pointer(target_self, 0u, 0u), 0u);
     
     /* The judge compares eax and edx. 
        The original ends with a jmp to the target. The target returns to the caller of THIS function.

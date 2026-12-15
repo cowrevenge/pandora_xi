@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_do_script_file_close_and_free_thunk_10064760.h"
 #include "gcPMsgDbg_ScanMessageCB_noop_helper_10067e60.h"
+#include "gcPMsgDbg_forward_indirect_call_helper_helper_1006ba30.h"
 #include "gcPMsgDebug_inner_step_a_shared_step_100641b0.h"
 #include "operator_delete_10311bf0.h"
+#include "script_file_close_and_free_1006b820.h"
 
 void script_do_script_file_close_and_free_thunk(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -38,7 +40,7 @@ L_10064771: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x1006b7b0u)();
+        t1 = (script_file_close_and_free(esi, eax, esi, edx), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         t4 = operator_delete(esi, machine_eax);
@@ -62,5 +64,5 @@ L_10064771: ;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
     *out_edi = in_edi;
     *out_edx = t9;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1006ba30u)(t8, (uint32_t)(uintptr_t)(self + 0x100u), t9); return;
+    gcPMsgDbg_forward_indirect_call_helper_helper(t8, (uint32_t)(uintptr_t)(self + 0x100u), t9); return;
 }

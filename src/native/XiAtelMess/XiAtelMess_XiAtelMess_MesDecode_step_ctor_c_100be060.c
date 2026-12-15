@@ -4,6 +4,7 @@
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "DmsgTextSubI_wraps_dtor_10258be0.h"
+#include "DmsgText_GetCellCol0_10257970.h"
 #include "DmsgText_GetEntryPtr_method_10257d60.h"
 #include "DmsgText_do_GetRowInfo_101c8150.h"
 #include "KaBuffData_ctor_1018d2b0.h"
@@ -14,6 +15,7 @@
 #include "TargetMenu_IndexOf_wrapper_10154a40.h"
 #include "TargetMenu_LoadMessageSetByState_shared_step_10155550.h"
 #include "TextInputFiles_Append_1018d440.h"
+#include "XiAtelMess_MesDecode_step_ctor_c_step_ctor_wrapper_f_10227330.h"
 #include "XiAtelMess_MesDecode_step_ctor_shared_step_a_101c8200.h"
 #include "XiAtelMess_MesDecode_step_ctor_shared_step_b_100be680.h"
 #include "XiAtelMess_MesDecode_step_ctor_shared_step_c_100bdbe0.h"
@@ -909,7 +911,7 @@ E_100be3d7:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(t49));
     t50 = xi_ld16(pnx_sp0 + (-32));
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t51 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10227330u)(t49);
+    t51 = (XiAtelMess_MesDecode_step_ctor_c_step_ctor_wrapper_f(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671b4u))), t49, (XI_GLOBAL(uint32_t, 0x106671b4u)), t49, t49, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t52 = machine_edx;
     eax = t51;
     edx = t52;
@@ -940,7 +942,7 @@ E_100be414:
     *out_eax = t45;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t46 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101673d0u)(t45);
+    t46 = (DmsgText_GetCellCol0(t45, eax, (XI_GLOBAL(uint32_t, 0x10621950u)), edx, 0u), 0u);
     t47 = machine_edx;
     eax = t46;
     edx = t47;

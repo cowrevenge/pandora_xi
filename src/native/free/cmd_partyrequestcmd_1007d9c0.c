@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_partyrequestcmd_1007d9c0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "ChatLog_AddMessage_10127c00.h"
+#include "SearthPcNameIndex_100a1770.h"
 #include "SeekIdByString_1007a1c0.h"
 #include "chat_sender_is_blacklisted_100e0a50.h"
 #include "cmd_do_strncmp_10077ba0.h"
@@ -225,7 +227,7 @@ L_1007db06: ;
     xi_st32(pnx_sp0 + (-172), (uint32_t)(t22));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-168)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1760u)(t22);
+    t23 = SearthPcNameIndex(XI_CAST(unsigned char *, ecx), t22, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t24 = in_ecx;
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (-176), (uint32_t)(t23));
@@ -268,7 +270,7 @@ L_1007db06: ;
                         xi_st32(pnx_sp0 + (-172), (uint32_t)(t32));
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-168)));
-                        t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1760u)(t32);
+                        t33 = SearthPcNameIndex(XI_CAST(unsigned char *, ecx), t32, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                         t34 = machine_edx;
                         xi_st32(pnx_sp0 + (-176), (uint32_t)(t33));
                         xi_st32(pnx_sp0 + (-180), (uint32_t)(0x16u));
@@ -294,7 +296,7 @@ L_1007db06: ;
                         *out_ebx = 0u;
                         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
                         xi_st32(pnx_sp0 + (184), xi_ld32(pnx_sp0 + (-168)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-156)), 0u, 1u, 0u);
+                        ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-156)), 0u, 1u, 0u, in_af, in_cf, in_df, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                         t36 = machine_edx;
                         edx = t36;
                         ebx = 0u;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MeritConfirmMenu_do_reset_thunk_a_a_10149b90.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkMenuResource_get_entry_101c8020.h"
 #include "XiStrSnprintfStr_10153180.h"
 #include "YkWndListItem_do_reset_thunk_a_10161070.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
@@ -52,7 +53,7 @@ E_10149b90:
 E_10149b9e:
         *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10160ef0u)(arg1);
+        t1 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x106218fcu)), arg1, eax, (XI_GLOBAL(uint32_t, 0x106218fcu)), in_edx), 0u);
         t2 = machine_edx;
         *out_edx = t2;
         t3 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx);

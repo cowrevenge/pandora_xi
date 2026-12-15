@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327fa6.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CCmdQueue_dtor_eh_unwind_2_10327fa6.h"
+#include "CGenericList_dtor_10269ac0.h"
 
 uint32_t CCmdQueue_dtor_eh_unwind_2(uint32_t *ebp, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx)
 {
@@ -41,7 +42,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) +
        Fix: Pass `in_edx` (the current value of edx on entry) as the second argument to cow_fastcall.
     */
     
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10269140u)();
+    uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), 0u, ecx, in_edx, 0u, 0u, in_edx), 0u);
     return result;
     return 0u;
 }

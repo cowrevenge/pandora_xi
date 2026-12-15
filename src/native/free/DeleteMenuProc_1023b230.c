@@ -16,8 +16,10 @@
 #include "NetCellFont_GetRecordDwordFwd_100db790.h"
 #include "NetCellFont_GetRecordWordFwd_100db780.h"
 #include "SelectMenuChrInit_10242cd0.h"
+#include "XiAtelBuff_dtor_1008a7b0.h"
 #include "XiFileManager_deleteUserDirectory_101c4d00.h"
 #include "free_IwGetPolIrcStts_1023e4c0_1023e4c0.h"
+#include "gcLoginGetXiError_100ef920.h"
 
 uint32_t DeleteMenuProc(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -484,7 +486,7 @@ E_1023b39c:
     *out_edx = edx;
     t39 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-272)));
-    t40 = ((uint32_t (*)(void))(uintptr_t)0x100db130u)();
+    t40 = (gcLoginGetXiError(t39, edx, &pnx_callee_eax), 0u);
     t41 = in_ecx;
     t42 = machine_edx;
     if (t40 != 0x14bu) goto L_1023b4ae;
@@ -521,7 +523,7 @@ E_1023b41f:
 E_1023b43c:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-            t47 = ((uint32_t (*)(void))(uintptr_t)0x1008a7b0u)();
+            t47 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, machine_edx), esi, esi, esi, 0u, &pnx_callee_esi), 0u);
             t48 = in_ecx;
             t49 = machine_edx;
             xi_st32(pnx_sp0 + (-276), (uint32_t)(esi));

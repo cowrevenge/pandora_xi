@@ -5,6 +5,7 @@
 #include "fn_10313cef_10313cef.h"
 #include "gcPMsgDbg_ScanMessageCB_shared_step_1006b7a0.h"
 #include "operator_delete_10311bf0.h"
+#include "script_file_close_and_free_1006b820.h"
 #include "script_file_open_push_1006b7c0.h"
 
 uint32_t script_file_stack_push(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
@@ -72,7 +73,7 @@ L_100647e8: ;
     t10 = machine_edx;
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_edx = t10;
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x1006b7b0u)();
+    t11 = (script_file_close_and_free(esi, eax, esi, edx), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     t14 = operator_delete(esi, eax);

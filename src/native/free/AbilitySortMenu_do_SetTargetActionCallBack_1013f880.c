@@ -6,6 +6,7 @@
 #include "CTkInputCtrl_SetTargetCancelCallBack_101594e0.h"
 #include "CTkMenuMng_CTkMenuMng_CloseDrawMenu_1015e6e0.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "TargetMenu_SetValues3_wrapper_1013f630.h"
 
 void AbilitySortMenu_do_SetTargetActionCallBack(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -88,7 +89,7 @@ E_1013f8a4:
     *out_edx = t11;
     t12 = (XI_GLOBAL(uint32_t, 0x1057847cu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t10, 2u);
+    t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, t12), t10, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     *out_edx = t15;

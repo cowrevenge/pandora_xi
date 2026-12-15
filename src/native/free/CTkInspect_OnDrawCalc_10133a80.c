@@ -1,14 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10133a80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInspect_OnDrawCalc_10133a80.h"
+#include "CTkChat_OnDrawPrimitive_shared_step_c_101c8fb0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkInspect_CTkInspect_is_inspected_actor_valid_101339f0.h"
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "FFwNormalFont_FFwCutString_101312c0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "XiAtelBuff_CheckId_1008b380.h"
 #include "fn_10312031_10312031.h"
 #include "fn_10312090_10312090.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "gcEquipInspectOption_100e5790.h"
 #include "gcEquipInspectedItem_100e5720.h"
 #include "gcEquipInspectedUniqNo_100e56e0.h"
@@ -274,7 +279,7 @@ E_10133ac3:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
 
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t13 = machine_edx;
     eax = t12;
     edx = t13;
@@ -461,7 +466,7 @@ E_10133bce:
                                 t40 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
                                 xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
 
-                                t41 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)));
+                                t41 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t40), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), edi, machine_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                                 t42 = in_ecx;
                                 eax = t41;
                                 ecx = t42;
@@ -472,6 +477,7 @@ E_10133bf1:
                                 *out_eax = eax;
                                 *out_edx = t43;
                                 xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
+
     t44 = (uint32_t)(uintptr_t)((FFwNormalFont_FFwCutString((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd8u), t43, ecx, edx), 0u));
                                 t45 = machine_edx;
                                 eax = t44;
@@ -483,7 +489,8 @@ E_10133c05:
                                 *out_edx = edx;
                                 t46 = (XI_GLOBAL(uint32_t, 0x1057847cu));
                                 xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-    t47 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd8u), 2u));
+
+    t47 = (uint32_t)(uintptr_t)((TargetMenu_SetText(XI_CAST(unsigned char *, t46), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd8u), 2u, eax, edx, esi, edx, &pnx_callee_edx), 0u));
                                 t48 = in_ecx;
                                 t49 = machine_edx;
                                 eax = t47;
@@ -533,7 +540,7 @@ E_10133c4b:
                     *out_eax = esi + 8u;
                     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
 
-                    t54 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8fb0u)(esi + 8u);
+                    t54 = (CTkChat_OnDrawPrimitive_shared_step_c(esi + 8u, eax, ebx, ecx, edx, esi, &pnx_callee_eax), 0u);
                     t55 = in_ecx;
                     eax = t54;
                     ecx = t55;
@@ -747,7 +754,7 @@ E_10133d53:
                     xi_st32(pnx_sp0 + (-164), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xf0u));
                     xi_st32(pnx_sp0 + (172), xi_ld32(pnx_sp0 + (-156)));
 
-                    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)((uint32_t)(uintptr_t)(self + 0xf0u), 2u);
+                    (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
                 }
             }
         }

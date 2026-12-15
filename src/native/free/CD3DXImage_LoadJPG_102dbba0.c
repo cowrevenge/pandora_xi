@@ -2,10 +2,24 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXImage_LoadJPG_102dbba0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "D3DX_jpeg_CreateDecompress_102ed12a.h"
+#include "D3DX_jpeg_destroy_102f690f.h"
+#include "D3DX_jpeg_finish_decompress_102ed4ce.h"
+#include "D3DX_jpeg_read_header_102ed575.h"
+#include "D3DX_jpeg_read_scanlines_102ed681.h"
+#include "D3DX_jpeg_start_decompress_102ed879.h"
+#include "D3DX_jpeg_std_error_102ef132.h"
+#include "isMMXprocessor_102e7446.h"
 
 uint32_t CD3DXImage_LoadJPG(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[748];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 708;
@@ -116,7 +130,7 @@ E_102dbba0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-680), xi_ld32(pnx_sp0 + (-644)));
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102ef132u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-632)));
+    t1 = (D3DX_jpeg_std_error(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-632)))), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -151,7 +165,7 @@ E_102dbdfa:
     xi_st32(pnx_sp0 + (-648), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436))));
     xi_st32(pnx_sp0 + (652), xi_ld32(pnx_sp0 + (-644)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102ed1eau)((uint32_t)(uintptr_t)(pnx_sp0 + (-436)));
+    D3DX_jpeg_destroy(ecx, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436))), in_eax, edx, 0u, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t43 = machine_edx;
     edx = t43;
 E_102dbe06:
@@ -170,7 +184,7 @@ E_102dbbf5:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (644), xi_ld32(pnx_sp0 + (-644)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ed12au)((uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0x3du, 0x1a8u);
+    (D3DX_jpeg_CreateDecompress((uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0x3du, 0x1a8u, 0u, eax, ebx, ecx, edx, esi, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     ecx = t7;
@@ -206,7 +220,7 @@ E_102dbc1a:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436));
     xi_st32(pnx_sp0 + (656), xi_ld32(pnx_sp0 + (-668)));
 
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102ed575u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436)), 1u);
+    t14 = D3DX_jpeg_read_header(XI_CAST(unsigned char *, t13), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436)), 1u, in_eax, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = machine_edx;
     eax = t14;
@@ -217,7 +231,7 @@ E_102dbc64:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (668), xi_ld32(pnx_sp0 + (-644)));
 
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x102e7446u)();
+    t17 = isMMXprocessor(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, ecx, edi, edx, in_ebp, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     t18 = in_ecx;
     t19 = machine_edx;
     eax = t17;
@@ -234,7 +248,7 @@ E_102dbc76:
     xi_st32(pnx_sp0 + (-624), (uint32_t)(0x102dbb5bu));
     xi_st32(pnx_sp0 + (644), xi_ld32(pnx_sp0 + (-644)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102ed879u)((uint32_t)(uintptr_t)(pnx_sp0 + (-436)));
+    D3DX_jpeg_start_decompress(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), in_eax, in_ebp, ebx, ecx, edi, edx, esi, in_eax, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t20 = machine_edx;
     edx = t20;
 E_102dbc8c:
@@ -350,7 +364,7 @@ E_102dbd50:
             xi_st32(pnx_sp0 + (-656), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436))));
             xi_st32(pnx_sp0 + (644), xi_ld32(pnx_sp0 + (-644)));
 
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ed681u)((uint32_t)(uintptr_t)(pnx_sp0 + (-436)), loc_8, 1u);
+            D3DX_jpeg_read_scanlines((uint32_t)(uintptr_t)(pnx_sp0 + (-436)), loc_8, 1u, edx, esi, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), &pnx_callee_ebp, &pnx_callee_edx, &pnx_callee_esi);
             t37 = machine_edx;
             edx = t37;
 E_102dbd60:
@@ -374,7 +388,7 @@ E_102dbdeb:
     xi_st32(pnx_sp0 + (-648), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436))));
     xi_st32(pnx_sp0 + (644), xi_ld32(pnx_sp0 + (-644)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102ed4ceu)((uint32_t)(uintptr_t)(pnx_sp0 + (-436)));
+    D3DX_jpeg_finish_decompress(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), in_eax, ecx, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     t42 = machine_edx;
     edx = t42;
 E_102dbdf7:
@@ -394,7 +408,7 @@ E_102dbd9e:
     xi_st32(pnx_sp0 + (-656), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-436))));
     xi_st32(pnx_sp0 + (644), xi_ld32(pnx_sp0 + (-644)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ed681u)((uint32_t)(uintptr_t)(pnx_sp0 + (-436)), loc_8, 1u);
+    D3DX_jpeg_read_scanlines((uint32_t)(uintptr_t)(pnx_sp0 + (-436)), loc_8, 1u, edx, esi, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), &pnx_callee_ebp, &pnx_callee_edx, &pnx_callee_esi);
     t40 = machine_edx;
     edx = t40;
 E_102dbdae:

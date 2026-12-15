@@ -3,14 +3,22 @@
 #include "script_do_script_define_get_int_100668f0.h"
 #include "fn_100644a0_100644a0.h"
 #include "fn_103128b2_103128b2.h"
+#include "fn_10313922_10313922.h"
 #include "script_define_get_int_100643f0.h"
+#include "script_do_script_define_list_pop_10064230.h"
 #include "script_eval_logical_expression_shared_step_a_100660a0.h"
 #include "script_eval_logical_expression_shared_step_b_10064440.h"
 #include "script_eval_logical_expression_shared_step_c_10064410.h"
 
-uint32_t script_do_script_define_get_int(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t script_do_script_define_get_int(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -41,7 +49,7 @@ double d17;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg2 + 1u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-36)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10064230u)(arg2 + 1u, 1u);
+    t1 = script_do_script_define_list_pop(0u, XI_CAST(unsigned char *, arg3), arg2 + 1u, 1u, eax, in_ebx, arg3, in_edi, edx, in_esi, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -129,7 +137,7 @@ L_10066997: ;
     edx = t16;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10064490u)(arg2);
+    fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, ecx, 0u, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     d17 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d17));
     xi_st8(XI_PTR(unsigned char *, arg1) + (4), (uint8_t)(2u));

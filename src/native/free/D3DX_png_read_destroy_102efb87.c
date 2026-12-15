@@ -162,7 +162,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-80)));
-        t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f20dcu)(arg1, t30);
+        t31 = D3DX_png_free(arg1, t30, machine_eax, ecx, edx, machine_eax, edx, &pnx_callee_ecx, &pnx_callee_edx);
         t32 = machine_edx;
         eax = t31;
         ecx = xi_ld32(pnx_sp0 + (-84));

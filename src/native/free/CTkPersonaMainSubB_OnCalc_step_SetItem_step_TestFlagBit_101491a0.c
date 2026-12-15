@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_101491a0.h"
 #include "Acter_TestFlagBit_10097e80.h"
+#include "CTkMenuResource_get_entry_101c8020.h"
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step_10160f30.h"
 #include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step_10160f00.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a_100991d0.h"
@@ -272,7 +273,7 @@ E_10149308:
 E_101492fa:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-        t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10160ef0u)(ebx);
+        t21 = (CTkMenuResource_get_entry(ecx, ebx, eax, ecx, edx), 0u);
         t22 = machine_edx;
         edx = t22;
         ebp = t21;

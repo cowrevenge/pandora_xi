@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a460.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_do_reset_thunk_b_a_1014a460.h"
+#include "CTkMenuResource_get_entry_101c8020.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
 #include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a_101612d0.h"
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_shared_step_1014a260.h"
@@ -30,7 +31,7 @@ uint32_t eax;
     uint32_t t9;
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161290u)(t1);
+    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, eax, (XI_GLOBAL(uint32_t, 0x10578428u)), in_edx), 0u);
     t3 = machine_edx;
     if (t2 == 0u)
     {

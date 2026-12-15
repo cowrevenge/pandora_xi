@@ -9,6 +9,7 @@
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
 #include "CheckUse_ii_10224b70.h"
 #include "MenuPanels_SetTargetValuesFor_102233e0.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "XiAtelMess_fn_10223930_10223930.h"
 #include "menu_abisortw_fn_10222b90_10222b90.h"
 #include "menu_abisortw_fn_10224120_10224120.h"
@@ -274,7 +275,7 @@ E_102242c6:
     t45 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223a90u)(edi);
     t46 = machine_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t47 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t45, 2u);
+    t47 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t45, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

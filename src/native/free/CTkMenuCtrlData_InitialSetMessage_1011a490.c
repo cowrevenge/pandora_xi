@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011a490.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuCtrlData_InitialSetMessage_1011a490.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 #include "Menu_GetFocusedItem_10160c90.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void CTkMenuCtrlData_InitialSetMessage(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -50,7 +52,7 @@ unsigned af;
     if (t1 != (uint32_t)(uintptr_t)(self))
     {
         eax = t1;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_8 = in_ebp;
         loc_c = in_esi;
         loc_10 = in_edi;
@@ -152,7 +154,7 @@ L_1011a4df: ;
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(edx));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(edx, 1u);
+                t9 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
                 t10 = in_ecx;
                 xi_st8(self + (109), (uint8_t)(1u));
                 eax = t9;
@@ -211,7 +213,7 @@ L_1011a4df: ;
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, 1u);
+                t11 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 1u, eax, edx, esi, edx, &pnx_callee_edx), 0u);
                 xi_st8(self + (108), (uint8_t)(1u));
                 eax = t11;
                 loc_4 = xi_ld32(pnx_sp0 + (-4));

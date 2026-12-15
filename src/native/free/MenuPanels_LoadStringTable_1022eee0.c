@@ -15,6 +15,7 @@
 #include "TextInputFiles_AllocEntries_101c59b0.h"
 #include "TextInputFiles_EntriesSetCount_101c5a30.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
+#include "fs_free_owned_pointer_10257870.h"
 #include "operator_delete_10311bf0.h"
 #include "rect_clear_10257880.h"
 
@@ -462,7 +463,7 @@ E_1022f0c8:
     }
 E_1022f0cb:
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    (fs_free_owned_pointer((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, edx), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-32));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));

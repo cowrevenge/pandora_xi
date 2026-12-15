@@ -12,8 +12,11 @@
 #include "DmsgText_ClearListHeader_10259110.h"
 #include "DmsgText_ComposeTextA_102599b0.h"
 #include "DmsgText_ComposeTextB_1025aac0.h"
+#include "DmsgText_DeleteNodesA_10259e00.h"
+#include "DmsgText_DeleteNodesB_1025a840.h"
 #include "ItoStr_10153230.h"
 #include "KaBuffData_ctor_1018d2b0.h"
+#include "TargetMenu_ExpandMessageCodes_10153310.h"
 #include "TargetMenu_GetEntryWord3E_10153100.h"
 #include "TargetMenu_IsMinus6Word_10153130.h"
 #include "TargetMenu_Read2Byte7Bit_101531b0.h"
@@ -620,7 +623,7 @@ E_10153456:
     t141 = xi_ld32(pnx_sp0 + (-288));
     xi_st32(pnx_sp0 + (308), xi_ld32(pnx_sp0 + (-308)));
 
-    t142 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10153310u)(t139, t138, 0u, t137, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+    t142 = TargetMenu_ExpandMessageCodes(0u, t139, t138, 0u, t137, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), ecx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, edx, esi, t139, t138, 0u, t137, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t143 = in_ecx;
     eax = t142;
     ecx = t143;
@@ -1354,7 +1357,7 @@ E_10153883:
 E_1015388f:
     xi_st32(pnx_sp0 + (308), xi_ld32(pnx_sp0 + (-308)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x10259100u)();
+    (DmsgText_DeleteNodesA(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-228))), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-228)), edx, esi, edx, esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t80 = in_ecx;
     ecx = t80;
 E_10153898:
@@ -1520,7 +1523,7 @@ E_10153944:
 E_10153950:
     xi_st32(pnx_sp0 + (308), xi_ld32(pnx_sp0 + (-308)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x1025a820u)();
+    (DmsgText_DeleteNodesB(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-260)), edx, esi, edx, esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t61 = in_ecx;
     ecx = t61;
     goto L_10153959;

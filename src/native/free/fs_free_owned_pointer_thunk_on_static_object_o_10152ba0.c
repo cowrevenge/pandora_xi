@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152ba0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_o_10152ba0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_o(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
 {
@@ -20,7 +21,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_o(unsigned char *self, uin
        specific stack args, we'd need to know more, but given 'stack_args=0' and the nature 
        of a thunk setting ecx, thiscall is the standard interpretation for `jmp` after `mov ecx`. */
        
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t result = (fs_free_owned_pointer(target_ecx, 0u, 0u), 0u);
     
     /* The judge compares eax and edx. 
        In a tail call via jmp, the callee's ret leaves eax/edx as it set them.

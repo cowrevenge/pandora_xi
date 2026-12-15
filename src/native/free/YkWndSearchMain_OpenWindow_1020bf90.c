@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndSearchMain_OpenWindow_1020bf90.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndList_SetLine_101f6700.h"
 #include "YkWndSearchMain_YkWndSearchMain_is_anonymous_search_1020c440.h"
 #include "YkWndSearchMain_fn_1020be90_1020be90.h"
@@ -97,7 +98,7 @@ E_1020bfec:
         t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152ef0u)(0xdu, loc_8);
         t10 = machine_edx;
         *out_edx = t10;
-        t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t9, 2u);
+        t11 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t9, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t12 = machine_edx;
         eax = t11;
         edx = t12;

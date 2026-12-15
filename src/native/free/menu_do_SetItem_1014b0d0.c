@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_do_SetItem_1014b0d0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkMenuResource_get_entry_101c8020.h"
 #include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a_101612d0.h"
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_1014b490.h"
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_a_1014b440.h"
@@ -226,7 +227,7 @@ E_1014b189:
                 *out_eax = (uint16_t)eax;
                 t16 = (XI_GLOBAL(uint32_t, 0x10578428u));
                 xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161290u)((uint16_t)eax);
+                t17 = (CTkMenuResource_get_entry(t16, (uint16_t)eax, eax, t16, edx), 0u);
                 t18 = in_ecx;
                 t19 = machine_edx;
                 if (t17 == 0u)
@@ -347,7 +348,7 @@ E_1014b2d4:
     *out_eax = xi_ld16(XI_PTR(unsigned char *, ebx) + (0));
     t29 = xi_ld16(XI_PTR(unsigned char *, ebx) + (0));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014b490u)(t29);
+    t30 = MeritConfirmMenuSubA_do_reset_thunk_b(t29, edx, edx, t29, &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t30 != 0u)
     {
         loc_c = 0x80808080u;

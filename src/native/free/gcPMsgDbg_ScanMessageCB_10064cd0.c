@@ -9,6 +9,7 @@
 #include "gcPMsgDbg_ScanMessageCB_shared_step_1006b7a0.h"
 #include "gcPMsgDbg_ScanMessageCB_shared_step_a_10067e70.h"
 #include "gcPMsgDbg_do_fgets_1006b850.h"
+#include "script_file_close_and_free_1006b820.h"
 #include "script_file_open_push_1006b7c0.h"
 
 uint32_t gcPMsgDbg_ScanMessageCB(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -105,7 +106,7 @@ E_10064cff:
     xi_st32(pnx_sp0 + (1560), xi_ld32(pnx_sp0 + (-1560)));
     t6 = fn_10313cef(XI_CAST(unsigned char *, ecx), 0x10353ad8u, in_eax, 0u, ecx, edi, edx, esi, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t7 = machine_edx;
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x1006b7b0u)();
+    t8 = (script_file_close_and_free((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1552)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1552)), edx), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -209,7 +210,7 @@ E_10064d8a:
     t22 = (gcPMsgDbg_ScanMessageCB_noop_helper(), 0u);
     t23 = machine_edx;
     *out_edi = edi;
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x1006b7b0u)();
+    t24 = (script_file_close_and_free((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1552)), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1552)), edx), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-1556));
     *out_esi = xi_ld32(pnx_sp0 + (-1560));
     *out_edi = edi;

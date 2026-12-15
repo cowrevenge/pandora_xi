@@ -1,15 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010f490.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtHistIter__fixCurrentPos_1010f490.h"
+#include "FDtCondition_Eval_1010ad90.h"
 #include "FDtCondition_IsEmpty_1010a780.h"
 #include "FDtHistIter__fixCurrentPos_shared_step_1010d8e0.h"
 #include "FDtNodeSlotIter_IsDone_10112420.h"
 #include "FDtNodeSlotIter_Next_10112440.h"
 #include "FDtNodeSlotIter_Prev_10112470.h"
+#include "FDtNodeSlotIter_Slot_101124b0.h"
 
 uint32_t FDtHistIter__fixCurrentPos(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -54,7 +60,7 @@ L_1010f4aa: ;
 L_1010f4b2: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x101124a0u)();
+    t3 = (uint32_t)(uintptr_t)((FDtNodeSlotIter_Slot((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), 0u));
     t4 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (36)) == 0u)
     {
@@ -79,7 +85,7 @@ L_1010f4b2: ;
     t7 = FDtHistIter__fixCurrentPos_shared_step(XI_CAST(unsigned char *, xi_ld32(self + (0))), esi, esi + 0xcu);
     t8 = machine_edx;
     *out_edx = t8;
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1010ad90u)(t7);
+    t9 = FDtCondition_Eval(XI_CAST(unsigned char *, esi), t7, 0u, esi, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t10 = machine_edx;
     if ((uint8_t)t9 != 0u)
     {

@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210d60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWindows_ResetState_10210d60.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void YkWindows_ResetState(unsigned char *self)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -18,7 +20,7 @@ uint32_t eax;
             {
                 ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+                (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, 0u, 0u, 0u, &pnx_callee_edx), 0u);
             }
         }
     }

@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152de0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_x_10152de0.h"
+#include "fs_free_owned_pointer_10257870.h"
 
-uint32_t fs_free_owned_pointer_thunk_on_static_object_x(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t fs_free_owned_pointer_thunk_on_static_object_x(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_edx)
 {
 const uint32_t target_ecx = 0x105784c8u;
     /* Tail call to 0x10257860 with ecx set. 
@@ -10,7 +11,7 @@ const uint32_t target_ecx = 0x105784c8u;
        Since this function has no stack args and passes through its own registers,
        we pass in_edx as the second argument (which fastcall would read from edx).
     */
-    uint32_t result = ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    uint32_t result = (fs_free_owned_pointer(target_ecx, 0u, in_edx), 0u);
     
     /* The callee might modify edx. We need to capture what the original leaves in edx.
        Since we don't know exactly how f_10257860 modifies registers without seeing its code,
@@ -32,7 +33,7 @@ const uint32_t target_ecx = 0x105784c8u;
     
     // Let's assume cow_fastcall returns the value in eax (standard behavior) and updates in_eax/in_edx 
     // if it simulates the call fully. But typically these helpers just return the result.
-    // The instructions say: "assign *out_edx = <value> in cow_fn before returning".
+    // The instructions say: "assign in_edx = <value> in cow_fn before returning".
     
     // Since we are tail-calling, the state of edx after the callee returns is what matters.
     // If cow_fastcall doesn't update in_edx automatically to reflect the callee's exit state,

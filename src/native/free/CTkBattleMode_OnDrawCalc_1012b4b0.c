@@ -16,11 +16,16 @@
 #include "CTkMenuMng_GetMousePoint_1015df60.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
+#include "CalcMove_fn_10095680_10095680.h"
+#include "CalcMove_fn_100956a0_100956a0.h"
 #include "TargetMenu_Is1FFDifferentFromActer_10133a40.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "UI_DockReset_1015f760.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_CXiActor_IsFlag1d0Clear_1008e150.h"
 #include "YkCommon_ActorPairTest1FF_101cc220.h"
+#include "free_ftol_10311c6c_10311c6c.h"
+#include "menu_actionm1_fn_1012b2d0_1012b2d0.h"
 #include "party_is_leader_or_solo_10201690.h"
 
 void CTkBattleMode_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -351,7 +356,7 @@ E_1012b5b8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095680u)(ecx);
+    t22 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, ebx), ecx);
     t23 = machine_edx;
     if ((uint8_t)t22 != 0u)
     {
@@ -365,7 +370,7 @@ E_1012b5c4:
     *out_eax = t24;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t25 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(t24);
+    t25 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, ebx), t24);
     t26 = machine_edx;
     if ((uint8_t)t25 != 0u)
     {
@@ -387,7 +392,7 @@ E_1012b5ff:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1012b2d0u)(eax, ecx);
+    t27 = (uint32_t)(uintptr_t)((menu_actionm1_fn_1012b2d0((struct menu_actionm1 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ecx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, eax, ecx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t28 = in_ecx;
     t29 = machine_edx;
     if (arg_0x4 == 0u)
@@ -441,7 +446,7 @@ E_1012b62e:
         *out_edx = t31;
         t32 = (XI_GLOBAL(uint32_t, 0x1057847cu));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-        t33 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t30, 0u);
+        t33 = (TargetMenu_SetText(XI_CAST(unsigned char *, t32), t30, 0u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t34 = in_ecx;
         t35 = machine_edx;
         eax = t33;
@@ -773,7 +778,7 @@ E_1012b7fa:
             d85 = xi_fpop(pnx_st, pnx_top);
             *out_edx = t84;
             xi_fpush(pnx_st, pnx_top, d85);
-            t86 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t86 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t87 = machine_edx;
             arg_0x4 = (uint32_t)((uint32_t)(int16_t)t86);
             d88 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (96)) - (double)(int32_t)arg_0x4);

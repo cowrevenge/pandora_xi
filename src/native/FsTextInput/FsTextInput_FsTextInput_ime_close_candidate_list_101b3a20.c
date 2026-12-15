@@ -4,6 +4,7 @@
 #include "FsTextInput_FsTextInput_getCandidateListIndex_101b5740.h"
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
+#include "operator_delete_10311bf0.h"
 
 uint32_t FsTextInput_FsTextInput_ime_close_candidate_list(uint32_t pnx_entry, struct FsTextInput *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -168,7 +169,7 @@ E_101b3a74:
     t22 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t22));
     t23 = xi_ld32(XI_PTR(unsigned char *, t22) + (12));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101907d0u)(t22);
+    operator_delete(t22, machine_eax);
     t24 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     t25 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103d3c64u))) + (24));

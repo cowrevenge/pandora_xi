@@ -2,12 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuEvitem_handle_key_1022aa40.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "KaListBox_OnKeyDown_10222150.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void KaMenuEvitem_handle_key(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
+    unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -25,7 +27,7 @@ uint32_t eax;
     eax = arg_0x4;
     t1 = arg_0x8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10222150u)(eax, t1);
+    (KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, t1, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
 L_1022aa5a: ;
     return;
 L_1022aa5e: ;
@@ -43,6 +45,6 @@ L_1022aa5e: ;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(eax, ecx, edx); return;
+    TargetMenu_SetText(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

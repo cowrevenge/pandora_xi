@@ -8,6 +8,7 @@
 #include "FsMacroContainer_runMacro_101a3300.h"
 #include "FsMacroContainer_setPage_relative_101a2a50.h"
 #include "FsMacroEditTwo_SetAnime_101a2a70.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void FsMPaletteTwoMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -15,7 +16,7 @@ void FsMPaletteTwoMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
 uint32_t eax;
@@ -101,7 +102,7 @@ E_101a4016:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = t16;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t15, t17, t16); return;
+    TargetMenu_SetText(XI_CAST(unsigned char *, t17), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t15, t16, 0u, t16, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_101a4043: ;
 E_101a4043:
     if (xi_ld8(self + (40)) == 0u)

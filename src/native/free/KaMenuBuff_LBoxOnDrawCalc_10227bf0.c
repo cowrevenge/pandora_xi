@@ -1,17 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227bf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuBuff_LBoxOnDrawCalc_10227bf0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
+#include "CTkInputCtrl_ResetAllFlg_10157620.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "KaListBox_SetListCnt_10221a80.h"
 #include "KaMenuBuff_KaMenuBuff_get_icon_texture_10227f40.h"
+#include "KaMenuBuff_LBoxOnDrawCalc_call_helper_helper_10227120.h"
 #include "KaMenuBuff_LBoxOnDrawCalc_get_member_helper_10227110.h"
 #include "KaMenuBuff_LBoxOnDrawCalc_inner_step_10099230.h"
 #include "KaMenuBuff_LBoxOnDrawCalc_step_forward_to_XiString_c_str_stub_c_10227450.h"
 #include "KaMenuBuff_ResetHelp_10227ed0.h"
 #include "KaMenuBuff_do_dtor_10227af0.h"
 #include "KaMenuBuff_fn_10193890_10193890.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "XiString_c_str_1018d470.h"
 #include "XiString_dtor_1018d250.h"
 
@@ -359,7 +363,7 @@ E_10227d4e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10157620u)();
+    t18 = (CTkInputCtrl_ResetAllFlg(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), eax, edx), 0u);
     t19 = machine_edx;
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-28));
@@ -442,10 +446,10 @@ E_10227dbb:
                         t29 = machine_edx;
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(2u));
                         *out_edx = t29;
-                        t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10227120u)(2u);
+    t30 = (uint32_t)(uintptr_t)((KaMenuBuff_LBoxOnDrawCalc_call_helper_helper((uint32_t)(uintptr_t)(edi * 0x10u + (uint32_t)(uintptr_t)(self) + 0x68u), 2u, edx), 0u));
                         t31 = machine_edx;
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(t30));
-                        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t30, 2u);
+                        (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
                         t32 = xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (48)) * 2u + 0x290u));
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(t32));
                         xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
@@ -459,7 +463,7 @@ E_10227dbb:
                         t37 = machine_edx;
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(t36));
                         *out_edx = t37;
-                        t38 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t36, 2u);
+                        t38 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t36, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
                         t39 = machine_edx;
                         xi_st8(self + (886), (uint8_t)(1u));
                         t40 = (XiString_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, t39), 0u);

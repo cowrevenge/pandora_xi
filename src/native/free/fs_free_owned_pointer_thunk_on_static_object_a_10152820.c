@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152820.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_a_10152820.h"
+#include "fs_free_owned_pointer_10257870.h"
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_a(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx)
 {
@@ -14,6 +15,6 @@ const uint32_t self = 0x105786C8u;
        However, since edx is part of the fastcall convention (2nd arg), and the original just jumps,
        we pass in_edx as the second argument to maintain state if the callee reads it.
     */
-    return ((uint32_t (*)(void))(uintptr_t)0x10257860u)();
+    return (fs_free_owned_pointer(self, 0u, in_edx), 0u);
     return 0u;
 }

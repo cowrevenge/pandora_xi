@@ -4,12 +4,15 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 #include "CTkMenuWind_CTkMenuWind_send_trade_reply_10140850.h"
+#include "CTkMenuWind_DoTrade_1013fd30.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void CTkMenuWind_TradeCallBack(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -38,7 +41,7 @@ uint32_t eax;
     t1 = (CTkMenuWind_CTkMenuWind_send_trade_reply(0xffffffffu, 0xffffffffu, 0u, 0u, 0u), 0u);
     t2 = machine_edx;
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+    t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     *out_edx = t4;
     (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
@@ -47,7 +50,7 @@ uint32_t eax;
     *out_eax = t6;
     *out_edx = t5;
     xi_fpush(pnx_st, pnx_top, xin0);
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1013fd30u)(t6);
+    t7 = CTkMenuWind_DoTrade(0u, t6, eax, in_ebp, in_ebx, in_ecx, in_edi, edx, in_esi, in_ebx, in_esi, t6, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t8 = machine_edx;
     if ((uint8_t)t7 != 0u)
     {

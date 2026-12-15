@@ -1,0 +1,14 @@
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10041f30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+#include "YmDamValueProgElem_YmDamValueProgElem_forward_10041f30.h"
+#include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_1006adc0.h"
+
+void YmDamValueProgElem_YmDamValueProgElem_forward(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
+{
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+;
+
+    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, 0x1047badcu), 0x1047badcu, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi); return;
+}

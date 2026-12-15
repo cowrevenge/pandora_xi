@@ -3,6 +3,7 @@
 #include "script_file_stack_pop_10064870.h"
 #include "fn_10313cef_10313cef.h"
 #include "operator_delete_10311bf0.h"
+#include "script_file_close_and_free_1006b820.h"
 
 void script_file_stack_pop(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi)
 {
@@ -33,7 +34,7 @@ L_1006488c: ;
         *out_edi = edi;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x1006b7b0u)();
+        t1 = (script_file_close_and_free(edi, eax, edi, in_edx), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         operator_delete(edi, in_eax);

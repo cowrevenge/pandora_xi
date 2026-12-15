@@ -3,6 +3,7 @@
 #include "CTkHandOver_CTkHandOver_OnInitialUpdatePrimitive_10139920.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "YkWndItem_Open_101f23a0.h"
 
 void CTkHandOver_CTkHandOver_OnInitialUpdatePrimitive(struct CTkHandOver *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
@@ -60,7 +61,7 @@ uint32_t eax;
         t4 = in_edx;
         *out_edx = t4;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(t3, 2u);
+        t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t3, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t6 = in_edx;
         eax = t5;
         edx = t6;

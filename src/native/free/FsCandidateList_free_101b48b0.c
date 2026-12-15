@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b48b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCandidateList_free_101b48b0.h"
+#include "operator_delete_10311bf0.h"
 
 void FsCandidateList_free(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -41,7 +42,7 @@ uint32_t eax;
         }
         t4 = xi_ld32(self + (8664));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101907d0u)(t4);
+        operator_delete(t4, machine_eax);
         t5 = machine_edx;
         edx = t5;
     }

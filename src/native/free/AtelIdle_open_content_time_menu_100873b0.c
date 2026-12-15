@@ -11,11 +11,13 @@
 #include "content_flag_clear_100876e0.h"
 #include "content_flag_test_100876d0.h"
 #include "content_flags_get_if_active_100876b0.h"
+#include "menu_fep_fn_1011ba40_1011ba40.h"
 
 void AtelIdle_open_content_time_menu(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -74,7 +76,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x10578184u));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x1012c900u)();
+        t1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), edx, esi, edx, &pnx_callee_edx, &pnx_callee_esi);
         t2 = in_ecx;
         t3 = machine_edx;
         *out_ecx = t2;

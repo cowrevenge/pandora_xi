@@ -7,6 +7,7 @@
 #include "CTkDrawMessageWindow_SetModeVARIABLE_10162e00.h"
 #include "CTkDrawMessageWindow_SetTimeForDECREMENTLINE_10162ea0.h"
 #include "CTkDrawMessageWindow_fn_10162d90_10162d90.h"
+#include "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h"
 #include "CTkMenuMng_fn_10160440_10160440.h"
 #include "FsConfig_setConfigValue_10193830.h"
 #include "config_get_value_10193850.h"
@@ -230,7 +231,7 @@ E_101aaabf:
     xi_st8(XI_PTR(unsigned char *, eax) + (77), (uint8_t)(arg2 != 0u));
     *out_edx = (in_edx & 0xffffff00u) | arg2 != 0u;
     xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10162e90u)();
+    (CTkDrawMessageWindow_recalcStringNeckTime_toMAX(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621940u)))), 0u);
     t127 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t127;

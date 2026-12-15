@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "JobPointCategoryMenuSubA_do_SetItem_1014bdb0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkMenuMng_fn_10161770_10161770.h"
 #include "CTkMenuMng_fn_101617a0_101617a0.h"
 #include "CTkMenuMng_fn_101617b0_101617b0.h"
+#include "CTkMenuResource_get_entry_101c8020.h"
 #include "JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper_1014b650.h"
 #include "JobPointCategoryMenuSubA_do_get_entry_thunk_1014c070.h"
 #include "JobPointCategoryMenuSubA_do_get_entry_thunk_a_1014c020.h"
@@ -200,7 +202,7 @@ E_1014be6d:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-36)));
-            t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161770u)(eax);
+            t11 = CTkMenuMng_fn_10161770(XI_CAST(struct CTkMenuMng *, ecx), eax);
             t12 = machine_edx;
             eax = t11;
             edx = t12;
@@ -229,7 +231,7 @@ E_1014be92:
 E_1014be9e:
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-                    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161760u)((uint16_t)ebx);
+                    t13 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578448u)), (uint16_t)ebx, eax, (XI_GLOBAL(uint32_t, 0x10578448u)), edx), 0u);
                     t14 = machine_edx;
                     eax = t13;
                     edx = t14;

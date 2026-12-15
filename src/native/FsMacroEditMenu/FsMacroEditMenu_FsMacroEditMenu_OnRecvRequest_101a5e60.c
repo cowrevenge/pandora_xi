@@ -2,7 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsMacroEditMenu_FsMacroEditMenu_OnRecvRequest_101a5e60.h"
 #include "CTkMenuMng_IsDrawWindow_1015ec50.h"
+#include "FsMacroEditMenu_OnDestroyPrimitive_101a5ec0.h"
+#include "FsMacroEditMenu_switch_menu_101a4630.h"
 #include "FsMacroEdit_close_edit_menus_101a4590.h"
+#include "TargetMenu_SetText_10150ce0.h"
 
 void FsMacroEditMenu_FsMacroEditMenu_OnRecvRequest(struct FsMacroEditMenu *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
@@ -48,16 +51,16 @@ L_101a5e78: ;
         eax = t1;
         edx = t2;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x101a5ec0u)();
+        t3 = (FsMacroEditMenu_OnDestroyPrimitive(XI_PTRP(uint32_t *, self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
         t4 = machine_edx;
         *out_edx = t4;
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x101a4630u)();
+        t5 = (FsMacroEditMenu_switch_menu(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_macroEditor)), 0u, 0u, edx, 0u, 0u, edx, &pnx_callee_edx), 0u);
         t6 = machine_edx;
         *out_edx = t6;
         t7 = (FsMacroEdit_close_edit_menus(eax, edx), 0u);
         t8 = machine_edx;
         *out_edx = t8;
-        t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10150cc0u)(0u, 2u);
+        t9 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, &pnx_callee_edx), 0u);
         t10 = machine_edx;
         eax = t9;
         edx = t10;
