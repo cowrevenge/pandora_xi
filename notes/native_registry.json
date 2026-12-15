@@ -10259,6 +10259,29 @@
   "typed_class": false,
   "untyped_self": true
  },
+ "10015bf0": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "InstallerDebugHandler_10015bf0.h",
+  "n_in": 5,
+  "n_outs": 1,
+  "n_plain": 1,
+  "n_stack": 0,
+  "name": "InstallerDebugHandler",
+  "ret": "strict",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
  "10015cb0": {
   "arg_types": [
    "uint32_t",
@@ -40384,6 +40407,25 @@
   "n_stack": 0,
   "name": "YmGenerater_YmGenerater_call_helper_d",
   "ret": "f64",
+  "self": true,
+  "typed_class": true,
+  "untyped_self": false
+ },
+ "10049520": {
+  "arg_types": [
+   "struct YmGenerater *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "YmGenerater_fn_10049520_10049520.h",
+  "n_in": 1,
+  "n_outs": 1,
+  "n_plain": 0,
+  "n_stack": 1,
+  "name": "YmGenerater_fn_10049520",
+  "ret": "strict",
   "self": true,
   "typed_class": true,
   "untyped_self": false
@@ -271353,6 +271395,36 @@
   "n_stack": 2,
   "name": "diary_get_entry_wrapper_b",
   "ret": "u32",
+  "self": true,
+  "typed_class": false,
+  "untyped_self": true
+ },
+ "101ccd20": {
+  "arg_types": [
+   "unsigned char *",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t",
+   "uint32_t *",
+   "uint32_t *",
+   "uint32_t *"
+  ],
+  "block_entries": false,
+  "header": "diary_entry_read_wrapper_a_101ccd20.h",
+  "n_in": 7,
+  "n_outs": 3,
+  "n_plain": 1,
+  "n_stack": 3,
+  "name": "diary_entry_read_wrapper_a",
+  "ret": "strict",
   "self": true,
   "typed_class": false,
   "untyped_self": true

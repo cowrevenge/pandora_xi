@@ -1,13 +1,13 @@
-vendor units 21505 ; installed 21212 ; panel answered 0 ; to ask 293
-   asked 40 this call, 2s, 253 left
-   asked 80 this call, 79s, 213 left
-   asked 120 this call, 85s, 173 left
-   asked 160 this call, 94s, 133 left
-   asked 200 this call, 103s, 93 left
-   asked 240 this call, 110s, 53 left
-   asked 280 this call, 113s, 13 left
+vendor units 21505 ; installed 21215 ; panel answered 0 ; to ask 290
+   asked 40 this call, 2s, 250 left
+   asked 80 this call, 81s, 210 left
+   asked 120 this call, 86s, 170 left
+   asked 160 this call, 94s, 130 left
+   asked 200 this call, 103s, 90 left
+   asked 240 this call, 109s, 50 left
+   asked 280 this call, 112s, 10 left
 
-LIVE panel: 293 answered, 1 ship now (written to panel_91_ready.json)
+LIVE panel: 290 answered, 1 ship now (written to panel_91_ready.json)
 live refusal classes (top 20):
      44  g->esp used beyond a push or a slot (the walk could not place it either)
      43  callee 0xX not native yet (cow_tailcall)
@@ -25,8 +25,8 @@ live refusal classes (top 20):
       3  callee 0xX reads/writes machine registers (n_in 7, n_outs 2): the callee declares arg4, arg1, arg3, ebp, ecx, edi, in_eax, in_ebp, in_edx, machine_edx, pnx_st, pnx_top, p
       2  bridge target 0xX declares 4 input(s), the bridge hands 5
       2  callee 0xX reads/writes machine registers (n_in 11, n_outs 6): the callee declares in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_ebx, machine_edi, machi
-      2  the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its declaration)
       2  a tail call to 0xX cannot give this unit what it must return (the callee returns f64, this unit returns void)
       2  x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule 5)
       1  callee 0xX reads/writes machine registers (n_in 13, n_outs 7): the callee declares arg4, arg2, arg3, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_eax, 
+      1  hand-written model, 4 name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h, o
 wrote live_refusals_91.csv

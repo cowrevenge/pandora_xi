@@ -9,7 +9,6 @@ entry,live_why
 1000f870,callee 0x1000fa80 not native yet (cow_stdcall)
 1000fa80,g->esp used beyond a push or a slot (the walk could not place it either)
 1000fbf0,callee 0x1000fa80 not native yet (cow_stdcall)
-10015bf0,the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its declaration)
 100161b0,"callee 0x101201c0 reads/writes machine registers (n_in 4, n_outs 1): the callee declares esi, in_eax, in_ecx, in_edx, arg_0x0, out_esi and callee parameter arg_0x0 has no pushed word behind it ([esp+0x0] needs element an unaligned offset of the 0 word(s) this site pushed)"
 10019530,"writes [sp0], the return address"
 100294b0,"bridge target 0x100295a0 declares 4 input(s), the bridge hands 5"
@@ -53,7 +52,6 @@ entry,live_why
 100467d0,callee 0x1006adb0 not native yet (cow_tailcall)
 100472d0,callee 0x1006adb0 not native yet (cow_tailcall)
 100473e0,callee 0x1006adb0 not native yet (cow_tailcall)
-10049520,the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its declaration)
 1004a980,"callee 0x1004a870 reads/writes machine registers (n_in 4, n_outs 3): the callee declares in_ecx, in_edx, in_esi, in_fswx, arg_0x4, arg_0xc, pnx_st, pnx_top, pnx_fcw, out_eax, out_ecx, out_edx and callee parameter arg_0xc has no pushed word behind it ([esp+0xc] needs element 2 of the 2 word(s) this site pushed)"
 10054d70,callee 0x102d8019 not native yet (cow_stdcall)
 10056400,"callee 0x10178530 reads/writes machine registers (n_in 1, n_outs 0): the callee declares arg_0x4, arg_0xd, arg_0xe, arg_0x10, pnx_st, pnx_top, pnx_fcw and callee parameter arg_0xd has no pushed word behind it ([esp+0xd] needs element an unaligned offset of the 5 word(s) this site pushed); callee 0x10178610 reads/writes machine registers (n_in 5, n_outs 2): the callee declares in_eax, in_ebx, in_ecx, in_edx, arg_0x4, arg_0xd, arg_0xe, arg_0x10, pnx_st, pnx_top, pnx_fcw, out_ebx, out_esi and callee parameter arg_0xd has no pushed word behind it ([esp+0xd] needs element an unaligned offset of the 5 word(s) this site pushed)"
@@ -147,7 +145,6 @@ entry,live_why
 101bc100,"callee 0x101bae40 reads/writes machine registers (n_in 6, n_outs 3): the callee declares in_ebx, in_ecx, in_edx, in_esi, machine_ebx, arg_0x4, arg_0x7, out_ebx, out_edx, out_esi and callee parameter arg_0x7 has no pushed word behind it ([esp+0x7] needs element an unaligned offset of the 1 word(s) this site pushed)"
 101c4d80,g->esp used beyond a push or a slot (the walk could not place it either)
 101c60e0,"an indirect bridge with a LITERAL target (COW_IMG(0x10190280u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x10190280 declares 31 parameter type(s) for 5 argument(s): 25 accounted for by its 7 register out-parameter(s), so 1 typed parameter(s) have no type in any table"
-101ccd20,the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its declaration)
 101d0c70,"an indirect bridge with a LITERAL target (COW_IMG(0x101d0ea0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x101d0ea0 declares 3 input(s), the bridge hands 132"
 101d4d90,callee 0x10123970 not native yet (cow_thiscall_cdecl)
 101d6850,"writes [sp0], the return address"

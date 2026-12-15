@@ -1,0 +1,34 @@
+Pass 181: a register the guest already held becomes an in_<reg> input, +3 native
+
+Pass 180 measured that the three undeclared-register rows read the register with NO write before the use and
+declare NO in_<reg>, so the missing thing was an input, not a scope fix. At the gate that condemns the read
+(tools/nativeize.py:8006) the station now registers in_<reg> on THIS unit, declares the local at the top of the
+body as uint32_t <reg> = in_<reg>, and DEMOTES the unit's later declaration to a plain assignment. It works here
+because build_signature() runs AFTER the gate (at :8200), so the parameter and the shim load
+`const uint32_t in_<reg> = g-><reg>;` both follow. The demotion is what pass 180's hoist was missing: without it
+the two declarations collide in the same scope, and the later binding has to keep its position so the value the
+guest put there still arrives there.
+
+Fail-closed: the candidate name must be free of every collision the existing registration guards against; the
+body must hold EXACTLY one whole-statement declaration of that register, declaring only that name; and the splice
+point must be an ordinary statement, never a case, a default or a label. PNX_INREG181_DEBUG=1 prints which
+registers were seeded and which declined, with the facts. The gate runs after the register loop's own continues,
+so a unit that already rendered never reaches this code - the control checks that instead of trusting it.
+
+Two bugs were my own and both were found by reading the emitted code, not by reasoning about it: an elif added
+after a success branch that ended in continue moved the continue into the wrong branch (rows the rule FIXED fell
+through into the refusal, while a DECLINED register skipped the check and shipped undeclared), and at this point
+out holds the STATEMENTS, so inserting after the first line ending in a brace put the seeds inside an if block -
+this station also writes a control brace on its own line, which the old guard then refused.
+
+Control build/control_inreg181.py, seven arms PASS, with OFF = git show HEAD:tools/nativeize.py imported as a
+second module: population 3 GAIN / 1 same / 0 worse; attributable ok (my first arm asserted the register sets
+were equal, but the gate returns on the FIRST register it cannot see, so 10015bf0 blamed eax while the rule
+legitimately seeded five); shape per register declarations=1 seeded=1 assignments>=1 with in_<reg> present and
+classify-clean; no-drift 40 installed units byte-identical and none gained the hazard; can-fail identical;
+compile x64=ok x86=ok for all three.
+
+Released 10015bf0, 10049520 (YmGenerater), 101ccd20. Units on disk 21215 == registry 21215, no orphans.
+Native 21034 -> 21037 of 21505. x64 errors 0, pointer-width warnings 0, x86 errors 0, DLL LINKED with all 21215
+units, which is what checks these new signatures against every caller. Judged gold 4852 (deferred). The census
+bucket undeclared register is now empty: 294 rows -> 291.

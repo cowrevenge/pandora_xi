@@ -8003,6 +8003,82 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # type spelling is not touching the name
         if _d and _d.start() < _u.start():
             continue
+        # PASS 181: the register was never bound, but the GUEST held it - it is the value this unit had at
+        # entry, and this station already has a way to say that: a machine-register input. Register it here
+        # (build_signature() runs after this gate, at :8200, so the parameter and the shim load both follow),
+        # declare the local from it at function scope, and DEMOTE the later declaration to a plain assignment
+        # so the two do not collide. The later binding keeps its position, so the value the guest put there
+        # still arrives there; only the word the use reads is now the entry word, which is what it was.
+        _pn181 = 'in_' + _rg
+        _taken181 = (set(in_regs) | set(param_names) | set(out_regs) | _already_declared
+                     | ({self_var} if self_var else set()))
+        _ok181 = (_rg != self_var and _pn181 not in _taken181
+                  and not re.search(r'(?<![\w.])%s\b' % _pn181, _body_nc))
+        if _ok181:
+            _dl181 = [_i181 for _i181, _l181 in enumerate(out.splitlines())
+                      if re.match(r'^\s*(?:const\s+)?%s\s+%s\s*(?:=\s*[^;]*)?;\s*$'
+                                  % (_TY162, re.escape(_rg)),
+                                  re.sub(r'/\*.*?\*/', ' ', _l181))]
+            if len(_dl181) != 1:
+                _ok181 = False                       # two declarations: demoting one leaves the other
+        else:
+            _dl181 = []
+        if _ok181:
+            _lines181 = out.splitlines()
+            _orig181 = _lines181[_dl181[0]]
+            _mtxt181 = re.match(r'^(\s*)(?:const\s+)?%s\s+%s\s*(?:=\s*([^;]*))?;\s*$'
+                                % (_TY162, re.escape(_rg)),
+                                re.sub(r'/\*.*?\*/', ' ', _orig181))
+            if not _mtxt181 or ',' in _mtxt181.group(0).split(_rg)[0]:
+                _ok181 = False                       # a multi-name declaration is not ours to split
+        if _ok181:
+            _ind181, _rhs181 = _mtxt181.group(1), _mtxt181.group(2)
+            _lines181 = out.splitlines()
+            if _rhs181 is None:
+                del _lines181[_dl181[0]]             # the top declaration covers it
+            else:
+                _lines181[_dl181[0]] = '%s%s = %s;' % (_ind181, _rg, _rhs181)
+            # at THIS point in transpile(), out holds the STATEMENTS: the function header and its brace
+            # are assembled later, so the first line ending in '{' is some nested block and a declaration put
+            # there is invisible to a use outside it (measured on 0x10015bf0: clang said use of undeclared
+            # identifier 'ecx' because the seed landed inside if (idx <= 3u) { ). Put it at the top of the
+            # body, at that line's own indentation, and refuse rather than cut in front of a label or a case.
+            _top181 = 0
+            while _top181 < len(_lines181) and not _lines181[_top181].strip():
+                _top181 += 1
+            if _top181 >= len(_lines181):
+                _ok181 = False                       # nothing to put anything before
+            else:
+                _head181 = _lines181[_top181].strip()
+                # this station writes the brace of a control statement on its own line, so a body that opens
+                # with `while (ecx != 0u)` has a head ending in ')' - ordinary function scope, and inserting
+                # BEFORE it is right. What must be refused is cutting in front of something a jump can land on.
+                if _head181.endswith('{') and '(' in _head181:
+                    _top181 += 1                     # a definition line: the body begins after its brace
+                elif re.match(r'^(case|default)\b', _head181) or _head181.endswith(':'):
+                    _ok181 = False                   # a label or a case: a jump could land below the seed
+        if _ok181:
+            _ind2 = _lines181[_top181][:len(_lines181[_top181]) - len(_lines181[_top181].lstrip())] if _top181 < len(_lines181) else '    '
+            _lines181.insert(_top181, '%suint32_t %s = %s;' % (_ind2, _rg, _pn181))
+            in_regs[_pn181] = _rg
+            out = '\n'.join(_lines181) + ('\n' if out.endswith('\n') else '')
+            _already_declared.add(_rg)
+            hazards.append(
+                'takes %s as the machine-register input %s and seeds the local from it: this unit reads %s '
+                'before anything writes it and never declares it, and the guest held that word at entry - the '
+                'parameter the signature loop gives this unit is loaded from the Guest there (shim), so the '
+                'use reads the entry value and the later binding still assigns what the guest assigned at its '
+                'own point (the judge decides the row)' % (_rg, _pn181, _rg))
+            _body_nc = re.sub(r'/\*.*?\*/', ' ', out, flags=re.S)
+            _body_nc = re.sub(r'//[^\n]*', ' ', _body_nc)
+            if os.environ.get('PNX_INREG181_DEBUG'):
+                print('  [181] %s: seeded %s = %s and demoted its later declaration'
+                      % (entry, _rg, _pn181))
+            continue
+        elif os.environ.get('PNX_INREG181_DEBUG'):
+            print('  [181] %s: %s DECLINED (parameter %s free=%s, declarations seen=%d, splice ok=%s)'
+                  % (entry, _rg, _pn181, _pn181 not in _taken181, len(_dl181),
+                     'unknown' if len(_dl181) != 1 else 'see _top181'))
         return None, None, None, ('the body reads the register %s with nothing declaring it before '
                                   'the use (a pass removed or never emitted its declaration)' % _rg)
 
