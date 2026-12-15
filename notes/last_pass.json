@@ -3,32 +3,33 @@
   "native": 21108,
   "universe": 21505,
   "native_pct": 98.2,
-  "judged_gold": 56,
+  "judged_gold": 62,
   "dll": "LINKED (23,921 objects)",
   "x64_errors": 0,
   "ptrw_warnings": 0,
-  "x86_errors": 0
+  "x86_errors": 0,
+  "units_on_disk": 21280
  },
- "class": "pass 191: the 32-bit judge lane linked with a DIFFERENT instrument than the x64 lane, and 32 rows were being booked as verdicts when they were answers about our own link. judge_x86() now asks link_closure() for its source set (the instrument the x64 queue has used for 12,446 verdicts) instead of hand-rolling it from callee_closure(), whose 24-file/depth-3 budget returns early. +4 gold on the 32-bit judge, 0 gold lost.",
+ "class": "pass 192: reopened the walled tail-call group at its step 2 and shipped the seam-guard relaxation - the guard now asks about the CALLEE instead of the file, so the station's own memset(pnx_frame, 0, sizeof pnx_frame) and macro stores stop counting as rival calls. 202 more rows seam their tail call through the harness; +6 gold on the 32-bit judge, 0 gold lost.",
  "commit": "a02cab4f",
- "gold_delta": 4,
- "group": "tail-call family inside \"clean callers whose callees are all gold\" - the 32 rows left as error/link_error after pass 189. The group stays walled for the SEAM GUARD relaxation, but the wall entry's step 1 (\"land and MEASURE the judge link fix\") is now DONE and measured, so step 2 (re-apply build/patch_seamguard190.py, 202 rows already proven seamed) is next.",
+ "gold_delta": 6,
+ "group": "tail-call family (678 entries) inside \"clean callers whose callees are all gold\" (notes/WALL.md). pass 188 esp +0, pass 189 the harness seam +52, pass 190 reverted, pass 191 the judge link (+4 gold), pass 192 this relaxation (+6). Two fixes in a row under 20 after the +52: the group stays walled; the only unfinished piece is the wall entry's own prerequisite (a SEAMED unit pulled in as a callee has no wrapper definition - build/patch_shimlink190b.py).",
  "measured": {
-  "pass191_evidence": "build/which191.py judged rows ALONE and printed the compiler's own lines: 10004060 (closure 64 files) unresolved _SetPctypeEquip, _XiEvent_CodeEntityRenderFlagsMulti_shared_step, _ZoneSetUp_do_npc_table_set_name_display_mode; 100013c0 (closure 24 files) unresolved _free_unlock_1031d077. Every one of those names is an INSTALLED native unit (resolved against notes/native_registry.json), so it was not the dependency lane. build/why191d.py showed link_closure admits 88 files for 10004060 including all six missing ones - the x86 lane simply was not asking it.",
-  "pass191_result": "32 no-answer rows re-asked ONE ROW PER CALL (build/link191e.py): 25 produced verdicts - 18 fault, 3 eax, 4 gold - and 7 remain no-answer (4 link_error, 3 no_row_output). New gold 10016580 3/3, 10054450 3/3, 10070f80 3/3, 1011d970 4/4, each clean=100. The rows that turned diagnosable: 10004060 fail/eax blocks=0/489, 100013c0 fail/fault blocks=0/75.",
-  "pass191_gold_safety": "No gold lost, checked against BOTH the live store and the COMMITTED notes/judged_x86.json; the driver restores the store snapshot if either loses a row. 32-bit judge now: 170 rows judged, 56 gold, 51 control-trusted. 5 rows are listed as gold-without-certification (10009720, 10016580, 10054450, 10054470, 1006a060): the poison did not move them, because their shim has no reachable native call for the states that pass - which is precisely what the control refuses to vouch for. x64 errors 0, pointer-width 0, x86 errors 0, DLL LINKED (23,921 objects), 21,280 units == 21,280 registry records.",
-  "pass191_instrument_lessons": "THREE of my own instruments lied before one told the truth. (1) poison_x86(entries) returns `still == 0`, so calling it over 56 rows asserts EVERY row fails - a scribble in one shim cannot move another row's verdict, so certification is now PER ROW. (2) A store row is REPLACED when it is re-judged and my loop reloaded the file after each control, so an in-memory carry-over of the 43 existing certifications was silently discarded; the carry-over now writes to disk before the loop and tests verdict identity (tier, blocks, clean), because `src` in this store is the constant label 'native-x86', not a hash. (3) The extra sources must be computed for the SAME entry list the prover will link: judge_x86([row]) gives a verdict while judge_x86(32 rows) still books link_error, exactly as this file's own note about stubbing being a property of the chunk predicted."
+  "pass192_control": "build/gain190.py RE-RUN after the link fix (not carried over), gated IN PROCESS with OFF = git show HEAD:tools/nativeize.py as a second module, over all 678 tail rows: GAINED 202, LOST 0, unchanged 476, SHAPE violations 0, UNEXPLAINED 0, 0 drift over 200 installed non-tail rows. VERDICT PASS.",
+  "pass192_release": "build/rel192.py (hidden single process over build/reship_184.py --write, TAG=192, the release gate on every row): reshipped 202 of 202, kept old 0, listed 0. Invariants: units on disk 21,280 == registry 21,280, orphan 0, missing 0; 664 of 678 tail shims carry exactly one esp advance, 0 carry two, 0 have no shim; HAZARDS.csv +2,325 rows. Full cross-unit build after the batch: x64 errors 0, pointer-width 0, x86 errors 0, DLL LINKED (23,921 objects).",
+  "pass192_gold": "build/seam192.py judged the 202 rows ONE ROW PER CALL (pass 191 proved the extra-source set is only correct for the entry list the prover links) and certified each new gold row individually: family gold 6, fail 146, error 50. New gold 1002f1c0 4/4, 1014d8a0 4/4, 101c4800 3/3, 101c4900 3/3, 101c49a0 3/3, 101c49b0 3/3, each clean=100. 32-bit store: judged 170 -> 371 rows, gold 56 -> 62, control-trusted 51 -> 53. LOST: none, against both the live store and the committed notes/judged_x86.json. Four of the six (101c4800/101c4900/101c49a0/101c49b0 - one function and its three shared steps) SURVIVED the poison, so they are gold but not trusted: their shim's native call is not reachable for the passing states, which is what the control refuses to vouch for. The board prints both numbers.",
+  "pass192_next": "All 50 remaining error rows in the family are link_error and they are the wall's own known gap, not a new one: a unit that is ITSELF seamed and is also pulled in as a callee is compiled from its unit .c, where the tail call names pnx_tail_<target>_<entry> - a wrapper that exists only in that entry's shim. build/patch_shimlink190.py + build/patch_shimlink190b.py (drop exactly the .c the shim includes, put the shim in front, KEEP the siblings the station emits for shared steps) are written for it and get one measured attempt next; if it does not move the number, the group closes and Phase 3 takes pnx_frame x fault (2,009 units) from build/groups186.json."
  },
  "native_delta": 0,
  "next": "(1) STUB FIDELITY: 101cc4c0 minimal case (gold with the real body, faults at state 17 against the stub) - most likely the stack pointer discipline around the callee frame; re-run build/goldcallers185.py and flip PNX_REF_STUBS default on only when 10 stays 10. (2) PHASE 3 cause groups: has pnx_frame (10,090 units, 30 gold) and makes calls by name (11,663, 13 gold) - take the biggest, its smallest unit, find the first point side B leaves side A, fix the GENERATOR rule, rejudge, keep gold gold. (3) PHASE 2: convert the not-native targets that 20+ sites wait on, most first (0x10152ef0 1,129). (4) keep the judge queue draining at all times.",
- "pass": 191,
+ "pass": 192,
  "recorded_at": "2026-12-15 14:59 JST",
  "recorded_at_commit": "7ad6c22d",
  "rows_asked": 64,
- "rule": "tools/judge_native.py, one hunk (build/patch_linkclosure191c.py): `for p in link_closure(entries, LAST_COPIED) or []:` replaces the per-entry callee_closure loop in judge_x86(); the reference-stub filter is kept. No station rule shipped. The link BUDGET raise (build/patch_linkbudget191.py, depth 5 / cap 64 / link cap 600) was applied, measured (32 rows: link_error -> compile_blocked, 0 gold), and REVERTED - the structural change is the one that stayed.",
+ "rule": "tools/nativeize.py (build/patch_seamguard190.py, applied): the one-call guard is about the callee - _mine190 = the calls naming the registry callee, require exactly one, and refuse only if an INSTALLED callee is called after it. Nothing else changed; PNX_TAILSEAM189=0 still restores the pass-188 shim.",
  "units_released": 0,
  "withdrawn": 0,
  "x64_after": 0,
  "x64_before": 0,
- "base_commit": "9deeeda8"
+ "base_commit": "870272ff"
 }

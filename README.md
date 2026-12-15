@@ -2,13 +2,13 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 0.3% judged gold on the 32-bit judge (56 gold of 170 judged there), pass rate 32.9% (gold / judged). 51 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.2% native, 0.3% judged gold on the 32-bit judge (62 gold of 371 judged there), pass rate 16.7% (gold / judged). 53 of that gold survived the sabotage control on that judge.
 
-x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
+x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #...................   0.3%  56 / 21,505  (32-bit judge; 170 rows judged there)
+judged   #...................   0.3%  62 / 21,505  (32-bit judge; 371 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,10 +25,10 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 56 |
-| of those, survived the sabotage control on THAT judge | 51 |
-| rows judged on the 32-bit judge so far | 170 |
-| pass 189 tail-call seam group (650 rows): gold 56, control-trusted 51, judged there 113 | 56 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 62 |
+| of those, survived the sabotage control on THAT judge | 53 |
+| rows judged on the 32-bit judge so far | 371 |
+| pass 189 tail-call seam group (650 rows): gold 62, control-trusted 53, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
 
@@ -59,7 +59,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 190: relaxed the seam guard so the frame memset stops counting as a rival call - the rule was CORRECT (202 more rows seamed, 0 lost, 0 shape violations, 0 drift) and it is REVERTED, because 78 of those rows judged on the 32-bit judge gave 2 gold and 50 error/link_error: a judge-machinery gap (a seamed CALLEE is compiled without the shim that defines its wrapper), not a rule defect. Second fix in a row at ~2 gold after a 50-gold fix = the wall. x64 errors 0, x86 errors 0 at both widths after the re-render back. | group taken: tail-call family (678 entries) inside "clean callers whose callees are all gold" - now in notes/WALL.md: fix1 esp (pass 188, +0 gold, kept), fix2 the harness call seam (pass 189, +52 gold, kept), fix3 this relaxation (reverted) | rule changed: NONE SHIPPED. build/patch_seamguard190.py (one-call guard about the CALLEE, not the file) and build/patch_shimlink190.py/.pyb (compile a seamed callee from its shim, keep its sibling .c files) are kept with their controls for re-application after the judge link is fixed and measured | +0 native, +0 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
+Last pass: pass 191: the 32-bit judge lane linked with a DIFFERENT instrument than the x64 lane, and 32 rows were being booked as verdicts when they were answers about our own link. judge_x86() now asks link_closure() for its source set (the instrument the x64 queue has used for 12,446 verdicts) instead of hand-rolling it from callee_closure(), whose 24-file/depth-3 budget returns early. +4 gold on the 32-bit judge, 0 gold lost. | group taken: tail-call family inside "clean callers whose callees are all gold" - the 32 rows left as error/link_error after pass 189. The group stays walled for the SEAM GUARD relaxation, but the wall entry's step 1 ("land and MEASURE the judge link fix") is now DONE and measured, so step 2 (re-apply build/patch_seamguard190.py, 202 rows already proven seamed) is next. | rule changed: tools/judge_native.py, one hunk (build/patch_linkclosure191c.py): `for p in link_closure(entries, LAST_COPIED) or []:` replaces the per-entry callee_closure loop in judge_x86(); the reference-stub filter is kept. No station rule shipped. The link BUDGET raise (build/patch_linkbudget191.py, depth 5 / cap 64 / link cap 600) was applied, measured (32 rows: link_error -> compile_blocked, 0 gold), and REVERTED - the structural change is the one that stayed. | +0 native, +4 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

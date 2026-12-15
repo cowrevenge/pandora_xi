@@ -69,6 +69,19 @@ only ever reports FAILED). The raised link budget (`build/patch_linkbudget191.py
 bought `compile_blocked` instead of `link_error` and no gold.
 **Step 2 is therefore unblocked: re-apply `build/patch_seamguard190.py` with `build/gain190.py` and count gold.**
 
+**Pass 192 update on step 2 (2026-12-15).** DONE AND SHIPPED. `build/patch_seamguard190.py` re-applied with
+its control re-run in process (678 rows both ways: GAINED 202, LOST 0, shape 0, unexplained 0, drift 0 over
+200 installed non-tail rows), released through the gate (202 of 202 reshipped, 0 listed; 21,280 units ==
+21,280 registry; x64 errors 0, pointer-width 0, x86 errors 0, DLL LINKED), and judged one row per call:
+**+6 gold** on the 32-bit judge (56 -> 62, 53 control-trusted), 0 gold lost. Four of the six are one function
+and its three shared steps that SURVIVED the poison, so they are gold-but-untrusted and the board says so.
+That is the second consecutive fix on this group under 20 gold (pass 191 +4 judge link, pass 192 +6), so the
+group is closed by the wall rule with ONE exception: the 50 remaining `link_error` rows in the family are
+still the seamed-callee shim gap named in step 1 (`build/patch_shimlink190b.py` written, never measured
+because the first version cost a gold row by also replacing the SCANNED text). It gets one measured attempt
+as pass 193; if it does not move the number, Phase 3 takes **pnx_frame x fault (2,009 units)** from
+`build/groups186.json` and this file stops being about the tail call.
+
 **Still shipped from this group.** the pass-188 esp rule and the pass-189 seam rule (`PNX_TAILESP188=0` /
 `PNX_TAILSEAM189=0` restore the old shim), the registry `tail_seam` field with
 `judge_native.callee_closure` reading it, and the 32-bit judge lane (`build/queue32.py`, store
