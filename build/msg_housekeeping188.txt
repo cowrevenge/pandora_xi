@@ -1,0 +1,4 @@
+Pass 188 housekeeping: land the pass 186 worklog section and refresh the board files
+
+README, docs/WORKLOG.md and notes/status_history.csv carried the pass 186 landing and
+the latest board write but were never committed. No unit files move here.

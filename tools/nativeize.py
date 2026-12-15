@@ -9132,6 +9132,30 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     else:
         call = '    uint32_t r = %s(%s);\n' % (fname, _argv)
         shim_ret, shim_tail = 'uint32_t', '    return r;\n'
+    # PASS 188: a TAIL-CALL entry must leave esp where the target's own `ret` left it. An entry that ends in
+    # `jmp T` runs no epilogue of its own: T's `ret` pops OUR CALLER's return-address slot, so the original
+    # arrives back at the caller one word higher than it entered. Our native body turns that jump into a plain C
+    # call and returns normally, so nothing pops and side B resumes 4 bytes low (measured on 10152800: esp is the
+    # ONLY mismatch, afault=0, first divergence at state 0, and its single callee is gold). 678 entries have this
+    # shape and none of them is gold today, so this can only fix - see build/tail_esp188.py.
+    #
+    # Fail closed on the shape, not on a name: the vendor's own adapter must declare the tail call, must record
+    # 0 pushes (any push changes the amount and is a different rule), and must not already WRITE g->esp (an
+    # adapter that sets esp has told the esp story its own way). The test is a write, not a mention - every
+    # adapter opens with `uint32_t sp0 = g->esp;`, which is a read and must not veto the rule (measured: a
+    # mention test made this rule inert on all 678 rows).
+    # PNX_TAILESP188=0 restores today's shim exactly.
+    if (os.environ.get('PNX_TAILESP188', '1').strip().lower()
+            not in ('0', 'off', 'no', 'false')
+            and re.search(r'no epilogue|TAIL CALL: this entry ends in', adapter, re.I)
+            and not re.search(r'g->esp\s*(?:\+=|-=|\|=|&=|\^=|\*=|/=|<<=|>>=|=[^=])', adapter)):
+        _pm188 = re.search(r'(\d+) push\(es\)', adapter)
+        if _pm188 and _pm188.group(1) == '0':
+            tail += ('    g->esp += 4u;   /* the target\'s own `ret` popped our caller\'s return-address slot:'
+                     ' this entry ends in a jmp, so the word is gone when the caller resumes */\n')
+            hazards.append('tail-call entry: advanced g->esp by one word in the shim so the caller resumes '
+                           'where the target\'s ret left it (the lift did this by jumping, we call and return)')
+
     # include the .c, not just the .h: the prover's build compiles ONE TU per entry
     # (cow_<e>.c), so a sibling .c would never be linked (LNK2019 on our own function).
     shim = ('/* generated shim: Guest marshalling + the vendor adapter, around our native body */\n'

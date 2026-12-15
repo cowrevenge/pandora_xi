@@ -1,0 +1,42 @@
+Pass 188 rule: a tail-call entry must leave esp where the target's own ret left it
+
+Phase 3, group = clean callers whose callees are all gold. The head of the smallest-first list is the
+0x101528xx family: 245 B units, each calling exactly one installed unit BY NAME, that callee judged gold,
+and the row still failing with esp as the only mismatch - side B one word low, nothing faulting, and
+blocks 0/3 because the row never finishes its own blocks.
+
+The vendor's own adapter for those entries says why (and it is read only):
+
+  TAIL CALL: this entry ends in `jmp 0x10257880`, not `call`+`ret`, so the frame has no epilogue.
+  ... no epilogue: the target's own `ret` returned for this entry, popping OUR CALLER's return-address slot.
+
+In the lift that holds because the jump goes through the vendor's tail-call helper, so the target's ret pops
+the word our caller pushed. Our native body turns the same jump into a plain C call and returns normally, so
+nobody pops it and the caller resumes 4 bytes low.
+
+The rule lives in OUR generated shim (that is the file that replaced the jump with a call), before the shim is
+assembled, and it fires only on the shape measured - the vendor adapter must declare the tail call, must
+record 0 push(es), and must not itself WRITE g->esp. PNX_TAILESP188=0 restores the shim word for word.
+
+Two guards earned by being wrong:
+ - the esp condition must be a WRITE test, not a mention: every adapter opens with `uint32_t sp0 = g->esp;`
+   (a read), so a mention test made the rule inert on all 678 rows and only the smoke test's added-line
+   print exposed it.
+ - the `0 push(es)` condition is real: 14 rows in the family push words and their adapter already writes
+   esp; they are refused, which is the predicate arm being able to say no on live rows.
+
+Control (build/control_tailesp188.py, seven arms, gated IN PROCESS with OFF = git show HEAD:tools/nativeize.py
+imported as a second module): 678 rows rendered both ways, 664 gain exactly the one esp line, 14 unchanged
+(all of them the refused shape), 0 unexplained, 0 shape violations, and 297 installed non-tail rows render
+IDENTICALLY. Regression gate before shipping (build/tail_esp188.py): of the 678 entries with this adapter
+shape, 306 are judged fail, 372 never judged, and ZERO are gold - no gold to lose.
+
+Measured after shipping, on the 32-bit judge: the esp dispute is gone (0fbc37d4/0fbc37d0 -> equal) and the
+row's coverage went 0/3 -> 3/3. The row is not gold yet: the next mismatch is `call count`, because side A's
+instrumented original makes that tail call through the harness's own seam `cow_stub_call(g, target, real)`
+(which logs the call) while side B's named C call logs nothing. That is named as the next rule; it sits in
+front of the whole calls-by-name population.
+
+Instruments: build/patch_tailesp188.py, build/control_tailesp188.py(+json), build/smoke_tailesp188.py,
+build/tail_esp188.py(+json), build/clean_callers188.py(+json), build/j188.py, build/post188.py,
+build/errors188.py, build/whole188.py, build/rel188.py, build/x86lane188.py, build/seam_exp188.py.
