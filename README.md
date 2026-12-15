@@ -2,29 +2,33 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 22.6% judged gold (4,850 / 21,505), pass rate 39.4% (gold / judged)
+## Pandora XI: 98.2% native, 0.2% judged gold on the 32-bit judge (52 gold of 194 judged there), pass rate 26.8% (gold / judged). 43 of that gold survived the sabotage control on that judge.
 
-x64 DLL: LINKED (23,920 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
+x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #####...............  22.6%  4,850 / 21,505
+judged   #...................   0.2%  52 / 21,505  (32-bit judge; 194 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
 | Native typed C (no Guest*, rd32/wr32, sp0) | 21,108 | 98.2% |
-| of which judged gold | 4,850 | 23.0% |
+| of which judged gold (x64 backlog store) | 4,850 | 23.0% |
 | compiled x64, not judged yet | 16,430 | 76.4% |
-| judged, failed (vendor lift is the reference) | 7,516 | 35.0% |
+| judged, failed (vendor lift is the reference) | 7,564 | 35.2% |
 | still vendor lift, not native yet | 397 | 1.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 | | |
 | :-- | --: |
-| **judged gold** (32-bit judge, survived the sabotage control) | 4,882 |
-| judged, failed | 7,516 |
-| not judged yet | 9,107 |
+| **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
+| judged, failed | 7,564 |
+| not judged yet | 9,059 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 52 |
+| of those, survived the sabotage control on THAT judge | 43 |
+| rows judged on the 32-bit judge so far | 194 |
+| pass 189 tail-call seam group (448 rows): gold 52, control-trusted 43, judged there 112 | 52 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
 
@@ -55,7 +59,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 186: Phase 2 measured free (70% of raw-call units convert with no new rule) but held because named calls break the judge link | group taken: pnx_frame x fault (2,009) then Phase 2 raw calls | rule changed: NONE shipped - build/regen_raw186.py measures it, the stub contract must come from the vendor lift not our prototype | +0 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 189: the tail-call SEAM. Same group as pass 188 (clean callers whose callees are all gold, worked through the 678-entry tail-call family). Fix #2 on the group and it is the one that produces gold: the family had 0 gold before, and 52 of the seamed rows are now gold on the 32-bit judge (43 survived the sabotage control run on that judge). x64 errors 0, x86 errors 0. | group taken: tail-call family (678 entries whose vendor adapter says `TAIL CALL: this entry ends in jmp 0x..` and 0 push(es)) - fix #1 esp (pass 188, +0 gold), fix #2 the call seam (this pass, +52 gold) | rule changed: nativeize.py: the shim routes the tail call through the harness's own seam cow_stub_call(g, target, real) so both sides LOG it and the stub table may ANSWER it; real() runs our native callee and pops the word its ret would have (PNX_TAILSEAM189=0 restores pass 188's shim); judge_native.py: callee_closure reads the registry tail_seam so the prover links the callee the unit no longer names | +0 native, +52 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the

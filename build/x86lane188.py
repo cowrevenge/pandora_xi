@@ -146,6 +146,12 @@ def main():
             for e in newly:
                 cur[e]['verified'] = bool(trusted)
         json.dump(cur, open(STORE, 'w'), indent=1)
+        # build/ is gitignored; the goal's number must survive a crash or a fresh clone, so mirror it into
+        # notes/judged_x86.json (committed with every push, the way notes/judged.json is)
+        try:
+            json.dump(cur, open(os.path.join(ROOT, 'notes', 'judged_x86.json'), 'w'), indent=1)
+        except OSError:
+            pass
         tiers = {}
         for e in batch:
             t = (cur.get(e) or {}).get('tier')

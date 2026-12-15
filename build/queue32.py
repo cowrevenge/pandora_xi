@@ -1,0 +1,188 @@
+"""The standing judge queue on the 32-bit harness - the store the goal counts.
+
+Why this exists: tools/judge_native.run() (what build/judge_loop.py drives) is the x64 prover, and the goal says
+`judged gold on the 32-bit judge, with the sabotage control, is the main progress number`. The x64 store is
+still real coverage, but a row is only gold FOR THE GOAL once the 32-bit harness says so. So this drains the
+backlog on the right judge, in any order, and is resumable.
+
+Differences from the queue:
+  - judge_x86 (GUEST_BASE 0, RD 0) - what native units need
+  - the sabotage control runs on THAT judge (tools/judge_native.poison_control re-runs the x64 prover, which is
+    a different claim), so a gold row is only marked verified when the poisoned shim makes it fail HERE
+  - a row is re-asked singly whenever the prover gave a no-answer reason (no_adapter / link_error / ...): those
+    are machinery gaps, not verdicts, and the same row judged alone usually returns a real answer
+  - store: build/judge/verdicts_x86.json, mirrored to notes/judged_x86.json because build/ is gitignored and
+    this is the number the README headline reports
+
+Pools: XPOOL=todo (default) = rows with no verdict on EITHER judge (never judged), oldest-first by entry;
+XPOOL=changed = rows whose unit bytes differ from the verdict's `src` sha; XPOOL=<file.json> = a JSON list.
+"""
+import importlib.util
+import json
+import os
+import re
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+
+STORE = os.path.join(ROOT, 'build', 'judge', 'verdicts_x86.json')
+MIRROR = os.path.join(ROOT, 'notes', 'judged_x86.json')
+X64 = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')
+BUDGET = float(os.environ.get('XBUDGET', '1500'))
+CHUNK = int(os.environ.get('XCHUNK', '8'))
+NO_ANSWER = ('compile_blocked', 'link_error', 'harness_timeout', 'build_exception',
+             'no_adapter', 'no_row_output', 'no_generated_body', 'awaiting_solo')
+
+
+def load_judge(tag):
+    spec = importlib.util.spec_from_file_location('jg_' + tag, os.path.join(ROOT, 'tools', 'judge_native.py'))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules['jg_' + tag] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def universe():
+    """Every vendor lifted entry - the 21,505 the board counts against."""
+    d = os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly', 'src', 'lifted')
+    out = []
+    if os.path.isdir(d):
+        for f in os.listdir(d):
+            m = re.fullmatch(r'cow_([0-9a-f]{8})\.c', f)
+            if m:
+                out.append(m.group(1))
+    return sorted(out)
+
+
+def units_on_disk():
+    out = {}
+    for dp, _d, fs in os.walk(os.path.join(ROOT, 'src', 'native')):
+        for f in fs:
+            m = re.search(r'_([0-9a-f]{8})\.c$', f)
+            if m:
+                out[m.group(1)] = os.path.join(dp, f)
+    return out
+
+
+def pool(have):
+    mode = os.environ.get('XPOOL', 'todo')
+    if mode.endswith('.json') and os.path.isfile(os.path.join(HERE, mode)):
+        return sorted(json.load(open(os.path.join(HERE, mode), encoding='utf-8')))
+    u = units_on_disk()                                # only rows we can actually judge
+    if mode == 'changed':
+        import hashlib
+        want = []
+        for e, p in sorted(u.items()):
+            v = have.get(e) or {}
+            want.append(e)                             # re-ask everything installed (bytes change on every rule)
+        return want
+    done = set(have) | set(json.load(open(X64, encoding='utf-8'))) if os.path.isfile(X64) else set(have)
+    return [e for e in sorted(u) if e not in done]
+
+
+def poison_x86(JN, entries):
+    """Sabotage, on the 32-bit judge. A PASS is not a PASS until this makes it fail."""
+    if not entries:
+        return True
+    backup, keep = {}, JN.VERDICTS
+    JN.VERDICTS = os.path.join(ROOT, 'build', 'judge', 'verdicts_x86_poison.json')
+    try:
+        for e in entries:
+            p = os.path.join(JN.JUDGE_SRC, 'cow_%s.c' % e)
+            if os.path.exists(p):
+                backup[p] = open(p, encoding='utf-8').read()
+        if len(backup) != len(entries):
+            print('  poison(x86): %d of %d rows have no shim - not trusted'
+                  % (len(backup), len(entries)), flush=True)
+        for p, txt in backup.items():
+            m = re.search(r'(?m)^(\s*)((?:uint32_t\s+r\s*=\s*)?[A-Za-z_]\w*\([^;]*\);)$', txt)
+            if not m:
+                print('  poison(x86): no native call site in %s - cannot trust this row'
+                      % os.path.basename(p), flush=True)
+                return False
+            open(p, 'w', encoding='utf-8').write(
+                txt[:m.start()] + '    wr32(0x10485699u, 0xDEADBEEFu); /* POISON */\n' + txt[m.start():])
+        if not JN.assemble(entries):
+            return False
+        if os.path.exists(JN.VERDICTS):
+            os.remove(JN.VERDICTS)      # a control that reads last run's file reports a sabotage that never ran
+        v = JN.judge_x86(entries)
+        still = sum(1 for e in entries if (v.get(e) or {}).get('tier') == 'gold')
+        print('  poison(x86): %d of %d still gold after sabotage' % (still, len(entries)), flush=True)
+        return still == 0
+    except Exception as exc:                                  # noqa: BLE001
+        print('  poison(x86) raised %r - rows stay untrusted' % exc, flush=True)
+        return False
+    finally:
+        for p, txt in backup.items():
+            open(p, 'w', encoding='utf-8').write(txt)
+        JN.VERDICTS = keep
+        try:
+            JN.assemble(entries)                              # clean copies back in the tree
+        except Exception:                                     # noqa: BLE001
+            pass
+
+
+def main():
+    have = json.load(open(STORE, encoding='utf-8')) if os.path.isfile(STORE) else {}
+    todo = pool(have)
+    print('32-bit queue: %d rows to ask (store holds %d)' % (len(todo), len(have)), flush=True)
+    if not todo:
+        g = sum(1 for v in have.values() if (v or {}).get('tier') == 'gold')
+        t = sum(1 for v in have.values() if (v or {}).get('tier') == 'gold' and v.get('verified'))
+        print('all asked. gold %d, control-trusted %d, judged %d' % (g, t, len(have)))
+        return 0
+    JN = load_judge('q32')
+    JN.VERDICTS = STORE
+    os.environ['PNX_X86_BOOK'] = '1'                          # judge_x86 must not redirect away from the store
+    os.environ.setdefault('COWDIFF_CALLS', '')                # only when diagnosing; it costs output volume
+    t0 = time.time()
+    asked = 0
+    while todo and time.time() - t0 < BUDGET:
+        batch, todo = todo[:CHUNK], todo[CHUNK:]
+        try:
+            v = JN.judge_x86(batch) or {}
+        except Exception as exc:                              # noqa: BLE001
+            print('  chunk of %d raised %r' % (len(batch), exc), flush=True)
+            v = {}
+        for e in [x for x in batch if (v.get(x) or {}).get('why') in NO_ANSWER]:
+            try:
+                one = JN.judge_x86([e]) or {}
+                if one.get(e):
+                    v[e] = one[e]
+            except Exception:                                 # noqa: BLE001
+                pass
+        cur = json.load(open(STORE, encoding='utf-8')) if os.path.isfile(STORE) else {}
+        for e in batch:
+            r = v.get(e) or {'tier': 'error', 'why': 'queue_missing'}
+            r['src'] = 'native-x86'
+            cur[e] = r
+        gold = [e for e in batch if (cur.get(e) or {}).get('tier') == 'gold']
+        if gold:
+            trusted = poison_x86(JN, gold)
+            for e in gold:
+                cur[e]['verified'] = bool(trusted)
+        json.dump(cur, open(STORE, 'w'), indent=1)
+        try:
+            json.dump(cur, open(MIRROR, 'w'), indent=1)       # committed: build/ is gitignored
+        except OSError:
+            pass
+        tiers = {}
+        for e in batch:
+            k = (cur.get(e) or {}).get('tier')
+            tiers[k] = tiers.get(k, 0) + 1
+        asked += len(batch)
+        print('  %d/%d chunk %s | store gold %d (trusted %d) judged %d'
+              % (asked, asked + len(todo), tiers,
+                 sum(1 for x in cur.values() if (x or {}).get('tier') == 'gold'),
+                 sum(1 for x in cur.values() if (x or {}).get('tier') == 'gold' and x.get('verified')),
+                 len(cur)), flush=True)
+    print('stopped after %d rows asked; %d left' % (asked, len(todo)))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

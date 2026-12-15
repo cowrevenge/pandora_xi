@@ -1,0 +1,23 @@
+Pass 189 board: the headline is the 32-bit judge's number, with the x64 backlog labelled as what it is
+
+Board written by tools/status.py after the release (full build, all 21,280 units on disk):
+
+  Pandora XI: 98.2% native, 0.2% judged gold on the 32-bit judge (52 gold of 194 judged there),
+  pass rate 26.8% (gold / judged). 43 of that gold survived the sabotage control on that judge.
+  x64 DLL: LINKED | x64 errors 0 | pointer-width warnings 0 | x86 errors 0
+
+Two things changed on the board itself, both about honesty rather than cosmetics:
+
+- the headline now reports the number the goal counts (gold on the 32-bit judge) and prints how far that lane
+  has reached (194 rows), so a small percentage reads as COVERAGE, not as a fall. The x64 backlog store keeps
+  its own rows and is labelled with its file and its judge.
+- `judged gold (32-bit judge, survived the sabotage control)` used to be computed from
+  build/judge/verdicts.json, which build/judge_loop.py fills with judge_native.run() - the x64 prover. The label
+  promised one harness and the number came from the other. Every gold number now names the file it came from,
+  and the 32-bit store (build/judge/verdicts_x86.json) is mirrored to notes/judged_x86.json and committed,
+  because build/ is gitignored and that store is the goal's number.
+
+Carries: docs/WORKLOG.md pass 189 section, notes/last_pass.json (group, rule, deltas, measurements),
+notes/judged.json, notes/judged_x86.json, notes/status_history.csv, notes/PASS189_RESHIPPED.csv, and
+build/queue32.py - the standing drain on the 32-bit judge (never-judged first, sabotage control run on that
+judge, resumable), which is how the 194 becomes the backlog.

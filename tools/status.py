@@ -163,6 +163,24 @@ def verdicts():
     return d if isinstance(d, dict) else {}
 
 
+def verdicts_x86():
+    """The 32-bit lane's store. The goal's main number is gold on THIS judge, so it is kept apart from the
+    backlog store the queue fills at x64 instead of being merged into it and losing its meaning."""
+    # build/ is gitignored, and this store is the goal's main number - so it is copied to
+    # notes/judged_x86.json and committed with every push. Read the live file when it is there, the
+    # committed copy when a fresh clone has not run the lane yet.
+    p = os.path.join(ROOT, 'build', 'judge', 'verdicts_x86.json')
+    if not os.path.exists(p):
+        p = os.path.join(ROOT, 'notes', 'judged_x86.json')
+    if not os.path.exists(p):
+        return {}
+    try:
+        d = json.load(open(p, encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    return d if isinstance(d, dict) else {}
+
+
 # ---------------------------------------------------------------- typing
 def typed_tables():
     f = rows(os.path.join(TYPES, 'fields.csv'))
@@ -394,9 +412,24 @@ def render(m):
         return a.get('fail', 0) + a.get('unmeasured', 0)
     li = []
     ap = li.append
-    ap('## Pandora XI: %.1f%% native, %.1f%% judged gold (%s / %s), pass rate %.1f%% (gold / judged)'
-       % (pct(m['native'], uni), pct(m['native_judged'], uni), n(m['native_judged']), n(uni),
-          pass_rate))
+    # THE HEADLINE IS THE 32-BIT NUMBER. The goal says judged gold on the 32-bit judge, with the sabotage
+    # control, is the main progress number - so the headline uses that store, prints how far that lane has
+    # reached (so a small number is read as coverage, not as a fall), and leaves the x64 backlog store to its
+    # own row below. If nobody has run the lane, fall back to the backlog store and SAY which one it is.
+    _x86v = verdicts_x86()
+    _g32 = sorted(e for e, x in _x86v.items() if isinstance(x, dict) and x.get('tier') == 'gold')
+    _t32 = sorted(e for e in _g32 if (_x86v[e] or {}).get('verified'))
+    if _x86v:
+        _pr32 = (100.0 * len(_g32) / len(_x86v)) if _x86v else 0.0
+        ap('## Pandora XI: %.1f%% native, %.1f%% judged gold on the 32-bit judge (%s gold of %s judged '
+           'there), pass rate %.1f%% (gold / judged). %s of that gold survived the sabotage control on that '
+           'judge.'
+           % (pct(m['native'], uni), pct(len(_g32), uni), n(len(_g32)), n(len(_x86v)), _pr32, n(len(_t32))))
+    else:
+        ap('## Pandora XI: %.1f%% native, %.1f%% judged gold from the x64 backlog store (%s / %s), '
+           'pass rate %.1f%% (gold / judged). The 32-bit lane has not been run yet.'
+           % (pct(m['native'], uni), pct(m['native_judged'], uni), n(m['native_judged']), n(uni),
+              pass_rate))
     ap('')
     ap('x64 DLL: %s | x64 errors %s | pointer-width warnings 0 (the family is -Werror; %s of those '
        'errors name a pointer-width cast) | x86 errors %s | measured by %s (all %s units on disk)'
@@ -406,9 +439,11 @@ def render(m):
     ap('```')
     ap('native   %s %5.1f%%  %s / %s functions'
        % (bar(pct(m['native'], uni)), pct(m['native'], uni), n(m['native']), n(uni)))
-    ap('judged   %s %5.1f%%  %s / %s'
-       % (bar(pct(m['native_judged'], uni)), pct(m['native_judged'], uni),
-          n(m['native_judged']), n(uni)))
+    ap('judged   %s %5.1f%%  %s / %s  (32-bit judge; %s rows judged there)'
+       % (bar(pct(len(_g32), uni) if _x86v else bar(pct(m['native_judged'], uni))),
+          pct(len(_g32), uni) if _x86v else pct(m['native_judged'], uni),
+          n(len(_g32)) if _x86v else n(m['native_judged']), n(uni),
+          n(len(_x86v)) if _x86v else 0))
     ap('typed    %s %5.1f%%  %s / %s classes'
        % (bar(pct(t['classes_typed'], t['classes_known'])), pct(t['classes_typed'], t['classes_known']),
           n(t['classes_typed']), n(t['classes_known'])))
@@ -418,7 +453,7 @@ def render(m):
     ap('| :-- | --: | --: |')
     ap('| Native typed C (no Guest*, rd32/wr32, sp0) | %s | %.1f%% |'
        % (n(m['native']), pct(m['native'], uni)))
-    ap('| of which judged gold | %s | %.1f%% |'
+    ap('| of which judged gold (x64 backlog store) | %s | %.1f%% |'
        % (n(m['native_judged']), pct(m['native_judged'], m['native'] or 1)))
     ap('| compiled x64, not judged yet | %s | %.1f%% |'
        % (n(max(x64.get('ok', 0) - m['native_judged'], 0)),
@@ -431,9 +466,28 @@ def render(m):
     # the judged-gold story, in the rows the goal asks for. Gold and judged are separate from compiled and native.
     ap('| | |')
     ap('| :-- | --: |')
-    ap('| **judged gold** (32-bit judge, survived the sabotage control) | %s |' % n(m.get('gold_all')))
+    ap('| **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | %s |'
+       % n(m.get('gold_all')))
     ap('| judged, failed | %s |' % n(m.get('failed')))
     ap('| not judged yet | %s |' % n(max(uni - judged_rows, 0)))
+    # the goal's number, named by its own file: gold proven on the 32-bit judge, and only the part of the
+    # tree that lane has reached so far
+    _x86 = verdicts_x86()
+    _g32 = [e for e, x in _x86.items() if isinstance(x, dict) and x.get('tier') == 'gold']
+    _t32 = [e for e in _g32 if (_x86[e] or {}).get('verified')]
+    ap('| 32-bit judge (build/judge/verdicts_x86.json): gold | %s |' % n(len(_g32)))
+    ap('| of those, survived the sabotage control on THAT judge | %s |' % n(len(_t32)))
+    ap('| rows judged on the 32-bit judge so far | %s |' % n(len(_x86)))
+    _b189 = os.path.join(ROOT, 'build', 'board189.json')
+    if os.path.exists(_b189):
+        try:
+            _s = (json.load(open(_b189, encoding='utf-8')) or {}).get('seam') or {}
+            if _s.get('rows'):
+                ap('| pass 189 tail-call seam group (%s rows): gold %s, control-trusted %s, judged there %s |'
+                   ' %s |' % (n(_s.get('rows')), n(_s.get('gold')), n(_s.get('trusted')),
+                              n(_s.get('judged')), n(_s.get('gold'))))
+        except (OSError, ValueError):
+            pass
     ap('| raw call (a unit that still calls a constant address is not native) | %s |' % n(raw_units))
     ap('| not converted (no unit on disk) | %s |' % n(max(uni - m['units_on_disk'], 0)))
     ap('')
