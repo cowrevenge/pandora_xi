@@ -3,32 +3,31 @@
   "native": 21108,
   "universe": 21505,
   "native_pct": 98.2,
-  "judged_gold": 363,
+  "judged_gold": 364,
   "dll": "LINKED (24,014 objects)",
   "x64_errors": 0,
   "ptrw_warnings": 0,
-  "x86_errors": 0,
-  "units_on_disk": 21280
+  "x86_errors": 0
  },
- "class": "pass 199: a guard in the station - a rule may not move an installed signature while its callers still compile against the old one. Pass 197 adds trailing parameters; the pass-198 release list was rendered by the same station with both rules on, so installed callers were left short and the board came back x64 errors 79 / x86 errors 79 (all \"too few arguments to function call\"). The per-unit release gate cannot see a cross-unit arity break.",
+ "class": "pass 200: priced, not shipped. Grouped the counted judge's failures by kind x first mismatch the way Phase 3 asks, and the biggest cell is makes_calls x fault (354 rows), not leaf x fault (364) as my first instrument claimed - it counted rows that call an installed unit by name as leaves, because since pass 189 a seamed unit no longer names its callee.",
  "commit": "a02cab4f",
- "gold_delta": 10,
- "group": "same tail-call group. It was walled at 0 gold for passes 197 and 198; with the guard in place the SAME released rows were re-judged and scored gold 353 -> 363, 0 lost. The standing lesson is that a signature-changing rule is only measurable once the callers agree with it, and the board is the only thing that says so. Next group stays: pnx_frame x fault (331 rows) then leaf x fault; the float-seam rule (7 rows) is priced and held below the bar.",
+ "gold_delta": 1,
+ "group": "makes_calls x fault, 354 rows (213 with zero coverage). Its smallest unit is src/native/free/YmDB_SetProjection_10015290.c (7 lines, one bridge call). The harness log names the defect: on the blamed state \"A made 1, B made 0\" - side A's call to the installed callee is logged and may be ANSWERED by the harness stub table, side B makes a plain host C call, so nothing logs it and it always executes. The three smallest rows all show that plus side B four bytes low and faulting at @00000000. This is the pass-189 seam asymmetry, still open for non-tail calls.",
  "measured": {
-  "pass199_break": "build/whole188.py, nothing else writing: x64 errors 79 / x86 errors 79 after the pass-198 release, all \"too few arguments to function call, expected N, have 3\". After the guard and re-rendering all 235 rows (build/rel199.py, TAG 199): x64 ok 21280 fail 0, x86 ok 21280 fail 0, pointer-width 0.",
-  "pass199_safety": "build/arity199.py compares every released header with its HEAD version: 116 rows still grow arity and build/callers199.py + the station index agree that 0 of them has an installed caller. The row that slipped the first version (101815b0, called by free/YmCameraManager_Follow_1001ee60.c) is now a known-answer control inside build/patch_callerfix199.py.",
-  "pass199_gold": "Re-judged all 235 rows on the counted judge one chunk at a time: judged 1,207 -> 1,269, gold 353 -> 363, control-trusted 341 -> 352, and 0 committed gold rows lost (compared against the committed notes/judged_x86.json, not only the live store). x64 errors 0, x86 errors 0, pointer-width 0, DLL LINKED, 21,280 units on disk == 21,280 registry records, judge id 1650084a7206 unchanged."
+  "pass200_grouping": "build/kind200.py over the 1,275 judged rows: makes_calls x fault 354 (213 zero-coverage), pnx_frame x fault 304, raw_or_frame x fault 41, makes_calls x eax 29, pnx_frame x eax 29. The leaf rows that remain fail on out-of-region write (13) and eax (10).",
+  "pass200_evidence": "COWDIFF CALLS 10015290 state 48: A made 1, B made 0; A 100152b0(0fbc3a9c 00000000 0fbc3a9c 0fbc3fdc)/1 B 00000000(...)/0; raw line first at state 48 (fault) fault 0/-1073741819 @00000000 esp=0fbc37d4/0fbc37d0 clean=60 blocks=6/6 states=2000. Its vendor lift is a bridge call cow_bridge_100152b0(g, COW_IMG(COW_ADDR_LIFT_100152A0), 1u, {g->eax}, g->ecx, g->edx, param_1, 0u).",
+  "pass200_composition": "The overdue every-10-passes composition check, build/composition199.py -> notes/COMPOSITION.csv: 73 of the 363 gold rows call another unit, and every one had its callee unit handed to the prover (0 gaps). The first instrument said \"0 gold callers with callees\" - vacuous, because a seamed unit does not name its callee; it now uses the judge's own authority (registry tail_seam) with a known-answer control."
  },
  "native_delta": 0,
  "next": "(1) STUB FIDELITY: 101cc4c0 minimal case (gold with the real body, faults at state 17 against the stub) - most likely the stack pointer discipline around the callee frame; re-run build/goldcallers185.py and flip PNX_REF_STUBS default on only when 10 stays 10. (2) PHASE 3 cause groups: has pnx_frame (10,090 units, 30 gold) and makes calls by name (11,663, 13 gold) - take the biggest, its smallest unit, find the first point side B leaves side A, fix the GENERATOR rule, rejudge, keep gold gold. (3) PHASE 2: convert the not-native targets that 20+ sites wait on, most first (0x10152ef0 1,129). (4) keep the judge queue draining at all times.",
- "pass": 199,
+ "pass": 200,
  "recorded_at": "2026-12-15 14:59 JST",
  "recorded_at_commit": "7ad6c22d",
  "rows_asked": 64,
- "rule": "tools/nativeize.py: installed_callers_197(entry) - one walk of src/native against the registry's own names, cached per process (3.1 s), consulted by frame_input_197 before it registers a parameter; unknown index => conservative refusal. Two of my own bugs are recorded with known-answer controls: a 21,280-alternative regex (40 min of CPU, no output) replaced by one cheap call-token pattern plus a set, and threading the CALLEE's entry where the question was about the row being rendered (101815b0 is the control).",
+ "rule": "no rule shipped yet. The next pass routes a call to an INSTALLED callee through the harness call seam for ordinary calls too, the way pass 189 does for jmp - the shim keeps marshalling only, and real() applies the target's own ret (passes 198/199 landed that piece). Must not invent an answer or special-case a unit: the harness's stub table decides on both sides.",
  "units_released": 0,
  "withdrawn": 0,
  "x64_after": 0,
  "x64_before": 0,
- "base_commit": "da9d360d"
+ "base_commit": "d69a413a"
 }

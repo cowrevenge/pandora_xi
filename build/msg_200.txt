@@ -1,0 +1,41 @@
+Pass 200: priced, not shipped - the fault cell is the seam asymmetry for ORDINARY calls; composition check done
+
+Grouped the counted judge's failures by kind x first mismatch the way Phase 3 asks
+(build/kind200.py), using the JUDGE's authority for "makes calls" - a registry name in the text or a
+registry tail_seam. The biggest cell is makes_calls x fault, 354 rows (213 with zero coverage), then
+pnx_frame x fault 304, raw_or_frame x fault 41, makes_calls x eax 29, pnx_frame x eax 29.
+
+My first instrument reported `leaf x fault` (364) as the biggest cell. That was wrong in the instrument,
+not the tree: it counted rows that call an installed unit by name as leaves, which is what happens when you
+scan only the unit text - since pass 189 a seamed unit no longer NAMES its callee (the shim wrapper does).
+True leaf rows fail on out-of-region write (13) and eax (10). Recorded so nobody re-derives it.
+
+THE MECHANISM, named from the harness's own log on the smallest row of the cell
+(src/native/free/YmDB_SetProjection_10015290.c, 7 lines, one bridge call):
+
+  COWDIFF CALLS 10015290 state 48: A made 1, B made 0
+  COWDIFF CALLS    0  A 100152b0(0fbc3a9c 00000000 0fbc3a9c 0fbc3fdc)/1  B 00000000(...)/0
+  raw: first at state 48 (fault) fault 0/-1073741819 @00000000 esp=0fbc37d4/0fbc37d0 clean=60 blocks=6/6
+
+Side A's call to the installed callee is logged by the harness and may be ANSWERED by its stub table; side
+B makes a plain host C call, so nothing logs it and it always executes. That is exactly the asymmetry pass
+189 removed for TAIL calls, still open for ordinary calls - the three smallest rows of the cell all show
+`A made 1, B made 0`, a fault at @00000000, and side B four bytes low. The next pass routes a call to an
+installed callee through the harness call seam for ordinary calls too; the shim keeps marshalling only, and
+real() applies the target's own ret, which passes 198/199 already landed. No invented answers, no
+special-casing a unit: the harness's stub table decides on both sides.
+
+ALSO THIS PASS - the overdue composition check (due every 10 passes), build/composition199.py ->
+notes/COMPOSITION.csv: of the 364 gold rows on the counted judge, 73 call another unit and every one had
+its callee unit handed to the prover (0 gaps), so the lane is judging rows against their real callees.
+The first version of that instrument said "0 gold callers with callees" - a vacuous pass over an empty
+sample, for the same text-scan reason as above; it now asks the judge's own authority (tail_seam) and
+carries a known-answer control (all 73 seamed gold rows must show a callee - they do).
+
+Stores and board: notes/judged_x86.json refreshed (1,275 judged, 364 gold, 353 control-trusted), README
+rewritten by tools/status.py (x64 errors 0, pointer-width 0, x86 errors 0, DLL LINKED; the line says which
+measurement mode produced it), notes/last_pass.json records the pass, docs/WORKLOG.md gains the pass-200
+section. Judge id unchanged (1650084a7206); nothing hand-booked; units on disk 21,280 == registry 21,280.
+
+Instruments: build/kind200.py (+ JSON), build/composition199.py, build/leaffault200.json,
+build/mcfault200.json, build/worklog_200.md, build/record_200.py.
