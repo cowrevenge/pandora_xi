@@ -1,0 +1,6 @@
+10007860: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+
+HAZARDS.csv kept 385941, wrote 48 fresh rows
+
+released 1 ['10007860']
+listed 0 []

@@ -1,7 +1,7 @@
 entry,live_why
 10001520,"callee 0x100016c0 reads/writes machine registers (n_in 13, n_outs 7): the callee declares arg4, arg2, arg3, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_eax, machine_ebp, machine_ebx, machine_edi, machine_edx, machine_esi, arg_0x4, pnx_st, pnx_top, pnx_fcw, out_eax, out_ebp, out_ebx, out_ecx, out_edi, out_edx, out_esi and callee parameter arg4 is neither a register slot we model nor a call argument"
 100058f0,callee 0x1030df72 not native yet (cow_stdcall)
-10007860,callee 0x1015dd50 not native yet (cow_thiscall)
+10007860,SHIPS
 100083b0,"hand-written model, 4 name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h, o"
 1000d6e0,g->esp used beyond a push or a slot (the walk could not place it either)
 1000dad0,g->esp used beyond a push or a slot (the walk could not place it either)
@@ -130,7 +130,6 @@ entry,live_why
 1015a670,bridge target 0x1015af60 not native yet
 1015af60,"writes [sp0], the return address"
 1015b410,"an indirect bridge with a LITERAL target (COW_IMG(0x1025b6e0u)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pushes, not an unnameable target; bridge target 0x1025b6e0 declares 36 parameter type(s) for 7 argument(s): 27 accounted for by its 7 register out-parameter(s), so 2 typed parameter(s) have no type in any table"
-1015dd50,SHIPS
 1016e930,"guest plumbing left after rewrite: vendor helper call (not modelled) ~ left: vendor helper call (not modelled)[ d16 = xi_fr(pnx_fcw, cow_fmul_m((double)xi_ldf32(pnx_sp0 + (-132)), (uint32_t]"
 10178250,offset 0x3946c not typed on KO; offset 0x39470 not typed on KO; offset 0x39474 not typed on KO; offset 0x39478 not typed on KO; offset 0x3947c not typed on KO; offset 0x39480 not typed on KO; offset 0x39484 not typed on KO; offset 0x39488 not typed on KO; offset 0x3948c not typed on KO; offset 0x39490 not typed on KO; offset 0x39498 not typed on KO; offset 0x3949c not typed on KO
 10179430,callee 0x102d79c3 not native yet (cow_stdcall); callee 0x102d7a66 not native yet (cow_stdcall); callee 0x102d7b02 not native yet (cow_stdcall); callee 0x102d7b9f not native yet (cow_stdcall)

@@ -1,0 +1,41 @@
+Pass 173: two lanes priced and closed with evidence; two free ships; no rule shipped at zero gains
+
+tools/nativeize.py is byte-identical to HEAD: this pass shipped NO rule, per the standing rule that a rule
+either releases rows or the candidate stays listed. It booked two units from the census READY list and turned
+two guesses into measurements.
+
+BOOKED 2 units native: 0x1015dd50 and 0x10007860, both through the station's own gate (tells=[] x64=ok x86=ok
+include-ok=True -> SHIP). Registry invariant held: 21,207 files == 21,207 records, 0 orphans. 0x101a1580 also
+sat in READY and was WITHDRAWN by the gate (use of undeclared identifier 'dest'), which corrects how READY is
+read: the panel means classify-clean, not compile-clean, so a READY entry is a candidate for the gate and never
+a ship (three went in, two came out).
+
+LANE A - the four hand-written rows dying on a vendor call wrapper (cow_call_ime_get_context_at x3,
+cow_call_net_clock_tick_at_top) are a semantic decision, not a rule. Read from vendor layout/calls.c:
+cow_call_ime_get_context_at does guest_call_at(COW_IMG(COW_ADDR_IME_GET_CONTEXT_THUNK), 1u,
+&(uint32_t){hwnd}, retaddr, eax_in) - a call into a one-instruction guest thunk (a jmp to an import) carrying a
+RETURN ADDRESS the thunk's ret pops and an eax the callee reads; the vendor comment records that the return-
+address word is what cowdiff compares byte for byte. A C call cannot put a return address in a stack word, so
+the choice is which import, what ret N, and who pops it: a shim-fidelity decision, with no precedent (no
+installed unit calls cow_call_* today). Priced, left closed.
+
+LANE B - the six "which one is the entry" rows are not entry selection. I wrote the rule (the adapter's
+rt_return(g, VAR, ...) names the value the entry hands back, so the entry is the definition whose call assigned
+VAR in the SAME statement); it settled 0x101b3f70 - hwnd = cow_ime_owner_hwnd(...), eax =
+cow_ime_query_composition(...), rt_return(g, eax, 0) - which then moved to its real blocker, a COW_IMG crossing
+tell. The other five still refuse, and their adapters show why the label was wrong: for 0x102d7c47 all six
+definitions are HELPERS and the entry's model is written INLINE in the adapter using g->ebp, rd32, wr32, wrf32,
+g->c2 and g->df ? -4 : 4; their rt_return(g, g->eax, ...) returns a register the adapter itself wrote and no
+called definition even takes g. So that lane is crossing-the-ADAPTER-body, a bigger lane. Reverted rather than
+ship at zero gains; the tested patch is kept at build/patch_handentry173.py and will already have settled
+0x101b3f70 when that lane is taken.
+
+Two bugs in my own patch script, both worth keeping: the block was not a raw string so \b in the emitted regex
+became a literal backspace and the rule matched nothing while py_compile stayed happy (the trap is on record),
+and the first entry filter asked its two conditions SEPARATELY (= name( and, somewhere in the adapter,
+TYPE var =) so every definition passed the global test - the claim is one statement, TYPE var = name(.
+
+ALSO CLOSED from pass 172 so nobody re-opens it: the 32-row "arg_0xN has no pushed word behind it" family is not
+a rule today - 18 unaligned, 3 ambiguous esp, and all 11 locatable ones want a word above sp0 in the caller's own
+incoming-argument area, which the native model's memset-to-zero pnx_frame cannot represent. That is the shim-frame
+snapshot lane, same as the 44 g->esp rows.

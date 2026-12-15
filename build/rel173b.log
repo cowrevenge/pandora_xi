@@ -1,0 +1,7 @@
+101a1580: cls=free                   tells=[] x64=fail x86=fail include-ok=True -> WITHDRAW
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101a1580\FsHistory_setString_101a1580.c:129:5: error: use of undeclared identifier 'dest'
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101a1580\FsHistory_setString_101a1580.c:136:20: error: use of undeclared identifier 'dest'; did 
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101a1580\FsHistory_setString_101a1580.c:129:5: error: use of undeclared identifier 'dest'
+
+released 0 []
+listed 1 [('101a1580', 'gate')]
