@@ -1,0 +1,43 @@
+Pass 202 rule: the shim must call the unit in the order the unit declares (2,829 rows scrambled)
+
+The biggest mechanism found in the counted lane. build/shimorder202.py asks the files the judge compiles (the
+shim #includes our unit) and compares the unit's declared parameter names with the shim's call arguments
+position by position, undoing only the two spellings the shim adds (a leading &, a trailing _v). Over all
+21,280 installed rows: same 18,348 | PERMUTATION 2,829 | arity 92 | other 10. Of the 2,829 only 3 are gold on
+the counted judge today; 199 are fail/fault, the head of the biggest remaining Phase 3 cell, and 2,600 have
+never been judged there.
+
+I built the same list twice. The definition (and the header every caller includes) comes from args, which
+build_signature returns; the shim's call is assembled separately just below it from the raw generators in a
+fixed order that puts FRAME words before REGISTER INPUTS, the other way round from the declaration. Every one of
+those parameters is a uint32_t, so C cannot see the swap and the tree compiles clean; only the judge notices,
+and what it reports is a fault at state zero with blocks=0/N. On the head row of the cell the body's in_ecx,
+the object of its tail call, was handed the value of in_edx.
+
+The rule keeps one source of truth: the order is the declaration's and the shim only supplies the expression
+that names each parameter's marshalled value, from the same generators and the same _shim_arg. Fail closed by
+greedy matching - reorder only when every declared name pairs with a distinct generated value, so a name
+produced by two generators still resolves; otherwise the row keeps the generators' order, which is the pre-202
+behaviour word for word. PNX_SHIMORDER202=0 restores it, and the control verifies that switch reproduces HEAD
+exactly.
+
+Seven arms, gated in process with OFF taken from git show HEAD:tools/nativeize.py as a second module:
+population 120/120 flagged rows now agree; attributable 60/60 shims differ and 0 remain scrambled; shape 0 rows
+changed anything but the call line; predicate the head row becomes same, six gold controls stay same, and the
+switch-off text equals HEAD; can-fail 0 of 150 outside rows moved (one did move, and its fresh render was in
+fact scrambled too, so the rule was right and my on-disk scan had under-counted); no-drift the rule moves no
+unit and no header across 120 installed gold rows; compile 40/40 at x64 and x86.
+
+Two of my own arms were wrong before I fixed them, and both would have condemned a working rule: can-fail
+compared a fresh render against an on-disk shim that may be stale, and no-drift blamed this rule for unit text
+that differs from disk because of OTHER passes. The rule touches the shim only, so the unit comparison is
+OFF-render against ON-render.
+
+Also fixed in the instrument after it first lied: normalising &out_eax_v against out_eax (nine false
+mismatches), and capturing the call with a balanced-paren scan so the shim's (f(...), 0u) comma operator stops
+inventing an extra argument. And the rule itself was inert on its first attempt - my emitted list comprehension
+produced a list of one-element lists, so the multiset test compared strings to lists and fell through to
+fail-closed; the debug hook inside the rule is what showed it, which is why these passes now ship one.
+
+Not yet released: the 2,829 rows must be re-rendered so their shims carry the fix, then re-judged, because the
+store remembers what the old shim proved.

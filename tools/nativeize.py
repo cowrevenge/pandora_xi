@@ -9321,14 +9321,61 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     else 'XI_CAST(struct %s *, %s)' % (layout_tag(cls_name), p))
         return ('XI_PTR(uint32_t *, %s)' % p) if p in ptr_params else p
 
-    _argv = ', '.join((['pnx_entry'] if block_entries else [])
-                      + [_shim_arg(p) for p in param_names if p != 'pnx_entry']
-                      + ([self_var] if self_var and not _self_declared else [])
-                      + [v for v, _o in stack_args_vars]
-                      + [n for _off, (n, _c, _w) in sorted(frame_args.items())]
-                      + [v for v, _r in sorted(in_regs.items())]
-                      + ['&out_%s_v' % r for r in outs]
-                      + (['pnx_st_v', '&pnx_top_v', 'pnx_fcw_v'] if x87_state else []))
+    # PASS 202: build the shim's call as (name, expression) PAIRS, in the generators' own order, and then
+    # ORDER THEM BY THE DECLARATION. The list below is the same set of values the old expression produced -
+    # same generators, same _shim_arg - so a row whose declaration already agrees keeps a byte-identical shim.
+    _pairs202 = []
+    if block_entries:
+        _pairs202.append(('pnx_entry', 'pnx_entry'))
+    for _p202 in param_names:
+        if _p202 != 'pnx_entry':
+            _pairs202.append((_p202, _shim_arg(_p202)))
+    if self_var and not _self_declared:
+        _pairs202.append((self_var, self_var))
+    for _v202, _o202 in stack_args_vars:
+        _pairs202.append((_v202, _v202))
+    for _off202, (_n202, _c202, _w202) in sorted(frame_args.items()):
+        _pairs202.append((_n202, _n202))
+    for _v202, _r202 in sorted(in_regs.items()):
+        _pairs202.append((_v202, _v202))
+    for _r202 in outs:
+        _pairs202.append(('out_%s' % _r202, '&out_%s_v' % _r202))
+    if x87_state:
+        _pairs202 += [('pnx_st', 'pnx_st_v'), ('pnx_top', '&pnx_top_v'), ('pnx_fcw', 'pnx_fcw_v')]
+    # The declaration is the authority for ORDER (`args` is what the unit is defined with and what its header
+    # publishes to callers), because C cannot catch a swap between two `uint32_t` parameters - which is
+    # precisely why 2,829 rows compiled clean and failed only on the judge. A parameter's own name is the last
+    # identifier of its declaration. Fail closed: only reorder when every declared name can be matched to a
+    # distinct generated pair (a greedy first-match walk, so a name produced by two generators is still
+    # resolvable); otherwise keep the generators' order, which is the pre-202 behaviour word for word.
+    _decl202 = []
+    for _a202 in args:
+        _id202 = re.findall(r'[A-Za-z_]\w*', _a202)
+        if _id202:
+            _decl202.append(_id202[-1])
+    _keys202 = [k for k, _x in _pairs202]
+    _argv_list202 = [x for _k, x in _pairs202]
+    if (os.environ.get('PNX_SHIMORDER202', '1').strip().lower()
+            not in ('0', 'off', 'no', 'false')) and len(_keys202) == len(_decl202):
+        _avail202 = list(_pairs202)
+        _want202 = []
+        _ok202 = True
+        for _d202 in _decl202:
+            for _i202, (_k202, _x202) in enumerate(_avail202):
+                if _k202 == _d202:
+                    _want202.append(_x202)
+                    del _avail202[_i202]
+                    break
+            else:
+                _ok202 = False
+                break
+        if _ok202 and not _avail202:
+            _argv_list202 = _want202
+    _argv = ', '.join(_argv_list202)
+    if os.environ.get('PNX_SHIMORDER202_DEBUG', '').strip().lower() in ('1', 'on', 'yes', 'true'):
+        print('[shimorder202] entry=%s reordered=%s\n   declares %s\n   keys     %s\n   calls    %s'
+              % (entry, _argv_list202 is not None and _argv_list202 != [x for _k, x in _pairs202],
+                 _decl202, _keys202, _argv_list202))
     shim_sig = ', '.join(['Guest* g'] + param_decls)
     if param_names:
         # Ghidra lift: the parameters arrive as real arguments; forward them unchanged
