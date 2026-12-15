@@ -161,10 +161,20 @@ def main():
             r['src'] = 'native-x86'
             cur[e] = r
         gold = [e for e in batch if (cur.get(e) or {}).get('tier') == 'gold']
-        if gold:
-            trusted = poison_x86(JN, gold)
-            for e in gold:
-                cur[e]['verified'] = bool(trusted)
+        prev = json.load(open(MIRROR, encoding='utf-8')) if os.path.isfile(MIRROR) else {}
+        for e in gold:
+            # certify ONE ROW AT A TIME. poison_x86(entries) returns `still == 0`, i.e. EVERY row in the batch
+            # must fail. Because each row's run only ever calls its own cow_lift, a batch that all fails does
+            # prove each row - but one immune row stamps the whole chunk untrusted and throws away
+            # certifications that were genuinely earned (the pass-191 bulk stamp did exactly that to 43 rows).
+            # Per row, an immune row costs only its own trust.
+            p = prev.get(e) or {}
+            same = (p.get('tier'), p.get('why'), p.get('blocks'), p.get('clean')) == \
+                   (cur[e].get('tier'), cur[e].get('why'), cur[e].get('blocks'), cur[e].get('clean'))
+            if p.get('tier') == 'gold' and p.get('verified') and same:
+                cur[e]['verified'] = True                       # earned against the same verdict
+            else:
+                cur[e]['verified'] = bool(poison_x86(JN, [e]))
         json.dump(cur, open(STORE, 'w'), indent=1)
         try:
             json.dump(cur, open(MIRROR, 'w'), indent=1)       # committed: build/ is gitignored
