@@ -1,0 +1,50 @@
+Pass 189 rule: a tail call to a named native callee goes through the harness's own call seam
+
+Same group as pass 188 (clean callers whose callees are all gold; the tail-call family of 678 entries). Pass 188
+removed the esp dispute; the rows then died on `call count`, and COWDIFF CALLS showed the asymmetry exactly:
+
+    without the seam   COWDIFF CALLS 10152800 state 48: A made 1, B made 0
+    with the seam      COWDIFF CALLS 10152800 state 48: A made 1, B made 1
+                       0  A 10257880(0f8979e8 935ca7f5 0f891220 0fbc3fdc)/4  B 10257880(same four words)/4
+
+Side A's instrumented original reaches that callee through cowdiff.c's own non-static seam -
+`{ REGS_STORE; cow_stub_call(g, 0x10257880u, f_10257880); return; }` - which LOGS the call (target plus the four
+words above esp) and lets the harness's stub table ANSWER it, so on side A the callee's body never runs and
+cannot fault. Side B called our native callee directly: it logged nothing (call count) and always executed
+(89 of the 176 family rows judged so far were `fault`). One asymmetry, two failure reasons.
+
+The rule (tools/nativeize.py, after pass 188's block): for that shape, the shim emits a wrapper
+`pnx_tail_<target>_<entry>(uint32_t a0, ...)` that stashes the arguments and calls
+`cow_stub_call(g, target, real)`; `real` runs our native callee and pops the word its ret would have popped. So
+if the harness answers, we match it; if nothing answers, we run our own code and match that. Either branch
+equals side A - today neither branch exists. The unit keeps ZERO guest plumbing: it calls one function by name
+with plain uint32_t arguments, and classify stays clean.
+
+Pass 188's bare `g->esp += 4u` is REMOVED on this path (the harness's answer applies the pop, and real() applies
+it when it runs) - kept on the declined path. Measured why: with both, side B was one word HIGH
+(esp 0fbc37d4/0fbc37d8).
+
+Fail closed: the switch PNX_TAILSEAM189, pass 188's tail shape, the adapter must NAME the jump target
+(`ends in jmp 0x...`), that target must be a registry callee whose recorded name is what the body calls, the
+body must contain EXACTLY one call, and every argument type must be an integer or a pointer (a float or struct
+arg would not survive the uint32_t trip, and inventing its type is the kind of guess we list instead). 228 of
+the 678 rows are declined by those guards and keep pass 188's behaviour.
+
+tools/judge_native.py: the station records the dependency in the registry (`tail_seam`) and callee_closure now
+reads it, because the unit no longer NAMES the callee (the shim's wrapper does) and the prover decides what to
+link by scanning the caller's text - without this the row links as LNK2019 'unresolved external _rect_clear'
+(measured).
+
+Control build/control_tailseam189.py, seven arms, OFF = git show HEAD:tools/nativeize.py imported as a second
+module (HEAD carries pass 188, so OFF is 'esp advance, no seam'), gated IN PROCESS because the release path
+skips installed rows:
+  population/attributable  678 rows both ways, 448 SEAMED by the rule, 230 unchanged, 0 unexplained
+  shape                    0 violations: the callee call is gone from the unit, the wrapper call is there, the
+                           seam call is in the shim, classify stays clean, at most ONE esp advance, the
+                           declaration is in the header
+  predicate                228 declined with the reason named ('shape not admissible' / 'adapter names no jmp
+                           target'), grouped by callee (0x1025e8c0 gates 59 rows, 0x10257880 29, 0x10126330 25)
+  can-fail / no-drift      297 installed non-tail rows render IDENTICALLY
+Result on the row this was designed against: tier=gold, blocks 3/3, clean=100,
+`COWDIFF PASS 10152800 states=100 blocks=3/3 clean=100 afault=0 asym=0 grade=contract judge=2`.
+Regression condition: 0 of the 448 rows is gold on either store today, so the rule can only add.

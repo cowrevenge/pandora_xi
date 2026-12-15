@@ -139,6 +139,15 @@ def callee_closure(entry, depth=3, cap=24):
     for _round in range(depth):
         nxt = []
         for e in frontier:
+            # PASS 189: a tail call rewritten to go through the harness's call seam leaves NO callee name in
+            # the unit (the shim's wrapper is the only thing that names it), so the text scan below cannot
+            # see the dependency and the row links as LNK2019 'unresolved external'. The station records it
+            # in the registry as tail_seam; read it where the text scan would have found it.
+            _ts189 = (reg.get(e) or {}).get('tail_seam')
+            if isinstance(_ts189, str) and _ts189 in reg and _ts189 not in seen:
+                seen.add(_ts189)
+                out.extend(native_files_for(_ts189))
+                nxt.append(_ts189)
             for p in native_files_for(e):
                 if not p.endswith('.c'):
                     continue
