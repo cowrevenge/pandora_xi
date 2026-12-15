@@ -7,14 +7,14 @@
  },
  "x86_store": {
   "file": "verdicts_x86.json",
-  "judged": 371,
-  "gold": 62,
-  "trusted": 53
+  "judged": 419,
+  "gold": 63,
+  "trusted": 55
  },
  "seam": {
   "rows": 650,
   "judged": 314,
   "gold": 62,
-  "trusted": 53
+  "trusted": 54
  }
 }

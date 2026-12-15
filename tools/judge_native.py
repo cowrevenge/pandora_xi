@@ -655,6 +655,25 @@ def judge_x86(entries):
         if REF_STUBS and _me185 and _me185.group(1) in LAST_STUBBED:
             continue
         _extras.append(p)
+    # PASS 194: a seamed callee must not be compiled twice. We deliberately hand the prover the SHIM for a
+    # seamed entry (it is the file that defines the pnx_tail_ wrapper), and the shim `#include`s the unit .c
+    # - so when the unit .c also arrives by another route the link dies with LNK2005 'already defined'
+    # (measured on 10015120 while draining the standing queue). Keep the shim, drop the unit .c: same code,
+    # expressed once. Siblings are other entries and stay.
+    _drop194 = set()
+    for p in _extras:
+        _mm194 = re.match(r'cow_([0-9a-f]{8})\.c$', os.path.basename(p))
+        if _mm194:
+            _drop194.add(_mm194.group(1))
+    if _drop194:
+        _keep194 = []
+        for p in _extras:
+            _b = os.path.basename(p)
+            _me194 = re.search(r'_([0-9a-f]{8})\.c$', _b)
+            if _me194 and _me194.group(1) in _drop194 and not _b.startswith('cow_'):
+                continue
+            _keep194.append(p)
+        _extras = _keep194
 
     os.environ['COW_LIFT_EXTRA_SRCS'] = ','.join(
         ['layout/calls.c'] + _extras) if _extras else 'layout/calls.c'

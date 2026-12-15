@@ -2,13 +2,13 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 0.3% judged gold on the 32-bit judge (62 gold of 371 judged there), pass rate 16.7% (gold / judged). 53 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.2% native, 0.3% judged gold on the 32-bit judge (63 gold of 419 judged there), pass rate 15.0% (gold / judged). 55 of that gold survived the sabotage control on that judge.
 
 x64 DLL: LINKED (23,921 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
-judged   #...................   0.3%  62 / 21,505  (32-bit judge; 371 rows judged there)
+judged   #...................   0.3%  63 / 21,505  (32-bit judge; 419 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
@@ -25,10 +25,10 @@ typed    ##################..  89.9%  462 / 514 classes
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 62 |
-| of those, survived the sabotage control on THAT judge | 53 |
-| rows judged on the 32-bit judge so far | 371 |
-| pass 189 tail-call seam group (650 rows): gold 62, control-trusted 53, judged there 314 | 62 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 63 |
+| of those, survived the sabotage control on THAT judge | 55 |
+| rows judged on the 32-bit judge so far | 419 |
+| pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
 
@@ -59,7 +59,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 192: reopened the walled tail-call group at its step 2 and shipped the seam-guard relaxation - the guard now asks about the CALLEE instead of the file, so the station's own memset(pnx_frame, 0, sizeof pnx_frame) and macro stores stop counting as rival calls. 202 more rows seam their tail call through the harness; +6 gold on the 32-bit judge, 0 gold lost. | group taken: tail-call family (678 entries) inside "clean callers whose callees are all gold" (notes/WALL.md). pass 188 esp +0, pass 189 the harness seam +52, pass 190 reverted, pass 191 the judge link (+4 gold), pass 192 this relaxation (+6). Two fixes in a row under 20 after the +52: the group stays walled; the only unfinished piece is the wall entry's own prerequisite (a SEAMED unit pulled in as a callee has no wrapper definition - build/patch_shimlink190b.py). | rule changed: tools/nativeize.py (build/patch_seamguard190.py, applied): the one-call guard is about the callee - _mine190 = the calls naming the registry callee, require exactly one, and refuse only if an INSTALLED callee is called after it. Nothing else changed; PNX_TAILSEAM189=0 still restores the pass-188 shim. | +0 native, +6 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
+Last pass: pass 194: two things, only one kept. KEPT: the standing drain exposed LNK2005 - a seamed callee was compiled from its shim AND its unit .c, because the shim #includes the unit - so the 32-bit lane now keeps the shim and drops the unit .c for that entry (build/patch_double194.py, tools/judge_native.py). REVERTED: the theory that the tail family faults because the station passes 0u where the vendor's own bridge passes the caller's live eax/edx. The rule was controlled and released over 393 rows and measured +0 gold / -1 gold, so it came out. | group taken: tail-call family inside "clean callers whose callees are all gold" (notes/WALL.md). Its dominant cell is fail x fault with ZERO coverage: 203 rows in the 32-bit store, 161 of them in this family. That cell is now known NOT to be caused by the zeroed register arguments, so the next group is taken from the store's kind table (build/groups194.py): pnx_frame x fault 150 rows (95 zero-coverage) and leaf x fault 117 (85 zero-coverage). | rule changed: tools/judge_native.py (build/patch_double194.py) shipped. tools/nativeize.py: build/patch_tailreg194.py REVERTED (PNX_TAILREG194 no longer exists in the station); the patch script, its control and the price are kept so nobody re-derives the theory. | +0 native, +1 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
