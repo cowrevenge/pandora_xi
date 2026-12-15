@@ -8,6 +8,7 @@
 #include "YkMyroom_ChangeMode_101d3380.h"
 #include "YkMyroom_IsFurnitureInited_101d5120.h"
 #include "YkMyroom_YkMyroom_CheckMogTimer_101d5410.h"
+#include "YkMyroom_YkMyroom_queue_job_change_request_101d3260.h"
 #include "YkMyroom_YkMyroom_update_actor_visibility_101d4c80.h"
 #include "YkMyroom_fn_100a0080_100a0080.h"
 #include "YkMyroom_fn_101d6000_101d6000.h"
@@ -233,7 +234,7 @@ E_101d4b21:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x101d3260u)();
+    t23 = (YkMyroom_YkMyroom_queue_job_change_request(XI_PTRP(struct YkMyroom *, self), eax, &pnx_callee_eax), 0u);
     t24 = machine_edx;
     t25 = YkWndItemCtrlPlnt_Init(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664420u))), (XI_GLOBAL(uint32_t, 0x10664420u)), t24, t24, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t26 = machine_edx;
@@ -288,7 +289,7 @@ E_101d4b5d:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t36 = (YkMyroom_ChangeMode(0u, XI_PTRP(unsigned char *, self), 0u, 0xffffffffu, 1u, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_zf, in_ebp, in_ebx, edi, edx, in_esi, 0u, 0xffffffffu, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            t36 = (YkMyroom_ChangeMode(0u, XI_PTRP(unsigned char *, self), 0u, 0xffffffffu, 1u, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_zf, in_ebp, in_ebx, edi, edx, in_esi, 0u, 0xffffffffu, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t37 = in_ecx;
             t38 = machine_edx;
             eax = t36;

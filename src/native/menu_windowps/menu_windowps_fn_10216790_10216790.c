@@ -9,7 +9,7 @@ void menu_windowps_fn_10216790(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(in_ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+    (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(in_ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
     return;
       return;
 /* COW_LIFTED END */

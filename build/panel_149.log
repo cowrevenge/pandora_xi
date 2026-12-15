@@ -1,18 +1,16 @@
-vendor units 21505 ; installed 21226 ; panel answered 0 ; to ask 279
-   asked 40 this call, 2s, 239 left
-   asked 80 this call, 64s, 199 left
-   asked 120 this call, 68s, 159 left
-   asked 160 this call, 73s, 119 left
-   asked 200 this call, 81s, 79 left
-   asked 240 this call, 84s, 39 left
+vendor units 21505 ; installed 21280 ; panel answered 0 ; to ask 225
+   asked 40 this call, 34s, 185 left
+   asked 80 this call, 45s, 145 left
+   asked 120 this call, 54s, 105 left
+   asked 160 this call, 68s, 65 left
+   asked 200 this call, 73s, 25 left
 
-LIVE panel: 279 answered, 1 ship now (written to panel_91_ready.json)
+LIVE panel: 225 answered, 2 ship now (written to panel_91_ready.json)
 live refusal classes (top 20):
      44  g->esp used beyond a push or a slot (the walk could not place it either)
-     43  callee 0xX not native yet (cow_tailcall)
-     24  callee 0xX not native yet (cow_cdecl)
      21  an indirect bridge with a LITERAL target (COW_IMG(0xXu)) survived: the site disagrees with the callee by more than the over-supply bound, so this is a mis-read of the pus
      15  callee 0xX not native yet (cow_stdcall)
+     14  callee 0xX not native yet (cow_cdecl)
      13  callee 0xX not native yet (cow_call_regs)
       7  guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime helper (the guest model leaking in)[ = ecx; *out_edx =
       5  bridge target 0xX not native yet
@@ -28,4 +26,5 @@ live refusal classes (top 20):
       2  x87 opcode not modelled: fcom (docs/FLOAT_RULE.md rule 5)
       1  callee 0xX reads/writes machine registers (n_in 13, n_outs 7): the callee declares arg4, arg2, arg3, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, machine_eax, 
       1  hand-written model, 4 name(s) still to type in types/fields.csv: CowCountedObj, CowCounter, cow_counted_obj_h, o
+      1  callee 0xX reads/writes machine registers (n_in 4, n_outs 1): the callee declares esi, in_eax, in_ecx, in_edx, arg_0x0, out_esi and callee parameter arg_0x0 has no pushed
 wrote live_refusals_91.csv

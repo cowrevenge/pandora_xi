@@ -84,7 +84,7 @@ L_101335bf: ;
         *out_eax = eax;
         *out_edx = t8;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t9 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 4u, t8, t7, (XI_GLOBAL(uint32_t, 0x106631d4u)), in_edi, edx, esi, in_zf, in_ebp, in_ebx, in_edi, edx, esi, 4u, t8, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t9 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 4u, t8, t7, in_ebx, (XI_GLOBAL(uint32_t, 0x106631d4u)), in_edi, edx, esi, in_zf, in_ebp, in_ebx, in_edi, edx, esi, 4u, t8, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t10 = machine_edx;
         eax = t9;
         edx = t10;

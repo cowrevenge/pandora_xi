@@ -1,0 +1,6 @@
+{
+ "CTkEventCtrl/CTkEventCtrl_CTkEventCtrl_on_cancel_key_10126880.c": "too few arguments to function call, expected 20, have 13",
+ "free/CTkEventCtrl_AddData_101268f0.c": "too few arguments to function call, expected 15, have 9",
+ "free/CTkEventCtrl_IsTimeOut_101268a0.c": "too few arguments to function call, expected 20, have 13",
+ "menu_windowps/menu_windowps_fn_10216790_10216790.c": "too few arguments to function call, expected 14, have 10"
+}

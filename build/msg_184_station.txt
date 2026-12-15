@@ -31,3 +31,4 @@ rows OUTSIDE the sampled family be identical, which punished the rule for reachi
 calls three more proven thunks) - the invariant is no regressions plus every change in scope; and no-drift
 demanded byte-identity from installed units, which found 202 movers that are simply better renders - they had
 been shipped with pass 34's raw-call compromise - so they must be re-shipped, not used to veto the rule.
+x64 errors 39 (arity artifact of the re-ship; build/fixloop184.py converges it)

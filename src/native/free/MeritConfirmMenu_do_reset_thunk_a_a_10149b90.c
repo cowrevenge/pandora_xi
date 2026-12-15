@@ -56,7 +56,7 @@ E_10149b9e:
         t1 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x106218fcu)), arg1, eax, (XI_GLOBAL(uint32_t, 0x106218fcu)), in_edx), 0u);
         t2 = machine_edx;
         *out_edx = t2;
-        t3 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+        t3 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), arg1, 0u, 0u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
         t4 = machine_edx;
         *out_edi = t3;
         *out_edx = t4;

@@ -5,6 +5,7 @@
 #include "CTkEventCtrl_IsTimeOut_101268a0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 #include "CTkMenuMng_CTkMenuMng_IsHideMode_10160700.h"
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
@@ -146,7 +147,7 @@ L_10136d17: ;
                         xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
                         xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-                        ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
+                        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (8))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0u, machine_edx, esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                         xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
                         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
@@ -170,7 +171,7 @@ L_10136d17: ;
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t14 = CTkEventCtrl_IsTimeOut(XI_CAST(unsigned char *, xi_ld32(self + (104))), eax, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (104))), machine_edx, esi, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+            t14 = CTkEventCtrl_IsTimeOut(XI_CAST(unsigned char *, xi_ld32(self + (104))), 0u, eax, 0u, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (104))), 0u, machine_edx, esi, 0u, 0u, 0u, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t15 = machine_edx;
             if ((uint8_t)t14 == 0u)
             {

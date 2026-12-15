@@ -15,7 +15,7 @@
 #include "YkWndSearchList_GetCurData_1020a420.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void YkWndAuctionMain_fn_101d9330(struct YkWndAuctionMain *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndAuctionMain_fn_101d9330(struct YkWndAuctionMain *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -230,7 +230,7 @@ uint32_t eax;
                             }
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                            t20 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10663428u)), machine_edx, esi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                            t20 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, in_df, eax, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10663428u)), edi, machine_edx, esi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
                             t21 = machine_edx;
                             eax = t20;
                             edx = t21;
@@ -249,7 +249,7 @@ uint32_t eax;
                             t10 = (YkWndAuctionMain_fn_101da6a0(edi, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                             t11 = machine_edx;
                             *out_edx = t11;
-                            t12 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, t10, (XI_GLOBAL(uint32_t, 0x10663428u)), machine_edx, esi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                            t12 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, in_df, t10, in_ebp, ebx, (XI_GLOBAL(uint32_t, 0x10663428u)), edi, machine_edx, esi, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
                             t13 = machine_edx;
                             eax = t12;
                             edx = t13;

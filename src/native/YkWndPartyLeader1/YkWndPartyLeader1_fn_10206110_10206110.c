@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10206110.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyLeader1_fn_10206110_10206110.h"
+#include "YkWndPartyLeader1_OnOK_step_CloseDrawMenu_10205100.h"
 #include "YkWndPartyLeader1_OnOK_step_SetModeFwd_102051d0.h"
 #include "YkWndPartyLeader1_fn_10204d50_10204d50.h"
 #include "YkWndPartyLeader1_fn_10204f70_10204f70.h"
 #include "YkWndPartyLeader_ConfirmChange_10204e50.h"
+#include "YkWndPartyMember_OnOK_10205280.h"
 #include "YkWndParty_OpenConfirmYesno_10204ee0.h"
 #include "YkWndParty_Search_10204c60.h"
 #include "party_menu_ask_kick_10204fe0.h"
@@ -15,6 +17,7 @@ void YkWndPartyLeader1_fn_10206110(struct YkWndPartyLeader1 *self, uint32_t in_e
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
@@ -76,7 +79,7 @@ L_10206134: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t15 = (YkWndParty_Search(0u, eax, 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t15 = (YkWndParty_Search(0u, 0u, eax, 0u, 0u, 0u, 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t16 = machine_edx;
     *out_edx = t16;
     return;
@@ -87,7 +90,7 @@ L_1020613c: ;
 L_10206145: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10205280u)();
+    t11 = (YkWndPartyMember_OnOK(0u, eax, in_ecx, machine_edx, eax, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     *out_edx = t12;
     return;
@@ -126,7 +129,7 @@ L_1020616f: ;
 L_10206177: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10205100u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    YkWndPartyLeader1_OnOK_step_CloseDrawMenu((uint32_t)(uintptr_t)(self), eax, in_edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 L_10206180: ;
     arg_0x4 = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

@@ -8,6 +8,7 @@
 #include "YkMyroom_SetTarget_101d3880.h"
 #include "YkMyroom_StartMogAnm_101d55d0.h"
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
+#include "YkWndItem_Close_101f2600.h"
 #include "myroom_has_no_located_furniture_101cc1c0.h"
 
 void YkWndItemCtrlPlnt_OnKey(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -155,7 +156,7 @@ L_1020757c: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t16 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 0u, 0xffffffffu, edi, (XI_GLOBAL(uint32_t, 0x106631d4u)), edi, edx, in_esi, in_zf, in_ebp, in_ebx, edi, edx, in_esi, 0u, 0xffffffffu, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t16 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 0u, 0xffffffffu, edi, in_ebx, (XI_GLOBAL(uint32_t, 0x106631d4u)), edi, edx, in_esi, in_zf, in_ebp, in_ebx, edi, edx, in_esi, 0u, 0xffffffffu, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t17 = machine_edx;
     *out_edx = t17;
     t18 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037e2d8u, edx, 0u, &pnx_callee_edx), 0u);
@@ -177,7 +178,7 @@ L_1020757c: ;
     t29 = machine_edx;
     *out_ebx = 0u;
     *out_edx = t29;
-    t30 = ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
+    t30 = (YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, edi, edx, 0u, &pnx_callee_edx), 0u);
     t31 = machine_edx;
     xi_st8(self + (8), (uint8_t)(0u));
     *out_ebx = in_ebx;
@@ -196,7 +197,7 @@ L_102075fb: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t37 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 0u, 0xffffffffu, edi, (XI_GLOBAL(uint32_t, 0x106631d4u)), edi, edx, in_esi, in_zf, in_ebp, in_ebx, edi, edx, in_esi, 0u, 0xffffffffu, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            t37 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 0u, 0xffffffffu, edi, in_ebx, (XI_GLOBAL(uint32_t, 0x106631d4u)), edi, edx, in_esi, in_zf, in_ebp, in_ebx, edi, edx, in_esi, 0u, 0xffffffffu, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t38 = machine_edx;
             eax = t37;
             edx = t38;
@@ -234,7 +235,7 @@ L_102075fb: ;
         *out_edx = edx;
         t39 = (XI_GLOBAL(uint32_t, 0x10663740u));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t40 = ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
+        t40 = (YkWndItem_Close(XI_CAST(unsigned char *, t39), 0u, 0u, edi, edx, 0u, &pnx_callee_edx), 0u);
         t41 = in_ecx;
         t42 = machine_edx;
         xi_st8(self + (8), (uint8_t)(0u));

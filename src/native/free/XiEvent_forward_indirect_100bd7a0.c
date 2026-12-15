@@ -10,7 +10,7 @@ void XiEvent_forward_indirect(uint32_t in_eax, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiEvent_forward_indirect_step_file_buffer_free(XI_CAST(unsigned char *, 0x104899b8u), 0u, 0u, &pnx_callee_edx), 0u);
+    (XiEvent_forward_indirect_step_file_buffer_free(XI_CAST(unsigned char *, 0x104899b8u), 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
     return;
       return;
 /* COW_LIFTED END */

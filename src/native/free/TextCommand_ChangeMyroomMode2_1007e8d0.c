@@ -6,6 +6,7 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "TargetMenu_GetByteAE_10160c80.h"
 #include "YkMyroom_ChangeMode_101d3380.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "gm_debug_prefix_wrapper_10097b40.h"
 #include "mog_house_visiting_owner_get_100f9600.h"
 #include "ntGameTimeGet_101039e0.h"
@@ -110,7 +111,7 @@ L_1007e928: ;
 L_1007e938: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x44u, 0u);
+    t12 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x44u, 0u, eax, 0u, in_ecx, edx, edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     if ((uint8_t)t12 == 0u)
@@ -171,7 +172,7 @@ L_1007e978: ;
 L_1007e993: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 2u, 0xffffffffu, 1u, (XI_GLOBAL(uint32_t, 0x106631d4u)), in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, 2u, 0xffffffffu, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 2u, 0xffffffffu, 1u, in_ebx, (XI_GLOBAL(uint32_t, 0x106631d4u)), in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, 2u, 0xffffffffu, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t24 = machine_edx;
     edx = t24;
 L_1007e9a4: ;

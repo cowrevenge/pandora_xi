@@ -30,7 +30,7 @@ uint32_t eax;
         {
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t1 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), arg5, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+            t1 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), arg5, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
             t2 = machine_edx;
             if (t1 == 0u)
             {

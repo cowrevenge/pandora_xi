@@ -5,6 +5,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddMsg_10129de0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "ChatLog_AddMessage7Code37B_wrapper_a_101d7bc0.h"
 #include "RecvAucCommon_inner_step_101d79e0.h"
 #include "RecvAucCommon_inner_step_a_100e0010.h"
 #include "RecvAucCommon_inner_step_b_100dffe0.h"
@@ -19,7 +20,7 @@
 #include "YkWndAuctionMain_Open_101da530.h"
 #include "YmSePlayBeep_10037c50.h"
 
-uint32_t RecvAucCommon(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t RecvAucCommon(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -301,7 +302,7 @@ E_100a3b64:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t47 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d7bc0u)(arg3);
+    t47 = (ChatLog_AddMessage7Code37B_wrapper_a(arg3, edx), 0u);
     t48 = in_ecx;
     eax = t47;
     ecx = t48;
@@ -330,7 +331,7 @@ E_100a3b83:
     t37 = (XI_GLOBAL(uint32_t, 0x10663428u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
 
-    (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, t37), 1u, 0u, eax, t37, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, t37), 1u, 0u, in_df, eax, in_ebp, in_ebx, t37, in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t38 = in_ecx;
     t39 = machine_edx;
     ecx = t38;

@@ -4,6 +4,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "MyRoom_StartWithCallbackOnce_101d6c90.h"
 #include "YkMyroom_ChangeMode_101d3380.h"
+#include "YkMyroom_ClearFurniture_101d3cc0.h"
 #include "menu_phase_mode_set_101236e0.h"
 
 void MogLayout1Menu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
@@ -62,7 +63,7 @@ uint32_t eax;
         *out_eax = (uint32_t)(int16_t)arg2 - 3u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t3 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, ecx), 0u, 0xffffffffu, 1u, ecx, in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0xffffffffu, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t3 = (YkMyroom_ChangeMode(0u, XI_CAST(unsigned char *, ecx), 0u, 0xffffffffu, 1u, in_ebx, ecx, in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0xffffffffu, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t4 = machine_edx;
         xi_st32(self + (20), (uint32_t)(0xffffu));
         eax = t3;
@@ -81,7 +82,7 @@ L_101f47a8: ;
 L_101f47ad: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101d3cc0u)(1u, 1u, 1u);
+    t7 = (YkMyroom_ClearFurniture(XI_CAST(unsigned char *, ecx), 1u, 1u, 1u, 0u, 0u, ecx, machine_edx, machine_edx, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t8 = machine_edx;
     *out_edx = t8;
     t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037ec94u, edx, 0u, &pnx_callee_edx), 0u);

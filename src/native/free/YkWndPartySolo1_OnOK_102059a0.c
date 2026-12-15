@@ -4,8 +4,10 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "YkWndPartyLeader1_fn_10204f70_10204f70.h"
+#include "YkWndParty_OpenConfirmYesno_10204ee0.h"
 #include "YkWndParty_Search_10204c60.h"
 #include "menu_raid2_fn_10204c30_10204c30.h"
+#include "party_menu_open_name_search_10204ed0.h"
 #include "party_set_anonymous_flag_10204c40.h"
 
 void YkWndPartySolo1_OnOK(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
@@ -118,7 +120,7 @@ E_102059ec:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = (YkWndParty_Search(0u, eax, 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t13 = (YkWndParty_Search(0u, 0u, eax, 0u, 0u, 0u, 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t14 = machine_edx;
     *out_edx = t14;
     return;
@@ -141,13 +143,13 @@ E_10205a10:
     arg_0x4 = (uint32_t)(t6);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t6;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10204ee0u)(eax, (uint32_t)(uintptr_t)(self), t6); return;
+    YkWndParty_OpenConfirmYesno(XI_CAST(unsigned char *, t6), (uint32_t)(uintptr_t)(self), eax, 0u, t6, t6, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10205a21: ;
 E_10205a21:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10204ed0u)();
+    t4 = party_menu_open_name_search(eax, 0u, 0u, edx, 0u);
     t5 = machine_edx;
     *out_edx = t5;
     return;

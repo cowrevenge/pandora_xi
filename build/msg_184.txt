@@ -1,0 +1,44 @@
+Pass 184: a call to a jmp thunk is a call to where the thunk jumps, +60 native
+
+x64 errors 0 -> 0 | x86 errors 0 | pointer-width warnings 0 | native 21,048 -> 21,108 / 21,505 | judged gold
+4,852 (separate number, deferred until native is 100%)
+
+Two addresses the census blamed for 43 and 7 rows are not functions at all. Read from the vendor's own
+generated/FFXiMain.unpacked.dll:
+
+    0x1006adb0  e9 0b 00 00 00  ->  jmp 0x1006adc0   gates 43, target already native
+    0x100fc3b0  e9 bb ff ff ff  ->  jmp 0x100fc370   gates  7, target already native
+
+and the vendor ledger had been saying so (thunk=true, status=thunk, size=5). A tail call to a jump is transitive,
+so the call is answered at the target - what the guest reaches. Neither address has a vendor lift, which is
+exactly why this lane had previously "measured dead": no amount of installing callees could ever have released it.
+
+The image matters: the SHIPPED FFXiMain.dll is protected and its .text has SizeOfRawData 0, so reading code from
+it returns zeros - it would have "proved" that lifted functions are made of zeros. 86 distinct proven thunks
+exist among the 10,055 call targets in the installed tree.
+
+Release: 54 units, 0 withdrawn (build/rel184.py, gate = classify clean AND x64 ok AND x86 ok AND include-ok).
+Re-ship: 202 installed units that had been shipped with pass 34's raw-call compromise
+`((uint32_t (*)(...))(uintptr_t)0x10257860u)(...)` and are now real typed calls to the native target; gated before
+any file is touched, 202 reshipped, 0 kept-old. Registry 21,280 == units on disk 21,280, no orphans. Census 279 ->
+225 rows and both thunk classes left the blocker leaderboard entirely.
+
+What the board caught that my gate could not: x64 errors jumped to 39 after the batch, all shaped `too few
+arguments to function call, expected 18, have 14`. Each file had passed its own gate - the break was cross-unit and
+mine. The re-ship wrote 202 units one at a time and gated each against the callee headers that existed at that
+instant; when a callee was re-rendered later in the batch it declared more parameters and the earlier unit kept too
+few arguments. build/fixloop184.py re-renders the failing entries through the same gate and recompiles the whole
+tree each round; it converged 39 -> 4 -> 1 -> 0 in three rounds, never claiming success on a round that did not
+compile. Standing lesson: after a batch that changes callee signatures, a per-unit gate is not enough - a full
+cross-unit compile has to run AFTER the batch.
+
+Seven-arm control green before shipping (build/control_thunk184.py, OFF = git show HEAD:tools/nativeize.py as a
+second module): population 50/50 family gained 0 worse; attributable; shape (emitted call names the TARGET's own C
+function, hazard present, thunk address gone, 0 new tells); predicate (9 known-answer addresses, 2 thunks found, 7
+must-refuse, PASS on and off); can-fail (120 outside rows, 0 regressions, every change in scope); no-drift (movers
+all still shippable); compile 16/16 at x64 and x86. Full price build/price_thunk184.py: +54 clean, 0 regressions.
+
+Deliberately NOT claimed: the indirect import thunk 0x102bc88e (`jmp [0x1032909c]`) - its target is a word in
+.rdata, so proving it means asserting what the loader puts there, a different claim than "these five bytes jump
+there". The three real functions sharing the label (0x10080dc0 1105 B, 0x1031f6a5 193 B, 0x102abee0 254 B) still
+refuse for their own reasons, and are now the dependency lane's honest targets.

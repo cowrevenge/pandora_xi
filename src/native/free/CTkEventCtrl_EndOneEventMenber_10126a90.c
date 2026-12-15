@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEventCtrl_EndOneEventMenber_10126a90.h"
 #include "CTkEventCtrl_RemoveData_10126970.h"
+#include "CTkEventMenber_GetNextEventMsg_10126c60.h"
 #include "CTkMsgWinData_RemoveEventFlg_10129290.h"
 #include "CTkSpoolMsgBase_SpoolMsg_10136670.h"
+#include "menu_rem4line_fn_10136800_10136800.h"
 
-void CTkEventCtrl_EndOneEventMenber(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkEventCtrl_EndOneEventMenber(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -73,7 +75,7 @@ E_10126aa0:
         edx = t3;
 E_10126aba:
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(void))(uintptr_t)0x10136800u)();
+        (menu_rem4line_fn_10136800(XI_CAST(struct menu_rem4line *, xi_ld32(self + (48))), eax, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (48))), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
 E_10126ac2:
     t4 = xi_ld32(self + (28)) + 0x82cu;
@@ -81,7 +83,7 @@ E_10126ac2:
     *out_eax = t4;
     t6 = xi_ld32(self + (28));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10126c60u)(t5, t4);
+    t7 = CTkEventMenber_GetNextEventMsg(0u, XI_CAST(unsigned char *, t6), t5, t4, in_df, eax, in_ebp, in_ebx, t6, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t8 = in_ecx;
     if (t7 == 0u)
     {
@@ -116,7 +118,7 @@ E_10126afc:
 E_10126aff:
     t9 = (ecx & 0xffffff00u) | xi_ld8(self + (52));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (CTkSpoolMsgBase_SpoolMsg(XI_CAST(unsigned char *, xi_ld32(self + (48))), eax, t9, loc_4, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (48))), 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CTkSpoolMsgBase_SpoolMsg(XI_CAST(unsigned char *, xi_ld32(self + (48))), eax, t9, loc_4, 0u, 0u, 0u, eax, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (48))), 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_10126b1e: ;
 E_10126b1e:
     if (xi_ld32(self + (32)) - 0x31u > 7u) goto L_10126b4c;

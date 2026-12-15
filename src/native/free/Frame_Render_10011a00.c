@@ -2274,7 +2274,7 @@ E_1001292d:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
 
-            t341 = (CTkMenuMng_CTkMenuMng_OnCalc(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t340, ebp, in_ebx, 0x10621838u, edi, machine_edx, in_esi, t340, ebp, in_ebx, edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            t341 = (CTkMenuMng_CTkMenuMng_OnCalc(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t340, ebp, in_ebx, 0x10621838u, edi, machine_edx, in_esi, in_fswx, in_zf, t340, ebp, in_ebx, edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t342 = machine_edx;
             eax = t341;
             edx = t342;

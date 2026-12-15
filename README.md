@@ -2,45 +2,45 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 97.9% native, 22.6% judged gold
+## Pandora XI: 98.2% native, 22.6% judged gold
 
-x64 DLL: LINKED (22,863 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,226 units on disk)
+x64 DLL: LINKED (23,228 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
-native   ####################  97.9%  21,048 / 21,505 functions
+native   ####################  98.2%  21,108 / 21,505 functions
 judged   #####...............  22.6%  4,852 / 21,505
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 21,048 | 97.9% |
-| of which judged gold | 4,852 | 23.1% |
-| compiled x64, not judged yet | 16,374 | 76.1% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 21,108 | 98.2% |
+| of which judged gold | 4,852 | 23.0% |
+| compiled x64, not judged yet | 16,428 | 76.4% |
 | judged, failed (vendor lift is the reference) | 7,325 | 34.1% |
-| still vendor lift, not native yet | 457 | 2.1% |
+| still vendor lift, not native yet | 397 | 1.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 178 still guest-shaped and listed) | 21,226 |
-| Registry entries (what nativeize shipped) | 21,226 |
+| Units on disk (generated, incl. 172 still guest-shaped and listed) | 21,280 |
+| Registry entries (what nativeize shipped) | 21,280 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,369 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 386,366 |
+| HAZARDS.csv rows | 394,091 |
 
-Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | callee 0x1006adb0 not native yet (cow_tailcall) 43 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | callee 0x100fc3b0 not native yet (cow_cdecl) 7
+Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 182: the [sp0] write class, +9 native. The guard was OURS (tools/nativeize.py:5119) and pass 103 left its reason on record: the write "would be writing a parameter copy and the change would be lost rather than recorded". That reason holds only while the slot travels the shim-seeded parameter route (frame_args[0] seeded with rd32(g->esp + 0x0u)). The emitted unit ALSO owns a real frame buffer (pnx_frame with pnx_sp0 inside it) and that is already the route for accesses below sp0. So: decide once over the whole text before any rewrite - if the unit writes [sp0] AND no read of [sp0] precedes the first write, offset-0 accesses at sp take the buffer route (xi_st32(pnx_sp0 + (0), v) / xi_ld32); otherwise the refusal stands unchanged. A read that comes first needs the entry word (the return address the caller left), which a zeroed buffer cannot give, so those units stay listed. The pre-scan uses the station own find_accesses/_frame_addr so the classification is the same one the rewrite makes; PNX_SP0_182_DEBUG=1 prints write line, first read line and the verdict per row., +9 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 183: the wrapped-cast assignment target, +2 native. 101d6850 rendered classify-clean and died in clang: (uint32_t)(uintptr_t)(self->field_0x5c) = (uint32_t)(0u); error expression is not assignable. fix_cast_lvalue already knew the answer (its kind=int branch DROPS the crossing, and fields.csv says menu_roomlist 0x5c/0x60 are int) - the line just never reached it, because the rule lives in TWO places and both had the same blind spot: the admission test at tools/nativeize.py:8866 matched a BARE target only, so a wrapped one was never offered to the function, and the pattern inside the function matched bare too. Widening only the inner pattern (what pass 182 prescribed) is a no-op - build/smoke183.py proved the cast still sat on the left. Both now allow an optional "(". Two guards fail closed: unbalanced parens are refused, and an INDEXED target is left alone and reported, because self->field_0x5c + i = v is not an lvalue and needs pointer arithmetic, not a rule that was written about parentheses., +2 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,226 ok / 0 fail, x86 21,226 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,280 ok / 0 fail, x86 21,280 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
 

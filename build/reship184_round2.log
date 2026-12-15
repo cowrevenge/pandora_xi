@@ -1,0 +1,10 @@
+re-shipping 4 entries
+10126880: cls=CTkEventCtrl         tells=[] x64=ok x86=ok include-ok=True -> RESHIP
+101268a0: cls=free                 tells=[] x64=ok x86=ok include-ok=True -> RESHIP
+101268f0: cls=free                 tells=[] x64=ok x86=ok include-ok=True -> RESHIP
+10216790: cls=menu_windowps        tells=[] x64=ok x86=ok include-ok=True -> RESHIP
+
+HAZARDS.csv kept 393952, wrote 121 fresh rows
+
+reshipped 4 (of 4)
+kept old / listed 0 []

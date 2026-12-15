@@ -4,12 +4,13 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndAuctionItem_Open_101d8140.h"
+#include "YkWndAuctionMain_fn_101da6a0_101da6a0.h"
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_101d76f0.h"
 #include "YkWndAuctionMarket_OnKeyDown_shared_step_b_10104170.h"
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_a_101040e0.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void menu_wepsort_OnCreate(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_wepsort_OnCreate(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -115,7 +116,7 @@ E_101daa36:
     t26 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))) + (2248));
     *out_edx = (XI_GLOBAL(uint32_t, 0x10663428u));
     t27 = (XI_GLOBAL(uint32_t, 0x10663428u));
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101da6a0u)(t26);
+    t28 = (YkWndAuctionMain_fn_101da6a0(t26, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t29 = in_edx;
     eax = t28;
     edx = t29;
@@ -123,7 +124,7 @@ L_101dab81: ;
 E_101dab81:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t30 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10663428u)), in_edx, esi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t30 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10663428u)), in_edi, in_edx, esi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t31 = in_edx;
     *out_edx = t31;
     (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037ee64u, edx, esi, &pnx_callee_edx), 0u);

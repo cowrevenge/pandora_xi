@@ -54,7 +54,7 @@ E_10149c7e:
         *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), arg1, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+        t1 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), arg1, 0u, 0u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
         t2 = machine_edx;
         t3 = (XI_GLOBAL(uint32_t, 0x106218fcu));
         t4 = (CTkMenuResource_get_entry(t3, arg1, eax, t3, t2), 0u);

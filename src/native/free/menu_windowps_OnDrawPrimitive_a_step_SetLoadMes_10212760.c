@@ -6,9 +6,11 @@
 #include "XiTextInputContext_setString_wrapper_10213370.h"
 #include "format_quest_number_102150c0.h"
 #include "game_call_helper_indirect_h_10214090.h"
+#include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_10215440.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_a_102153a0.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_10214060.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a_10214040.h"
+#include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_CloseTextInput_10213390.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_102136d0.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_10215a50.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slot_a28_wrapper_10213ce0.h"
@@ -16,7 +18,7 @@
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a_10213c90.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr_10215120.h"
 
-void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf)
+void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -48,7 +50,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
         break;
       case 2:
-        ((uint32_t (*)(void))(uintptr_t)0x10213390u)();
+        (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_CloseTextInput(in_ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
         xi_st32(XI_PTR(unsigned char *, param_1) + (272), (uint32_t)(3));
         xi_st8(XI_PTR(unsigned char *, param_1) + (276), (uint8_t)(0));
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
@@ -77,7 +79,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
           ((uint32_t (*)(void))(uintptr_t)0x10216240u)();
         }
         else {
-          iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slot_a28_wrapper(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_sf, in_zf, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+          iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slot_a28_wrapper(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_cf, in_df, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
           if (-1 < iVar1) {
             if (0 < iVar1) {
               if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0) {
@@ -131,7 +133,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
           ((uint32_t (*)(void))(uintptr_t)0x10216240u)();
         }
         else {
-          iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_sf, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+          iVar1 = menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_sf, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
           if (-1 < iVar1) {
             if (0 < iVar1) {
               if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0) {
@@ -159,7 +161,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t param_1, uint32_t 
         xi_st8(XI_PTR(unsigned char *, param_1) + (288), (uint8_t)(0));
         break;
       case 0xc:
-        ((uint32_t (*)(void))(uintptr_t)0x10215440u)();
+        (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         break;
       case 0xd:
         (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

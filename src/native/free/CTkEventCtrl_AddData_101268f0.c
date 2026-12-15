@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkEventMenber_StoreEventData_10126bc0.h"
 #include "CTkEventMenber_ctor_10126b60.h"
+#include "CTkMenuMng_fn_10126480_10126480.h"
 
 void CTkEventCtrl_AddData(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
@@ -105,11 +106,11 @@ E_10126931:
             *out_eax = arg3;
             *out_edx = arg1;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t7 = (CTkEventMenber_StoreEventData(XI_CAST(unsigned char *, edi), arg1, arg2, arg3, 0u, edi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            t7 = (CTkEventMenber_StoreEventData(XI_CAST(unsigned char *, edi), arg1, arg2, arg3, 0u, 0u, 0u, edi, edx, 0u, pf, sf, zf, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t8 = machine_edx;
             xi_st8(self + (52), (uint8_t)(0u));
             *out_edx = t8;
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10126480u)(edi);
+            (CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)(self), edi, &pnx_callee_edx), 0u);
             t9 = machine_edx;
             if (xi_ld32(self + (28)) != 0u)
             {

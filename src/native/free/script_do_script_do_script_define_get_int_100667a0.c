@@ -125,7 +125,7 @@ E_10066817:
     *out_ebp = ebp;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1588));
     xi_st32(pnx_sp0 + (1616), xi_ld32(pnx_sp0 + (-1612)));
-    t6 = (uint32_t)(uintptr_t)(script_do_script_define_get_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1588)), t5, arg4, (uint32_t)(uintptr_t)(self), edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
+    t6 = (uint32_t)(uintptr_t)(script_do_script_define_get_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1588)), t5, arg4, ebx, (uint32_t)(uintptr_t)(self), 0u, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
     t7 = machine_edx;
     if ((uint8_t)t6 == 0u)
     {

@@ -8,10 +8,12 @@
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuMng_fn_101614c0_101614c0.h"
+#include "CTkMenuMng_fn_10161720_10161720.h"
 #include "CTkPersonaProf_OnDrawPrimitive_touch_globals_helper_10087b20.h"
 #include "CTkSubWindow_do_strstr_101c9fa0.h"
 #include "DrawAbilityList_do_config_flag_get_10220d40.h"
 #include "MenuPanels_GetRowFirstCell_1022bf00.h"
+#include "MenuPanels_do_known_abilities_bits_get_10223360.h"
 #include "Menu_GetTableEntry_10220cf0.h"
 #include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_10161250.h"
 #include "XiAtelMess_fn_10223930_10223930.h"
@@ -1844,7 +1846,7 @@ E_101f5580:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
 
-    t171 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223360u)(edi);
+    t171 = (MenuPanels_do_known_abilities_bits_get(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
     eax = t171;
 E_101f5586:
 L_101f55d9: ;
@@ -2083,7 +2085,7 @@ E_101f574e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
 
-    t142 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, ecx), ebx, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t142 = YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, ecx), ebx, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx);
     eax = t142;
 E_101f5754:
     if (eax == 0u)
@@ -2601,6 +2603,7 @@ E_101f5b8d:
     xi_st32(pnx_sp0 + (-364), (uint32_t)(ebx));
     t99 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
+
     t100 = (uint32_t)(uintptr_t)((XiAtelMess_fn_10223930(arg6, (uint32_t)(uintptr_t)(self), in_edx, &pnx_callee_eax), 0u));
     t101 = machine_edx;
     eax = t100;
@@ -2642,6 +2645,7 @@ E_101f5c0c:
     xi_st32(pnx_sp0 + (-364), (uint32_t)(ebx));
     t95 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
+
     t96 = (uint32_t)(uintptr_t)((XiAtelMess_fn_1022bda0(arg6, (uint32_t)(uintptr_t)(self), in_edx, &pnx_callee_eax), 0u));
     t97 = machine_edx;
     eax = t96;
@@ -3514,7 +3518,7 @@ E_101f642c:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (360), xi_ld32(pnx_sp0 + (-356)));
 
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161720u)(t12);
+    t13 = (CTkMenuMng_fn_10161720(XI_CAST(struct CTkMenuMng *, ecx), t12, ebx, edi, edx, esi, t12), 0u);
     eax = t13;
     goto L_101f6437;
 L_101f6471: ;

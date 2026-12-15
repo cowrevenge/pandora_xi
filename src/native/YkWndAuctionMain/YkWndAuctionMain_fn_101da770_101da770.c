@@ -3,8 +3,9 @@
 #include "YkWndAuctionMain_fn_101da770_101da770.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndAuctionItem_Open_101d8140.h"
+#include "YkWndAuctionMain_fn_101da6a0_101da6a0.h"
 
-void YkWndAuctionMain_fn_101da770(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndAuctionMain_fn_101da770(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -137,10 +138,10 @@ E_101da814:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101da6a0u)(loc_4);
+    t2 = (YkWndAuctionMain_fn_101da6a0(loc_4, 0u, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     *out_edx = t3;
-    t4 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, t2, (XI_GLOBAL(uint32_t, 0x10663428u)), machine_edx, in_esi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t4 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), 0u, 0u, in_df, t2, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10663428u)), in_edi, machine_edx, in_esi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;

@@ -2,18 +2,23 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndPartyLeader1_OnOK_10205ed0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "YkWndPartyLeader1_OnOK_step_CloseDrawMenu_10205100.h"
 #include "YkWndPartyLeader1_OnOK_step_SetModeFwd_102051d0.h"
 #include "YkWndPartyLeader1_fn_101cc330_101cc330.h"
 #include "YkWndPartyLeader1_fn_10204d50_10204d50.h"
 #include "YkWndPartyLeader1_fn_10204f70_10204f70.h"
+#include "YkWndPartyLeader_ConfirmChange_10204e50.h"
+#include "YkWndPartyMember_OnOK_10205280.h"
 #include "YkWndParty_Search_10204c60.h"
 #include "party_menu_ask_kick_10204fe0.h"
 #include "party_menu_ask_leader_change_10205040.h"
+#include "party_menu_open_name_search_10204ed0.h"
 
 void YkWndPartyLeader1_OnOK(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -143,7 +148,7 @@ E_10205efc:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t32 = (YkWndParty_Search(0u, eax, 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t32 = (YkWndParty_Search(0u, 0u, eax, 0u, 0u, 0u, 0u, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t33 = machine_edx;
     eax = t32;
     edx = t33;
@@ -190,7 +195,7 @@ L_10205f31: ;
 E_10205f31:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x10205280u)();
+    t26 = (YkWndPartyMember_OnOK(0u, eax, in_ecx, machine_edx, eax, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t27 = machine_edx;
     eax = t26;
     edx = t27;
@@ -255,7 +260,7 @@ E_10205f76:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10204e50u)();
+    t12 = (YkWndPartyLeader_ConfirmChange(eax, 0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     eax = t12;
     edx = t13;
@@ -268,7 +273,7 @@ E_10205f81:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)0x10205100u)((uint32_t)(uintptr_t)(self)));
+    t10 = (uint32_t)(uintptr_t)((YkWndPartyLeader1_OnOK_step_CloseDrawMenu((uint32_t)(uintptr_t)(self), eax, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t11 = machine_edx;
     eax = t10;
     edx = t11;
@@ -309,7 +314,7 @@ E_10205fad:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10204ed0u)();
+    t2 = party_menu_open_name_search(eax, 0u, 0u, edx, 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

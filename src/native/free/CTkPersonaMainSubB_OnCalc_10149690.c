@@ -3,6 +3,7 @@
 #include "CTkPersonaMainSubB_OnCalc_10149690.h"
 #include "CTkPersonaMainSubB_OnCalc_inner_step_100e4c60.h"
 #include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
+#include "CTkPersonaMainSubB_OnCalc_step_SetItem_10149490.h"
 #include "CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_101610c0.h"
 #include "CTkPersonaMainSubB_wraps_GetCurPos_a_10149070.h"
 #include "YkWndList_GetCurPos_101f7100.h"
@@ -11,7 +12,9 @@ void CTkPersonaMainSubB_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t ma
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -71,7 +74,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x10149490u)();
+    t6 = (uint32_t)(uintptr_t)((CTkPersonaMainSubB_OnCalc_step_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
         t7 = machine_edx;
         eax = t6;
         edx = t7;
@@ -97,7 +100,7 @@ uint32_t eax;
     xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))) + (42), (uint16_t)(0xcu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), edi, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t12 = CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), edi, 0u, 0u, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     t13 = machine_edx;
     *out_edx = t13;
     (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t12, &pnx_callee_edx), 0u);

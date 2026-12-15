@@ -90,7 +90,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
 
     ecx = (XI_GLOBAL(uint32_t, 0x105781D8u));
 
-    eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, ecx), eax, eax, 0u, eax, 0u, 0u, ecx, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, ecx), eax, eax, 0u, eax, 0u, 0u, ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /*
      * FUN_10136fd0 leaves esp at (uint32_t)(uintptr_t)(pnx_sp0 + (-8)); the original then pops the saved
