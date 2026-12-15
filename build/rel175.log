@@ -1,0 +1,6 @@
+10015bf0: refused - the body reads the register eax with nothing declaring it before the use (a pass removed or never emitted its 
+10049520: refused - the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its 
+101ccd20: refused - the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its 
+
+released 0 []
+listed 3 [('10015bf0', 'the body reads the register eax with nothing declaring it before the use (a pass removed o'), ('10049520', 'the body reads the register edx with nothing declaring it before the use (a pass removed o'), ('101ccd20', 'the body reads the register edx with nothing declaring it before the use (a pass removed o')]

@@ -1,0 +1,12 @@
+10015bf0: cls=free                   tells=[] x64=fail x86=fail include-ok=True -> WITHDRAW
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\10015bf0\InstallerDebugHandler_10015bf0.c:87:5: error: use of undeclared identifier 'ecx'
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\10015bf0\InstallerDebugHandler_10015bf0.c:90:12: error: use of undeclared identifier 'ecx'
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\10015bf0\InstallerDebugHandler_10015bf0.c:93:11: error: use of undeclared identifier 'ecx'
+10049520: refused - the body reads the register edx with nothing declaring it before the use (a pass removed or never emitted its 
+101ccd20: cls=free                   tells=[] x64=fail x86=fail include-ok=True -> WITHDRAW
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101ccd20\diary_entry_read_wrapper_a_101ccd20.c:35:183: error: use of undeclared identifier 'edi'
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101ccd20\diary_entry_read_wrapper_a_101ccd20.c:35:188: error: use of undeclared identifier 'edx'
+     ! D:\Projects\Working\cowrevenge\pandora_xi\build\t127w\101ccd20\diary_entry_read_wrapper_a_101ccd20.c:35:193: error: use of undeclared identifier 'esi'
+
+released 0 []
+listed 3 [('10015bf0', 'gate'), ('10049520', 'the body reads the register edx with nothing declaring it before the use (a pass removed o'), ('101ccd20', 'gate')]
