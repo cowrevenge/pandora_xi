@@ -1,0 +1,53 @@
+Pass 172: the station could not see the vendor's own spelling of an indirect call (+15 native)
+
+Class: the 16 census rows refused with "runtime helper rt_call_indirect (the guest model, not our code)". The
+cause is a wiring gap, not a missing capability: the station rewrites a guest call when find_call_sites
+(nativeize.py:9078) SEES it, and that function walks a tuple of helper NAMES - the cow_* family. rt_call_indirect
+was not in it, so the site was never seen, no cause was recorded, and the gate at :8025 refused the unit by name
+- the same failure that hid cow_fastcall/cow_call_regs until pass 8.
+
+The helper, read from the vendor: void rt_call_indirect(Guest* g, uint32_t target) does
+`GuestFn fn = rt_lookup_any(target); if (fn) { fn(g); }` (vendor/runtime/runtime.c). It carries NOTHING but the
+target: no pushed words, no named register values, because the guest had them in registers. So the only thing
+that can travel through a C call is the target, and pass 82 already renders a computed target as a call through a
+function pointer with the hazard saying what did not travel - the compromise this tree accepted at pass 34 (a raw
+call to a non-native constant) and pass 80 (an indirect bridge).
+
+Rule (build/patch_rtcall172.py, 4 hunks):
+  * REG_HELPER_FALLBACK gains 'rt_call_indirect'. Deliberately NOT in VTABLE_HELPERS, whose sweep at :1086 this
+    pass did not measure.
+  * raw_helper_plan: a site with values attached is not the shape (None); with nothing to pass it returns
+    ([], []) and the renderer emits ((uint32_t (*)(void))(uintptr_t)(target))(); plus the pass-82 hazard.
+  * call_site_indirect_plan: admit a TWO-argument site whose target the SHIPPING predicate call_through_target
+    can name as a value this unit owns (a vtable slot, an image word, or a name the body DECLARES). Refuses a
+    literal target (the literal path owns constants), guest plumbing, wrong arity, and a unit still carrying the
+    vendor REGS_DECL/LOAD/STORE scaffold (vendor/runtime/guest.h:145-157) that this file cannot render - asked
+    against the LIVE text so a scaffold another pass rendered does not block the row. It does NOT defer to pass
+    49: pass 49 sweeps the cow_* family, so for this spelling it never had a turn, and standing down for a path
+    that never ran is how a site is orphaned with the helper still in the body.
+  * find_call_sites walks the name.
+
+Three bugs in the control, all mine, each caught by an arm: (1) the tell survived only in COMMENTS - classify
+blanks comments, my test did not; (2) I matched uint32_t (*(' when the emitted text is uint32_t (*)(void) - the
+star is after the paren: print the real line instead of pattern-guessing it; (3) the population arm asked the
+predicate against the RAW vendor text and condemned five legitimate ships, because another pass has already
+rewritten rd32(COW_IMG(0x..)) into XI_GLOBAL(...) by the time the rule sees it, and a unit can hold a second site
+owned by a different pass (0x102d8f9b is a jmp [0x103cc4ec] thunk). The proof is now per EMITTED call: every
+function-pointer call must be named by a hazard claim.
+
+Control build/control_rtcall172.py, seven arms all PASS: 15 gained, MISSED none, EXTRA none, 1 held
+(0x10260880, the REGS_ scaffold); attributable (OFF = the patch's four hunks reversed in memory); shape (no tell,
+one call, one claim per row); predicate (YES on a declared name; NO on an undeclared name, a third argument, a
+literal, rd32(g->eax), missing/empty target, and the same good site in a REGS_-carrying body); can-fail 70 rows
+identical; no-drift 59 units byte-identical; compile 15/15 ok at x64 AND x86.
+
+Booked 15 units native: 1006cc40, 1006cc50, 100964d0, 101185c0, 10118f30, 1013f0d0, 1025cb00, 10285870,
+102cd450, 102d6280, 102d715f, 102d7d49, 102d8a7c, 102d8f9b, 102d902c. PASS172_LISTED empty; registry invariant
+held (21,205 files == 21,205 records, 0 orphans).
+
+Also closed with evidence so nobody re-opens it: the 32-row "arg_0xN has no pushed word behind it" family is not
+a rule today. build/esp172.py located 11 of them via the caller's own g->esp = sp0 - D statement (pass 78's tail
+reading extended to a call that pushed); build/esp2_172.py then required the word to be one the CALLER owns -
+because the native pnx_frame is memset to zero - and all 11 want a word above sp0 in the caller's own
+incoming-argument area, which the model cannot represent. The other 21 are 18 unaligned reads and 3 ambiguous
+esp: the shim-frame snapshot lane, same as the 44 g->esp rows, not a naming rule.

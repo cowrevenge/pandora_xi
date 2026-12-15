@@ -1,0 +1,20 @@
+1006cc40: cls=CMoProcessor           tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1006cc50: cls=CMoProcessor           tells=[] x64=ok x86=ok include-ok=True -> SHIP
+100964d0: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+101185c0: cls=CTkMenuCtrlData        tells=[] x64=ok x86=ok include-ok=True -> SHIP
+10118f30: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1013f0d0: cls=CTkLoot                tells=[] x64=ok x86=ok include-ok=True -> SHIP
+1025cb00: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+10285870: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102cd450: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102d6280: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102d715f: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102d7d49: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102d8a7c: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102d8f9b: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+102d902c: cls=free                   tells=[] x64=ok x86=ok include-ok=True -> SHIP
+
+HAZARDS.csv kept 385833, wrote 102 fresh rows
+
+released 15 ['1006cc40', '1006cc50', '100964d0', '101185c0', '10118f30', '1013f0d0', '1025cb00', '10285870', '102cd450', '102d6280', '102d715f', '102d7d49', '102d8a7c', '102d8f9b', '102d902c']
+listed 0 []

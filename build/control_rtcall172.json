@@ -1,0 +1,102 @@
+{
+ "pass": true,
+ "arms": {
+  "population": {
+   "pass": true,
+   "notes": [
+    "gained (15): 1006cc40 1006cc50 100964d0 101185c0 10118f30 1013f0d0 1025cb00 10285870 102cd450 102d6280 102d715f 102d7d49 102d8a7c 102d8f9b 102d902c",
+    "the predicate admits every site in the raw text for (10): 1006cc40 1006cc50 100964d0 10118f30 1013f0d0 1025cb00 10285870 102cd450 102d6280 102d8a7c",
+    "MISSED (admitted by the predicate, row did not ship): none",
+    "EXTRA / shipped without one hazard claim per site, or with a tell left: none",
+    "still held (1):",
+    "10260880: on=False off=False  guest plumbing left after rewrite: runtime helper (the guest model leaking in),bare Guest pointer g ~ left: runtime help"
+   ]
+  },
+  "attributable": {
+   "pass": true,
+   "notes": [
+    "every gained row was refused OFF by the helper itself"
+   ]
+  },
+  "shape": {
+   "pass": true,
+   "notes": [
+    "1006cc40: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "1006cc50: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "100964d0: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "101185c0: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "10118f30: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "1013f0d0: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "1025cb00: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "10285870: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "102cd450: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "102d6280: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "102d715f: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "102d7d49: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "102d8a7c: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "102d8f9b: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 ",
+    "102d902c: tell left (comments stripped)=0  function-pointer calls=1  hazard claims=1 "
+   ]
+  },
+  "predicate": {
+   "pass": true,
+   "notes": [
+    "YES  0x1006cc40 ['g', 'target']        [a name the body declares      ] -> []",
+    "NO   0x1006cc40 ['g', 'never_declared_anywhere']   [a name the body does NOT declare        ] -> refused (good)",
+    "NO   0x1006cc40 ['g', 'target', '1u']              [a third argument: not the shape         ] -> refused (good)",
+    "NO   0x1006cc40 ['g', '0x10001234']                [a literal: the literal path owns constants] -> refused (good)",
+    "NO   0x1006cc40 ['g', 'rd32(g->eax)']              [guest plumbing the crossing cannot prove] -> refused (good)",
+    "NO   0x1006cc40 ['g']                              [no target at all                        ] -> refused (good)",
+    "NO   0x1006cc40 ['g', '']                          [an empty target                         ] -> refused (good)",
+    "NO   0x1006cc40 ['g', 'target']                    [the vendor REGS_ scaffold this file cannot render] -> refused (good)"
+   ]
+  },
+  "can-fail": {
+   "pass": true,
+   "notes": [
+    "rows outside the family compared: 70"
+   ]
+  },
+  "no-drift": {
+   "pass": true,
+   "notes": [
+    "compared 59 units (15 gained + 44 installed)"
+   ]
+  },
+  "compile": {
+   "pass": true,
+   "notes": [
+    "1006cc40 x64: ok",
+    "1006cc40 x86: ok",
+    "1006cc50 x64: ok",
+    "1006cc50 x86: ok",
+    "100964d0 x64: ok",
+    "100964d0 x86: ok",
+    "101185c0 x64: ok",
+    "101185c0 x86: ok",
+    "10118f30 x64: ok",
+    "10118f30 x86: ok",
+    "1013f0d0 x64: ok",
+    "1013f0d0 x86: ok",
+    "1025cb00 x64: ok",
+    "1025cb00 x86: ok",
+    "10285870 x64: ok",
+    "10285870 x86: ok",
+    "102cd450 x64: ok",
+    "102cd450 x86: ok",
+    "102d6280 x64: ok",
+    "102d6280 x86: ok",
+    "102d715f x64: ok",
+    "102d715f x86: ok",
+    "102d7d49 x64: ok",
+    "102d7d49 x86: ok",
+    "102d8a7c x64: ok",
+    "102d8a7c x86: ok",
+    "102d8f9b x64: ok",
+    "102d8f9b x86: ok",
+    "102d902c x64: ok",
+    "102d902c x86: ok"
+   ]
+  }
+ }
+}

@@ -427,7 +427,12 @@ def _header_index():
 # was refused by the fallback. The return shape was written for pass 50; applying the same two statement
 # tests here is what makes the fallback safe for a jmp.
 REG_HELPER_FALLBACK = ('cow_thiscall', 'cow_thiscall_cdecl', 'cow_call_regs', 'cow_fastcall',
-                       'cow_tailcall')
+                       'cow_tailcall',
+                       # PASS 172: the vendors own spelling of an indirect call, carried in the lift as
+                       # `rt_call_indirect(g, target)` (vendor/runtime/runtime.c). It is in the FALLBACK list
+                       # and NOT in VTABLE_HELPERS: that tuple also drives the sweep at :1086, and adding the
+                       # name there would move behaviour this pass has not measured.
+                       'rt_call_indirect')
 _PLUMB = re.compile(r'\brd\d+\(|\bwr\d+\(|\bg\s*->|\bsp0\b|COW_IMG|\bcow_')
 # PASS 87: set only while the residue sweep runs, after pass 49 has had its turn (see find_call_sites'
 # caller). It switches off exactly one guard - the stand-down to a path that has already declined.
@@ -747,6 +752,15 @@ def raw_helper_plan(helper, vals):
     if helper not in REG_HELPER_FALLBACK:
         return None
     vals = [v.strip() for v in vals]
+    if helper == 'rt_call_indirect':
+        # PASS 172: the helper carries NOTHING but its target - no pushed words, no named register values,
+        # because the guest had them in registers (vendor/runtime/runtime.c calls `fn(g)`, which needs the
+        # Guest we no longer have). So a site with values attached is not the shape this was written for and
+        # returns None, which leaves the unit refused exactly as it is today. With nothing to pass, the
+        # renderer emits a call through a function pointer and the hazard says what did not travel.
+        if vals:
+            return None
+        return [], []
     if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
         if len(vals) < 2:
             return None
@@ -9045,6 +9059,31 @@ def call_site_indirect_plan(helper, args, body=None):
       - anything pass 49 handles (see above).
       - any target or argument still carrying guest plumbing: the crossing must be provable in the body.
     """
+    if helper == 'rt_call_indirect':
+        # PASS 172: the vendors own spelling of an indirect call, which find_call_sites did not walk until
+        # now. It is admitted HERE rather than deferred, for the reason this files own comment gives: the
+        # deferral below stands down whenever pass 49 claims the site, and pass 49 sweeps VTABLE_HELPERS -
+        # the cow_* family - so for THIS spelling it never had a turn. Deferring to a path that never ran is
+        # how a site is orphaned with the helper still in the body (build/attribute_plan_87.py).
+        if len(args) != 2:
+            return None
+        _t172 = args[1].strip()
+        if not _t172 or _PLUMB.search(_t172):
+            return None                                  # plumbing the crossing cannot prove
+        if re.fullmatch(r'(?:COW_IMG\(\s*)?(?:0[xX][0-9a-fA-F]+|[0-9]+)[uU]?(?:\s*\))?', _t172):
+            return None                                  # a literal is the literal paths business
+        if call_through_target(_t172, body) is None:
+            return None                                  # not a value this unit can name
+        if re.search(r'(?<![\w.])REGS_(?:DECL|LOAD|STORE)\s*;', body or ''):
+            # The vendor wraps an indirect call in its register-save scaffold (`REGS_DECL; ... REGS_LOAD;
+            # REGS_STORE;`, vendor/runtime/guest.h:145-157) so the callee sees the registers as the original
+            # left them. This file has a rule for the RT_DIVIDE use of REGS_STORE and none for the rest, so a
+            # unit still carrying it cannot become native at all - refuse the site rather than hand a unit to
+            # the release gate that the compiler will condemn for an undeclared macro (measured: 0x10260880,
+            # x64 and x86 both: use of undeclared identifier REGS_DECL). Asked against the LIVE text, so a
+            # scaffold another pass already rendered does not block the row.
+            return None
+        return []
     if helper == 'cow_tailcall' or helper == 'cow_thiscall_tail':
         return None
     if len(args) < 3:
@@ -9092,7 +9131,12 @@ def find_call_sites(text):
     # cow_fastcall/cow_call_regs until pass 8. Its arguments are (g, target, eax, ecx, edx): three
     # register VALUES and no pushed words, because this is a jmp.
     for helper in ('cow_thiscall_cdecl', 'cow_thiscall', 'cow_cdecl', 'cow_stdcall',
-                   'cow_fastcall', 'cow_call_regs', 'cow_tailcall'):
+                   'cow_fastcall', 'cow_call_regs', 'cow_tailcall',
+                   # PASS 172: `rt_call_indirect(g, target)` is the vendors spelling of an indirect call, and
+                   # until now it was invisible here, so the site was never seen and the unit was refused by
+                   # name at the gate below - the same missing-name failure that hid cow_fastcall and
+                   # cow_call_regs until pass 8.
+                   'rt_call_indirect'):
         for m in re.finditer(r'\b%s\s*\(' % helper, text):
             i = m.end() - 1
             depth = 0
