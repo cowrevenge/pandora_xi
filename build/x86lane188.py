@@ -81,6 +81,16 @@ def poison_x86(JN, entries):
 def main():
     data = json.load(open(os.path.join(HERE, 'tail188.json'), encoding='utf-8'))
     pool = sorted(set(data['tail_fail'] + data['tail_unjudged']))
+    if os.environ.get('XPOOL', '') == 'seamed':
+        # re-judge exactly the rows pass 189 changed, and ignore the store: a verdict recorded BEFORE the
+        # seam is not a verdict about the shipped unit
+        pool = sorted(json.load(open(os.path.join(HERE, 'control_tailseam189.json'),
+                                     encoding='utf-8'))['seamed'])
+        if os.environ.get('XFRESH', '') == '1' and os.path.isfile(STORE):
+            cur = json.load(open(STORE, encoding='utf-8'))
+            for e in pool:
+                cur.pop(e, None)
+            json.dump(cur, open(STORE, 'w'), indent=1)
     args = [a for a in sys.argv[1:] if re.fullmatch(r'[0-9a-f]{8}', a)]
     if args:
         pool = args

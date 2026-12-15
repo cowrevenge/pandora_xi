@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiTextInputContext_unlockEnterKey(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_101c6950_101c6800(uint32_t a0);

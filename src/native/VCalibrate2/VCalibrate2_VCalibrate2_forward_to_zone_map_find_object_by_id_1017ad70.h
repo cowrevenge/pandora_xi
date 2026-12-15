@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_101747f0_1017ad70(uint32_t a0, uint32_t a1);

@@ -16,7 +16,7 @@ void forward_to_YkWndPartySolo1_dtor_stub(uint32_t *param_1, uint32_t in_eax, ui
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10334a48u);
 ;
-      (YkWndPartySolo1_dtor(XI_CAST(uint32_t *, in_ecx), in_edx, 0u, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0))), &pnx_callee_edi, &pnx_callee_esi), 0u);
+    pnx_tail_101f6870_10149030((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0)))), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

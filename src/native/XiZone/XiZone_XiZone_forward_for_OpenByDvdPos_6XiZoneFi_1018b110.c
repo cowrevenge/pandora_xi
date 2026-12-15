@@ -8,8 +8,7 @@ void XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t in_eax, uint32_t 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi((XI_GLOBAL(uint32_t, 0x1065cb04u)), 0u, 0u), 0u);
+    pnx_tail_1018b8e0_1018b110((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

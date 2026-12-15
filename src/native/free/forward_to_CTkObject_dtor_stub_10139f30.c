@@ -11,7 +11,7 @@ void forward_to_CTkObject_dtor_stub(uint32_t *param_1, uint32_t in_eax, uint32_t
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10333d10u);
 ;
-      (CTkObject_dtor(), 0u);
+    pnx_tail_10126330_10139f30();
     return;
       return;
 /* COW_LIFTED END */

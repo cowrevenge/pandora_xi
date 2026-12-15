@@ -13,7 +13,7 @@ void forward_to_KaMenuYN_dtor_stub_a(uint32_t *param_1, uint32_t in_eax, uint32_
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033c720u);
 ;
-      (KaMenuMagicSel_dtor(XI_CAST(unsigned char *, in_ecx), 0u, &pnx_callee_ecx, &pnx_callee_esi), 0u);
+    pnx_tail_102218c0_10233c40((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

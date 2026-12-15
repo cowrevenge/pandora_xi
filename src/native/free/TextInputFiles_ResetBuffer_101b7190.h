@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void TextInputFiles_ResetBuffer(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_101b4f90_101b7190(uint32_t a0);

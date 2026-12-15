@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void menu_fulllog_fn_101389b0(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10126330_101389b0();

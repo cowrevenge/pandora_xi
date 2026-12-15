@@ -9,8 +9,7 @@ void MathVector_ReturnThis_on_static_object_a(uint32_t in_eax, uint32_t in_edx)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (MathVector_ReturnThis(0x104568a8u, &pnx_callee_eax), 0u);
+    pnx_tail_10027990_10010340((uint32_t)(uintptr_t)(0x104568a8u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

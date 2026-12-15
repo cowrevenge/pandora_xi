@@ -16,8 +16,7 @@ void YkWndPartyLeader1_OnOK_step_CloseDrawMenu_inner_step(uint32_t param_1, uint
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (Yk_SetMode(0u, 0u, in_ecx, in_edx, param_4, xi_ld32(pnx_sp0 + (4)), xi_ld32(pnx_sp0 + (8)), xi_ld32(pnx_sp0 + (12)), xi_ld32(pnx_sp0 + (16)), in_ebx, in_ecx, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    pnx_tail_10202d80_10202d60((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(param_4), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (16))), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

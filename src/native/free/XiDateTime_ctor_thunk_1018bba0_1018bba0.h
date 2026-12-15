@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiDateTime_ctor_thunk_1018bba0(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_1018bbb0_1018bba0(uint32_t a0);

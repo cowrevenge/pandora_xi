@@ -8,8 +8,7 @@ void MathVector_Nop_on_static_object_f(uint32_t in_eax, uint32_t in_ecx, uint32_
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (MathVector_Nop(), 0u);
+    pnx_tail_100279a0_10029a40();
     return;
       return;
 /* COW_LIFTED END */

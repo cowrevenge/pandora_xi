@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void MathVector_ReturnThis_on_static_object_b(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_10027990_100298e0(uint32_t a0, uint32_t a1);

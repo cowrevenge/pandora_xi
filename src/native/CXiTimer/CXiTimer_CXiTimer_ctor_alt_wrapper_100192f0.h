@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void CXiTimer_CXiTimer_ctor_alt_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10019270_100192f0(uint32_t a0);

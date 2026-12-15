@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiControlActor_fn_100a5660(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_100814a0_100a5660(uint32_t a0);

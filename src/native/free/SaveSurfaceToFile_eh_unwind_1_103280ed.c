@@ -9,8 +9,7 @@ void SaveSurfaceToFile_eh_unwind_1(uint32_t in_eax, uint32_t in_ecx, uint32_t in
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    CD3DXLockSurface_dtor(XI_CAST(unsigned char *, in_ecx), 0u, &pnx_callee_edx);
+    pnx_tail_102e1021_103280ed((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

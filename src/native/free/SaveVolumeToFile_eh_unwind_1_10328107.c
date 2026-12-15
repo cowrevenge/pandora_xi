@@ -8,8 +8,7 @@ void SaveVolumeToFile_eh_unwind_1(uint32_t in_eax, uint32_t in_ecx, uint32_t in_
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    CD3DXLockVolume_dtor(XI_CAST(unsigned char *, in_ecx));
+    pnx_tail_102e1439_10328107((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

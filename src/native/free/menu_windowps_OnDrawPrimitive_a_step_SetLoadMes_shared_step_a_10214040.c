@@ -13,7 +13,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uint32_t *par
 ;
       *(uint8_t *)((char *)(param_1) + 316u) = (uint8_t)(1);
 ;
-      (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step(in_ecx), 0u);
+    pnx_tail_10214060_10214040((uint32_t)(uintptr_t)(in_ecx));
     return;
       return;
 /* COW_LIFTED END */

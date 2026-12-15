@@ -9,8 +9,7 @@ void XiFileManager_getUserFileSize(uint32_t in_eax, uint32_t in_ecx, uint32_t in
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    TextInputFiles_SubmitPathKind4(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 0u, 0u, 0u, 0u, &pnx_callee_edx);
+    pnx_tail_101c1df0_101c4b60((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

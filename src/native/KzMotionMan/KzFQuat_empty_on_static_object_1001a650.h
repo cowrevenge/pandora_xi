@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void KzFQuat_empty_on_static_object(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10032a70_1001a650();

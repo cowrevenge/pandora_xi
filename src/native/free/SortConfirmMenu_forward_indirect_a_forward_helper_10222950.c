@@ -8,8 +8,7 @@ void SortConfirmMenu_forward_indirect_a_forward_helper(uint32_t in_eax, uint32_t
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (KaMenuMount_init_list_header(XI_CAST(uint32_t *, in_ecx)), 0u);
+    pnx_tail_10226e10_10222950((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

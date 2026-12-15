@@ -11,8 +11,7 @@ void XiFileManager_deleteUserDirectory(uint32_t in_eax, uint32_t in_ecx, uint32_
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    TextInputFiles_OpenHexPath(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    pnx_tail_101c2dc0_101c4d00((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

@@ -12,7 +12,7 @@ void forward_to_credits_store_members_indirect_stub(uint32_t *param_1, uint32_t 
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10337184u);
 ;
-      (credits_store_members_indirect(XI_CAST(uint32_t *, in_ecx), &pnx_callee_eax), 0u);
+    pnx_tail_1019e030_1019dfe0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

@@ -18,7 +18,7 @@ void YkWndSearchMenuZone_fn_1020f210(uint32_t *param_1, uint32_t in_eax, uint32_
 ;
       *(uint8_t *)((char *)(param_1) + 112u) = (uint8_t)(0);
 ;
-      (YkWndSearchMenuZone_OpenZone(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    pnx_tail_1020ee70_1020f210((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0u)), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void YmSchedulerTask_YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_10069b60_100570b0(uint32_t a0);

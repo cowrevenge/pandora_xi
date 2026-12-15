@@ -10,7 +10,7 @@ void TexMgr_Enqueue(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(1));
-      (TexMgr_set_tail_link(in_ecx, 0u, 0u, 0u), 0u);
+    pnx_tail_1003ab40_1003ab80((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

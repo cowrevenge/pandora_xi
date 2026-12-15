@@ -11,7 +11,7 @@ void FDtLink_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t 
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10332ea0u);
 ;
-      (FDtObject_dtor(XI_CAST(uint32_t *, in_ecx)), 0u);
+    pnx_tail_10112520_101100b0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

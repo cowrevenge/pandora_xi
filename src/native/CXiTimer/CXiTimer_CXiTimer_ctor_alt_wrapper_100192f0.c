@@ -11,7 +11,7 @@ void CXiTimer_CXiTimer_ctor_alt_wrapper(uint32_t *param_1, uint32_t in_eax, uint
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032a0c4u);
 ;
-      (CXiTimer_ctor_alt(XI_CAST(uint32_t *, in_ecx)), 0u);
+    pnx_tail_10019270_100192f0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

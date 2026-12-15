@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiFileManager_XiFileManager_forward_for_album_photo_make_filenames(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_101c29b0_101c4c90(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7);

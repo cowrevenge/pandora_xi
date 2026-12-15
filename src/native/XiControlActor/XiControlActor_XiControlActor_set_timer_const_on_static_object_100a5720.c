@@ -8,8 +8,7 @@ void XiControlActor_XiControlActor_set_timer_const_on_static_object(uint32_t in_
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (XiControlActor_set_timer_const(XI_CAST(uint32_t *, 0x10487f1cu)), 0u);
+    pnx_tail_100a5760_100a5720((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, 0x10487f1cu)));
     return;
       return;
 /* COW_LIFTED END */

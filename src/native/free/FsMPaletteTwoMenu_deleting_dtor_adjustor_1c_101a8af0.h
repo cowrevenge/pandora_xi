@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void FsMPaletteTwoMenu_deleting_dtor_adjustor_1c(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_101a3e50_101a8af0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6);

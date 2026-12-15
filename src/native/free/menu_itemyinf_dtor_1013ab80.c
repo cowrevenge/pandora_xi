@@ -11,7 +11,7 @@ void menu_itemyinf_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uin
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10333360u);
 ;
-      (CTkObject_dtor(), 0u);
+    pnx_tail_10126330_1013ab80();
     return;
       return;
 /* COW_LIFTED END */

@@ -9,8 +9,7 @@ void YkCommon_forward_indirect(uint32_t in_eax, uint32_t in_edx)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (MenuPanels_do_FreeBuffer(XI_CAST(unsigned char *, 0x10489948u), 0u, 0u, 0u, &pnx_callee_esi), 0u);
+    pnx_tail_101c8050_100bd750((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0x10489948u)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

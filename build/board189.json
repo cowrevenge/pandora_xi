@@ -1,0 +1,20 @@
+{
+ "x64_store": {
+  "file": "verdicts.json",
+  "judged": 12446,
+  "gold": 4882,
+  "trusted": 4859
+ },
+ "x86_store": {
+  "file": "verdicts_x86.json",
+  "judged": 146,
+  "gold": 33,
+  "trusted": 26
+ },
+ "seam": {
+  "rows": 448,
+  "judged": 64,
+  "gold": 33,
+  "trusted": 26
+ }
+}

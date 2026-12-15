@@ -10,7 +10,7 @@ void D3DX_start_input_pass_Z(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (128), (uint32_t)(0));
-      (D3DX_start_iMCU_row(XI_CAST(unsigned char *, param_1)), 0u);
+    pnx_tail_10302f25_10302f64((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, param_1)));
     return;
       return;
 /* COW_LIFTED END */

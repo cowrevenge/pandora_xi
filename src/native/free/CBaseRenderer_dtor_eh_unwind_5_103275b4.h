@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void CBaseRenderer_dtor_eh_unwind_5(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_1025e8b0_103275b4(uint32_t a0);

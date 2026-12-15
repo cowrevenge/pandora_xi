@@ -11,7 +11,7 @@ void forward_to_FsUserData_dtor_stub(uint32_t *param_1, uint32_t in_eax, uint32_
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10337b24u);
 ;
-      (FsUserData_dtor(XI_CAST(uint32_t *, in_ecx)), 0u);
+    pnx_tail_101b9a00_101b9e50((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

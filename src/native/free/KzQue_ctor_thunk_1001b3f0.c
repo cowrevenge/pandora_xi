@@ -13,7 +13,7 @@ void KzQue_ctor_thunk(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint3
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032a240u);
 ;
-      (CYyBlendQue_CYyBlendQue_ctor_alt(XI_CAST(struct CYyBlendQue *, in_ecx), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    pnx_tail_100196e0_1001b3f0((uint32_t)(uintptr_t)(XI_CAST(struct CYyBlendQue *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

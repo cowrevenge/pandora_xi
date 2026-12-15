@@ -18,7 +18,7 @@ void pol_viewer_api_slot_73c_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t
         xi_st8(XI_PTR(unsigned char *, pcVar2 + 1u * (uint32_t)(param_1 + -0x1036bd1c)), (uint8_t)(cVar1));
         pcVar2 = pcVar2 + 1;
       } while (cVar1 != '\0');
-      (pol_viewer_api_slot_73c(XI_CAST(unsigned char *, in_ecx), 0u), 0u);
+    pnx_tail_1031091e_10164530((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

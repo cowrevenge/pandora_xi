@@ -9,8 +9,7 @@ void YmSchedulerTask_fn_10074a10(uint32_t in_eax, uint32_t in_edx)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    CMoTaskMng_InsertAfterCursor(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d140u))), in_edx, 0u, 0u, &pnx_callee_edx);
+    pnx_tail_10075120_10074a10((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d140u)))), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

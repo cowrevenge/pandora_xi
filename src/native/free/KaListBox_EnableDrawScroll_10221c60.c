@@ -12,7 +12,7 @@ void KaListBox_EnableDrawScroll(uint32_t *param_1, uint32_t in_eax, uint32_t in_
 
     *(uint8_t *)((char *)(param_1) + 94u) = (uint8_t)(1);
 ;
-      (KaListBox_SetDrawIdx(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    pnx_tail_10221e50_10221c60((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

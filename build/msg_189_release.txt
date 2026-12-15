@@ -1,0 +1,24 @@
+Pass 189 release: 448 tail-call entries re-rendered through the harness call seam
+
+build/rel189.py re-rendered all 448 rows the control says the rule fires on, one process, every row through the
+release gate: 448 reshipped, 0 kept-old, each one tells=[] x64=ok x86=ok include-ok=True. Unlike pass 188 (which
+changed only the shim), this rule changes the UNIT too - the body's direct call to the callee becomes a call to
+the wrapper the shim defines - so the committed unit and header files move as well.
+
+Invariants after the batch: units on disk 21,280 == registry 21,280, 0 orphans, 0 missing. Full cross-unit
+compile at both widths (the standing lesson from pass 184 - a per-unit gate is not enough after a batch):
+
+  x64: ok 21280 fail 0 unmeasured 0 pointer-width 0
+  x86: ok 21280 fail 0 unmeasured 0 pointer-width 0
+
+Gold measured on the 32-bit judge for the rows this rule touches (build/x86lane188.py -> its own store
+build/judge/verdicts_x86.json, with the sabotage control run on that judge): of the 448 seamed rows, 64 judged
+so far, 33 gold, 26 of them control-trusted. On the row the rule was designed against, 10152800:
+tier=gold, blocks 3/3, clean=100. The lane is resumable and keeps running; 0 of the 448 was gold before the
+rule, so this is all gain.
+
+Also in this commit: tools/status.py now names the JUDGE behind every gold number (the row claimed '32-bit
+judge' while the figure came from build/judge/verdicts.json, which the queue fills with the x64 prover), and the
+32-bit lane's rows are printed separately with their sabotage-trusted count - pass 185's rule that a derived
+number must name the file it came from, applied to the goal's main number. build/board_measure189.py produces
+the sidecar.

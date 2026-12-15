@@ -12,7 +12,7 @@ void send_0x119_emote_list_wrapper(uint32_t param_1, uint32_t in_ecx, uint32_t i
 
     XI_GLOBAL(uint32_t, 0x10487eb0u) = (uint32_t)(param_1);
 ;
-      (send_0x119_emote_list(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    pnx_tail_100fd580_10099700((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

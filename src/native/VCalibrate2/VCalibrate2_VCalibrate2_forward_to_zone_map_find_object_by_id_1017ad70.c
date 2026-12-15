@@ -9,8 +9,7 @@ void VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id(uint32_t in_e
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (zone_map_find_object_by_id(in_ecx, &pnx_callee_eax), 0u);
+    pnx_tail_101747f0_1017ad70((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

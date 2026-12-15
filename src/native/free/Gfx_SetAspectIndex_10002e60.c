@@ -15,7 +15,7 @@ void Gfx_SetAspectIndex(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint
 
     XI_GLOBAL(uint32_t, 0x10456be8u) = (uint32_t)(param_1);
 ;
-      (Gfx_ApplyAspectScale(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    pnx_tail_10002e80_10002e60((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_st), (uint32_t)(uintptr_t)(&pnx_callee_top), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

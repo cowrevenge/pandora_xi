@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void FsMacroEditTwo_deleting_dtor_adjustor_14(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_101a4e10_101a8aa0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6);

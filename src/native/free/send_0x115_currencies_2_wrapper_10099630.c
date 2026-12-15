@@ -12,7 +12,7 @@ void send_0x115_currencies_2_wrapper(uint32_t param_1, uint32_t in_ecx, uint32_t
 
     XI_GLOBAL(uint32_t, 0x10487eacu) = (uint32_t)(param_1);
 ;
-      (send_0x115_currencies_2(0u, 0u, 0u, &pnx_callee_eax), 0u);
+    pnx_tail_100fd550_10099630((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

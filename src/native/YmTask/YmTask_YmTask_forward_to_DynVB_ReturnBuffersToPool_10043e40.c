@@ -14,7 +14,7 @@ void YmTask_YmTask_forward_to_DynVB_ReturnBuffersToPool(uint32_t *param_1, uint3
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032afd4u);
 ;
-      (YmTask_fn_10043f00(XI_CAST(struct YmTask *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    pnx_tail_10043f00_10043e40((uint32_t)(uintptr_t)(XI_CAST(struct YmTask *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

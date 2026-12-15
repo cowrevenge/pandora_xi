@@ -8,8 +8,7 @@ void LobbyThread_forward_indirect(uint32_t in_eax, uint32_t in_ecx, uint32_t in_
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (LobbyThread_forward_indirect_inner_step(in_ecx), 0u);
+    pnx_tail_1024c210_102468b0((uint32_t)(uintptr_t)(in_ecx));
     return;
       return;
 /* COW_LIFTED END */

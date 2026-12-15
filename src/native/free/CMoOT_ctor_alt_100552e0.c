@@ -11,7 +11,7 @@ void CMoOT_ctor_alt(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032b6f4u);
 ;
-      (CMoOT_free_buffer(in_ecx, 0u, 0u), 0u);
+    pnx_tail_100553a0_100552e0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

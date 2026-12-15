@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void send_0x119_emote_list_wrapper(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_100fd580_10099700(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3);

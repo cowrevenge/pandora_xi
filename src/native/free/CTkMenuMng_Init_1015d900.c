@@ -51,7 +51,7 @@ void CTkMenuMng_Init(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32
 ;
       *(uint8_t *)((char *)(param_1) + 182u) = (uint8_t)(0xff);
 ;
-      (CTkMenuMng_ZoneInit(XI_CAST(uint32_t *, in_ecx)), 0u);
+    pnx_tail_1015d9a0_1015d900((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

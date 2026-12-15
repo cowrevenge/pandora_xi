@@ -14,7 +14,7 @@ void forward_to_ZoneMap_FreeDbgBoxList_stub(uint32_t *param_1, uint32_t in_eax, 
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033668cu);
 ;
-      (ZoneMap_FreeDbgBoxList(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    pnx_tail_10174a60_10171920((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

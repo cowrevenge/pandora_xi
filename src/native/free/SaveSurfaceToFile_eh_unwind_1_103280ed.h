@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void SaveSurfaceToFile_eh_unwind_1(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_102e1021_103280ed(uint32_t a0, uint32_t a1, uint32_t a2);

@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void rect_clear_on_static_object_h(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_10257880_101529c0(uint32_t a0);

@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void CCmdQueue_dtor_eh_unwind_3(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10265bb0_10327fb1(uint32_t a0);

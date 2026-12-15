@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void CDynamicOutputPin_change_media_type_eh_unwind(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_102658f0_10327cd0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3);

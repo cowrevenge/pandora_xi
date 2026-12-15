@@ -8,8 +8,7 @@ void CBaseMediaFilter_dtor_eh_unwind(uint32_t in_eax, uint32_t in_ecx, uint32_t 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CBaseObject_dtor_from_outer_ptr(XI_CAST(unsigned char *, in_ecx)), 0u);
+    pnx_tail_102614c0_10327890((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

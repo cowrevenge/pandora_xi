@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void DmsgText_Clear_on_static_object(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_10257b80_10076790(uint32_t a0);

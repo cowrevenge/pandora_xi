@@ -11,7 +11,7 @@ void forward_to_CTkDrawMessageWindow_dtor_stub(uint32_t *param_1, uint32_t in_ea
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10335470u);
 ;
-      (CTkDrawMessageWindow_dtor(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u), 0u);
+    pnx_tail_10161fb0_10161c10((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

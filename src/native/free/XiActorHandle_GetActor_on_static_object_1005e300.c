@@ -10,8 +10,7 @@ void XiActorHandle_GetActor_on_static_object(uint32_t in_eax, uint32_t in_edx)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    pnx_tail_10081550_1005e300((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0x1047d600u)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

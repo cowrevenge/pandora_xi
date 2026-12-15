@@ -13,7 +13,7 @@ void menu_cmbhwin_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10339298u);
 ;
-      (menu_cmbhwin_fn_101ebe70(XI_CAST(struct menu_cmbhwin *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    pnx_tail_101ebe70_101e2b50((uint32_t)(uintptr_t)(XI_CAST(struct menu_cmbhwin *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

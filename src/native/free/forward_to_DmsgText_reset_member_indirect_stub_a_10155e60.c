@@ -11,7 +11,7 @@ void forward_to_DmsgText_reset_member_indirect_stub_a(uint32_t *param_1, uint32_
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10335180u);
 ;
-      (DmsgText_reset_member_indirect(XI_CAST(uint32_t *, in_ecx)), 0u);
+    pnx_tail_10258620_10155e60((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

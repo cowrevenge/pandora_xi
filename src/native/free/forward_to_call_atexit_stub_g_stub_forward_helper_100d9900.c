@@ -9,8 +9,7 @@ void forward_to_call_atexit_stub_g_stub_forward_helper(uint32_t in_eax, uint32_t
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (forward_to_call_atexit_stub_g_stub_forward_helper_call_helper_helper(0x1048fe10u, 0u, 0u, &pnx_callee_eax), 0u);
+    pnx_tail_100da680_100d9900((uint32_t)(uintptr_t)(0x1048fe10u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

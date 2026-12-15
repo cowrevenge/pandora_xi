@@ -12,7 +12,7 @@ void FsTextInput_fn_101b40c0(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx
 
     *(uint32_t *)((char *)(param_1) + 61736u) = (uint32_t)(0);
 ;
-      (menu_fep_close(XI_CAST(uint32_t *, in_ecx), 0u, 0u, &pnx_callee_eax), 0u);
+    pnx_tail_101b7eb0_101b40c0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

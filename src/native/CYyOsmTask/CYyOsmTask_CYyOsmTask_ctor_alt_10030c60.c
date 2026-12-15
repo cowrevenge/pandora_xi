@@ -12,7 +12,7 @@ void CYyOsmTask_CYyOsmTask_ctor_alt(uint32_t *param_1, uint32_t in_eax, uint32_t
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032a7f8u);
 ;
-      (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(XI_CAST(struct CYyOsmTask *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+    pnx_tail_10030da0_10030c60((uint32_t)(uintptr_t)(XI_CAST(struct CYyOsmTask *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

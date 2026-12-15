@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void ActorHandle_Constructor_on_static_object_a(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_100814a0_10081780(uint32_t a0);

@@ -9,8 +9,7 @@ void YkCommon_Clear_on_static_object(uint32_t in_eax, uint32_t in_edx)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (YkCommon_Clear(0x10489948u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    pnx_tail_101c8070_100bd730((uint32_t)(uintptr_t)(0x10489948u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

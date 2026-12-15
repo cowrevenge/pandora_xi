@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void FDtHistIter_dtor(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_101122b0_1010f340(uint32_t a0);

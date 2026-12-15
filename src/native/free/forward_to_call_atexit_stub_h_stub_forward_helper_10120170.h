@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void forward_to_call_atexit_stub_h_stub_forward_helper(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_101201a0_10120170(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);

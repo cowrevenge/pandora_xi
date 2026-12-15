@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void Camera_BuildProjection(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_10015490_10015480(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7);

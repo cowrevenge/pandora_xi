@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void CRendererInputPin_EndOfStream_eh_unwind_1(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_1025e8c0_103277d8(uint32_t a0);

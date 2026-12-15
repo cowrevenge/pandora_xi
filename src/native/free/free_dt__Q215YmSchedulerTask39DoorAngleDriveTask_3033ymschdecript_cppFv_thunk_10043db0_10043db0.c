@@ -9,8 +9,7 @@ void free_dt__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_thu
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CMoSchOp0DTask_ScalarDeletingDtor(in_ecx, in_edx, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    pnx_tail_10043a90_10043db0((uint32_t)(uintptr_t)(in_ecx), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax));
     return;
       return;
 /* COW_LIFTED END */

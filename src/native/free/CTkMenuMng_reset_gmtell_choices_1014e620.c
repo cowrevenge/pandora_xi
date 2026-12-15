@@ -16,7 +16,7 @@ void CTkMenuMng_reset_gmtell_choices(uint32_t *param_1, uint32_t in_eax, uint32_
 
     *(uint16_t *)((char *)(param_1) + 1352u) = (uint16_t)(0xffff);
 ;
-      (menu_query_fn_1014def0(XI_CAST(struct menu_query *, in_ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+    pnx_tail_1014def0_1014e620((uint32_t)(uintptr_t)(XI_CAST(struct menu_query *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

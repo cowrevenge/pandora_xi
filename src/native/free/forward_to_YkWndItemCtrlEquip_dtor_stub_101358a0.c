@@ -11,7 +11,7 @@ void forward_to_YkWndItemCtrlEquip_dtor_stub(uint32_t *param_1, uint32_t in_eax,
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10333898u);
 ;
-      (YkWndItemCtrlEquip_dtor(XI_CAST(uint32_t *, in_ecx), 0u, 0u, 0u), 0u);
+    pnx_tail_101315b0_101358a0((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

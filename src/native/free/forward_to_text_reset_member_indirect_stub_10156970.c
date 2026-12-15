@@ -11,7 +11,7 @@ void forward_to_text_reset_member_indirect_stub(uint32_t *param_1, uint32_t in_e
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x103351d8u);
 ;
-      (text_reset_member_indirect(XI_CAST(uint32_t *, in_ecx)), 0u);
+    pnx_tail_10258a10_10156970((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, in_ecx)));
     return;
       return;
 /* COW_LIFTED END */

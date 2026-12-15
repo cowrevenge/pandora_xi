@@ -11,7 +11,7 @@ void CEnv_ctor_alt(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10329a9cu);
 ;
-      (CEnv_Nop(), 0u);
+    pnx_tail_1000d620_1000d3d0();
     return;
       return;
 /* COW_LIFTED END */

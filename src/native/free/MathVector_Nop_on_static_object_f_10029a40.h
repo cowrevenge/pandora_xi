@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void MathVector_Nop_on_static_object_f(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_100279a0_10029a40();

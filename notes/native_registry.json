@@ -1536,6 +1536,7 @@
   "name": "Gfx_SetAspectIndex",
   "ret": "void",
   "self": false,
+  "tail_seam": "10002e80",
   "typed_class": false,
   "untyped_self": false
  },
@@ -2015,6 +2016,7 @@
   "name": "Gfx_ResetObject",
   "ret": "void",
   "self": false,
+  "tail_seam": "10003700",
   "typed_class": false,
   "untyped_self": false
  },
@@ -2033,6 +2035,7 @@
   "name": "DebugOverlay_Draw",
   "ret": "void",
   "self": false,
+  "tail_seam": "10003710",
   "typed_class": false,
   "untyped_self": false
  },
@@ -4169,6 +4172,7 @@
   "name": "KO_MapLocation_fn_10009720",
   "ret": "void",
   "self": false,
+  "tail_seam": "100035b0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -6212,6 +6216,7 @@
   "name": "CEnv_ctor_alt",
   "ret": "void",
   "self": false,
+  "tail_seam": "1000d620",
   "typed_class": false,
   "untyped_self": false
  },
@@ -7551,6 +7556,7 @@
   "name": "MathVector_ReturnThis_on_static_object_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -7587,6 +7593,7 @@
   "name": "MathVector_Nop_on_static_object_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "100279a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -9764,6 +9771,7 @@
   "name": "Camera_BuildProjection",
   "ret": "void",
   "self": false,
+  "tail_seam": "10015490",
   "typed_class": false,
   "untyped_self": false
  },
@@ -10926,6 +10934,7 @@
   "name": "NT_SYS_Proc_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "100daf30",
   "typed_class": false,
   "untyped_self": false
  },
@@ -13901,6 +13910,7 @@
   "name": "CXiTimer_CXiTimer_ctor_alt_wrapper",
   "ret": "void",
   "self": false,
+  "tail_seam": "10019270",
   "typed_class": true,
   "untyped_self": false
  },
@@ -14099,6 +14109,7 @@
   "name": "CXiTimerLow_ctor_alt",
   "ret": "void",
   "self": false,
+  "tail_seam": "10019270",
   "typed_class": false,
   "untyped_self": false
  },
@@ -14787,6 +14798,7 @@
   "name": "KzFQuat_empty_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "10032a70",
   "typed_class": false,
   "untyped_self": false
  },
@@ -15243,6 +15255,7 @@
   "name": "KzMotionQueList_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "1001b140",
   "typed_class": false,
   "untyped_self": false
  },
@@ -15769,6 +15782,7 @@
   "name": "KzQue_ctor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "100196e0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -17452,6 +17466,7 @@
   "name": "YmCameraManager_YmCameraManager_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "100279a0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -23861,6 +23876,7 @@
   "name": "MathVector_ReturnThis_on_static_object_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -23897,6 +23913,7 @@
   "name": "MathVector_Nop_on_static_object_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "100279a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -23932,6 +23949,7 @@
   "name": "MathVector_ReturnThis_on_static_object_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -23968,6 +23986,7 @@
   "name": "MathVector_Nop_on_static_object_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "100279a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -24003,6 +24022,7 @@
   "name": "MathVector_ReturnThis_on_static_object_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -24039,6 +24059,7 @@
   "name": "MathVector_Nop_on_static_object_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "100279a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -24088,6 +24109,7 @@
   "name": "MathVector_ReturnThis_on_static_object_e",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -24124,6 +24146,7 @@
   "name": "MathVector_Nop_on_static_object_e",
   "ret": "void",
   "self": false,
+  "tail_seam": "100279a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -24173,6 +24196,7 @@
   "name": "MathVector_ReturnThis_on_static_object_f",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -24209,6 +24233,7 @@
   "name": "MathVector_Nop_on_static_object_f",
   "ret": "void",
   "self": false,
+  "tail_seam": "100279a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -24754,6 +24779,7 @@
   "name": "forward_to_MotionQueList_ProcessAll_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "1001a3e0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -27186,6 +27212,7 @@
   "name": "CYyOsmTask_CYyOsmTask_ctor_alt",
   "ret": "void",
   "self": false,
+  "tail_seam": "10030da0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -28046,6 +28073,7 @@
   "name": "MathVector_ReturnThis_on_static_object_g",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -28117,6 +28145,7 @@
   "name": "MathVector_ReturnThis_on_static_object_h",
   "ret": "void",
   "self": false,
+  "tail_seam": "10027990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -33121,6 +33150,7 @@
   "name": "TexMgr_Enqueue",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003ab40",
   "typed_class": false,
   "untyped_self": false
  },
@@ -34878,6 +34908,7 @@
   "name": "YmCameraTask_GetRuntimeClass_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003cc70",
   "typed_class": false,
   "untyped_self": false
  },
@@ -34896,6 +34927,7 @@
   "name": "YmCameraTask_SetMultiTexAlpha_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003d010",
   "typed_class": false,
   "untyped_self": false
  },
@@ -37130,6 +37162,7 @@
   "name": "CMoD3mElem_Dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10044970",
   "typed_class": false,
   "untyped_self": false
  },
@@ -37776,6 +37809,7 @@
   "name": "CMoOtTask_SetMultiTexAlpha",
   "ret": "void",
   "self": false,
+  "tail_seam": "100425f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -38658,6 +38692,7 @@
   "name": "free_dt__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_thunk_10043db0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10043a90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -38676,6 +38711,7 @@
   "name": "free_dt__Q215YmSchedulerTask39DoorSlideDriveTask_3034ymschdecript_cppFv_thunk_10043dc0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10043c90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -38766,6 +38802,7 @@
   "name": "YmTask_YmTask_forward_to_DynVB_ReturnBuffersToPool",
   "ret": "void",
   "self": false,
+  "tail_seam": "10043f00",
   "typed_class": true,
   "untyped_self": false
  },
@@ -44774,6 +44811,7 @@
   "name": "YmGenerater_SetColor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10047fe0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -44818,6 +44856,7 @@
   "name": "YmElem_DisintegrateByBBX",
   "ret": "void",
   "self": false,
+  "tail_seam": "10053840",
   "typed_class": false,
   "untyped_self": false
  },
@@ -45130,6 +45169,7 @@
   "name": "YmLfdElem_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10044970",
   "typed_class": false,
   "untyped_self": false
  },
@@ -45478,6 +45518,7 @@
   "name": "CMoOT_ctor_alt",
   "ret": "void",
   "self": false,
+  "tail_seam": "100553a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -47145,6 +47186,7 @@
   "name": "YmSchedulerTask_YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit",
   "ret": "void",
   "self": false,
+  "tail_seam": "10069b60",
   "typed_class": true,
   "untyped_self": false
  },
@@ -47637,6 +47679,7 @@
   "name": "YmSchedulerTask_YmSchedulerTask_GetCaster_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003b6d0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -47655,6 +47698,7 @@
   "name": "YmSchedulerTask_YmSchedulerTask_GetTarget_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003b700",
   "typed_class": true,
   "untyped_self": false
  },
@@ -48579,6 +48623,7 @@
   "name": "XiActorHandle_GetActor_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "10081550",
   "typed_class": false,
   "untyped_self": false
  },
@@ -51658,6 +51703,7 @@
   "name": "YmSchedulerTask_GetCaster_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003b6d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -51758,6 +51804,7 @@
   "name": "YmSchedulerTask_GetCaster_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003b6d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -51872,6 +51919,7 @@
   "name": "YmSchedulerTask_GetCaster_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003b6d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -51981,6 +52029,7 @@
   "name": "forward_to_YmAttachments_GetCaster_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "1003b6d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53386,6 +53435,7 @@
   "name": "free_dt__Q215YmSchedulerTask36LockActorStatus_3052ymschdecript_cppFv_thunk_10062f60",
   "ret": "void",
   "self": false,
+  "tail_seam": "100602d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53450,6 +53500,7 @@
   "name": "ActorColorDriveTask_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "1005f990",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53611,6 +53662,7 @@
   "name": "forward_to___dt__Q215YmSchedulerTask38EffectScrollActor_2635ymschdecript_cppFv_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "1005fe30",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53684,6 +53736,7 @@
   "name": "free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_thunk_10063020",
   "ret": "void",
   "self": false,
+  "tail_seam": "10061010",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53788,6 +53841,7 @@
   "name": "free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070",
   "ret": "void",
   "self": false,
+  "tail_seam": "100608b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53892,6 +53946,7 @@
   "name": "LockColorDriveTask_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "1005f3f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53954,6 +54009,7 @@
   "name": "free_dt__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv_thunk_100630e0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10060190",
   "typed_class": false,
   "untyped_self": false
  },
@@ -53998,6 +54054,7 @@
   "name": "LockConstrainDriveTask_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "1005f660",
   "typed_class": false,
   "untyped_self": false
  },
@@ -54102,6 +54159,7 @@
   "name": "PathDriveActorTask_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "1005f2c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -54300,6 +54358,7 @@
   "name": "YmSpline_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10063550",
   "typed_class": false,
   "untyped_self": false
  },
@@ -55846,6 +55905,7 @@
   "name": "gcPMsgDbg_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "1006ba30",
   "typed_class": false,
   "untyped_self": false
  },
@@ -58361,6 +58421,7 @@
   "name": "forward_to_CDx_PushRenderTarget_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10009e20",
   "typed_class": false,
   "untyped_self": false
  },
@@ -58724,6 +58785,7 @@
   "name": "Gfx_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "1006a9d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -63734,6 +63796,7 @@
   "name": "YmTask_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "100747c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -66702,6 +66765,7 @@
   "name": "YmResource_SetDistAmount",
   "ret": "void",
   "self": false,
+  "tail_seam": "10071180",
   "typed_class": false,
   "untyped_self": false
  },
@@ -66720,6 +66784,7 @@
   "name": "YmScheduler_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10071c60",
   "typed_class": false,
   "untyped_self": false
  },
@@ -67273,6 +67338,7 @@
   "name": "YmSchedulerTask_fn_10074a10",
   "ret": "void",
   "self": false,
+  "tail_seam": "10075120",
   "typed_class": true,
   "untyped_self": false
  },
@@ -68586,6 +68652,7 @@
   "name": "DmsgText_Clear_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257b80",
   "typed_class": false,
   "untyped_self": false
  },
@@ -68621,6 +68688,7 @@
   "name": "file_buffer_release_data_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257b40",
   "typed_class": false,
   "untyped_self": false
  },
@@ -74979,6 +75047,7 @@
   "name": "ActorHandle_Constructor_on_static_object_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "100814a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -75032,6 +75101,7 @@
   "name": "KzCibCollect_ctor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10022230",
   "typed_class": false,
   "untyped_self": false
  },
@@ -76836,6 +76906,7 @@
   "name": "XiActor_SetTarget",
   "ret": "void",
   "self": false,
+  "tail_seam": "100814f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -81717,6 +81788,7 @@
   "name": "YmResource_fn_10085d80",
   "ret": "void",
   "self": false,
+  "tail_seam": "10084f70",
   "typed_class": true,
   "untyped_self": false
  },
@@ -82404,6 +82476,7 @@
   "name": "EventTargetCancel",
   "ret": "void",
   "self": false,
+  "tail_seam": "101590a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -86037,6 +86110,7 @@
   "name": "XiAtelBuff_CopyAllSPos",
   "ret": "void",
   "self": false,
+  "tail_seam": "10092c20",
   "typed_class": false,
   "untyped_self": false
  },
@@ -89696,6 +89770,7 @@
   "name": "send_0x10F_currencies_1_wrapper",
   "ret": "void",
   "self": false,
+  "tail_seam": "100fd520",
   "typed_class": false,
   "untyped_self": false
  },
@@ -89714,6 +89789,7 @@
   "name": "send_0x115_currencies_2_wrapper",
   "ret": "void",
   "self": false,
+  "tail_seam": "100fd550",
   "typed_class": false,
   "untyped_self": false
  },
@@ -89825,6 +89901,7 @@
   "name": "send_0x119_emote_list_wrapper",
   "ret": "void",
   "self": false,
+  "tail_seam": "100fd580",
   "typed_class": false,
   "untyped_self": false
  },
@@ -90233,6 +90310,7 @@
   "name": "CodeCHOCOBO_7XiEventFv_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "1009ac20",
   "typed_class": false,
   "untyped_self": false
  },
@@ -96063,6 +96141,7 @@
   "name": "XiSkeletonActor_dtor_thunk_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "100d73d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -96340,6 +96419,7 @@
   "name": "XiControlActor_fn_100a5660",
   "ret": "void",
   "self": false,
+  "tail_seam": "100814a0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -96411,6 +96491,7 @@
   "name": "XiControlActor_fn_100a56b0",
   "ret": "void",
   "self": false,
+  "tail_seam": "100814a0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -96482,6 +96563,7 @@
   "name": "XiControlActor_XiControlActor_construct_static_XiControlActor_compute",
   "ret": "void",
   "self": false,
+  "tail_seam": "100a5730",
   "typed_class": true,
   "untyped_self": false
  },
@@ -96517,6 +96599,7 @@
   "name": "XiControlActor_XiControlActor_set_timer_const_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "100a5760",
   "typed_class": true,
   "untyped_self": false
  },
@@ -98943,6 +99026,7 @@
   "name": "XiActor_GetMultiTexAlpha_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "100a9db0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -99206,6 +99290,7 @@
   "name": "XiDancerActor_dtor_thunk_100ab290",
   "ret": "void",
   "self": false,
+  "tail_seam": "100ab810",
   "typed_class": false,
   "untyped_self": false
  },
@@ -99340,6 +99425,7 @@
   "name": "XiDancerActor_dtor_thunk_100ab440",
   "ret": "void",
   "self": false,
+  "tail_seam": "100ab810",
   "typed_class": false,
   "untyped_self": false
  },
@@ -99525,6 +99611,7 @@
   "name": "XiDancerActor_dtor_thunk_100ab6b0",
   "ret": "void",
   "self": false,
+  "tail_seam": "100ab810",
   "typed_class": false,
   "untyped_self": false
  },
@@ -100351,6 +100438,7 @@
   "name": "YmResource_fn_100ac300",
   "ret": "void",
   "self": false,
+  "tail_seam": "100abe80",
   "typed_class": true,
   "untyped_self": false
  },
@@ -107933,6 +108021,7 @@
   "name": "YkCommon_Clear_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c8070",
   "typed_class": false,
   "untyped_self": false
  },
@@ -107968,6 +108057,7 @@
   "name": "YkCommon_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c8050",
   "typed_class": false,
   "untyped_self": false
  },
@@ -108004,6 +108094,7 @@
   "name": "XiEvent_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "100bd7b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -116150,6 +116241,7 @@
   "name": "XiSkeletonActor_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "100c5c00",
   "typed_class": false,
   "untyped_self": false
  },
@@ -117340,6 +117432,7 @@
   "name": "forward_to_call_atexit_stub_g_stub_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "100da680",
   "typed_class": false,
   "untyped_self": false
  },
@@ -154693,6 +154786,7 @@
   "name": "FDtCondition_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "101090a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -156997,6 +157091,7 @@
   "name": "GNString_dtor_thunk_1010ea00",
   "ret": "void",
   "self": false,
+  "tail_seam": "101090a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -157179,6 +157274,7 @@
   "name": "FDtHistIter_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "101122b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -157325,6 +157421,7 @@
   "name": "FDtHistIter_IsDone",
   "ret": "void",
   "self": false,
+  "tail_seam": "10112420",
   "typed_class": false,
   "untyped_self": false
  },
@@ -157922,6 +158019,7 @@
   "name": "FDtLink_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10112520",
   "typed_class": false,
   "untyped_self": false
  },
@@ -159048,6 +159146,7 @@
   "name": "FDtDataSet_FDtDataSet_forward_to_FDtQuestionNode_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10110ca0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -163877,6 +163976,7 @@
   "name": "forward_to_CTkMenuCtrlData_SetButtonHelp_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "101186a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -167142,6 +167242,7 @@
   "name": "NetCellFont_MeasureTextWidthFwd",
   "ret": "void",
   "self": false,
+  "tail_seam": "1011d440",
   "typed_class": false,
   "untyped_self": false
  },
@@ -168521,6 +168622,7 @@
   "name": "forward_to_call_atexit_stub_h_stub_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "101201a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -168556,6 +168658,7 @@
   "name": "color_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "101201f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -172241,6 +172344,7 @@
   "name": "CTkMenuMng_has_active_focus_menu_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "1015edb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -179719,6 +179823,7 @@
   "name": "YkWndItemCtrlEquip_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -182107,6 +182212,7 @@
   "name": "forward_to_YkWndItemCtrlEquip_dtor_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "101315b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -183794,6 +183900,7 @@
   "name": "CTkFullLog_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -184264,6 +184371,7 @@
   "name": "menu_fulllog_fn_101389b0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": true,
   "untyped_self": false
  },
@@ -185181,6 +185289,7 @@
   "name": "forward_to_CTkObject_dtor_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -185222,6 +185331,7 @@
   "name": "AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk_inner_step",
   "ret": "void",
   "self": false,
+  "tail_seam": "1013a010",
   "typed_class": false,
   "untyped_self": false
  },
@@ -185710,6 +185820,7 @@
   "name": "CTkItemCtrl_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -185976,6 +186087,7 @@
   "name": "forward_to_CTkObject_dtor_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -186116,6 +186228,7 @@
   "name": "menu_iteminfo_fn_1013aab0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": true,
   "untyped_self": false
  },
@@ -186228,6 +186341,7 @@
   "name": "menu_itemyinf_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -188408,6 +188522,7 @@
   "name": "forward_to_CTkObject_dtor_stub_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -190697,6 +190812,7 @@
   "name": "CTkMenuWind_forward_indirect_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "100fd4f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -193048,6 +193164,7 @@
   "name": "menu_level_fn_101446e0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": true,
   "untyped_self": false
  },
@@ -194130,6 +194247,7 @@
   "name": "OkNoticeMenu_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -195837,6 +195955,7 @@
   "name": "forward_to_YkWndPartySolo1_dtor_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "101f6870",
   "typed_class": false,
   "untyped_self": false
  },
@@ -196685,6 +196804,7 @@
   "name": "forward_to_YkWndPartySolo1_dtor_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "101f6870",
   "typed_class": false,
   "untyped_self": false
  },
@@ -197083,6 +197203,7 @@
   "name": "forward_to_YkWndPartySolo1_dtor_stub_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "101f6870",
   "typed_class": false,
   "untyped_self": false
  },
@@ -197385,6 +197506,7 @@
   "name": "menu_jbpcat_forward",
   "ret": "void",
   "self": false,
+  "tail_seam": "1014b0d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -197706,6 +197828,7 @@
   "name": "forward_to_YkWndPartySolo1_dtor_stub_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "101f6870",
   "typed_class": false,
   "untyped_self": false
  },
@@ -197971,6 +198094,7 @@
   "name": "forward_to_YkWndPartySolo1_dtor_stub_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "101f6870",
   "typed_class": false,
   "untyped_self": false
  },
@@ -200122,6 +200246,7 @@
   "name": "CTkMenuMng_reset_gmtell_choices",
   "ret": "void",
   "self": false,
+  "tail_seam": "1014def0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -202870,6 +202995,7 @@
   "name": "rect_clear_on_static_object_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -202942,6 +203068,7 @@
   "name": "rect_clear_on_static_object_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203014,6 +203141,7 @@
   "name": "rect_clear_on_static_object_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203067,6 +203195,7 @@
   "name": "rect_clear_on_static_object_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203137,6 +203266,7 @@
   "name": "rect_clear_on_static_object_e",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203210,6 +203340,7 @@
   "name": "rect_clear_on_static_object_f",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203280,6 +203411,7 @@
   "name": "rect_clear_on_static_object_g",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203351,6 +203483,7 @@
   "name": "rect_clear_on_static_object_h",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203423,6 +203556,7 @@
   "name": "rect_clear_on_static_object_i",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203495,6 +203629,7 @@
   "name": "rect_clear_on_static_object_j",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203569,6 +203704,7 @@
   "name": "rect_clear_on_static_object_k",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203643,6 +203779,7 @@
   "name": "rect_clear_on_static_object_l",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203714,6 +203851,7 @@
   "name": "rect_clear_on_static_object_m",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203784,6 +203922,7 @@
   "name": "rect_clear_on_static_object_n",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203858,6 +203997,7 @@
   "name": "rect_clear_on_static_object_o",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -203932,6 +204072,7 @@
   "name": "rect_clear_on_static_object_p",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204001,6 +204142,7 @@
   "name": "rect_clear_on_static_object_q",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204070,6 +204212,7 @@
   "name": "rect_clear_on_static_object_r",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204142,6 +204285,7 @@
   "name": "rect_clear_on_static_object_s",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204216,6 +204360,7 @@
   "name": "rect_clear_on_static_object_t",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204293,6 +204438,7 @@
   "name": "rect_clear_on_static_object_u",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204367,6 +204513,7 @@
   "name": "rect_clear_on_static_object_v",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204437,6 +204584,7 @@
   "name": "rect_clear_on_static_object_w",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204508,6 +204656,7 @@
   "name": "rect_clear_on_static_object_x",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204581,6 +204730,7 @@
   "name": "rect_clear_on_static_object_y",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204653,6 +204803,7 @@
   "name": "rect_clear_on_static_object_z",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -204799,6 +204950,7 @@
   "name": "construct_static_rect_clear_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -205566,6 +205718,7 @@
   "name": "TargetMenu_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "10154040",
   "typed_class": false,
   "untyped_self": false
  },
@@ -205995,6 +206148,7 @@
   "name": "forward_to_DmsgText_reset_member_indirect_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258620",
   "typed_class": false,
   "untyped_self": false
  },
@@ -206548,6 +206702,7 @@
   "name": "forward_to_DmsgTextSubD_reset_member_indirect_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258850",
   "typed_class": false,
   "untyped_self": false
  },
@@ -207899,6 +208054,7 @@
   "name": "forward_to_DmsgText_reset_member_indirect_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258620",
   "typed_class": false,
   "untyped_self": false
  },
@@ -208465,6 +208621,7 @@
   "name": "forward_to_DmsgTextSubD_reset_member_indirect_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258850",
   "typed_class": false,
   "untyped_self": false
  },
@@ -208869,6 +209026,7 @@
   "name": "forward_to_text_reset_member_indirect_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258a10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -209208,6 +209366,7 @@
   "name": "forward_to_DmsgTextSubH_reset_member_indirect_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258bd0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -211805,6 +211964,7 @@
   "name": "TargetMenu_Init_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "1015af80",
   "typed_class": false,
   "untyped_self": false
  },
@@ -211840,6 +212000,7 @@
   "name": "TargetMenu_forward_indirect_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "1015af60",
   "typed_class": false,
   "untyped_self": false
  },
@@ -213181,6 +213342,7 @@
   "name": "CTkItemData_ctor_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "1015d890",
   "typed_class": false,
   "untyped_self": false
  },
@@ -213216,6 +213378,7 @@
   "name": "CTkMenuMng_dtor_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "1015d8e0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -213316,6 +213479,7 @@
   "name": "CTkMenuMng_Init",
   "ret": "void",
   "self": false,
+  "tail_seam": "1015d9a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -216344,6 +216508,7 @@
   "name": "forward_to_CTkMenuResource_dtor_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c7fd0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -216617,6 +216782,7 @@
   "name": "forward_to_CTkMenuResource_dtor_stub_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c7fd0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -217041,6 +217207,7 @@
   "name": "CTkDrawMessageWindow_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10161fb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -217276,6 +217443,7 @@
   "name": "forward_to_CTkDrawMessageWindow_dtor_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10161fb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -217450,6 +217618,7 @@
   "name": "CTkDrawMessageWindow_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -219281,6 +219450,7 @@
   "name": "pol_viewer_api_slot_73c_wrapper",
   "ret": "void",
   "self": false,
+  "tail_seam": "1031091e",
   "typed_class": false,
   "untyped_self": false
  },
@@ -221123,6 +221293,7 @@
   "name": "forward_to_ZoneMap_ReleaseBuffers_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10167950",
   "typed_class": false,
   "untyped_self": false
  },
@@ -223012,6 +223183,7 @@
   "name": "forward_to_ZoneMap_FreeDbgBoxList_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10174a60",
   "typed_class": false,
   "untyped_self": false
  },
@@ -223718,6 +223890,7 @@
   "name": "YmResource_dtor_thunk_10176ec0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10071de0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -224508,6 +224681,7 @@
   "name": "GetIndoorPos_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10173ae0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -225723,6 +225897,7 @@
   "name": "VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id",
   "ret": "void",
   "self": false,
+  "tail_seam": "101747f0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -225741,6 +225916,7 @@
   "name": "VCalibrate2_VCalibrate2_forward_for_XiEvent_CodeHitTestRect",
   "ret": "void",
   "self": false,
+  "tail_seam": "10174830",
   "typed_class": true,
   "untyped_self": false
  },
@@ -226440,6 +226616,7 @@
   "name": "ZoneRectHitCk_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10175910",
   "typed_class": false,
   "untyped_self": false
  },
@@ -226458,6 +226635,7 @@
   "name": "ZoneRectHitCk2_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10175bb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -226494,6 +226672,7 @@
   "name": "MapRectHitCk2_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "101760f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -226530,6 +226709,7 @@
   "name": "LiftRectHitCk_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10176620",
   "typed_class": false,
   "untyped_self": false
  },
@@ -226820,6 +227000,7 @@
   "name": "VCalibrate2_fn_10181a60",
   "ret": "void",
   "self": false,
+  "tail_seam": "10168f40",
   "typed_class": true,
   "untyped_self": false
  },
@@ -226890,6 +227071,7 @@
   "name": "VCalibrate2_VCalibrate2_forward_for_CMoRidRes_register_collision_resource",
   "ret": "void",
   "self": false,
+  "tail_seam": "10173c10",
   "typed_class": true,
   "untyped_self": false
  },
@@ -228955,6 +229137,7 @@
   "name": "XiWeather_ctor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "10189400",
   "typed_class": false,
   "untyped_self": false
  },
@@ -230075,6 +230258,7 @@
   "name": "XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018b8e0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -230569,6 +230753,7 @@
   "name": "XiZone_IsReadingExtData",
   "ret": "void",
   "self": false,
+  "tail_seam": "10178780",
   "typed_class": false,
   "untyped_self": false
  },
@@ -230748,6 +230933,7 @@
   "name": "XiDateTime_ctor_thunk_1018bb80",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018bbb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -230765,6 +230951,7 @@
   "name": "XiDateTime_ctor_thunk_1018bba0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018bbb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -233530,6 +233717,7 @@
   "name": "TextInputFilesSubA_deleting_dtor_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018eaa0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -233590,6 +233778,7 @@
   "name": "TextInputFilesSubB_deleting_dtor_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018eaa0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -237710,6 +237899,7 @@
   "name": "FsLanguageConfigMenu_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -239225,6 +239415,7 @@
   "name": "forward_to_CTkObject_dtor_stub_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -239361,6 +239552,7 @@
   "name": "forward_to_CTkObject_dtor_stub_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -239488,6 +239680,7 @@
   "name": "forward_to_FsLanguageConfigEngMenu_dtor_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10196a10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -239696,6 +239889,7 @@
   "name": "forward_to_FsLanguageConfigEngMenu_dtor_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10196a10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -239970,6 +240164,7 @@
   "name": "forward_to_forward_to_FsLanguageConfigEngMenu_dtor_stub_a_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10199770",
   "typed_class": false,
   "untyped_self": false
  },
@@ -240067,6 +240262,7 @@
   "name": "forward_to_forward_to_FsLanguageConfigEngMenu_dtor_stub_a_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10199770",
   "typed_class": false,
   "untyped_self": false
  },
@@ -242866,6 +243062,7 @@
   "name": "forward_to_FsLanguageConfigEngMenu_dtor_stub_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "10196a10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -243186,6 +243383,7 @@
   "name": "forward_to_credits_store_members_indirect_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019e030",
   "typed_class": false,
   "untyped_self": false
  },
@@ -243549,6 +243747,7 @@
   "name": "XiEvent_open_password_window_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019e260",
   "typed_class": false,
   "untyped_self": false
  },
@@ -243966,6 +244165,7 @@
   "name": "FsFepPalette_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -244116,6 +244316,7 @@
   "name": "XiFileBase_ctor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "101be410",
   "typed_class": false,
   "untyped_self": false
  },
@@ -244209,6 +244410,7 @@
   "name": "forward_to_FsFileThreadManager_uninit_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019f7c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -244306,6 +244508,7 @@
   "name": "FsFileThreadManager_FsFileThreadManager_checkFileEvent",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a0d30",
   "typed_class": true,
   "untyped_self": false
  },
@@ -244328,6 +244531,7 @@
   "name": "FsFileThreadManager_FsFileThreadManager_forward_to_FsErrorQueue_getNextError",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a0e30",
   "typed_class": true,
   "untyped_self": false
  },
@@ -244346,6 +244550,7 @@
   "name": "FsFileThreadManager_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a0f30",
   "typed_class": true,
   "untyped_self": false
  },
@@ -244364,6 +244569,7 @@
   "name": "FsFileThreadManager_FsFileThreadManager_cancelAllEvents",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a0cc0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -247765,6 +247971,7 @@
   "name": "FsMPaletteTwoMenu_fn_101a4750",
   "ret": "void",
   "self": false,
+  "tail_seam": "1011a3d0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -248065,6 +248272,7 @@
   "name": "FsMacroEditTwo_FsMacroEditTwo_OnDestroyPrimitive",
   "ret": "void",
   "self": false,
+  "tail_seam": "1011a3d0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -248959,6 +249167,7 @@
   "name": "forward_to_CTkObject_dtor_stub_e",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -249422,6 +249631,7 @@
   "name": "menu_mcresmn_fn_101a6c80",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": true,
   "untyped_self": false
  },
@@ -249797,6 +250007,7 @@
   "name": "forward_to_CTkObject_dtor_stub_f",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -251098,6 +251309,7 @@
   "name": "FsMacroEditTwo_deleting_dtor_adjustor_14",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a4e10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -251116,6 +251328,7 @@
   "name": "FsMacroEditTwo_deleting_dtor_adjustor_1c",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a4e10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -251134,6 +251347,7 @@
   "name": "FsMPaletteOneMenu_FsMPaletteOneMenu_deleting_dtor_adjustor_inner",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a37d0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -251152,6 +251366,7 @@
   "name": "FsMPaletteOneMenu_FsMPaletteOneMenu_deleting_dtor_adjustor_outer",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a37d0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -251170,6 +251385,7 @@
   "name": "FsMPaletteTwoMenu_deleting_dtor_adjustor_14",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a3e50",
   "typed_class": false,
   "untyped_self": false
  },
@@ -251188,6 +251404,7 @@
   "name": "FsMPaletteTwoMenu_deleting_dtor_adjustor_1c",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a3e50",
   "typed_class": false,
   "untyped_self": false
  },
@@ -251206,6 +251423,7 @@
   "name": "FsMacroEditOne_deleting_dtor_adjustor_14",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a4760",
   "typed_class": false,
   "untyped_self": false
  },
@@ -251224,6 +251442,7 @@
   "name": "FsMacroEditOne_deleting_dtor_adjustor_1c",
   "ret": "void",
   "self": false,
+  "tail_seam": "101a4760",
   "typed_class": false,
   "untyped_self": false
  },
@@ -252007,6 +252226,7 @@
   "name": "FsConfig_save_tig_if_dirty_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "101953d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -253301,6 +253521,7 @@
   "name": "FsPreParser__isIndexed",
   "ret": "void",
   "self": false,
+  "tail_seam": "101b72e0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -255457,6 +255678,7 @@
   "name": "FsTextInput_fn_101b40c0",
   "ret": "void",
   "self": false,
+  "tail_seam": "101b7eb0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -257365,6 +257587,7 @@
   "name": "TextInputFiles_ResetBuffer",
   "ret": "void",
   "self": false,
+  "tail_seam": "101b4f90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -257596,6 +257819,7 @@
   "name": "FsTextInput_isIndexed",
   "ret": "void",
   "self": false,
+  "tail_seam": "101acbe0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -257671,6 +257895,7 @@
   "name": "FsTextInput_clearDecidedString",
   "ret": "void",
   "self": false,
+  "tail_seam": "101abbf0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -259092,6 +259317,7 @@
   "name": "forward_to_FsUserData_dtor_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "101b9a00",
   "typed_class": false,
   "untyped_self": false
  },
@@ -259716,6 +259942,7 @@
   "name": "FsWordCategory_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "101badd0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -261351,6 +261578,7 @@
   "name": "forward_to_TextInputFiles_ClearTwoBuffers_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "101bcf30",
   "typed_class": false,
   "untyped_self": false
  },
@@ -263709,6 +263937,7 @@
   "name": "XiFileImpl_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019f950",
   "typed_class": true,
   "untyped_self": false
  },
@@ -263750,6 +263979,7 @@
   "name": "XiFileImpl_finishAll",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019fa40",
   "typed_class": false,
   "untyped_self": false
  },
@@ -264120,6 +264350,7 @@
   "name": "XiFileImpl_cancelAll",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019fa30",
   "typed_class": false,
   "untyped_self": false
  },
@@ -264534,6 +264765,7 @@
   "name": "XiFileImpl_fileThreadStop",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019fa90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -264552,6 +264784,7 @@
   "name": "XiFileImpl_fileThreadResume",
   "ret": "void",
   "self": false,
+  "tail_seam": "1019fab0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -265213,6 +265446,7 @@
   "name": "XiFileManager_dispatchFileSystemError",
   "ret": "void",
   "self": false,
+  "tail_seam": "101beb90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -265537,6 +265771,7 @@
   "name": "XiFileManager_XiFileManager_forward_to_XiFileManager_init_file_thread",
   "ret": "void",
   "self": false,
+  "tail_seam": "101bf8b0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -265877,6 +266112,7 @@
   "name": "XiFileManager_writeScreenShotFileNow",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c09b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -265989,6 +266225,7 @@
   "name": "TextInputFiles_FileMngSubmitPathKind6",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c0fc0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266007,6 +266244,7 @@
   "name": "TextInputFiles_FileMngSubmitPath3F4Kind6",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1090",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266061,6 +266299,7 @@
   "name": "XiFileManager_isReadingFileCB",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c12d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266079,6 +266318,7 @@
   "name": "XiFileManager_fn_101c4a30",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c13a0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266097,6 +266337,7 @@
   "name": "XiFileManager_isReadingUserFile",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1460",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266168,6 +266409,7 @@
   "name": "XiFileManager_isWritingUserFile",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1750",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266186,6 +266428,7 @@
   "name": "XiFileManager_isWritingTempFile",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1820",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266204,6 +266447,7 @@
   "name": "XiFileManager_isWritingSysFile",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c18e0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266240,6 +266484,7 @@
   "name": "XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1a40",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266258,6 +266503,7 @@
   "name": "XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1a50",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266276,6 +266522,7 @@
   "name": "XiFileManager_finishAll",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1b10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266319,6 +266566,7 @@
   "name": "XiFileManager_XiFileManager_forward_for_icon_buffer_alloc",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1be0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266337,6 +266585,7 @@
   "name": "XiFileManager_getSysFileSize",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1c90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266355,6 +266604,7 @@
   "name": "XiFileManager_XiFileManager_forward_j",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1d50",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266373,6 +266623,7 @@
   "name": "XiFileManager_getUserFileSize",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1df0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266391,6 +266642,7 @@
   "name": "XiFileManager_getTempFileSize",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c1ec0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266430,6 +266682,7 @@
   "name": "XiFileManager_XiFileManager_forward_to_TextInputFiles_GetFileSize24",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2030",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266466,6 +266719,7 @@
   "name": "XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c21c0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266526,6 +266780,7 @@
   "name": "XiFileManager_getSysFileStat",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2450",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266579,6 +266834,7 @@
   "name": "XiFileManager_cancelAll",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2670",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266633,6 +266889,7 @@
   "name": "XiFileManager_fn_101c4c50",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2800",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266668,6 +266925,7 @@
   "name": "XiFileManager_sysFileExists",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2840",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266686,6 +266944,7 @@
   "name": "XiFileManager_XiFileManager_forward_o",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2900",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266704,6 +266963,7 @@
   "name": "XiFileManager_XiFileManager_forward_for_album_photo_make_filenames",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c29b0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266761,6 +267021,7 @@
   "name": "XiFileManager_fn_101c4cc0",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2b60",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266779,6 +267040,7 @@
   "name": "XiFileManager_XiFileManager_forward_for_CharMakeProcess",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2c80",
   "typed_class": true,
   "untyped_self": false
  },
@@ -266815,6 +267077,7 @@
   "name": "XiFileManager_touchUserDirectory",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2d90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266833,6 +267096,7 @@
   "name": "XiFileManager_deleteUserDirectory",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2dc0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266853,6 +267117,7 @@
   "name": "XiFileManager_execUserDirectory",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c2e70",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266899,6 +267164,7 @@
   "name": "XiFileManager_fileThreadStop",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c33e0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -266917,6 +267183,7 @@
   "name": "XiFileManager_fileThreadResume",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c33f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -267654,6 +267921,7 @@
   "name": "XiTextInputContext_unlockEnterKey",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c6950",
   "typed_class": false,
   "untyped_self": false
  },
@@ -268966,6 +269234,7 @@
   "name": "CTkMenuResource_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "101c7fe0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -274760,6 +275029,7 @@
   "name": "YkJpeg_YkJpeg_ctor_alt",
   "ret": "void",
   "self": false,
+  "tail_seam": "101d0880",
   "typed_class": true,
   "untyped_self": false
  },
@@ -277375,6 +277645,7 @@
   "name": "YkMyroom_DispAvailableGrid",
   "ret": "void",
   "self": false,
+  "tail_seam": "101cf0a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -277417,6 +277688,7 @@
   "name": "YkMyroom_YkMyroom_GetGridHeight",
   "ret": "void",
   "self": false,
+  "tail_seam": "101cec20",
   "typed_class": true,
   "untyped_self": false
  },
@@ -277458,6 +277730,7 @@
   "name": "YkMyroom_fn_101d5e40",
   "ret": "void",
   "self": false,
+  "tail_seam": "101cec50",
   "typed_class": true,
   "untyped_self": false
  },
@@ -279798,6 +280071,7 @@
   "name": "forward_to_YkWndPartySolo1_dtor_stub_e",
   "ret": "void",
   "self": false,
+  "tail_seam": "101f6870",
   "typed_class": false,
   "untyped_self": false
  },
@@ -286885,6 +287159,7 @@
   "name": "menu_cmbhwin_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "101ebe70",
   "typed_class": false,
   "untyped_self": false
  },
@@ -287453,6 +287728,7 @@
   "name": "forward_to_call_atexit_stub_m_stub_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "101e3320",
   "typed_class": false,
   "untyped_self": false
  },
@@ -287488,6 +287764,7 @@
   "name": "construct_static_ConfirmYesNoMenu_reset_member_indirect_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "101e3360",
   "typed_class": false,
   "untyped_self": false
  },
@@ -288386,6 +288663,7 @@
   "name": "forward_to_CTkObject_dtor_stub_g",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -289068,6 +289346,7 @@
   "name": "YkWndClinkData_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -290732,6 +291011,7 @@
   "name": "YkWndConquestMain_OnInitialUpdatePrimitive",
   "ret": "void",
   "self": false,
+  "tail_seam": "101ee440",
   "typed_class": false,
   "untyped_self": false
  },
@@ -293348,6 +293628,7 @@
   "name": "forward_to_CTkObject_dtor_stub_h",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -306206,6 +306487,7 @@
   "name": "YkWndPartyLeader1_OnOK_step_CloseDrawMenu_inner_step",
   "ret": "void",
   "self": false,
+  "tail_seam": "10202d80",
   "typed_class": false,
   "untyped_self": false
  },
@@ -314905,6 +315187,7 @@
   "name": "YkWndSearchMenuZone_fn_1020f210",
   "ret": "void",
   "self": false,
+  "tail_seam": "1020ee70",
   "typed_class": true,
   "untyped_self": false
  },
@@ -316546,6 +316829,7 @@
   "name": "YkWndYesno_OnDecide_on_static_object",
   "ret": "void",
   "self": false,
+  "tail_seam": "10211370",
   "typed_class": false,
   "untyped_self": false
  },
@@ -317734,6 +318018,7 @@
   "name": "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10214060",
   "typed_class": false,
   "untyped_self": false
  },
@@ -318975,6 +319260,7 @@
   "name": "menu_windowps_fn_10216790",
   "ret": "void",
   "self": false,
+  "tail_seam": "10212760",
   "typed_class": true,
   "untyped_self": false
  },
@@ -318998,6 +319284,7 @@
   "name": "menu_windowps_fn_102167a0",
   "ret": "void",
   "self": false,
+  "tail_seam": "10212aa0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -324171,6 +324458,7 @@
   "name": "forward_to_help_set_member_indirect_a_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "10220e80",
   "typed_class": false,
   "untyped_self": false
  },
@@ -324804,6 +325092,7 @@
   "name": "KaListBox_DisableDrawScroll",
   "ret": "void",
   "self": false,
+  "tail_seam": "10221e50",
   "typed_class": false,
   "untyped_self": false
  },
@@ -324823,6 +325112,7 @@
   "name": "KaListBox_EnableDrawScroll",
   "ret": "void",
   "self": false,
+  "tail_seam": "10221e50",
   "typed_class": false,
   "untyped_self": false
  },
@@ -325602,6 +325892,7 @@
   "name": "SortConfirmMenu_forward_indirect_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "102250c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -325620,6 +325911,7 @@
   "name": "SortConfirmMenu_forward_indirect_a_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "10226e10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -325803,6 +326095,7 @@
   "name": "CTkMenuMng_OnCalc_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "102250f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -326241,6 +326534,7 @@
   "name": "MenuPanels_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "10223980",
   "typed_class": false,
   "untyped_self": false
  },
@@ -326570,6 +326864,7 @@
   "name": "KaMenuAbilitySel_OnInitialUpdatePrimitive",
   "ret": "void",
   "self": false,
+  "tail_seam": "10221ef0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -327357,6 +327652,7 @@
   "name": "menu_abisortw_fn_10225550",
   "ret": "void",
   "self": false,
+  "tail_seam": "102218c0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -327959,6 +328255,7 @@
   "name": "MenuPanels_forward_indirect_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "102261d0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -328232,6 +328529,7 @@
   "name": "CTkMenuMng_OnCalc_forward_helper_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "10226e30",
   "typed_class": false,
   "untyped_self": false
  },
@@ -328292,6 +328590,7 @@
   "name": "menu_abisortw_fn_10226590",
   "ret": "void",
   "self": false,
+  "tail_seam": "102218c0",
   "typed_class": true,
   "untyped_self": false
  },
@@ -329248,6 +329547,7 @@
   "name": "MenuPanels_forward_indirect_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258be0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -329287,6 +329587,7 @@
   "name": "MenuPanels_forward_indirect_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258860",
   "typed_class": false,
   "untyped_self": false
  },
@@ -329327,6 +329628,7 @@
   "name": "MenuPanels_forward_indirect_d",
   "ret": "void",
   "self": false,
+  "tail_seam": "10258930",
   "typed_class": false,
   "untyped_self": false
  },
@@ -331294,6 +331596,7 @@
   "name": "XiEvent_CodeOpenInfoWindow_inner_step",
   "ret": "void",
   "self": false,
+  "tail_seam": "1022a660",
   "typed_class": false,
   "untyped_self": false
  },
@@ -332579,6 +332882,7 @@
   "name": "MenuPanels_forward_indirect_e",
   "ret": "void",
   "self": false,
+  "tail_seam": "1022bdf0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -332900,6 +333204,7 @@
   "name": "KaMenuMagicSel_OnInitialUpdatePrimitive",
   "ret": "void",
   "self": false,
+  "tail_seam": "10221ef0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -334437,6 +334742,7 @@
   "name": "MenuPanelsSubC_OnDrawPrimitive_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "1022edf0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -334823,6 +335129,7 @@
   "name": "forward_to_KaMenuYN_dtor_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "102218c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -337452,6 +337759,7 @@
   "name": "KaBuffEntry_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018d250",
   "typed_class": false,
   "untyped_self": false
  },
@@ -337823,6 +338131,7 @@
   "name": "forward_to_KaMenuYN_dtor_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "102218c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -338146,6 +338455,7 @@
   "name": "forward_to_KaMenuYN_dtor_stub_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "102218c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -340219,6 +340529,7 @@
   "name": "forward_to_CTkObject_dtor_stub_i",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -340647,6 +340958,7 @@
   "name": "CIwPassMenu_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": false,
   "untyped_self": false
  },
@@ -346381,6 +346693,7 @@
   "name": "LobbyThread_forward_indirect",
   "ret": "void",
   "self": false,
+  "tail_seam": "1024c210",
   "typed_class": false,
   "untyped_self": false
  },
@@ -346514,6 +346827,7 @@
   "name": "LobbyThread_forward_indirect_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "102469c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -348470,6 +348784,7 @@
   "name": "JkJobChangeKind_JkJobChangeKind_base_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10126330",
   "typed_class": true,
   "untyped_self": false
  },
@@ -351935,6 +352250,7 @@
   "name": "XiInfo_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "10253360",
   "typed_class": false,
   "untyped_self": false
  },
@@ -356324,6 +356640,7 @@
   "name": "forward_to_XiString_c_str_stub",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018d470",
   "typed_class": false,
   "untyped_self": false
  },
@@ -356459,6 +356776,7 @@
   "name": "forward_to_XiString_c_str_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018d470",
   "typed_class": false,
   "untyped_self": false
  },
@@ -356553,6 +356871,7 @@
   "name": "forward_to_XiString_Assign_cstr_stub_a",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018d430",
   "typed_class": false,
   "untyped_self": false
  },
@@ -356571,6 +356890,7 @@
   "name": "forward_to_XiString_c_str_stub_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018d470",
   "typed_class": false,
   "untyped_self": false
  },
@@ -356779,6 +357099,7 @@
   "name": "DmsgText_GetText14",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018d470",
   "typed_class": false,
   "untyped_self": false
  },
@@ -356999,6 +357320,7 @@
   "name": "forward_to_XiString_c_str_stub_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "1018d470",
   "typed_class": false,
   "untyped_self": false
  },
@@ -357132,6 +357454,7 @@
   "name": "construct_static_rect_clear_stub_b",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -358631,6 +358954,7 @@
   "name": "construct_static_rect_clear_stub_c",
   "ret": "void",
   "self": false,
+  "tail_seam": "10257880",
   "typed_class": false,
   "untyped_self": false
  },
@@ -360050,6 +360374,7 @@
   "name": "FontGlyphCache_dtor_forward_helper",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025c870",
   "typed_class": false,
   "untyped_self": false
  },
@@ -363352,6 +363677,7 @@
   "name": "CBaseVideoRenderer_dtor",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e3a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -448909,6 +449235,7 @@
   "name": "D3DX_start_input_pass_Z",
   "ret": "void",
   "self": false,
+  "tail_seam": "10302f25",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470008,6 +470335,7 @@
   "name": "CBaseRenderer_ctor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102612f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470026,6 +470354,7 @@
   "name": "CBaseRenderer_ctor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "10265bb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470044,6 +470373,7 @@
   "name": "CBaseRenderer_ctor_eh_unwind_2",
   "ret": "void",
   "self": false,
+  "tail_seam": "10265bb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470081,6 +470411,7 @@
   "name": "CBaseRenderer_dtor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102612f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470099,6 +470430,7 @@
   "name": "CBaseRenderer_dtor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "10265bb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470117,6 +470449,7 @@
   "name": "CBaseRenderer_dtor_eh_unwind_2",
   "ret": "void",
   "self": false,
+  "tail_seam": "10265bb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470135,6 +470468,7 @@
   "name": "CBaseRenderer_dtor_eh_unwind_3",
   "ret": "void",
   "self": false,
+  "tail_seam": "10265bb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470153,6 +470487,7 @@
   "name": "CBaseRenderer_dtor_eh_unwind_4",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470171,6 +470506,7 @@
   "name": "CBaseRenderer_dtor_eh_unwind_5",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470189,6 +470525,7 @@
   "name": "CBaseRenderer_dtor_eh_unwind_6",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470224,6 +470561,7 @@
   "name": "CBaseRenderer_GetMediaPositionInterface_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470281,6 +470619,7 @@
   "name": "CBaseRenderer_Stop_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470316,6 +470655,7 @@
   "name": "CBaseRenderer_Pause_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470351,6 +470691,7 @@
   "name": "CBaseRenderer_Run_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470386,6 +470727,7 @@
   "name": "CBaseRenderer_GetPin_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470440,6 +470782,7 @@
   "name": "CBaseRenderer_GetCurrentSample_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470475,6 +470818,7 @@
   "name": "CBaseRenderer_PrepareReceive_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470493,6 +470837,7 @@
   "name": "CBaseRenderer_PrepareReceive_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470528,6 +470873,7 @@
   "name": "CBaseRenderer_Receive_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470546,6 +470892,7 @@
   "name": "CBaseRenderer_Receive_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470564,6 +470911,7 @@
   "name": "CBaseRenderer_Receive_eh_unwind_2",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470582,6 +470930,7 @@
   "name": "CBaseRenderer_Receive_eh_unwind_3",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470617,6 +470966,7 @@
   "name": "CBaseRenderer_ClearPendingSample_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470652,6 +471002,7 @@
   "name": "CBaseRenderer_TimerCallback_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470687,6 +471038,7 @@
   "name": "CBaseRenderer_NotifyEndOfStream_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470722,6 +471074,7 @@
   "name": "CBaseRenderer_StartStreaming_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470792,6 +471145,7 @@
   "name": "CBaseRenderer_SendRepaint_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470827,6 +471181,7 @@
   "name": "CBaseRenderer_OnDisplayChange_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470881,6 +471236,7 @@
   "name": "CRendererInputPin_EndOfStream_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470916,6 +471272,7 @@
   "name": "CRendererInputPin_BeginFlush_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470934,6 +471291,7 @@
   "name": "CRendererInputPin_BeginFlush_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470969,6 +471327,7 @@
   "name": "CRendererInputPin_EndFlush_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -470987,6 +471346,7 @@
   "name": "CRendererInputPin_EndFlush_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471022,6 +471382,7 @@
   "name": "CRendererInputPin_Receive_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471040,6 +471401,7 @@
   "name": "CRendererInputPin_Receive_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471075,6 +471437,7 @@
   "name": "CBaseVideoRenderer_ctor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e3a0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471110,6 +471473,7 @@
   "name": "CBaseVideoRenderer_GetStdDev_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471145,6 +471509,7 @@
   "name": "CBaseMediaFilter_dtor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "102614c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471180,6 +471545,7 @@
   "name": "CCritSec_Unlock_eh_unwind_arg_lock_first",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471198,6 +471564,7 @@
   "name": "CCritSec_Unlock_eh_unwind_arg_lock_second",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471216,6 +471583,7 @@
   "name": "CCritSec_Unlock_eh_unwind_arg_lock_third",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471234,6 +471602,7 @@
   "name": "CBaseFilter_dtor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "102614c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471269,6 +471638,7 @@
   "name": "CBaseFilter_SetSyncSource_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471304,6 +471674,7 @@
   "name": "CBaseFilter_GetSyncSource_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471339,6 +471710,7 @@
   "name": "CBaseFilter_Stop_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471374,6 +471746,7 @@
   "name": "CBaseFilter_Pause_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471409,6 +471782,7 @@
   "name": "CBaseFilter_Run_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471480,6 +471854,7 @@
   "name": "CBaseFilter_FindPin_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471515,6 +471890,7 @@
   "name": "CBaseFilter_JoinFilterGraph_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471690,6 +472066,7 @@
   "name": "CEnumMediaTypes_Next_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1026a140",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471725,6 +472102,7 @@
   "name": "CEnumMediaTypes_Skip_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1026a140",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471760,6 +472138,7 @@
   "name": "CBasePin_ctor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102614c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471778,6 +472157,7 @@
   "name": "CBasePin_ctor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1026a140",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471796,6 +472176,7 @@
   "name": "CBasePin_dtor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102614c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471814,6 +472195,7 @@
   "name": "CBasePin_dtor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1026a140",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471849,6 +472231,7 @@
   "name": "CBasePin_Connect_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471884,6 +472267,7 @@
   "name": "CBasePin_ReceiveConnection_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471919,6 +472303,7 @@
   "name": "CBasePin_Disconnect_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -471954,6 +472339,7 @@
   "name": "CBasePin_ConnectionMediaType_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472025,6 +472411,7 @@
   "name": "CBaseInputPin_dtor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "10262560",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472060,6 +472447,7 @@
   "name": "CBaseInputPin_GetAllocator_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472095,6 +472483,7 @@
   "name": "CBaseInputPin_NotifyAllocator_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472148,6 +472537,7 @@
   "name": "CDynamicOutputPin_ctor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472183,6 +472573,7 @@
   "name": "CDynamicOutputPin_Disconnect_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472218,6 +472609,7 @@
   "name": "CDynamicOutputPin_block_sync_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472291,6 +472683,7 @@
   "name": "CDynamicOutputPin_change_output_format_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1026a140",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472326,6 +472719,7 @@
   "name": "CDynamicOutputPin_change_media_type_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "102658f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472361,6 +472755,7 @@
   "name": "CBaseAllocator_dtor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102614c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472415,6 +472810,7 @@
   "name": "CBaseAllocator_ReleaseBuffer_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472450,6 +472846,7 @@
   "name": "CBaseAllocator_SetNotify_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472485,6 +472882,7 @@
   "name": "CBaseAllocator_Commit_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472520,6 +472918,7 @@
   "name": "CBaseAllocator_Decommit_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472594,6 +472993,7 @@
   "name": "CMemAllocator_Alloc_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472629,6 +473029,7 @@
   "name": "CMemAllocator_dtor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "10264c60",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472683,6 +473084,7 @@
   "name": "CMsgThread_dtor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472718,6 +473120,7 @@
   "name": "CMsgThread_GetThreadMsg_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472823,6 +473226,7 @@
   "name": "CRendererPosPassThru_RegisterMediaTime_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472858,6 +473262,7 @@
   "name": "CRendererPosPassThru_GetMediaTime_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472893,6 +473298,7 @@
   "name": "CDeferredCommand_ctor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102614c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472914,6 +473320,7 @@
   "name": "CDeferredCommand_ctor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "10268c10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472932,6 +473339,7 @@
   "name": "CDeferredCommand_ctor_eh_unwind_2",
   "ret": "void",
   "self": false,
+  "tail_seam": "10266b90",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472967,6 +473375,7 @@
   "name": "CDeferredCommand_dtor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102614c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -472988,6 +473397,7 @@
   "name": "CDeferredCommand_dtor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "10268c10",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473023,6 +473433,7 @@
   "name": "CCmdQueue_ctor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473097,6 +473508,7 @@
   "name": "CCmdQueue_dtor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8b0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473155,6 +473567,7 @@
   "name": "CCmdQueue_dtor_eh_unwind_3",
   "ret": "void",
   "self": false,
+  "tail_seam": "10265bb0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473190,6 +473603,7 @@
   "name": "CCmdQueue_New_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473243,6 +473657,7 @@
   "name": "CCmdQueue_Insert_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473278,6 +473693,7 @@
   "name": "CCmdQueue_Remove_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473313,6 +473729,7 @@
   "name": "CCmdQueue_SetSyncSource_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473348,6 +473765,7 @@
   "name": "CCmdQueue_Run_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473419,6 +473837,7 @@
   "name": "CCmdQueue_GetDueCommand_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473454,6 +473873,7 @@
   "name": "CCmdQueue_GetCommandDueFor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1025e8c0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473489,6 +473909,7 @@
   "name": "CGenericList_dtor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "1026a120",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473524,6 +473945,7 @@
   "name": "SaveSurfaceToFile_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102db00c",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473542,6 +473964,7 @@
   "name": "SaveSurfaceToFile_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "102e1021",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473560,6 +473983,7 @@
   "name": "SaveVolumeToFile_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102db00c",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473578,6 +474002,7 @@
   "name": "SaveVolumeToFile_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "102e1439",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473613,6 +474038,7 @@
   "name": "SaveTextureToFile_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102db00c",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473719,6 +474145,7 @@
   "name": "CreateTextureFromFileInMemoryEx_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "102db00c",
   "typed_class": false,
   "untyped_self": false
  },
@@ -473772,6 +474199,7 @@
   "name": "CD3DXBlt_dtor_thunk",
   "ret": "void",
   "self": false,
+  "tail_seam": "102dd5e4",
   "typed_class": false,
   "untyped_self": false
  },
@@ -474329,6 +474757,7 @@
   "name": "CD3DXCodecDXT_dtor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "102e1799",
   "typed_class": false,
   "untyped_self": false
  },
@@ -474437,6 +474866,7 @@
   "name": "CD3DXCodecYUV_ctor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102e1799",
   "typed_class": false,
   "untyped_self": false
  },
@@ -474526,6 +474956,7 @@
   "name": "CD3DXCodecYUV_dtor_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "102e1799",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475270,6 +475701,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f52f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475288,6 +475720,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_1",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475306,6 +475739,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_2",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475324,6 +475758,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_3",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475342,6 +475777,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_4",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475360,6 +475796,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_5",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475378,6 +475815,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_6",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475396,6 +475834,7 @@
   "name": "CD3DXAssembler_ctor_eh_unwind_7",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475431,6 +475870,7 @@
   "name": "CD3DXAssembler_dtor_eh_unwind_0",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f52f0",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475468,6 +475908,7 @@
   "name": "CD3DXAssembler_dtor_eh_unwind_2",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475486,6 +475927,7 @@
   "name": "CD3DXAssembler_dtor_eh_unwind_3",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475504,6 +475946,7 @@
   "name": "CD3DXAssembler_dtor_eh_unwind_4",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475522,6 +475965,7 @@
   "name": "CD3DXAssembler_dtor_eh_unwind_5",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475540,6 +475984,7 @@
   "name": "CD3DXAssembler_dtor_eh_unwind_6",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475558,6 +476003,7 @@
   "name": "CD3DXAssembler_dtor_eh_unwind_7",
   "ret": "void",
   "self": false,
+  "tail_seam": "102f5225",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475682,6 +476128,7 @@
   "name": "std_Xlen_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "10327174",
   "typed_class": false,
   "untyped_self": false
  },
@@ -475836,6 +476283,7 @@
   "name": "std_Xran_eh_unwind",
   "ret": "void",
   "self": false,
+  "tail_seam": "10327174",
   "typed_class": false,
   "untyped_self": false
  },

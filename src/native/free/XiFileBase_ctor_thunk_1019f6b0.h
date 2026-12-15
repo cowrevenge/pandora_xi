@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiFileBase_ctor_thunk(uint32_t in_eax, uint32_t in_edx);
+extern void pnx_tail_101be410_1019f6b0(uint32_t a0);

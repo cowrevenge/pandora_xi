@@ -8,8 +8,7 @@ void file_buffer_release_data_on_static_object(uint32_t in_eax, uint32_t in_edx)
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (file_buffer_release_data(0x1047d220u, 0u, 0u, 0u), 0u);
+    pnx_tail_10257b40_100767b0((uint32_t)(uintptr_t)(0x1047d220u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
     return;
       return;
 /* COW_LIFTED END */

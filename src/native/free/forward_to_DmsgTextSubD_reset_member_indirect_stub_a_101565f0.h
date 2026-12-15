@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void forward_to_DmsgTextSubD_reset_member_indirect_stub_a(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_10258850_101565f0(uint32_t a0);

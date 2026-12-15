@@ -14,7 +14,7 @@ void FsWordCategory_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, ui
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10337b4cu);
 ;
-      TextInputFiles_FreeBlocks18To24(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    pnx_tail_101badd0_101ba5b0((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

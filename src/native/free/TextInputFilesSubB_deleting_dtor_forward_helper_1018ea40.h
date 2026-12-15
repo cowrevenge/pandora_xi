@@ -3,3 +3,4 @@
 #include "xi_native.h"
 #include "classes.h"
 void TextInputFilesSubB_deleting_dtor_forward_helper(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+extern void pnx_tail_1018eaa0_1018ea40(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7);

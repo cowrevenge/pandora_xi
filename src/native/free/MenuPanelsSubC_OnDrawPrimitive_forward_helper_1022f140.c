@@ -10,8 +10,7 @@ void MenuPanelsSubC_OnDrawPrimitive_forward_helper(uint32_t in_eax, uint32_t in_
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step(XI_CAST(unsigned char *, in_ecx), in_edx, &pnx_callee_eax, &pnx_callee_edx);
+    pnx_tail_1022edf0_1022f140((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

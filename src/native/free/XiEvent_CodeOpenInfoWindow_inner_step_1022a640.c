@@ -13,7 +13,7 @@ void XiEvent_CodeOpenInfoWindow_inner_step(uint32_t *param_1, uint32_t param_2, 
 
     *(uint8_t *)((char *)(param_1) + 137u) = (uint8_t)(1);
 ;
-      (OnKeyDown_menu_evitem(XI_CAST(unsigned char *, in_ecx), in_edx, param_3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    pnx_tail_1022a660_1022a640((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)(param_3), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */
