@@ -4,7 +4,7 @@
 
 ## Pandora XI: 98.2% native, 22.5% judged gold (4,849 / 21,505), pass rate 39.8% (gold / judged)
 
-x64 DLL: LINKED (23,228 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
+x64 DLL: LINKED (23,242 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 21,280 units on disk)
 
 ```
 native   ####################  98.2%  21,108 / 21,505 functions
@@ -17,14 +17,14 @@ typed    ##################..  89.9%  462 / 514 classes
 | Native typed C (no Guest*, rd32/wr32, sp0) | 21,108 | 98.2% |
 | of which judged gold | 4,849 | 23.0% |
 | compiled x64, not judged yet | 16,431 | 76.4% |
-| judged, failed (vendor lift is the reference) | 7,372 | 34.3% |
+| judged, failed (vendor lift is the reference) | 7,388 | 34.4% |
 | still vendor lift, not native yet | 397 | 1.8% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 | | |
 | :-- | --: |
 | **judged gold** (32-bit judge, survived the sabotage control) | 4,881 |
-| judged, failed | 7,372 |
-| not judged yet | 9,252 |
+| judged, failed | 7,388 |
+| not judged yet | 9,236 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
 
@@ -55,7 +55,7 @@ Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 184: the jmp-thunk call redirect, +54 native plus 202 installed units RE-SHIPPED. The census blamed 43 rows on one callee and 7 on another; neither has a vendor lift, so the dependency lane could never release them - which is why the lane had measured dead. Reading the bytes answers it: 0x1006adb0 is e9 0b 00 00 00 = jmp 0x1006adc0 and 0x100fc3b0 is e9 bb ff ff ff = jmp 0x100fc370, both targets already native, and the vendor ledger already marked them thunk=true/status=thunk/size=5. A tail call to a jump is transitive, so the call is answered at the target - what the guest actually reaches. Fail closed on BOTH sources: ledger thunk+status+size==5, bytes E9 rel32, target inside .text, target has a recorded signature. PNX_THUNK184=0 restores the old behaviour. The bytes had to come from the vendor generated/FFXiMain.unpacked.dll: the SHIPPED image is protected, its .text has SizeOfRawData 0, and reading code from it returns zeros - which would have "proved" lifted functions are made of zeros. | group taken: n/a | rule changed: n/a | +54 native, +0 gold, x64 errors 0 -> 0
+Last pass: pass 186: Phase 2 measured free (70% of raw-call units convert with no new rule) but held because named calls break the judge link | group taken: pnx_frame x fault (2,009) then Phase 2 raw calls | rule changed: NONE shipped - build/regen_raw186.py measures it, the stub contract must come from the vendor lift not our prototype | +0 native, +0 gold, x64 errors 0 -> 0
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
