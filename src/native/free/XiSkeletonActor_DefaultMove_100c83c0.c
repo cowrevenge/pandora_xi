@@ -6,7 +6,7 @@
 #include "CXiSkeletonActor_IsReadCompleteBody_100d12d0.h"
 #include "CXiSkeletonActor_SetMotionFromSources_100cd920.h"
 #include "KzMotionQueList_GetTail_1001b1a0.h"
-#include "SelectMotionResId_15XiSkeletonActorFfRUiRf_100c8bb0.h"
+#include "SelectMotionResId_15XiSkeletonActorFfRUiRf_native_100c8bb0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_GetRace_10084420.h"
 #include "XiActor_XiActor_DefSchedularCall_100845f0.h"
@@ -303,7 +303,7 @@ E_100c83c0:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t5));
     *out_eax = t5;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
-    t6 = (uint32_t)(uintptr_t)((SelectMotionResId_15XiSkeletonActorFfRUiRf(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, esi, t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t6 = (uint32_t)(uintptr_t)((SelectMotionResId_15XiSkeletonActorFfRUiRf_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), eax, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, esi, t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t7 = machine_edx;
     t8 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t8));

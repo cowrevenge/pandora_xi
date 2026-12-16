@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaCompassDraw_1021ed90.h"
 #include "CTkMenuMng_CTkMenuMng_IsNoWindow_1015dce0.h"
-#include "Draw_9KaCompassFv_102203b0.h"
+#include "Draw_9KaCompassFv_native_102203b0.h"
 #include "KaCompass_Exec_1021f240.h"
 
 uint32_t KaCompassDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf)
@@ -24,7 +24,7 @@ uint32_t KaCompassDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32
         (KaCompass_Exec(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         cVar1 = CTkMenuMng_CTkMenuMng_IsNoWindow(0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         if (cVar1 != '\x01') {
-          return (Draw_9KaCompassFv(0u, XI_CAST(unsigned char *, 0u), (XI_GLOBAL(uint32_t, 0x10666e84u)), in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          return (Draw_9KaCompassFv_native(0u, XI_CAST(unsigned char *, 0u), (XI_GLOBAL(uint32_t, 0x10666e84u)), in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
           return 1;
         }
       }

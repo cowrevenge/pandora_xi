@@ -3,7 +3,7 @@
 #include "XiModelActor_OnMove_100c47f0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
-#include "OnMove_14XiControlActorFv_100a57f0.h"
+#include "OnMove_14XiControlActorFv_native_100a57f0.h"
 #include "YmResource_fn_10071060_10071060.h"
 #include "fn_10026e90_10026e90.h"
 #include "vec3_add_inplace_10026f20.h"
@@ -123,7 +123,7 @@ E_100c47f0:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-48)));
-    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_fswx, in_eax, edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, in_esi, in_fswx, in_eax, edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = xi_ld32(self + (212));
     xi_st32(self + (1844), (uint32_t)(t2));
     t3 = xi_ld32(self + (216));

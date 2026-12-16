@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Tarutaru_Male_Two_by_Three_Syllable_Name_10236ba0.h"
 #include "Get_Next_Syllable_F_10236220.h"
-#include "Get_Next_Syllables_M_FPcPci_102364e0.h"
+#include "Get_Next_Syllables_M_FPcPci_native_102364e0.h"
 #include "fn_10313560_10313560.h"
 #include "rand_103149e0.h"
 
@@ -128,7 +128,7 @@ E_10236ba0:
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-32)));
-    t1 = (Get_Next_Syllables_M_FPcPci(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), 0u, in_df, in_eax, in_ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi, in_edx, esi, of, pf, sf, zf, in_ebp, ebx, edi, in_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    t1 = (Get_Next_Syllables_M_FPcPci_native(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), 0u, in_df, in_eax, in_ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi, in_edx, esi, of, pf, sf, zf, in_ebp, ebx, edi, in_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t2 = in_ecx;
     eax = t1;
     ecx = t2;

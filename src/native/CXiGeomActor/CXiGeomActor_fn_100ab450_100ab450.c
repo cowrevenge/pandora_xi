@@ -1,11 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ab450.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiGeomActor_fn_100ab450_100ab450.h"
-#include "OnMove_13XiDancerActorFv_100abbd0.h"
+#include "OnMove_13XiDancerActorFv_native_100abbd0.h"
 #include "XiActor_Hide_100859d0.h"
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 
-void CXiGeomActor_fn_100ab450(uint32_t pnx_entry, struct CXiGeomActor *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void CXiGeomActor_fn_100ab450(uint32_t pnx_entry, struct CXiGeomActor *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -83,7 +83,7 @@ E_100ab481:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    OnMove_13XiDancerActorFv(0u, XI_PTRP(unsigned char *, self), eax, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    OnMove_13XiDancerActorFv_native(0u, XI_PTRP(unsigned char *, self), in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
 L_100ab490: ;
 E_100ab490:
     *out_eax = eax;
@@ -103,5 +103,5 @@ E_100ab4a7:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    OnMove_13XiDancerActorFv(0u, XI_PTRP(unsigned char *, self), eax, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    OnMove_13XiDancerActorFv_native(0u, XI_PTRP(unsigned char *, self), in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
 }

@@ -164,8 +164,8 @@
 #include "Scheduler_Execute_10056c70.h"
 #include "Scheduler_Kill_10056ef0.h"
 #include "ScriptMacro_SetDwordValue_100684f0.h"
-#include "SelectMotionResId_15XiSkeletonActorFfRUiRf_100c8bb0.h"
-#include "SetBlowBack_14XiControlActorFP7XiActorUifff_100aa940.h"
+#include "SelectMotionResId_15XiSkeletonActorFfRUiRf_native_100c8bb0.h"
+#include "SetBlowBack_14XiControlActorFP7XiActorUifff_native_100aa940.h"
 #include "SoundVolume_CreateSoundElem_10037020.h"
 #include "SoundVolume_SendStopToLobby_10036b90.h"
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
@@ -12527,7 +12527,7 @@ E_1005abf3:
     *out_eax = t1382;
     *out_edx = cow_f2bits(loc_250_f);
     xi_st32(pnx_sp0 + (612), xi_ld32(pnx_sp0 + (-612)));
-    t1384 = (SetBlowBack_14XiControlActorFP7XiActorUifff(XI_CAST(unsigned char *, edi), ebp, ebx, cow_f2bits(loc_250_f), t1383, t1382, edi, edx, esi, 0u, edx, t1382, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t1384 = (SetBlowBack_14XiControlActorFP7XiActorUifff_native(XI_CAST(unsigned char *, edi), ebp, ebx, cow_f2bits(loc_250_f), t1383, t1382, edi, edx, esi, 0u, edx, t1382, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t1385 = in_edx;
     eax = t1384;
     edx = t1385;
@@ -13379,7 +13379,7 @@ E_1005b0e0:
     *out_eax = cow_f2bits((double)(float)x0);
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-588));
     xi_st32(pnx_sp0 + (612), xi_ld32(pnx_sp0 + (-612)));
-    t1244 = (SelectMotionResId_15XiSkeletonActorFfRUiRf(0u, XI_CAST(unsigned char *, edi), cow_f2bits((double)(float)x0), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-588)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-596)), eax, ebx, edi, edi, edx, esi, in_fswx, esi, cow_f2bits((double)(float)x0), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t1244 = (SelectMotionResId_15XiSkeletonActorFfRUiRf_native(0u, XI_CAST(unsigned char *, edi), cow_f2bits((double)(float)x0), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-588)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-596)), eax, ebx, edi, edi, edx, esi, in_fswx, esi, cow_f2bits((double)(float)x0), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t1245 = in_ecx;
     t1246 = in_edx;
     eax = t1244;

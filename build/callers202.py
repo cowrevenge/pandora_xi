@@ -12,6 +12,12 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 REG = json.load(open(os.path.join(ROOT, 'notes', 'native_registry.json'), encoding='utf-8'))
+try:
+    REG_HEAD = json.loads(subprocess.run(['git', 'show', 'HEAD:notes/native_registry.json'], cwd=ROOT,
+                                         capture_output=True, text=True,
+                                         encoding='utf-8').stdout or '{}')
+except Exception:                                              # noqa: BLE001
+    REG_HEAD = {}
 NATIVE = os.path.join(ROOT, 'src', 'native')
 
 out = subprocess.run(['git', 'diff', '--name-only', 'HEAD', '--', 'src/native'],
@@ -35,10 +41,19 @@ for t in callees:
     rec = REG.get(t) or {}
     if rec.get('name'):
         nset.add(rec['name'])
+    # A caller that has NOT been re-rendered still calls and #includes the OLD spelling. After a rename the
+    # current name no longer matches it, so the stale caller - exactly the row that needs fixing - is missed.
+    # Add the HEAD registry name and HEAD's on-disk stem as aliases.
+    hrec = (REG_HEAD.get(t) or {})
+    if hrec.get('name'):
+        nset.add(hrec['name'])
+    if hrec.get('header'):
+        nset.add(re.sub(r'\.h$', '', hrec['header']))
     for _e, p, _t in FILES:
         base = os.path.basename(p)[:-2]
         if base.endswith('_' + t):
             nset.add(base[:-(len(t) + 1)])
+            nset.add(re.sub(r'_native$', '', base[:-(len(t) + 1)]))
 nset = {n for n in nset if re.fullmatch(r'[A-Za-z_]\w*', n or '')}
 print('names to look for: %d' % len(nset), flush=True)
 

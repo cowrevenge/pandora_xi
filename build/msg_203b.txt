@@ -1,0 +1,31 @@
+Pass 203 release: 81 units renamed off the shim's entry name; judged gold 409 -> 484, tree back to 1 known error
+
+Re-renders the 84 rows where the shim's Guest* entry and our unit's function shared a name, which gave the
+judge's translation unit two definitions of one name with two signatures (C2084 / C2197 'too many arguments'):
+4 were filed nocompile and 87 never reached a verdict. 81 renames are retained; 2 are withheld (see below). Also
+carries the pass-202 judge fix that the interrupted git add had left uncommitted (extra_srcs_env, which trims
+COW_LIFT_EXTRA_SRCS to the Windows 32767-character per-variable cap instead of booking rows as `error`), and the
+hardened caller closure.
+
+Counted 32-bit judge: 1,593 rows judged, 484 gold, 473 surviving the sabotage control (session start 1,275 / 364
+/ 353). Most of that rise is the standing drain working the pool, not this rule - which is the point of keeping it
+draining at all times. Whole-tree build: x64 21,279 ok / 1 fail and x86 21,279 ok / 1 fail, pointer-width 0, DLL
+LINKED (27,293 objects); units on disk 21,280 == registry 21,280, 0 orphans. The single failure is the recorded
+frozen row (102ef619, notes/BLOCKED.csv), not new damage.
+
+Two release-path defects, both found only by the FULL BUILD and not by the per-unit gate:
+
+- A stale caller calls and #includes the OLD name, so a name-only caller lookup misses exactly the rows that
+  need fixing. The release and build/callers202.py now also match the callee's HEAD registry name/header and the
+  caller's `#include "..._<entry>.h"` line by ENTRY (the entry never changes even when the name does). With the
+  aliases the name set went 82 -> 246 and the caller set 82 -> 122; failures 41 -> 3.
+
+- A row the station REFUSES cannot be re-rendered, so a rename that orphans its include breaks the tree. The rule
+  is therefore admissible only when every installed caller can still render: build/withhold203.py withholds the
+  rename (files and registry restored from HEAD, i.e. the row's own pre-203 state - no regression), and
+  PNX_NAMECOLLIDE203_WITHHOLD=<entries> lets already-adopted callers re-resolve to the old name. Verified after:
+  renames kept 81, to-withhold 0, unresolvable includes 0. The script ran in dry mode and printed its plan before
+  deleting anything.
+
+notes/BLOCKED.csv now carries both frozen rows with the exact station refusal that holds them: 102ef619 (frame
+words above sp0) and 1004e8d0 / 100496f0 (callee reads/writes machine registers).

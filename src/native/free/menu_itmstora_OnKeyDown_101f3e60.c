@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
-#include "Open_9YkWndBankFP13YkWndItemCtrl_101dc880.h"
+#include "Open_9YkWndBankFP13YkWndItemCtrl_native_101dc880.h"
 #include "YkWndItem_Open_101f23a0.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 #include "menu_itmstora_OnKeyDown_inner_step_101f3f80.h"
@@ -112,7 +112,7 @@ L_101f3eb6: ;
         edi = t11;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t22 = (Open_9YkWndBankFP13YkWndItemCtrl((XI_GLOBAL(uint32_t, 0x10663468u)), edi, 0u, eax, ebx, (XI_GLOBAL(uint32_t, 0x10663468u)), edi, edx, 0u, 0u), 0u);
+        t22 = (Open_9YkWndBankFP13YkWndItemCtrl_native((XI_GLOBAL(uint32_t, 0x10663468u)), edi, 0u, eax, ebx, (XI_GLOBAL(uint32_t, 0x10663468u)), edi, edx, 0u, 0u), 0u);
         t23 = machine_edx;
         eax = t22;
         edx = t23;

@@ -1,13 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bc280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_ExecProg_100bc280.h"
-#include "CodeCHOCOBO_7XiEventFv_100b8b80.h"
-#include "CodeDEFCAMERA_7XiEventFv_100b6440.h"
-#include "CodeMOVE_7XiEventFv_100b2ea0.h"
-#include "CodeOPENPASSWIN_7XiEventFv_100b7e10.h"
-#include "CodeQUERY_7XiEventFv_100b25f0.h"
-#include "CodeREQEW_7XiEventFv_100b3ff0.h"
-#include "CodeSMOVE_7XiEventFv_100b5630.h"
+#include "CodeCHOCOBO_7XiEventFv_native_100b8b80.h"
+#include "CodeDEFCAMERA_7XiEventFv_native_100b6440.h"
+#include "CodeMOVE_7XiEventFv_native_100b2ea0.h"
+#include "CodeOPENPASSWIN_7XiEventFv_native_100b7e10.h"
+#include "CodeQUERY_7XiEventFv_native_100b25f0.h"
+#include "CodeREQEW_7XiEventFv_native_100b3ff0.h"
+#include "CodeSMOVE_7XiEventFv_native_100b5630.h"
 #include "EventOp_LoadWeather_100b84b0.h"
 #include "XiEvent_CodeAdd_100b0170.h"
 #include "XiEvent_CodeAnd_100b03d0.h"
@@ -579,7 +579,7 @@ L_100bc37f: ;
     return;
 L_100bc387: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeMOVE_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CodeMOVE_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc38f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -599,7 +599,7 @@ L_100bc3a7: ;
     return;
 L_100bc3af: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CodeQUERY_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(int16_t)arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, (uint32_t)(int16_t)arg1, in_ebp, in_ebx, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    CodeQUERY_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(int16_t)arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, (uint32_t)(int16_t)arg1, in_ebp, in_ebx, in_edi, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return;
 L_100bc3b7: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -619,7 +619,7 @@ L_100bc3cf: ;
     return;
 L_100bc3d7: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeREQEW_7XiEventFv((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CodeREQEW_7XiEventFv_native((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc3df: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -651,7 +651,7 @@ L_100bc40f: ;
     return;
 L_100bc417: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeSMOVE_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CodeSMOVE_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc41f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -735,7 +735,7 @@ L_100bc4b7: ;
     return;
 L_100bc4bf: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeDEFCAMERA_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edx, in_esi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CodeDEFCAMERA_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc4c7: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -907,7 +907,7 @@ L_100bc60f: ;
     return;
 L_100bc617: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeOPENPASSWIN_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(int16_t)arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, (uint32_t)(int16_t)arg1, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CodeOPENPASSWIN_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(int16_t)arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, (uint32_t)(int16_t)arg1, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc61f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
@@ -959,7 +959,7 @@ L_100bc677: ;
     return;
 L_100bc67f: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeCHOCOBO_7XiEventFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CodeCHOCOBO_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_100bc687: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));

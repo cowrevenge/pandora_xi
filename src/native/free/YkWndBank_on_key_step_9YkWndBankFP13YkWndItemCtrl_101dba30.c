@@ -3,7 +3,7 @@
 #include "YkWndBank_on_key_step_9YkWndBankFP13YkWndItemCtrl_101dba30.h"
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
-#include "Open_9YkWndBankFP13YkWndItemCtrl_101dc880.h"
+#include "Open_9YkWndBankFP13YkWndItemCtrl_native_101dc880.h"
 #include "YkWndItem_Open_101f23a0.h"
 
 void YkWndBank_on_key_step_9YkWndBankFP13YkWndItemCtrl(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -58,7 +58,7 @@ E_101dba30:
     edx = t5;
 E_101dba56:
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (Open_9YkWndBankFP13YkWndItemCtrl((XI_GLOBAL(uint32_t, 0x10663468u)), arg1, eax, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, 0u, 0u), 0u);
+    (Open_9YkWndBankFP13YkWndItemCtrl_native((XI_GLOBAL(uint32_t, 0x10663468u)), arg1, eax, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, 0u, 0u), 0u);
     t6 = in_edx;
     t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663748u))) + (8));
     (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, in_ebp, in_ebx, 0x10621838u, in_edi, in_edx, in_esi, (XI_GLOBAL(uint32_t, 0x10663748u)), in_ebp, in_ebx, in_edi, in_edx, in_esi, t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

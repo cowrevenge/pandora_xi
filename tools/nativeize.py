@@ -8722,7 +8722,9 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # adapter text stays byte-identical and the shim's Guest* function is the only definition of orig_fn.
     if (os.environ.get('PNX_NAMECOLLIDE203', '1').strip().lower()
             not in ('0', 'off', 'no', 'false')
-            and orig_fn and fname == orig_fn):
+            and orig_fn and fname == orig_fn
+            and entry not in [x.strip() for x in
+                 os.environ.get('PNX_NAMECOLLIDE203_WITHHOLD', '').split(',') if x.strip()]):
         fname = '%s_native' % fname
     # --- a pointer that lands in an integer context is the pointer-width hazard itself: cast at
     # the point of the mix and record it, rather than letting the compiler be the one to notice.

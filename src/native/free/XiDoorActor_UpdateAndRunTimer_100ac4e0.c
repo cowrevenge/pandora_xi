@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDoorActor_UpdateAndRunTimer_100ac4e0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
-#include "OnMove_14XiControlActorFv_100a57f0.h"
+#include "OnMove_14XiControlActorFv_native_100a57f0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t XiDoorActor_UpdateAndRunTimer(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -51,7 +51,7 @@ double d13;
     }
 E_100ac4e0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(OnMove_14XiControlActorFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = xi_ld32(self + (212));
     xi_st32(self + (1476), (uint32_t)(t2));
     t3 = xi_ld32(self + (216));

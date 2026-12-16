@@ -38,6 +38,13 @@ import price_callees_52 as P52                                    # noqa: E402
 layout, names, oracle = P52.ctx()
 REGPATH = os.path.join(ROOT, 'notes', 'native_registry.json')
 REG = json.load(open(REGPATH, encoding='utf-8'))
+import subprocess as _sp203
+try:
+    REG_HEAD = json.loads(_sp203.run(['git', 'show', 'HEAD:notes/native_registry.json'],
+                               cwd=ROOT, capture_output=True, text=True,
+                               encoding='utf-8').stdout or '{}')
+except Exception:
+    REG_HEAD = {}
 WRITE = '--write' in sys.argv
 TAG = os.environ.get('TAG', '184')
 ENTRIES = [a for a in sys.argv[1:] if not a.startswith('--')]
@@ -106,6 +113,11 @@ def callers_of(entries, processed):
         rec = REG.get(t) or {}
         if rec.get('name'):
             nset.add(rec['name'])
+        hrec = REG_HEAD.get(t) or {}
+        if hrec.get('name'):
+            nset.add(hrec['name'])
+        if hrec.get('header'):
+            nset.add(re.sub(r'\.h$', '', hrec['header']))
         for _e, _p, _t in FILES:
             base = os.path.basename(_p)[:-2]
             if base.endswith('_' + t):
@@ -117,6 +129,11 @@ def callers_of(entries, processed):
     # one cheap call-token pattern + a SET intersection, never an alternation of thousands of names
     # (that shape cost 40 minutes of CPU with no output in pass 199)
     calltok = re.compile(r'(?<![\w])([A-Za-z_]\w*)\s*\(')
+    # a rename also orphans the caller's `#include "<stem>_<entry>.h"` line, and a stale caller still
+    # spells the OLD function name - which is no longer in `nset`, so a name-only lookup misses exactly
+    # the rows that need it (measured: 41 'file not found' after the pass-203 renames). Match include by
+    # ENTRY too, and keep HEAD's spelling as an alias.
+    incl = re.compile(r'#include\s+"[^"]*_(%s)\.h"' % '|'.join(sorted(entries)))
     out = []
     for e, _p, text in FILES:
         if e is None:
@@ -126,7 +143,7 @@ def callers_of(entries, processed):
         # idempotent, and RENDER_COUNT/rounds bound it.
         if e in processed and RENDER_COUNT.get(e, 0) >= RENDER_MAX:
             continue
-        if set(calltok.findall(text)) & nset:
+        if (set(calltok.findall(text)) & nset) or incl.search(text):
             out.append(e)
     return sorted(set(out))
 

@@ -3,32 +3,30 @@
   "native": 21180,
   "universe": 21505,
   "native_pct": 98.5,
-  "judged_gold": 409,
-  "dll": "LINKED (27,081 objects)",
+  "judged_gold": 484,
+  "dll": "LINKED (27,293 objects)",
   "x64_errors": 1,
   "ptrw_warnings": 0,
   "x86_errors": 1
  },
- "class": "pass 202: the shim was handing units their arguments in the wrong order. Group pnx_frame x fault. Found by asking the files the judge compiles: the unit declares one parameter order and the shim called in another, and every parameter is a uint32_t so C cannot see the swap.",
+ "class": "pass 203: the shim entry name collided with the unit name. Followed the pass-202 instrument's second label (arity, 92 rows) and 84 of them are one cause - the shim defines the vendor lift's function name as its Guest* entry while our unit was named from the same symbol, so the judge's translation unit had two definitions of one name with two signatures (C2084 / C2197).",
  "commit": "a02cab4f",
- "gold_delta": 38,
- "group": "pnx_frame x fault, 304 rows (195 at zero coverage), head 101201c0 (fail/fault blocks=0/16 clean=0). The full-tree scan: same 18,348 | PERMUTATION 2,829 | arity 92 | other 10 over 21,280 installed rows. Only 3 of the 2,829 are gold today; 199 are fail/fault. Head row evidence: declares (param_1, esi, in_eax, in_ecx, in_edx, arg_0x0, *out_esi), shim called (param_1, arg_0x0, esi, in_eax, in_ecx, in_edx, &out_esi_v) - so the body's in_ecx, the object of its tail call, was handed the value of in_edx.",
+ "gold_delta": 75,
+ "group": "arity 92 rows -> 84 by one cause (build/aritycause203.py), none of them gold, 4 filed nocompile and 87 never reaching a verdict. Evidence 1002ac60: unit defines LookAt_8KzObjectFPfP6KzElemi(pnx_entry, self, arg1, ... 28 params) while the shim defines void LookAt_8KzObjectFPfP6KzElemi(Guest* g), which is the name the vendor adapter calls.",
  "measured": {
-  "pass202_arms": "Seven arms, OFF = git show HEAD:tools/nativeize.py as a second module: population 120/120 flagged rows now agree; attributable 60/60 shims differ and 0 remain scrambled; shape 0 rows changed anything but the call line; predicate head row becomes same, 6 gold controls stay same, switch-off text equals HEAD; can-fail 0 of 150 outside rows; no-drift the rule moves NO unit and NO header across 120 installed gold rows; compile 40/40 at x64 and x86.",
-  "pass202_honest_result": "Released the 251 permutation rows the counted judge already has verdicts for and re-judged them: NO TIER MOVED, and the head row is still fail/fault blocks=0/16. So the scramble was real (the vendor lift proves what the callee reads) but it is NOT the binding constraint for that cell. The rule is kept because it removes a proven infidelity with all seven arms clean, and because 2,578 never-judged rows now carry the fixed shim before the standing drain reaches them - not because it bought gold. Do not re-claim it as a gold lever.",
-  "pass202_instrument_lessons": "The rule was INERT on its first attempt: my emitted comprehension produced a list of one-element lists, so the fail-closed multiset test compared strings to lists and every row declined. A PNX_SHIMORDER202_DEBUG print inside the emitted code showed it. Two of my own arms were wrong before shipping (can-fail compared a fresh render against a stale on-disk shim; no-drift blamed this rule for unit text other passes changed) - compare OFF-render against ON-render. And the instrument first reported nine false permutations because it normalised &out_eax_v against out_eax, and invented an extra argument from the shim's (f(...), 0u) comma operator until the call was captured with a balanced-paren scan. Also: \"present in the store\" is not \"re-judged now\" - I read 251/251 done while the drain was at 30, so a snapshot (build/store_pre202a.json) now backs the comparison.",
-  "pass202_release": "Tranche A 253 rows (251 asked + 2 from the pass-201 caller closure, which fired for the first time) and tranche B 2,578 never-judged rows released via build/rel202.py. Some tranche-B rows are REFUSED by the current station (stricter rules than when they shipped, e.g. \"callee 0x10045190 reads/writes machine registers\") and keep their old scrambled shim - counted, and they are the station's separate lane, not a silent pass."
+  "pass203_rename_lessons": "Two release-path defects found only by the FULL BUILD, not the per-unit gate. (1) A stale caller calls and #includes the OLD name, so a name-only caller lookup misses exactly the rows needing the fix: the release and build/callers202.py now also match HEAD's registry name/header and the include line by ENTRY (the entry never changes). Failures 41 -> 3. (2) A row the station REFUSES cannot be re-rendered, so a rename that orphans its include breaks the tree: the rule is now admissible only when every installed caller can still render, implemented as build/withhold203.py (rename withheld for 100496f0 and 1004e8d0, files and registry restored from HEAD - their pre-203 state, no regression) plus the per-row withhold switch so already-adopted callers re-resolve. Verified afterwards: renames kept 81, to-withhold 0, unresolvable includes 0. Its dry run printed the plan before any deletion.",
+  "pass203_drain": "The standing drain, running between releases, is the biggest lever on the goal number: judged gold 409 -> 484 (trusted 473) with 1,593 rows judged on the counted judge, from pool ordering alone with no rule."
  },
  "native_delta": 0,
- "next": "(1) whole-tree build must be 0 fail both widths after ~2,830 re-renders, then board + commit + push. (2) RESTART THE STANDING DRAIN (pool195.json, ~20k rows) - it is the biggest lever on the goal's number: rows already gold on x64 pass 62% on the 32-bit judge vs 4.6% for never-judged. (3) pnx_frame x fault still needs its own cause: the raw harness line comes from build/judge/proof_x86.json (it only holds the LAST chunk, so re-judge the row then read it). (4) Phase 1 stub fidelity 101cc4c0; PNX_REF_STUBS default only when 10 gold stays 10. (5) Phase 2 raw-call targets with 20+ sites, 0x10152ef0 (1,129) first.",
- "pass": 202,
+ "next": "(1) Confirm the whole-tree build is back to the single known error (102ef619, notes/BLOCKED.csv), board, commit the release, push, verify. (2) RESTART THE STANDING DRAIN (pool195.json) and keep it draining - rows already gold on x64 pass 62% on the 32-bit judge vs 4.6% for never-judged. (3) The `in_df` sub-family in the arity group is flag inputs a native unit cannot carry - an ASK, not a rule. (4) pnx_frame x fault still needs its own cause (the shim-order fix did not unblock it); raw line comes from build/judge/proof_x86.json which only holds the last chunk. (5) Phase 2 raw-call targets with 20+ sites, 0x10152ef0 (1,129) first.",
+ "pass": 203,
  "recorded_at": "2026-12-15 14:59 JST",
  "recorded_at_commit": "7ad6c22d",
  "rows_asked": 64,
- "rule": "build/patch_shimorder202.py: build the shim call as (name, expression) pairs from the SAME generators and _shim_arg, then ORDER THEM BY THE DECLARATION (args, which is what build_signature returns and what the header publishes to callers). Fail closed by greedy matching - if a complete matching does not exist the row keeps the generators' order, which is the pre-202 behaviour word for word; PNX_SHIMORDER202=0 restores it for every row and the control verifies that switch equals HEAD. Also build/patch_envcap202.py: extra_srcs_env() trims COW_LIFT_EXTRA_SRCS to fit the Windows 32,767-character per-variable cap (from the END, since link_closure returns the most-needed callees first) and the 32-bit compile spawn retries without it on ValueError, so a machinery limit stops being booked as a verdict - it had just turned 6 rows into error.",
+ "rule": "build/patch_namecollide203.py: at the naming site, when fname == orig_fn, suffix OUR function _native and leave the vendor entry alone so the adapter text stays byte-identical. Fires only on equality; PNX_NAMECOLLIDE203=0 restores today's naming word for word, and PNX_NAMECOLLIDE203_WITHHOLD=<entries> suppresses it per row (needed for the mirror case). Arms: population 60/60, attributable 40/40 reproduce the defect OFF, shape 0 bodies changed, predicate non-colliding row keeps its name and switch-off == HEAD, can-fail 0/150, no-drift 0 gold in the set and 0 of 120 gold moved, compile 30/30 both widths.",
  "units_released": 0,
  "withdrawn": 0,
  "x64_after": 0,
  "x64_before": 0,
- "base_commit": "e580ba92"
+ "base_commit": "67d4a6df"
 }

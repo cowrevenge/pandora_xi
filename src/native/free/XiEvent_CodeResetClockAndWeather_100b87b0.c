@@ -1,7 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b87b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeResetClockAndWeather_100b87b0.h"
-#include "EnableGameTimer_10XiDateTimeFv_1018c4d0.h"
+#include "EnableGameTimer_10XiDateTimeFv_native_1018c4d0.h"
 #include "XiEvent_reset_place_and_weather_100940f0.h"
 
 void XiEvent_CodeResetClockAndWeather(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
@@ -29,7 +29,7 @@ uint32_t eax;
         eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104886dau));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (EnableGameTimer_10XiDateTimeFv(), 0u);
+        t1 = (EnableGameTimer_10XiDateTimeFv_native(), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         XI_GLOBAL(uint32_t, 0x1065cb20u) = (uint8_t)(0u);

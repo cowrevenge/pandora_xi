@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Model_AnimateAndPose_1002a140.h"
 #include "KzObject_fn_1002a9b0_1002a9b0.h"
-#include "LookAt_8KzObjectFPfP6KzElemi_1002ac60.h"
+#include "LookAt_8KzObjectFPfP6KzElemi_native_1002ac60.h"
 #include "MotionQueue_UpdateAllChannels_1001a420.h"
 #include "Skel_ComposeFromBone_10034b80.h"
 #include "Skel_LoadBoneRotTrans_10034620.h"
@@ -402,7 +402,7 @@ L_1002a2ee: ;
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t44));
         xi_st32(pnx_sp0 + (-48), (uint32_t)(arg4));
         *out_edx = arg4;
-        (LookAt_8KzObjectFPfP6KzElemi(xi_ld32(pnx_sp0 + (-20)), XI_CAST(unsigned char *, arg4), t44, arg2 + 0x30u, 0u, eax, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), edi, edx, esi, 0u, ebp, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (LookAt_8KzObjectFPfP6KzElemi_native(xi_ld32(pnx_sp0 + (-20)), XI_CAST(unsigned char *, arg4), t44, arg2 + 0x30u, 0u, eax, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), edi, edx, esi, 0u, ebp, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t45 = in_edx;
         t46 = arg_0x14;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t46));

@@ -13,7 +13,7 @@
 #include "KzObject_fn_10028140_10028140.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
-#include "VertexProc_12KzAfterImageFv_1001c260.h"
+#include "VertexProc_12KzAfterImageFv_native_1001c260.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiSkeletonActor_XiSkeletonActor_build_trail_matrix_100d4a20.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
@@ -403,7 +403,7 @@ E_1001bf65:
 E_1001bf69:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-            (VertexProc_12KzAfterImageFv((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (VertexProc_12KzAfterImageFv_native((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t59 = machine_edx;
             edx = t59;
         }
@@ -528,7 +528,7 @@ E_1001bf09:
 E_1001bf29:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-        (VertexProc_12KzAfterImageFv(XI_CAST(unsigned char *, ecx), ebp, ebx, ecx, edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (VertexProc_12KzAfterImageFv_native(XI_CAST(unsigned char *, ecx), ebp, ebx, ecx, edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t55 = machine_edx;
         edx = t55;
 E_1001bf2e:
@@ -845,7 +845,7 @@ E_1001bf9a:
 E_1001bfb2:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-    (VertexProc_12KzAfterImageFv((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (VertexProc_12KzAfterImageFv_native((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t64 = machine_edx;
     edx = t64;
     goto L_1001bfb9;

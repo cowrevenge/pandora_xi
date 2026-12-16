@@ -3,7 +3,7 @@
 #include "YkWndMapMain_YkWndMapMain_OnDrawCalc_101fa900.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
-#include "OnDrawCalc_10YkWndImageFc_101ef0a0.h"
+#include "OnDrawCalc_10YkWndImageFc_native_101ef0a0.h"
 #include "YkWndMapMain_Close_101fa420.h"
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_101f9420.h"
 
@@ -129,7 +129,7 @@ L_101fa95e: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = (OnDrawCalc_10YkWndImageFc(0u, XI_PTRP(unsigned char *, self), arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_fswx, arg1, in_ebp, in_ebx, in_edi, machine_edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t15 = (OnDrawCalc_10YkWndImageFc_native(0u, XI_PTRP(unsigned char *, self), arg1, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_fswx, arg1, in_ebp, in_ebx, in_edi, machine_edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t16 = machine_edx;
     *out_edx = t16;
     t17 = (YkWndMapMain_OnDrawCalc_step_GetItemDataMenber(0u, XI_PTRP(unsigned char *, self), in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

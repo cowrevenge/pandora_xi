@@ -3,10 +3,14 @@
 #include "LobbyThread_Proc_10245670.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
-#include "EnableGameTimer_10XiDateTimeFv_1018c4d0.h"
+#include "CharMakeProcess_10239720.h"
+#include "DeleteMenuProc_1023b230.h"
+#include "EnableGameTimer_10XiDateTimeFv_native_1018c4d0.h"
 #include "IwNetLoginPhase_1023b550.h"
 #include "LobbyMenuProc_102406d0.h"
 #include "LobbyThread_Proc_clear_global_helper_1012ad30.h"
+#include "LobbyThread_SendCmd6_102463e0.h"
+#include "LobbyThread_fade_out_and_exit_10245c10.h"
 #include "LobbyThread_menu_hnbackwi_1023fbf0.h"
 #include "Lobby_load_and_execute_scheduler_10245480.h"
 #include "Lobby_release_resources_100446a0.h"
@@ -18,6 +22,8 @@
 #include "YmResource_fn_10071050_10071050.h"
 #include "camera_manager_set_scheduler_caster_10014ef0.h"
 #include "config_get_value_10193850.h"
+#include "lobby_set_time_10245b20.h"
+#include "lobby_set_weather_and_time_10245a90.h"
 #include "lobby_thread_clear_handle_10037340.h"
 
 void LobbyThread_Proc(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -314,7 +320,7 @@ E_102456c4:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x102463e0u)(0xffffffffu);
+        (LobbyThread_SendCmd6(0xffffffffu, eax, 0u, ecx, 0u, edx, esi), 0u);
         t11 = in_ecx;
         t12 = machine_edx;
         ecx = t11;
@@ -438,7 +444,7 @@ E_10245746:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0xcu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10245b20u)(0xcu, 0x1eu);
+    (lobby_set_time(0xcu, 0x1eu, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t39 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x10669094u)) != 0u)
     {
@@ -571,7 +577,7 @@ E_102457ed:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10245b20u)(0xcu, 0x1eu);
+        (lobby_set_time(0xcu, 0x1eu, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t58 = in_ecx;
         t59 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x10669094u)) != 0u)
@@ -679,7 +685,7 @@ E_10245867:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t74 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10245a90u)(0xfu, 0x1eu);
+    t74 = (lobby_set_weather_and_time(0xfu, 0x1eu, 0u, 0u, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t75 = in_ecx;
     t76 = machine_edx;
     *out_ecx = t75;
@@ -707,7 +713,7 @@ E_10245892:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10245b20u)(0xcu, 0x1eu);
+        (lobby_set_time(0xcu, 0x1eu, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t80 = in_ecx;
         t81 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x10669094u)) != 0u)
@@ -774,7 +780,7 @@ E_102458d7:
     *out_ebx = 0u;
     *out_edi = 0x80808080u;
     *out_edx = t119;
-    (EnableGameTimer_10XiDateTimeFv(), 0u);
+    (EnableGameTimer_10XiDateTimeFv_native(), 0u);
     t120 = in_ecx;
     t121 = machine_edx;
     t122 = (XI_GLOBAL(uint32_t, 0x10669094u));
@@ -841,7 +847,7 @@ E_10245927:
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10245c10u)(eax, ecx, edx); return;
+    LobbyThread_fade_out_and_exit(ecx, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10245932: ;
 E_10245932:
     if (eax != 2u) goto L_102457e5;
@@ -909,12 +915,12 @@ E_10245981:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t96 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10245a90u)(6u, 0x1eu);
+    t96 = (lobby_set_weather_and_time(6u, 0x1eu, 0u, 0u, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t97 = in_ecx;
     t98 = machine_edx;
     *out_ecx = t97;
     *out_edx = t98;
-    t99 = ((uint32_t (*)(void))(uintptr_t)0x10239720u)();
+    t99 = CharMakeProcess(0u, 0u, 0u, 0u, eax, 0u, 0u, ecx, 0u, edx, esi, 0u, 0u, 0u, zf, 0u, 0u, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t100 = in_ecx;
     t101 = machine_edx;
     if (t99 == 0xfffffffeu)
@@ -937,7 +943,7 @@ E_102459ab:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10245b20u)(0xcu, 0x1eu);
+        (lobby_set_time(0xcu, 0x1eu, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t102 = in_ecx;
         t103 = machine_edx;
         if ((XI_GLOBAL(uint32_t, 0x10669094u)) != 0u)
@@ -1025,12 +1031,12 @@ E_10245a05:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-        t130 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10245a90u)(0x11u, 0x1eu);
+        t130 = (lobby_set_weather_and_time(0x11u, 0x1eu, 0u, 0u, ecx, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t131 = in_ecx;
         t132 = machine_edx;
         *out_ecx = t131;
         *out_edx = t132;
-        t133 = ((uint32_t (*)(void))(uintptr_t)0x1023b230u)();
+        t133 = DeleteMenuProc(0u, 0u, t130, 0u, 0u, in_ecx, 0u, machine_edx, esi, 0u, zf, t130, 0u, 0u, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t134 = in_ecx;
         t135 = machine_edx;
         eax = t133;
@@ -1053,7 +1059,7 @@ E_10245a1f:
     *out_ebx = 0u;
     *out_edi = 0x80808080u;
     *out_edx = t139;
-    (EnableGameTimer_10XiDateTimeFv(), 0u);
+    (EnableGameTimer_10XiDateTimeFv_native(), 0u);
     t140 = in_ecx;
     t141 = machine_edx;
     t142 = (XI_GLOBAL(uint32_t, 0x10669094u));
@@ -1120,5 +1126,5 @@ E_10245a71:
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10245c10u)(eax, ecx, edx); return;
+    LobbyThread_fade_out_and_exit(ecx, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 }

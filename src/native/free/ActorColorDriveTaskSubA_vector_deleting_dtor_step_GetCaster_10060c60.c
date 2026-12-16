@@ -3,7 +3,7 @@
 #include "ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster_10060c60.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "CXiSkeletonActor_SetMotionFromSources_100cd920.h"
-#include "SetBlowBack_14XiControlActorFP7XiActorUifff_100aa940.h"
+#include "SetBlowBack_14XiControlActorFP7XiActorUifff_native_100aa940.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiControlActor_SetBlowBack_100aa8e0.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
@@ -85,7 +85,7 @@ double d16;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ebp));
     *out_edx = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (SetBlowBack_14XiControlActorFP7XiActorUifff(XI_CAST(unsigned char *, edi), ebp, t8, t7, t6, t5, edi, edx, 0u, 0u, edx, t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (SetBlowBack_14XiControlActorFP7XiActorUifff_native(XI_CAST(unsigned char *, edi), ebp, t8, t7, t6, t5, edi, edx, 0u, 0u, edx, t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t9 = machine_edx;
     edx = t9;
 L_10060cd0: ;

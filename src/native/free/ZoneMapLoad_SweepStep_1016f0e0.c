@@ -1,7 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1016f0e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMapLoad_SweepStep_1016f0e0.h"
-#include "InterpolatePosition_FPfPfPfPf_1016f320.h"
+#include "InterpolatePosition_FPfPfPfPf_native_1016f320.h"
 
 uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -156,7 +156,7 @@ E_1016f1fc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-    t9 = (uint32_t)(uintptr_t)((InterpolatePosition_FPfPfPfPf((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, edx, 0u, 0u, ebp, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t9 = (uint32_t)(uintptr_t)((InterpolatePosition_FPfPfPfPf_native((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, edx, 0u, 0u, ebp, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t10 = in_edx;
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(self + (213280)))
     {
@@ -229,7 +229,7 @@ E_1016f2b0:
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    (InterpolatePosition_FPfPfPfPf((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edi, edx, 0u, 0u, ebp, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (InterpolatePosition_FPfPfPfPf_native((unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edi, edx, 0u, 0u, ebp, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(self + (213280)))
     {
         eax = xi_ld32(self + (213280));

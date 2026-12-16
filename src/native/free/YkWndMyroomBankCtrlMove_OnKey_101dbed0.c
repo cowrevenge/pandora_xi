@@ -6,7 +6,7 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "KmItem_fn_1021cac0_1021cac0.h"
-#include "Open_9YkWndBankFP13YkWndItemCtrl_101dc880.h"
+#include "Open_9YkWndBankFP13YkWndItemCtrl_native_101dc880.h"
 #include "YkWndBank_GetIdxData_101dc230.h"
 #include "YkWndItem_Open_101f23a0.h"
 #include "YkWndItem_fn_101f1160_101f1160.h"
@@ -198,7 +198,7 @@ E_101dbf18:
         t6 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (84))))((uint32_t)(uintptr_t)(xi_ld32(self + (8))));
         t7 = machine_edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t8 = (Open_9YkWndBankFP13YkWndItemCtrl((XI_GLOBAL(uint32_t, 0x10663468u)), t6, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), edi, t7, 0u, 0u), 0u);
+        t8 = (Open_9YkWndBankFP13YkWndItemCtrl_native((XI_GLOBAL(uint32_t, 0x10663468u)), t6, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), edi, t7, 0u, 0u), 0u);
         t9 = machine_edx;
         eax = t8;
         edx = t9;

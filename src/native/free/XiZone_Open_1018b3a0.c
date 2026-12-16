@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_Open_1018b3a0.h"
 #include "Actor_ResetDrawLists_10081a50.h"
-#include "OpenByDvdPos_6XiZoneFi_1018b500.h"
+#include "OpenByDvdPos_6XiZoneFi_native_1018b500.h"
 #include "SetCameraInitTimer_1001e2b0.h"
 #include "XiZone_Open_inner_step_1017a3d0.h"
 #include "XiZone_Open_set_global_helper_101812f0.h"
@@ -280,7 +280,7 @@ E_1018b4ba:
     t39 = machine_edx;
     *out_ecx = t38;
     *out_edx = t39;
-    t40 = (OpenByDvdPos_6XiZoneFi(0u, arg1, eax, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t40 = (OpenByDvdPos_6XiZoneFi_native(0u, arg1, eax, ecx, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t41 = in_ecx;
     t42 = machine_edx;
     *out_edx = t42;

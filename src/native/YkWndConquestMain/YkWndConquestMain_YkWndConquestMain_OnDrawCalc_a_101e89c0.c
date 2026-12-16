@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndConquestMain_YkWndConquestMain_OnDrawCalc_a_101e89c0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#include "OnDrawCalc_10YkWndImageFc_101ef0a0.h"
+#include "OnDrawCalc_10YkWndImageFc_native_101ef0a0.h"
 #include "YkWndConquestMain_OnDrawCalc_101e8320.h"
 #include "YkWndConquestMain_menu_beseige_101e8570.h"
 #include "YkWndConquestMain_menu_campsan_101e86b0.h"
@@ -73,7 +73,7 @@ double d25;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (OnDrawCalc_10YkWndImageFc(0u, XI_PTRP(unsigned char *, self), arg1, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_fswx, arg1, in_ebp, ebx, in_edi, machine_edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t1 = (OnDrawCalc_10YkWndImageFc_native(0u, XI_PTRP(unsigned char *, self), arg1, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_fswx, arg1, in_ebp, ebx, in_edi, machine_edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t2 = machine_edx;
     *out_edx = t2;
     return;
@@ -216,7 +216,7 @@ L_101e8aeb: ;
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t36 = (OnDrawCalc_10YkWndImageFc(0u, XI_PTRP(unsigned char *, self), arg1, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_fswx, eax, in_ebp, ebx, in_edi, machine_edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t36 = (OnDrawCalc_10YkWndImageFc_native(0u, XI_PTRP(unsigned char *, self), arg1, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_fswx, eax, in_ebp, ebx, in_edi, machine_edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t37 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = xi_ld32(pnx_sp0 + (-8));

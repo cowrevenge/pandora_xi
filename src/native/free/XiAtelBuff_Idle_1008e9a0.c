@@ -4,7 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMenuMng_wraps_Close_10160a50.h"
 #include "CXiSkeletonActor_IsReadCompleteBody_100d12d0.h"
-#include "CalcMove_10XiAtelBuffFv_1008cd90.h"
+#include "CalcMove_10XiAtelBuffFv_native_1008cd90.h"
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "XiAtelBuff_ActorInfoSet_1008e290.h"
 #include "XiAtelBuff_CallInitMotion_1008c480.h"
@@ -415,7 +415,7 @@ E_1008ea5f:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t26 = (uint32_t)(uintptr_t)((CalcMove_10XiAtelBuffFv(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_fswx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t26 = (uint32_t)(uintptr_t)((CalcMove_10XiAtelBuffFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_fswx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
             t27 = in_edx;
             eax = t26;
             edx = t27;

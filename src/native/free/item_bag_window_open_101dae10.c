@@ -4,7 +4,7 @@
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
 #include "CTkSocial_OnKeyDown_shared_step_100f9680.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
-#include "Open_9YkWndBankFP13YkWndItemCtrl_101dc880.h"
+#include "Open_9YkWndBankFP13YkWndItemCtrl_native_101dc880.h"
 #include "TargetMenu_GetByteAE_10160c80.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "YkWndItem_Open_101f23a0.h"
@@ -220,7 +220,7 @@ E_101dae9e:
     *out_ebx = arg4;
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t22 = (Open_9YkWndBankFP13YkWndItemCtrl((XI_GLOBAL(uint32_t, 0x10663468u)), arg2, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, esi, 0u), 0u);
+    t22 = (Open_9YkWndBankFP13YkWndItemCtrl_native((XI_GLOBAL(uint32_t, 0x10663468u)), arg2, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, esi, 0u), 0u);
     eax = t22;
 E_101daebc:
     *out_ebx = in_ebx;
@@ -316,7 +316,7 @@ E_101daf3d:
     *out_ebx = arg4;
     *out_eax = t38;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t39 = (Open_9YkWndBankFP13YkWndItemCtrl((XI_GLOBAL(uint32_t, 0x10663468u)), arg2, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, esi, 0u), 0u);
+    t39 = (Open_9YkWndBankFP13YkWndItemCtrl_native((XI_GLOBAL(uint32_t, 0x10663468u)), arg2, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, esi, 0u), 0u);
     eax = t39;
 L_101daf5c: ;
 E_101daf5c:

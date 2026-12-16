@@ -3,7 +3,7 @@
 #include "CXiSkeletonActor_OnMove_100c63d0.h"
 #include "Acter_IsEvent_10087060.h"
 #include "Actor_SelectNearestLights_shared_step_10039410.h"
-#include "BlowBackProc_15XiSkeletonActorFv_100ca8c0.h"
+#include "BlowBackProc_15XiSkeletonActorFv_native_100ca8c0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CXiActor_CorrectOnZoneMap_100c8280.h"
 #include "CXiActor_IsInModelSlotTable_10085490.h"
@@ -3809,7 +3809,7 @@ E_100c7410:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (640), xi_ld32(pnx_sp0 + (-640)));
-    t351 = (uint32_t)(uintptr_t)((BlowBackProc_15XiSkeletonActorFv((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
+    t351 = (uint32_t)(uintptr_t)((BlowBackProc_15XiSkeletonActorFv_native((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
     t352 = machine_edx;
     eax = t351;
     edx = t352;
@@ -3924,7 +3924,7 @@ E_100c74bc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (640), xi_ld32(pnx_sp0 + (-640)));
-    t367 = (uint32_t)(uintptr_t)((BlowBackProc_15XiSkeletonActorFv((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
+    t367 = (uint32_t)(uintptr_t)((BlowBackProc_15XiSkeletonActorFv_native((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u));
     t368 = machine_edx;
     eax = t367;
     edx = t368;

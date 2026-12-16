@@ -76,7 +76,7 @@
 #include "StAvatarInfo_SendBytePairKind2_10253690.h"
 #include "StDancer_Update_10251520.h"
 #include "StOverlayRequest_100185a0.h"
-#include "SysMove_10XiDateTimeFv_1018c2b0.h"
+#include "SysMove_10XiDateTimeFv_native_1018c2b0.h"
 #include "TargetMenu_UpdatePendingRead_10154860.h"
 #include "TexMgr_UploadPumpEntry_1003ab70.h"
 #include "TextInputFiles_HandleMenuKeys_101ab820.h"
@@ -2730,7 +2730,7 @@ E_10011c81:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (592), xi_ld32(pnx_sp0 + (-592)));
 
-    t56 = (SysMove_10XiDateTimeFv(0u, ecx, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t56 = (SysMove_10XiDateTimeFv_native(0u, ecx, machine_edx, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t57 = machine_edx;
     eax = t56;
     edx = t57;

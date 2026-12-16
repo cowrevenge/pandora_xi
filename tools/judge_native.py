@@ -530,6 +530,30 @@ def link_closure(entries, copied, cap=400, rounds=12):
     return (base + added)[:cap]
 
 
+_ENV_CAP = 30000   # Windows caps ONE environment variable at 32767 characters
+
+
+def extra_srcs_env(extras):
+    """Build COW_LIFT_EXTRA_SRCS so it FITS the environment.
+
+    PASS 202: the drain booked six rows as `error` from ValueError('the environment variable is longer than
+    32767 characters') - a limit on how we pass the prover its link list, recorded as a verdict about the
+    unit. link_closure returns the callees this chunk needs most first, so the trim comes off the END and the
+    row keeps what matters; if it then genuinely cannot link it is filed link_error, which the drain re-asks,
+    instead of dying in the machinery.
+    """
+    keep, n = [], len('layout/calls.c')
+    for p in (extras or []):
+        if n + 1 + len(p) > _ENV_CAP:
+            break
+        keep.append(p)
+        n += 1 + len(p)
+    if extras and len(keep) < len(extras):
+        print('  extras: %d of %d source(s) exceed the 32767-char env cap; keeping the first %d'
+              % (len(extras) - len(keep), len(extras), len(keep)), flush=True)
+    return ','.join(['layout/calls.c'] + keep)
+
+
 def run(entries):
     if not os.path.isdir(VENDOR_WORKING):
         print('no vendor working clone at %s' % VENDOR_WORKING)
@@ -548,7 +572,7 @@ def run(entries):
     # copy alone still links as LNK2019 'unresolved external'. Name them here.
     _extras = link_closure(entries, LAST_COPIED)
     if _extras:
-        env['COW_LIFT_EXTRA_SRCS'] = 'layout/calls.c,' + ','.join(_extras)
+        env['COW_LIFT_EXTRA_SRCS'] = extra_srcs_env(_extras)
     cmd = [sys.executable, PROVER, '--entries', ','.join(entries),
            '--out', out, '--rerun']
     # how many units the prover links into one exe. A chunk is all-or-nothing for the link, so a
@@ -680,8 +704,7 @@ def judge_x86(entries):
             _keep194.append(p)
         _extras = _keep194
 
-    os.environ['COW_LIFT_EXTRA_SRCS'] = ','.join(
-        ['layout/calls.c'] + _extras) if _extras else 'layout/calls.c'
+    os.environ['COW_LIFT_EXTRA_SRCS'] = extra_srcs_env(_extras)
     os.environ['COW_LIFT_SRC'] = TREE
     os.environ['COW_LIFT_TAG'] = 'pnx32'
     # architecture-tagged, on purpose: the prover caches an object under BUILD_DIR/<subdir>/<hash of the
@@ -729,8 +752,18 @@ def judge_x86(entries):
         # resolves the tool there. Without this we asked for x86 and got the x64 cl, which shows up as the
         # compiler refusing __asm and CONTEXT.Eip on the vendors own win32 sources.
         cmd = _resolve(cmd, env)
-        p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
-                           encoding='utf-8', errors='replace', env=env)
+        try:
+            p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
+                               encoding='utf-8', errors='replace', env=env)
+        except ValueError as _ve202:
+            # CreateProcess refused our environment. The row must not be punished for it: retry with the
+            # variable the prover also defaults safely without, and let the link say what it can really say.
+            print('  spawn refused the environment (%s); retrying without COW_LIFT_EXTRA_SRCS'
+                  % str(_ve202)[:70], flush=True)
+            env = dict(env)
+            env.pop('COW_LIFT_EXTRA_SRCS', None)
+            p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
+                               encoding='utf-8', errors='replace', env=env)
         return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
 
     def _link(env, objs, exe):
