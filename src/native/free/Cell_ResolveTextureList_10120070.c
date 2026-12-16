@@ -67,7 +67,7 @@ L_10120088: ;
         edx = t5;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t6 = SjisFontDrawInRectHSpace(XI_CAST(unsigned char *, eax), eax, 0u, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
+        t6 = SjisFontDrawInRectHSpace(XI_CAST(unsigned char *, eax), eax, 0u, 0u, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
         t7 = machine_edx;
         eax = t6;
         edx = t7;

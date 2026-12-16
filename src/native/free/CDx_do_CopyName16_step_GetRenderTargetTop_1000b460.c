@@ -3,12 +3,15 @@
 #include "CDx_do_CopyName16_step_GetRenderTargetTop_1000b460.h"
 #include "CAcc_fn_10009e00_10009e00.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CDx_do_CopyName16_step_GetRenderTargetTop(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -152,7 +155,7 @@ E_1000b460:
     *out_edx = in_edx;
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-52)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t3 = machine_edx;
     if (t2 <= 0xffu)
     {

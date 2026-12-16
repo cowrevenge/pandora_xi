@@ -93,7 +93,7 @@ E_10302f74:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (388));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (308)) - 1u;
     eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (388))) + (24));
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = t2;
     esi = t3;

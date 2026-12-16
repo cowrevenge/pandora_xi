@@ -3,6 +3,7 @@
 #include "sqgxShapeBegin_do_M4fTranspose_10297400.h"
 #include "M4fTransform_1027ef40.h"
 #include "M4fTranspose_1027f090.h"
+#include "SqMat44_Multiply_10280160.h"
 
 uint32_t sqgxShapeBegin_do_M4fTranspose(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -88,14 +89,14 @@ E_1029749b:
     xi_st32(pnx_sp0 + (-452), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     xi_st32(pnx_sp0 + (432), xi_ld32(pnx_sp0 + (-440)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-320)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)));
+    (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-320)), (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
 E_102974b5:
     xi_st32(pnx_sp0 + (-456), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))));
     xi_st32(pnx_sp0 + (-460), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320))));
     xi_st32(pnx_sp0 + (-464), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-384))));
     xi_st32(pnx_sp0 + (440), xi_ld32(pnx_sp0 + (-452)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)(pnx_sp0 + (-384)), (uint32_t)(uintptr_t)(pnx_sp0 + (-320)), (uint32_t)(uintptr_t)(pnx_sp0 + (-192)));
+    (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-384)), (uint32_t)(uintptr_t)(pnx_sp0 + (-320)), (uint32_t)(uintptr_t)(pnx_sp0 + (-192)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
 E_102974cf:
     xi_st32(pnx_sp0 + (-468), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-408))));
     xi_st32(pnx_sp0 + (-472), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));

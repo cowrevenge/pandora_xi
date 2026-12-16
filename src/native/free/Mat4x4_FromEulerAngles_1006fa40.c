@@ -50,6 +50,7 @@ E_1006fa40:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8d0u);
     t7 = xi_ld32(self + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+
     t8 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (36))))((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8d0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x890u)));
     t9 = in_edx;
     eax = t8;

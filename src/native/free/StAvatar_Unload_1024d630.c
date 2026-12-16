@@ -64,7 +64,7 @@ E_1024d646:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = StAvatar_GetValue2B(edi, esi, XI_CAST(uint32_t *, in_edi), in_esi, in_ebp, in_ebx, esi, esi, &pnx_callee_edi, &pnx_callee_esi);
+    t1 = StAvatar_GetValue2B(edi, XI_CAST(uint32_t *, esi), in_edi, in_esi, in_ebp, in_ebx, esi, &pnx_callee_edi, &pnx_callee_esi);
     t2 = in_ecx;
     t3 = machine_edx;
     if (ebx != 1u)

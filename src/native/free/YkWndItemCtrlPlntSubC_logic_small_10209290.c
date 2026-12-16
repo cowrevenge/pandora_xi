@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10209290.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubC_logic_small_10209290.h"
+#include "send_do_send_0x102_extended_job_a_100fd100.h"
 
-uint32_t YkWndItemCtrlPlntSubC_logic_small(uint32_t sp0, uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_eax)
+uint32_t YkWndItemCtrlPlntSubC_logic_small(uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,7 +33,7 @@ uint32_t YkWndItemCtrlPlntSubC_logic_small(uint32_t sp0, uint32_t arg0, uint32_t
      * It is cdecl (bare ret, caller pops), and returns uint32_t in eax.
      * edx is whatever the target leaves in in_edx.
      */
-    const uint32_t result = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fd100u)(arg0, 0x1200u);
+    const uint32_t result = send_do_send_0x102_extended_job_a(arg0, 0x1200u, 0u, eax, 0u, 0u, &pnx_callee_eax);
 
     /* Preserve the target's edx for the judge. */
     /* in_edx has already been updated by the callee. */

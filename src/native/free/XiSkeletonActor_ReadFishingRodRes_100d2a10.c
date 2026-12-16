@@ -187,7 +187,7 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t13));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t14 = (uint32_t)(uintptr_t)((ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t13, t12, edx, 0u, edx, t12, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t14 = (uint32_t)(uintptr_t)((ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t13, t12, ebx, edi, edx, 0u, 0u, edx, t12, &pnx_callee_eax, &pnx_callee_edx), 0u));
             eax = t14;
         }
     }
@@ -254,7 +254,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t34));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t35 = (uint32_t)(uintptr_t)((ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t34, t33, edx, 0u, edx, t33, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t35 = (uint32_t)(uintptr_t)((ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t34, t33, ebx, edi, edx, 0u, 0u, edx, t33, &pnx_callee_eax, &pnx_callee_edx), 0u));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

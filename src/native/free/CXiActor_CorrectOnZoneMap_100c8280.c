@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c8280.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiActor_CorrectOnZoneMap_100c8280.h"
+#include "KO_LineCollision_PfPfiii_10181590_10181590.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_SetPosFromVec_10028200.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "matrix44_rotate_x_10027b80.h"
 #include "matrix44_rotate_y_10027bd0.h"
 #include "matrix44_rotate_z_10027c20.h"
@@ -71,7 +74,7 @@ E_100c8280:
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t1));
     *out_edx = t2;
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t1);
+    t3 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, eax, t1));
     t4 = machine_edx;
     if ((uint8_t)t3 != 0u)
     {
@@ -89,7 +92,7 @@ E_100c8298:
     t6 = machine_edx;
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t5));
     *out_edx = t6;
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t5);
+    t7 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, eax, (uint32_t)(uintptr_t)(self), t5));
     t8 = machine_edx;
     if ((uint8_t)t7 == 0u)
     {
@@ -146,7 +149,7 @@ E_100c82af:
     xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
-    t23 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10181590u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)));
+    t23 = (KO_LineCollision_PfPfiii_10181590(eax, 0u, 0u, (XI_GLOBAL(uint32_t, 0x10631f24u)), 0u, edx, 0u, 0u), 0u);
     t24 = machine_edx;
     if ((uint8_t)t23 == 0u)
     {

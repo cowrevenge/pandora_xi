@@ -22,7 +22,7 @@ uint32_t ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = (cmd_recruitlist_show_message_inner_step(ecx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
-    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x142u, 0u, 0u, 0x142u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x142u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x142u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return (t3 & 0xffffff00u) | 1u;
 L_1020c402: ;
     return in_eax & 0xffffff00u;

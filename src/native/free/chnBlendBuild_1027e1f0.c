@@ -11,7 +11,10 @@
 #include "chnBlendBuild_forward_helper_1028d9a0.h"
 #include "chnBlendBuild_inner_step_1028d8c0.h"
 #include "chnBlendBuild_inner_step_a_1027e430.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmoFrameChannel_GetFramePtr_102943d0.h"
+#include "sqmoMixerMotionAddInputMotion_10295740.h"
 #include "sqmoMixerMotionSetEntrySize_102956b0.h"
 
 uint32_t chnBlendBuild(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -23,6 +26,8 @@ uint32_t chnBlendBuild(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -216,7 +221,7 @@ E_1027e237:
     xi_fpush(pnx_st, pnx_top, d16);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
 
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t18 = in_ecx;
     t19 = machine_edx;
     eax = t17;
@@ -267,7 +272,7 @@ E_1027e27a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
 
-    t28 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102943d0u)(loc_1c, 0u);
+    t28 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, loc_1c), 0u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t29 = in_ecx;
     t30 = machine_edx;
     eax = t28;
@@ -336,7 +341,7 @@ E_1027e34b:
     *out_eax = t47;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
 
-    t48 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10295740u)(edi, t47);
+    t48 = (sqmoMixerMotionAddInputMotion(0u, edi, t47, eax, ebx, ecx, edi, edx, esi, edi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = t48;
 E_1027e35b:
     t49 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (24))) + (184));
@@ -346,7 +351,7 @@ E_1027e35b:
     t50 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
 
-    t51 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10295740u)(edi, t49);
+    t51 = (sqmoMixerMotionAddInputMotion(0u, edi, t49, eax, ebx, ecx, edi, edx, esi, edi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t52 = in_ecx;
     t53 = machine_edx;
     eax = t51;
@@ -411,7 +416,7 @@ E_1027e2d8:
     *out_edx = edi - 1u;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-20)));
 
-    t35 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102943d0u)(loc_1c, 0u);
+    t35 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, loc_1c), 0u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t36 = in_ecx;
     t37 = machine_edx;
     eax = t35;

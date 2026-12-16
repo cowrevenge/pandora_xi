@@ -34,7 +34,7 @@ uint32_t eax;
 L_10154537: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)(TargetMenu_GetEntryOrEmpty((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)0, eax, (uint32_t)(uintptr_t)(self), edx, edx, eax));
+    t3 = (uint32_t)(uintptr_t)(TargetMenu_GetEntryOrEmpty((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), edx, edx, eax));
     t4 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t4;

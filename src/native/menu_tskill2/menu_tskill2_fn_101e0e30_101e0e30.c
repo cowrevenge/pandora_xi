@@ -54,7 +54,7 @@ L_101e0e50: ;
     edx = t2;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x8cu));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x8cu, 0u, edx, 0x8cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x8cu, 0u, 0u, 0u, ebx, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x8cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     return t3 & 0xffffff00u;
 L_101e0e77: ;

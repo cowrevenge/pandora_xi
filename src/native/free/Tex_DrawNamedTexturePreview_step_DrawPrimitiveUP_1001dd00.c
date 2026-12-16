@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001dd00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP_1001dd00.h"
+#include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
 void Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[200];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 160;
@@ -189,7 +193,7 @@ E_1001df0f:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(5u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112));
     xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-112)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu);
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     t17 = in_edx;
     edx = t17;
 E_1001df25:

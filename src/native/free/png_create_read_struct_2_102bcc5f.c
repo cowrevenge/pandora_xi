@@ -165,6 +165,7 @@ E_102bcc5f:
     xi_st32(pnx_sp0 + (-112), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-116), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-140), xi_ld32(pnx_sp0 + (-104)));
+
     t3 = (uint32_t)(uintptr_t)(png_create_struct_2(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, t2, t1, in_eax, in_ebp, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_eax, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t4 = in_ecx;
     t5 = machine_edx;

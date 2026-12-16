@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_YkWndMapMain_do_chat_get_channel_label_string_101f9530.h"
 #include "GotoCallBack_101f8650.h"
+#include "YkWindows_AddMessage32_101f86b0.h"
 #include "YkWndImage_SetPosAuto_101ef990.h"
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_101f9760.h"
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_a_101f9290.h"
+#include "YkWndMapMain_do_chat_get_channel_label_string_shared_step_101f7d80.h"
 #include "YkWndMapMain_wraps_SetAlphaAuto_101efb10.h"
 #include "call_YkWndImage_SetAlphaAuto_stub_101efb00.h"
 
@@ -272,7 +274,7 @@ E_101f972c:
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            ((uint32_t (*)(void))(uintptr_t)0x101f86b0u)();
+            (YkWindows_AddMessage32(eax, ecx, edi, edx, 0u), 0u);
             t36 = in_edx;
             edx = t36;
 E_101f9733: ;
@@ -416,7 +418,7 @@ E_101f96f1:
     xi_st32(XI_PTR(unsigned char *, t23) + (124), (uint32_t)(0x101faff0u));
     *out_edx = t22;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101f7d80u)(xi_ld32(pnx_sp0 + (-40)));
+    (YkWndMapMain_do_chat_get_channel_label_string_shared_step(xi_ld32(pnx_sp0 + (-40)), &pnx_callee_edx), 0u);
     t24 = in_edx;
     edx = t24;
 E_101f9718:

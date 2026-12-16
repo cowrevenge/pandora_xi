@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Texture_in_file_sqgxAniso_1029c280.h"
 #include "free_CIpow_10312cd0_10312cd0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sqMemPoolAlloc_10275da0.h"
 
 uint32_t Texture_in_file_sqgxAniso(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, float arg_0x8, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -235,7 +236,7 @@ E_1029c36a:
     xi_fpush(pnx_st, pnx_top, d14);
     xi_st32(pnx_sp0 + (1056), xi_ld32(pnx_sp0 + (-1064)));
 
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t17 = in_ecx;
     t18 = machine_edx;
     (*pnx_top) = ((*pnx_top) + 3u) & 7u;
@@ -253,7 +254,7 @@ E_1029c37d:
     xi_fpush(pnx_st, pnx_top, d20);
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
 
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t21 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t22 = in_ecx;
     t23 = machine_edx;
     (*pnx_top) = ((*pnx_top) + 3u) & 7u;
@@ -285,7 +286,7 @@ E_1029c3b8:
     xi_fpush(pnx_st, pnx_top, d24);
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
 
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t26 = in_ecx;
     t27 = machine_edx;
     (*pnx_top) = ((*pnx_top) + 3u) & 7u;
@@ -314,7 +315,7 @@ E_1029c3df:
     xi_fpush(pnx_st, pnx_top, d28);
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1064)));
 
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t29 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     eax = t29;
 E_1029c3f0:

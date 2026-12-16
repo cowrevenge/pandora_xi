@@ -10,6 +10,7 @@
 #include "YkWndSearchMain_fn_10201eb0_10201eb0.h"
 #include "draw_mp_bar_101cb1b0.h"
 #include "draw_string_right_101c9b50.h"
+#include "draw_tp_number_10202900.h"
 #include "fn_10312031_10312031.h"
 
 void YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -239,7 +240,7 @@ E_10202630:
         *out_ebx = arg2;
         *out_edx = arg1 + 0x30u;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10202900u)(arg1 + 0x30u, arg2 + 0xau, t21);
+        (draw_tp_number(arg1 + 0x30u, arg2 + 0xau, t21, eax, ebp, 0u, ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u), 0u);
         t23 = in_edx;
         edx = t23;
         ebp = t22;

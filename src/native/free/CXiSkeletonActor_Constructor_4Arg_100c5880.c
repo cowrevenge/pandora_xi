@@ -199,7 +199,7 @@ E_100c5973:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t25 = CTkInputCtrl_KeyEventRecvCallBack(XI_CAST(uint32_t *, 1u), 0x100c5410u, eax, ecx, 0x100c5410u, &pnx_callee_ecx);
+    t25 = CTkInputCtrl_KeyEventRecvCallBack(1u, 0x100c5410u, ecx, 0x100c5410u, &pnx_callee_ecx);
     t26 = in_ecx;
     t27 = machine_edx;
     eax = t25;
@@ -210,7 +210,7 @@ E_100c597f:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t28 = CTkInputCtrl_KeyEventRecvCallBack(XI_CAST(uint32_t *, 0u), 0x100c5440u, eax, ecx, 0x100c5440u, &pnx_callee_ecx);
+    t28 = CTkInputCtrl_KeyEventRecvCallBack(0u, 0x100c5440u, ecx, 0x100c5440u, &pnx_callee_ecx);
     t29 = in_ecx;
     t30 = machine_edx;
     eax = t28;
@@ -220,7 +220,7 @@ E_100c598a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    t31 = CTkInputCtrl_KeyEventRecvCallBack(XI_CAST(uint32_t *, 4u), 0x100c54c0u, eax, ecx, 0x100c54c0u, &pnx_callee_ecx);
+    t31 = CTkInputCtrl_KeyEventRecvCallBack(4u, 0x100c54c0u, ecx, 0x100c54c0u, &pnx_callee_ecx);
     t32 = machine_edx;
     eax = t31;
     edx = t32;

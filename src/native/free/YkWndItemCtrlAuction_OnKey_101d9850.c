@@ -11,6 +11,7 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch_101d9770.h"
 #include "YkWndAuctionMain_fn_1020a410_1020a410.h"
+#include "YkWndItem_Close_101f2600.h"
 #include "YmSePlayBeep_10037c50.h"
 
 void YkWndItemCtrlAuction_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -136,7 +137,7 @@ E_101d986d:
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-168), xi_ld32(pnx_sp0 + (-148)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
+    t1 = (YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, ebx, 0u, edx, esi, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -240,7 +241,7 @@ E_101d995e:
     *out_edx = edx;
     t29 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-148)));
-    t30 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t29), loc_98, esi, edx, loc_98, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t30 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t29), loc_98, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, loc_98, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t31 = in_ecx;
     t32 = machine_edx;
     *out_edx = t32;

@@ -3,10 +3,13 @@
 #include "CTkInspect_CTkInspect_do_GetSlotForEntry_101334c0.h"
 #include "CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step_100fe910.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
+#include "KmItem_KmItem_container_needs_sort_1021cbf0.h"
 
 uint32_t CTkInspect_CTkInspect_do_GetSlotForEntry(uint32_t pnx_entry, struct CTkInspect *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -109,7 +112,7 @@ E_10133516:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021cbf0u)(ebp);
+    t5 = KmItem_KmItem_container_needs_sort(0u, XI_CAST(struct KmItem *, esi), ebp, esi, edx, esi, esi, ebp, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t6 = in_ecx;
     t7 = machine_edx;
     if (t5 == 0u)

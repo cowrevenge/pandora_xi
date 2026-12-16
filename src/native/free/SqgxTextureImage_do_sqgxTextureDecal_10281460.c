@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxTextureImage_do_sqgxTextureDecal_10281460.h"
 #include "SqgxContext_NoOpA_10283260.h"
+#include "sqgxBlendAdd_102826e0.h"
+#include "sqgxBlendOff_10283240.h"
 #include "sqgxTextureDecal_10281c70.h"
 #include "sqgxTextureGetSize_10281b80.h"
 #include "sqgxTextureSet_10281c40.h"
@@ -123,7 +125,7 @@ E_102814e6:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-24)));
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102826e0u)(edi);
+        t14 = (sqgxBlendAdd(in_eax, in_ecx, edx), 0u);
         t15 = in_ecx;
         t16 = machine_edx;
         *out_ecx = t15;
@@ -157,7 +159,7 @@ E_102814f8:
     t22 = machine_edx;
     *out_ecx = t21;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x10283240u)();
+    t23 = (sqgxBlendOff(in_eax, in_ecx, t22), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0xffffffffu));

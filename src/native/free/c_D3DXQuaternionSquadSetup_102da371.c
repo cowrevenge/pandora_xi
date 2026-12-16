@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102da371.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "c_D3DXQuaternionSquadSetup_102da371.h"
+#include "D3DXQuaternionExp_102d902c.h"
+#include "D3DXQuaternionLn_102d8f9b.h"
 
 void c_D3DXQuaternionSquadSetup(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -268,7 +270,7 @@ double d1;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
     *out_ecx = t48;
     *out_edx = t49;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d8f9bu)((uint32_t)(uintptr_t)(pnx_sp0 + (-148)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
+    D3DXQuaternionLn((uint32_t)(uintptr_t)(pnx_sp0 + (-148)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
     t50 = in_ecx;
     t51 = machine_edx;
     xi_st32(pnx_sp0 + (-176), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
@@ -289,7 +291,7 @@ double d1;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
     *out_ecx = t52;
     *out_edx = t53;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d8f9bu)((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
+    D3DXQuaternionLn((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
     t54 = in_ecx;
     t55 = machine_edx;
     xi_st32(pnx_sp0 + (-176), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100))));
@@ -310,7 +312,7 @@ double d1;
     xi_stf32(pnx_sp0 + (-88), (float)((float)d63));
     *out_ecx = t54;
     *out_edx = t55;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d902cu)((uint32_t)(uintptr_t)(pnx_sp0 + (-164)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
+    D3DXQuaternionExp((uint32_t)(uintptr_t)(pnx_sp0 + (-164)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
     t64 = in_ecx;
     t65 = machine_edx;
     xi_st32(pnx_sp0 + (-176), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164))));
@@ -352,7 +354,7 @@ double d1;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
     *out_ecx = t70;
     *out_edx = t71;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d8f9bu)((uint32_t)(uintptr_t)(pnx_sp0 + (-148)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
+    D3DXQuaternionLn((uint32_t)(uintptr_t)(pnx_sp0 + (-148)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
     t72 = in_ecx;
     t73 = machine_edx;
     xi_st32(pnx_sp0 + (-176), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-116))));
@@ -373,7 +375,7 @@ double d1;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
     *out_ecx = t74;
     *out_edx = t75;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d8f9bu)((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
+    D3DXQuaternionLn((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
     t76 = in_ecx;
     t77 = machine_edx;
     d78 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-144)) + (double)xi_ldf32(pnx_sp0 + (-16)));
@@ -394,7 +396,7 @@ double d1;
     xi_st32(pnx_sp0 + (-180), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164))));
     *out_ecx = t76;
     *out_edx = t77;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102d902cu)((uint32_t)(uintptr_t)(pnx_sp0 + (-164)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
+    D3DXQuaternionExp((uint32_t)(uintptr_t)(pnx_sp0 + (-164)), (uint32_t)(uintptr_t)(pnx_sp0 + (-100)));
     t86 = in_ecx;
     t87 = machine_edx;
     xi_st32(pnx_sp0 + (-176), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164))));

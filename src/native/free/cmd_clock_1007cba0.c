@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007cba0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cmd_clock_1007cba0.h"
+#include "ChatLog_AddMessage_10127c00.h"
 #include "KaCompass_toggle_clock_1021ee40.h"
 #include "YkGetTimeString_101c8fd0.h"
 #include "compass_set_time_1021ee50.h"
 #include "fn_10312031_10312031.h"
+#include "format_game_date_time_string_101c92b0.h"
 #include "ntGameDayWeekGet_10103ae0.h"
 #include "ntGameHourGet_10103b10.h"
 #include "ntGameMinGet_10103b30.h"
@@ -13,7 +15,7 @@
 #include "ntGameTimeGet_101039e0.h"
 #include "xiGetTime_100dbe10.h"
 
-uint32_t cmd_clock(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmd_clock(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -22,6 +24,8 @@ uint32_t cmd_clock(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1652];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1612;
@@ -234,7 +238,7 @@ E_1007cbef:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1576), xi_ld32(pnx_sp0 + (-1576)));
 
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10103ba0u)(eax);
+    t19 = ntGameMoonPerGet(eax, edx, 0u, eax, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     t20 = in_ecx;
     t21 = machine_edx;
     eax = t19;
@@ -337,7 +341,7 @@ E_1007cc35:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1560), xi_ld32(pnx_sp0 + (-1564)));
 
-    t42 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c92b0u)(eax, 2u, 0u);
+    t42 = format_game_date_time_string(XI_CAST(unsigned char *, ecx), eax, 2u, 0u, eax, 0u, 0u, ecx, edi, machine_edx, esi, machine_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     t43 = in_ecx;
     t44 = machine_edx;
     eax = t42;
@@ -363,7 +367,7 @@ E_1007cc48:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1568), xi_ld32(pnx_sp0 + (-1564)));
 
-    t47 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)), eax, xi_ld32(pnx_sp0 + (-1568)));
+    t47 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024))), eax, xi_ld32(pnx_sp0 + (-1568)), eax, in_ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t48 = in_ecx;
     t49 = machine_edx;
     eax = t47;
@@ -415,7 +419,7 @@ E_1007cc76:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512));
     xi_st32(pnx_sp0 + (1552), xi_ld32(pnx_sp0 + (-1548)));
 
-    t59 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312031u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512)), eax, xi_ld32(pnx_sp0 + (-1552)));
+    t59 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-512))), eax, xi_ld32(pnx_sp0 + (-1552)), eax, in_ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     eax = t59;
 E_1007cc87:
     xi_st32(pnx_sp0 + (-1552), (uint32_t)(0u));
@@ -426,7 +430,7 @@ E_1007cc87:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
     xi_st32(pnx_sp0 + (1548), xi_ld32(pnx_sp0 + (-1548)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1540)), 0u, 1u, 0u);
+    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1540)), 0u, 1u, 0u, af, cf, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t60 = machine_edx;
     edx = t60;
 E_1007cca8:
@@ -439,7 +443,7 @@ E_1007cca8:
     t61 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (1548), xi_ld32(pnx_sp0 + (-1548)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-512)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1540)), 0u, 1u, 0u);
+    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t61), (uint32_t)(uintptr_t)(pnx_sp0 + (-512)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1540)), 0u, 1u, 0u, af, cf, in_df, eax, in_ebp, in_ebx, t61, edi, edx, esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t62 = in_ecx;
     t63 = machine_edx;
     ecx = t62;

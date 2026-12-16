@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiControlActor_ChangeVectorLengthByDirection_100a8000.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "sceVu0InnerProduct_10027530.h"
 
@@ -92,7 +94,7 @@ L_100a804c: ;
     t10 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t11 = machine_edx;
     *out_edx = t11;
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t10);
+    t12 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, eax, t10));
     t13 = machine_edx;
     if ((uint8_t)t12 != 0u)
     {
@@ -104,7 +106,7 @@ L_100a804c: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t14 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t15 = machine_edx;
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t14);
+    t16 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t14, eax, (uint32_t)(uintptr_t)(self), t14));
     if ((uint8_t)t16 == 0u)
     {
         eax = t16;
@@ -122,7 +124,7 @@ L_100a808e: ;
     t18 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t19 = machine_edx;
     *out_edx = t19;
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t18);
+    t20 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t18, eax, t18));
     t21 = machine_edx;
     if ((uint8_t)t20 != 0u)
     {
@@ -134,7 +136,7 @@ L_100a808e: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t22 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t23 = machine_edx;
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t22);
+    t24 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, eax, (uint32_t)(uintptr_t)(self), t22));
     if ((uint8_t)t24 == 0u)
     {
         eax = t24;

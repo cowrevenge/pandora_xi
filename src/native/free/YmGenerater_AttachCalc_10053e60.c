@@ -2,10 +2,20 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmGenerater_AttachCalc_10053e60.h"
 #include "CMoGeneratorClone_FindCmdByType_100492f0.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
+#include "YmGenerater_BuildAttachMatrix_1003be10.h"
 
-uint32_t YmGenerater_AttachCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmGenerater_AttachCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -227,7 +237,7 @@ E_10053f0b:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1003be10u)(eax, loc_38, loc_34);
+    YmGenerater_BuildAttachMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), eax, loc_38, loc_34, in_df, eax, ebp, in_ebx, (uint32_t)(uintptr_t)(self + 0x30u), edi, edx, in_esi, ebp, in_ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t13 = machine_edx;
     d14 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (144), (float)((float)d14));
@@ -276,7 +286,7 @@ E_10053f44:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t19 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), edx, edx, &pnx_callee_edx));
     t20 = in_ecx;
     t21 = machine_edx;
     eax = t19;
@@ -386,7 +396,7 @@ E_10053f4d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x1003b700u)();
+    t16 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetTarget((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), edx, edx, &pnx_callee_edx));
     t17 = in_ecx;
     t18 = machine_edx;
     eax = t16;
@@ -463,7 +473,7 @@ E_10054063:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t52 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t52 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), edx, edx, &pnx_callee_edx));
     t53 = machine_edx;
     eax = t52;
     edx = t53;
@@ -582,7 +592,7 @@ E_1005406c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t50 = ((uint32_t (*)(void))(uintptr_t)0x1003b700u)();
+    t50 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetTarget((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), edx, edx, &pnx_callee_edx));
     t51 = machine_edx;
     eax = t50;
     edx = t51;

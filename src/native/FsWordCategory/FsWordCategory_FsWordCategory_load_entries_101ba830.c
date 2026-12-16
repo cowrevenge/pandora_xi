@@ -1,10 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ba830.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCategory_FsWordCategory_load_entries_101ba830.h"
+#include "FsWordCategory_FsWordCategory_parse_eng_entries_101ba5d0.h"
+#include "FsWordEntry_FsWordEntry_set_PciPci5FS_ID_101bc7f0.h"
 #include "TextInputFiles_Set_101bc7b0.h"
 
-uint32_t FsWordCategory_FsWordCategory_load_entries(uint32_t pnx_entry, struct FsWordCategory *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsWordCategory_FsWordCategory_load_entries(uint32_t pnx_entry, struct FsWordCategory *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -152,7 +159,7 @@ E_101ba8f1:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (20));
     *out_ecx = loc_14;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-40)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101ba5d0u)(edi + edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (20)));
+    t7 = FsWordCategory_FsWordCategory_parse_eng_entries(0u, edi + edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (20)), in_af, in_cf, in_df, eax, ebx, ecx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebx, edi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
     t8 = in_ecx;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t7));
     if (arg_0x8 > 1u)
@@ -231,7 +238,7 @@ E_101ba930:
     *out_eax = eax;
     *out_edx = t11;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bc7f0u)(eax, t11, t13, ebx - 1u, t12);
+    t14 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, ecx), eax, t11, t13, ebx - 1u, t12);
     t15 = machine_edx;
     if ((uint8_t)t14 == 0u)
     {

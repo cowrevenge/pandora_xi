@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_do_unpack_102bfa9f.h"
 
-void png_do_unpack(uint32_t sp0, unsigned char *self, uint32_t param2, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t arg_0x4, uint32_t arg_0x8)
+void png_do_unpack(unsigned char *self, uint32_t param2, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t arg_0x4, uint32_t arg_0x8)
 {
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);

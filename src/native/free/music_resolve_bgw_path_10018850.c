@@ -2,13 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "music_resolve_bgw_path_10018850.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "CXiMovie_CXiMovie_DestroyGlobal_1021d460.h"
 #include "CXiMovie_CXiMovie_GetDoubleField8_1021d4a0.h"
 #include "CXiMovie_CXiMovie_GetField4_1021d490.h"
+#include "CXiMovie_CXiMovie_UpdateIfPresent_1021d440.h"
+#include "Input_IsCursorActive_10008830.h"
 #include "OpeningSubtitle_Reset_10018b30.h"
 #include "OpeningSubtitle_UpdateRangeEntries_10018b50.h"
+#include "SqsMusicVolumeFadeOut_102467c0.h"
 #include "bgm_read_bgw_header_10246410.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "free_snprintf_10313507_10313507.h"
 
 void music_resolve_bgw_path(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -175,7 +180,7 @@ L_100188c5: ;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    t42 = ((uint32_t (*)(void))(uintptr_t)0x1021d440u)();
+    t42 = CXiMovie_CXiMovie_UpdateIfPresent();
     t43 = machine_edx;
     if ((uint8_t)t42 != 0u) goto L_1001894e;
     eax = t42;
@@ -186,7 +191,7 @@ L_100188c5: ;
     xi_st32(pnx_sp0 + (-272), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-276), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102467c0u)(0xffffffffu, 0u);
+    (SqsMusicVolumeFadeOut(0xffffffffu, 0u, eax, 0u, ecx, 0u, edx, 0u), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-264));
     *out_edi = xi_ld32(pnx_sp0 + (-268));
     return;
@@ -220,7 +225,7 @@ L_10018961: ;
         *out_edx = edx;
         t12 = xi_ld32(self + (288));
         xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-        t13 = (OpeningSubtitle_UpdateRangeEntries(XI_CAST(unsigned char *, t12), t12, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+        t13 = (OpeningSubtitle_UpdateRangeEntries(XI_CAST(unsigned char *, t12), 0u, 0u, t12, 0u, edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         t14 = in_ecx;
         t15 = machine_edx;
         eax = t13;
@@ -248,7 +253,7 @@ L_10018961: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x1021d460u)();
+    t19 = (CXiMovie_CXiMovie_DestroyGlobal(eax, ecx, edx), 0u);
     t20 = machine_edx;
     if (xi_ld32(self + (288)) != 0u)
     {
@@ -268,7 +273,7 @@ L_100189bf: ;
     *out_edx = edx;
     t21 = (XI_GLOBAL(uint32_t, 0x10455c20u));
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008830u)(0u);
+    t22 = Input_IsCursorActive(XI_CAST(unsigned char *, t21), 0u, 0u, &pnx_callee_eax);
     t23 = in_ecx;
     t24 = machine_edx;
     if ((uint8_t)t22 == 0u) goto L_10018a34;
@@ -278,7 +283,7 @@ L_100189bf: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x1021d460u)();
+    t25 = (CXiMovie_CXiMovie_DestroyGlobal(eax, ecx, edx), 0u);
     t26 = machine_edx;
     xi_st32(self + (264), (uint32_t)(3u));
     xi_st32(self + (272), (uint32_t)(0xf0u));
@@ -289,7 +294,7 @@ L_100189bf: ;
     xi_st32(pnx_sp0 + (-272), (uint32_t)(0x3cu));
     xi_st32(pnx_sp0 + (-276), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102467c0u)(0xffffffffu, 0x3cu);
+    (SqsMusicVolumeFadeOut(0xffffffffu, 0x3cu, eax, 0u, ecx, 0u, edx, 0u), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-264));
     *out_edi = xi_ld32(pnx_sp0 + (-268));
     return;
@@ -305,7 +310,7 @@ L_10018a10: ;
     t4 = machine_edx;
     d5 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = xi_ld32(self + (272)) - t6;
     t8 = xi_ld32(self + (272));
     xi_st32(self + (272), (uint32_t)(t7));

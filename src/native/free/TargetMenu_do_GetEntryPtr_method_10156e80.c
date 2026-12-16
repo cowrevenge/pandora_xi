@@ -91,7 +91,7 @@ L_10156eb4: ;
     t26 = (DmsgText_GetEntryPtr_method(arg2, 0u, eax, 0u, edx), 0u);
     t27 = in_edx;
     *out_edx = t27;
-    forward_to_XiString_Assign_cstr_stub_b(XI_CAST(unsigned char *, arg1), t26, eax, arg1, edx, t26, &pnx_callee_ecx);
+    forward_to_XiString_Assign_cstr_stub_b(XI_CAST(unsigned char *, arg1), t26, arg1, edx, t26, &pnx_callee_ecx);
     t28 = in_edx;
     *out_edx = t28;
     return;

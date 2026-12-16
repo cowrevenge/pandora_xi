@@ -582,7 +582,7 @@ E_10001777:
                                         *out_ebx = arg2;
                                         *out_eax = eax;
                                         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-                                        t3 = FsTextInput_fn_101b29f0(ecx, XI_CAST(struct FsTextInput *, arg3), arg4, 0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, eax, ebp, ebx, edi, esi, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                                        t3 = FsTextInput_fn_101b29f0(ecx, XI_CAST(struct FsTextInput *, arg3), arg4, 0u, 0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, eax, ebp, ebx, edi, esi, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                                         t4 = in_ecx;
                                         t5 = machine_edx;
                                         eax = t3;

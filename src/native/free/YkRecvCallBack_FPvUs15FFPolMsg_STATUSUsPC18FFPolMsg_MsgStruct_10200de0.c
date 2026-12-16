@@ -2,17 +2,20 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkRecvCallBack_FPvUs15FFPolMsg_STATUSUsPC18FFPolMsg_MsgStruct_10200de0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "ChatLog_AddMessage_10127c00.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 #include "YkListCallBack_inner_step_shared_step_10200aa0.h"
 #include "YkNetData_set_callback_10200160.h"
 #include "YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper_101ba200.h"
 #include "fn_10312031_10312031.h"
 
-uint32_t YkRecvCallBack_FPvUs15FFPolMsg_STATUSUsPC18FFPolMsg_MsgStruct(uint32_t pnx_entry, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+uint32_t YkRecvCallBack_FPvUs15FFPolMsg_STATUSUsPC18FFPolMsg_MsgStruct(uint32_t pnx_entry, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[540];
@@ -119,7 +122,7 @@ E_10200e1b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (444), xi_ld32(pnx_sp0 + (-444)));
-    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x60u, 0u, edx, 0x60u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x60u, cf, 0u, ebp, 0u, edi, edx, 0u, of, pf, sf, zf, edx, 0x60u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t4 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-444));
     *out_edi = in_edi;
@@ -145,7 +148,7 @@ E_10200e33:
     xi_st32(pnx_sp0 + (-468), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-428))));
     t6 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (440), xi_ld32(pnx_sp0 + (-448)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-428)), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0u, 1u, 0u);
+    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t6), (uint32_t)(uintptr_t)(pnx_sp0 + (-428)), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0u, 1u, 0u, af, cf, in_df, eax, ebp, in_ebx, t6, edi, edx, in_esi, of, pf, sf, zf, ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t7 = in_ecx;
     if (ebp > 0xcu)
     {
@@ -203,7 +206,7 @@ E_10200eaa:
         xi_st32(pnx_sp0 + (-468), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-428))));
         t13 = (XI_GLOBAL(uint32_t, 0x10578158u));
         xi_st32(pnx_sp0 + (460), xi_ld32(pnx_sp0 + (-448)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-428)), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0u, 1u, 0u);
+        ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t13), (uint32_t)(uintptr_t)(pnx_sp0 + (-428)), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0u, 1u, 0u, af, cf, in_df, eax, ebp, in_ebx, t13, edi, edx, in_esi, of, pf, sf, zf, ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t14 = in_ecx;
         ecx = t14;
     }
@@ -244,7 +247,7 @@ E_10200efd:
 L_10200f74: ;
 E_10200f74:
     xi_st32(pnx_sp0 + (460), xi_ld32(pnx_sp0 + (-448)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-428)), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0u, 1u, 0u);
+    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(uintptr_t)(pnx_sp0 + (-428)), (uint32_t)(uintptr_t)(pnx_sp0 + (-436)), 0u, 1u, 0u, af, cf, in_df, eax, ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10578158u)), edi, edx, in_esi, of, pf, sf, zf, ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 L_10200f7f: ;
 E_10200f7f:
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663abcu))) + (8)) == 0u)

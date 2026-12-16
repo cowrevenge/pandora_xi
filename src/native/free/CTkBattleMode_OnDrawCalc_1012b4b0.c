@@ -28,7 +28,7 @@
 #include "menu_actionm1_fn_1012b2d0_1012b2d0.h"
 #include "party_is_leader_or_solo_10201690.h"
 
-void CTkBattleMode_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkBattleMode_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -392,7 +392,7 @@ E_1012b5ff:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t27 = (uint32_t)(uintptr_t)((menu_actionm1_fn_1012b2d0((struct menu_actionm1 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ecx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, eax, ecx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t27 = (uint32_t)(uintptr_t)((menu_actionm1_fn_1012b2d0((struct menu_actionm1 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ecx, 0u, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, edx, eax, ecx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t28 = in_ecx;
     t29 = machine_edx;
     if (arg_0x4 == 0u)
@@ -490,7 +490,7 @@ E_1012b65f:
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t39));
             *out_ebx = ebx;
             *out_edx = t38;
-            t40 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t39, 0u, edi, machine_edx, in_esi, in_fswx, t39, edi, machine_edx, in_esi, t39, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            t40 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t39, 0u, in_df, t39, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, t39, edi, machine_edx, in_esi, t39, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t41 = machine_edx;
             t42 = xi_ld32(self + (8));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t42));

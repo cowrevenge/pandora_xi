@@ -102,7 +102,7 @@ E_100f294a:
         goto L_100f2978;
     }
     eax = 0x32u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = arg1;
     esi = 0x104df8d4u;
 L_100f294e: ;

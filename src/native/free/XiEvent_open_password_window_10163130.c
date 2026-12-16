@@ -6,7 +6,9 @@
 #include "XiEvent_open_password_window_forward_helper_1019eac0.h"
 #include "XiEvent_open_password_window_inner_step_1019e800.h"
 #include "XiEvent_open_password_window_set_member_helper_1019ed60.h"
+#include "YmResourceFile_ReferenceLoad_100731b0.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "credits_load_from_data_1019e940.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "password_window_open_101633a0.h"
 #include "text_input_get_char_width_1019ed30.h"
@@ -16,7 +18,12 @@
 void XiEvent_open_password_window(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
@@ -108,7 +115,7 @@ double d11;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100731b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0x18891u);
+        t5 = (YmResourceFile_ReferenceLoad(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0x18891u, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1047d128u)), edi, edx, in_esi, ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t6 = machine_edx;
         t7 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
         xi_st32(self + (16), (uint32_t)(t7));
@@ -146,7 +153,7 @@ double d11;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t14));
         *out_edx = t13;
         t15 = xi_ld32(self + (12));
-        t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1019e940u)(t14, t13, t12);
+        t16 = credits_load_from_data(XI_CAST(unsigned char *, t15), t14, t13, t12, t14, ebx, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edx);
         t17 = in_ecx;
         t18 = machine_edx;
         *out_edx = t18;

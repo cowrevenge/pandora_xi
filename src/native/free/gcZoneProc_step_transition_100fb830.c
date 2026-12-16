@@ -4,6 +4,7 @@
 #include "StepCalc_100fba40.h"
 #include "advance_touch_globals_indirect_a_wrapper_100f91c0.h"
 #include "gcZoneCreate_100fb920.h"
+#include "send_0x011_zone_transition_100fbb40.h"
 
 uint32_t gcZoneProc_step_transition(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -52,7 +53,7 @@ uint32_t eax;
     if (xi_ld8(XI_PTR(unsigned char *, esi) + (13)) != 0u) goto L_100fb912;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fbb40u)(esi);
+    t2 = (send_0x011_zone_transition(XI_CAST(uint32_t *, esi), eax, ecx, edx, &pnx_callee_eax), 0u);
     return (t2 & 0xffffff00u) | 1u;
 L_100fb86a: ;
     t3 = xi_ld8(XI_PTR(unsigned char *, esi) + (246841));

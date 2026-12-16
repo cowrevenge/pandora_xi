@@ -2,15 +2,23 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Cell_DrawTransformed_1011ede0.h"
 #include "CYyTexMng_FindByName_1003ac80.h"
+#include "Cell_DrawQuadBlended_1011f300.h"
 #include "Cell_DrawWithDefaultBlend_1011f2d0.h"
 #include "Mat4_TransformNormalInPlace_10028290.h"
+#include "MathVector_Nop_100279a0.h"
 #include "Util_Copy16Bytes_10039810.h"
+#include "color_modulate_argb_101200b0.h"
+#include "free_strlwr_10315ae8_10315ae8.h"
 
 void Cell_DrawTransformed(uint32_t pnx_entry, unsigned char *self, uint32_t arg19, uint32_t arg20, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -90,7 +98,7 @@ E_1011edf2:
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-48)));
-    t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)0x10315ae8u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x32u)));
+    t1 = (uint32_t)(uintptr_t)(free_strlwr_10315ae8(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x32u), ebp, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_eax, ebp, ebx, edi, in_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x32u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x32u));
     Util_Copy16Bytes(XI_CAST(unsigned char *, t2), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(self + 0x32u), &pnx_callee_ecx, &pnx_callee_edx);
@@ -116,7 +124,7 @@ E_1011ee1f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t8 = (MathVector_Nop(), 0u);
     t9 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-44));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
@@ -171,7 +179,7 @@ E_1011ee83:
     *out_eax = t16;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101200b0u)(t16, arg19);
+    t17 = color_modulate_argb(t16, arg19, &pnx_callee_edx);
     t18 = machine_edx;
     t19 = xi_ld16(XI_PTR(unsigned char *, ebx) + (0));
     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(t17));
@@ -222,7 +230,7 @@ E_1011ef02:
         t30 = xi_ld32(pnx_sp0 + (-40));
         *out_ebx = ebx;
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-48)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011f300u)(t29, 1u, arg20 & 3u, t28, t27);
+        (Cell_DrawQuadBlended(XI_CAST(unsigned char *, t30), t29, 1u, arg20 & 3u, t28, t27, ebx, t30, edi, t30, esi, t30, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
     else
     {
@@ -252,7 +260,7 @@ E_1011ef41:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t32 = ((uint32_t (*)(void))(uintptr_t)0x100279a0u)();
+    t32 = (MathVector_Nop(), 0u);
     t33 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-44));
     *out_esi = xi_ld32(pnx_sp0 + (-48));

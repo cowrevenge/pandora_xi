@@ -2,11 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXStringBuffer_AddString_102f5655.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t CD3DXStringBuffer_AddString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -70,7 +73,7 @@ L_102f5666: ;
     d2 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x1032a404u)));
     xi_fpush(pnx_st, pnx_top, d2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t3 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t4 = machine_edx;
     if (edi + esi > t3)
     {

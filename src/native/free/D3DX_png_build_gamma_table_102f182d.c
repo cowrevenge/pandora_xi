@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f182d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_png_build_gamma_table_102f182d.h"
+#include "D3DX_png_malloc_102f7637.h"
 #include "free_CIpow_10312cd0_10312cd0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void D3DX_png_build_gamma_table(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -256,7 +261,7 @@ E_102f197e:
             *out_eax = ebx << 2u;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-56)));
-            t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(esi, ebx << 2u);
+            t17 = D3DX_png_malloc(esi, ebx << 2u, eax, edx, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
             t18 = machine_edx;
             eax = t17;
             edx = t18;
@@ -281,7 +286,7 @@ L_102f1ab5: ;
 E_102f1ab5:
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-                    t42 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(esi, 0x200u);
+                    t42 = D3DX_png_malloc(esi, 0x200u, eax, edx, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
                     eax = t42;
                     loc_40 = esi;
 E_102f1abc:
@@ -327,7 +332,7 @@ E_102f1af8:
                     d51 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (XI_GLOBAL(uint32_t, 0x10342dd0u))) + (XI_GLOBAL(uint32_t, 0x1032ab90u)));
                     xi_fpush(pnx_st, pnx_top, d51);
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-56)));
-                    t52 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t52 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     eax = t52;
 E_102f1b09:
                     t53 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (324)) + arg_0x4 * 4u));
@@ -363,7 +368,7 @@ L_102f19ad: ;
 E_102f19ad:
                     *out_eax = eax;
                     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-                    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(esi, 0x200u);
+                    t20 = D3DX_png_malloc(esi, 0x200u, eax, edx, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
                     eax = t20;
                     loc_40 = esi;
 E_102f19b4:
@@ -425,7 +430,7 @@ E_102f1a07:
                 d30 = xi_fr(pnx_fcw, x0 * loc_2c_d);
                 xi_fpush(pnx_st, pnx_top, d30);
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-56)));
-                t31 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t31 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t32 = in_ecx;
                 t33 = machine_edx;
                 eax = t31;
@@ -526,7 +531,7 @@ E_102f1882:
             *out_eax = eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-            t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(esi, 0x100u);
+            t3 = D3DX_png_malloc(esi, 0x100u, eax, edx, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
             t4 = machine_edx;
             eax = t3;
             edx = t4;
@@ -557,7 +562,7 @@ E_102f18ae:
             d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 * (XI_GLOBAL(uint32_t, 0x10342dc8u))) + (XI_GLOBAL(uint32_t, 0x1032ab90u)));
             xi_fpush(pnx_st, pnx_top, d10);
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-56)));
-            t11 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             eax = t11;
 E_102f18bf:
             t12 = arg_0x4;

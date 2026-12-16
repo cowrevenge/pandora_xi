@@ -8,15 +8,18 @@
 #include "YkWndMapMain_draw_marks_inner_step_a_101f7300.h"
 #include "YkWndMapMain_draw_marks_inner_step_b_101f72e0.h"
 #include "YkWndMapMain_draw_marks_inner_step_c_101f72c0.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 #include "draw_string_101c9780.h"
 #include "fn_10312031_10312031.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndMapMain_draw_marks(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndMapMain_draw_marks(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
@@ -139,7 +142,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-76), (uint32_t)(t18));
         *out_edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, 0x10382178u + xi_ld32(XI_PTR(unsigned char *, esi) + (4)) * 2u));
         t19 = xi_ld16(XI_PTR(unsigned char *, 0x10382178u + xi_ld32(XI_PTR(unsigned char *, esi) + (4)) * 2u));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(t18, t17, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0x48u, 0u);
+        (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t16) + (0)) + (uint32_t)(int16_t)t19 * 4u))), t18, t17, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0x48u, 0u, in_ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t16) + (0)) + (uint32_t)(int16_t)t19 * 4u))), in_edi, edx, esi, in_fswx, in_ebp, ebx, in_edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t20 = machine_edx;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(0x1038507cu));
@@ -178,7 +181,7 @@ uint32_t eax;
             t28 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-40)) - 0xdu;
             xi_st32(pnx_sp0 + (-68), (uint32_t)(t28));
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-52)));
-            (YkWndMap3_OnDrawPrimitive(t28, t27, t25, xi_ld32(pnx_sp0 + (-56)), 0u, t25, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (YkWndMap3_OnDrawPrimitive(t28, t27, t25, xi_ld32(pnx_sp0 + (-56)), 0u, edx, esi, 0u, t25, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         }
     }
     *out_ebx = ebx;

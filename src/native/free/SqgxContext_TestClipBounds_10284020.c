@@ -3,6 +3,7 @@
 #include "SqgxContext_TestClipBounds_10284020.h"
 #include "M4fTransform_1027ef40.h"
 #include "M4fTranspose_1027f090.h"
+#include "SqMat44_Multiply_10280160.h"
 #include "SqMatrixConnect_TransformVec3_1027efa0.h"
 
 uint32_t SqgxContext_TestClipBounds(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
@@ -66,7 +67,7 @@ double d10;
     xi_st32(pnx_sp0 + (-192), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     xi_st32(pnx_sp0 + (-228), xi_ld32(pnx_sp0 + (-180)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), t2, t1);
+    (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), t2, t1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t3 = in_edx;
     xi_st32(pnx_sp0 + (-196), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));

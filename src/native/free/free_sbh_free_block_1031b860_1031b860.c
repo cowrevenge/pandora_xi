@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031b860.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_sbh_free_block_1031b860_1031b860.h"
+#include "fn_10314a10_10314a10.h"
 
-void free_sbh_free_block_1031b860(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xb, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void free_sbh_free_block_1031b860(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xb, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -500,7 +506,7 @@ E_1031bb2b:
                     t51 = (XI_GLOBAL(uint32_t, 0x109f83fcu));
                     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
 
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314a10u)((XI_GLOBAL(uint32_t, 0x109f83f4u)), t50, t49);
+                    fn_10314a10(0u, (XI_GLOBAL(uint32_t, 0x109f83f4u)), t50, t49, in_df, eax, ecx, edi, edx, esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t52 = machine_edx;
                     edx = t52;
 E_1031bb54:

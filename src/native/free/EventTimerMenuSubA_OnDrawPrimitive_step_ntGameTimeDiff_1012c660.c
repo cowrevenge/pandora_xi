@@ -6,8 +6,10 @@
 #include "Acter_GetMaskedFlagByte_wrapper_b_10087700.h"
 #include "AtelIdle_wraps_GetMaskedFlagByte_b_10087690.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 #include "draw_string_right_101c9b50.h"
 #include "fn_10312031_10312031.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "ntGameTimeDiff_10103a50.h"
 
 void EventTimerMenuSubA_OnDrawPrimitive_step_ntGameTimeDiff(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -221,7 +223,7 @@ E_1012c734:
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t30));
                 d31 = xi_fr(pnx_fcw, (double)(int32_t)t30 - xi_fr(pnx_fcw, d28 * (double)(XI_GLOBAL(uint32_t, 0x1032a3e8u))));
                 xi_fpush(pnx_st, pnx_top, d31);
-                t32 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t32 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t33 = ((t32 ^ t29) & 0x1ffu) ^ t29;
                 t34 = xi_ld32(pnx_sp0 + (-76));
                 xi_st32(self + (32), (uint32_t)(t33));
@@ -271,7 +273,7 @@ E_1012c7bb:
             t39 = (uint32_t)(int16_t)arg1 + 4u;
             xi_st32(pnx_sp0 + (-112), (uint32_t)(t39));
             xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(t39, t38, 0x80808080u, 0u, 0u);
+            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), t39, t38, 0x80808080u, 0u, 0u, ebp, ebx, ecx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }
 E_1012c7db:
         xi_st32(self + (24), (uint32_t)(ebp));

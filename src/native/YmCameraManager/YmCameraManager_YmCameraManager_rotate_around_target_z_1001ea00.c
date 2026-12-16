@@ -10,13 +10,18 @@
 #include "Matrix_Copy_100279f0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "Vec3_Set_10026e50.h"
+#include "YmCameraManager_MakeMatrix_10021c10.h"
 #include "YmCameraManager_rotate_around_target_z_inner_step_10027070.h"
 #include "fn_10026e90_10026e90.h"
 
 void YmCameraManager_YmCameraManager_rotate_around_target_z(struct YmCameraManager *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[184];
@@ -57,7 +62,7 @@ double d16;
     (MathVector_ReturnThis((uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_eax), 0u);
     t1 = machine_edx;
     *out_edx = t1;
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10021c10u)();
+    t2 = YmCameraManager_MakeMatrix(XI_PTRP(unsigned char *, self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(t2));
     *out_edx = t3;
@@ -123,7 +128,7 @@ double d16;
     self->field_0x58 = (float)((float)d23);
 ;
     *out_edx = t20;
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x10021c10u)();
+    t24 = YmCameraManager_MakeMatrix(XI_PTRP(unsigned char *, self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t25 = machine_edx;
     *out_edx = t25;
     t26 = (MathVector_Nop(), 0u);

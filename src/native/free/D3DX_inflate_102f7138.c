@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f7138.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_inflate_102f7138.h"
+#include "D3DX_inflate_blocks_103085d2.h"
+#include "D3DX_inflate_blocks_reset_103084da.h"
 
 uint32_t D3DX_inflate(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -142,7 +151,7 @@ E_102f7167:
     }
 E_102f7169:
     arg_0x8 = (uint32_t)(ebx);
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     edi = 0xfffffffbu;
 L_102f7368: ;
@@ -279,7 +288,7 @@ E_102f723d:
     *out_edx = edx;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103085d2u)(t3, arg1, edi, in_edi);
+    t5 = (D3DX_inflate_blocks(t3, arg1, edi, in_edi, eax, 0u, ebx, ecx, edi, edx, 0u, 0u, 0u, 0u, 0u, ebx, edi, edx, 0u, t3, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     if (t5 != 0xfffffffdu)
@@ -308,7 +317,7 @@ E_102f7274:
     t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) + 4u;
     t9 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (20));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103084dau)(t9, arg1, t8, in_edi, in_esi);
+    (D3DX_inflate_blocks_reset(0u, XI_CAST(unsigned char *, t8), t9, arg1, t8, in_eax, ebx, t8, edi, edx, in_esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (12)) == 0u)

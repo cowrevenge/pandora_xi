@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003c7d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmGenerater_check_attachment_kinds_1003c7d0.h"
+#include "YmAttachments_fn_1003b8b0_1003b8b0.h"
+#include "YmAttachments_fn_1003b900_1003b900.h"
 
 uint32_t YmGenerater_check_attachment_kinds(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,7 +38,7 @@ double d13;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b8b0u)();
+    t1 = (uint32_t)(uintptr_t)(YmAttachments_fn_1003b8b0((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, edx, &pnx_callee_edx));
         t2 = machine_edx;
         if (t1 == 0u)
         {
@@ -47,7 +50,7 @@ double d13;
         {
             edx = t2;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t3 = ((uint32_t (*)(void))(uintptr_t)0x1003b8b0u)();
+    t3 = (uint32_t)(uintptr_t)(YmAttachments_fn_1003b8b0((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, edx, &pnx_callee_edx));
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
             t4 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
             t5 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (772))))(t3);
@@ -61,7 +64,7 @@ double d13;
     {
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t7 = ((uint32_t (*)(void))(uintptr_t)0x1003b900u)();
+    t7 = (uint32_t)(uintptr_t)(YmAttachments_fn_1003b900((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, edx, &pnx_callee_edx));
         t8 = machine_edx;
         if (t7 == 0u)
         {
@@ -72,7 +75,7 @@ double d13;
         {
             edx = t8;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t9 = ((uint32_t (*)(void))(uintptr_t)0x1003b900u)();
+    t9 = (uint32_t)(uintptr_t)(YmAttachments_fn_1003b900((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, edx, &pnx_callee_edx));
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
             t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
             t11 = ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (772))))(t9);

@@ -1,13 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b1570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPs2TextInput__insertSJIS_101b1570.h"
+#include "FsPhraseConstructor_FsPhraseConstructor_addString_101abc50.h"
 #include "FsPs2TextInput_sjis_is_hiragana_101b17d0.h"
 #include "FsSjisToAscii_101b4450.h"
 #include "config_get_value_10193850.h"
 
-void FsPs2TextInput__insertSJIS(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FsPs2TextInput__insertSJIS(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -151,7 +158,7 @@ E_101b1593:
     arg_0x6 = (uint32_t)(0u);
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101abc50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 2u);
+    t6 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_addString(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 2u, in_af, in_cf, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t6;
 E_101b15ba:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
@@ -174,7 +181,7 @@ E_101b15d4:
     *out_ecx = (uint16_t)t8;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101b4450u)((uint16_t)t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-9)));
+    t9 = FsSjisToAscii((uint16_t)t8, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-9)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-9)));
     t10 = in_ecx;
     t11 = machine_edx;
     eax = t9;

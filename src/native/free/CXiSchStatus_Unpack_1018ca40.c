@@ -8,9 +8,12 @@
 #include "CXiSchStatus_GetCaster_1018c940.h"
 #include "CXiSchStatus_Init_1018c690.h"
 #include "CXiSchStatus_Unpack_inner_step_1018d1d0.h"
+#include "CXiSchStatus_Unpack_step_MakeResult_i_1018d170.h"
+#include "CXiSchStatus_fn_1018ca20_1018ca20.h"
 #include "CXiSchStatus_free_buffer_1018d100.h"
 #include "CXiSchStatus_set_unpack_source_1018cdf0.h"
 #include "Mem_AllocDefault_1002c890.h"
+#include "Mem_AllocObject_10028640.h"
 #include "XiActor_AddLockStatus_10083300.h"
 
 uint32_t CXiSchStatus_Unpack(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -230,7 +233,7 @@ E_1018ca40:
     t1 = (uint32_t)(uintptr_t)((CXiSchStatus_Init((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(0x5b5cu, 4u);
+    t4 = Mem_AllocObject(XI_CAST(unsigned char *, t2), 0x5b5cu, 4u, t3, t3, &pnx_callee_edx);
     t5 = in_ecx;
     t6 = machine_edx;
     *out_ecx = t5;
@@ -621,7 +624,7 @@ E_1018cc4a:
 E_1018cc5e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
-    t106 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018d170u)(loc_18);
+    t106 = (CXiSchStatus_Unpack_step_MakeResult_i(XI_CAST(uint32_t *, ecx), XI_CAST(uint32_t *, loc_18), eax, ecx, edi, edx, esi), 0u);
     t107 = machine_edx;
     *out_edx = t107;
     t108 = (uint32_t)(uintptr_t)(CXiSchStatus_GetCaster(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx));
@@ -703,7 +706,7 @@ L_1018cce5: ;
 E_1018cce5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t119 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1018d170u)(loc_18);
+    t119 = (CXiSchStatus_Unpack_step_MakeResult_i(XI_CAST(uint32_t *, ecx), XI_CAST(uint32_t *, loc_18), eax, ecx, edi, edx, esi), 0u);
     t120 = machine_edx;
     *out_edx = t120;
     t121 = (uint32_t)(uintptr_t)(CXiSchStatus_GetCaster(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx));
@@ -773,7 +776,7 @@ E_1018cd4d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t130 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
+    t130 = (uint32_t)(uintptr_t)(CXiSchStatus_fn_1018ca20((struct CXiSchStatus *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, esi, &pnx_callee_edx));
     t131 = in_ecx;
     t132 = machine_edx;
     if (t130 != 0u)
@@ -834,7 +837,7 @@ E_1018cda9:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t138 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
+    t138 = (uint32_t)(uintptr_t)(CXiSchStatus_fn_1018ca20((struct CXiSchStatus *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, esi, &pnx_callee_edx));
             t139 = machine_edx;
             *out_edx = t139;
             t140 = XiActor_AddLockStatus(XI_CAST(uint32_t *, t138), eax, t138, edx);

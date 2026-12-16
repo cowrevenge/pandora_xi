@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159ba0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Target_TrySubSelect_step_input_action_value_get_10159ba0.h"
+#include "CTkItemDataMenber_Init_10159a20.h"
 
 void Target_TrySubSelect_step_input_action_value_get(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -114,7 +122,7 @@ E_10159c5b:
     xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)-x0));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10159a20u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+    (CTkItemDataMenber_Init((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(self), 0u, machine_edx, 0u, machine_edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_10159c6d: ;
 E_10159c6d:
     *out_esi = in_esi;

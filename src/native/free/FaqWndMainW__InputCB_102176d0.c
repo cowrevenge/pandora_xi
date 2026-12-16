@@ -3,6 +3,7 @@
 #include "FaqWndMainW__InputCB_102176d0.h"
 #include "BuildReportAttrLine_do__copyData_1010c4d0.h"
 #include "FDtHistIter_IsDone_1010f510.h"
+#include "FDtHistIter_Next_1010f540.h"
 #include "FDtHistIter_dtor_1010f340.h"
 #include "FDtHist_SetAttrValue_1010d5e0.h"
 #include "FDtNodeSlotIter_Slot_101124b0.h"
@@ -12,6 +13,7 @@
 #include "GNString_ctor_RC8GNString_101091b0.h"
 #include "GNString_fn_10109110_10109110.h"
 #include "NetCellFont_Release_101090a0.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_getString_101c5e50.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "char_equals_nonzero_1010e680.h"
@@ -191,7 +193,7 @@ E_102176d0:
         eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (836));
 E_102176e2:
         xi_st32(pnx_sp0 + (-116), xi_ld32(pnx_sp0 + (-88)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+        t1 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), in_edx, &pnx_callee_eax), 0u);
         t2 = machine_edx;
         eax = t1;
         edx = t2;
@@ -263,7 +265,7 @@ E_1021775c:
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-            t10 = ((uint32_t (*)(void))(uintptr_t)0x1010f540u)();
+            t10 = (FDtHistIter_Next(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), machine_edx, esi, &pnx_callee_eax), 0u);
             t11 = machine_edx;
             *out_edx = t11;
             t12 = (FDtHistIter_IsDone(t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), machine_edx), 0u);

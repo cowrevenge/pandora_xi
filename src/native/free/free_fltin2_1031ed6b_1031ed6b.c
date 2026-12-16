@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031ed6b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_fltin2_1031ed6b_1031ed6b.h"
+#include "free_ld12tod_10323837_10323837.h"
+#include "free_strgtold12_103246d8_103246d8.h"
 
 void free_fltin2_1031ed6b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[140];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 100;
@@ -62,7 +70,7 @@ E_1031ed6b:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-40)));
 
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103246d8u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), t1, 0u, 0u, 0u, 0u);
+    t2 = (uint32_t)(uintptr_t)(free_strgtold12_103246d8(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebx, edi, in_esi, t1, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t3 = in_ecx;
     t4 = machine_edx;
     t5 = machine_ebp;
@@ -83,7 +91,7 @@ E_1031eda3:
         *out_eax = ebp - 0x18u;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
 
-        t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10323837u)(ebp - 0x18u, ebp - 0xcu);
+        t7 = (free_ld12tod_10323837(ebp - 0x18u, ebp - 0xcu, eax, ecx, edx), 0u);
         eax = t7;
 E_1031edb0:
         if ((ebx & 2u) != 0u) goto L_1031edbc;

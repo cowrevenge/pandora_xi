@@ -3,6 +3,7 @@
 #include "XiSkeletonActor_IsIdleMotion_100d65b0.h"
 #include "KzMotionQueList_GetTail_1001b1a0.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
 uint32_t XiSkeletonActor_IsIdleMotion(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -41,7 +42,7 @@ double d11;
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t2));
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t2);
+    t4 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, eax, (uint32_t)(uintptr_t)(self), t2));
     t5 = machine_edx;
     if ((uint8_t)t4 == 0u)
     {

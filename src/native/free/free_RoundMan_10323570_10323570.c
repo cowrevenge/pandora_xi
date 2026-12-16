@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10323570.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_RoundMan_10323570_10323570.h"
+#include "free_IncMan_1032351a_1032351a.h"
+#include "free_ZeroTail_103234d1_103234d1.h"
 
-uint32_t free_RoundMan_10323570(uint32_t sp0, uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t arg_0x8)
+uint32_t free_RoundMan_10323570(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,11 +36,11 @@ const int32_t a2 = (int32_t)param_2;
     {
         ebx = ebx + 1u;
 
-        const uint32_t first = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x103234d1u)(param_1, ebx);
+        const uint32_t first = free_ZeroTail_103234d1(param_1, ebx);
 
         if (first == 0u)
         {
-            local_8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1032351au)(param_1, edi);
+            local_8 = (free_IncMan_1032351a(param_1, edi, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
     }
 

@@ -1,11 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055780.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoPathObject_ctor_10055780.h"
+#include "CMoSpline_BuildSegmentTables_100635b0.h"
 #include "CMoSpline_Construct_10063460.h"
+#include "Mem_AllocDefault_1002c890.h"
 #include "YmSpline_AllocTable_100634b0.h"
+#include "camera_manager_get_current_camera_10015250.h"
+#include "camera_manager_get_distance_100152c0.h"
 
-uint32_t CMoPathObject_ctor(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CMoPathObject_ctor(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -76,7 +88,7 @@ double d37;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-52)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x7cu);
+    t1 = (Mem_AllocDefault(0x7cu, edx, edx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     if (t1 == 0u)
     {
@@ -143,48 +155,48 @@ double d37;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t16 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t17 = in_ecx;
         t18 = machine_edx;
         t19 = xi_ld32(XI_PTR(unsigned char *, t16) + (68));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t19));
         *out_eax = t19;
         *out_edx = t18;
-        t20 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t20 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t21 = machine_edx;
         t22 = xi_ld32(XI_PTR(unsigned char *, t20) + (72));
         xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(t22));
         *out_ecx = t22;
-        t23 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t23 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t24 = in_ecx;
         t25 = xi_ld32(XI_PTR(unsigned char *, t23) + (76));
         xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(t25));
         *out_edx = t25;
-        t26 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t26 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t27 = machine_edx;
         t28 = xi_ld32(XI_PTR(unsigned char *, t26) + (80));
         xi_st32(XI_PTR(unsigned char *, loc_24) + (0), (uint32_t)(t28));
         *out_eax = loc_24 + 4u;
         *out_ecx = t28;
-        t29 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t29 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t30 = in_ecx;
         t31 = xi_ld32(XI_PTR(unsigned char *, t29) + (84));
         xi_st32(XI_PTR(unsigned char *, loc_20) + (0), (uint32_t)(t31));
         *out_eax = loc_20 + 4u;
         *out_edx = t31;
-        t32 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t32 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         t33 = machine_edx;
         t34 = xi_ld32(XI_PTR(unsigned char *, t32) + (88));
         xi_st32(XI_PTR(unsigned char *, loc_1c) + (0), (uint32_t)(t34));
         *out_ecx = t34;
         *out_edx = t33;
-        ((uint32_t (*)(void))(uintptr_t)0x100152c0u)();
+        camera_manager_get_distance(&pnx_callee_st, &pnx_callee_top, 0u);
         t35 = in_ecx;
         t36 = machine_edx;
         d37 = xi_fpop(pnx_st, pnx_top);
         xi_stf32(XI_PTR(unsigned char *, loc_18) + (0), (uint32_t)((float)d37));
         *out_eax = loc_18 + 4u;
-        t38 = ((uint32_t (*)(void))(uintptr_t)0x10015250u)();
+        t38 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
         d39 = (double)xi_ldf32(XI_PTR(unsigned char *, t38) + (92));
         xi_stf32(XI_PTR(unsigned char *, loc_14) + (0), (uint32_t)((float)d39));
         xi_st32(XI_PTR(unsigned char *, loc_10) + (0), (uint32_t)(0u));
@@ -257,12 +269,12 @@ L_10055979: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (0)));
-    t47 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100635b0u)(in_edi, in_esi, in_ebp, in_ebx, loc_24, loc_20, loc_1c, loc_18, loc_14, loc_10, loc_c, (uint32_t)(uintptr_t)(self), loc_4));
+    t47 = (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 4u), in_edi, in_esi, ebx, esi + 4u, edi, edx, esi, in_fswx, ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t48 = machine_edx;
     *out_edx = t48;
-    t49 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100635b0u)(in_edi, in_esi, in_ebp, in_ebx, loc_24, loc_20, loc_1c, loc_18, loc_14, loc_10, loc_c, (uint32_t)(uintptr_t)(self), loc_4));
+    t49 = (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 0x2cu), in_edi, in_esi, ebx, esi + 0x2cu, edi, edx, esi, in_fswx, ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t50 = machine_edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100635b0u)(in_edi, in_esi, in_ebp, in_ebx, loc_24, loc_20, loc_1c, loc_18, loc_14, loc_10, loc_c, (uint32_t)(uintptr_t)(self), loc_4);
+    (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 0x54u), in_edi, in_esi, ebx, esi + 0x54u, edi, edx, esi, in_fswx, ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return esi;
 L_10055975: ;
     ecx = loc_24;

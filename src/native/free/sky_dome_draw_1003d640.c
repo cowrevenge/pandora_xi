@@ -5,6 +5,7 @@
 #include "DynVB_Lock_10044130.h"
 #include "SkyDome_AddBytes_1003e1d0.h"
 #include "SkyDome_ScaleColorBytes_1003dfe0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void sky_dome_draw(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, float arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -155,7 +156,7 @@ E_1003d66f:
         d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (-4))) * (double)(XI_GLOBAL(uint32_t, 0x1032aba8u)));
         xi_fpush(pnx_st, pnx_top, d3);
         xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-76)));
-        t4 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t4 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t5 = machine_edx;
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t4));
         if (t4 != 0u)

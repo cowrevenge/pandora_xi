@@ -3,6 +3,8 @@
 #include "YkWndCombine_do_GetSlotForEntry_101e2040.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
+#include "YkWndCombine_do_GetSlotForEntry_inner_step_100fe7d0.h"
+#include "YkWndCombine_do_GetSlotForEntry_inner_step_a_100fe770.h"
 #include "item_info_format_imbue_puzzle_line_shared_step_b_100fe320.h"
 
 uint32_t YkWndCombine_do_GetSlotForEntry(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -226,7 +228,7 @@ E_101e2101:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fe770u)(t12, edi, ebp);
+    t13 = (YkWndCombine_do_GetSlotForEntry_inner_step_a(t12, edi, ebp, eax, ecx, edx), 0u);
     t14 = in_ecx;
     t15 = in_edx;
     if ((uint8_t)t13 != 0u)
@@ -245,7 +247,7 @@ E_101e2117:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100fe7d0u)(t16, edi, ebp);
+    t17 = (YkWndCombine_do_GetSlotForEntry_inner_step(t16, edi, ebp, eax, ecx, edx), 0u);
     t18 = in_edx;
     if ((uint8_t)t17 != 0u)
     {

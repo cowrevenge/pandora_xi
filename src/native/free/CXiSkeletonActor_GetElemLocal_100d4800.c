@@ -4,6 +4,9 @@
 #include "KzObject_GetElemLocal_1002c3e0.h"
 #include "Vec3_SubInPlace_100270a0.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiActor_fn_10084330_10084330.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "XiSkeletonActor_CXiSkeletonActor_GetModelElem_1002c5c0.h"
 #include "XiSkeletonActor_fn_10026e30_10026e30.h"
 #include "fn_10026e90_10026e90.h"
@@ -155,7 +158,7 @@ E_100d4898:
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t14));
     *out_edx = t15;
-    t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t14);
+    t16 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t14, eax, t14));
     t17 = machine_edx;
     if ((uint8_t)t16 != 0u)
     {
@@ -187,7 +190,7 @@ E_100d48b9:
     t22 = machine_edx;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t21));
     *out_edx = t22;
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t21);
+    t23 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t21, eax, (uint32_t)(uintptr_t)(self), t21));
     t24 = machine_edx;
     if ((uint8_t)t23 == 0u)
     {
@@ -315,7 +318,7 @@ E_100d48f6:
         t30 = machine_edx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t29));
         *out_edx = t30;
-        t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084330u)(t29);
+    t31 = (uint32_t)(uintptr_t)(XiActor_fn_10084330((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t29, eax, t29));
         t32 = machine_edx;
         if ((uint8_t)t31 == 0u)
         {

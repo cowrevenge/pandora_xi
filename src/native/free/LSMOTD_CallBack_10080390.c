@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LSMOTD_CallBack_10080390.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "ChatLog_AddMessage_10127c00.h"
 #include "FsTextInput_convertToString_101b7280.h"
 #include "YkGetTimeString_101c8fd0.h"
 #include "fn_101c8f40_101c8f40.h"
+#include "linkshell_format_chat_prefix_100e3750.h"
 
 uint32_t LSMOTD_CallBack(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -104,7 +106,7 @@ E_100803bf:
     *out_eax = (uint8_t)arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-1584), xi_ld32(pnx_sp0 + (-1544)));
-    t2 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9cu, esi, edx, 0x9cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t2 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9cu, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x9cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t3 = machine_edx;
     eax = t2;
     edx = t3;
@@ -124,7 +126,7 @@ E_100803e4:
     *out_eax = (uint8_t)arg1;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1544), xi_ld32(pnx_sp0 + (-1544)));
-    t4 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9du, esi, edx, 0x9du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t4 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9du, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x9du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -165,7 +167,7 @@ E_10080417:
     *out_ebx = arg5;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1536));
     xi_st32(pnx_sp0 + (1544), xi_ld32(pnx_sp0 + (-1556)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e3750u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1536)), ecx, 0u);
+    t6 = (linkshell_format_chat_prefix((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1536)), ecx, 0u, eax, 0u, ecx, edx, esi), 0u);
     eax = t6;
 E_10080427:
     xi_st32(pnx_sp0 + (-1560), (uint32_t)(arg4));
@@ -228,7 +230,7 @@ E_10080454:
     *out_ebx = arg5;
     t14 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (1552), xi_ld32(pnx_sp0 + (-1556)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)((uint32_t)(uintptr_t)(pnx_sp0 + (-1536)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1540)), eax, xi_ld32(pnx_sp0 + (-1564)), xi_ld32(pnx_sp0 + (-1560)));
+    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t14), (uint32_t)(uintptr_t)(pnx_sp0 + (-1536)), (uint32_t)(uintptr_t)(pnx_sp0 + (-1540)), eax, xi_ld32(pnx_sp0 + (-1564)), xi_ld32(pnx_sp0 + (-1560)), af, cf, in_df, eax, in_ebp, in_ebx, t14, edi, edx, esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t15 = in_ecx;
     ecx = t15;
 E_100804a0:
@@ -343,7 +345,7 @@ E_100804ff:
     *out_eax = (eax & 0xffff0000u) | t31;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1536));
     xi_st32(pnx_sp0 + (1560), xi_ld32(pnx_sp0 + (-1556)));
-    t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10127c00u)(xi_ld32(pnx_sp0 + (-1576)), xi_ld32(pnx_sp0 + (-1572)), xi_ld32(pnx_sp0 + (-1568)), xi_ld32(pnx_sp0 + (-1564)), xi_ld32(pnx_sp0 + (-1560)));
+    t33 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t32), xi_ld32(pnx_sp0 + (-1576)), xi_ld32(pnx_sp0 + (-1572)), xi_ld32(pnx_sp0 + (-1568)), xi_ld32(pnx_sp0 + (-1564)), xi_ld32(pnx_sp0 + (-1560)), af, cf, in_df, eax, in_ebp, in_ebx, t32, edi, edx, esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t34 = machine_edx;
     eax = t33;
     edx = t34;

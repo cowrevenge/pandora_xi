@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXImage_scalar_deleting_dtor_102db065.h"
 #include "CD3DXImage_dtor_102db00c.h"
+#include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXImage_scalar_deleting_dtor(uint32_t sp0, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CD3DXImage_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +12,7 @@ uint32_t CD3DXImage_scalar_deleting_dtor(uint32_t sp0, unsigned char *self, uint
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     /* 102db068: call 0x102db00c
        The original leaves ecx = (uint32_t)(uintptr_t)(self) at this point.  The callee has no stack
        arguments and ends with a bare ret, so the caller pops nothing. */
@@ -28,7 +29,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 
            The callee has one stack argument and ends with a bare ret, so the
            caller pops the argument.  The pop ecx restores ecx to esi. */
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)(esi);
+        operator_delete(esi, 0u);
         *out_ecx = esi;
     }
 

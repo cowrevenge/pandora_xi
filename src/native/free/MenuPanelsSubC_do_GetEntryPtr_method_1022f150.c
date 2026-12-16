@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022f150.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanelsSubC_do_GetEntryPtr_method_1022f150.h"
+#include "DmsgText_GetEntryPtr_method_10257d60.h"
 #include "DmsgText_GetRowInfo_10257ca0.h"
 #include "DmsgText_do_GetRowInfo_shared_step_101c5b90.h"
 #include "XiAtelMess_do_FileMngFindFileNumKind1_101c5b30.h"
@@ -101,7 +102,7 @@ E_1022f1ab:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t7));
     *out_eax = t7;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257d60u)(t7, 2u);
+    t8 = (DmsgText_GetEntryPtr_method(t7, 2u, eax, 0u, edx), 0u);
     eax = t8;
 E_1022f1bb:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
@@ -127,7 +128,7 @@ E_1022f1d8:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t9));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10257d60u)(t9, 2u);
+    t10 = (DmsgText_GetEntryPtr_method(t9, 2u, eax, 0u, edx), 0u);
     eax = t10;
 E_1022f1e9:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));

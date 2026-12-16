@@ -12,7 +12,7 @@
 #include "FsMacroEditTwo_refresh_lines_101a4e90.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 
-void FsMacroEditTwo_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FsMacroEditTwo_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -91,7 +91,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t4));
         *out_ebx = (in_ebx & 0xffffff00u) | (uint8_t)t2;
         *out_edx = t3;
-        t5 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t3), t4, 0u, edi, in_edx, in_esi, in_fswx, t4, edi, in_edx, in_esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t5 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t3), t4, 0u, in_df, t4, ebp, ebx, t3, edi, in_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, t4, edi, in_edx, in_esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t6 = in_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
         *out_edx = t6;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t sjis_pair_is_legal(uint32_t *sp0, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx);
+uint32_t sjis_pair_is_legal(uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx);

@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndImage_CheckMagnet_101ed9e0.h"
 #include "YkWndImage_SetPosAuto_101ef990.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkWndImage_CheckMagnet(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
@@ -52,7 +54,7 @@ double d13;
     d4 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_ldf32(self + (88)));
     xi_fpush(pnx_st, pnx_top, d3);
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = (uint32_t)(int16_t)xi_ld16(self + (30));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t7));
@@ -62,13 +64,13 @@ double d13;
     *out_edx = t7;
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t7 * d4) + (double)xi_ldf32(self + (40))) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) + (double)(int32_t)t8);
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = in_ecx;
     t12 = in_edx;
     d13 = (double)xi_as_f32(arg_0x4);
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * d13) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t16 = xi_ld16(self + (122));
     arg_0x4 = (uint32_t)(t15);
     if ((int16_t)t16 > 0)

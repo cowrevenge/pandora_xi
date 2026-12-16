@@ -3,10 +3,14 @@
 #include "XiEvent_CodeRankingBoard_step_InitRecord_100a3310.h"
 #include "AuctionMenu_InitRecord_100a2fd0.h"
 #include "AuctionMenu_do_Constructor_100a2790.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "YmTask_fn_100a28e0_100a28e0.h"
 
 uint32_t XiEvent_CodeRankingBoard_step_InitRecord(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -57,7 +61,7 @@ L_100a333c: ;
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xf0u, 4u);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t6 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t4), t5, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -84,7 +88,7 @@ L_100a333c: ;
     xi_st32(XI_PTR(unsigned char *, t9) + (84), (uint32_t)(0x100a33d0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x100a28e0u)();
+    t10 = (YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, t9, t9, &pnx_callee_ebx), 0u);
     return (t10 & 0xffffff00u) | 1u;
 L_100a33bd: ;
     XI_GLOBAL(uint32_t, 0x10487f08u) = (uint32_t)(0u);

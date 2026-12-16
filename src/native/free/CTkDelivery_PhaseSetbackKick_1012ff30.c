@@ -82,7 +82,7 @@ L_1012ffab: ;
             ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x85u, esi, edx, 0x85u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+            t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x85u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x85u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
             eax = t3;
         }
     }

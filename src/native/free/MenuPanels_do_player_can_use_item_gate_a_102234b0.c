@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_do_player_can_use_item_gate_a_102234b0.h"
 #include "Acter_GetDwordIfIdMatch_10087610.h"
+#include "Acter_NoneOfIdsInTable_shared_step_1021e670.h"
 #include "MenuPanels_ComputeEntryFlags_1022d370.h"
 #include "MenuPanels_ComputeEntryMode_1022d510.h"
 #include "MenuPanels_DecodeEntryState_1022d290.h"
@@ -135,7 +136,7 @@ uint32_t eax;
             *out_eax = t7;
             *out_edx = t6;
             xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-            t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x246u);
+            t9 = Acter_NoneOfIdsInTable_shared_step(0x246u);
             t10 = in_ecx;
             t11 = in_edx;
             if ((uint8_t)t9 == 0u)

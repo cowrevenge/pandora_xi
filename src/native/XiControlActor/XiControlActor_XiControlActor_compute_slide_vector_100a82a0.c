@@ -14,6 +14,7 @@ uint32_t XiControlActor_XiControlActor_compute_slide_vector(struct XiControlActo
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[228];
@@ -90,7 +91,7 @@ L_100a832c: ;
     xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-136)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), in_esi);
+    vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), in_esi, eax, esi, eax, esi, esi, &pnx_callee_eax, &pnx_callee_esi);
     t9 = in_edx;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (136), xi_ld32(pnx_sp0 + (-140)));

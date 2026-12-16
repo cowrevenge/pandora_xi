@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e579d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXCodec_R5G6B5_scalar_deleting_dtor_102e579d.h"
+#include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(uint32_t sp0, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -30,7 +31,7 @@ uint32_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(uint32_t sp0, unsigned char *sel
          * The callee is cdecl with one stack argument (self). cow_cdecl pushes
          * the argument and pops it after the call, matching the original.
          */
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+        operator_delete((uint32_t)(uintptr_t)(self), 0u);
 
         /* pop ecx after the call sets ecx to the popped argument value. */
         *out_ecx = (uint32_t)(uintptr_t)(self);

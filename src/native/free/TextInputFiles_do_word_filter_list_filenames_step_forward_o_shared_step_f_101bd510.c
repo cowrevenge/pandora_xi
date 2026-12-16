@@ -537,7 +537,7 @@ E_101bd799:
 L_101bd7c2: ;
 E_101bd7c2:
             if (xi_ld16(XI_PTR(unsigned char *, esi) + (0)) != 0u) goto L_101bd77d;
-    ebx = (uint32_t)(uintptr_t)(self);
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
     }
     goto L_101bd7c8;
@@ -564,7 +564,7 @@ E_101bd7b1:
     if (loc_10 == loc_8 + 1u)
     {
         eax = loc_8 + 1u;
-    ebx = (uint32_t)(uintptr_t)(self);
+    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_101bd7c8;
     }
     eax = loc_8 + 1u;

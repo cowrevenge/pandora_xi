@@ -4,8 +4,10 @@
 #include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "fn_10316dd0_10316dd0.h"
+#include "fn_10323fda_10323fda.h"
 #include "free_allmul_10315c20_10315c20.h"
 #include "free_allshl_10312a60_10312a60.h"
+#include "free_hextodec_1031ac91_1031ac91.h"
 #include "free_hextodec_fragment_1031aceb_1031aceb.h"
 #include "free_isctype_10315180_10315180.h"
 #include "free_un_inc_1031acf6_1031acf6.h"
@@ -13,6 +15,7 @@
 #include "iswctype_1031a160.h"
 #include "iswspace_10312bee.h"
 #include "mbtowc_10324215.h"
+#include "wctomb_10323bf7.h"
 
 uint32_t free_winput_1031a1c2(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -1311,7 +1314,7 @@ E_1031a9fe:
             xi_st32(pnx_sp0 + (-56), (uint32_t)(edx));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (8980), xi_ld32(pnx_sp0 + (-8972)));
-            t169 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031ac91u)(ebx, xi_ld32(pnx_sp0 + (-8980)), xi_ld32(pnx_sp0 + (-8976)));
+            t169 = free_hextodec_1031ac91(XI_CAST(unsigned char *, ecx), ebx, in_eax, 0u, ebx, edi, edx, esi, edx, &pnx_callee_edx);
             esi = eax;
             eax = t169;
 E_1031aa09:
@@ -1882,7 +1885,7 @@ E_1031a659:
         xi_st32(pnx_sp0 + (-8992), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-776))));
         xi_st32(pnx_sp0 + (-8996), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (8972), xi_ld32(pnx_sp0 + (-8984)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10323fdau)(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-776)), esi);
+        fn_10323fda(XI_CAST(unsigned char *, ecx), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-776)), esi, 0u, ecx, edi, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
         t95 = in_ecx;
         t96 = machine_edx;
         ecx = t95;
@@ -2340,7 +2343,7 @@ E_1031a8fe:
             xi_st32(pnx_sp0 + (-8988), (uint32_t)(t147));
             *out_eax = eax;
             xi_st32(pnx_sp0 + (8980), xi_ld32(pnx_sp0 + (-8980)));
-            t148 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10323bf7u)(t147, ebx);
+            t148 = wctomb(XI_CAST(unsigned char *, ecx), t147, ebx, 0u, ecx, edi, edx, esi, edx, ebx, &pnx_callee_eax, &pnx_callee_edx);
             t149 = machine_edx;
             eax = t148;
             edx = t149;
@@ -2629,7 +2632,7 @@ E_1031abb6:
     xi_st32(pnx_sp0 + (-8984), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8976), xi_ld32(pnx_sp0 + (-8972)));
-    t198 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031ac91u)(ebx, xi_ld32(pnx_sp0 + (-8980)), xi_ld32(pnx_sp0 + (-8976)));
+    t198 = free_hextodec_1031ac91(XI_CAST(unsigned char *, ecx), ebx, in_eax, 0u, ebx, edi, edx, esi, edx, &pnx_callee_edx);
     t199 = machine_edx;
     eax = t198;
     edx = t199;

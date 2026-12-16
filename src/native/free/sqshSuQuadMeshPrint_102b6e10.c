@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshSuQuadMeshPrint_102b6e10.h"
 #include "M4fPrint_10280d30.h"
+#include "V3fPrint_10274ad0.h"
 #include "sq_debug_print_indent_1028a0d0.h"
 #include "sq_debug_printf_102858b0.h"
 
@@ -299,7 +300,7 @@ E_102b6e97:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274ad0u)(arg1 + 0x14u, arg2, edi + 1u);
+            (V3fPrint(0u, XI_CAST(unsigned char *, arg1 + 0x14u), arg2, edi + 1u, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t31 = in_ecx;
             t32 = machine_edx;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(edi + 1u));
@@ -309,7 +310,7 @@ E_102b6e97:
             *out_ecx = t31;
             *out_edx = t32;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-            t33 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274ad0u)(arg1 + 0x20u, arg2, edi + 1u);
+            t33 = (V3fPrint(0u, XI_CAST(unsigned char *, arg1 + 0x20u), arg2, edi + 1u, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t34 = in_ecx;
             t35 = machine_edx;
             eax = t33;
@@ -551,7 +552,7 @@ E_102b6fc6:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10274ad0u)(ebp, arg2, edi + 1u);
+        (V3fPrint(0u, XI_CAST(unsigned char *, ebp), arg2, edi + 1u, ecx, edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t92 = in_ecx;
         t93 = machine_edx;
         t94 = arg_0xc - 1u;

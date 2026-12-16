@@ -1304,7 +1304,7 @@ E_100a64d7:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t53 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, eax, (uint32_t)(uintptr_t)(self), eax));
+    t53 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), eax));
     t54 = in_ecx;
     t55 = machine_edx;
     eax = t53;
@@ -2611,7 +2611,7 @@ E_100a6ba2:
     *out_edx = edx;
     t233 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t234 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, t233), 0x41u, 0u, edx, 0x41u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t234 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, t233), 0x41u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x41u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t235 = in_ecx;
     t236 = machine_edx;
     eax = t234;
@@ -2691,7 +2691,7 @@ E_100a6c5e:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t255 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, eax, (uint32_t)(uintptr_t)(self), edi));
+    t255 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, (uint32_t)(uintptr_t)(self), edi));
     t256 = in_ecx;
     t257 = machine_edx;
     eax = t255;
@@ -3122,7 +3122,7 @@ E_100a7156:
         edx = t396;
 E_100a715c:
         xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-232)));
-        (YmCameraManager_SetEye_P7XiActor(XI_CAST(unsigned char *, eax), xi_ld32(pnx_sp0 + (-236)), eax, 0u, eax, edi, machine_edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (YmCameraManager_SetEye_P7XiActor(XI_CAST(unsigned char *, eax), xi_ld32(pnx_sp0 + (-236)), eax, 0u, 0u, eax, edi, machine_edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
 L_100a7163: ;
 E_100a7163:
@@ -3385,7 +3385,7 @@ E_100a7282:
     xi_st32(pnx_sp0 + (-236), (uint32_t)(0x41u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t433 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x41u, 0u, edx, 0x41u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t433 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x41u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x41u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t433;
     goto L_100a728f;
 L_100a72af: ;
@@ -3438,7 +3438,7 @@ E_100a7351:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-232)));
-    t445 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, eax, (uint32_t)(uintptr_t)(self), edi));
+    t445 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, (uint32_t)(uintptr_t)(self), edi));
     t446 = machine_edx;
     eax = t445;
     edx = t446;

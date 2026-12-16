@@ -3,12 +3,15 @@
 #include "Create_Galka_Names_10235310.h"
 #include "NameGen_debug_printf_10235410.h"
 #include "TextInputFiles_FileMngQueueFileNumKind2_101c4820.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "rand_103149e0.h"
 
 void Create_Galka_Names(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -154,7 +157,7 @@ E_1023538d:
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, 0.69314718055994531 * log2((double)(int32_t)arg_0x4)) * (XI_GLOBAL(uint32_t, 0x1033c810u)));
     xi_fpush(pnx_st, pnx_top, d12);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t14 = in_ecx;
     t15 = machine_edx;
     if ((int32_t)t13 < 0)

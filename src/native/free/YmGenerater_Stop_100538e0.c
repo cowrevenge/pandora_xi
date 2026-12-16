@@ -3,15 +3,22 @@
 #include "YmGenerater_Stop_100538e0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "Generator_ClearSubobjectOrSetFlag_10053890.h"
+#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
 #include "YmGenerater_create_kill_task_10053370.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t YmGenerater_Stop(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmGenerater_Stop(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -157,7 +164,7 @@ E_10053960:
                 d8 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)) + (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));
                 xi_fpush(pnx_st, pnx_top, d8);
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-                t9 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t10 = machine_edx;
                 eax = t9;
                 edx = t10;
@@ -172,7 +179,7 @@ E_10053992:
                 t12 = xi_ld32(self + (176));
                 *out_edx = t12;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100496f0u)(t12);
+                t13 = Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, esi), t12, eax, ebp, in_ebx, esi, in_edi, machine_edx, esi, in_fswx, eax, ebp, in_ebx, in_edi, machine_edx, esi, t12, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t14 = machine_edx;
                 eax = t13;
                 edx = t14;

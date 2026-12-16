@@ -3,13 +3,18 @@
 #include "StAvatar_update_trigger_items_1024fee0.h"
 #include "StAvatar_ComputeRatioValue_10251430.h"
 #include "StAvatar_GetOffset_1024ff70.h"
+#include "StTrigger_ProcessOpcodesUpToTime_10252ce0.h"
 #include "sqopSystemActivate_102531d0.h"
 
-void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[128];
@@ -121,7 +126,7 @@ E_1024ff39:
                 *out_ecx = edi != 0u;
                 *out_edx = esi + 0x240u;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10252ce0u)(esi + 0x240u, edi != 0u, t6, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+                StTrigger_ProcessOpcodesUpToTime(0u, esi + 0x240u, edi != 0u, t6, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), in_df, eax, in_ebp, ebx, ecx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, esi, esi + 0x240u, edi != 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t7 = in_ecx;
                 t8 = machine_edx;
                 ecx = t7;

@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152f20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StringPageDestroyAll_10152f20.h"
+#include "DmsgText_GetCellCol0_10257970.h"
 #include "DmsgText_IsBound_10257b30.h"
+#include "StringPageDestroy_101530c0.h"
 
 void StringPageDestroyAll(unsigned char *self, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
+    unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -61,7 +63,7 @@ L_10152f45: ;
     *out_eax = arg2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10257970u)(arg2);
+    t4 = (DmsgText_GetCellCol0(arg2, eax, ecx, edx, esi), 0u);
     t5 = machine_edx;
     *out_edx = t5;
     return;
@@ -69,5 +71,5 @@ L_10152f6d: ;
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101530c0u)(eax, ecx, edx); return;
+    StringPageDestroy(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), eax, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
 }

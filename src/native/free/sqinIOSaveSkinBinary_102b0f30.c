@@ -3,13 +3,16 @@
 #include "sqinIOSaveSkinBinary_102b0f30.h"
 #include "fn_10312031_10312031.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqinIOMakeSqoFileName_102b10f0.h"
 #include "sqinIOPrintClusters_shared_step_1029a400.h"
 
-void sqinIOSaveSkinBinary(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqinIOSaveSkinBinary(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[248];
@@ -259,7 +262,7 @@ E_102b10ba:
         xi_st32(pnx_sp0 + (-124), (uint32_t)(edi));
         arg_0x4 = (uint32_t)(t38 + 1u);
         xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-112)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b10f0u)(edi, esi, t38);
+        (sqinIOMakeSqoFileName(0u, edi, esi, t38, in_af, in_cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
     else
     {

@@ -4,6 +4,7 @@
 #include "CTkMenuCtrlData_IsOnButton_10118cb0.h"
 #include "CTkMenuMng_CTkMenuMng_IsNoWindow_1015dce0.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
+#include "CTkStringDlg_SendOpe_1014f520.h"
 
 void CTkStringDlg_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -116,7 +117,7 @@ uint32_t eax;
                                 *out_eax = t9;
                                 *out_edx = edx;
                                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                                t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1014f520u)(2u, 1u);
+    t10 = (uint32_t)(uintptr_t)((CTkStringDlg_SendOpe((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, 1u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 2u, 1u, &pnx_callee_edx), 0u));
                                 t11 = machine_edx;
                                 eax = t10;
                                 edx = t11;

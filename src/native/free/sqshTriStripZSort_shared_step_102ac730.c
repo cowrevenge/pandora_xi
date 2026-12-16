@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ac730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshTriStripZSort_shared_step_102ac730.h"
+#include "sqshTriStripZSort_shared_step_102ac730.h"
 
 void sqshTriStripZSort_shared_step(unsigned char *self, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edi)
 {
+    uint32_t pnx_callee_edi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -294,7 +298,7 @@ L_102ac85a: ;
         t49 = arg_0x4;
         *out_edi = edi;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102ac730u)(t49, esi - 1u, in_edi, in_esi);
+        (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, esi - 1u), t49, esi - 1u, in_edi, in_esi, t49, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edi), 0u);
         arg_0x4 = (uint32_t)(esi + 1u);
         if ((int32_t)(arg2 - (esi + 1u)) >= (int32_t)(XI_GLOBAL(uint32_t, 0x103be97cu))) goto L_102ac74f;
     }

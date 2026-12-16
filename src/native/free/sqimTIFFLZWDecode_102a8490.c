@@ -2,12 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqimTIFFLZWDecode_102a8490.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqimTIFFLZWDecode_inner_step_102a8730.h"
 
 uint32_t sqimTIFFLZWDecode(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -220,7 +225,7 @@ E_102a86e6:
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
 
-    t25 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a8730u)(arg2, arg3, (XI_GLOBAL(uint32_t, 0x109aa890u)), (XI_GLOBAL(uint32_t, 0x109a2888u)));
+    t25 = (sqimTIFFLZWDecode_inner_step(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x109aa890u))), arg2, arg3, (XI_GLOBAL(uint32_t, 0x109aa890u)), (XI_GLOBAL(uint32_t, 0x109a2888u)), in_eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x109aa890u)), edi, arg3, esi, in_eax, ebx, edi, arg3, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t26 = machine_edx;
     eax = t25;
     edx = t26;

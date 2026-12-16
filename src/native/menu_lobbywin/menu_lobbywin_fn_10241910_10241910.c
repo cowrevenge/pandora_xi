@@ -4,6 +4,7 @@
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 #include "CTkMenuMng_fn_10160290_10160290.h"
 #include "CTkMenuMng_fn_101602c0_101602c0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void menu_lobbywin_fn_10241910(struct menu_lobbywin *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -73,14 +74,14 @@ double d11;
     d12 = xi_fr(pnx_fcw, d7 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d11);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-44)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t14 = in_ecx;
     t15 = in_edx;
     *out_edx = t15;
     d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - d5) * (double)(int32_t)(uint32_t)(int16_t)t10) - (double)(XI_GLOBAL(uint32_t, 0x1033cb64u)));
     xi_fpush(pnx_st, pnx_top, d16);
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t18 = in_edx;
     *out_edx = t18;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-24)));

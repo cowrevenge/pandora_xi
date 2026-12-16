@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025a950.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_BuildNodeString_1025a950.h"
+#include "DmsgText_ContainsChar_1025a8e0.h"
 #include "DmsgText_FindNextTyped9_1025a8b0.h"
 #include "DmsgText_GetText14_10258af0.h"
 #include "Sjis_IsCodeInSet_1011db40.h"
@@ -8,10 +9,15 @@
 #include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t DmsgText_BuildNodeString(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t DmsgText_BuildNodeString(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -210,7 +216,7 @@ E_1025a9c8:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011db40u)(esi);
+    t18 = Sjis_IsCodeInSet(0u, esi, edx, edx, esi, &pnx_callee_eax, &pnx_callee_edx);
     t19 = in_ecx;
     t20 = in_edx;
     eax = t18;
@@ -278,7 +284,7 @@ E_1025aa16:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t29 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025a8e0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+    t29 = DmsgText_ContainsChar(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), eax, ebp, in_ebx, ecx, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t30 = in_edx;
     eax = t29;
     edx = t30;
@@ -371,7 +377,7 @@ E_1025aa43:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1011db40u)(esi + 1u);
+    t31 = Sjis_IsCodeInSet(0u, esi + 1u, edx, edx, esi + 1u, &pnx_callee_eax, &pnx_callee_edx);
     t32 = in_ecx;
     t33 = in_edx;
     eax = t31;
@@ -430,7 +436,7 @@ E_1025aa79:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t41 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1025a8e0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+    t41 = DmsgText_ContainsChar(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), eax, ebp, in_ebx, ecx, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t42 = in_edx;
     eax = t41;
     edx = t42;

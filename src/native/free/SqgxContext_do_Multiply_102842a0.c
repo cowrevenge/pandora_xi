@@ -3,6 +3,7 @@
 #include "SqgxContext_do_Multiply_102842a0.h"
 #include "M4fTransform_1027ef40.h"
 #include "M4fTranspose_1027f090.h"
+#include "SqMat44_Multiply_10280160.h"
 
 uint32_t SqgxContext_do_Multiply(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -47,7 +48,7 @@ double d10;
         xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
         xi_st32(pnx_sp0 + (-172), xi_ld32(pnx_sp0 + (-136)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), t2, t1);
+        (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), t2, t1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t3 = machine_edx;
         xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
         xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));

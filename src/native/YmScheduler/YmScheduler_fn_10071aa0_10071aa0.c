@@ -3,7 +3,7 @@
 #include "YmScheduler_fn_10071aa0_10071aa0.h"
 #include "YmScheduler_dtor_10071de0.h"
 
-uint32_t YmScheduler_fn_10071aa0(uint32_t sp0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_ecx, uint32_t in_esi, uint32_t result, uint32_t arg_0x4, uint32_t *out_esi)
+uint32_t YmScheduler_fn_10071aa0(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_ecx, uint32_t in_esi, uint32_t result, uint32_t arg_0x4, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[76];

@@ -1,7 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ebe77.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXAssembler_Production_102ebe77.h"
+#include "CD3DXAssembler_DecodeMask_102eb17e.h"
+#include "CD3DXAssembler_DecodeSwizzle_102eb227.h"
 #include "CD3DXAssembler_Error_102ea931.h"
+#include "CD3DXAssembler_SetConstant_102eb669.h"
 #include "CD3DXAssembler_UpdateDebugFileLine_102eb7e8.h"
 #include "CD3DXDwStack_GetLastError_102f52d5.h"
 #include "CD3DXDwStack_Pop_102f52a1.h"
@@ -741,7 +744,7 @@ E_102ebf76:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-    t181 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102eb669u)(t180, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)));
+    t181 = (uint32_t)(uintptr_t)((CD3DXAssembler_SetConstant(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t180, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52)), in_af, in_cf, in_df, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t182 = machine_edx;
     eax = t181;
     edx = t182;
@@ -1181,7 +1184,7 @@ E_102ec1e4:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-    t94 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102eb17eu)(t93);
+    t94 = (uint32_t)(uintptr_t)(CD3DXAssembler_DecodeMask(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t93, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edx, in_esi, in_zf, ebx, in_esi, t93, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_esi));
     t95 = machine_edx;
     eax = t94;
     edx = t95;
@@ -1458,7 +1461,7 @@ E_102ec3de:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(t70));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-    t71 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102eb227u)(t70);
+    t71 = (uint32_t)(uintptr_t)(CD3DXAssembler_DecodeSwizzle(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t70, in_af, in_cf, in_df, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, edi, edx, in_esi, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_esi));
     t72 = machine_edx;
     eax = t71;
     edx = t72;

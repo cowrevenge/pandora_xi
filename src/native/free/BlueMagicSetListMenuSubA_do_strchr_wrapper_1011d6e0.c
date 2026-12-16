@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011d6e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "BlueMagicSetListMenuSubA_do_strchr_wrapper_1011d6e0.h"
+#include "NetCellFont_MeasureTextWidthAll_1011d440.h"
 #include "XiString_c_str_1018d470.h"
 #include "XiString_ctor_from_cstr_len_1018d330.h"
 #include "XiString_dtor_1018d250.h"
@@ -106,7 +107,7 @@ E_1011d708:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(arg4));
         xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1011d440u)(edi, arg4);
+        t4 = (NetCellFont_MeasureTextWidthAll(edi, arg4, in_eax, in_ecx, t3), 0u);
         t5 = machine_edx;
         if ((int32_t)t4 >= (int32_t)t2)
         {

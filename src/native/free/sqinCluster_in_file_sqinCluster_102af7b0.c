@@ -79,7 +79,7 @@ double d21;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x102af190u)(esi + 0x1cu);
+            (SqdfShape_InitCallbacks(esi + 0x1cu, esi + 0x1cu), 0u);
             t1 = in_ecx;
             t2 = machine_edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));

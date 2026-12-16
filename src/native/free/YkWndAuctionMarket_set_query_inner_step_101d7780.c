@@ -5,7 +5,7 @@
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_101d76a0.h"
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_a_101040e0.h"
 
-void YkWndAuctionMarket_set_query_inner_step(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t sp0, uint32_t ebp, uint32_t arg_0x4)
+void YkWndAuctionMarket_set_query_inner_step(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebp, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;

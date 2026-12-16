@@ -2,10 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSchedularTask_do_Stop_100543a0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
+#include "YmAttachments_YmAttachments_are_both_valid_1003b690.h"
 #include "YmGenerater_Stop_100538e0.h"
 #include "YmResourceFile_fn_10073b20_10073b20.h"
 
-void CMoSchedularTask_do_Stop(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void CMoSchedularTask_do_Stop(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -61,7 +62,7 @@ E_100543a0:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-4)));
 
-    t2 = YmGenerater_Stop(0u, XI_CAST(unsigned char *, t1), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), in_ebp, in_ebx, t1, in_edi, machine_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), in_ebp, in_edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = YmGenerater_Stop(0u, XI_CAST(unsigned char *, t1), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), in_ebp, in_ebx, t1, in_edi, machine_edx, esi, in_fswx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), in_ebp, in_edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = machine_edx;
     eax = t2;
     edx = t3;
@@ -71,7 +72,7 @@ E_100543b5:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
 
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x1003b690u)();
+    t4 = (YmAttachments_YmAttachments_are_both_valid(XI_CAST(struct YmAttachments *, esi + 0x30u), edx, edx, &pnx_callee_edx), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;

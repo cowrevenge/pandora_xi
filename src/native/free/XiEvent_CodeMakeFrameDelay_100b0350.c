@@ -3,9 +3,12 @@
 #include "XiEvent_CodeMakeFrameDelay_100b0350.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_setwork_100af310.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiEvent_CodeMakeFrameDelay(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -33,9 +36,9 @@ double d7;
     d7 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t6;
     xi_fpush(pnx_st, pnx_top, d7);
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t9 = machine_edx;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1u, t1 + t8);
+    (XiEvent_setwork(1u, t1 + t8, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 }

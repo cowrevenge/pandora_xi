@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10306159.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_ycc_rgb_convert_10306159.h"
+#include "D3DX_MYCbCr2RGB_10305db3.h"
 
 void D3DX_ycc_rgb_convert(uint32_t pnx_entry, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -202,7 +203,7 @@ E_103061c3:
             t13 = xi_ld32(XI_PTR(unsigned char *, t8) + (0));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-68)));
 
-            t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10305db3u)(ebx, t10, t12, t9, t13);
+            t14 = (D3DX_MYCbCr2RGB(ebx, t10, t12, t9, t13), 0u);
             t15 = machine_edx;
             edx = t15;
             edi = t13;

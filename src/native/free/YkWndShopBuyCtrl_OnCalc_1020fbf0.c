@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020fbf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndShopBuyCtrl_OnCalc_1020fbf0.h"
+#include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
+#include "CTkItemInfo_OpenInfo_1013e410.h"
 #include "gcShopItemList_100f8a80.h"
 
 void YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -98,7 +103,7 @@ E_1020fc49:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(eax, 0u);
+    t4 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), eax, 0u, eax, ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t5 = machine_edx;
     eax = t4;
     edx = t5;
@@ -126,7 +131,7 @@ E_1020fc59:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
         *out_edx = t6;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e410u)(1u, t7, t6, 0u, 0u, 0u, 0u);
+        t8 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t7, t6, 0u, 0u, 0u, 0u, 0u, 0u, machine_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t9 = machine_edx;
         eax = t8;
         edx = t9;

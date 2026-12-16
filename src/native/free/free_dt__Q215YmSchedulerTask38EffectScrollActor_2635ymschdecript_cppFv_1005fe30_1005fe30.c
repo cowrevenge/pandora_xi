@@ -5,6 +5,8 @@
 #include "CYyObject_IsKindOf_1002c8f0.h"
 #include "PathDriveActorTask_fn_1005edc0_1005edc0.h"
 #include "PathDriveActorTask_fn_1005ee90_1005ee90.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "YmResource_dtor_1003b5c0.h"
 #include "fn_10026e90_10026e90.h"
 
 uint32_t free_dt__Q215YmSchedulerTask38EffectScrollActor_2635ymschdecript_cppFv_1005fe30(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
@@ -62,7 +64,7 @@ double d12;
     xi_st32(self + (52), (uint32_t)(0x1032baa8u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)
@@ -184,7 +186,7 @@ double d12;
             {
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                t4 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t4 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
                 t5 = machine_edx;
                 *out_edx = t5;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
@@ -192,7 +194,7 @@ double d12;
                 t6 = machine_edx;
                 *out_edx = t6;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                t7 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t7 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
                 t8 = machine_edx;
                 *out_edx = t8;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
@@ -206,7 +208,7 @@ double d12;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t33 = ((uint32_t (*)(void))(uintptr_t)0x1003b5c0u)();
+    t33 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx), 0u));
     t34 = machine_edx;
     t35 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, t34), 0u));
     t36 = in_ecx;

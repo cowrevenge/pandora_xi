@@ -2,10 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_std_do_std_Xran_c_10255de0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "std_do_std_Xran_c_10255f70.h"
 
-void game_do_std_do_std_Xran_c(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+void game_do_std_do_std_Xran_c(unsigned char *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -83,7 +89,7 @@ L_10255e62: ;
                 *out_edi = edi;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-                t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10255f70u)(ebx);
+                t4 = std_do_std_Xran_c(0u, XI_CAST(unsigned char *, edi), ebx, in_af, in_cf, in_df, eax, ebp, ebx, edi, edi, in_edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t5 = in_edx;
                 eax = t4;
                 edx = t5;

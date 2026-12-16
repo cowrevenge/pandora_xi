@@ -2,9 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXEncodeDXT5_102f38c8.h"
 #include "D3DX_dxtn_fpu_set_truncate_102f22ef.h"
+#include "EncodeDXT1_102f2c9b.h"
 
 uint32_t D3DXEncodeDXT5(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x6, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[264];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 224;
@@ -262,7 +270,7 @@ E_102f39b3:
     t12 = arg_0x4;
     t13 = (XI_GLOBAL(uint32_t, 0x109b262cu));
     xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-176)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f2c9bu)(t10, 0u);
+    t14 = EncodeDXT1(0u, t10, 0u, t11, in_ebp, ebx, in_ecx, edi, in_edx, esi, in_fswx, t11, ebx, edi, esi, 0u, &pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t15 = in_edx;
     eax = t14;
     edx = t15;

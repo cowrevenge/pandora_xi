@@ -3,7 +3,9 @@
 #include "XiEvent_CodeYawToByte_100b2c80.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
+#include "XiEvent_setwork_100af310.h"
 #include "enDirCli_100dd9d0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiEvent_CodeYawToByte(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -77,7 +79,7 @@ double d10;
             *out_edx = t8;
             d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 * (double)(XI_GLOBAL(uint32_t, 0x1032d3d8u))) * (double)(XI_GLOBAL(uint32_t, 0x1032d6b4u)));
             xi_fpush(pnx_st, pnx_top, d10);
-            t11 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t12 = machine_edx;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t11));
             eax = t11;
@@ -93,7 +95,7 @@ double d10;
         }
         xi_st32(pnx_sp0 + (-36), (uint32_t)(5u));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(5u, loc_20);
+        (XiEvent_setwork(5u, loc_20, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 7u)));
     return;

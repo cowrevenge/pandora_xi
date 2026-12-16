@@ -1,17 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10224640.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuAbilitySel_LBoxOnDrawCalc_10224640.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "CheckUse_i_shared_step_10101d00.h"
 #include "KaComDataBuf_Exec_1021eb10.h"
+#include "KaMenuAbilitySel_make_ability_index_10223c90.h"
+#include "KaMenuAbilitySel_wraps_GetEntryPtr_10223b80.h"
 #include "MenuPanels_ComputeCount_10225120.h"
 #include "MenuPanels_ComputeDelta_10225220.h"
 #include "XiAtelMess_fn_10223930_10223930.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "menu_abisortw_fn_10224120_10224120.h"
 #include "menu_abisortw_fn_10224160_10224160.h"
+#include "menu_abisortw_fn_102245f0_102245f0.h"
 
 void KaMenuAbilitySel_LBoxOnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -194,7 +199,7 @@ E_10224640:
     t2 = machine_edx;
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x10667150u));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x10223c90u)();
+    t4 = KaMenuAbilitySel_make_ability_index(0u, XI_CAST(unsigned char *, t3), eax, t3, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t5 = in_ecx;
     t6 = machine_edx;
     if ((uint8_t)t4 == 0u)
@@ -226,7 +231,7 @@ E_10224670:
 E_10224679:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x102245f0u)(loc_18);
+        (menu_abisortw_fn_102245f0(0u, (struct menu_abisortw *)(uintptr_t)(uintptr_t)(self), loc_18, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t7 = in_ecx;
         t8 = machine_edx;
         arg_0x4 = (uint32_t)(0u);
@@ -681,12 +686,12 @@ E_10224945:
                     t66 = (XiAtelMess_fn_10223930(eax, ecx, edx, &pnx_callee_eax), 0u);
                     t67 = machine_edx;
                     *out_edx = t67;
-                    t68 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10223b80u)(xi_ld32(pnx_sp0 + (-24)));
+                    t68 = (KaMenuAbilitySel_wraps_GetEntryPtr(t66, xi_ld32(pnx_sp0 + (-24)), eax, ebx, t66, edi, edx, 0u), 0u);
                     t69 = machine_edx;
                     xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(t68));
                     *out_edx = t69;
-                    t70 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t68, 2u);
+                    t70 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
                     t71 = machine_edx;
                     eax = t70;
                     edx = t71;
@@ -727,7 +732,7 @@ E_10224912:
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(t58));
                 *out_edx = t59;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-                t60 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t58, 2u);
+                t60 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
                 t61 = machine_edx;
                 xi_st8(self + (208), (uint8_t)((uint8_t)ebx));
                 eax = t60;
@@ -744,7 +749,7 @@ E_10224960:
 E_1022496d:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t72 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
+            t72 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), eax, machine_edx, &pnx_callee_eax), 0u);
             t73 = machine_edx;
             if ((uint8_t)t72 == 0u)
             {

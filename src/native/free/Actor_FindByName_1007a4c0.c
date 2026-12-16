@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007a4c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Actor_FindByName_1007a4c0.h"
+#include "Actor_FindByField2a4_1008e260.h"
 #include "XiAtelBuff_CheckName_1008b270.h"
 
 uint32_t Actor_FindByName(uint32_t pnx_entry, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -151,7 +153,7 @@ E_1007a5a3:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1008e260u)();
+    t2 = Actor_FindByField2a4(XI_CAST(unsigned char *, esi), esi, edx, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t3 = in_edx;
     if ((uint8_t)t2 == 0u)
     {

@@ -2,13 +2,22 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsdSampling_BakeOntoShape_10299270.h"
 #include "SqBounds_Copy_1028d9e0.h"
+#include "SqObject_Release_10285760.h"
 #include "SqshDispList_Create_102a2020.h"
+#include "sqDrawableDraw_10285870.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxDlistEnd_1029b640.h"
 #include "sqgxDlistNew_1029b5e0.h"
 
 uint32_t sqsdSampling_BakeOntoShape(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -75,7 +84,7 @@ E_10299289:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (0)));
 
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10284b40u)(loc_8, 0u);
+    t1 = (sqgxContext_SelectShaderMode(loc_8, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -101,7 +110,7 @@ E_10299298:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
 
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t6);
+    t7 = (sqDrawableDraw(XI_CAST(unsigned char *, t6), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     eax = t7;
@@ -113,7 +122,7 @@ E_102992a4:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
 
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x1029b640u)();
+    t10 = sqgxDlistEnd(0u, 0u, eax, 0u, 0u, ecx, edi, edx, esi, 0u, edi, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t11 = in_ecx;
     t12 = machine_edx;
     eax = t10;
@@ -147,7 +156,7 @@ E_102992c6:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)((uint32_t)(uintptr_t)(pnx_sp0 + (8)));
+    (SqObject_Release((uint32_t)(uintptr_t)(pnx_sp0 + (8)), edx, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (8)), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_102992d0:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edi = xi_ld32(pnx_sp0 + (-8));

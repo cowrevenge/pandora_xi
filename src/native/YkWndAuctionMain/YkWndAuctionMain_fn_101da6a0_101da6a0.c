@@ -52,7 +52,7 @@ uint32_t eax;
         t11 = (FFWCaSetAuctionCategory(XI_CAST(uint32_t *, t1 + 0x7ecu), arg1), 0u);
         t12 = machine_edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-        (YkWndAuctionMarket_set_query_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663448u))), arg1, t1 + 0x7ecu, 0u, 0u, arg1), 0u);
+        (YkWndAuctionMarket_set_query_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663448u))), arg1, t1 + 0x7ecu, 0u, arg1), 0u);
         xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))) + (2248), (uint16_t)((uint16_t)arg1));
     }
     return;

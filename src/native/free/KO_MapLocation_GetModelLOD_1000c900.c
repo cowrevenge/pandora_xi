@@ -69,7 +69,7 @@ E_1000c91d:
     ebp = t1;
     esi = 0u;
     loc_10 = in_ebx;
-    loc_c = (uint32_t)(uintptr_t)(self);
+    loc_c = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_14 = in_ebp;
     loc_18 = in_esi;
     loc_1c = in_edi;

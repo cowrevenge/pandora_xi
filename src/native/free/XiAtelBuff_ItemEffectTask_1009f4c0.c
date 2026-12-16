@@ -7,6 +7,7 @@
 #include "YmScheduler_IsLoadedSchedulerMoving_10062ed0.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "YmScheduler_LoadAndKill_10062e80.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiAtelBuff_ItemEffectTask(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -173,7 +174,7 @@ L_1009f5bc: ;
     *out_eax = t21;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t22 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), (uint32_t)(int16_t)ecx, 0x74737266u, t21, t21, edx, (uint32_t)(int16_t)ecx, &pnx_callee_eax, &pnx_callee_edx);
+    t22 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), (uint32_t)(int16_t)ecx, 0x74737266u, t21, t21, 0u, edi, edx, 0u, edx, (uint32_t)(int16_t)ecx, &pnx_callee_eax, &pnx_callee_edx);
     t23 = machine_edx;
     if ((uint8_t)t22 == 0u)
     {
@@ -237,7 +238,7 @@ L_1009f640: ;
     *out_edx = t33;
     d35 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) - d34);
     xi_fpush(pnx_st, pnx_top, d35);
-    t36 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t36 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t37 = in_ecx;
     t38 = machine_edx;
     xi_st16(self + (338), (uint16_t)((uint16_t)t36));
@@ -281,7 +282,7 @@ L_1009f6d2: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(int16_t)ecx));
     *out_eax = t16;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t17 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, (uint32_t)(int16_t)ecx), (uint32_t)(int16_t)ecx, t16, t15, t15, edx, (uint32_t)(int16_t)ecx, &pnx_callee_eax, &pnx_callee_edx);
+    t17 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, (uint32_t)(int16_t)ecx), (uint32_t)(int16_t)ecx, t16, t15, t15, 0u, edi, edx, 0u, edx, (uint32_t)(int16_t)ecx, &pnx_callee_eax, &pnx_callee_edx);
     if ((uint8_t)t17 != 0u) goto L_1009f787;
     eax = t17;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));

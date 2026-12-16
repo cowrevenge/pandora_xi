@@ -17,7 +17,7 @@ uint32_t CRendererInputPin_BreakConnect(uint32_t esi, uint32_t in_eax, uint32_t 
       if (iVar1 < 0) {
         return 0;
       }
-      { uint32_t v = arg_0x0;  *out_esi = v; } /* pop esi */
+      { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
       return CBaseInputPin_BreakConnect(XI_CAST(unsigned char *, in_ecx), 0u, &pnx_callee_eax);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */

@@ -7,6 +7,7 @@
 #include "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_100a2f00.h"
 #include "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_a_100a2cd0.h"
 #include "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b_100a2c70.h"
+#include "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_c_100a29b0.h"
 
 uint32_t recv_0x04D_fragments_step_getMOTDSigForLang(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -218,7 +219,7 @@ E_100a2eb3:
 E_100a2ed0:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x100a29b0u)();
+    t25 = (uint32_t)(uintptr_t)((recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_c((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

@@ -3,7 +3,7 @@
 #include "sqxfXformTD_logic_small_a_1026e140.h"
 #include "vec4_copy_1027a720.h"
 
-uint32_t sqxfXformTD_logic_small_a(uint32_t *sp0, uint32_t arg0, uint32_t arg1, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqxfXformTD_logic_small_a(uint32_t arg0, uint32_t arg1, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

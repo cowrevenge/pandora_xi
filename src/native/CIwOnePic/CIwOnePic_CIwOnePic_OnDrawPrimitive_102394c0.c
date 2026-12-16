@@ -7,6 +7,7 @@
 #include "ShapeMng_FindShape_10120450.h"
 #include "SqsSePlay_10072290.h"
 #include "YmMenuShape_ExtraDraw_1011fc80.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CIwOnePic_CIwOnePic_OnDrawPrimitive(struct CIwOnePic *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -221,7 +222,7 @@ L_102395bf: ;
         d31 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t30 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)xi_ldf32(pnx_sp0 + (-8)))) - (double)(XI_GLOBAL(uint32_t, 0x1033c934u)));
         d32 = xi_fr(pnx_fcw, d29 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
         xi_fpush(pnx_st, pnx_top, d31);
-        t33 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t33 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t34 = machine_edx;
         t35 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218bau)) - (XI_GLOBAL(uint32_t, 0x106218b6u)));
         xi_st32(pnx_sp0 + (-8), (uint32_t)(t35));
@@ -229,7 +230,7 @@ L_102395bf: ;
         t37 = (XI_GLOBAL(uint32_t, 0x106218b6u));
         d38 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t35 * xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - d32)) - (double)(XI_GLOBAL(uint32_t, 0x10336798u)));
         xi_fpush(pnx_st, pnx_top, d38);
-        t39 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t39 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));

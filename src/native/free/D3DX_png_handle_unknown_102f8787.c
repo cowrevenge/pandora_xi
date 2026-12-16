@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (D3DX_png_check_chunk_name(arg1, arg1 + 0x10cu, in_eax, in_edx, in_edx, &pnx_callee_edx), 0u);
+    t1 = (D3DX_png_check_chunk_name(arg1, arg1 + 0x10cu, in_eax, in_ecx, in_edx, in_edx, &pnx_callee_edx), 0u);
     t2 = machine_edx;
     if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (268)) & 0x20u) != 0u)
     {
@@ -30,7 +30,7 @@ uint32_t eax;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    (D3DX_png_chunk_error(0u, arg1, 0x10348dc8u, edx, edx, arg1, 0x10348dc8u, &pnx_callee_edx), 0u);
+    (D3DX_png_chunk_error(0u, arg1, 0x10348dc8u, ecx, edx, edx, arg1, 0x10348dc8u, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     if (arg2 == 0u)
     {

@@ -6,7 +6,7 @@
 #include "text_input_get_char_width_1019ed30.h"
 #include "text_input_scale_y_1019ed50.h"
 
-uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TextInputFiles_DrawTextLines(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -145,7 +145,7 @@ E_1019ee40:
             xi_st32(pnx_sp0 + (-104), (uint32_t)(arg2 + t7));
             xi_st32(pnx_sp0 + (-108), (uint32_t)(arg1));
             xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-84)));
-            TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)(self + 4u), arg1, arg2 + t7, xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), arg4, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, arg1, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, arg1, in_esi, arg1, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)(self + 4u), arg1, arg2 + t7, xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), arg4, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, arg1, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, arg1, in_esi, arg1, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         }
         else
         {
@@ -163,7 +163,7 @@ E_1019ee16:
     t6 = (uint32_t)(uintptr_t)((text_input_get_char_width((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2 + t4, in_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
             xi_st32(pnx_sp0 + (-108), (uint32_t)(arg1 + t6));
             xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-84)));
-            (TextInputFiles_DrawTextLines_step_ExtraDraw(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)(self + 4u), arg1 + t6, xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-63)), arg4, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, arg1, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, arg1, in_esi, arg1 + t6, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (TextInputFiles_DrawTextLines_step_ExtraDraw(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)(self + 4u), arg1 + t6, xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-63)), arg4, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, arg1, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, arg1, in_esi, arg1 + t6, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }
 E_1019ee5f:
         t8 = arg_0xc + 1u;
@@ -223,7 +223,7 @@ E_1019eeda:
     t15 = (uint32_t)(uintptr_t)((text_input_get_char_width((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2 + t13, in_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(arg1 + t15));
     xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-84)));
-    (TextInputFiles_DrawTextLines_step_ExtraDraw(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)(self + 4u), arg1 + t15, xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-63)), arg4, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, arg1, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, arg1, in_esi, arg1 + t15, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (TextInputFiles_DrawTextLines_step_ExtraDraw(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(uintptr_t)(self + 4u), arg1 + t15, xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-63)), arg4, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, arg1, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, arg1, in_esi, arg1 + t15, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t16 = arg_0xc + 1u;
     arg_0xc = (uint32_t)(t16);
     eax = 0u;
@@ -250,7 +250,7 @@ E_1019ee8b:
 L_1019eea2: ;
 E_1019eea2:
     xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-84)));
-    TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, XI_CAST(unsigned char *, edx), (uint32_t)(uintptr_t)(self + 4u), arg1, loc_68, xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), xi_ld32(pnx_sp0 + (-88)), in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, in_esi, arg1, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    TextInputFiles_DrawTextLines_step_ExtraDraw_a(0u, XI_CAST(unsigned char *, edx), (uint32_t)(uintptr_t)(self + 4u), arg1, loc_68, xi_ld32(pnx_sp0 + (-100)), xi_ld32(pnx_sp0 + (-96)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), xi_ld32(pnx_sp0 + (-88)), in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self + 4u), edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, in_esi, arg1, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t19 = arg_0xc + 1u;
     arg_0xc = (uint32_t)(t19);
     eax = 0u;

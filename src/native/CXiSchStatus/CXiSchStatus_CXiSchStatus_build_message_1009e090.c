@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009e090.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSchStatus_CXiSchStatus_build_message_1009e090.h"
+#include "CTkMsgWinData_fn_10129c70_10129c70.h"
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
 #include "CXiSchStatus_GetCaster_1018c940.h"
 #include "CXiSchStatus_GetResult_1018c980.h"
 #include "CXiSchStatus_GetTargetAtelBuf_1018c8c0.h"
 #include "CXiSchStatus_build_message_shared_step_1009e370.h"
+#include "MessageFilter_100ad950.h"
 #include "Scheduler_Execute_10056c70.h"
 #include "XiEvent_CreateAndAddIfListNotEmpty_100ad660.h"
 #include "battle_message_dispatch_by_kind_100964a0.h"
@@ -14,6 +16,10 @@
 void CXiSchStatus_CXiSchStatus_build_message(uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[152];
@@ -224,7 +230,7 @@ L_1009e1d5: ;
                             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
                             t29 = xi_ld32(pnx_sp0 + (-32));
                             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-60)));
-                            t30 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ad950u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebp, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)));
+                            t30 = (MessageFilter(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebp, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), ebx, ecx, edi, edx, esi, ebp, ebx, edi, esi, ebp, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                             t31 = machine_edx;
                             if ((uint8_t)t30 == 0u)
                             {
@@ -309,7 +315,7 @@ L_1009e2fa: ;
                                         t59 = machine_edx;
                                         xi_st32(pnx_sp0 + (-64), (uint32_t)(t57));
                                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-60)));
-                                        t60 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10129c70u)(t57);
+                                        t60 = CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_ecx), t57, in_ecx, t59, t59, t57, &pnx_callee_ecx, &pnx_callee_edx);
                                         t61 = arg_0x8;
                                         xi_st32(XI_PTR(unsigned char *, esi) + (168), (uint32_t)(t61));
                                         xi_st32(XI_PTR(unsigned char *, esi) + (164), (uint32_t)(t60 & 0xffffffu));
@@ -325,7 +331,7 @@ L_1009e2fa: ;
                             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
                             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
                             xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-48)));
-                            t62 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ad950u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebp, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+                            t62 = (MessageFilter(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), ebp, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), ebx, ecx, edi, edx, esi, ebp, ebx, edi, esi, ebp, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                             t63 = in_ecx;
                             t64 = machine_edx;
                             if ((uint8_t)t62 != 0u)

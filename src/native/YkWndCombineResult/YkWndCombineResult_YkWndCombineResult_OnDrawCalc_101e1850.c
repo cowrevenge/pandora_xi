@@ -4,11 +4,17 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "free_ftol_10311c6c_10311c6c.h"
+#include "system_message_show_formatted_100a1ab0.h"
 
-void YkWndCombineResult_YkWndCombineResult_OnDrawCalc(struct YkWndCombineResult *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndCombineResult_YkWndCombineResult_OnDrawCalc(struct YkWndCombineResult *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[172];
@@ -81,7 +87,7 @@ double d11;
     d11 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t10;
     xi_fpush(pnx_st, pnx_top, d11);
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t13 = machine_edx;
     self->field_0x14 = (uint16_t)((uint16_t)((self->field_0x14) - (uint16_t)t12));
 ;
@@ -172,7 +178,7 @@ L_101e18fd: ;
     *out_eax = t16;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)));
+    t17 = system_message_show_formatted(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), in_df, eax, in_ebp, ecx, edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t18 = machine_edx;
     self->field_0x16 = (uint16_t)((uint16_t)((self->field_0x16) + 1u));
 ;

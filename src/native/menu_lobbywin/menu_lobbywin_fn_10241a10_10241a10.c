@@ -304,7 +304,7 @@ E_10241be2:
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(eax + 0x34u));
                 xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
                 xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
-                (menu_lobbywin_fn_10241c60((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), eax + 0x34u, 0u, eax, 0u, ebx, ecx, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, eax + 0x34u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                (menu_lobbywin_fn_10241c60((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), eax + 0x34u, 0u, eax, 0u, ebx, ecx, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, edx, eax + 0x34u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             }
         }
     }

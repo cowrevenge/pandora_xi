@@ -14,9 +14,11 @@
 #include "KaListBox_fn_1022a6d0_1022a6d0.h"
 #include "VCalibrate2_fn_10181290_10181290.h"
 #include "VCalibrate2_fn_10181300_10181300.h"
+#include "XiAtelBuff_CopyAllSPos_100929a0.h"
 #include "XiAtelBuff_EventDelete_1008ee30.h"
 #include "XiAtelBuff_ReqExecHitCheck_1008f2a0.h"
 #include "XiEvent_GetGlobalDword_100ae350.h"
+#include "XiEvent_close_query_menu_100ae3a0.h"
 #include "XiFileManager_finishAll_101c4ae0.h"
 #include "XiSkeletonActor_fn_100d5430_100d5430.h"
 #include "XiZone_RestoreSavedFields_100ba080.h"
@@ -220,7 +222,7 @@ E_100ae3f0:
     t6 = in_ecx;
     t7 = machine_edx;
     *out_edx = t7;
-    ((uint32_t (*)(void))(uintptr_t)0x100ae3a0u)();
+    (XiEvent_close_query_menu(0u, t5, ebx, machine_edx, t5, machine_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(in_ebx));
     edx = t8;
@@ -501,7 +503,7 @@ E_100ae74c:
             *out_edx = edx;
             t41 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint32_t, 0x10485f7au)) * 4u));
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-            t42 = ((uint32_t (*)(void))(uintptr_t)0x100929a0u)();
+            t42 = (XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, t41), eax, 0u, ebx, t41, 0u, edx, esi, 0u), 0u);
             t43 = in_ecx;
             t44 = machine_edx;
             *out_ecx = t43;

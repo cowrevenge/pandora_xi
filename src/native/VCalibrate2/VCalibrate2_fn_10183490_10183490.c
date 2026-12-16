@@ -1,9 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10183490.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VCalibrate2_fn_10183490_10183490.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
+#include "KO_MapLocation_fn_1000cb20_1000cb20.h"
+#include "VisibleCheck_10181bb0.h"
+#include "scenery_set_depth_bias_10177400.h"
 
 void VCalibrate2_fn_10183490(uint32_t pnx_entry, struct VCalibrate2 *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[244];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 204;
@@ -113,7 +125,7 @@ E_101834b9:
     xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
     *out_edx = arg2 + 0x70u;
     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10181bb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), arg2 + 0x70u);
+    t1 = VisibleCheck((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), arg2 + 0x70u, ebx, in_ecx, edi, in_edx, esi, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t2 = in_edx;
     eax = t1;
     edx = t2;
@@ -138,7 +150,7 @@ E_101834e7:
         *out_eax = eax;
         t7 = (XI_GLOBAL(uint32_t, 0x1045666cu));
         xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)));
+        t8 = (KO_MapLocation_fn_1000bd50(t7, 0x100u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), t7, edx), 0u);
         t9 = in_ecx;
         eax = t8;
         ecx = t9;
@@ -149,7 +161,7 @@ E_1018354b:
 E_10183559:
             xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-160), (uint32_t)((XI_GLOBAL(uint32_t, 0x1065c4d0u))));
             xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10177400u)((XI_GLOBAL(uint32_t, 0x1065c4d0u)));
+            (scenery_set_depth_bias((XI_GLOBAL(uint32_t, 0x1065c4d0u)), ecx, edx), 0u);
 E_10183564: ;
         }
 E_10183567:
@@ -329,7 +341,7 @@ E_101836d9:
                     xi_st32(pnx_sp0 + (-168), (uint32_t)(t32));
                     *out_ebx = ebx;
                     xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cb20u)(t32, 0u, t31);
+                    KO_MapLocation_fn_1000cb20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t32, 0u, t31, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
 E_101836ee:
                     t33 = xi_ld32(XI_PTR(unsigned char *, esi) + (-16));
                     xi_st32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-140))) + (232776), (uint32_t)(t33 + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-140))) + (232776))));
@@ -363,7 +375,7 @@ E_1018372c:
 E_1018373a:
                 xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-160), (uint32_t)((XI_GLOBAL(uint32_t, 0x10621c00u))));
                 xi_st32(pnx_sp0 + (156), xi_ld32(pnx_sp0 + (-156)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10177400u)((XI_GLOBAL(uint32_t, 0x10621c00u)));
+                (scenery_set_depth_bias((XI_GLOBAL(uint32_t, 0x10621c00u)), ecx, edx), 0u);
 E_10183746: ;
             }
         }

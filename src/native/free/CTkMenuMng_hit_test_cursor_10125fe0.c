@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10125fe0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuMng_hit_test_cursor_10125fe0.h"
+#include "CTkMouse_GetMoveH_10126100.h"
+#include "mouse_wheel_mode_is_camera_1025e070.h"
 
 uint32_t CTkMenuMng_hit_test_cursor(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -72,7 +77,7 @@ double d3;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (-8), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x1025e070u)();
+    t5 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
     t6 = in_edx;
     if ((uint8_t)t5 == 0u) goto L_101260ba;
     eax = t5;
@@ -84,7 +89,7 @@ double d3;
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10126100u)(xi_ld32(pnx_sp0 + (-4)));
+    t8 = CTkMouse_GetMoveH(XI_CAST(unsigned char *, ecx), xi_ld32(pnx_sp0 + (-4)), &pnx_callee_st, &pnx_callee_top, 0u);
     d9 = xi_fpop(pnx_st, pnx_top);
     if (d9 != (double)(XI_GLOBAL(uint32_t, 0x103295d8u))) goto L_101260ba;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)));

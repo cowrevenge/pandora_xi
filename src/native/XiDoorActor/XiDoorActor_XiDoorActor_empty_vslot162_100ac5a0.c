@@ -5,6 +5,7 @@
 #include "Gfx_NdcToScreen_100278e0.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_SetPos_10028230.h"
+#include "KzObject_fn_10027d10_10027d10.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
@@ -321,10 +322,10 @@ E_100ac6ba:
     xi_st32(pnx_sp0 + (-292), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
     *out_edx = t29;
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)));
+    t30 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), 0u, edi, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t31 = machine_edx;
     xi_st32(pnx_sp0 + (-292), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+    t32 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-208))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), 0u, edi, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-292), (uint32_t)(0x1035bd98u));
     xi_st32(pnx_sp0 + (-296), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));

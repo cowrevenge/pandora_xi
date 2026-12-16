@@ -1,9 +1,33 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2ce0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqPlanarShadow_do_sqsdShaderNewByType_102a2ce0.h"
+#include "SqPlanarShadow_do_SetCurrentIndex_1028f610.h"
+#include "SqPlanarShadow_do_sqsdShaderNewByType_shared_step_10297310.h"
+#include "SqgxContext_SetCotHalfAngle_102972f0.h"
+#include "Sqgx_CheckShadowGroupMember_102a2a70.h"
+#include "Sqgx_SetTextureAt_102a2a50.h"
+#include "sqDrawableDraw_10285870.h"
+#include "sqgxBlendAdd_102826e0.h"
+#include "sqgxBlendOff_10283240.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
+#include "sqgxFBMask_102824e0.h"
+#include "sqgxMatrixShape_10283e20.h"
+#include "sqgxPassAdd_10283f90.h"
+#include "sqgxShadowStencilEnable_10297ee0.h"
+#include "sqgxTextureSet_10281c40.h"
+#include "sqgxZMask_10282490.h"
 
 void SqPlanarShadow_do_sqsdShaderNewByType(uint32_t pnx_entry, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -156,7 +180,7 @@ E_102a2d14:
     *out_eax = t10;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
 
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283e20u)(t10);
+    t11 = (sqgxMatrixShape(t10, eax, ecx, edx), 0u);
     eax = t11;
 E_102a2d24:
     t12 = xi_ld32(XI_PTR(unsigned char *, arg3 * 0x30u + xi_ld32(XI_PTR(unsigned char *, edi) + (64))));
@@ -165,7 +189,7 @@ E_102a2d24:
     t13 = xi_ld32(XI_PTR(unsigned char *, edi) + (64));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028f610u)(edi, t12, 1u);
+    (SqPlanarShadow_do_SetCurrentIndex(edi, t12, 1u, edx, t12, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t14 = in_ecx;
     t15 = in_edx;
     ecx = t14;
@@ -186,7 +210,7 @@ E_102a2d54:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
 
-            t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a2a50u)(edi, arg3);
+            t19 = (Sqgx_SetTextureAt(edi, arg3, ecx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t20 = in_ecx;
             t21 = in_edx;
             eax = t19;
@@ -203,7 +227,7 @@ E_102a2d3f:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-        t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102a2a70u)(edi, arg3, arg2);
+        t16 = (Sqgx_CheckShadowGroupMember(edi, arg3, arg2, ecx, edx), 0u);
         t17 = in_ecx;
         t18 = in_edx;
         eax = t16;
@@ -217,7 +241,7 @@ E_102a2d62:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283f90u)(0xau);
+    t22 = (sqgxPassAdd(0xau, eax, ecx, edx), 0u);
     t23 = in_ecx;
     t24 = in_edx;
     eax = t22;
@@ -229,7 +253,7 @@ E_102a2d69:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
 
-    t25 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102824e0u)(0xffu, 0xffu, 0xffu, 0u);
+    t25 = (sqgxFBMask(0u, 0xffu, 0xffu, 0xffu, 0u, eax, ebp, in_ebx, ecx, edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t26 = in_ecx;
     t27 = in_edx;
     eax = t25;
@@ -238,7 +262,7 @@ E_102a2d69:
 E_102a2d7f:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-36)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10282490u)(0u);
+    (sqgxZMask(0u, XI_CAST(unsigned char *, ecx), 0u, in_eax, ecx, in_esi, &pnx_callee_esi), 0u);
 E_102a2d86:
     t28 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, edi) + (36))))) + (36));
     *out_eax = xi_ld32(XI_PTR(unsigned char *, edi) + (36));
@@ -248,7 +272,7 @@ E_102a2d86:
     t30 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, edi) + (36))));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
 
-    t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102972f0u)(t28);
+    t31 = (SqgxContext_SetCotHalfAngle(t28, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t32 = in_ecx;
     t33 = in_edx;
     eax = t31;
@@ -259,7 +283,7 @@ E_102a2d9c:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10284b40u)(0x20000000u, 0u);
+    (sqgxContext_SelectShaderMode(0x20000000u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t34 = in_ecx;
     t35 = in_edx;
     ecx = t34;
@@ -271,7 +295,7 @@ E_102a2da8:
     t36 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-56)));
 
-    t37 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t36);
+    t37 = (sqDrawableDraw(XI_CAST(unsigned char *, t36), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t38 = in_ecx;
     t39 = in_edx;
     eax = t37;
@@ -283,7 +307,7 @@ E_102a2db2:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
 
-    t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10281c40u)(0xffffffffu);
+    t40 = (sqgxTextureSet(0xffffffffu), 0u);
     t41 = in_ecx;
     t42 = in_edx;
     eax = t40;
@@ -295,7 +319,7 @@ E_102a2db9:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-64)));
 
-    t43 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102824e0u)(0u, 0u, 0u, 0xffu);
+    t43 = (sqgxFBMask(0u, 0u, 0u, 0u, 0xffu, eax, ebp, in_ebx, ecx, edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t44 = in_ecx;
     t45 = in_edx;
     eax = t43;
@@ -307,7 +331,7 @@ E_102a2dc9:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-16)));
 
-    t46 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297310u)(1u);
+    t46 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(1u), 0u);
     t47 = in_ecx;
     t48 = in_edx;
     eax = t46;
@@ -318,7 +342,7 @@ E_102a2dd3:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
 
-    t49 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297ee0u)(1u);
+    t49 = (sqgxShadowStencilEnable(0u, 1u, in_eax, in_ecx, edx, in_esi, edx, &pnx_callee_edx), 0u);
     t50 = in_ecx;
     t51 = in_edx;
     eax = t49;
@@ -327,7 +351,7 @@ E_102a2dd3:
 E_102a2dda:
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102826e0u)(0x3f800000u);
+    (sqgxBlendAdd(in_eax, in_ecx, edx), 0u);
 E_102a2de4:
     t52 = xi_ld32(XI_PTR(unsigned char *, edi) + (24)) + xi_ld32(XI_PTR(unsigned char *, edi) + (28)) * 0xcu;
     t53 = xi_ld32(XI_PTR(unsigned char *, arg2) + (24));
@@ -349,7 +373,7 @@ E_102a2dfb:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
 
-    t58 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102824e0u)(0u, 0u, 0u, 0u);
+    t58 = (sqgxFBMask(0u, 0u, 0u, 0u, 0u, eax, ebp, in_ebx, ecx, edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t59 = in_ecx;
     t60 = in_edx;
     eax = t58;
@@ -360,7 +384,7 @@ E_102a2e08:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-56)));
 
-    t61 = ((uint32_t (*)(void))(uintptr_t)0x10283240u)();
+    t61 = (sqgxBlendOff(in_eax, in_ecx, edx), 0u);
     t62 = in_ecx;
     t63 = in_edx;
     eax = t61;
@@ -371,7 +395,7 @@ E_102a2e0d:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
 
-    t64 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297ee0u)(0u);
+    t64 = (sqgxShadowStencilEnable(0u, 0u, in_eax, in_ecx, edx, in_esi, edx, &pnx_callee_edx), 0u);
     t65 = in_ecx;
     t66 = in_edx;
     eax = t64;
@@ -383,7 +407,7 @@ E_102a2e14:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
 
-    t67 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297310u)(0xffffffffu);
+    t67 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(0xffffffffu), 0u);
     t68 = in_ecx;
     t69 = in_edx;
     eax = t67;
@@ -395,7 +419,7 @@ E_102a2e1b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-64)));
 
-    t70 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283f90u)(0xfffffff6u);
+    t70 = (sqgxPassAdd(0xfffffff6u, eax, ecx, edx), 0u);
     t71 = in_ecx;
     t72 = in_edx;
     eax = t70;
@@ -405,7 +429,7 @@ E_102a2e22:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-68)));
 
-    t73 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10282490u)(1u);
+    t73 = (sqgxZMask(0u, XI_CAST(unsigned char *, ecx), 1u, in_eax, ecx, in_esi, &pnx_callee_esi), 0u);
     t74 = in_ecx;
     eax = t73;
     ecx = t74;

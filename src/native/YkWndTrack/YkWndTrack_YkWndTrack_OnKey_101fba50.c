@@ -4,6 +4,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndImage_SetPosAuto_101ef990.h"
+#include "YkWndTrack_YkWndTrack_GetCurEntry_101fb400.h"
 
 uint32_t YkWndTrack_YkWndTrack_OnKey(struct YkWndTrack *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
@@ -41,7 +42,7 @@ double d7;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = ((uint32_t (*)(void))(uintptr_t)0x101fb400u)();
+        t1 = YkWndTrack_YkWndTrack_GetCurEntry(XI_PTRP(struct YkWndTrack *, self), (uint32_t)(uintptr_t)(self));
         t2 = machine_edx;
         if (t1 == 0u)
         {

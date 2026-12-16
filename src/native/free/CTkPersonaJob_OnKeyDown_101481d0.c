@@ -96,7 +96,7 @@ uint32_t cf;
     *out_ebx = t5;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t5), t4, 0u, edi, machine_edx, in_esi, in_fswx, eax, edi, machine_edx, in_esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t6 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t5), t4, 0u, in_df, eax, in_ebp, ebx, t5, edi, machine_edx, in_esi, in_fswx, of, pf, sf, zf, eax, edi, machine_edx, in_esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t7 = machine_edx;
     *out_edi = edi;
     *out_edx = t7;

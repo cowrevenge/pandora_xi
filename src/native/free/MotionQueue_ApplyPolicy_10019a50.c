@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10019a50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MotionQueue_ApplyPolicy_10019a50.h"
+#include "SampleAnimationTrack_Live_10019ee0.h"
+#include "SampleAnimationTrack_ToBuffer_10019b30.h"
 
-void MotionQueue_ApplyPolicy(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, float arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void MotionQueue_ApplyPolicy(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, float arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -72,7 +82,7 @@ E_10019aa3:
 E_10019ac5:
                         *out_edx = arg1;
                         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-                        t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10019b30u)(arg1, edi, esi, arg2, arg4);
+    t4 = (uint32_t)(uintptr_t)(SampleAnimationTrack_ToBuffer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, esi, arg2, arg4, edi, machine_edx, esi, machine_edx, arg1, edi, esi, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
                         t5 = machine_edx;
                         if ((uint8_t)t4 == 0u)
                         {
@@ -94,7 +104,7 @@ E_10019aab:
 E_10019aae:
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10019ee0u)(arg1, edi, esi, arg2, arg3, arg4);
+                            SampleAnimationTrack_Live(0u, XI_CAST(unsigned char *, machine_edx), (uint32_t)(uintptr_t)(self), arg1, edi, esi, arg2, arg3, arg4, edi, machine_edx, esi, in_sf, arg3, in_ebp, in_ebx, edi, machine_edx, esi, arg1, edi, arg2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                             t3 = machine_edx;
                             edx = t3;
                         }

@@ -6,6 +6,7 @@
 #include "CTkDelivery_fn_1012f880_1012f880.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddMsg_10129de0.h"
 #include "CTkPost_Log_Operation_1014d0b0.h"
+#include "CTkPost_RequestEnterPostMode_1014ce80.h"
 #include "CTkPost_RequestExitPostMode_1014d000.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_100f86e0.h"
@@ -100,7 +101,7 @@ uint32_t eax;
             ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, ecx), 0x2du, 0u, edx, 0x2du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+            CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, ecx), 0x2du, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x2du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
             t1 = in_ecx;
             t2 = machine_edx;
             ecx = t1;
@@ -112,7 +113,7 @@ uint32_t eax;
         *out_edx = edx;
         t3 = (XI_GLOBAL(uint32_t, 0x10578158u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t3), 0xb9u, 0u, edx, 0xb9u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t3), 0xb9u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xb9u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t4 = in_ecx;
         t5 = machine_edx;
         ecx = t4;
@@ -317,7 +318,7 @@ L_100a3a39: ;
     ecx = (XI_GLOBAL(uint32_t, 0x10578450u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x1014ce80u)();
+    t11 = CTkPost_RequestEnterPostMode(XI_CAST(unsigned char *, ecx), 0u, ecx, 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     t12 = machine_edx;
     *out_edx = t12;
     return (t11 & 0xffffff00u) | 1u;

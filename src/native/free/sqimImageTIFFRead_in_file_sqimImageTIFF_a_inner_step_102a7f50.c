@@ -53,7 +53,7 @@ E_102a7f50:
         eax = t1;
         ebp = t2;
 E_102a7f69:
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = arg2;
         ebx = in_ebx;
 L_102a7f6c: ;

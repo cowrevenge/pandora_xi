@@ -77,7 +77,7 @@ E_101ff969:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
     *out_edx = arg1;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), arg1, 0u, edx, arg1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), arg1, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, arg1, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t8 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x10663abcu)) == 0u)
     {

@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b4d60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_102b4d60.h"
+#include "SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_102b4e80.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, float arg_0x4, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -62,7 +68,7 @@ double d1;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-44)));
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t6 = in_ecx;
         t7 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t5));
@@ -80,7 +86,7 @@ double d1;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t3 = in_ecx;
         t4 = machine_edx;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t2 - 1u));
@@ -99,7 +105,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t13 = in_ecx;
         t14 = machine_edx;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t12));
@@ -117,7 +123,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t10 = in_ecx;
         t11 = machine_edx;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t9 - 1u));
@@ -136,7 +142,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t19 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t19 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t20 = in_ecx;
         t21 = machine_edx;
         ecx = t20;
@@ -151,7 +157,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t17 = in_ecx;
         t18 = machine_edx;
         ecx = t17;
@@ -186,7 +192,7 @@ L_102b4e2a: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b4e80u)(ebp, edi, esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
+    SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step(ebp, edi, esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     t25 = in_ecx;
     t26 = machine_edx;
     d27 = xi_fpop(pnx_st, pnx_top);

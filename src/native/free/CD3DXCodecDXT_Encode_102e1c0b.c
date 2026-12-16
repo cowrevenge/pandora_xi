@@ -411,6 +411,7 @@ E_102e1e40:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t33));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
+
     t34 = (uint32_t)(uintptr_t)(CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t33, eax, (uint32_t)(uintptr_t)(self), edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         eax = t34;
 E_102e1e4a:

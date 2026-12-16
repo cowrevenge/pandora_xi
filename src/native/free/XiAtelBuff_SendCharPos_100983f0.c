@@ -3,11 +3,15 @@
 #include "XiAtelBuff_SendCharPos_100983f0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "XiAtelBuff_IdleDefMotionReset_1008d980.h"
 #include "fn_10026e90_10026e90.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiAtelBuff_SendCharPos(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
@@ -133,7 +137,7 @@ L_1009849f: ;
                     *out_ecx = t23;
                     *out_edx = t24;
                     xi_fpush(pnx_st, pnx_top, d25);
-                    t26 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t26 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t27 = in_ecx;
                     t28 = in_edx;
                     t29 = xi_ld16(self + (440));
@@ -156,11 +160,11 @@ L_1009849f: ;
                     d15 = xi_fpop(pnx_st, pnx_top);
                     *out_edx = t14;
                     xi_fpush(pnx_st, pnx_top, d15);
-                    t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t17 = in_edx;
                     xi_st16(self + (440), (uint16_t)((uint16_t)((uint16_t)t16 + xi_ld16(self + (440)))));
                     t18 = xi_ld16(self + (440));
-                    t19 = ((uint32_t (*)(void))(uintptr_t)0x1008d980u)();
+    t19 = (uint32_t)(uintptr_t)((XiAtelBuff_IdleDefMotionReset(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), t17, esi, t17, esi, &pnx_callee_eax, &pnx_callee_esi), 0u));
                     t20 = in_ecx;
                     t21 = in_edx;
                     eax = t19;

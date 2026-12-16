@@ -5,10 +5,20 @@
 #include "YkFurniture_GetX_101ceac0.h"
 #include "YkFurniture_GetZSize_101ceb40.h"
 #include "YkFurniture_GetZ_101ceae0.h"
+#include "YkFurniture_SetDirInt_101cdf50.h"
+#include "YkFurniture_SetPosInt_101cdd90.h"
 
-void YkFurniture_RotChild(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void YkFurniture_RotChild(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -115,12 +125,12 @@ L_101cd344: ;
     t21 = machine_edx;
     xi_st32(self + (28), (uint32_t)(edi + t20));
     t22 = xi_ld32(self + (32));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101cdf50u)(t22);
+    (YkFurniture_SetDirInt(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t22, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_fswx, eax, ebx, edi, edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t23 = xi_ld32(self + (28));
     t24 = xi_ld32(self + (24));
     t25 = xi_ld32(self + (20));
     t26 = (uint32_t)(int8_t)xi_ld8(self + (6));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101cdd90u)(t26, t25, t24, t23);
+    (YkFurniture_SetPosInt((unsigned char *)(uintptr_t)(uintptr_t)(self), t26, t25, t24, t23, edi, edx, 0u, edx, t26, t23, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_101cd322: ;
     *out_eax = ebx;

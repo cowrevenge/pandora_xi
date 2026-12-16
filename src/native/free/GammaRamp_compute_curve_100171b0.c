@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "GammaRamp_compute_curve_100171b0.h"
 #include "free_CIpow_10312cd0_10312cd0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void GammaRamp_compute_curve(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
@@ -83,7 +85,7 @@ E_100171ff:
     d8 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x10329e90u)));
     xi_fpush(pnx_st, pnx_top, d8);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t10 = in_ecx;
     t11 = machine_edx;
     eax = t9;

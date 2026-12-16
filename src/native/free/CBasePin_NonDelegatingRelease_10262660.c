@@ -12,5 +12,5 @@ uint32_t t1;
 
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (40)) + 0xcu;
     arg_0x4 = (uint32_t)(t1);
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (8))))(t1, xi_ld32(XI_PTR(unsigned char *, t1) + (0)), in_edx); return;
 }

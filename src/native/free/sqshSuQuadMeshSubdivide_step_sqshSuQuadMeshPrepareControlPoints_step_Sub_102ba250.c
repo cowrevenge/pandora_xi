@@ -4,11 +4,13 @@
 #include "D3DXVec2LengthSq_wrapper_10274480.h"
 #include "SqVec_Dot_10274890.h"
 #include "SqVec_Sub_102749e0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_step_Sub_inner_step_102b44a0.h"
 #include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_step_Sub_inner_step_a_10274590.h"
 
 void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_step_Sub(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[268];
@@ -365,7 +367,7 @@ E_102ba44d:
 E_102ba455:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-152)));
-    t49 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t49 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     eax = t49;
 E_102ba45a:
     t50 = xi_ld32(pnx_sp0 + (-136));

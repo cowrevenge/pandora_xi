@@ -7,13 +7,16 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqsdAniso_BakeOntoShape_10299630.h"
 #include "sqsdSampling_BakeOntoShape_10299270.h"
+#include "sqshBuildSQO_10299b50.h"
 
 uint32_t sqmdDMBBuildShapes(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -189,7 +192,7 @@ E_10288ed4:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10299b50u)(ebx + 0x40u, t11);
+    t12 = sqshBuildSQO(0u, XI_CAST(unsigned char *, ecx), ebx + 0x40u, t11, ebx, ecx, in_edi, edx, esi, ebx, in_edi, edx, esi, ebx + 0x40u, t11, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t13 = in_edx;
     eax = t12;
     edx = t13;
@@ -237,7 +240,7 @@ E_10288f1d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t27 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10299270u)(eax, esi);
+    t27 = sqsdSampling_BakeOntoShape(0u, eax, esi, in_edi, edx, esi, in_edi, edx, esi, eax, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t28 = in_ecx;
     t29 = in_edx;
     eax = t27;

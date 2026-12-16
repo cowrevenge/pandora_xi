@@ -3,6 +3,7 @@
 #include "FsCandidateMenu_OnKeyDown_1018f080.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "FsCandidateList_getCandidateNum_101b4b70.h"
+#include "Input_IsCursorActive_10008830.h"
 
 uint32_t FsCandidateMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -237,7 +238,7 @@ E_1018f103:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t54 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008830u)(0xc8u);
+    t54 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0xc8u, 0xc8u, &pnx_callee_eax);
     t55 = machine_edx;
     eax = t54;
     edx = t55;
@@ -361,7 +362,7 @@ E_1018f1ad:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-    t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008830u)(0xd0u);
+    t36 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0xd0u, 0xd0u, &pnx_callee_eax);
     t37 = machine_edx;
     eax = t36;
     edx = t37;

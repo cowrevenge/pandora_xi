@@ -4,12 +4,14 @@
 #include "CTkHelp_SetHelpString_wrapper_10216970.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
+#include "game_call_helper_indirect_h_shared_step_shared_step_10211ec0.h"
 #include "game_call_helper_indirect_h_shared_step_shared_step_a_10215050.h"
 #include "game_call_helper_indirect_h_shared_step_shared_step_b_10215030.h"
 #include "game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step_10212050.h"
 #include "gcConfFlagGet_100e47c0.h"
 #include "gcConfSet2_100e46a0.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
+#include "menu_holdtime_fn_10210fc0_10210fc0.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step_10215f90.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step_a_102148a0.h"
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_step_C_10214e70.h"
@@ -313,7 +315,7 @@ E_10215ae7:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10210fc0u)(0u);
+    (menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, edx, esi, edx, esi, 0u, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t17 = machine_edx;
     edx = t17;
 E_10215af4:
@@ -406,7 +408,7 @@ E_10215ce8:
     xi_st16(XI_PTR(unsigned char *, ebx) + (24), (uint16_t)((uint16_t)t55));
     xi_st16(XI_PTR(unsigned char *, ebx) + (26), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10211ec0u)(xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)));
+    (game_call_helper_indirect_h_shared_step_shared_step(ebx, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), eax, (t54 & 0xffff0000u) | t55, esi), 0u);
     esi = ebx + 0x10u;
 E_10215d4e:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
@@ -464,7 +466,7 @@ E_10215d91:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu);
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t66 = (uint32_t)(uintptr_t)(game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), xi_ld32(pnx_sp0 + (-44)), ebp, ebx, edi, ((edx | t61) & 0xffff0000u) | (uint16_t)(t62 + (uint16_t)(t58 + (uint16_t)(t59 + t60))), esi, ((edx | t61) & 0xffff0000u) | (uint16_t)(t62 + (uint16_t)(t58 + (uint16_t)(t59 + t60))), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t66 = (uint32_t)(uintptr_t)(game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), xi_ld32(pnx_sp0 + (-44)), ebp, ebx, edi, ((edx | t61) & 0xffff0000u) | (uint16_t)(t62 + (uint16_t)(t58 + (uint16_t)(t59 + t60))), esi, 0u, ((edx | t61) & 0xffff0000u) | (uint16_t)(t62 + (uint16_t)(t58 + (uint16_t)(t59 + t60))), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t66;
 E_10215dfa:
 L_10215eb4: ;
@@ -757,7 +759,7 @@ E_10215e47:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-40)));
-    t76 = (uint32_t)(uintptr_t)(game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), xi_ld32(pnx_sp0 + (-44)), ebp, ebx, edi, ((edx | t71) & 0xffff0000u) | (uint16_t)(t72 + (uint16_t)(t68 + (uint16_t)(t69 + t70))), esi, ((edx | t71) & 0xffff0000u) | (uint16_t)(t72 + (uint16_t)(t68 + (uint16_t)(t69 + t70))), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t76 = (uint32_t)(uintptr_t)(game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), xi_ld32(pnx_sp0 + (-44)), ebp, ebx, edi, ((edx | t71) & 0xffff0000u) | (uint16_t)(t72 + (uint16_t)(t68 + (uint16_t)(t69 + t70))), esi, 0u, ((edx | t71) & 0xffff0000u) | (uint16_t)(t72 + (uint16_t)(t68 + (uint16_t)(t69 + t70))), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t76;
 E_10215eac:
     if ((uint8_t)eax != 1u)

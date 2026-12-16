@@ -145,6 +145,7 @@ E_10109f84:
     *out_eax = eax;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+
     t6 = (uint32_t)(uintptr_t)(GNString__shareData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t7 = machine_edx;
     eax = t6;

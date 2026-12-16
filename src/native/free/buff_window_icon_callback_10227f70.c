@@ -7,10 +7,16 @@
 #include "buff_window_icon_callback_read_members_helper_a_10227100.h"
 #include "buff_window_icon_callback_shared_step_10227930.h"
 #include "config_get_value_10193850.h"
+#include "free_ftol_10311c6c_10311c6c.h"
+#include "ntGameTimeGet_101039e0.h"
+#include "status_icon_draw_10026ad0.h"
 
 void buff_window_icon_callback(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,7 +53,7 @@ double d14;
     uint32_t t9;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x101039e0u)();
+    t1 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
     t2 = machine_edx;
     t3 = arg_0x14;
     *out_edx = t2;
@@ -114,7 +120,7 @@ double d14;
                         d14 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (648)) * (double)(XI_GLOBAL(uint32_t, 0x1033c280u)));
                         xi_fpush(pnx_st, pnx_top, d14);
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                        t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                         t16 = machine_edx;
                         edx = t16;
                         ebx = ((0x40u - t15 | 0xffff8000u) << 8u | 0x40u - t15) << 8u | 0x40u - t15;
@@ -157,7 +163,7 @@ double d14;
         *out_eax = arg3 + 1u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t24 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10026ad0u)(arg3 + 1u, arg4 + 1u, t23, ebx, 0u);
+        t24 = (status_icon_draw(XI_CAST(unsigned char *, edx), arg3 + 1u, arg4 + 1u, t23, ebx, 0u, t23, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t25 = machine_edx;
         eax = t24;
         edx = t25;

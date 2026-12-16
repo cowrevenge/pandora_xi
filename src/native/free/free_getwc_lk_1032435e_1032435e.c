@@ -1,13 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032435e.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_getwc_lk_1032435e_1032435e.h"
+#include "fn_10324641_10324641.h"
 #include "free_errno_10319c89_10319c89.h"
 #include "free_filbuf_10319505_10319505.h"
 #include "free_filwbuf_10326275_10326275.h"
+#include "mbtowc_10324215.h"
 
 uint32_t free_getwc_lk_1032435e(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x6, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -191,7 +194,7 @@ E_103243f4:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t15));
     *out_eax = t15;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10324641u)(t15, esi, xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)));
+    t16 = (fn_10324641(t15, esi, machine_eax, in_ecx, edx, &pnx_callee_eax), 0u);
     eax = t16;
 E_103243ff:
     goto L_103243bd;
@@ -207,7 +210,7 @@ E_10324409:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10324215u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi);
+    t17 = mbtowc(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (6)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edi, 0u, ecx, edi, edx, esi, edx, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t18 = in_ecx;
     t19 = machine_edx;
     eax = t17;

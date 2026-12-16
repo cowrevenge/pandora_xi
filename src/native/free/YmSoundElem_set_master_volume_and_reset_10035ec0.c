@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10035ec0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSoundElem_set_master_volume_and_reset_10035ec0.h"
+#include "YmSoundElem__SetEffectVolume_10036050.h"
+#include "YmSoundElem__SetSystemVolume_100360a0.h"
+#include "YmSoundElem_fn_100360f0_100360f0.h"
 
 void YmSoundElem_set_master_volume_and_reset(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -31,19 +36,19 @@ double d5;
     *out_ecx = t3;
     *out_edx = t4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10036050u)(0x3f800000u);
+    t6 = (YmSoundElem__SetEffectVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     *out_ecx = t7;
     *out_edx = t8;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100360a0u)(0x3f800000u);
+    t9 = (YmSoundElem__SetSystemVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     arg_0x4 = (uint32_t)(0x3f800000u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t11;
     xi_fpush(pnx_st, pnx_top, d5);
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100360f0u)(t9, t10, t11); return;
+    YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, t11), t10, t10, t11, 0u, t11, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

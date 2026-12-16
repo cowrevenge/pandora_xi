@@ -12,6 +12,7 @@
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "camera_manager_get_current_camera_10015250.h"
 #include "fn_10026e90_10026e90.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_scale_inplace_100272b0.h"
 #include "vec3_sub_10027120.h"
@@ -439,7 +440,7 @@ E_100c9c6f:
             d44 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, atan2((double)xi_ldf32(pnx_sp0 + (-56)), (double)xi_ldf32(pnx_sp0 + (-48)))) * (double)(XI_GLOBAL(uint32_t, 0x10331378u)));
             xi_fpush(pnx_st, pnx_top, d44);
             xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-96)));
-            t45 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t45 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t46 = machine_edx;
             q47 = (int64_t)cow_muls(0x88888889u, t45);
             t48 = (uint32_t)((int32_t)(t45 + cow_qhi(q47)) >> 3u);

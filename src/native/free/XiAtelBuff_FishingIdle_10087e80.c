@@ -5,6 +5,7 @@
 #include "CYyObject_IsKindOf_1002c8f0.h"
 #include "XiAtelBuff_StopMouth_10087e40.h"
 #include "XiSkeletonActor_fn_100ce0e0_100ce0e0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiAtelBuff_FishingIdle(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -38,7 +39,7 @@ double d4;
         d4 = xi_fpop(pnx_st, pnx_top);
         *out_edx = t3;
         xi_fpush(pnx_st, pnx_top, d4);
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t6 = machine_edx;
         xi_st16(self + (336), (uint16_t)((uint16_t)(xi_ld16(self + (336)) - (uint16_t)t5)));
         if ((int16_t)xi_ld16(self + (336)) < 0)

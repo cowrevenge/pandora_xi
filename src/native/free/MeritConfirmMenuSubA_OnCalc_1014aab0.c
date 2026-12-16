@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014aab0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MeritConfirmMenuSubA_OnCalc_1014aab0.h"
+#include "CTkMenuMng_fn_10161500_10161500.h"
 #include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
 #include "MeritConfirmMenuSubA_OnCalc_shared_step_10161270.h"
 #include "MeritConfirmMenuSubA_do_GetCurPos_1014b530.h"
@@ -75,7 +76,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10161500u)(esi);
+    t5 = CTkMenuMng_fn_10161500(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10621900u))), esi, 0u, 0u, esi, esi, &pnx_callee_edx);
     t6 = machine_edx;
     *out_edx = t6;
     (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t5, &pnx_callee_edx), 0u);

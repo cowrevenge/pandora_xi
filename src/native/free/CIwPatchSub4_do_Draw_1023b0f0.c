@@ -2,9 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwPatchSub4_do_Draw_1023b0f0.h"
 #include "CIwPatchSub4_do_Draw_inner_step_1011c920.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 
-uint32_t CIwPatchSub4_do_Draw(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t CIwPatchSub4_do_Draw(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -110,7 +117,7 @@ L_1023b1cd: ;
 E_1023b1cd:
             t4 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(edi, arg4, 0x80808080u, 0u, 0u);
+            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t4), edi, arg4, 0x80808080u, 0u, 0u, in_ebp, ebx, t4, edi, in_edx, in_esi, in_fswx, in_ebp, ebx, edi, in_edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             edi = edi + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t4) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t4) + (32));
 L_1023b1f9: ;
 E_1023b1f9:

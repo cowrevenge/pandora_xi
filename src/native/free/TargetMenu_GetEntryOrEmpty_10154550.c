@@ -3,7 +3,7 @@
 #include "TargetMenu_GetEntryOrEmpty_10154550.h"
 #include "MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step_1022edf0.h"
 
-uint32_t TargetMenu_GetEntryOrEmpty(unsigned char *self, uint32_t arg, uint32_t *sp0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4)
+uint32_t TargetMenu_GetEntryOrEmpty(unsigned char *self, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;

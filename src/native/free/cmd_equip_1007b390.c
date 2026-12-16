@@ -5,6 +5,7 @@
 #include "CTkEquip_SetPlace_10132670.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddMsg_10129de0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "YkWndItemSort_OnInitialUpdatePrimitive_wrapper_101f0240.h"
 #include "cmd_equip_step_item_find_in_bags_by_name_b_101efff0.h"
 #include "equip_find_item_by_name_1007b1c0.h"
@@ -113,7 +114,7 @@ E_1007b390:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x46u));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-20)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x46u, 0u);
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x46u, 0u, in_eax, ebx, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -213,7 +214,7 @@ E_1007b429:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x44u, esi, edx, 0x44u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x44u, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x44u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t17 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
@@ -344,7 +345,7 @@ E_1007b524:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x43u, esi, edx, 0x43u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x43u, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x43u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t41 = machine_edx;
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
@@ -399,7 +400,7 @@ E_1007b547:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x8eu, esi, edx, 0x8eu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x8eu, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x8eu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t45 = machine_edx;
     edx = t45;
     loc_10 = xi_ld32(pnx_sp0 + (-16));

@@ -4,16 +4,18 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkMyroom_SetJobChange_1025b5c0.h"
+#include "YkMyroom_fn_101d32c0_101d32c0.h"
 #include "player_in_mog_house_or_nomad_101cc070.h"
 
 void TkMyroomJobMain_OnKeyDown(uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
+    unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -65,7 +67,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t3);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t3;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101d32c0u)(t1, ecx, t3); return;
+    YkMyroom_fn_101d32c0(XI_CAST(struct YkMyroom *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t1, ecx, t3, t3, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10145a1c: ;
     if ((XI_GLOBAL(uint32_t, 0x105782c0u)) == 0u)
     {

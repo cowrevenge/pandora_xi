@@ -58,7 +58,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = arg1;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = (ActorModelParts_ProcessResidentListEntries(XI_CAST(unsigned char *, eax), arg1, xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), edx, 0u, edx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), &pnx_callee_eax, &pnx_callee_edx), 0u);
+            t5 = (ActorModelParts_ProcessResidentListEntries(XI_CAST(unsigned char *, eax), arg1, xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), 0u, 0u, edx, 0u, 0u, edx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), &pnx_callee_eax, &pnx_callee_edx), 0u);
             t6 = machine_edx;
             eax = t5;
             edx = t6;

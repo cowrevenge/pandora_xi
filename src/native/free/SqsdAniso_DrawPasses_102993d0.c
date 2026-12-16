@@ -8,6 +8,7 @@
 #include "Sqgx_ResetCounter_102a3780.h"
 #include "SqsdAniso_DrawPasses_inner_step_1029c480.h"
 #include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
+#include "sqDrawableDraw_10285870.h"
 #include "sqgxBlendOff_10283240.h"
 #include "sqgxBlendTrsp_10282bb0.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
@@ -391,7 +392,7 @@ L_102995e9: ;
     *out_ecx = ecx;
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0)));
+    (sqDrawableDraw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t56 = in_ecx;
     t57 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (84)) == 0u)

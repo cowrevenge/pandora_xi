@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100311a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOsmTask_CYyOsmTask_skin_and_draw_100311a0.h"
+#include "KzOSM_MakeGroupPacket_SetupAttrParam_10032930.h"
+#include "KzOSM_MakeGroupPacket_SetupTestReg_100328a0.h"
 #include "KzOSM_fn_1000d680_1000d680.h"
 #include "KzObject_SetPos_10028230.h"
 #include "Mat4_TransformNormal_100282c0.h"
@@ -933,7 +935,7 @@ E_1003134c:
                     *out_sf = (int32_t)(ebp + (xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) * 0x40u) < 0;
                     *out_of = (((xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) << 6u ^ ebp + (xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) * 0x40u) & (ebp ^ ebp + (xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) * 0x40u)) >> 0x1fu;
                     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100328a0u)(t28, loc_10074, edi, loc_10068);
+                    (KzOSM_MakeGroupPacket_SetupTestReg(t28, loc_10074, edi, loc_10068, ecx, edx), 0u);
 E_10031370:
                     t29 = xi_ld32(pnx_sp0 + (-65640)) + 0xcu;
                     xi_st32(pnx_sp0 + (-65640), (uint32_t)(t29));
@@ -1000,7 +1002,7 @@ E_100312de:
                     *out_sf = (int32_t)(ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) * 2u)) * 0x40u) < 0;
                     *out_of = (((uint32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) * 2u)) << 6u ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) * 2u)) * 0x40u) & (ebp ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, loc_10038 + loc_10070 * 4u)) & 0x7fu) * 2u)) * 0x40u)) >> 0x1fu;
                     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100328a0u)(t22, loc_10074, edi, loc_10068);
+                    (KzOSM_MakeGroupPacket_SetupTestReg(t22, loc_10074, edi, loc_10068, ecx, edx), 0u);
 E_1003130b:
                     t23 = xi_ld32(pnx_sp0 + (-65640)) + 0xcu;
                     xi_st32(pnx_sp0 + (-65640), (uint32_t)(t23));
@@ -1073,7 +1075,7 @@ E_10031443:
                         *out_sf = (int32_t)(xi_ld16(XI_PTR(unsigned char *, edi * 4u + loc_10038)) >> 3u & 0x7f0u) < 0;
                         *out_of = 0u;
                         xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100328a0u)(t39, t38, loc_1006c, loc_10064);
+                        (KzOSM_MakeGroupPacket_SetupTestReg(t39, t38, loc_1006c, loc_10064, ecx, edx), 0u);
 E_10031475:
                         t40 = xi_ld32(pnx_sp0 + (-65636)) + 0xcu;
                         xi_st32(pnx_sp0 + (-65636), (uint32_t)(t40));
@@ -1136,7 +1138,7 @@ E_100313c2:
                         *out_sf = (int32_t)(ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi * 4u + loc_10038)) >> 7u & 0x7fu) * 2u)) * 0x40u) < 0;
                         *out_of = (((uint32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi * 4u + loc_10038)) >> 7u & 0x7fu) * 2u)) << 6u ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi * 4u + loc_10038)) >> 7u & 0x7fu) * 2u)) * 0x40u) & (ebp ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi * 4u + loc_10038)) >> 7u & 0x7fu) * 2u)) * 0x40u)) >> 0x1fu;
                         xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-                        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100328a0u)(t34, t33, loc_1006c, loc_10064);
+                        (KzOSM_MakeGroupPacket_SetupTestReg(t34, t33, loc_1006c, loc_10064, ecx, edx), 0u);
 E_100313fc:
                         t35 = xi_ld32(pnx_sp0 + (-65636)) + 0xcu;
                         xi_st32(pnx_sp0 + (-65636), (uint32_t)(t35));
@@ -1480,7 +1482,7 @@ E_100317bb:
         *out_sf = (int32_t)(ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) * 2u)) * 0x40u) < 0;
         *out_of = (((uint32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) * 2u)) << 6u ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) * 2u)) * 0x40u) & (ebp ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) * 2u)) * 0x40u)) >> 0x1fu;
         xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10032930u)(t92, t91, loc_10074, loc_1005c, loc_10068);
+        (KzOSM_MakeGroupPacket_SetupAttrParam(t92, t91, loc_10074, loc_1005c, loc_10068, ecx, edx), 0u);
 E_100317ff:
         t93 = xi_ld32(pnx_sp0 + (-65640)) + 0xcu;
         xi_st32(pnx_sp0 + (-65640), (uint32_t)(t93));
@@ -1565,7 +1567,7 @@ E_100319cc:
                     *out_sf = (int32_t)(xi_ld16(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) >> 3u & 0x7f0u) < 0;
                     *out_of = 0u;
                     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10032930u)(t116, t115, t114, loc_1006c, loc_10064);
+                    (KzOSM_MakeGroupPacket_SetupAttrParam(t116, t115, t114, loc_1006c, loc_10064, ecx, edx), 0u);
 E_10031a17:
                     t117 = xi_ld32(pnx_sp0 + (-65636)) + 0xcu;
                     xi_st32(pnx_sp0 + (-65636), (uint32_t)(t117));
@@ -1638,7 +1640,7 @@ E_10031914:
                     *out_sf = (int32_t)(ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) >> 7u & 0x7fu) * 2u)) * 0x40u) < 0;
                     *out_of = (((uint32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) >> 7u & 0x7fu) * 2u)) << 6u ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) >> 7u & 0x7fu) * 2u)) * 0x40u) & (ebp ^ ebp + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (60)) + (xi_ld16(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) >> 7u & 0x7fu) * 2u)) * 0x40u)) >> 0x1fu;
                     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10032930u)(t108, t107, t106, loc_1006c, loc_10064);
+                    (KzOSM_MakeGroupPacket_SetupAttrParam(t108, t107, t106, loc_1006c, loc_10064, ecx, edx), 0u);
 E_1003196f:
                     t109 = xi_ld32(pnx_sp0 + (-65636)) + 0xcu;
                     xi_st32(pnx_sp0 + (-65636), (uint32_t)(t109));
@@ -1791,7 +1793,7 @@ E_10032075:
     *out_sf = (int32_t)(eax << 4u) < 0;
     *out_of = eax << 4u >> 0x1fu ^ (eax >> 0x1cu & 1u);
     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100328a0u)(t194, t193, loc_1005c, loc_10068);
+    (KzOSM_MakeGroupPacket_SetupTestReg(t194, t193, loc_1005c, loc_10068, ecx, edx), 0u);
     edi = edi * 0x18u;
 E_1003209a:
     t195 = xi_ld32(pnx_sp0 + (-65628)) + 0xcu;
@@ -1849,7 +1851,7 @@ E_100320ea:
     *out_sf = (int32_t)(edi + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118))) < 0;
     *out_of = ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118)) ^ edi + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118))) & (edi ^ edi + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118)))) >> 0x1fu;
     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100328a0u)(t201, t200, t199, t198);
+    (KzOSM_MakeGroupPacket_SetupTestReg(t201, t200, t199, t198, ecx, edx), 0u);
 E_10032108:
 L_1003210b: ;
 E_1003210b:
@@ -1922,7 +1924,7 @@ E_10031864:
     *out_sf = (int32_t)(ebp + (xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) * 0x40u) < 0;
     *out_of = (((xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) << 6u ^ ebp + (xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) * 0x40u) & (ebp ^ ebp + (xi_ld8(XI_PTR(unsigned char *, edi + loc_10070 * 4u)) & 0x7fu) * 0x40u)) >> 0x1fu;
     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10032930u)(t100, t99, loc_10074, loc_1005c, loc_10068);
+    (KzOSM_MakeGroupPacket_SetupAttrParam(t100, t99, loc_10074, loc_1005c, loc_10068, ecx, edx), 0u);
 E_10031895:
     t101 = xi_ld32(pnx_sp0 + (-65640)) + 0xcu;
     xi_st32(pnx_sp0 + (-65640), (uint32_t)(t101));
@@ -2159,7 +2161,7 @@ E_1003227d:
     *out_sf = (int32_t)(ecx << 4u) < 0;
     *out_of = ecx << 4u >> 0x1fu ^ (ecx >> 0x1cu & 1u);
     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10032930u)(t224, t223, t222, loc_1005c, loc_10068);
+    (KzOSM_MakeGroupPacket_SetupAttrParam(t224, t223, t222, loc_1005c, loc_10068, ecx, edx), 0u);
 E_100322b0:
     t225 = xi_ld32(pnx_sp0 + (-65628)) + 0xcu;
     xi_st32(pnx_sp0 + (-65628), (uint32_t)(t225));
@@ -2219,7 +2221,7 @@ E_10032332:
     *out_sf = (int32_t)(xi_ld32(pnx_sp0 + (-65556)) + xi_ld32(pnx_sp0 + (-65584)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118))) < 0;
     *out_of = ((xi_ld32(pnx_sp0 + (-65584)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118)) ^ xi_ld32(pnx_sp0 + (-65556)) + xi_ld32(pnx_sp0 + (-65584)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118))) & (xi_ld32(pnx_sp0 + (-65556)) ^ xi_ld32(pnx_sp0 + (-65556)) + xi_ld32(pnx_sp0 + (-65584)) + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-65616))) + (118)))) >> 0x1fu;
     xi_st32(pnx_sp0 + (65668), xi_ld32(pnx_sp0 + (-65668)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10032930u)(t232, t231, t230, t229, t228);
+    (KzOSM_MakeGroupPacket_SetupAttrParam(t232, t231, t230, t229, t228, ecx, edx), 0u);
 E_1003235f:
     goto L_1003210b;
 L_10032367: ;

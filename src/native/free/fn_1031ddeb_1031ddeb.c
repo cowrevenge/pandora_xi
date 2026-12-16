@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031ddeb.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_1031ddeb_1031ddeb.h"
+#include "free_fload_1031df9e_1031df9e.h"
 
 uint32_t fn_1031ddeb(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[808];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 768;
@@ -55,7 +58,7 @@ E_1031ddeb:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-740), xi_ld32(pnx_sp0 + (-728)));
 
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1031df9eu)(t2, t1);
+    t3 = free_fload_1031df9e(in_ecx, t2, t1, 0u, ebx, t2, &pnx_callee_st, &pnx_callee_top, 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     d6 = xi_fpop(pnx_st, pnx_top);
@@ -73,7 +76,7 @@ E_1031de00:
     (*pnx_top) = ((*pnx_top) - 1u) & 7u;
     xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
 
-    t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1031df9eu)(t8, t7);
+    t9 = free_fload_1031df9e(in_ecx, t8, t7, 0u, ebx, t8, &pnx_callee_st, &pnx_callee_top, 0u);
     t10 = in_ecx;
     t11 = machine_edx;
     d12 = xi_fpop(pnx_st, pnx_top);

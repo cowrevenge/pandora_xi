@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t D3DX_inflateSync(unsigned char *self, uint32_t *sp0, uint32_t edx, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_edx, uint32_t entry_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi);
+uint32_t D3DX_inflateSync(unsigned char *self, uint32_t edx, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_edx, uint32_t entry_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi);

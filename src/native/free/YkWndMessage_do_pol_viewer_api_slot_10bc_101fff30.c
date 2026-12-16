@@ -58,7 +58,7 @@ E_101fff53:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t4 = machine_edx;
     eax = t3;
     edx = t4;

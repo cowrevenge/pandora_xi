@@ -1,0 +1,46 @@
+Pass 202 release: the shim-order fix shipped to 2,904 units; judged gold 364 -> 409, native 98.2% -> 98.5%
+
+Re-renders the rows whose shim handed the unit's arguments in the wrong order (2,829 flagged; 2,578 of them had
+never been judged on the counted judge, so this fixes the shim before the standing drain reaches them). After the
+release the instrument reports same 21,163 | PERMUTATION 14 | arity 92 | other 10 over 21,280 installed rows; the
+14 leftovers are rows the current station REFUSES to re-render, so they keep their old shim and are named here
+rather than passed silently.
+
+Counted 32-bit judge: 1,401 rows judged, 409 gold, 398 surviving the sabotage control (session start 1,275 / 364
+/ 353). Native 21,180 / 21,505 = 98.5% (not-converted 397 -> 325, because the release rendered rows earlier
+passes had left stale). x64 DLL LINKED (27,081 objects), pointer-width 0.
+
+Also in this commit:
+
+- tools/judge_native.py, the environment cap (build/patch_envcap202.py). COW_LIFT_EXTRA_SRCS is a comma string
+  of paths from link_closure (cap 400) and Windows caps ONE environment variable at 32767 characters, so six rows
+  were booked `error` from ValueError('the environment variable is longer than 32767 characters') - a limit on how
+  we hand the prover its link list, recorded as a verdict about the unit, failing in the direction that costs
+  gold. extra_srcs_env() now trims from the END (link_closure returns the most-needed callees first) at both
+  consumers, and the 32-bit compile spawn retries without the variable on ValueError. Observed firing in
+  production: 'extras: 53 of 374 exceed the cap; keeping the first 321'.
+
+- build/reship_184.py, the caller closure, fixed in two places by what the FULL BUILD found rather than the
+  per-unit gate: it skipped rows already rendered in the batch, so a caller rendered before its callee changed
+  was never re-rendered (38 files with 'too few arguments'), and it skipped rows that were themselves changed
+  callees, though a unit can be both (12 more). Both are now bounded re-renders, and the failure count went
+  38 -> 12 -> 1. It also uses one cheap call-token pattern with a set intersection instead of a 5,000-alternative
+  regex (the pass-199 40-minute trap).
+
+- notes/BLOCKED.csv, the one remaining compile error, recorded instead of hidden:
+  free/D3DX_png_read_row_102ef619.c calls D3DX_png_read_start_row with 23 args while the current station renders
+  that callee with 24 params. The extra parameter is in_fswx and the callee's body really reads it, so the station
+  is right; the stale row is the problem, and the station refuses to re-render it (callee 0x102f7710, 'parameter
+  arg_0x0 has no pushed word behind it') - the named frame-word lane. Checked before accepting: the pass-199
+  caller guard is not what blocks it (disabled in-process, still refuses) and no station switch reproduces the
+  old signature (swept all 17 PNX_ switches), so freezing the cluster would need a hand-edit. It closes when the
+  frame-word decision lands.
+
+- build/whole188.py now prints up to 60 failures, not 20; the first repair round was aimed at a list I knew was
+  incomplete. rel202.py no longer defaults its entry list (it had silently re-released a finished tranche) and
+  tags each chunk so the release records stop clobbering each other.
+
+Honest result of the rule itself: re-judging the 251 already-verdicted permutation rows moved NO tier, and the
+group's head row is still fail/fault blocks=0/16. The fix is kept because it removes a proven infidelity with all
+seven arms clean and because thousands of rows now carry a correct shim before being judged - not because it
+bought gold, and it should not be quoted as a gold lever.

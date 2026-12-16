@@ -155,7 +155,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t15 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x80u, esi, edx, 0x80u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t15 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x80u, 0u, 0u, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x80u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t16 = in_edx;
     eax = t15;
     edx = t16;

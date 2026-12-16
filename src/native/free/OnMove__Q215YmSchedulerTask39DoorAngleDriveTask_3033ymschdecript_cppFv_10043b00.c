@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnMove__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_10043b00.h"
 #include "XiDoorActor_SetDoorAngle_100acdb0.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
 uint32_t OnMove__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
@@ -57,7 +59,7 @@ L_10043b34: ;
     xi_stf32(pnx_sp0 + (-4), (float)((float)d9));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t10 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_edx));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     t11 = xi_ld32(self + (124));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t11));

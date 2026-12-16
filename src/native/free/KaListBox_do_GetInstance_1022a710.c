@@ -61,7 +61,7 @@ uint32_t eax;
         t2 = machine_edx;
         *out_edx = t2;
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-52)));
-        t3 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t1), xi_ld32(pnx_sp0 + (-56)), (uint32_t)0, eax, t1, edx, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))));
+        t3 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t1), xi_ld32(pnx_sp0 + (-56)), eax, t1, edx, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))));
         t4 = in_ecx;
         t5 = machine_edx;
         arg_0x4 = (uint32_t)(t3);

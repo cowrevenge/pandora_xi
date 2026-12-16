@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSchedularTask_Interpret_step_GetCaster_c_100615b0.h"
 #include "CMoSchedularTask_do_ctor_P12YmParentTask_100610c0.h"
+#include "YmSchedulerTask_GetCaster_c_10061520.h"
 
 uint32_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_esi)
 {
@@ -45,7 +46,7 @@ E_100615b0:
 E_100615f7:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10061520u)();
+    t3 = (uint32_t)(uintptr_t)((YmSchedulerTask_GetCaster_c(eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (1052))))(t3);
     d4 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (120), (float)((float)d4));
@@ -55,7 +56,7 @@ L_1006160f: ;
 E_1006160f:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10061520u)();
+    t5 = (uint32_t)(uintptr_t)((YmSchedulerTask_GetCaster_c(eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     ((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (1044))))(t5);
     d6 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (120), (float)((float)d6));

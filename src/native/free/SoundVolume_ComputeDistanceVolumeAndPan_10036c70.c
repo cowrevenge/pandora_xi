@@ -5,6 +5,7 @@
 #include "app_get_view_matrix_10015220.h"
 #include "camera_manager_get_current_camera_10015250.h"
 #include "camera_manager_get_distance_100152c0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sceVu0InnerProduct_10027530.h"
 
 uint32_t SoundVolume_ComputeDistanceVolumeAndPan(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -350,7 +351,7 @@ E_10036e22:
         xi_fpush(pnx_st, pnx_top, d45);
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-        t46 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t46 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t47 = in_ecx;
         t48 = machine_edx;
         eax = t46;
@@ -496,7 +497,7 @@ E_10036dc9:
         xi_fpush(pnx_st, pnx_top, d35);
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-        t36 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t36 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t37 = in_ecx;
         t38 = machine_edx;
         eax = t36;

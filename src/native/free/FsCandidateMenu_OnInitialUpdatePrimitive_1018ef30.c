@@ -1,11 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ef30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCandidateMenu_OnInitialUpdatePrimitive_1018ef30.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_RePosition_10119110.h"
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "FsCandidateMenu__getStartPixel_1018fa00.h"
 
-void FsCandidateMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+void FsCandidateMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -149,7 +150,7 @@ E_1018efac:
         *out_ebx = 0u;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t17 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), 2u, 1u, in_edi, machine_edx, in_esi, in_fswx, eax, in_edi, machine_edx, in_esi, 2u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t17 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), 2u, 1u, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_edi, machine_edx, in_esi, 2u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t18 = machine_edx;
         eax = t17;
         edx = t18;
@@ -161,7 +162,7 @@ E_1018efb8:
         xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
         xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
+        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t19), (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, machine_edx, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_1018efd9:
         t20 = xi_ld32(pnx_sp0 + (-10));
         t21 = xi_ld16(pnx_sp0 + (-12));

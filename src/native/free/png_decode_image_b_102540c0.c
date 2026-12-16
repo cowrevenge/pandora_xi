@@ -214,6 +214,7 @@ E_102540c0:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(0x10389d94u));
     xi_st32(pnx_sp0 + (-136), xi_ld32(pnx_sp0 + (-64)));
+
     t1 = (uint32_t)(uintptr_t)((png_create_read_struct(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10389d94u, 0u, 0u, 0u, in_eax, in_edx), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
@@ -236,7 +237,7 @@ E_102540e7:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
 
-    t4 = png_create_info_struct(XI_CAST(unsigned char *, ecx), eax, 0u, ecx, edx, edx, eax, &pnx_callee_ebp);
+    t4 = png_create_info_struct(XI_CAST(unsigned char *, ecx), eax, 0u, ecx, edi, edx, esi, edx, eax, &pnx_callee_ebp);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -249,7 +250,7 @@ E_102540ed:
     *out_eax = t7;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-68)));
 
-    t8 = png_create_info_struct(XI_CAST(unsigned char *, ecx), t7, 0u, ecx, edx, edx, t7, &pnx_callee_ebp);
+    t8 = png_create_info_struct(XI_CAST(unsigned char *, ecx), t7, 0u, ecx, edi, edx, esi, edx, t7, &pnx_callee_ebp);
     t9 = machine_edx;
     eax = t8;
     edx = t9;

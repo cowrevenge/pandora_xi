@@ -3,9 +3,11 @@
 #include "ChimeTask_OnMove_100381d0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CYySoundElem_IsHandleInFrameList_100367f0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t ChimeTask_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
@@ -104,7 +106,7 @@ E_1003821f:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, loc_4_f);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t14 = machine_edx;
     if ((t13 & 0x20u) == 0u)
     {

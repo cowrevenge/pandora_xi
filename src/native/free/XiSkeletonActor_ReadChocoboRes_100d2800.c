@@ -11,6 +11,7 @@
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_GetRace_10084420.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "YmResource_fn_10071060_10071060.h"
 #include "YmResource_fn_100710f0_100710f0.h"
 
@@ -123,7 +124,7 @@ L_100d2838: ;
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
     *out_edx = t5;
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t4);
+    t6 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, eax, (uint32_t)(uintptr_t)(self), t4));
     t7 = in_ecx;
     t8 = machine_edx;
     if ((uint8_t)t6 == 0u)
@@ -249,7 +250,7 @@ L_100d2838: ;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t24));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t24, t23, edx, 0u, edx, t23, &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t24, t23, ebx, edi, edx, 0u, 0u, edx, t23, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t25 = machine_edx;
             edx = t25;
         }
@@ -315,7 +316,7 @@ L_100d2838: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t44));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t45 = (uint32_t)(uintptr_t)((ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t44, t43, edx, 0u, edx, t43, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t45 = (uint32_t)(uintptr_t)((ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t44, t43, ebx, edi, edx, 0u, 0u, edx, t43, &pnx_callee_eax, &pnx_callee_edx), 0u));
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

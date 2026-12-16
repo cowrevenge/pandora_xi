@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SeekIdByString_1007a1c0.h"
 #include "Acter_ClearCurrentName_10077d70.h"
+#include "Acter_CopyNameToBuffer_10077cf0.h"
 #include "Acter_GetCurrentIdRef_10077d40.h"
 #include "Actor_FindByName_1007a4c0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
@@ -214,7 +215,7 @@ E_1007a217:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t5 + 0x74u));
     *out_ecx = t6;
     *out_edx = t7;
-    t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10077cf0u)(t5 + 0x74u);
+    t8 = (Acter_CopyNameToBuffer(t5 + 0x74u, edx, &pnx_callee_edx), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     eax = t8;

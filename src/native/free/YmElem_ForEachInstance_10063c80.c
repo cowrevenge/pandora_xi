@@ -6,6 +6,7 @@
 #include "YmElem_ForEachInstance_shared_step_1006bc10.h"
 #include "YmSpline_CalcTable_10063b50.h"
 #include "d3d_state_cache_get_transform_wrapper_1006a4a0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t YmElem_ForEachInstance(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -186,7 +187,7 @@ E_10063cc5:
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (2640), xi_ld32(pnx_sp0 + (-2640)));
 
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         eax = t8;
         loc_a50 = xi_ld32(pnx_sp0 + (-2640));
     }

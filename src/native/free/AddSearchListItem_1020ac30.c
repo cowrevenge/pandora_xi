@@ -446,7 +446,7 @@ E_1020ad68:
                         *out_ebx = ebx;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-                        CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbfu, esi, edx, 0xbfu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+                        CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbfu, 0u, 0u, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xbfu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
                         t23 = machine_edx;
                         edx = t23;
                         loc_94 = xi_ld32(pnx_sp0 + (-148));

@@ -10,7 +10,7 @@
 #include "sqgxVertexShaderSelect_compute_indirect_10284ef0.h"
 #include "sqshSuQuadMeshCalcFaceNormals_102b7920.h"
 
-void game_do_sqgxShapeBegin(uint32_t param_1, uint32_t param_2, uint32_t esi, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t arg_0x0, uint32_t *out_esi)
+void game_do_sqgxShapeBegin(uint32_t param_1, uint32_t param_2, uint32_t esi, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t arg_0x0, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -43,7 +43,7 @@ void game_do_sqgxShapeBegin(uint32_t param_1, uint32_t param_2, uint32_t esi, ui
       (game_in_file_sqshDraw_shared_step_a(param_2 + 4u * (uint32_t)(2), uVar1), 0u);
       (game_in_file_sqshDraw_a_shared_step_b(param_2 + 4u * (uint32_t)(0x128), 0), 0u);
       (game_in_file_sqshDraw_a_shared_step_c(param_2 + 4u * (uint32_t)(0x95)), 0u);
-      (sqgxShapeBegin(0u, 0u, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (sqgxShapeBegin(0u, 0u, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       uVar3 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), 0u);
       if ((uVar3 & 0x20000) != 0) {
         (sqshSuQuadMeshCalcFaceNormals(XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, param_2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);

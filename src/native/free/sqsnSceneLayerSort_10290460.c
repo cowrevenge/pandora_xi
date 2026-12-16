@@ -4,6 +4,7 @@
 #include "M4fTransform_1027ef40.h"
 #include "M4fTranspose_1027f090.h"
 #include "SqBounds_GetCenter_1028dbd0.h"
+#include "SqMat44_Multiply_10280160.h"
 #include "sqgxMatrixCamera_10283d80.h"
 #include "sqgxMatrixShape_10283e20.h"
 
@@ -90,7 +91,7 @@ E_102904b1:
         xi_st32(pnx_sp0 + (-2196), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2128))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2128));
         xi_st32(pnx_sp0 + (2180), xi_ld32(pnx_sp0 + (-2184)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)(pnx_sp0 + (-2128)), t5, t4);
+        (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-2128)), t5, t4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t6 = in_edx;
         xi_st32(pnx_sp0 + (-2200), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2128))));
         xi_st32(pnx_sp0 + (-2204), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2064))));

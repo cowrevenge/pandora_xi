@@ -7,6 +7,7 @@
 #include "CXiSchStatus_Destructor_1018c620.h"
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
 #include "CXiSchStatus_GetTargetAtelBuf_1018c8c0.h"
+#include "CXiSchStatus_fn_1018ca20_1018ca20.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiAtelBuff_AddLockStatus_100a4140.h"
 #include "XiControlActor_XiControlActor_get_magic_caster_100a96b0.h"
@@ -143,7 +144,7 @@ E_100a8e54:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t4 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
+    t4 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, ebx), edx, esi, &pnx_callee_edx);
     t5 = machine_edx;
     arg_0x4 = (uint32_t)(t4);
     if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (12))) + (32))) + (32)) >= 0x12u)
@@ -312,7 +313,7 @@ E_100a8f6b:
     xi_st32(XI_PTR(unsigned char *, esi) + (44), (uint32_t)(edi));
     *out_eax = t24;
     *out_edx = t23;
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
+    t25 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, ebx), edx, esi, &pnx_callee_edx);
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t25));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ebp));

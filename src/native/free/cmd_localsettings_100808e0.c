@@ -6,12 +6,15 @@
 #include "cmd_do_strncmp_10077ba0.h"
 #include "config_get_value_10193850.h"
 #include "fn_103128b2_103128b2.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t cmd_localsettings(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -371,7 +374,7 @@ E_10080a62:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t39 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t39 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t40 = in_ecx;
     t41 = machine_edx;
     eax = t39;
@@ -486,7 +489,7 @@ E_10080b04:
 E_10080b10:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xffu, esi, edx, 0xffu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xffu, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0xffu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t29 = machine_edx;
     edx = t29;
 E_10080b23:
@@ -522,7 +525,7 @@ E_10080b41:
 E_10080b4c:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, esi, edx, 0x100u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x100u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t20 = machine_edx;
     edx = t20;
 E_10080b5f:
@@ -555,7 +558,7 @@ E_10080b81:
 E_10080b8d:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, esi, edx, 0x100u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x100u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x100u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t26 = machine_edx;
     edx = t26;
 E_10080ba0:
@@ -600,7 +603,7 @@ E_10080bcd:
 E_10080bd9:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x145u, esi, edx, 0x145u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x145u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x145u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t16 = machine_edx;
     edx = t16;
 E_10080bec:
@@ -639,7 +642,7 @@ E_10080c06:
 E_10080c12:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x146u, esi, edx, 0x146u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x146u, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, edx, 0x146u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t13 = machine_edx;
     edx = t13;
 E_10080c25:

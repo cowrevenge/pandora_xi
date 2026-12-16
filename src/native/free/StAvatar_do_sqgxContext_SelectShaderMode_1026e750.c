@@ -5,14 +5,19 @@
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 #include "SqVec_ZeroDwords_10274660.h"
 #include "SqskSkeleton_in_file_sqskSkeleton_shared_step_a_1027c6c0.h"
+#include "StAvatar_do_sqgxColor_1026e890.h"
+#include "sqgxBlendOff_10283240.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxMatrixShape_10283e20.h"
 #include "sqgxTextureSet_10281c40.h"
 #include "sqgxZMask_10282490.h"
+#include "sqgxZTest_10282370.h"
 
 void StAvatar_do_sqgxContext_SelectShaderMode(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[216];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -117,7 +122,7 @@ E_1026e76c:
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-148), xi_ld32(pnx_sp0 + (-104)));
-            t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10284b40u)(0u, 0u);
+            t3 = (sqgxContext_SelectShaderMode(0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t4 = in_ecx;
             t5 = machine_edx;
             xi_st32(pnx_sp0 + (-116), (uint32_t)(0xffffffffu));
@@ -129,7 +134,7 @@ E_1026e76c:
             t8 = machine_edx;
             *out_ecx = t7;
             xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-116)));
-            t9 = ((uint32_t (*)(void))(uintptr_t)0x10283240u)();
+            t9 = (sqgxBlendOff(in_eax, in_ecx, t8), 0u);
             t10 = in_ecx;
             t11 = machine_edx;
             xi_st32(pnx_sp0 + (-120), (uint32_t)(0u));
@@ -140,7 +145,7 @@ E_1026e76c:
             xi_st32(pnx_sp0 + (-124), (uint32_t)(0u));
             *out_ecx = t13;
             xi_st32(pnx_sp0 + (108), xi_ld32(pnx_sp0 + (-120)));
-            t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10282370u)(0u);
+            t15 = (sqgxZTest(0u, in_ecx, t14), 0u);
             t16 = in_ecx;
             t17 = machine_edx;
             if (t2 == 0u)
@@ -205,7 +210,7 @@ E_1026e7d2:
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88));
             *out_edx = t27;
             xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-116)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026e890u)((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), 0u);
+            (StAvatar_do_sqgxColor((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))), 0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, 0u), 0u);
             t28 = in_ecx;
             t29 = machine_edx;
             if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (40)) <= 1)
@@ -250,7 +255,7 @@ E_1026e819:
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88));
             *out_edx = t36;
             xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-132)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026e890u)((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), t31 - 1u);
+            (StAvatar_do_sqgxColor((uint32_t)(uintptr_t)(pnx_sp0 + (-88)), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))), t31 - 1u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, 0u), 0u);
             t37 = in_ecx;
             t38 = machine_edx;
             if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (40)))
@@ -272,7 +277,7 @@ E_1026e865:
             *out_eax = eax;
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-104)));
-            t39 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10282370u)(1u);
+            t39 = (sqgxZTest(1u, in_ecx, edx), 0u);
             t40 = in_ecx;
             t41 = machine_edx;
             xi_st32(pnx_sp0 + (-112), (uint32_t)(1u));

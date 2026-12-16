@@ -7,6 +7,8 @@
 
 uint32_t sqinCluster_do_Multiply_thunk_step_M4fInverseGeneral(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[276];
@@ -197,7 +199,7 @@ double d103;
     t1 = arg_0x8;
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-208), xi_ld32(pnx_sp0 + (-104)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1027fce0u)(t1);
+    t2 = M4fInverseGeneral(t1, 0u, 0u, 0u, 0u, esi, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     if (!(fabs(d3) < (XI_GLOBAL(uint32_t, 0x10340b28u))))
     {

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshDraw_102b3790.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "game_in_file_sqshDraw_shared_step_1028bbf0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sqMemFree_10276110.h"
 #include "sq_debug_printf_102858b0.h"
@@ -111,7 +112,7 @@ E_102b37cf:
     *out_ecx = t6;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t8 = (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, 0u, esi, 0u, ebx, edi, 0u, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t8 = (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, 0u, esi, 0u, 0u, ebx, edi, 0u, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t9 = in_ecx;
     t10 = machine_edx;
     *out_ecx = t9;
@@ -122,7 +123,7 @@ E_102b37cf:
     *out_ecx = t12;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x1028bbf0u)();
+    t14 = game_in_file_sqshDraw_shared_step(eax, 0u, ecx, edi, 0u, esi);
     t15 = in_ecx;
     t16 = machine_edx;
     *out_edx = t16;

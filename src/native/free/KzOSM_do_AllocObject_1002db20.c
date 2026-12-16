@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002db20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzOSM_do_AllocObject_1002db20.h"
+#include "Mem_AllocObject_10028640.h"
 
 void KzOSM_do_AllocObject(uint32_t pnx_entry, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -45,7 +47,7 @@ E_1002db20:
     t1 = arg_0x4 + 2u;
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t1 * 0xau, 4u);
+    t3 = Mem_AllocObject(XI_CAST(unsigned char *, t1 * 0xau), t1 * 0xau, 4u, in_edx, in_edx, &pnx_callee_edx);
     eax = t3;
     ecx = arg2;
     edx = t1;

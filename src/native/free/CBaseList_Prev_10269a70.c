@@ -22,5 +22,5 @@ E_10267b10:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (12));
     arg_0x4 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (8))))(t2, xi_ld32(XI_PTR(unsigned char *, t2) + (0)), in_edx); return;
 }

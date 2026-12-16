@@ -6,6 +6,7 @@
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 #include "ZoneMap_SetOverlayProjection_10177420.h"
 #include "dbg_draw_1016c060.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "scenery_set_depth_bias_10177400.h"
 
 void VCalibrate2_fn_10185ca0(uint32_t pnx_entry, struct VCalibrate2 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -622,7 +623,7 @@ E_101861d9:
         d44 = xi_fr(pnx_fcw, d43 * (double)(XI_GLOBAL(uint32_t, 0x10329ce4u)));
         xi_fpush(pnx_st, pnx_top, d44);
         xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-296)));
-        t45 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t45 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t46 = in_ecx;
         t47 = in_edx;
         eax = t45;
@@ -632,7 +633,7 @@ E_101861f6:
         d48 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (60)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8))) * (double)(XI_GLOBAL(uint32_t, 0x10329ce4u)));
         xi_fpush(pnx_st, pnx_top, d48);
         xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-296)));
-        t49 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t49 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         edi = eax;
         eax = t49;
 E_10186209:
@@ -1043,7 +1044,7 @@ E_10186829:
                             d112 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(uint32_t, 0x1032b08cu)));
                             xi_fpush(pnx_st, pnx_top, d112);
                             xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-296)));
-                            t113 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                            t113 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                             t114 = in_ecx;
                             t115 = in_edx;
                             eax = t113;
@@ -1055,7 +1056,7 @@ E_10186836:
                             d116 = xi_fr(pnx_fcw, x1 * (double)(XI_GLOBAL(uint32_t, 0x1032b08cu)));
                             xi_fpush(pnx_st, pnx_top, d116);
                             xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-296)));
-                            t117 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                            t117 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                             t118 = in_edx;
                             edx = t118;
                             ebp = 0x40u - eax;
@@ -1065,7 +1066,7 @@ E_10186848:
                             xi_st32(pnx_sp0 + (-204), (uint32_t)(0x40u - eax));
                             xi_fpush(pnx_st, pnx_top, d119);
                             xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-296)));
-                            t120 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                            t120 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                             eax = t120;
 E_1018685e:
                             if ((int32_t)ebp >= 0)

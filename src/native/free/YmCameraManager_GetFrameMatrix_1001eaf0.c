@@ -1,10 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001eaf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmCameraManager_GetFrameMatrix_1001eaf0.h"
+#include "YmCameraManager_MakeMatrix_10021c10.h"
 #include "vec2_length_10027680.h"
 
 void YmCameraManager_GetFrameMatrix(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[84];
@@ -98,7 +105,7 @@ E_1001eb7b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10021c10u)();
+    t12 = (uint32_t)(uintptr_t)(YmCameraManager_MakeMatrix((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t13 = machine_edx;
     eax = t12;
     edx = t13;

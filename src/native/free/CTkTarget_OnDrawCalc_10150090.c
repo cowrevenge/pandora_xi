@@ -5,6 +5,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkInputCtrl_fn_10159880_10159880.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CTkTarget_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -102,7 +103,7 @@ L_101500eb: ;
     *out_ecx = t10;
     *out_edx = t11;
     xi_fpush(pnx_st, pnx_top, d12);
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t14 = in_ecx;
     t15 = machine_edx;
     t16 = xi_ld8(self + (187));

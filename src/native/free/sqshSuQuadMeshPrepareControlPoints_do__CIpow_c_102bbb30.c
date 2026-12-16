@@ -9,6 +9,12 @@
 void sqshSuQuadMeshPrepareControlPoints_do__CIpow_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[360];
@@ -268,7 +274,7 @@ E_102bbcd9:
     xi_st32(pnx_sp0 + (-284), (uint32_t)(t32));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (240), xi_ld32(pnx_sp0 + (-268)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102bb300u)(arg1, t32, t31, (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), arg5);
+    (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d(0u, arg1, t32, t31, (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), arg5, ecx, edi, edx, esi, ebp, ebx, edi, esi, t32, t31, (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_102bbd03:
     *out_ebx = xi_ld32(pnx_sp0 + (-256));
     *out_esi = xi_ld32(pnx_sp0 + (-264));

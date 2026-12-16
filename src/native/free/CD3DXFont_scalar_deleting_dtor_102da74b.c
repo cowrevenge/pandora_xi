@@ -1,19 +1,25 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102da74b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXFont_scalar_deleting_dtor_102da74b.h"
+#include "CD3DXFont_dtor_102e7750.h"
+#include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXFont_scalar_deleting_dtor(unsigned char *self, uint32_t *sp0, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t CD3DXFont_scalar_deleting_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 *out_esi = (uint32_t)(uintptr_t)(self);
 
-    ((uint32_t (*)(void))(uintptr_t)0x102e7750u)();
+    (CD3DXFont_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edx, in_esi, in_eax, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     if ((arg_0x4 & 1u) != 0u)
     {
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+        operator_delete((uint32_t)(uintptr_t)(self), 0u);
         *out_ecx = (uint32_t)(uintptr_t)(self);
     }
 

@@ -9,6 +9,7 @@ double d3;
     double d5;
     uint32_t t1;
     uint32_t t2;
+
     t1 = (uint32_t)(uintptr_t)((uint16_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) >> 0xbu);
     t2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) >> 5u & 0x3fu);
     d3 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(uint32_t, 0x1034617cu)));

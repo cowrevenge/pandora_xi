@@ -3,7 +3,7 @@
 #include "D3DX_png_check_chunk_name_102f7788.h"
 #include "D3DX_png_chunk_error_102ef267.h"
 
-void D3DX_png_check_chunk_name(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void D3DX_png_check_chunk_name(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
@@ -62,7 +62,7 @@ L_102f77c6: ;
 L_102f77d9: ;
     *out_edx = (in_edx & 0xffffff00u) | 0x29u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (D3DX_png_chunk_error(0u, arg1, 0x10348984u, edx, edx, arg1, 0x10348984u, &pnx_callee_edx), 0u);
+    (D3DX_png_chunk_error(0u, arg1, 0x10348984u, in_ecx, edx, edx, arg1, 0x10348984u, &pnx_callee_edx), 0u);
     t1 = machine_edx;
     edx = t1;
 L_102f77e9: ;

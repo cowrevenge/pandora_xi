@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b0910.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeDeliveryBox_100b0910.h"
+#include "CTkDelivery_CTkDelivery_CanEnterDeliveryBox_1012f100.h"
 #include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 #include "XiEvent_getwork_100af4b0.h"
 
 void XiEvent_CodeDeliveryBox(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,7 +49,7 @@ double d10;
     ecx = (XI_GLOBAL(uint32_t, 0x10578198u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1012f100u)(0u);
+    t2 = CTkDelivery_CTkDelivery_CanEnterDeliveryBox(XI_CAST(struct CTkDelivery *, ecx), 0u, ecx, 0u, edx, 0u, edx, &pnx_callee_edx);
     if ((uint8_t)t2 != 1u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

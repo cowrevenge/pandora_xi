@@ -16,7 +16,6 @@ uint32_t free_except1_1031f81a(unsigned char *self, uint32_t arg7, uint32_t arg1
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    uint32_t pnx_callee_fcw = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[200];
@@ -129,7 +128,7 @@ L_1031f896: ;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(arg7));
     *out_edx = t15;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-84)));
-    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, t14), arg7, 0xffffu, 0xffffu, &pnx_callee_fcw);
+    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, t14), arg7, 0xffffu, 0xffffu, &pnx_fcw);
     t16 = machine_edx;
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t16;

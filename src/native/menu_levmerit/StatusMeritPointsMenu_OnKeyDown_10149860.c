@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149860.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StatusMeritPointsMenu_OnKeyDown_10149860.h"
+#include "Acter_NoneOfIdsInTable_shared_step_1021e670.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
@@ -46,7 +47,7 @@ uint32_t eax;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x8fu);
+    t1 = Acter_NoneOfIdsInTable_shared_step(0x8fu);
     t2 = in_ecx;
     t3 = machine_edx;
     if ((uint8_t)t1 != 0u)
@@ -58,7 +59,7 @@ uint32_t eax;
     edx = t3;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x101u);
+    t4 = Acter_NoneOfIdsInTable_shared_step(0x101u);
     t5 = in_ecx;
     t6 = machine_edx;
     if ((uint8_t)t4 != 0u)
@@ -70,7 +71,7 @@ uint32_t eax;
     edx = t6;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x10du);
+    t7 = Acter_NoneOfIdsInTable_shared_step(0x10du);
     t8 = machine_edx;
     if ((uint8_t)t7 != 0u)
     {
@@ -87,7 +88,7 @@ uint32_t eax;
 L_101498bc: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbbu, 0u, edx, 0xbbu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t11 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbbu, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xbbu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t12 = machine_edx;
     *out_edx = t12;
     return;

@@ -80,7 +80,7 @@ L_102275c5: ;
     t17 = (uint32_t)(uintptr_t)(DmsgText_GetCell(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi));
     t18 = machine_edx;
     *out_edx = t18;
-    forward_to_XiString_Assign_cstr_stub_b(XI_CAST(unsigned char *, arg1), t17, eax, arg1, edx, t17, &pnx_callee_ecx);
+    forward_to_XiString_Assign_cstr_stub_b(XI_CAST(unsigned char *, arg1), t17, arg1, edx, t17, &pnx_callee_ecx);
     t19 = machine_edx;
     *out_edx = t19;
     return;

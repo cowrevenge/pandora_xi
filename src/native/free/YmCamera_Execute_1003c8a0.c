@@ -7,6 +7,7 @@
 #include "XiActor_fn_10085310_10085310.h"
 #include "YmCameraTask_ctor_1003cc80.h"
 #include "YmCamera_ExportCamera_1003c970.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 
 uint32_t YmCamera_Execute(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -44,7 +45,7 @@ uint32_t eax;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (XiActor_fn_100852f0(esi, 0u, esi, &pnx_callee_eax, &pnx_callee_esi), 0u);
+    t1 = (XiActor_fn_100852f0(esi, esi, esi, &pnx_callee_eax, &pnx_callee_esi), 0u);
     t2 = in_ecx;
     t3 = machine_edx;
     (XiActor_fn_10085310(t3, t3, &pnx_callee_edx), 0u);
@@ -72,7 +73,7 @@ uint32_t eax;
         goto L_1003c900;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (YmCamera_ExportCamera((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (YmCamera_ExportCamera((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, arg1, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return 0u;
 L_1003c900: ;
     *out_eax = eax;
@@ -89,7 +90,7 @@ L_1003c900: ;
     t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xc8u, 4u);
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t13 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t11), t12, &pnx_callee_edx), 0u);
     t14 = in_ecx;
     t15 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);

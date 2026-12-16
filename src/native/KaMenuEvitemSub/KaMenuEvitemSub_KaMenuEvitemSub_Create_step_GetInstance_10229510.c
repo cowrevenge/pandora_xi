@@ -6,5 +6,5 @@
 void KaMenuEvitemSub_KaMenuEvitemSub_Create_step_GetInstance(uint32_t param)
 {
 uint32_t eax = ((uint32_t (*)(uint32_t))(uintptr_t)0x10153ff0u)(param);
-    TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, eax), param, (uint32_t)0, eax, eax, 0u, 0u, param);
+    TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, eax), param, eax, eax, 0u, 0u, param);
 }

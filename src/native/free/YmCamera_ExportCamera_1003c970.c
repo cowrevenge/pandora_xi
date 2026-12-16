@@ -2,13 +2,22 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmCamera_ExportCamera_1003c970.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "YmCameraManager_GetDefaultCamera_10021280.h"
 #include "YmDB_SetProjection_10015290.h"
+#include "YmGenerater_BuildAttachMatrix_1003be10.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-void YmCamera_ExportCamera(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YmCamera_ExportCamera(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 112;
@@ -76,7 +85,7 @@ double d26;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u);
     }
     xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-64)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1003be10u)(loc_4c, 0u, 0u);
+    YmGenerater_BuildAttachMatrix(0u, XI_CAST(unsigned char *, ecx), loc_4c, 0u, 0u, in_df, in_eax, in_ebp, in_ebx, ecx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     d3 = xi_fpop(pnx_st, pnx_top);
     t4 = xi_ld32(self + (152));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t4));
@@ -152,7 +161,7 @@ L_1003cac6: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     *out_ecx = t29;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10021280u)((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+    (YmCameraManager_GetDefaultCamera((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, 0u, ecx, edi, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t30 = in_ecx;
     t31 = in_edx;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-64)));

@@ -2,10 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_OnMove_100a2840.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "YmTask_YmTask_OnMove_step_ntTimeGetSec_100a2a20.h"
+#include "YmTask_YmTask_wraps_WriteHeader_100a2b20.h"
+#include "YmTask_fn_100a28e0_100a28e0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "getMOTDSigForLang_100a29f0.h"
 
 uint32_t YmTask_OnMove(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -44,7 +51,7 @@ double d4;
     *out_edx = t3;
     d5 = xi_fr(pnx_fcw, d4 + (double)(int32_t)xi_ld32(self + (52)));
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = machine_edx;
     t8 = xi_ld32(self + (60));
     xi_st32(self + (52), (uint32_t)(t6));
@@ -67,7 +74,7 @@ double d4;
     eax = xi_ld32(self + (72));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x100a28e0u)();
+    t9 = (uint32_t)(uintptr_t)((YmTask_fn_100a28e0((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, edx, edx, &pnx_callee_ebx), 0u));
     t10 = machine_edx;
     eax = t9;
     edx = t10;
@@ -109,7 +116,7 @@ L_100a2894: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x100a2b20u)();
+    t14 = (uint32_t)(uintptr_t)((YmTask_YmTask_wraps_WriteHeader((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, &pnx_callee_ebx), 0u));
     t15 = machine_edx;
     eax = t14;
     edx = t15;
@@ -117,7 +124,7 @@ L_100a289b: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x100a2a20u)();
+    t16 = (uint32_t)(uintptr_t)((YmTask_YmTask_OnMove_step_ntTimeGetSec((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t17 = machine_edx;
     eax = t16;
     edx = t17;

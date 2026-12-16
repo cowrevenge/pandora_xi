@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10040220.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDistModelElem_DrawBatches_10040220.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "CMoVuElem_Draw_10043f40.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "StateBlock_ApplyTSS_1006af90.h"
 #include "TexRef_SetTexture_10075960.h"
@@ -205,6 +207,7 @@ double d47;
     }
 E_10040220:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+
     t1 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), in_edx, in_eax, (uint32_t)(uintptr_t)(self), in_edx, &pnx_callee_eax), 0u));
     eax = t1;
 E_1004022d:
@@ -352,6 +355,7 @@ E_10040310:
 E_1004031f:
     t28 = xi_ld16(self + (54));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+
     t29 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt(0u, t28, eax, (uint32_t)(uintptr_t)(self), t28, &pnx_callee_eax), 0u));
     t30 = machine_edx;
     eax = t29;
@@ -471,7 +475,7 @@ E_100403d1:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
 
-        ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+        (BeginEffectOffscreenPass_shared_step(eax, t45, edx), 0u);
         t46 = machine_edx;
         edx = t46;
         esi = t45;
@@ -491,7 +495,7 @@ E_1004041d:
         t51 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x10u, esi);
+        (KO_MapLocation_fn_1000bd50(xi_ld32(XI_PTR(unsigned char *, t51) + (3528)), 0x10u, esi, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t51) + (3528))), edx), 0u);
         t52 = machine_edx;
         edx = t52;
 E_10040431:
@@ -505,6 +509,7 @@ E_1004044a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+
     t55 = (uint32_t)(uintptr_t)((YmScheduler_fn_1003fce0((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t56 = in_ecx;
     t57 = machine_edx;
@@ -622,6 +627,7 @@ E_10040504:
 E_1004050d:
         t78 = xi_ld16(XI_PTR(unsigned char *, esi * 2u + arg_0x4));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+
     t79 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt(edi, t78, t78, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
         t80 = machine_edx;
         eax = t79;
@@ -700,6 +706,7 @@ E_10040593:
         q88 = (int64_t)cow_muls(0x55555556u, edi);
         t89 = t87 - (cow_qhi(q88) + (cow_qhi(q88) >> 0x1fu));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+
     t90 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt(edi, t89, cow_qhi(q88) >> 0x1fu, (uint32_t)(uintptr_t)(self), cow_qhi(q88) + (cow_qhi(q88) >> 0x1fu), &pnx_callee_eax), 0u));
         t91 = machine_edx;
         eax = t90;
@@ -723,7 +730,7 @@ E_100405cb:
         t95 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x10u, t94);
+        (KO_MapLocation_fn_1000bd50(xi_ld32(XI_PTR(unsigned char *, t95) + (3528)), 0x10u, t94, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t95) + (3528))), edx), 0u);
         t96 = machine_edx;
         edx = t96;
 E_100405eb:

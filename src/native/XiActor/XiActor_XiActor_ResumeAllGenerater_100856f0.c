@@ -7,7 +7,7 @@
 #include "YmGenerater_create_elem_task_100531d0.h"
 #include "YmResource_AddRef_10071e90.h"
 
-void XiActor_XiActor_ResumeAllGenerater(uint32_t pnx_entry, struct XiActor *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiActor_XiActor_ResumeAllGenerater(uint32_t pnx_entry, struct XiActor *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -177,7 +177,7 @@ E_10085746:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t14 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, edi), eax, in_ebp, in_ebx, edi, edi, edx, esi, in_fswx, eax, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                    t14 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, edi), in_df, eax, in_ebp, in_ebx, edi, edi, edx, esi, in_fswx, eax, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t15 = machine_edx;
                     eax = t14;
                     edx = t15;
@@ -272,7 +272,7 @@ E_100857a4:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t29 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, edi), eax, in_ebp, in_ebx, edi, edi, edx, esi, in_fswx, eax, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                    t29 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, edi), in_df, eax, in_ebp, in_ebx, edi, edi, edx, esi, in_fswx, eax, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t30 = machine_edx;
                     eax = t29;
                     edx = t30;
@@ -350,7 +350,7 @@ E_100857ef:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t36 = CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, in_ebp, in_ebx, edi, edx, esi, in_ebp, edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                    t36 = CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, eax, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t37 = machine_edx;
                     xi_st32(XI_PTR(unsigned char *, t36) + (100), (uint32_t)(uintptr_t)(self));
                     t38 = (YmResource_AddRef(t36, t36, t36, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);

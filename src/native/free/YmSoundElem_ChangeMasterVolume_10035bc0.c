@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSoundElem_ChangeMasterVolume_10035bc0.h"
 #include "CMoTask_CtorByMode_10035a00.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "glow_tasks_walk_100749b0.h"
 
 void YmSoundElem_ChangeMasterVolume(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -90,7 +93,7 @@ E_10035bc0:
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x48u, 4u);
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -119,7 +122,7 @@ E_10035c0f:
     t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x48u, 4u);
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t12 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t10), t11, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -153,7 +156,7 @@ E_10035c43:
     t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x48u, 4u);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t19 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t17), t18, &pnx_callee_edx), 0u);
     t20 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -183,7 +186,7 @@ E_10035cc5:
     t24 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x48u, 4u);
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t26 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t24), t25, &pnx_callee_edx), 0u);
     t27 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -276,15 +279,15 @@ E_10035d07:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(5u);
+    t30 = (glow_tasks_walk(arg_0x4, 5u, eax, arg_0x4, edi, edx, esi), 0u);
     t31 = machine_edx;
     *out_edx = t31;
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(5u);
+    t32 = (glow_tasks_walk(arg_0x8, 5u, eax, arg_0x8, edi, edx, esi), 0u);
     t33 = machine_edx;
     *out_edx = t33;
-    t34 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(5u);
+    t34 = (glow_tasks_walk(ebx, 5u, eax, ebx, edi, edx, esi), 0u);
     t35 = machine_edx;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(5u);
+    (glow_tasks_walk(esi, 5u, eax, esi, edi, edx, esi), 0u);
 L_10035d2f: ;
 E_10035d2f:
     *out_ebx = in_ebx;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Camera_do_GetRenderTargetTop_1006a300.h"
 #include "CAcc_fn_10009e00_10009e00.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 
 void Camera_do_GetRenderTargetTop(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, float arg_0x4, float arg_0x8, float arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -93,7 +94,7 @@ E_1006a35b:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+    t17 = (KO_MapLocation_fn_1000bd50((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)(xi_ld32(self + (3528))), edx), 0u);
     t18 = machine_edx;
     *out_esi = in_esi;
     *out_edi = in_edi;

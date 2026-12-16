@@ -4,7 +4,7 @@
 #include "XiString_Assign_cstr_1018d430.h"
 #include "XiString_c_str_1018d470.h"
 
-uint32_t KaBuffData_do_c_str(unsigned char *self, uint32_t *sp0, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t KaBuffData_do_c_str(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];

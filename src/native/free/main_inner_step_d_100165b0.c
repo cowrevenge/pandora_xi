@@ -121,7 +121,7 @@ E_10016608:
 ;
         XI_GLOBAL(uint32_t, 0x103505a8u) = (uint32_t)(0xcf0000u);
 ;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         loc_270 = in_ebx;
         loc_274 = in_ebp;
@@ -138,7 +138,7 @@ E_100165fa:
 ;
             XI_GLOBAL(uint32_t, 0x103505a8u) = (uint32_t)(0x80000000u);
 ;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             edx = in_edx;
             loc_270 = in_ebx;
             loc_274 = in_ebp;
@@ -150,7 +150,7 @@ E_100165fa:
 E_100165ce:
             if (arg5 != 3u)
             {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
                 edx = in_edx;
                 loc_270 = in_ebx;
                 loc_274 = in_ebp;

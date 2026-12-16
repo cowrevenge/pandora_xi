@@ -5,19 +5,26 @@
 #include "game_do_game_do_std_Xran_shared_step_10257290.h"
 #include "game_do_game_do_std_Xran_shared_step_a_102570f0.h"
 #include "game_do_game_do_std_Xran_shared_step_b_102570c0.h"
+#include "game_do_game_do_std_Xran_shared_step_c_10256f20.h"
 #include "game_do_game_do_std_Xran_shared_step_d_10256ec0.h"
 #include "game_do_game_do_std_Xran_shared_step_e_10255d50.h"
 #include "game_do_game_do_std_Xran_shared_step_f_10255220.h"
+#include "game_do_std_Xran_10256d60.h"
+#include "game_do_std_Xran_a_10257110.h"
 #include "game_do_std_do_std_Xran_b_shared_step_a_102553d0.h"
 #include "game_do_std_do_std_Xran_b_shared_step_b_102551f0.h"
 #include "operator_delete_10311bf0.h"
 #include "std_do_std_Xran_b_10255840.h"
 
-void game_do_game_do_std_Xran_a(uint32_t pnx_entry, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void game_do_game_do_std_Xran_a(uint32_t pnx_entry, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -239,7 +246,7 @@ E_102566b5:
                     *out_edi = edi;
                     *out_edx = t40;
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-                    t41 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10255840u)(t40, t39, t38);
+                    t41 = std_do_std_Xran_b(0u, t40, t39, t38, in_cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, esi, t40, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t42 = machine_edx;
                     xi_st32(XI_PTR(unsigned char *, esi) + (-12), (uint32_t)(t41));
                     xi_st32(XI_PTR(unsigned char *, esi) + (-8), (uint32_t)(t41));
@@ -259,14 +266,14 @@ E_1025663a:
                     t21 = t18 + t19 * 0x1cu;
                     arg_0xc = (uint32_t)(t21);
                     *out_edi = t18;
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10257110u)(t18, t21, t20);
+                    game_do_std_Xran_a(0u, XI_CAST(unsigned char *, t20), t18, t21, t20, in_cf, in_df, in_eax, ebp, ebx, t20, edi, t19 * 8u - t19, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, t19 * 8u - t19, esi, t18, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t22 = xi_ld32(XI_PTR(unsigned char *, esi) + (-12));
                     t23 = xi_ld32(XI_PTR(unsigned char *, ebx) + (8));
                     t24 = arg_0xc;
                     *out_edi = t18;
                     *out_eax = t23;
                     *out_edx = t22;
-                    t25 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10255840u)(t24, t23, t22);
+                    t25 = std_do_std_Xran_b(0u, t24, t23, t22, in_cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, esi, t24, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t26 = machine_edx;
                     t27 = (game_do_std_do_std_Xran_b_shared_step_b(XI_CAST(uint32_t *, ebx), &pnx_callee_eax), 0u);
                     t28 = t27 * 0x1cu + xi_ld32(XI_PTR(unsigned char *, esi) + (-16));
@@ -293,7 +300,7 @@ L_102565d5: ;
 E_102565d5:
                 *out_edi = edi;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x10256d60u)(edi);
+                game_do_std_Xran(0u, XI_CAST(unsigned char *, ebp), edi, in_af, in_cf, in_df, eax, ebp, ebx, ebp, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t8 = machine_edx;
                 if (edi + 0x1cu != arg_0xc)
                 {
@@ -399,7 +406,7 @@ E_102567a0:
                     t77 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
                     *out_edx = t75;
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-                    t78 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10255d50u)(t77, t76, t74);
+                    t78 = (game_do_game_do_std_Xran_shared_step_e(t77, t76, t74, esi, esi, &pnx_callee_esi), 0u);
                     t79 = machine_edx;
                     xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t78));
                     xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(t78));
@@ -423,7 +430,7 @@ E_10256742:
                     t64 = arg_0xc;
                     *out_eax = t62;
                     *out_edx = t64;
-                    t65 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10255d50u)(t64, t63, t62);
+                    t65 = (game_do_game_do_std_Xran_shared_step_e(t64, t63, t62, esi, esi, &pnx_callee_esi), 0u);
                     t66 = machine_edx;
                     t67 = game_do_game_do_std_Xran_shared_step_f(XI_CAST(unsigned char *, edi));
                     t68 = t67 * 4u + xi_ld32(XI_PTR(unsigned char *, esi) + (0));
@@ -452,7 +459,7 @@ E_102567c9:
 E_102567cd:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10256f20u)(ebx + 0x20u);
+        game_do_game_do_std_Xran_shared_step_c(0u, XI_CAST(unsigned char *, esi + 0xcu), ebx + 0x20u, eax, ebx, esi + 0xcu, edi, edx, esi, ebx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t80 = machine_edx;
         arg_0x4 = (uint32_t)(ebp + 0x30u);
         if (ebp + 0x30u != arg2)

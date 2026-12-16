@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f6890.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder_100f6890.h"
+#include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
+#include "FFMsg_MsgOperation_checkMessageLimit_100f6980.h"
 
-uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 44;
@@ -78,7 +87,7 @@ E_100f68e6:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100f6980u)(ebx);
+    t3 = (FFMsg_MsgOperation_checkMessageLimit(0u, XI_CAST(unsigned char *, arg1), ebx, in_df, eax, in_ebp, ebx, arg1, edi, edx, in_esi, ebx, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t4 = machine_edx;
     arg_0x8 = (uint32_t)(t3);
     if (t3 != 0x17u)
@@ -107,7 +116,7 @@ E_100f691d:
             t6 = machine_edx;
             *out_ecx = arg1;
             *out_edx = t6;
-            t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f4250u)(0u, 0u, 0u);
+            t7 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, 0u), 0u, eax, ecx, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
             t8 = in_ecx;
             t9 = machine_edx;
             if (t7 != 0x16u)
@@ -124,7 +133,7 @@ E_100f693f:
             *out_ecx = arg1;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100f4250u)(1u, 0u, 0u);
+            t10 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(1u, XI_CAST(unsigned char *, 0u), 0u, eax, ecx, edx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
             t11 = in_ecx;
             t12 = machine_edx;
             if (t10 == 0x16u)

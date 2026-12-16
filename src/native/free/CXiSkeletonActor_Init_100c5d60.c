@@ -3,6 +3,8 @@
 #include "CXiSkeletonActor_Init_100c5d60.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiActorHandle_SetActor_100814f0.h"
+#include "XiSkeletonActor_CXiSkeletonActor_FindPartValue_100d6240.h"
+#include "XiSkeletonActor_fn_100d5430_100d5430.h"
 #include "fn_10026e90_10026e90.h"
 
 void CXiSkeletonActor_Init(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -371,7 +373,7 @@ E_100c6037:
     *out_ebx = 0u;
     *out_eax = t43;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t45 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100d5430u)(0u);
+    t45 = (uint32_t)(uintptr_t)((XiSkeletonActor_fn_100d5430((struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_edx), 0u));
     t46 = xi_ld32(self + (0));
     xi_st32(self + (2084), (uint32_t)(0u));
     xi_st32(self + (1992), (uint32_t)(0x3f6c6469u));
@@ -409,7 +411,7 @@ E_100c6037:
     xi_st8(self + (2218), (uint8_t)(0u));
     xi_st8(self + (2219), (uint8_t)(0u));
     *out_edx = t56;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100d6240u)(0u);
+    XiSkeletonActor_CXiSkeletonActor_FindPartValue((struct XiSkeletonActor *)(uintptr_t)(uintptr_t)(self), 0u, edx, 0u, &pnx_callee_edx);
     t57 = in_edx;
     t58 = xi_ld32(self + (2112));
     t59 = xi_ld8(self + (2220));

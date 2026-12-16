@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10255be0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "std_do_std_Xran_a_10255be0.h"
+#include "std_Xran_1032708c.h"
 #include "std_do_std_Xlen_10255b00.h"
 #include "std_do_std_Xran_102559e0.h"
 #include "std_do_std_Xran_shared_step_102559c0.h"
@@ -126,7 +127,7 @@ E_10255c2c:
     *out_esi = arg3;
     *out_ebp = ebp;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x1032708cu)();
+    (std_Xran(0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, edx, esi, &pnx_callee_ebp, &pnx_callee_edx), 0u);
     XI_TRAP(0x10255c2cu, "no way on");
 L_10255c31: ;
 E_10255c31:

@@ -3,6 +3,7 @@
 #include "VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_1017a950.h"
 #include "VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step_10170ff0.h"
 #include "XiLiftActor_do_dbg_draw_101714c0.h"
+#include "YmGetMem_FUi8MEM_MODEPc_wrapper_1002c8c0.h"
 
 void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -200,7 +201,7 @@ E_1017a9fb:
         *out_eax = esi * 0x6cu - esi;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c8c0u)(t6);
+        t7 = (YmGetMem_FUi8MEM_MODEPc_wrapper(t6, eax, ecx, edx), 0u);
         t8 = in_edx;
         if (t7 == 0u)
         {

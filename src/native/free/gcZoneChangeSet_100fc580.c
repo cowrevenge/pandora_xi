@@ -2,11 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneChangeSet_100fc580.h"
 #include "enQueSet_100ddd20.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
 uint32_t gcZoneChangeSet(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -74,7 +77,7 @@ L_100fc5a2: ;
     d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246592)) * (double)(XI_GLOBAL(uint32_t, 0x10329cd8u)));
     xi_fpush(pnx_st, pnx_top, d7);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t9 = in_ecx;
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(t8));
     *out_ecx = t9;
@@ -82,14 +85,14 @@ L_100fc5a2: ;
     t10 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     d11 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246596)) * (double)(XI_GLOBAL(uint32_t, 0x10329cd8u)));
     xi_fpush(pnx_st, pnx_top, d11);
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(t12));
     t15 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     d16 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246600)) * (double)(XI_GLOBAL(uint32_t, 0x10329cd8u)));
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(t17));
     t18 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246604));
     *out_ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));

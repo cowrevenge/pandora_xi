@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_build_gamma_table_102c20d9.h"
 #include "free_CIpow_fragment_10312ce9_10312ce9.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "png_malloc_102c43fc.h"
 
 void png_build_gamma_table(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -10,6 +11,8 @@ void png_build_gamma_table(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_eax, 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -490,7 +493,7 @@ E_102c24ca:
                 xi_fpush(pnx_st, pnx_top, d105);
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
 
-                t106 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t106 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 eax = t106;
 E_102c24de:
                 t107 = xi_ld32(pnx_sp0 + (-12));
@@ -587,7 +590,7 @@ E_102c23c3:
                 xi_fpush(pnx_st, pnx_top, d75);
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
 
-                t76 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t76 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t77 = in_ecx;
                 t78 = machine_edx;
                 eax = t76;
@@ -766,7 +769,7 @@ E_102c259a:
                 xi_fpush(pnx_st, pnx_top, d131);
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
 
-                t132 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t132 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 eax = t132;
 E_102c25ae:
                 t133 = xi_ld32(pnx_sp0 + (-12));
@@ -881,7 +884,7 @@ E_102c267e:
                     xi_fpush(pnx_st, pnx_top, d156);
                     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
 
-                    t157 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t157 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     eax = t157;
 E_102c2692:
                     t158 = xi_ld32(pnx_sp0 + (-16));
@@ -971,7 +974,7 @@ E_102c216a:
             xi_fpush(pnx_st, pnx_top, d13);
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
 
-            t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             eax = t14;
 E_102c217e:
             t15 = arg_0x4;
@@ -1041,7 +1044,7 @@ E_102c21dc:
                 xi_fpush(pnx_st, pnx_top, d31);
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
 
-                t32 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t32 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 eax = t32;
 E_102c21f0:
                 t33 = arg_0x4;
@@ -1114,7 +1117,7 @@ E_102c225c:
                 xi_fpush(pnx_st, pnx_top, d47);
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
 
-                t48 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t48 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 eax = t48;
 E_102c2270:
                 t49 = arg_0x4;

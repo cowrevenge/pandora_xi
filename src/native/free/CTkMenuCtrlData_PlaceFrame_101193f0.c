@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuCtrlData_PlaceFrame_101193f0.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CTkMenuCtrlData_PlaceFrame(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_edx)
 {
@@ -72,14 +73,14 @@ double d15;
         d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * cow_bits2f(0x3f800000u));
         xi_fpush(pnx_st, pnx_top, d5);
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         xi_st16(self + (26), (uint16_t)((uint16_t)(arg1 + t6)));
         t7 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (4));
         t8 = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
         arg_0xc = (uint32_t)(t7);
         d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * cow_bits2f(0x3f800000u));
         xi_fpush(pnx_st, pnx_top, d9);
-        t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         xi_st16(self + (28), (uint16_t)((uint16_t)(arg2 + t10)));
         t11 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (2));
         t12 = (XI_GLOBAL(uint32_t, 0x106218b4u));
@@ -91,7 +92,7 @@ double d15;
         *out_edx = t11;
         d15 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * cow_bits2f(0x3f800000u));
         xi_fpush(pnx_st, pnx_top, d15);
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t17 = in_edx;
         xi_st16(self + (30), (uint16_t)((uint16_t)t16));
         t18 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (4));
@@ -99,7 +100,7 @@ double d15;
         arg_0xc = (uint32_t)(t18);
         d20 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * cow_bits2f(0x3f800000u));
         xi_fpush(pnx_st, pnx_top, d20);
-        t21 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t21 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         xi_st16(self + (32), (uint16_t)((uint16_t)t21));
         if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (19)) == 1u)
         {

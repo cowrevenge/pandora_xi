@@ -1,8 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012c380.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkCommon_do_draw_string_right_1012c380.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 #include "draw_string_right_101c9b50.h"
 #include "fn_10312031_10312031.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "get_font_by_index_101c8c30.h"
 
 void YkCommon_do_draw_string_right(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -44,7 +46,7 @@ double d1;
     d1 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (28)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3c8u)));
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-24)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t2));
@@ -96,7 +98,7 @@ double d1;
             *out_eax = t12;
             *out_edx = t11;
             xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-24)));
-            t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(t12, t11, 0x80808080u, 0u, 0u);
+            t13 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), t12, t11, 0x80808080u, 0u, 0u, in_ebp, in_ebx, ecx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t14 = machine_edx;
             eax = t13;
             edx = t14;

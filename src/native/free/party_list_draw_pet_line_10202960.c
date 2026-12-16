@@ -6,6 +6,7 @@
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "CTkTarget_fn_101cb090_101cb090.h"
 #include "actor_model_is_mount_range_10098320.h"
+#include "draw_tp_number_10202900.h"
 #include "menu_raid2_fn_10202c20_10202c20.h"
 
 uint32_t party_list_draw_pet_line(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -135,7 +136,7 @@ L_1020299d: ;
                 t19 = machine_edx;
                 *out_ebx = ebx;
                 *out_ecx = (uint32_t)(uintptr_t)(self);
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10202900u)(ebx + 0x30u, arg2 + 0xau, t18);
+                (draw_tp_number(ebx + 0x30u, arg2 + 0xau, t18, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u), 0u);
                 t20 = in_ecx;
                 ecx = t20;
             }

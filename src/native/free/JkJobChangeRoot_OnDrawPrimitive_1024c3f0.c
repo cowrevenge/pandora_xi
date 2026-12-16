@@ -3,6 +3,7 @@
 #include "JkJobChangeRoot_OnDrawPrimitive_1024c3f0.h"
 #include "CIwPatchSub4_do_Draw_1023b0f0.h"
 #include "ShapeMng_FindShape_10120450.h"
+#include "YmMenuShape_Draw_1011fb60.h"
 #include "fn_10312031_10312031.h"
 #include "gcMyroomDancerGet_100f0fa0.h"
 #include "gcZoneNameGet_100fc4e0.h"
@@ -95,7 +96,7 @@ uint32_t eax;
                     xi_st32(pnx_sp0 + (-292), (uint32_t)(edx));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (-308), xi_ld32(pnx_sp0 + (-272)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(edx, ecx, 0x80808080u, 0u, 0u);
+                    (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (40)) * 4u + 0x34u))), edx, ecx, 0x80808080u, 0u, 0u, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (40)) * 4u + 0x34u))), edi, edx, esi, in_fswx, ebp, ebx, edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t3 = machine_edx;
                     edx = t3;
                 }
@@ -133,7 +134,7 @@ uint32_t eax;
             *out_edx = edx;
             t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))) + (548));
             xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(0x14u, 0x14u, 0x80808080u, 0u, 0u);
+            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t6), 0x14u, 0x14u, 0x80808080u, 0u, 0u, ebp, ebx, t6, edi, edx, esi, in_fswx, ebp, ebx, edi, edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t7 = in_ecx;
             t8 = machine_edx;
             *out_ecx = t7;
@@ -157,7 +158,7 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-288), (uint32_t)(ebx));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-                CIwPatchSub4_do_Draw(0u, XI_CAST(unsigned char *, ecx), ebx, eax, 0x3cu, 0x14u, in_cf, in_df, eax, ebp, ebx, ecx, edi, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, 0x3cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                CIwPatchSub4_do_Draw(0u, XI_CAST(unsigned char *, ecx), ebx, eax, 0x3cu, 0x14u, in_cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, 0x3cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t12 = in_ecx;
                 t13 = machine_edx;
                 ecx = t12;
@@ -213,7 +214,7 @@ L_1024c4dd: ;
                 xi_st32(pnx_sp0 + (-300), (uint32_t)(ebx));
                 *out_edx = t23;
                 xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-284)));
-                CIwPatchSub4_do_Draw(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x5cu, esi, in_cf, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), edi, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, 0x5cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                CIwPatchSub4_do_Draw(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), 0x5cu, esi, in_cf, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(pnx_sp0 + (-256)), edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, 0x5cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t24 = in_ecx;
                 t25 = machine_edx;
                 if (edi != 1u)
@@ -243,7 +244,7 @@ L_1024c50e: ;
                 xi_st32(pnx_sp0 + (-304), (uint32_t)(ebx));
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
                 xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-288)));
-                t28 = CIwPatchSub4_do_Draw(0u, XI_CAST(unsigned char *, t27), ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x36u, esi, in_cf, in_df, eax, ebp, ebx, t27, edi, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, 0x36u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                t28 = CIwPatchSub4_do_Draw(0u, XI_CAST(unsigned char *, t27), ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0x36u, esi, in_cf, in_df, eax, ebp, ebx, t27, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, 0x36u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t29 = machine_edx;
                 if (ebp != 1u)
                 {

@@ -29,7 +29,7 @@ E_102511d0:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
     if (!(xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (0)) & 1u))
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_8 = in_esi;
     }
     else

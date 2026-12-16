@@ -2,11 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_link4_OnKeyDown_101e6470.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
+#include "YkWndClinkItemMenu4_OnKeyDown_101e5d60.h"
 #include "YkWndClinkItem_fn_101e3510_101e3510.h"
+#include "menu_link_open_group_search_101e5c50.h"
 
-void menu_link4_OnKeyDown(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void menu_link4_OnKeyDown(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[84];
@@ -75,7 +80,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = t5;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101e5d60u)(t5, t4);
+    t6 = (YkWndClinkItemMenu4_OnKeyDown(0u, t5, t4, eax, in_ebx, ecx, edx, in_esi, eax, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1037f36cu));
     *out_edx = t7;
@@ -114,7 +119,7 @@ L_101e64cb: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e5c50u)(t13);
+    t14 = (uint32_t)(uintptr_t)((menu_link_open_group_search(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t13, eax, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
             t15 = machine_edx;
             eax = t14;
             edx = t15;

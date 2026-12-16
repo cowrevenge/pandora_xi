@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig_setAutoOffline_1019c510.h"
 #include "FsConfig_setConfigValue_10193830.h"
+#include "pol_viewer_api_slot_11d4_103113d1.h"
+#include "sqPolconSetNonOperationTimeEnable_103113c6.h"
 
 void FsConfig_setAutoOffline(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -50,7 +52,7 @@ E_1019c534:
     *out_ecx = esi * 0x3e8u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103113d1u)(esi * 0x3e8u);
+    t5 = (pol_viewer_api_slot_11d4(XI_CAST(unsigned char *, esi * 0x3e8u), edx), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;
@@ -61,7 +63,7 @@ E_1019c546:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103113c6u)(eax, ecx, edx); return;
+    sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, ecx), edx); return;
     return;
 L_1019c557: ;
 E_1019c557:
@@ -79,6 +81,6 @@ E_1019c560:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103113c6u)(eax, ecx, edx); return;
+    sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, ecx), edx); return;
     return;
 }

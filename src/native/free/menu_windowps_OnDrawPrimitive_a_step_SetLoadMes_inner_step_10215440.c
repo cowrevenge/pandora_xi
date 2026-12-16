@@ -216,7 +216,7 @@ E_1021561f:
             xi_st16(XI_PTR(unsigned char *, edi) + (8), (uint16_t)((uint16_t)((uint16_t)(t36 - t37) - t38)));
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu);
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t39 = (uint32_t)(uintptr_t)(game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ebp), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), 0x80808080u, ebp, ebx, edi, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t36 - t37) - t38), 0u, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t36 - t37) - t38), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t39 = (uint32_t)(uintptr_t)(game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ebp), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), 0x80808080u, ebp, ebx, edi, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t36 - t37) - t38), 0u, 0u, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t36 - t37) - t38), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
             t40 = in_edx;
             if ((uint8_t)t39 != 1u)
             {
@@ -264,7 +264,7 @@ E_102155a4:
             xi_st16(XI_PTR(unsigned char *, edi) + (10), (uint16_t)(0u));
             xi_st16(XI_PTR(unsigned char *, edi) + (8), (uint16_t)((uint16_t)((uint16_t)(t26 - t27) - t28)));
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-            game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ebp), (uint32_t)(uintptr_t)(self + 0x17cu), 0x80808080u, ebp, ebx, edi, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t26 - t27) - t28), 0u, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t26 - t27) - t28), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(unsigned char *, ebp), (uint32_t)(uintptr_t)(self + 0x17cu), 0x80808080u, ebp, ebx, edi, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t26 - t27) - t28), 0u, 0u, (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t26 - t27) - t28), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t29 = in_edx;
             xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-40), (uint32_t)(edi));

@@ -586,7 +586,7 @@ E_101b1967:
     *out_edx = arg2;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    (FsPs2TextInput__insertSJIS(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_ebp, in_ebx, edi, edx, in_esi, arg2, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (FsPs2TextInput__insertSJIS(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, in_cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, edx, in_esi, arg2, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t51 = machine_edx;
     edx = t51;
 E_101b1973:

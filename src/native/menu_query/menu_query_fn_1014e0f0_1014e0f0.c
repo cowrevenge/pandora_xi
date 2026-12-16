@@ -3,7 +3,7 @@
 #include "menu_query_fn_1014e0f0_1014e0f0.h"
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 
-uint32_t menu_query_fn_1014e0f0(struct menu_query *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx)
+uint32_t menu_query_fn_1014e0f0(struct menu_query *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -74,7 +74,7 @@ uint32_t ecx;
 ;
     t4 = ((edx & 0xffff0000u) | (uint16_t)((uint16_t)edx - (self->field_0x32))) + 1u;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), t4, 0u, edi, in_edx, esi, in_fswx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t5 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), t4, 0u, in_df, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, ecx, edi, in_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return (t5 & 0xffffff00u) | 1u;
 L_1014e16c: ;
     if ((int16_t)edx >= (int16_t)(uintptr_t)(self->field_0x32))
@@ -86,7 +86,7 @@ L_1014e16c: ;
 ;
     t6 = (edx & 0xffff0000u) + 1u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), t6, 0u, edi, in_edx, esi, in_fswx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t7 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), t6, 0u, in_df, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, ecx, edi, in_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return (t7 & 0xffffff00u) | 1u;
 L_1014e18c: ;
     if ((int32_t)((uint32_t)(int16_t)edx - (uint32_t)(int16_t)esi) >= 3)
@@ -97,7 +97,7 @@ L_1014e18c: ;
 L_1014e1a0: ;
     t8 = ((edx & 0xffff0000u) | (uint16_t)((uint16_t)edx - (self->field_0x32))) + 1u;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t9 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), t8, 0u, edi, in_edx, esi, in_fswx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, t8, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t9 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), t8, 0u, in_df, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, ecx, edi, in_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, t8, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return (t9 & 0xffffff00u) | 1u;
     return 0u;
 }

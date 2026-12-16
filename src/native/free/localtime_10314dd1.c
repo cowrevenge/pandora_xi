@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10314dd1.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "localtime_10314dd1.h"
+#include "free_isindst_10320284_10320284.h"
 #include "gmtime_10320591.h"
 
 uint32_t localtime(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -86,7 +88,7 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-12), (uint32_t)(esi));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10320284u)(esi);
+            t6 = (free_isindst_10320284(esi, eax, 0u, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
             t7 = machine_edx;
             if (t6 == 0u)
             {
@@ -124,7 +126,7 @@ L_10314e4a: ;
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10320284u)(t10);
+    t13 = (free_isindst_10320284(t10, eax, 0u, ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     if (t13 == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t10) + (0));

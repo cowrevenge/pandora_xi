@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBazarMenu_OnKeyDown_101dcfa0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "YkWndShop_Open_102107d0.h"
 #include "YmSePlayBeep_10037c50.h"
 
 void YkWndBazarMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
@@ -69,7 +70,7 @@ L_101dcfe5: ;
     *out_eax = (XI_GLOBAL(uint32_t, 0x1066348cu));
     t6 = (XI_GLOBAL(uint32_t, 0x1066348cu));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102107d0u)(t6);
+    t7 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t6, 0u, (XI_GLOBAL(uint32_t, 0x10664508u)), 0u, in_edx, 0u, 0u), 0u);
     t8 = machine_edx;
     eax = t7;
     edx = t8;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmCameraManager_GetOwnViewCamera_10020ba0.h"
 #include "ActorHandle_ResolveObject_10081600.h"
+#include "CTkInputCtrl_GetTargetACTORwithCheck_10157cf0.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_SetPosFromVec_10028200.h"
 #include "KzObject_SetPos_10028230.h"
@@ -10,6 +11,8 @@
 #include "TargetMenu_IsCommand76Or77Active_10158aa0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "config_get_value_10193850.h"
 #include "matrix44_rotate_x_10027b80.h"
 #include "matrix44_rotate_y_10027bd0.h"
@@ -515,7 +518,7 @@ E_10020eda:
 E_10020ee8:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-188)));
-    t110 = ((uint32_t (*)(void))(uintptr_t)0x10157cf0u)();
+    t110 = CTkInputCtrl_GetTargetACTORwithCheck(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), eax, machine_edx, machine_edx, &pnx_callee_edx);
     t111 = machine_edx;
     if (t110 != 0u)
     {
@@ -570,7 +573,7 @@ E_10020cb0:
     t35 = machine_edx;
     xi_st32(pnx_sp0 + (-192), (uint32_t)(t34));
     *out_edx = t35;
-    t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t34);
+    t36 = XiActor_fn_10084350(XI_CAST(struct XiActor *, arg1), t34, eax, t34);
     t37 = machine_edx;
     if ((uint8_t)t36 != 0u)
     {
@@ -587,7 +590,7 @@ E_10020cc7:
     t39 = machine_edx;
     xi_st32(pnx_sp0 + (-192), (uint32_t)(t38));
     *out_edx = t39;
-    t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t38);
+    t40 = XiActor_fn_10084370(XI_CAST(struct XiActor *, arg1), t38, eax, arg1, t38);
     t41 = machine_edx;
     if ((uint8_t)t40 != 0u)
     {

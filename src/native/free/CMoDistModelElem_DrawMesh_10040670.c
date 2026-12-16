@@ -1,15 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10040670.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDistModelElem_DrawMesh_10040670.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "CMoDistModelElem_IsDistortedMode_1003fcb0.h"
 #include "CMoVuElem_Draw_10043f40.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "StateBlock_ApplyTSS_1006af90.h"
+#include "TextureHolder_BindWarped_10075700.h"
 #include "YmElem_GetRgbInt_1003fcf0.h"
 #include "YmScheduler_fn_1003fce0_1003fce0.h"
 #include "fn_103134c6_103134c6.h"
 
-void CMoDistModelElem_DrawMesh(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CMoDistModelElem_DrawMesh(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -17,6 +20,8 @@ void CMoDistModelElem_DrawMesh(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -523,7 +528,7 @@ E_10040863:
         xi_st32(XI_PTR(unsigned char *, t51) + (2704), (uint32_t)(t50));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+        (BeginEffectOffscreenPass_shared_step(eax, t52, edx), 0u);
         t53 = machine_edx;
         edx = t53;
         esi = t52;
@@ -549,7 +554,7 @@ E_100408af:
 E_100408c9:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x11u, esi);
+        (KO_MapLocation_fn_1000bd50(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528)), 0x11u, esi, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), edx), 0u);
         t62 = machine_edx;
         edx = t62;
 E_100408dc:
@@ -606,7 +611,7 @@ E_10040911:
 E_10040933:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t72 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10075700u)(1u, loc_24, loc_20, loc_1c);
+            t72 = (TextureHolder_BindWarped(0u, XI_CAST(unsigned char *, eax), 1u, loc_24, loc_20, loc_1c, eax, edi, machine_edx, esi, in_fswx, eax, esi, loc_24, loc_20, loc_1c, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t73 = machine_edx;
             eax = t72;
             edx = t73;
@@ -789,7 +794,7 @@ E_10040ac6:
     t112 = (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + 0x810u;
     t113 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528));
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x11u, t112);
+    (KO_MapLocation_fn_1000bd50(t113, 0x11u, t112, t113, edx), 0u);
     t114 = in_ecx;
     ecx = t114;
 E_10040ae4:

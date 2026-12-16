@@ -63,7 +63,7 @@ uint32_t eax;
                     edx = t6;
                     edi = t5;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    CD3DXRenderToEnvMap_scalar_deleting_dtor(XI_CAST(unsigned char *, edx), esi, 1u, esi, esi, 1u);
+                    CD3DXRenderToEnvMap_scalar_deleting_dtor(XI_CAST(unsigned char *, esi), 1u, esi, esi, 1u);
                     t7 = machine_edx;
                     eax = edi;
                     edx = t7;

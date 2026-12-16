@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005f820.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTask_OnMove_1005f820.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t ActorColorDriveTask_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -112,31 +117,31 @@ E_1005f870:
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t8 * x0) + (double)(int32_t)t7);
     xi_fpush(pnx_st, pnx_top, d9);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = machine_edx;
     t12 = xi_ld8(self + (125));
     t13 = xi_ld8(self + (129)) - t12;
     *out_ecx = t13;
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t13 * x0) + (double)(int32_t)t12);
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t16 = in_ecx;
     t17 = xi_ld8(self + (124));
     t18 = xi_ld8(self + (128)) - t17;
     *out_edx = t18;
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t18 * x0) + (double)(int32_t)t17);
     xi_fpush(pnx_st, pnx_top, d19);
-    t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t21 = machine_edx;
     t22 = xi_ld8(self + (127));
     t23 = xi_ld8(self + (131)) - t22;
     *out_edx = t21;
     d24 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t23 * x0) + (double)(int32_t)t22);
     xi_fpush(pnx_st, pnx_top, d24);
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t26 = machine_edx;
     *out_edx = t26;
-    t27 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t27 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
     t28 = machine_edx;
     if (t27 == 0u)
     {
@@ -155,7 +160,7 @@ E_1005f929:
 E_1005f948:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t33 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t33 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t33) + (0));
             t34 = xi_ld32(XI_PTR(unsigned char *, t33) + (0));
             t35 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (48))))(t33, loc_c);
@@ -169,7 +174,7 @@ E_1005f948:
 E_1005f935:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t29 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t29 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
             *out_edx = xi_ld32(XI_PTR(unsigned char *, t29) + (0));
             t30 = xi_ld32(XI_PTR(unsigned char *, t29) + (0));
             t31 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t30) + (96))))(t29, loc_c);

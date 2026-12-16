@@ -9,6 +9,7 @@
 #include "YkWndConquestMain_menu_coloresu_101e88b0.h"
 #include "YkWndImage_GetCurItem_101efb20.h"
 #include "YkWndImage_SetPosAuto_101ef990.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkWndConquestMain_YkWndConquestMain_OnDrawCalc_a(struct YkWndConquestMain *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -185,14 +186,14 @@ L_101e8a69: ;
         d25 = xi_fr(pnx_fcw, (double)(int32_t)t24 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
         xi_fpush(pnx_st, pnx_top, d25);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t26 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t26 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t27 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(t27));
         t28 = (XI_GLOBAL(uint32_t, 0x106218b8u));
         t29 = (XI_GLOBAL(uint32_t, 0x106218b4u));
         d30 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t27 * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u))) * (double)(XI_GLOBAL(uint32_t, 0x10331390u)));
         xi_fpush(pnx_st, pnx_top, d30);
-        t31 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t31 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         self->field_0x1c = (uint16_t)((uint16_t)t31);
 ;
         self->field_0x1e = (uint16_t)((uint16_t)t26);

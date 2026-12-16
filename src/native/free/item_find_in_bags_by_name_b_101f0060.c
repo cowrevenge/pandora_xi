@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f0060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_find_in_bags_by_name_b_101f0060.h"
+#include "CTkEquip_do_ResetState_1015a680.h"
 #include "CTkItemDataMenber_GetKansi_10159f20.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "GetItemDataHistory_ctor_101efee0.h"
@@ -222,7 +223,7 @@ E_101f0122:
     xi_st8(XI_PTR(unsigned char *, esi) + (435), (uint8_t)((uint8_t)(t17 + 1u)));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015a680u)(esi, xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)));
+    t18 = CTkEquip_do_ResetState(esi, in_eax, in_ecx, edi, edx, esi, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t19 = machine_edx;
     *out_edx = t19;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));

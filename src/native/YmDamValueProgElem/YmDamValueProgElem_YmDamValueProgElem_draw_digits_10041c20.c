@@ -5,6 +5,7 @@
 #include "Gfx_NdcToScreen_100278e0.h"
 #include "Gfx_ProjectViewToClip_10027870.h"
 #include "Gfx_TransformWorldToView_100277e0.h"
+#include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -421,7 +422,7 @@ E_10041edc:
                 xi_st32(pnx_sp0 + (-836), (uint32_t)(5u));
                 *out_ebx = ebx;
                 *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-624));
-                ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-624)), 0x1cu);
+                KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)(pnx_sp0 + (-624)), 0x1cu, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
                 t36 = machine_edx;
                 if ((int32_t)(ebp + 1u) < (int32_t)xi_ld32(pnx_sp0 + (-800)))
                 {

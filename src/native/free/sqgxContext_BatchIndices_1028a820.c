@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028a820.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxContext_BatchIndices_1028a820.h"
+#include "SqgxDlist_in_file_sqgxDlist_1029bb80.h"
 #include "SqgxShape_FillBuffers_1028ab70.h"
 #include "sqMemRealloc_10275eb0.h"
 #include "sqgxShapeIndexBufferBegin_1028aa90.h"
@@ -16,7 +17,7 @@ void sqgxContext_BatchIndices(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, 
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[88];
+    unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
 uint32_t eax;
@@ -119,7 +120,7 @@ E_1028a833:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029bb80u)(eax, ecx, in_edx); return;
+    SqgxDlist_in_file_sqgxDlist(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (12))), eax, ebp, ebx, ecx, edi, in_edx, esi, zf, ebp, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_esi)); return;
     return;
 L_1028a83c: ;
 E_1028a83c:

@@ -297,7 +297,7 @@ E_1024daf7:
             xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
             xi_st32(pnx_sp0 + (-28), (uint32_t)(esi - 0x78u));
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-            StAvatar_GetValue2B(esi - 0x78u, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), XI_CAST(uint32_t *, loc_14), loc_10, loc_c, loc_8, esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), &pnx_callee_edi, &pnx_callee_esi);
+            StAvatar_GetValue2B(esi - 0x78u, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), loc_14, loc_10, loc_c, loc_8, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), &pnx_callee_edi, &pnx_callee_esi);
             t15 = xi_ld32(pnx_sp0 + (-4));
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t15));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(0xffffffffu));

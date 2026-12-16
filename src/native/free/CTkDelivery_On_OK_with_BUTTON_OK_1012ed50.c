@@ -22,7 +22,7 @@ uint32_t CTkDelivery_On_OK_with_BUTTON_OK(uint32_t *param_1, uint32_t esi, uint3
 ;
       }
       else if ((*(uint16_t *)((char *)(param_1) + 436u)) == 0x10) {
-        { uint32_t v = arg_0x0;  *out_esi = v; } /* pop esi */
+        { uint32_t v = arg_0x0; xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u))); *out_esi = v; } /* pop esi */
         return (YmSePlayBeep(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
         return 1;
       }

@@ -109,7 +109,7 @@ L_100d213d: ;
     t10 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t10, t9, edx, 0u, edx, t9, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t10, t9, ebx, edi, edx, 0u, 0u, edx, t9, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t11 = xi_ld32(pnx_sp0 + (-8));
     t12 = xi_ld32(pnx_sp0 + (-12));
     t13 = xi_ld32(pnx_sp0 + (-16));

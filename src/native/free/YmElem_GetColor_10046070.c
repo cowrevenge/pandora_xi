@@ -6,6 +6,7 @@
 #include "RegisterWithProcessor_10045d40.h"
 #include "SkyDome_ScaleAlpha_1003e330.h"
 #include "YmElem_RestoreDevice_100472f0.h"
+#include "YmElem_YmElem_SetupDevice_100467e0.h"
 
 void YmElem_GetColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -136,6 +137,7 @@ E_10046070:
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-84)));
+
     t2 = (uint32_t)(uintptr_t)(SkyDome_ScaleAlpha((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xf8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), cow_f2bits((double)(float)d1), machine_edx, 0u, cow_f2bits((double)(float)d1), &pnx_callee_st, &pnx_callee_top, 0u));
     t3 = machine_edx;
     eax = t2;
@@ -208,7 +210,7 @@ E_1004610e:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
 
-        t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100467e0u)(0xffffu);
+    t14 = (uint32_t)(uintptr_t)(YmElem_YmElem_SetupDevice(0u, (struct YmElem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffu, t12, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, in_fswx, in_ebp, ebx, edi, esi, 0xffffu, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         t15 = machine_edx;
         eax = t14;
         edx = t15;
@@ -245,6 +247,7 @@ E_10046161:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
+
     t18 = (uint32_t)(uintptr_t)((RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
             t19 = machine_edx;
             eax = t18;
@@ -343,6 +346,7 @@ E_1004631f:
             *out_edx = xi_ld32(self + (0));
             t45 = xi_ld32(self + (0));
             xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
+
     t46 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t45) + (72))))((uint32_t)(uintptr_t)(self)));
             t47 = machine_edx;
             eax = t46;

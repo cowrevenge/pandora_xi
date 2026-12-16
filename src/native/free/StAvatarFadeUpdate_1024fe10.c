@@ -1,10 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024fe10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarFadeUpdate_1024fe10.h"
+#include "SqsnScene_SetItemFloat14_wrapper_10271bf0.h"
 
 void StAvatarFadeUpdate(uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
+    unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 double d11;
@@ -76,7 +77,7 @@ L_1024fec5: ;
     arg_0x4 = (uint32_t)(0xffffffffu);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10271bf0u)(eax, t19, edx); return;
+    SqsnScene_SetItemFloat14_wrapper(XI_CAST(unsigned char *, t19), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_1024fe5a: ;
     d7 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (116));

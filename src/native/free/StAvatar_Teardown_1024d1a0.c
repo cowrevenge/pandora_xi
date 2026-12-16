@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_Teardown_1024d1a0.h"
 #include "StAvatar_RegisterTriggers_1024d490.h"
+#include "StAvatar_ReleaseResources_1024d2e0.h"
 #include "StAvatar_Reset_1024d420.h"
 #include "StAvatar_SetChannel_1024d560.h"
 #include "StAvatar_SetPending_1024d5e0.h"
+#include "StAvatar_SetStopped_102506e0.h"
 #include "StAvatar_SetTableValues_1024d4c0.h"
 
 uint32_t StAvatar_Teardown(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -160,7 +162,7 @@ E_1024d213: ;
 E_1024d216:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102506e0u)(esi, 0u, in_edi);
+    t8 = StAvatar_SetStopped(XI_CAST(unsigned char *, in_ecx), esi, 0u, eax, in_ecx, edi, edx, eax, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t9 = in_ecx;
     t10 = in_edx;
     eax = t8;
@@ -183,7 +185,7 @@ E_1024d224:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1024d2e0u)(esi, 1u, loc_18);
+    t14 = StAvatar_ReleaseResources(XI_CAST(unsigned char *, esi), 1u, loc_18, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = in_edx;
     eax = t14;

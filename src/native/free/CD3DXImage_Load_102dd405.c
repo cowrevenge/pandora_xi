@@ -5,13 +5,14 @@
 #include "CD3DXImage_LoadDDS_102dcb23.h"
 #include "CD3DXImage_LoadDIB_102db144.h"
 #include "CD3DXImage_LoadJPG_102dbba0.h"
+#include "CD3DXImage_LoadPNG_102dc58d.h"
 #include "CD3DXImage_LoadPPM_102dc2b7.h"
 #include "CD3DXImage_LoadTGA_102dbe10.h"
 #include "CD3DXImage_scalar_deleting_dtor_102db065.h"
 #include "D3DXFindClosestExternalFormat_102d280f.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXImage_Load(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXImage_Load(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -20,6 +21,8 @@ uint32_t CD3DXImage_Load(uint32_t pnx_entry, unsigned char *self, uint32_t arg4,
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -269,7 +272,7 @@ E_102dd50c:
         *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t26 = CD3DXImage_scalar_deleting_dtor(edx, XI_CAST(unsigned char *, ecx), 1u, ecx, edx, edx, 1u, &pnx_callee_ecx, &pnx_callee_edx);
+        t26 = CD3DXImage_scalar_deleting_dtor(XI_CAST(unsigned char *, ecx), 1u, ecx, edx, edx, 1u, &pnx_callee_ecx, &pnx_callee_edx);
         t27 = machine_edx;
         eax = t26;
         edx = t27;
@@ -292,7 +295,7 @@ E_102dd51a:
         *out_ebx = ebx;
         *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        CD3DXImage_scalar_deleting_dtor(edx, XI_CAST(unsigned char *, ecx), 1u, ecx, edx, edx, 1u, &pnx_callee_ecx, &pnx_callee_edx);
+        CD3DXImage_scalar_deleting_dtor(XI_CAST(unsigned char *, ecx), 1u, ecx, edx, edx, 1u, &pnx_callee_ecx, &pnx_callee_edx);
         t28 = in_ecx;
         t29 = machine_edx;
         ecx = t28;
@@ -441,7 +444,7 @@ E_102dd49f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102dc58du)(arg1, arg2);
+    t11 = (uint32_t)(uintptr_t)(CD3DXImage_LoadPNG(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_zf, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;

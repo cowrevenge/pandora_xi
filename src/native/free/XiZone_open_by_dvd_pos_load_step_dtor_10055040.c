@@ -118,7 +118,7 @@ E_100550bf:
 E_100550c5:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t15 = CMoPathObject_ctor(XI_CAST(unsigned char *, eax + 0x70u), 0u, 0u, eax + 0x70u, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t15 = CMoPathObject_ctor(XI_CAST(unsigned char *, eax + 0x70u), 0u, 0u, eax + 0x70u, edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(self + (20), (uint32_t)(t15));
     xi_st32(self + (8), (uint32_t)(0u));
     d16 = (double)xi_ldf32(XI_PTR(unsigned char *, t15) + (12));

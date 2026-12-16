@@ -2,12 +2,20 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_do_sqgxColor_102a2aa0.h"
 #include "SqPlanarShadow_do_sqsdShaderNewByType_shared_step_10297310.h"
+#include "sqDrawableDraw_10285870.h"
+#include "sqgxBlendMultAlpha_10283010.h"
+#include "sqgxBlendOff_10283240.h"
 #include "sqgxColor_10283350.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxMatrixShape_10283e20.h"
+#include "sqgxPassAdd_10283f90.h"
+#include "sqgxShadowStencilEnable_10297ee0.h"
 
 void Sqgx_do_sqgxColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -89,7 +97,7 @@ E_102a2ace:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
 
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297ee0u)(2u);
+    t4 = (sqgxShadowStencilEnable(0u, 2u, in_eax, in_ecx, edx, esi, edx, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -102,7 +110,7 @@ E_102a2ad5:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
 
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283f90u)(4u);
+    t7 = (sqgxPassAdd(4u, eax, ecx, edx), 0u);
     t8 = in_ecx;
     t9 = machine_edx;
     eax = t7;
@@ -112,7 +120,7 @@ E_102a2adc:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
 
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10283010u)();
+    t10 = (sqgxBlendMultAlpha(in_eax, in_ecx, edx), 0u);
     t11 = machine_edx;
     eax = t10;
     edx = t11;
@@ -139,7 +147,7 @@ E_102a2aee:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
 
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10284b40u)(0u, 0u);
+    t17 = (sqgxContext_SelectShaderMode(0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t18 = in_ecx;
     eax = t17;
     ecx = t18;
@@ -152,7 +160,7 @@ E_102a2af7:
     t19 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-48)));
 
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t19);
+    t20 = (sqDrawableDraw(XI_CAST(unsigned char *, t19), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     eax = t20;
@@ -163,7 +171,7 @@ E_102a2b01:
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
 
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x10283240u)();
+    t23 = (sqgxBlendOff(in_eax, in_ecx, edx), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     eax = t23;
@@ -176,7 +184,7 @@ E_102a2b06:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
 
-    t26 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283f90u)(0xfffffffcu);
+    t26 = (sqgxPassAdd(0xfffffffcu, eax, ecx, edx), 0u);
     t27 = in_ecx;
     t28 = machine_edx;
     eax = t26;
@@ -200,7 +208,7 @@ E_102a2b14:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-60)));
 
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10297ee0u)(0u);
+    t32 = (sqgxShadowStencilEnable(0u, 0u, in_eax, in_ecx, edx, esi, edx, &pnx_callee_edx), 0u);
     t33 = machine_edx;
     eax = t32;
     edx = t33;

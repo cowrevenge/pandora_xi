@@ -3,7 +3,7 @@
 #include "StAvatar_GetValue2A_102513e0.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 
-uint32_t StAvatar_GetValue2A(uint32_t arg0, uint32_t arg1, uint32_t sp0, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t StAvatar_GetValue2A(uint32_t arg0, uint32_t arg1, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);

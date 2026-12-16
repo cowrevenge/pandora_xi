@@ -1,10 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b7a60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeSetSoundVolume_100b7a60.h"
+#include "MoTask_KillAllGlobalSlots_10035f00.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "YmSoundElem_SetEffectVolume_10036020.h"
+#include "YmSoundElem_SetSystemVolume_10036070.h"
+#include "YmSoundElem_SetZoneVolume_10035f80.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiEvent_CodeSetSoundVolume(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -59,7 +69,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10036020u)(edi);
+        t3 = (YmSoundElem_SetEffectVolume(edi, edx, edx, edi, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t4 = in_ecx;
         t5 = machine_edx;
         eax = t3;
@@ -71,7 +81,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10036070u)(edi);
+        t6 = (YmSoundElem_SetSystemVolume(edi, edx, edx, edi, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t7 = in_ecx;
         t8 = machine_edx;
         eax = t6;
@@ -83,7 +93,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035f80u)(edi);
+        t9 = (YmSoundElem_SetZoneVolume(edi, edx, edx, edi, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t10 = in_ecx;
         t11 = machine_edx;
         eax = t9;
@@ -95,7 +105,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10035f00u)(edi);
+        t12 = (MoTask_KillAllGlobalSlots(edi, in_eax, in_ecx, edx, in_eax, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t13 = in_ecx;
         t14 = machine_edx;
         eax = t12;
@@ -106,7 +116,7 @@ uint32_t eax;
     {
         xi_fpush(pnx_st, pnx_top, cow_bits2f(loc_4));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         XI_GLOBAL(uint32_t, 0x10351710u) = (uint32_t)(t15);
 ;
     }

@@ -85,7 +85,7 @@ E_101ffc32:
     xi_st32(pnx_sp0 + (-328), (uint32_t)(0x7au));
     *out_ebx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (-372), xi_ld32(pnx_sp0 + (-324)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, esi, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

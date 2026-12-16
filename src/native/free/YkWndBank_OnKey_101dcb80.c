@@ -3,6 +3,7 @@
 #include "YkWndBank_OnKey_101dcb80.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "YkWndBank_GetCurEntry_101dc1f0.h"
+#include "YkWndBank_get_rent_message_101dcc50.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
 uint32_t YkWndBank_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -124,7 +125,7 @@ E_101dcbdb:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101dcc50u)(edi);
+    t9 = (YkWndBank_get_rent_message(edi, edx, edx, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     eax = t9;
     edx = t10;

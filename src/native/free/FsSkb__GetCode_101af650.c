@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101af650.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsSkb__GetCode_101af650.h"
+#include "FsSjisToAscii_101b4450.h"
 #include "FsSkb__GetCurrentKeyTableData_101af630.h"
 
 uint32_t FsSkb__GetCode(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -90,7 +91,7 @@ E_101af683:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101b4450u)((uint16_t)esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)));
+    t4 = FsSjisToAscii((uint16_t)esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)));
     t5 = in_ecx;
     eax = t4;
     ecx = t5;

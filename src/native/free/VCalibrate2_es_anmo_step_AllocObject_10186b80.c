@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VCalibrate2_es_anmo_step_AllocObject_10186b80.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "Mem_AllocObject_10028640.h"
 
 void VCalibrate2_es_anmo_step_AllocObject(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -61,7 +62,7 @@ E_10186b80:
         edi = t2;
 E_10186b9a:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(eax << 2u, 4u);
+    t3 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax << 2u, 4u, in_edx, in_edx, &pnx_callee_edx));
         t4 = xi_ld32(XI_PTR(unsigned char *, edi) + (40));
         t5 = xi_ld32(XI_PTR(unsigned char *, edi) + (36));
         arg_0x4 = (uint32_t)(0u);

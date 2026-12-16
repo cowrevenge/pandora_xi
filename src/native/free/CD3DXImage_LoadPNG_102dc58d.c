@@ -12,6 +12,7 @@
 #include "D3DX_png_get_rowbytes_102efd54.h"
 #include "D3DX_png_get_sRGB_102efdbf.h"
 #include "D3DX_png_get_tRNS_102efeee.h"
+#include "D3DX_png_get_valid_102efd3a.h"
 #include "D3DX_png_read_image_102efa3a.h"
 #include "D3DX_png_read_info_102ef474.h"
 #include "D3DX_png_read_update_info_102ef5e7.h"
@@ -25,6 +26,7 @@
 #include "D3DX_png_set_swap_102eff5e.h"
 #include "D3DX_png_set_tRNS_to_alpha_102f0820.h"
 #include "D3DX_png_sig_cmp_102f2029.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t CD3DXImage_LoadPNG(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -672,7 +674,7 @@ E_102dc75e:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
-        t54 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102efd3au)(t53, t52, 0x10u);
+        t54 = D3DX_png_get_valid(t53, t52, 0x10u, t52, &pnx_callee_edx);
         t55 = in_ecx;
         t56 = machine_edx;
         if (t54 == 0u)
@@ -1049,7 +1051,7 @@ E_102dc8e3:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (348), xi_ld32(pnx_sp0 + (-352)));
-    t89 = (D3DX_png_read_image(ecx, t88, 0u, ecx, edx, edx, t88, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
+    t89 = (D3DX_png_read_image(ecx, t88, 0u, ecx, edx, 0u, 0u, 0u, zf, edx, t88, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     t90 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0x29u)
     {
@@ -1073,7 +1075,7 @@ E_102dc8f9:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (352), xi_ld32(pnx_sp0 + (-356)));
-    t93 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102efd3au)(t92, t91, 8u);
+    t93 = D3DX_png_get_valid(t92, t91, 8u, t91, &pnx_callee_edx);
     t94 = in_ecx;
     t95 = machine_edx;
     if (t93 == 0u)
@@ -1114,7 +1116,7 @@ E_102dc929:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (356), xi_ld32(pnx_sp0 + (-356)));
-    t103 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102efd3au)(t102, t101, 0x10u);
+    t103 = D3DX_png_get_valid(t102, t101, 0x10u, t101, &pnx_callee_edx);
     t104 = in_ecx;
     t105 = machine_edx;
     if (t103 == 0u)
@@ -1181,7 +1183,7 @@ E_102dc993:
     d117 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d113 * (XI_GLOBAL(uint32_t, 0x10342dc8u))) + (XI_GLOBAL(uint32_t, 0x1032ab90u)));
     xi_fpush(pnx_st, pnx_top, d117);
     xi_st32(pnx_sp0 + (328), xi_ld32(pnx_sp0 + (-356)));
-    t118 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t118 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t119 = machine_edx;
     t120 = xi_ld32(pnx_sp0 + (-24));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t120 + 1u));

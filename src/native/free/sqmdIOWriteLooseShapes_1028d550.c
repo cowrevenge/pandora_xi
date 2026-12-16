@@ -2,8 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOWriteLooseShapes_1028d550.h"
 #include "SqmdModel_FindItemName_10279bc0.h"
+#include "SqmdModel_GetItemNameKind3_10279b60.h"
 #include "fn_10314d95_10314d95.h"
 #include "sqMemFree_10276110.h"
+#include "sqmdIOWriteLooseShapes_in_file_sqmdIO_1028d680.h"
+#include "sqmdIOWriteShadowFlags_1028cf60.h"
 #include "sqmdModelGetObjectByIndex_wrapper_102798f0.h"
 #include "sqmdModel_GetItemName_10279ad0.h"
 
@@ -182,7 +185,7 @@ E_1028d5be:
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
                 *out_edx = t8;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-                t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028d680u)(t6);
+                t9 = sqmdIOWriteLooseShapes_in_file_sqmdIO(0u, XI_CAST(unsigned char *, t7), t6, eax, ebp, ebx, t7, edi, edx, esi, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t10 = in_ecx;
                 t11 = in_edx;
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
@@ -190,7 +193,7 @@ E_1028d5be:
                 *out_ecx = t10;
                 *out_edx = t11;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-                t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b60u)(edi, esi);
+                t12 = (SqmdModel_GetItemNameKind3(edi, esi, eax, ecx, edx, esi), 0u);
                 t13 = in_ecx;
                 t14 = in_edx;
                 xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
@@ -259,7 +262,7 @@ E_1028d5be:
                 *out_ecx = t32;
                 *out_edx = t33;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-44)));
-                t34 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028cf60u)(edi, ebx, esi);
+                t34 = (sqmdIOWriteShadowFlags(edi, ebx, esi, 0u, ebp, ecx, edi, edx, esi, &pnx_callee_ecx), 0u);
                 t35 = in_ecx;
                 t36 = in_edx;
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(0x103b3238u));

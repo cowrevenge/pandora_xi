@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10077c30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "normalize_player_name_case_10077c30.h"
+#include "isalpha_1031471e.h"
+#include "tolower_103145e4.h"
+#include "toupper_10313bb4.h"
 
 uint32_t normalize_player_name_case(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -60,7 +66,7 @@ L_10077c61: ;
     t1 = (uint8_t)arg_0x4;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031471eu)(t1);
+    t2 = (uint32_t)(uintptr_t)(isalpha((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, edx, edx, &pnx_callee_edx));
     t3 = in_ecx;
     t4 = machine_edx;
     if (t2 == 0u)
@@ -73,7 +79,7 @@ L_10077c61: ;
     edx = t4;
     esi = t1;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10313bb4u)(esi);
+    t5 = toupper(XI_CAST(unsigned char *, ecx), esi, 0u, ecx, edi, edx, esi, machine_eax, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t5));
@@ -100,7 +106,7 @@ L_10077ca3: ;
     t9 = (uint8_t)arg_0x4;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031471eu)(t9);
+    t10 = isalpha(XI_CAST(unsigned char *, ecx), t9, edx, edx, &pnx_callee_edx);
     t11 = in_ecx;
     t12 = machine_edx;
     if (t10 == 0u)
@@ -113,7 +119,7 @@ L_10077ca3: ;
     edx = t12;
     esi = t9;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103145e4u)(esi);
+    t13 = tolower(XI_CAST(unsigned char *, ecx), esi, 0u, ecx, edi, edx, esi, machine_eax, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t14 = in_ecx;
     t15 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t13));

@@ -32,7 +32,7 @@ void YkMyroom_OpenFurniture(uint32_t param_1, uint32_t param_2, uint32_t param_3
           iVar2 = 0;
         }
         else {
-          iVar2 = YkFurniture_ctor(XI_CAST(unsigned char *, in_ecx), param_2, param_3, param_4, param_5, 0u, 0u, 0u, 0u, param_2, param_3, param_5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+          iVar2 = YkFurniture_ctor(XI_CAST(unsigned char *, in_ecx), param_2, param_3, param_4, param_5, 0u, 0u, 0u, 0u, 0u, param_2, param_3, param_5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         }
         xi_st32(XI_PTR(unsigned char *, piVar1) + (0), (uint32_t)(iVar2));
         xi_st16(XI_PTR(unsigned char *, param_1) + (72), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (72)) + 1));

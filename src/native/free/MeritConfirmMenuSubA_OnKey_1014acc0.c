@@ -6,17 +6,20 @@
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "MeritConfirmMenuSubA_OnCreate_shared_step_1014afa0.h"
+#include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_1014b580.h"
 #include "MeritConfirmMenuSubA_do_GetCurPos_1014b530.h"
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_1014b490.h"
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_a_1014b440.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 #include "YmSePlayBeep_10037c50.h"
 
-uint32_t MeritConfirmMenuSubA_OnKey(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MeritConfirmMenuSubA_OnKey(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -206,7 +209,7 @@ L_1014ad0a: ;
     t46 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
     t47 = machine_edx;
     *out_edx = t47;
-    t48 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1014b580u)(edi);
+    t48 = (MeritConfirmMenuSubA_OnKey_step_reset_thunk_b(0u, edi, t46, in_ecx, edi, machine_edx, in_esi, t46, edi, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t49 = machine_edx;
     *out_edx = t49;
     return (t48 & 0xffffff00u) | 1u;
@@ -214,7 +217,7 @@ L_1014ad63: ;
     *out_edx = in_edx;
     t50 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t51 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t50), 0xb2u, 0u, edx, 0xb2u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t51 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t50), 0xb2u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xb2u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t52 = in_ecx;
     t53 = machine_edx;
     eax = t51;

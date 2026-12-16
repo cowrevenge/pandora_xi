@@ -4,6 +4,7 @@
 #include "png_crc_finish_102c45b9.h"
 #include "png_crc_read_102c4595.h"
 #include "png_error_102bc97e.h"
+#include "png_free_102c447c.h"
 #include "png_get_int_32_102c455f.h"
 #include "png_malloc_warn_102c44bf.h"
 #include "png_set_pCAL_102c82b6.h"
@@ -240,7 +241,7 @@ E_102c5cba:
     edx = t15;
 E_102c5cd1:
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(ebx, edi);
+    (png_free(0u, ebx, edi, in_eax, edx, edx, &pnx_callee_edx), 0u);
     loc_28 = edi;
     loc_2c = ebx;
     goto L_102c5cd8;
@@ -285,7 +286,7 @@ E_102c5d01:
     t24 = in_ecx;
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(ebx, edi);
+    (png_free(0u, ebx, edi, in_eax, t25, t25, &pnx_callee_edx), 0u);
     goto L_102c5db2;
 L_102c5d13: ;
 E_102c5d13:
@@ -380,7 +381,7 @@ E_102c5d9e:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-36)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(ebx, loc_8);
+    t30 = (png_free(0u, ebx, loc_8, in_eax, edx, edx, &pnx_callee_edx), 0u);
     t31 = in_ecx;
     t32 = machine_edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
@@ -425,12 +426,12 @@ E_102c5dd8:
     t43 = machine_edx;
     *out_ecx = t42;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-72)));
-    t44 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(ebx, loc_8);
+    t44 = (png_free(0u, ebx, loc_8, in_eax, t43, t43, &pnx_callee_edx), 0u);
     t45 = in_ecx;
     t46 = machine_edx;
     t47 = arg_0xc;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(ebx, t47);
+    (png_free(0u, ebx, t47, in_eax, t46, t46, &pnx_callee_edx), 0u);
     goto L_102c5e09;
 L_102c5dc3: ;
 E_102c5dc3:
@@ -449,11 +450,11 @@ E_102c5e0e:
     t35 = machine_edx;
     *out_ecx = t34;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(ebx, loc_8);
+    t36 = (png_free(0u, ebx, loc_8, in_eax, t35, t35, &pnx_callee_edx), 0u);
     t37 = in_ecx;
     t38 = machine_edx;
     t39 = arg_0xc;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(ebx, t39);
+    (png_free(0u, ebx, t39, in_eax, t38, t38, &pnx_callee_edx), 0u);
     goto L_102c5e09;
 }

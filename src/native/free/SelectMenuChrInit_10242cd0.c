@@ -16,6 +16,7 @@
 #include "XiActor_CXiActor_Construct_1008a120.h"
 #include "XiArea_SetWeather_101874f0.h"
 #include "XiDateTime_GetCurrentDateTime_1018c180.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 #include "fn_10026e90_10026e90.h"
 #include "glow_tasks_walk_100749b0.h"
 #include "matrix44_rotate_y_10027bd0.h"
@@ -584,7 +585,7 @@ E_1024316e:
         t76 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xcb8u, 4u);
         t77 = machine_edx;
         xi_st32(pnx_sp0 + (348), xi_ld32(pnx_sp0 + (-344)));
-        t78 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+        t78 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t76), t77, &pnx_callee_edx), 0u);
         t79 = machine_edx;
         XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;

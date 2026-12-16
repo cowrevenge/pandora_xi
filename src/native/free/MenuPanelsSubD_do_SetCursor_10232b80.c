@@ -288,7 +288,7 @@ E_10232cc0:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t18 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t17, 0u, eax, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t19 = machine_edx;
-    t20 = (KaListBox_EnableDraw(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668eccu))), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t20 = (KaListBox_EnableDraw(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668eccu))), t19, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t21 = machine_edx;
     (KaListBox_EnableDrawScroll(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10668eccu))), eax, (XI_GLOBAL(uint32_t, 0x10668eccu)), edx), 0u);
     xi_st8(self + (143), (uint8_t)(0u));

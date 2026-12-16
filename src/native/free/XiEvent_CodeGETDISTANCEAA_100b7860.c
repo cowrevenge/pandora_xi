@@ -3,6 +3,8 @@
 #include "XiEvent_CodeGETDISTANCEAA_100b7860.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
+#include "XiEvent_setwork_100af310.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiEvent_CodeGETDISTANCEAA(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -10,6 +12,8 @@ void XiEvent_CodeGETDISTANCEAA(unsigned char *self, uint32_t in_ecx, uint32_t in
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[132];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 92;
@@ -133,7 +137,7 @@ double d11;
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * d13) + xi_fr(pnx_fcw, d12 * d12)) + xi_fr(pnx_fcw, d11 * d11)))) * (XI_GLOBAL(uint32_t, 0x1032a110u)));
     xi_fpush(pnx_st, pnx_top, d14);
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t15));
     eax = t15;
@@ -142,7 +146,7 @@ double d11;
 L_100b799d: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(1u, loc_34);
+    (XiEvent_setwork(1u, loc_34, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 0xbu)));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
     return;

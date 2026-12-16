@@ -4,14 +4,21 @@
 #include "SqVec_Normalize_10274910.h"
 #include "SqgxContext_SetPerspective_10283c30.h"
 #include "StAvatarControlCameraUpdate_do_CrossProduct_1027ad10.h"
+#include "sqDrawableDraw_10285870.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxMatrixCamera_10283d80.h"
 #include "sqgxMatrixShape_10283e20.h"
+#include "sqgxTextureStencilClear_10282030.h"
+#include "sqrdCamera_Apply_10291200.h"
+#include "sqsnShadowVolumeSetPass_10297ce0.h"
 
-uint32_t SqPlanarShadow_do_Normalize(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SqPlanarShadow_do_Normalize(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[304];
@@ -244,7 +251,7 @@ E_102a30ea:
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52));
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-192)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027ad10u)((uint32_t)(uintptr_t)(pnx_sp0 + (-52)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), 0x40490fdbu);
+    (StAvatarControlCameraUpdate_do_CrossProduct(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-52)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), 0x40490fdbu, edi, edx, esi, in_fswx, edi, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-140)), 0x40490fdbu, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t15 = in_ecx;
     ecx = t15;
 E_102a310d:
@@ -397,7 +404,7 @@ E_102a3242:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-192)));
-    t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10291200u)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)));
+    t40 = (sqrdCamera_Apply(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), eax, ecx, edx), 0u);
     t41 = in_edx;
     eax = t40;
     edx = t41;
@@ -458,7 +465,7 @@ E_102a3295:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-216)));
-    t52 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10284b40u)(0u, 0u);
+    t52 = (sqgxContext_SelectShaderMode(0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t53 = in_ecx;
     t54 = in_edx;
     eax = t52;
@@ -470,7 +477,7 @@ E_102a329c:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-224)));
-    t55 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10282030u)(0u);
+    t55 = (sqgxTextureStencilClear(0u, eax, ecx, edx), 0u);
     t56 = in_ecx;
     t57 = in_edx;
     eax = t55;
@@ -479,7 +486,7 @@ E_102a329c:
 E_102a32a2:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (224), xi_ld32(pnx_sp0 + (-228)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10297ce0u)(0u);
+    (sqsnShadowVolumeSetPass(0u, XI_CAST(unsigned char *, ecx), 0u, in_eax, ebp, ebx, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t58 = in_ecx;
     t59 = in_edx;
     ecx = t58;
@@ -508,7 +515,7 @@ E_102a32eb:
     xi_st32(pnx_sp0 + (-200), (uint32_t)(t62));
     *out_edx = t62;
     xi_st32(pnx_sp0 + (188), xi_ld32(pnx_sp0 + (-196)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t62);
+    (sqDrawableDraw(XI_CAST(unsigned char *, t62), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t63 = in_edx;
     edx = t63;
 E_102a32fd:
@@ -527,7 +534,7 @@ L_102a3310: ;
 E_102a3310:
     xi_st32(pnx_sp0 + (-192), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (196), xi_ld32(pnx_sp0 + (-188)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10297ce0u)(2u);
+    (sqsnShadowVolumeSetPass(0u, XI_CAST(unsigned char *, ecx), 2u, in_eax, ebp, ebx, ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t66 = in_ecx;
     t67 = in_edx;
     ecx = t66;
@@ -549,7 +556,7 @@ E_102a3324:
     *out_ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     t72 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (192), xi_ld32(pnx_sp0 + (-196)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10291200u)(t72);
+    (sqrdCamera_Apply(t72, eax, ecx, edx), 0u);
     t73 = in_ecx;
     ecx = t73;
 E_102a332c:

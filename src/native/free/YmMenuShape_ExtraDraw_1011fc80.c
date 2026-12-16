@@ -4,6 +4,7 @@
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 #include "YmMenuShape_Draw_1011fb60.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_draw_quad_1011e980.h"
 
 void YmMenuShape_ExtraDraw(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, float arg_0xc, float arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -146,14 +147,14 @@ E_1011fcf4:
         d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x18 * xi_fr(pnx_fcw, (double)arg_0xc - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
         xi_fpush(pnx_st, pnx_top, d12);
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        t13 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t14 = ((uint32_t)(int16_t)xi_ld16(self + (38)) - (uint32_t)(int16_t)xi_ld16(self + (36)) ^ (uint32_t)((int32_t)((uint32_t)(int16_t)xi_ld16(self + (38)) - (uint32_t)(int16_t)xi_ld16(self + (36))) >> 0x1fu)) - (uint32_t)((int32_t)((uint32_t)(int16_t)xi_ld16(self + (38)) - (uint32_t)(int16_t)xi_ld16(self + (36))) >> 0x1fu);
         t15 = xi_ld16(self + (36));
         t16 = xi_ld16(self + (38));
         arg_0x18 = (uint32_t)(t14);
         d17 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x18 * xi_fr(pnx_fcw, (double)arg_0x10 - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))) * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
         xi_fpush(pnx_st, pnx_top, d17);
-        t18 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         edx = (uint32_t)(int16_t)t18;
         esi = arg2 - (uint32_t)(int16_t)t18;
         edi = arg1 - (uint32_t)(int16_t)t13;

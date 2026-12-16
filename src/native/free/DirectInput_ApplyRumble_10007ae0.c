@@ -3,10 +3,12 @@
 #include "DirectInput_ApplyRumble_10007ae0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "DirectInput_ApplyRumble_inner_step_10008ed0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t DirectInput_ApplyRumble(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
@@ -194,7 +196,7 @@ E_10007d74:
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = xi_ld32(self + (3512)) - (uint32_t)(int16_t)t10;
     t12 = xi_ld32(self + (3512));
     xi_st32(self + (3512), (uint32_t)(t11));
@@ -299,7 +301,7 @@ E_10007bb6:
     t23 = machine_edx;
     d24 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d24);
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t26 = xi_ld32(self + (3512)) - (uint32_t)(int16_t)t25;
     t27 = xi_ld32(self + (3512));
     xi_st32(self + (3512), (uint32_t)(t26));
@@ -333,7 +335,7 @@ E_10007c29:
         d33 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, d32 + d32)));
         xi_fpush(pnx_st, pnx_top, d33);
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-        t34 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t34 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         eax = t34;
     }
     else

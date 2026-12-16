@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkHelp_CTkHelp_OnInitialUpdatePrimitive_1013a250.h"
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 #include "CTkMenuMng_fn_10160290_10160290.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "get_font_by_index_101c8c30.h"
 
 void CTkHelp_CTkHelp_OnInitialUpdatePrimitive(struct CTkHelp *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
@@ -11,6 +13,7 @@ void CTkHelp_CTkHelp_OnInitialUpdatePrimitive(struct CTkHelp *self, uint32_t in_
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -58,7 +61,7 @@ double d11;
     xi_st16(pnx_sp0 + (-14), (uint16_t)(0u));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-40)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    t2 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), 0u, machine_edx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
     *out_edx = t3;
@@ -74,7 +77,7 @@ double d11;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t10));
     d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - d9) * (double)(int32_t)t10);
     xi_fpush(pnx_st, pnx_top, d11);
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(1u));

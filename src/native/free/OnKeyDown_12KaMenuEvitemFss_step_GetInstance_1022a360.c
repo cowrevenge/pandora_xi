@@ -4,8 +4,10 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "KaListBox_SetListCnt_10221a80.h"
+#include "KaListBox_free_buffers_wrapper_a_10229740.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "KaMenuYN_store_members_indirect_a_102295a0.h"
 #include "MenuPanels_TestBitForId_1022af80.h"
@@ -17,7 +19,10 @@
 void OnKeyDown_12KaMenuEvitemFss_step_GetInstance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[144];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 104;
@@ -117,7 +122,7 @@ E_1022a360:
     t3 = (TargetMenu_GetCount(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
     t4 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t3));
-    ((uint32_t (*)(void))(uintptr_t)0x10229740u)();
+    (KaListBox_free_buffers_wrapper_a((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, t4, t4, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     t7 = t3 * 8u + 4u;
@@ -197,7 +202,7 @@ E_1022a410:
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
     t14 = (CTkSocial_fn_10153ff0(eax, ecx, edx, &pnx_callee_eax), 0u);
     t15 = machine_edx;
-    t16 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t14), xi_ld32(pnx_sp0 + (-60)), (uint32_t)0, eax, t14, edx, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))));
+    t16 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t14), xi_ld32(pnx_sp0 + (-60)), eax, t14, edx, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))));
     t17 = in_ecx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t16));
     if (xi_ld8(XI_PTR(unsigned char *, t16) + (0)) != 0x2du)
@@ -383,7 +388,7 @@ E_1022a4e7:
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
     t41 = xi_ld32(self + (8));
     xi_st32(self + (128), (uint32_t)(t39));
-    t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    t42 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t41), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), edi, machine_edx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t43 = in_ecx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(edi));

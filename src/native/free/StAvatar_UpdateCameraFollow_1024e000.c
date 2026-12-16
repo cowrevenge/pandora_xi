@@ -3,6 +3,7 @@
 #include "StAvatar_UpdateCameraFollow_1024e000.h"
 #include "SqBoneTransform_TransformOrigin_1027cd10.h"
 #include "SqQuatMul_Mul_1027b190.h"
+#include "SqQuatMul_RotateVec_1027b0a0.h"
 #include "SqQuat_FromRotationY_1027abf0.h"
 #include "SqQuat_Negate_1027af10.h"
 #include "SqQuat_SetIdentity_1027ae70.h"
@@ -14,6 +15,9 @@
 
 void StAvatar_UpdateCameraFollow(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[264];
@@ -236,7 +240,7 @@ E_1024e0b5:
                         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124));
                         t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (100));
                         xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-148)));
-                        t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b0a0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)), t16, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)));
+                        t18 = (SqQuatMul_RotateVec(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)), t16, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)), edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)), t16, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
                         t19 = in_ecx;
                         d20 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-124)) + (double)xi_ldf32(XI_PTR(unsigned char *, t17) + (92)));
                         xi_st32(pnx_sp0 + (-164), (uint32_t)(t16));
@@ -334,7 +338,7 @@ E_1024e1ef:
                     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44));
                     *out_edx = t45;
                     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-156)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b0a0u)(t46, t45, (uint32_t)(uintptr_t)(pnx_sp0 + (-44)));
+                    (SqQuatMul_RotateVec(0u, t46, t45, (uint32_t)(uintptr_t)(pnx_sp0 + (-44)), edx, esi, t46, t45, (uint32_t)(uintptr_t)(pnx_sp0 + (-44)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t47 = in_ecx;
                     t48 = in_edx;
                     d49 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-124)) + (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-132))) + (92)));

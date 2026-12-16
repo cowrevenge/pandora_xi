@@ -2,23 +2,35 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxShapeBegin_1028b000.h"
 #include "SqgxContext_NoOpA_10283260.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
 #include "game_in_file_sqshDraw_a_shared_step_b_1028a790.h"
 #include "sqgxColorUpdate_10283440.h"
+#include "sqgxMatrixUpdate_10284430.h"
+#include "sqgxShapeBegin_in_file_sqgxShape_1028bb90.h"
 #include "sqgxShapeBegin_inner_step_b_1029bf70.h"
 #include "sqgxShapeBegin_inner_step_c_1029bd70.h"
 #include "sqgxShapeBegin_step_M4fTranspose_1029c970.h"
 #include "sqgxShapeBegin_step_M4fTranspose_a_10297340.h"
 #include "sqgxTextureUpdate_10281dd0.h"
 
-void sqgxShapeBegin(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqgxShapeBegin(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[136];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 96;
@@ -429,7 +441,7 @@ E_1028b06a:
         *out_ecx = t10;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029c970u)(t10, 0u, t9, t8, t7, t6);
+        (sqgxShapeBegin_step_M4fTranspose(t10, 0u, t9, t8, t7, t6, ebx, edi, esi, t10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
         t11 = in_ecx;
         ecx = t11;
 E_1028b094:
@@ -505,7 +517,7 @@ E_1028b17f:
 E_1028b185:
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
 
-        ((uint32_t (*)(void))(uintptr_t)0x1028bb90u)();
+        (sqgxShapeBegin_in_file_sqgxShape(eax, ebp, ebx, ecx, edi, edx, esi), 0u);
 E_1028b18d:
         t31 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2364));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t31));
@@ -581,7 +593,7 @@ E_1028b206:
 E_1028b21e:
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
 
-        ((uint32_t (*)(void))(uintptr_t)0x1028bb90u)();
+        (sqgxShapeBegin_in_file_sqgxShape(eax, ebp, ebx, ecx, edi, edx, esi), 0u);
 E_1028b223:
         t40 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2364));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t40));
@@ -592,7 +604,7 @@ E_1028b223:
         *out_eax = t42;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-        t43 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029bf70u)(t42, t41, t40);
+        t43 = (sqgxShapeBegin_inner_step_b(t42, t41, t40, t42, t41, t40, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         eax = t43;
 E_1028b242:
         t44 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2364));
@@ -657,7 +669,7 @@ E_1028b2ab:
 E_1028b2c2:
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-28)));
 
-        ((uint32_t (*)(void))(uintptr_t)0x1028bb90u)();
+        (sqgxShapeBegin_in_file_sqgxShape(eax, ebp, ebx, ecx, edi, edx, esi), 0u);
 E_1028b2c7:
         t52 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2364));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t52));
@@ -670,7 +682,7 @@ E_1028b2c7:
         *out_edx = t55;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029bd70u)(t55, t54, t53, t52);
+        (sqgxShapeBegin_inner_step_c(0u, XI_CAST(unsigned char *, t55), t54, t53, t52, ecx, edi, edx, esi, in_fswx, ebp, ebx, edi, edx, esi, t55, t53, t52, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t56 = machine_edx;
         edx = t56;
 E_1028b2ed:
@@ -729,7 +741,7 @@ E_1028b320:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t65 = ((uint32_t (*)(void))(uintptr_t)0x10284430u)();
+    t65 = (sqgxMatrixUpdate(0u, eax, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t66 = in_ecx;
     t67 = machine_edx;
     eax = t65;
@@ -1172,7 +1184,7 @@ E_1028b824:
     d121 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (8)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
     xi_fpush(pnx_st, pnx_top, d121);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t122 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t122 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t123 = in_ecx;
     t124 = machine_edx;
     eax = t122;
@@ -1185,7 +1197,7 @@ E_1028b832:
     d125 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (4)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
     xi_fpush(pnx_st, pnx_top, d125);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t126 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t126 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t127 = in_ecx;
     t128 = machine_edx;
     eax = t126;
@@ -1199,7 +1211,7 @@ E_1028b843:
     d129 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
     xi_fpush(pnx_st, pnx_top, d129);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t130 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t130 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t131 = in_ecx;
     t132 = machine_edx;
     eax = t130;
@@ -1211,7 +1223,7 @@ E_1028b853:
     d133 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (12)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
     xi_fpush(pnx_st, pnx_top, d133);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t134 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t134 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     eax = t134;
     esi = esi + 1u;
 E_1028b864:
@@ -1256,7 +1268,7 @@ L_1028b0ad: ;
 E_1028b0ad:
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x1028bb90u)();
+    (sqgxShapeBegin_in_file_sqgxShape(eax, ebp, ebx, ecx, edi, edx, esi), 0u);
 E_1028b0b2:
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2364));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t13));
@@ -1272,7 +1284,7 @@ E_1028b0b2:
     *out_eax = t17;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-    t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029c970u)(t17, 1u, t16, t15, t14, t13);
+    t18 = (sqgxShapeBegin_step_M4fTranspose(t17, 1u, t16, t15, t14, t13, ebx, edi, esi, t17, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     eax = t18;
 E_1028b0e2:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));

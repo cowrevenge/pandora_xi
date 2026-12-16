@@ -3,6 +3,7 @@
 #include "CTkMenuCtrlData_GetWindowLocateCompen_1011a250.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
 #include "KaWindow_Draw_10234ab0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -153,7 +154,7 @@ E_1011a30d:
     d17 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x14 * (double)arg_0x10) * (double)(XI_GLOBAL(uint32_t, 0x10329a30u))) + (double)arg_0x10);
     xi_fpush(pnx_st, pnx_top, d16);
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     eax = t18;
     x0 = d17;
 E_1011a338:

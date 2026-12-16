@@ -1,8 +1,10 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102da79f.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXRenderToEnvMap_scalar_deleting_dtor_102da79f.h"
+#include "CD3DXRenderToEnvMap_dtor_102e90d8.h"
+#include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXRenderToEnvMap_scalar_deleting_dtor(unsigned char *self, uint32_t sp0, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t arg_0x4)
+uint32_t CD3DXRenderToEnvMap_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t arg_0x4)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,7 +30,7 @@ uint32_t CD3DXRenderToEnvMap_scalar_deleting_dtor(unsigned char *self, uint32_t 
        The first call has no stack arguments.  The original leaves ecx = self
        at the call site, so use the thiscall-style caller-pops helper.
     */
-    ((uint32_t (*)(void))(uintptr_t)0x102e90d8u)();
+    (CD3DXRenderToEnvMap_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
 
     /*
        After the first call, esp is (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), so [esp + 8] is the caller's
@@ -43,7 +45,7 @@ uint32_t CD3DXRenderToEnvMap_scalar_deleting_dtor(unsigned char *self, uint32_t 
            The second call passes esi (the object pointer) as a stack argument
            and the caller pops it with "pop ecx".
         */
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10311bf0u)((uint32_t)(uintptr_t)(self));
+        operator_delete((uint32_t)(uintptr_t)(self), 0u);
     }
 
     /* Return value is eax = esi = self. */

@@ -1,14 +1,22 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10286f00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBShaderSave_10286f00.h"
+#include "fn_10313de9_10313de9.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmdDMBAnisoSave_10287540.h"
+#include "sqmdDMBGenericSave_10286fb0.h"
+#include "sqmdDMBSamplingSave_102873f0.h"
 
-uint32_t sqmdDMBShaderSave(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx)
+uint32_t sqmdDMBShaderSave(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -44,7 +52,7 @@ uint32_t eax;
         ebx = arg_0x8;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(ebx, in_edi, in_esi);
+        t1 = (fn_10313de9(ebx, in_eax, ebx, in_ecx, edi, in_edx, 0u, 0u, &pnx_callee_eax), 0u);
         t2 = in_ecx;
         t3 = machine_edx;
         *out_ebx = ebx;
@@ -93,7 +101,7 @@ L_10286f4d: ;
     *out_ebx = ebx;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10287540u)(arg1, eax, ebx);
+    t7 = sqmdDMBAnisoSave(XI_CAST(unsigned char *, in_ecx), arg1, eax, ebx, in_eax, 0u, ebx, in_ecx, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     eax = t7;
@@ -114,7 +122,7 @@ L_10286f91: ;
 L_10286f6f: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102873f0u)(arg1, eax, ebx);
+    t10 = sqmdDMBSamplingSave(0u, XI_CAST(unsigned char *, in_ecx), arg1, eax, ebx, in_ebp, ebx, in_ecx, edi, edx, in_esi, in_ebp, ebx, edi, edx, eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t11 = in_ecx;
     t12 = machine_edx;
     eax = t10;
@@ -124,7 +132,7 @@ L_10286f6f: ;
 L_10286f79: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10286fb0u)(arg1, eax, ebx);
+    t13 = sqmdDMBGenericSave(0u, XI_CAST(unsigned char *, in_ecx), arg1, eax, ebx, ebx, in_ecx, edi, edx, in_esi, in_ebp, ebx, edi, edx, in_esi, eax, ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t14 = in_ecx;
     t15 = machine_edx;
     eax = t13;

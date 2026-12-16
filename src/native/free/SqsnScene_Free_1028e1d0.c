@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028e1d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_Free_1028e1d0.h"
+#include "SqObject_Release_10285760.h"
 #include "SqgxTexture_FreeSlot_10281a90.h"
 #include "sqMemFree_10276110.h"
 
@@ -122,7 +123,7 @@ L_1028e260: ;
                         ecx = xi_ld32(XI_PTR(unsigned char *, ebx + xi_ld32(XI_PTR(unsigned char *, eax + esi + 0x28u)) + 0xcu));
                         eax = ebx + xi_ld32(XI_PTR(unsigned char *, eax + esi + 0x28u));
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
-                        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)(eax);
+                        (SqObject_Release(eax, edx, edx, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                     }
                     if (xi_ld32(XI_PTR(unsigned char *, ebx + xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 0x28u)) + 0x14u)) == 0u)
                     {

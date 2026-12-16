@@ -11,6 +11,7 @@
 #include "script_value_get_int_raw_10069a20.h"
 #include "script_value_to_float_100699d0.h"
 #include "script_value_to_int_10069970.h"
+#include "script_value_to_string_10069a50.h"
 
 uint32_t script_value_assign(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -127,7 +128,7 @@ L_1006847e: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10069a50u)();
+    t3 = script_value_to_string(XI_CAST(unsigned char *, esi), 0u, esi, edx, esi);
     t4 = in_ecx;
     t5 = machine_edx;
     edi = t3;
@@ -158,7 +159,7 @@ L_1006847e: ;
         edx = t7;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x10069a50u)();
+        t8 = script_value_to_string(XI_CAST(unsigned char *, esi), 0u, esi, edx, esi);
         t9 = in_ecx;
         eax = t8;
         ecx = t9;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a34f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxLighting_ApplyLighting_102a34f0.h"
+#include "Drawable_wraps_SetInverseFactor_102833e0.h"
 #include "SqgxContext_SetFloat76C_102833c0.h"
 #include "sqgxAmbient_102833a0.h"
 #include "sqgxColor_10283350.h"
@@ -56,6 +57,6 @@ double d4;
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t13));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102833e0u)(t13, t12, t11);
+    (Drawable_wraps_SetInverseFactor(t13, t12, t11, 0u, 0u), 0u);
     return;
 }

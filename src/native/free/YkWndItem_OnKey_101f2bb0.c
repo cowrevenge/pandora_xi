@@ -1,11 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f2bb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItem_OnKey_101f2bb0.h"
+#include "CTkEquip_do_ResetState_1015a680.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "CTkItemInfo_OpenInfo_1013e410.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "YkWndItem_GetCurData_101f1120.h"
+#include "YkWndItem_get_rent_message_101f2da0.h"
 #include "YkWndItem_get_row_color_101f4b60.h"
 #include "YkWndItem_remember_cursor_container_101f11a0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
@@ -245,7 +247,7 @@ E_101f2c44:
     xi_st8(XI_PTR(unsigned char *, edi) + (435), (uint8_t)((uint8_t)(t16 + 1u)));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015a680u)(edi, in_edi, in_esi);
+    t17 = CTkEquip_do_ResetState(edi, in_eax, in_ecx, edi, edx, 0u, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t18 = machine_edx;
     eax = t17;
     edx = t18;
@@ -311,7 +313,7 @@ E_101f2caf:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t24 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101f2da0u)(ebx);
+    t24 = (YkWndItem_get_rent_message(ebx, edx, edx, ebx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t25 = machine_edx;
     eax = t24;
     edx = t25;

@@ -43,6 +43,7 @@
 #include "camera_manager_get_distance_100152c0.h"
 #include "config_get_value_10193850.h"
 #include "control_stick_mode_get_1025e220.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "input_camera_axis_negative_1025e190.h"
 #include "input_camera_axis_positive_1025e120.h"
 #include "matrix44_rotate_y_10027bd0.h"
@@ -1591,7 +1592,7 @@ E_1001ef03:
                 *out_edx = edx;
                 xi_fpush(pnx_st, pnx_top, x0);
                 xi_st32(pnx_sp0 + (492), xi_ld32(pnx_sp0 + (-492)));
-                t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t17 = machine_edx;
                 eax = t16;
                 edx = t17;
@@ -2435,7 +2436,7 @@ E_1001f386:
                         xi_st32(pnx_sp0 + (-500), (uint32_t)(eax));
                         *out_eax = eax;
                         xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-496)));
-                        t157 = XiActor_fn_10084370(XI_CAST(struct XiActor *, arg1), eax, 0u, eax, arg1, eax);
+                        t157 = XiActor_fn_10084370(XI_CAST(struct XiActor *, arg1), eax, eax, arg1, eax);
                         eax = t157;
 E_1001f38e:
                         if ((uint8_t)eax != 0u) goto L_1001f3e7;
@@ -2591,7 +2592,7 @@ E_1001f5a7:
                     *out_ecx = ecx;
                     xi_fpush(pnx_st, pnx_top, x0);
                     xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-496)));
-                    t236 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t236 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t237 = in_ecx;
                     eax = t236;
                     ecx = t237;
@@ -3447,7 +3448,7 @@ E_1001f954:
                         d359 = (double)xi_ldf32(pnx_sp0 + (-480));
                         xi_fpush(pnx_st, pnx_top, d359);
                         xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-500)));
-                        t360 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                        t360 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                         t361 = in_ecx;
                         t362 = machine_edx;
                         eax = t360;
@@ -3595,7 +3596,7 @@ E_1001fa3d:
                             *out_edx = edx;
                             xi_fpush(pnx_st, pnx_top, x0);
                             xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-496)));
-                            t387 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                            t387 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                             t388 = in_ecx;
                             t389 = machine_edx;
                             eax = t387;
@@ -4130,7 +4131,7 @@ E_1001fe81:
                                 *out_edx = edx;
                                 xi_fpush(pnx_st, pnx_top, x0);
                                 xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-496)));
-                                t490 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                                t490 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                                 t491 = in_ecx;
                                 t492 = machine_edx;
                                 eax = t490;
@@ -4270,7 +4271,7 @@ E_1001f670:
                             *out_edx = edx;
                             xi_fpush(pnx_st, pnx_top, x0);
                             xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-496)));
-                            t256 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                            t256 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                             t257 = machine_edx;
                             eax = t256;
                             edx = t257;
@@ -4379,7 +4380,7 @@ E_1001f716:
                                 *out_edx = edx;
                                 xi_fpush(pnx_st, pnx_top, x0);
                                 xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-496)));
-                                t275 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                                t275 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                                 t276 = machine_edx;
                                 eax = t275;
                                 edx = t276;
@@ -4624,7 +4625,7 @@ E_1002014d:
                                 *out_edx = edx;
                                 xi_fpush(pnx_st, pnx_top, x0);
                                 xi_st32(pnx_sp0 + (496), xi_ld32(pnx_sp0 + (-496)));
-                                t550 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                                t550 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                                 t551 = machine_edx;
                                 eax = t550;
                                 edx = t551;

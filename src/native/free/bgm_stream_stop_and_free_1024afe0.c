@@ -5,6 +5,8 @@
 #include "bgm_stream_open_wave_file_10249af0.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
+#include "fn_103121bf_103121bf.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "operator_delete_10311bf0.h"
 
 void bgm_stream_stop_and_free(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -16,6 +18,8 @@ void bgm_stream_stop_and_free(uint32_t pnx_entry, unsigned char *self, uint32_t 
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -222,7 +226,7 @@ E_1024b022:
         *out_eax = eax;
         *out_ecx = ecx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)(ebx, 1u, 0x30u, esi, in_edi, in_esi);
+        t7 = (fn_103121bf(ebx, 1u, 0x30u, esi, in_eax, ebx, in_ecx, edi, edx, esi, &pnx_callee_eax), 0u);
         t8 = in_ecx;
         t9 = machine_edx;
         *out_edi = edi;
@@ -651,7 +655,7 @@ E_1024b342:
         d75 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, ebx) + (24)) * (double)(XI_GLOBAL(uint32_t, 0x106690ecu)));
         xi_fpush(pnx_st, pnx_top, d75);
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t76 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t76 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         xi_st32(XI_PTR(unsigned char *, ebp) + (152), (uint32_t)(t76));
         xi_st32(XI_PTR(unsigned char *, ebp) + (136), (uint32_t)(t76));
         xi_st32(XI_PTR(unsigned char *, ebp) + (176), (uint32_t)(t76));

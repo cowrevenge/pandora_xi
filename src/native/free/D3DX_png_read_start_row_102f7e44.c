@@ -2,9 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_png_read_start_row_102f7e44.h"
 #include "D3DX_png_init_read_transformations_102f1b36.h"
+#include "D3DX_png_malloc_102f7637.h"
 #include "D3DX_png_memset_check_102f76a9.h"
 
-void D3DX_png_read_start_row(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_png_read_start_row(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -80,7 +81,7 @@ uint32_t eax;
 E_102f7e44:
     xi_st32(XI_PTR(unsigned char *, arg1) + (104), (uint32_t)(0u));
     *out_edx = in_edx;
-    (D3DX_png_init_read_transformations(0u, arg1, in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_eax, ebx, edi, in_esi, arg1, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (D3DX_png_init_read_transformations(0u, arg1, in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, ebx, edi, in_esi, arg1, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t1 = machine_edx;
     edx = t1;
 E_102f7e54:
@@ -212,7 +213,7 @@ E_102f7f8d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(arg1, t11);
+    t12 = D3DX_png_malloc(arg1, t11, eax, edx, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     eax = t12;
@@ -225,7 +226,7 @@ E_102f7fad:
     *out_eax = t15;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102f7637u)(arg1, t15);
+    t16 = D3DX_png_malloc(arg1, t15, eax, edx, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t17 = machine_edx;
     eax = t16;
     edx = t17;

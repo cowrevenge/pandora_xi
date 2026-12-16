@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiModelActor_GetTargetableBBX_100c4e80.h"
 #include "KzObject_GetPos_10027cf0.h"
+#include "KzObject_fn_10027d10_10027d10.h"
 #include "Mat4_TransformCoordInPlace_10028320.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -160,7 +161,7 @@ E_100c4eae:
     KzObject_GetPos(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), XI_CAST(uint32_t *, t15));
     t17 = machine_edx;
     xi_st32(pnx_sp0 + (-236), (uint32_t)(arg3));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(arg3);
+    (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), arg3, 0u, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     d18 = -(double)xi_ldf32(pnx_sp0 + (-220));
     xi_stf32(pnx_sp0 + (-72), (float)((float)(double)(float)d18));
     xi_stf32(pnx_sp0 + (-216), (float)((float)(double)(float)d18));

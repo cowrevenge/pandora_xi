@@ -273,7 +273,7 @@ E_101d0405:
     *out_ebx = arg2;
     *out_edx = t18;
     t19 = ((uint32_t)(uintptr_t)self->m_out);
-    t20 = (JpegScreenshot_PutFFThenByte(t19, 0xfeu, t19, 0xfeu), 0u);
+    t20 = (JpegScreenshot_PutFFThenByte(t19, 0xfeu, 0xfeu), 0u);
     t21 = in_ecx;
     t22 = machine_edx;
     *out_ebx = arg2;

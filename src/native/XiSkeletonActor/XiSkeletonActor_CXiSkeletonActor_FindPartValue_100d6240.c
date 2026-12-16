@@ -3,11 +3,13 @@
 #include "XiSkeletonActor_CXiSkeletonActor_FindPartValue_100d6240.h"
 #include "KzObject_GetOsmResFile_10029e70.h"
 #include "KzObject_fn_1002c710_1002c710.h"
+#include "KzObject_fn_1002c750_1002c750.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
 uint32_t XiSkeletonActor_CXiSkeletonActor_FindPartValue(struct XiSkeletonActor *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -68,7 +70,7 @@ L_100d6272: ;
 L_100d6281: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = KzObject_fn_1002c710(XI_CAST(uint32_t *, arg_0x4), edi, eax, edx, edx, edi);
+    t5 = KzObject_fn_1002c710(arg_0x4, edi, edx, edx, edi);
     t6 = machine_edx;
     if (t5 == ebp)
     {
@@ -95,7 +97,7 @@ L_100d629e: ;
 L_100d62a7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c750u)(edi);
+    t7 = KzObject_fn_1002c750(arg_0x4, edi, &pnx_callee_ecx);
     t8 = machine_edx;
     *out_edx = t8;
     return t7;

@@ -3,6 +3,7 @@
 #include "XiAtelBuff_IdleDefMotion_1008da00.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "rand_103149e0.h"
 
 void XiAtelBuff_IdleDefMotion(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -184,7 +185,7 @@ E_1008da98:
                                 *out_edx = t4;
                                 d6 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) - d5);
                                 xi_fpush(pnx_st, pnx_top, d6);
-                                t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                                t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                                 t8 = in_ecx;
                                 t9 = in_edx;
                                 xi_st16(self + (442), (uint16_t)((uint16_t)t7));

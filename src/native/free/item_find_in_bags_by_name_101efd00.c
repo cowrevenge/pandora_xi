@@ -2,15 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_find_in_bags_by_name_101efd00.h"
 #include "CTkEquip_IsEquipment_wrapper_101cc3a0.h"
+#include "CTkItemDataMenber_GetKansi_10159f20.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "TargetMenu_GetObjectPtr_1015b270.h"
 #include "XiString_c_str_1018d470.h"
 #include "XiString_dtor_1018d250.h"
 
-uint32_t item_find_in_bags_by_name(uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t item_find_in_bags_by_name(uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -161,7 +163,7 @@ L_101efd9f: ;
     *out_ebx = ebx;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
     *out_edx = t19;
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10159f20u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t17);
+    t20 = (CTkItemDataMenber_GetKansi(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), t17, in_cf, eax, ebx, edx, in_zf, ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
     t21 = machine_edx;
     t22 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), &pnx_callee_eax), 0u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t22));

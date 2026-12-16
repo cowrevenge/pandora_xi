@@ -6,6 +6,7 @@
 #include "script_value_get_int_raw_10069a20.h"
 #include "script_value_to_float_100699d0.h"
 #include "script_value_to_int_10069970.h"
+#include "script_value_to_string_10069a50.h"
 
 uint32_t script_value_sub(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -309,7 +310,7 @@ L_10068a02: ;
 L_10068a1d: ;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t42 = ((uint32_t (*)(void))(uintptr_t)0x10069a50u)();
+    t42 = script_value_to_string(XI_CAST(unsigned char *, ecx), 0u, ecx, edx, 0u);
     eax = t42;
 L_10068a47: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));

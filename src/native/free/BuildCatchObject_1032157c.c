@@ -3,6 +3,8 @@
 #include "BuildCatchObject_1032157c.h"
 #include "AdjustPointer_103217a7.h"
 #include "fn_10314a10_10314a10.h"
+#include "free_CallMemberFunction1_103162da_103162da.h"
+#include "free_CallMemberFunction2_103162e1_103162e1.h"
 #include "free_ValidateExecute_10324cbe_10324cbe.h"
 #include "free_ValidateRead_10324c86_10324c86.h"
 #include "free_ValidateWrite_10324ca2_10324ca2.h"
@@ -478,7 +480,7 @@ E_1032170e:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103162dau)(edi, t53, eax);
+        (free_CallMemberFunction1_103162da(edi, t53, eax, t53), 0u);
 E_1032171a:
         sp2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44));
         ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
@@ -506,7 +508,7 @@ E_103216f4:
         xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103162e1u)(edi, t48, eax);
+        (free_CallMemberFunction2_103162e1(edi, t48, eax, t48), 0u);
 E_10321700:
         sp2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
         ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));

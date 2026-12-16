@@ -11,6 +11,7 @@
 #include "FsCSKLogic__getSJIS_101918a0.h"
 #include "FsCSKLogic__getSelectPage_10191560.h"
 #include "FsCSKLogic__getSelectionNum_10191450.h"
+#include "FsCSKLogic__handleToolButton_101911f0.h"
 #include "FsCSKLogic_resetMode_101911a0.h"
 #include "FsCSKLogic_sjis_to_key_char_101b4520.h"
 #include "YmSePlayBeep_10037c50.h"
@@ -257,7 +258,7 @@ L_10190c96: ;
 E_10190c96:
     t65 = arg_0x8;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x101911f0u)(t65);
+    (FsCSKLogic__handleToolButton(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t65, eax, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_zf, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_10190ca2:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

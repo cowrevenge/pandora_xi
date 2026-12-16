@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_RoundMan_10323570(uint32_t sp0, uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t arg_0x8);
+uint32_t free_RoundMan_10323570(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t arg_0x8);

@@ -3,6 +3,7 @@
 #include "script_do_script_value_to_int_a_10069630.h"
 #include "CMoSchedularTask_Interpret_forward_helper_shared_step_100699a0.h"
 #include "ScriptMacro_AssignTyped_10068590.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "script_value_get_int_raw_10069a20.h"
 #include "script_value_to_float_100699d0.h"
 #include "script_value_to_int_10069970.h"
@@ -134,7 +135,7 @@ E_100696dd:
     t4 = machine_edx;
     d5 = (double)arg_0x8;
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t2 - t6));
     eax = 3u;
 L_100696f8: ;

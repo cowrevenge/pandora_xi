@@ -1,35 +1,34 @@
 {
  "board": {
-  "native": 21108,
+  "native": 21180,
   "universe": 21505,
-  "native_pct": 98.2,
-  "judged_gold": 371,
-  "dll": "LINKED (24,139 objects)",
-  "x64_errors": 0,
+  "native_pct": 98.5,
+  "judged_gold": 409,
+  "dll": "LINKED (27,081 objects)",
+  "x64_errors": 1,
   "ptrw_warnings": 0,
-  "x86_errors": 0,
-  "units_on_disk": 21280
+  "x86_errors": 1
  },
- "class": "pass 201: the ordinary-call seam TRIED AND REVERTED, plus the release fix it exposed. Group makes_calls x fault (354 rows). Side A routes a stubbed call through the vendor cow_stub_call (vendor/tools/cow/cowdiff.c:717); side B called the real unit. Routed side B the same way and it worked - but bought 1 gold against 9 link errors, so per never ship a rule that gains 0 the station rule came out and the two strictly-correct judge fixes stayed in.",
+ "class": "pass 202: the shim was handing units their arguments in the wrong order. Group pnx_frame x fault. Found by asking the files the judge compiles: the unit declares one parameter order and the shim called in another, and every parameter is a uint32_t so C cannot see the swap.",
  "commit": "a02cab4f",
- "gold_delta": 7,
- "group": "makes_calls x fault, 354 rows. Smallest unit 10015290 (YmDB_SetProjection). Evidence: COWDIFF CALLS went from \"A made 1, B made 0\" to \"A made 1, B made 1\", esp became equal, and the first mismatch moved fault -> eax. Control: 193/354 moved, 0 unexplained, predicate 8/8, compile 40/40 both widths, no-drift 3/120 gold moved. Released 216, re-judged: +1 gold (10002c00), 9 error/link_error, 1 gold lost (10003640, a double pop on a TAIL entry - side B 4 bytes above side A, reg=esp 0fbc37d4/0fbc37d8), fixed by ordinary_call_seam_ok_201 and restored.",
+ "gold_delta": 38,
+ "group": "pnx_frame x fault, 304 rows (195 at zero coverage), head 101201c0 (fail/fault blocks=0/16 clean=0). The full-tree scan: same 18,348 | PERMUTATION 2,829 | arity 92 | other 10 over 21,280 installed rows. Only 3 of the 2,829 are gold today; 199 are fail/fault. Head row evidence: declares (param_1, esi, in_eax, in_ecx, in_edx, arg_0x0, *out_esi), shim called (param_1, arg_0x0, esi, in_eax, in_ecx, in_edx, &out_esi_v) - so the body's in_ecx, the object of its tail call, was handed the value of in_edx.",
  "measured": {
-  "pass201_arity_break": "Reverting left three installed callers disagreeing with two callees whose headers had grown in_* machine-register inputs: free/Frame_Render_10011a00.c (expected 8, have 4), MainFlow/MainFlow_fn_100149b0_100149b0.c and MainFlow_MainFlow_pol_message_update_10014a30.c (expected 10, have 5), against callees 10014120 and 10014c90. installed_callers_197 reports 3 and 1 callers, so the index is right and the pass-199 guard simply does not cover the in_* route.",
-  "pass201_choice": "Did NOT extend the guard to in_*: that would refuse a signature the vendor lift proves the callee reads, trading fidelity for staleness. Instead build/reship_184.py gained a CALLER CLOSURE - a release that changes a header re-renders the installed rows that call it, bounded to 6 rounds, re-reading the tree between rounds - and build/caller_sync.py is the same check standalone. Its known-answer control: --from-git names exactly the three rows the compiler flagged, plus three already synced.",
-  "pass201_tree": "The three callers re-rendered (TAG=201callers, all tells=[] x64=ok x86=ok include-ok=True; typed zeros where the caller cannot name a register, the pass-91 authority). Full cross-unit build: x64 21,280 ok / 0 fail, x86 21,280 ok / 0 fail, pointer-width 0. Store 1,293 rows judged on the counted judge, 371 gold, 360 control-trusted.",
-  "pass201_instrument_bugs": "build/post188.py reads res[\"per_arch\"], a key full_build does not return, so it prints \"x64 failures: 0\" unconditionally - retired in favour of build/whole188.py. build/patch_calleralias201.py was written on a theory the measurement disproved (the index already saw the callers); HELD, not applied. Two defects in the new reship closure were caught by reading it back before its first run: an uninitialised CHANGED set and a stray conditional left from an edit."
+  "pass202_arms": "Seven arms, OFF = git show HEAD:tools/nativeize.py as a second module: population 120/120 flagged rows now agree; attributable 60/60 shims differ and 0 remain scrambled; shape 0 rows changed anything but the call line; predicate head row becomes same, 6 gold controls stay same, switch-off text equals HEAD; can-fail 0 of 150 outside rows; no-drift the rule moves NO unit and NO header across 120 installed gold rows; compile 40/40 at x64 and x86.",
+  "pass202_honest_result": "Released the 251 permutation rows the counted judge already has verdicts for and re-judged them: NO TIER MOVED, and the head row is still fail/fault blocks=0/16. So the scramble was real (the vendor lift proves what the callee reads) but it is NOT the binding constraint for that cell. The rule is kept because it removes a proven infidelity with all seven arms clean, and because 2,578 never-judged rows now carry the fixed shim before the standing drain reaches them - not because it bought gold. Do not re-claim it as a gold lever.",
+  "pass202_instrument_lessons": "The rule was INERT on its first attempt: my emitted comprehension produced a list of one-element lists, so the fail-closed multiset test compared strings to lists and every row declined. A PNX_SHIMORDER202_DEBUG print inside the emitted code showed it. Two of my own arms were wrong before shipping (can-fail compared a fresh render against a stale on-disk shim; no-drift blamed this rule for unit text other passes changed) - compare OFF-render against ON-render. And the instrument first reported nine false permutations because it normalised &out_eax_v against out_eax, and invented an extra argument from the shim's (f(...), 0u) comma operator until the call was captured with a balanced-paren scan. Also: \"present in the store\" is not \"re-judged now\" - I read 251/251 done while the drain was at 30, so a snapshot (build/store_pre202a.json) now backs the comparison.",
+  "pass202_release": "Tranche A 253 rows (251 asked + 2 from the pass-201 caller closure, which fired for the first time) and tranche B 2,578 never-judged rows released via build/rel202.py. Some tranche-B rows are REFUSED by the current station (stricter rules than when they shipped, e.g. \"callee 0x10045190 reads/writes machine registers\") and keep their old scrambled shim - counted, and they are the station's separate lane, not a silent pass."
  },
  "native_delta": 0,
- "next": "(1) PHASE 3 next group: pnx_frame x fault, 304 rows (195 at zero coverage) - head 101201c0, a tail unit that writes [ecx+0x24..] then pops esi and tail-bridges to the installed CTkObList_RemoveAll (101265d0); its record is fail/fault blocks=0/16 clean=0. (2) keep the standing drain running (build/queue32.py, XPOOL=pool195.json, ~20,000 rows left). (3) Phase 1 stub fidelity: 101cc4c0 minimal case, re-run build/goldcallers185.py, flip PNX_REF_STUBS default on only when 10 gold stays 10. (4) PHASE 2: convert the not-native targets 20+ sites wait on, most first (0x10152ef0 1,129).",
- "pass": 201,
+ "next": "(1) whole-tree build must be 0 fail both widths after ~2,830 re-renders, then board + commit + push. (2) RESTART THE STANDING DRAIN (pool195.json, ~20k rows) - it is the biggest lever on the goal's number: rows already gold on x64 pass 62% on the 32-bit judge vs 4.6% for never-judged. (3) pnx_frame x fault still needs its own cause: the raw harness line comes from build/judge/proof_x86.json (it only holds the LAST chunk, so re-judge the row then read it). (4) Phase 1 stub fidelity 101cc4c0; PNX_REF_STUBS default only when 10 gold stays 10. (5) Phase 2 raw-call targets with 20+ sites, 0x10152ef0 (1,129) first.",
+ "pass": 202,
  "recorded_at": "2026-12-15 14:59 JST",
  "recorded_at_commit": "7ad6c22d",
  "rows_asked": 64,
- "rule": "no station rule shipped. KEPT: tools/judge_native.py link_files_for compiles the shim when the unit names either wrapper (pnx_tail_ or pnx_call_) and callee_closure follows the registry call_seams - both data-gated and inert while no row carries call_seams (verified 0). REVERTED: PNX_CALLSEAM201 and the ordinary-only guard, newest-first, and the 216 rows re-rendered back (0 pnx_call_ left in src/native, units on disk 21,280 == registry 21,280). The reopening condition is the link-closure DEPTH: a seamed callee still has unresolved externals of its own (_CApp_CApp_start_main_loop_flag, _nt_game_shutdown_if_running, _operator_delete, _Acter_ShutdownGlobals -> LNK1120).",
+ "rule": "build/patch_shimorder202.py: build the shim call as (name, expression) pairs from the SAME generators and _shim_arg, then ORDER THEM BY THE DECLARATION (args, which is what build_signature returns and what the header publishes to callers). Fail closed by greedy matching - if a complete matching does not exist the row keeps the generators' order, which is the pre-202 behaviour word for word; PNX_SHIMORDER202=0 restores it for every row and the control verifies that switch equals HEAD. Also build/patch_envcap202.py: extra_srcs_env() trims COW_LIFT_EXTRA_SRCS to fit the Windows 32,767-character per-variable cap (from the END, since link_closure returns the most-needed callees first) and the 32-bit compile spawn retries without it on ValueError, so a machinery limit stops being booked as a verdict - it had just turned 6 rows into error.",
  "units_released": 0,
  "withdrawn": 0,
  "x64_after": 0,
  "x64_before": 0,
- "base_commit": "da2e1cc0"
+ "base_commit": "e580ba92"
 }

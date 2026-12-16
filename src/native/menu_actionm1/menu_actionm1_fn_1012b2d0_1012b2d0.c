@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "menu_actionm1_fn_1012af30_1012af30.h"
 
-void menu_actionm1_fn_1012b2d0(struct menu_actionm1 *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_actionm1_fn_1012b2d0(struct menu_actionm1 *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -116,7 +116,7 @@ L_1012b350: ;
     arg_0x4 = (uint32_t)(t10);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t10;
-    CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t9), eax, t9, edi, t10, esi, in_fswx, eax, edi, t10, esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t9), in_af, in_cf, in_df, eax, in_ebp, in_ebx, t9, edi, t10, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, t10, esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
 L_1012b37b: ;
     return;
 }

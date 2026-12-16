@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10053860.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmGenerater_fn_10053860_10053860.h"
+#include "YmResource_fn_10071050_10071050.h"
 
 void YmGenerater_fn_10053860(struct YmGenerater *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -32,7 +33,7 @@ L_1005386e: ;
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-4), xi_ld32(pnx_sp0 + (0)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10071050u)();
+    t2 = (YmResource_fn_10071050(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, edx, 0u), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

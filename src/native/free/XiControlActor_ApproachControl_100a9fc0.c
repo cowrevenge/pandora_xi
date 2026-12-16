@@ -3,6 +3,7 @@
 #include "XiControlActor_ApproachControl_100a9fc0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
+#include "XiControlActor_GetApproachPoint_100aa4e0.h"
 #include "XiSkeletonActor_GetAttackReach_100d4b90.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "fn_10026e90_10026e90.h"
@@ -12,7 +13,10 @@
 void XiControlActor_ApproachControl(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[144];
@@ -137,7 +141,7 @@ E_100a9fcc:
 E_100aa000:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aa4e0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-28)), (uint32_t)(uintptr_t)(self), loc_38);
+    (XiControlActor_GetApproachPoint((uint32_t)(uintptr_t)(pnx_sp0 + (-28)), (uint32_t)(uintptr_t)(self), loc_38, ecx, edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t6 = in_ecx;
     ecx = t6;
 E_100aa005:
@@ -217,7 +221,7 @@ L_100aa0a8: ;
 E_100aa0a8:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aa4e0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-28)), (uint32_t)(uintptr_t)(self), loc_38);
+    (XiControlActor_GetApproachPoint((uint32_t)(uintptr_t)(pnx_sp0 + (-28)), (uint32_t)(uintptr_t)(self), loc_38, ecx, edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t25 = in_ecx;
     ecx = t25;
 E_100aa0ad:

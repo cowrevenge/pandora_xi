@@ -2,11 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkCmdBefriend_1007a0b0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "YkWndMessage_Send_P14FFWCaReplyInfoc_101ffa20.h"
 
-void YkCmdBefriend(uint32_t arg2, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YkCmdBefriend(uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -30,7 +34,7 @@ uint32_t cf;
     }
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa2u, esi, edx, 0xa2u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t1 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa2u, cf, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xa2u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t2 = machine_edx;
     *out_edx = t2;
     return;
@@ -96,7 +100,7 @@ L_1007a12d: ;
                 {
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101ffa20u)(edi, 1u);
+                    t3 = (YkWndMessage_Send_P14FFWCaReplyInfoc(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), edi, 1u, in_df, eax, ebx, (XI_GLOBAL(uint32_t, 0x10663ab8u)), edi, esi, eax, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
                     t4 = machine_edx;
                     XI_GLOBAL(uint32_t, 0x1047d4c0u) = (uint8_t)(1u);
 ;

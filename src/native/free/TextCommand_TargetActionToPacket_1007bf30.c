@@ -6,11 +6,16 @@
 #include "player_is_on_mount_101cbe60.h"
 #include "player_set_last_target_index_100fc320.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
+#include "system_message_show_formatted_100a1ab0.h"
 
-uint32_t TextCommand_TargetActionToPacket(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TextCommand_TargetActionToPacket(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[312];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 272;
@@ -241,7 +246,7 @@ E_1007c040:
         xi_st8(pnx_sp0 + (-87), (uint8_t)(0u));
         *out_ebx = (in_ebx & 0xffffff00u) | (uint8_t)arg4;
         xi_st32(pnx_sp0 + (220), xi_ld32(pnx_sp0 + (-220)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-168)));
+        system_message_show_formatted(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-168)), in_df, eax, ebp, ecx, in_edi, edx, esi, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_1007c074: ;
     }
 L_1007c077: ;
@@ -290,7 +295,7 @@ E_1007c0f7:
     xi_st8(pnx_sp0 + (-4), (uint8_t)(0u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (220), xi_ld32(pnx_sp0 + (-220)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-84)));
+    system_message_show_formatted(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)), in_df, eax, ebp, ecx, in_edi, edx, esi, in_edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_1007c12a:
     *out_ebx = xi_ld32(pnx_sp0 + (-208));
     *out_esi = xi_ld32(pnx_sp0 + (-216));
@@ -374,7 +379,7 @@ E_1007c1b0:
         xi_st32(pnx_sp0 + (-224), (uint32_t)(0x4bu));
         *out_ebx = in_ebx;
         xi_st32(pnx_sp0 + (220), xi_ld32(pnx_sp0 + (-220)));
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4bu, esi, edx, 0x4bu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4bu, 0u, 0u, ebp, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x4bu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         loc_d0 = xi_ld32(pnx_sp0 + (-208));
         loc_d4 = xi_ld32(pnx_sp0 + (-212));
         loc_d8 = xi_ld32(pnx_sp0 + (-216));

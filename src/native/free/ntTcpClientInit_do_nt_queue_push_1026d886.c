@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpClientInit_do_nt_queue_push_1026d886.h"
 #include "nt_queue_push_1026d1d4.h"
+#include "nt_resolve_host_1026ce14.h"
 #include "perror_fragment_10316dab.h"
 
 void ntTcpClientInit_do_nt_queue_push(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ebp, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
@@ -152,7 +153,7 @@ E_1026d98c:
         t13 = arg1 + xi_ld32(pnx_sp0 + (-24)) * 0x10058u;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t13));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026ce14u)(t13, t12, t11, loc_1c);
+        (nt_resolve_host(t13, XI_CAST(unsigned char *, t13), t12, t11, loc_1c, in_eax, 0u, t13, t12, 0u, t12, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
         loc_1c = xi_ld32(pnx_sp0 + (-28));
     }
 E_1026d9b0:

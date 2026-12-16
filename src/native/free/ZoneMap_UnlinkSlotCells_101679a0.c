@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101679a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMap_UnlinkSlotCells_101679a0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void ZoneMap_UnlinkSlotCells(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -90,7 +94,7 @@ E_101679e1:
             d9 = (double)xi_ldf32(self + (68));
             xi_fpush(pnx_st, pnx_top, d9);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-            t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t11 = in_ecx;
             t12 = t10 + t5 + ((uint32_t)((int32_t)(t10 + t5 - (uint32_t)((int32_t)(t6 * t7 - (uint32_t)((int32_t)(t6 * t7) >> 0x1fu)) >> 1u)) >> 0x1fu) & 3u) - (uint32_t)((int32_t)(t6 * t7 - (uint32_t)((int32_t)(t6 * t7) >> 0x1fu)) >> 1u);
             t13 = xi_ld32(XI_PTR(unsigned char *, ebx) + (24));
@@ -98,7 +102,7 @@ E_101679e1:
             t15 = xi_ld32(self + (72));
             d16 = (double)xi_ldf32(self + (64));
             xi_fpush(pnx_st, pnx_top, d16);
-            t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t18 = (uint32_t)((int32_t)(t17 + ((uint32_t)((int32_t)t8 >> 0xeu) & 0x1ffu) * 4u + ((uint32_t)((int32_t)(t17 + ((uint32_t)((int32_t)t8 >> 0xeu) & 0x1ffu) * 4u - (uint32_t)((int32_t)(t13 * t14 - (uint32_t)((int32_t)(t13 * t14) >> 0x1fu)) >> 1u)) >> 0x1fu) & 3u) - (uint32_t)((int32_t)(t13 * t14 - (uint32_t)((int32_t)(t13 * t14) >> 0x1fu)) >> 1u)) >> 2u);
             if (xi_ld32(XI_PTR(unsigned char *, t18 * 4u + xi_ld32(self + (96)) + (uint32_t)((int32_t)t12 >> 2u) * t15 * 4u)) == 0u)
             {

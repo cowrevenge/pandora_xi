@@ -3,9 +3,12 @@
 #include "Skel_ComposeFromBone_10034b80.h"
 #include "BoneShadow_FromQuat_10032fe0.h"
 #include "KzObject_fn_10027340_10027340.h"
+#include "KzObject_fn_10027d10_10027d10.h"
 
 void Skel_ComposeFromBone(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
@@ -83,7 +86,7 @@ E_10034bf1:
         (KzObject_fn_10027340(XI_CAST(uint32_t *, t9), XI_CAST(uint32_t *, ebp - 0x18u), XI_CAST(uint32_t *, t8)), 0u);
         t11 = in_edx;
         t12 = esi * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(t12);
+        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t12, ebx, edi, 0u, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t13 = arg_0x4;
         xi_st32(XI_PTR(unsigned char *, 0x1045ec28u + ebx * 4u), (uint32_t)(1u));
         arg_0x4 = (uint32_t)(t13 + 0x1eu);

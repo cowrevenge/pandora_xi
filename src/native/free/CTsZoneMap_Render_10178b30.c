@@ -4,15 +4,24 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMsgWinData_fn_101d29c0_101d29c0.h"
 #include "CTsZoneMap_InitZBiasPresets_101781d0.h"
+#include "CTsZoneMap_LogZoneMetrics_10177800.h"
 #include "CTsZoneMap_Render_inner_step_10183370.h"
+#include "CTsZoneMap_Render_inner_step_a_10055160.h"
 #include "CTsZoneMap_Render_inner_step_b_10055130.h"
 #include "CTsZoneMap_Render_noop_helper_10186e70.h"
 #include "ZoneMap_CreateVertexShaders_101792a0.h"
+#include "ZoneMap_UpdateLoadState_101787c0.h"
+#include "Zone_RenderEnvironment_1017b510.h"
 
-uint32_t CTsZoneMap_Render(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTsZoneMap_Render(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
@@ -172,7 +181,7 @@ E_10178b97:
 E_10178b9b:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-            t4 = ((uint32_t (*)(void))(uintptr_t)0x10055160u)();
+    t4 = (uint32_t)(uintptr_t)(CTsZoneMap_Render_inner_step_a(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3959cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3959cu), esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_esi));
             t5 = machine_edx;
             eax = t4;
             edx = t5;
@@ -222,7 +231,7 @@ L_10178cba: ;
 E_10178cba:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(void))(uintptr_t)0x101787c0u)();
+            (ZoneMap_UpdateLoadState((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, (uint32_t)(uintptr_t)(self), edi, edx, esi, edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t12 = in_ecx;
             t13 = machine_edx;
             ecx = t12;
@@ -233,7 +242,7 @@ E_10178cc1:
                 eax = xi_ld32(self + (336));
 E_10178ccc:
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-                ((uint32_t (*)(void))(uintptr_t)0x1017b510u)();
+                (Zone_RenderEnvironment(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, in_ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t14 = in_ecx;
                 t15 = machine_edx;
                 ecx = t14;
@@ -254,7 +263,7 @@ E_10178d01:
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t23 = ((uint32_t (*)(void))(uintptr_t)0x10177800u)();
+        t23 = (CTsZoneMap_LogZoneMetrics(0u, XI_CAST(unsigned char *, ecx), in_af, in_cf, in_df, eax, in_ebp, ecx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t24 = in_ecx;
         t25 = machine_edx;
         eax = t23;

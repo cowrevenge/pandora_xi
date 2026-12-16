@@ -4,11 +4,15 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "SqsSePlay_10072290.h"
+#include "YmTask_fn_100748f0_100748f0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void MusicFont_Create(uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -55,7 +59,7 @@ double d11;
     t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x40u, 4u);
     t2 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
     t4 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -103,7 +107,7 @@ double d11;
     d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10351710u)) * (double)arg_0x8) * (double)(XI_GLOBAL(uint32_t, 0x1032a34cu)));
     xi_fpush(pnx_st, pnx_top, d11);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x40u));

@@ -1,11 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d272d.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXFindClosestDeviceFormat_102d272d.h"
+#include "D3DXDebugMute_102daf63.h"
 #include "D3DXScoreFormat_102d264a.h"
 
 uint32_t D3DXFindClosestDeviceFormat(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[348];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 308;
@@ -89,7 +96,7 @@ E_102d272d:
     xi_st32(pnx_sp0 + (-252), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-280), xi_ld32(pnx_sp0 + (-248)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102daf63u)(1u);
+    (D3DXDebugMute(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, in_eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_eax, in_ebp, ebx, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t2 = machine_edx;
     edx = t2;
 E_102d2744:
@@ -307,7 +314,7 @@ E_102d2800:
     xi_st32(pnx_sp0 + (-252), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (248), xi_ld32(pnx_sp0 + (-248)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102daf63u)(0u);
+    (D3DXDebugMute(0u, XI_CAST(unsigned char *, ecx), 0u, in_eax, in_ebp, ebx, ecx, edi, edx, esi, in_eax, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t28 = machine_edx;
     edx = t28;
 E_102d2807:

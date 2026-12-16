@@ -1,11 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bb9c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeGetCameraPos_100bb9c0.h"
+#include "XiEvent_setwork_100af310.h"
 #include "camera_manager_get_current_camera_10015250.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiEvent_CodeGetCameraPos(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -74,10 +79,10 @@ double d13;
     *out_edx = t4;
     d5 = (double)xi_ldf32(XI_PTR(unsigned char *, t2) + (80));
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_edx;
     *out_edx = t7;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, t6);
+    (XiEvent_setwork(2u, t6, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     t8 = in_ecx;
     t9 = in_edx;
     *out_ecx = t8;
@@ -88,10 +93,10 @@ double d13;
     *out_edx = t12;
     d13 = (double)xi_ldf32(XI_PTR(unsigned char *, t10) + (84));
     xi_fpush(pnx_st, pnx_top, d13);
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t15 = in_edx;
     *out_edx = t15;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(6u, t14);
+    (XiEvent_setwork(6u, t14, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     t16 = in_ecx;
     t17 = in_edx;
     *out_ecx = t16;
@@ -107,9 +112,9 @@ L_100bba51: ;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t40 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t40 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t41 = in_edx;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(4u, t40);
+    (XiEvent_setwork(4u, t40, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 8u)));
 L_100bba68: ;
     return;
@@ -123,10 +128,10 @@ L_100bba1b: ;
     *out_edx = t23;
     d24 = (double)xi_ldf32(XI_PTR(unsigned char *, t21) + (68));
     xi_fpush(pnx_st, pnx_top, d24);
-    t25 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t26 = in_edx;
     *out_edx = t26;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(2u, t25);
+    (XiEvent_setwork(2u, t25, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     t27 = in_ecx;
     t28 = in_edx;
     *out_ecx = t27;
@@ -137,10 +142,10 @@ L_100bba1b: ;
     *out_edx = t31;
     d32 = (double)xi_ldf32(XI_PTR(unsigned char *, t29) + (72));
     xi_fpush(pnx_st, pnx_top, d32);
-    t33 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t33 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t34 = in_edx;
     *out_edx = t34;
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100af310u)(6u, t33);
+    (XiEvent_setwork(6u, t33, eax, (uint32_t)(uintptr_t)(self), edx, 0u), 0u);
     t35 = in_ecx;
     t36 = in_edx;
     *out_ecx = t35;

@@ -5,9 +5,14 @@
 #include "free_flush_10318845_10318845.h"
 #include "free_ftell_lk_10313e0b_10313e0b.h"
 
-uint32_t free_fseek_lk_10313d5c(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t free_fseek_lk_10313d5c(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -45,7 +50,7 @@ L_10313d7b: ;
     {
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313e0bu)(arg1, in_edi, in_esi);
+        t2 = free_ftell_lk_10313e0b(arg1, XI_CAST(unsigned char *, in_edi), in_esi, 0u, ecx, edi, edx, 0u, 0u, eax, 0u, edi, edx, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t3 = machine_edx;
         arg_0x8 = (uint32_t)(t2 + arg_0x8);
         ecx = arg1;
@@ -54,7 +59,7 @@ L_10313d7b: ;
     }
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10318845u)(arg1);
+    free_flush_10318845(0u, arg1, eax, in_ebx, ecx, edi, edx, in_esi, in_ebx, edi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t4 = machine_edx;
     if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (12)) & 0x80u) == 0u)
     {

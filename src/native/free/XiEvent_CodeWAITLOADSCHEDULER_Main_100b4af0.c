@@ -154,7 +154,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax + edx));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t18 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), eax + edx, ebp, ebx, edi, edx, eax + edx, &pnx_callee_eax, &pnx_callee_edx);
+    t18 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), eax + edx, ebp, ebx, edi, ebx, edi, edx, 0u, edx, eax + edx, &pnx_callee_eax, &pnx_callee_edx);
     if ((uint8_t)t18 == 0u)
     {
         ebp = xi_ld32(pnx_sp0 + (-36));

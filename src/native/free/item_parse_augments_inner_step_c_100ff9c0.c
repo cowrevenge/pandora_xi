@@ -5,8 +5,11 @@
 #include "item_parse_augments_inner_step_c_inner_step_a_10100df0.h"
 #include "item_parse_augments_inner_step_c_inner_step_c_10100cc0.h"
 
-void item_parse_augments_inner_step_c(uint32_t pnx_entry, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void item_parse_augments_inner_step_c(uint32_t pnx_entry, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -319,7 +322,7 @@ E_100ffb04:
 E_100ffb0a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10100cc0u)(esi, eax - 0x200u, ecx + 1u);
+    (item_parse_augments_inner_step_c_inner_step_c(0u, esi, eax - 0x200u, ecx + 1u, cf, eax, in_ebx, ecx, edi, edx, of, in_pf, in_sf, in_zf, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t13 = machine_edx;
     edx = t13;
     goto L_10100056;

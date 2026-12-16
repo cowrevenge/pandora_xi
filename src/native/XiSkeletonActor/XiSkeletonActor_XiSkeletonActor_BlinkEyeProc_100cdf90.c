@@ -3,13 +3,17 @@
 #include "XiSkeletonActor_XiSkeletonActor_BlinkEyeProc_100cdf90.h"
 #include "CMoResource_FindInScope_10072430.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "CXiSkeletonActor_IsReadCompleteBody_100d12d0.h"
 #include "CXiSkeletonActor_SetSlotMotion_100cd4e0.h"
 #include "YmResource_fn_10071060_10071060.h"
 #include "rand_103149e0.h"
 
 void XiSkeletonActor_XiSkeletonActor_BlinkEyeProc(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
@@ -93,7 +97,7 @@ E_100cdfb8:
             edx = t8;
 E_100cdfe1:
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t10 = ((uint32_t (*)(void))(uintptr_t)0x100d12d0u)();
+            t10 = CXiSkeletonActor_IsReadCompleteBody(XI_PTRP(unsigned char *, self), eax, 0u, machine_edx, 0u, machine_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             if ((uint8_t)t10 == 0u)
             {
                 loc_c = xi_ld32(pnx_sp0 + (-12));

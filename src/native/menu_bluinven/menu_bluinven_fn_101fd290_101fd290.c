@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_bluinven_fn_101fd290_101fd290.h"
 #include "YkWndMapList_ListEditCallBack_101fd1f0.h"
+#include "menu_bluinven_fn_101fda30_101fda30.h"
 
 uint32_t menu_bluinven_fn_101fd290(struct menu_bluinven *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4)
 {
@@ -204,7 +205,7 @@ L_101fd52e: ;
         }
     }
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101fda30u)(esi + 0x7080u, ebp, eax, edx, edi);
+    menu_bluinven_fn_101fda30(XI_PTRP(struct menu_bluinven *, self), esi + 0x7080u, ebp, eax, edx, edi, (uint32_t)(uintptr_t)(self));
     eax = loc_8;
 L_101fd572: ;
     if (eax >> 1u != 0u)

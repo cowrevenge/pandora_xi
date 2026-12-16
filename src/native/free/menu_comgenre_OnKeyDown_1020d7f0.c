@@ -172,7 +172,7 @@ E_1020d883:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    SearchCommentItemMenu_open((uint32_t)0, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), edx); return;
+    SearchCommentItemMenu_open((uint32_t *)(uintptr_t)(t14), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), edx); return;
 L_1020d89d: ;
 E_1020d89d:
     arg_0x8 = (uint32_t)(ecx << 4u);
@@ -181,7 +181,7 @@ E_1020d89d:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    SearchCommentLinkshellMenu_open((uint32_t)0, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), edx); return;
+    SearchCommentLinkshellMenu_open((uint32_t *)(uintptr_t)(t13), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), edx); return;
 L_1020d8b7: ;
 E_1020d8b7:
     eax = (eax & 0xffffff00u) | (uint8_t)(eax << 4u | 1u);
@@ -194,5 +194,5 @@ E_1020d8df:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    SearchCommentPartyMenu_open((uint32_t)0, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), edx); return;
+    SearchCommentPartyMenu_open((uint32_t *)(uintptr_t)(t18), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), edx); return;
 }

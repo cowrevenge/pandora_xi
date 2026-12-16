@@ -3,7 +3,7 @@
 #include "item_bit_math_small_r_10100590.h"
 #include "item_bit_math_routine_a_101003e0.h"
 
-uint32_t item_bit_math_small_r(uint32_t *sp0, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t item_bit_math_small_r(uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

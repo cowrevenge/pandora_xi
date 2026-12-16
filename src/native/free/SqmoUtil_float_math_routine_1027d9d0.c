@@ -3,10 +3,19 @@
 #include "SqmoUtil_float_math_routine_1027d9d0.h"
 #include "SqmoFrameChannel_in_file_sqmoMixerMotion_10294990.h"
 #include "SqmoKeyChannel_Create_102957d0.h"
+#include "sqmoKeyChannelNew_10295c20.h"
+#include "sqmoMixerMotionAddInputMotion_10295740.h"
+#include "sqmoMixerMotionSetEntrySize_102956b0.h"
 
-uint32_t SqmoUtil_float_math_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SqmoUtil_float_math_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -91,7 +100,7 @@ E_1027d9da:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10295c20u)(eax, t4 * 2u);
+    t5 = (sqmoKeyChannelNew(eax, t4 * 2u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     ecx = t6;
@@ -228,7 +237,7 @@ E_1027dad0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102956b0u)(ebx, eax);
+    (sqmoMixerMotionSetEntrySize(0u, ebx, eax, in_df, eax, in_ebp, ebx, ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t23 = in_ecx;
     t24 = machine_edx;
     ecx = t23;
@@ -243,7 +252,7 @@ E_1027dae0:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10295740u)(ebx, t25);
+    (sqmoMixerMotionAddInputMotion(0u, ebx, t25, eax, ebx, ecx, edi, edx, esi, edi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t26 = in_ecx;
     t27 = machine_edx;
     ecx = t26;

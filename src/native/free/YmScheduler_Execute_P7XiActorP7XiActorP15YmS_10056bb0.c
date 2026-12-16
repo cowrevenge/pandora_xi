@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_Execute_P7XiActorP7XiActorP15YmS_10056bb0.h"
 #include "Scheduler_CreateTask_10056ce0.h"
+#include "Task_RunAsCurrent_100748c0.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t YmScheduler_Execute_P7XiActorP7XiActorP15YmS(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
@@ -10,6 +12,8 @@ uint32_t YmScheduler_Execute_P7XiActorP7XiActorP15YmS(unsigned char *self, uint3
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -71,7 +75,7 @@ double d10;
     }
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     *out_edx = arg1;
     t7 = (uint32_t)(uintptr_t)(Scheduler_CreateTask(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, ebx, t6, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, edi, edx, in_esi, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t8 = machine_edx;
@@ -103,7 +107,7 @@ double d10;
     if (edi != 0u)
     {
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(void))(uintptr_t)0x100748c0u)();
+        (Task_RunAsCurrent(edi, edx), 0u);
     }
     return edi;
     return eax;

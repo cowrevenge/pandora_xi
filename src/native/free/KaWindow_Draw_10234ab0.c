@@ -3,11 +3,14 @@
 #include "KaWindow_Draw_10234ab0.h"
 #include "Cell_DrawFirstStretched_10120000.h"
 #include "Menu_GetGlobalTableEntry_10220d10.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void KaWindow_Draw(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -73,14 +76,14 @@ double d2;
     d2 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t1, 0u) * xi_fr(pnx_fcw, (double)arg_0xc - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))));
     xi_fpush(pnx_st, pnx_top, d2);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t3 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t4 = machine_edx;
     t5 = xi_ld32(self + (4)) >> 1u;
     *out_ecx = t5;
     *out_edx = t4;
     d6 = xi_fr(pnx_fcw, (double)(int32_t)arg2 - xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t5, 0u) * xi_fr(pnx_fcw, (double)arg_0x10 - (double)(XI_GLOBAL(uint32_t, 0x1032961cu)))));
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     t10 = -(xi_ld8(self + (8)) != 0u) & 9u;

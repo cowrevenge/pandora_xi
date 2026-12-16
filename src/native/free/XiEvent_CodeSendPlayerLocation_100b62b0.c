@@ -47,26 +47,26 @@ double d10;
     ecx = t1;
     if (eax != 1u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
         eax = eax - 1u;
         if ((XI_GLOBAL(uint32_t, 0x104855a8u)) != 0u)
         {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         }
         else
         {
             eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x104855a8u));
             if ((XI_GLOBAL(uint32_t, 0x1047faafu)) != 0u)
             {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             }
             else
             {
                 xi_st16(self + (598), (uint16_t)((uint16_t)(ecx + 2u)));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
             }
         }
     }

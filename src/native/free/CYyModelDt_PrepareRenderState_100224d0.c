@@ -8,7 +8,9 @@
 #include "KO_MapLocation_fn_1000cb20_1000cb20.h"
 #include "KzOSM_fn_10022fa0_10022fa0.h"
 #include "Model_BeginOffscreenPass_10033800.h"
+#include "Model_EndOffscreenPassBindTextures_10033a70.h"
 #include "cloth_skin_apply_10023290.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CYyModelDt_PrepareRenderState(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -404,7 +406,7 @@ E_1002253e:
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t10));
             *out_eax = t10;
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t11 = (uint32_t)(uintptr_t)((cloth_skin_apply((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, arg2, t9, eax, esi, (uint32_t)(uintptr_t)(self), edi, edx, esi, arg2, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t11 = (uint32_t)(uintptr_t)((cloth_skin_apply((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, arg2, t9, eax, esi, (uint32_t)(uintptr_t)(self), edi, edx, esi, 0u, zf, arg2, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
             if (xi_ld8(XI_PTR(unsigned char *, esi) + (60)) == 0u)
             {
                 loc_14 = in_ebx;
@@ -709,7 +711,7 @@ E_10022f3c:
                                 KO_MapLocation_fn_1000cb20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, (XI_GLOBAL(uint32_t, 0x1045b630u)), t215, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
                                 t216 = arg_0x14;
                                 xi_st32(pnx_sp0 + (-36), (uint32_t)(t216));
-                                ((uint32_t (*)(uint32_t))(uintptr_t)0x10033a70u)(t216);
+                                Model_EndOffscreenPassBindTextures(0u, XI_CAST(unsigned char *, arg2 + 0x48u), t216, eax, arg2 + 0x48u, t216, esi, eax, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
                             }
 E_10022f66:
                             t217 = (XI_GLOBAL(uint32_t, 0x1045b630u)) + arg_0x4;
@@ -975,7 +977,7 @@ E_10022d5a:
                                         t164 = machine_edx;
                                         t165 = arg_0x14;
                                         xi_st32(pnx_sp0 + (-36), (uint32_t)(t165));
-                                        ((uint32_t (*)(uint32_t))(uintptr_t)0x10033a70u)(t165);
+                                        Model_EndOffscreenPassBindTextures(0u, XI_CAST(unsigned char *, arg2 + 0x48u), t165, eax, arg2 + 0x48u, t164, esi, eax, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
                                         t166 = in_ecx;
                                         ecx = t166;
                                     }
@@ -1210,7 +1212,7 @@ E_1002279a:
                         arg_0x14 = (uint32_t)(2u);
                         xi_fpush(pnx_st, pnx_top, d46);
                         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                        t47 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                        t47 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                         t48 = (ebp & 0xffffffu) | t47 << 0x18u;
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(t48));
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(0x3cu));
@@ -1370,7 +1372,7 @@ E_10022908:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, d69);
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t70 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t70 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t71 = machine_edx;
     t72 = (ebp & 0xffffffu) | t70 << 0x18u;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t72));

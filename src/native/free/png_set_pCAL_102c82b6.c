@@ -3,10 +3,12 @@
 #include "png_set_pCAL_102c82b6.h"
 #include "fn_10317480_10317480.h"
 #include "png_malloc_warn_102c44bf.h"
+#include "png_warning_102bca0a.h"
 
 void png_set_pCAL(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -100,7 +102,7 @@ E_102c82f2:
 L_102c83f5: ;
 E_102c83f5:
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102bca0au)(arg1, loc_14);
+            (png_warning(0u, arg1, loc_14, eax, ecx, edx, in_esi, in_esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }
     }
 L_102c83eb: ;

@@ -1,10 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103156f3.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_103156f3_103156f3.h"
+#include "shortsort_10315847.h"
 #include "swap_10315895.h"
 
 void fn_103156f3(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[352];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 312;
@@ -126,7 +134,7 @@ E_10315743:
             xi_st32(pnx_sp0 + (-280), (uint32_t)(ebx));
             *out_ecx = ecx;
             xi_st32(pnx_sp0 + (-284), xi_ld32(pnx_sp0 + (-264)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10315847u)(ebx, esi, (uint32_t)(uintptr_t)(arg3), arg4);
+            (shortsort(0u, ebx, esi, arg3, arg4, in_ebp, ebx, in_ecx, edi, edx, esi, ebx, edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t4 = in_ecx;
             ecx = t4;
             loc_8 = xi_ld32(pnx_sp0 + (-8));

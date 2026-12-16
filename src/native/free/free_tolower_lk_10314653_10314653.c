@@ -99,6 +99,7 @@ E_10314697:
             *out_eax = in_eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-20)));
+
     t3 = (uint32_t)(uintptr_t)(free_isctype_10315180((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), 1u, ebp, ebx, (uint32_t)(uintptr_t)(self), 0u, edx, esi, ebp, ebx, 0u, edx, esi, ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
             t4 = machine_edx;
             eax = t3;

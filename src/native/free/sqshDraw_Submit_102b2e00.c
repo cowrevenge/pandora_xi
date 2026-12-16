@@ -4,6 +4,7 @@
 #include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
 #include "game_in_file_sqshDraw_a_shared_step_b_1028a790.h"
 #include "game_in_file_sqshDraw_a_shared_step_c_1028a770.h"
+#include "game_in_file_sqshDraw_shared_step_1028bbf0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqgxContext_BatchIndices_1028a820.h"
@@ -154,7 +155,7 @@ E_102b2e1e:
     *out_ecx = t17;
     *out_edx = t18;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-32)));
-    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, 0u, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t19 = in_ecx;
     t20 = machine_edx;
     if (arg2 == 0u)
@@ -217,7 +218,7 @@ E_102b2ebd:
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
+    game_in_file_sqshDraw_shared_step(eax, 0u, ecx, edi, edx, esi); return;
 L_102b2ec8: ;
 E_102b2ec8:
     if (ebx == 0u)
@@ -260,7 +261,7 @@ E_102b2f08:
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
+    game_in_file_sqshDraw_shared_step(eax, 0u, ecx, edi, edx, esi); return;
 L_102b2f13: ;
 E_102b2f13:
     if (ebx == 0u)
@@ -300,7 +301,7 @@ E_102b2f2a:
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
+    game_in_file_sqshDraw_shared_step(eax, 0u, ecx, edi, edx, esi); return;
 L_102b2f35: ;
 E_102b2f35:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x4fu));

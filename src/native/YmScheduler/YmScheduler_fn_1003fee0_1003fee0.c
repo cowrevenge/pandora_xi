@@ -12,6 +12,7 @@
 #include "YmScheduler_fn_1003fce0_1003fce0.h"
 #include "YmScheduler_fn_1003fd70_1003fd70.h"
 #include "YmScheduler_fn_1003fda0_1003fda0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YmScheduler_fn_1003fee0(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -441,7 +442,7 @@ E_1004003b:
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
 
-        t35 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t35 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t36 = in_ecx;
         t37 = machine_edx;
         eax = t35;

@@ -8,6 +8,7 @@
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "TexRef_EnsureRenderTarget_100755a0.h"
 #include "fn_103134c6_103134c6.h"
+#include "forward_to_CDx_PushRenderTarget_stub_1006a060.h"
 
 void TextureHolder_BindWarped(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_esi, float arg_0x8, float arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -141,7 +142,7 @@ E_10075758:
     t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d158u))) + (8));
     t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d158u))) + (4));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1006a060u)(t5, t4, t3);
+    (forward_to_CDx_PushRenderTarget_stub(eax, (XI_GLOBAL(uint32_t, 0x1047bfa8u)), edx), 0u);
 E_10075774:
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (64)) == 0u)
     {

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Skel_do_SetIdentityChained_10034c70.h"
 #include "BoneShadow_FromQuat_10032fe0.h"
+#include "KzFQuat_KzFQuat_mul_10032b50.h"
 #include "KzFQuat_SetQuatFromVector_10033360.h"
 #include "KzFQuat___ml_10032e70.h"
 #include "KzFQuat_fn_10032a70_10032a70.h"
@@ -354,7 +355,7 @@ E_10034e28:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-180));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-208)));
-    t30 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10032b50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), loc_b8);
+    t30 = (KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)), loc_b8, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t31 = machine_edx;
     eax = t30;
     edx = t31;
@@ -364,7 +365,7 @@ E_10034e28:
 E_10034e45:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-200)));
-    t32 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10032b50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-180)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)));
+    t32 = (KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-180)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     eax = t32;
     loc_b8 = xi_ld32(pnx_sp0 + (-184));
     loc_d4 = xi_ld32(pnx_sp0 + (-212));
@@ -396,7 +397,7 @@ E_10034e76:
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
     *out_eax = t38;
     xi_st32(pnx_sp0 + (200), xi_ld32(pnx_sp0 + (-200)));
-    t39 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10032b50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), t38);
+    t39 = (KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), t38, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     eax = t39;
     loc_b8 = xi_ld32(pnx_sp0 + (-184));
     loc_d4 = xi_ld32(pnx_sp0 + (-212));

@@ -3,7 +3,9 @@
 #include "Model_AnimateAndPose_1002a140.h"
 #include "KzObject_fn_1002a9b0_1002a9b0.h"
 #include "LookAt_8KzObjectFPfP6KzElemi_1002ac60.h"
+#include "MotionQueue_UpdateAllChannels_1001a420.h"
 #include "Skel_ComposeFromBone_10034b80.h"
+#include "Skel_LoadBoneRotTrans_10034620.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "skeleton_pose_bind_10034330.h"
 #include "skeleton_pose_compose_100347d0.h"
@@ -279,7 +281,7 @@ L_1002a25b: ;
 L_1002a277: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001a420u)(esi);
+    t30 = MotionQueue_UpdateAllChannels(edi + 0x24u, XI_CAST(unsigned char *, esi), eax, ebp, ebx, edi + 0x24u, edi, edx, esi, eax, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t31 = in_edx;
     if ((uint8_t)t30 != 0u)
     {
@@ -359,7 +361,7 @@ L_1002a297: ;
 L_1002a2ee: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(void))(uintptr_t)0x10034620u)();
+    (Skel_LoadBoneRotTrans(XI_CAST(unsigned char *, ebp), ebp, ebx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx), 0u);
     t41 = in_edx;
     if (xi_ld32(pnx_sp0 + (-12)) == 0u)
     {

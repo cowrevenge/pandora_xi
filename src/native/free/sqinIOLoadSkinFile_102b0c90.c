@@ -3,6 +3,7 @@
 #include "sqinIOLoadSkinFile_102b0c90.h"
 #include "fn_10311f70_10311f70.h"
 #include "mdlview_printf_to_output_10291220.h"
+#include "sqSQOReadHeader_1029cb00.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqinSkinNew_1029a000.h"
 
@@ -12,6 +13,7 @@ uint32_t sqinIOLoadSkinFile(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -194,7 +196,7 @@ E_102b0d37:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-8)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1029cb00u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), xi_ld32(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)));
+    t10 = sqSQOReadHeader(XI_CAST(unsigned char *, ecx), esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), eax, ecx, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t11 = in_ecx;
     t12 = machine_edx;
     eax = t10;

@@ -23,7 +23,7 @@ uint32_t t1;
     t1 = (self->field_0x8);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t1), 1u, 0u, in_edi, machine_edx, in_esi, in_fswx, in_eax, in_edi, machine_edx, in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t2 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t1), 1u, 0u, in_df, in_eax, in_ebp, in_ebx, t1, in_edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, in_edi, machine_edx, in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t3 = machine_edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t3;

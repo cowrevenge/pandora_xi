@@ -6,6 +6,7 @@
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiAtelBuff_IsCompassAct_10098210.h"
+#include "XiControlActor_SetAutoRunning_100a6070.h"
 
 uint32_t cmd_follow(uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -94,14 +95,14 @@ L_1007e1a9: ;
     t12 = (XiActorHandle_SetActor(XI_CAST(unsigned char *, 0x10487f74u), esi, edx, &pnx_callee_edx), 0u);
     t13 = machine_edx;
     *out_edx = t13;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a6070u)(1u);
+    (XiControlActor_SetAutoRunning(1u, machine_edx, 1u, &pnx_callee_edx), 0u);
     t14 = machine_edx;
     *out_edx = t14;
     return arg3;
 L_1007e1fd: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa5u, esi, edx, 0xa5u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa5u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xa5u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t15 = machine_edx;
     *out_edx = t15;
     return arg3;

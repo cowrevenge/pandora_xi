@@ -3,11 +3,14 @@
 #include "CKaTarget_get_target_screen_pos_10159d40.h"
 #include "CKaTarget_GetTargetActor_101598a0.h"
 #include "CTkInputCtrl_fn_10159c80_10159c80.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t CKaTarget_get_target_screen_pos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -87,12 +90,12 @@ double d14;
     d14 = (double)xi_ldf32(pnx_sp0 + (-16));
     xi_fpush(pnx_st, pnx_top, d14);
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t16 = machine_edx;
     d17 = (double)xi_ldf32(pnx_sp0 + (-12));
     xi_st16(XI_PTR(unsigned char *, arg1) + (0), (uint16_t)((uint16_t)t15));
     xi_fpush(pnx_st, pnx_top, d17);
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t19 = xi_ld32(pnx_sp0 + (-32));
     xi_st16(XI_PTR(unsigned char *, arg2) + (0), (uint16_t)((uint16_t)t18));
     *out_ebx = xi_ld32(pnx_sp0 + (-28));

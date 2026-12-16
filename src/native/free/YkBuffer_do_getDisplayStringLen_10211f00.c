@@ -2,11 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkBuffer_do_getDisplayStringLen_10211f00.h"
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
+#include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "YkBuffer_wraps_mojishadow_do_next_char_to_sq_102173e0.h"
 #include "menu_do_Draw_102167d0.h"
 #include "menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step_10216c20.h"
 
-void YkBuffer_do_getDisplayStringLen(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkBuffer_do_getDisplayStringLen(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -126,7 +127,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t18));
     *out_edx = t19;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-48)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6020u)(t18);
+    t20 = XiTextInputContext_getDisplayString(t17, XI_CAST(unsigned char *, t18), t18, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
     t21 = machine_edx;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t20));
     *out_edx = t21;
@@ -156,7 +157,7 @@ uint32_t eax;
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
         t29 = (XI_GLOBAL(uint32_t, 0x10664530u));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
-        t30 = menu_do_Draw(0u, XI_CAST(unsigned char *, t29), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0u, 1u, arg1, in_ebx, t29, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t30 = menu_do_Draw(0u, XI_CAST(unsigned char *, t29), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0u, 1u, arg1, in_ebx, t29, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t31 = in_ecx;
         eax = t30;
         ecx = t31;
@@ -168,7 +169,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t32 = menu_do_Draw(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664530u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 1u, 0u, arg1, in_ebx, (XI_GLOBAL(uint32_t, 0x10664530u)), in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t32 = menu_do_Draw(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664530u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 1u, 0u, arg1, in_ebx, (XI_GLOBAL(uint32_t, 0x10664530u)), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     xi_st16(self + (26), (uint16_t)((uint16_t)(xi_ld16(self + (26)) + xi_ld16(self + (50)))));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

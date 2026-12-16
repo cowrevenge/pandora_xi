@@ -471,7 +471,7 @@ E_1019b51a:
     *out_ebx = 0u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t69 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t68), loc_14, 0u, in_edi, machine_edx, in_esi, in_fswx, eax, in_edi, machine_edx, in_esi, loc_14, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t69 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t68), loc_14, 0u, in_df, eax, in_ebp, in_ebx, t68, in_edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_edi, machine_edx, in_esi, loc_14, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t70 = machine_edx;
     *out_edi = t68;
     *out_edx = t70;

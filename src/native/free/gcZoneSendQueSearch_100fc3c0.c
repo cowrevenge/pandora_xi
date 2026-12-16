@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc3c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneSendQueSearch_100fc3c0.h"
+#include "enQueSearch2_100dda60.h"
 
-uint32_t gcZoneSendQueSearch(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcZoneSendQueSearch(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -35,7 +41,7 @@ uint32_t eax;
     esi = arg_0x4;
     if (arg2 != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_100fc495;
     }
     if (xi_ld32(XI_PTR(unsigned char *, eax + esi * 4u + 0x41b4u)) == 0u)
@@ -86,7 +92,7 @@ L_100fc495: ;
     *out_ecx = ecx;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100dda60u)(eax + 0x10u, esi, arg2, arg3);
+    t6 = enQueSearch2(0u, eax + 0x10u, esi, arg2, arg3, eax, in_ebp, ecx, in_edi, edx, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t7 = in_ecx;
     t8 = machine_edx;
     if (t6 != 0u)

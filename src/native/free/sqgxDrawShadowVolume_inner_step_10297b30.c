@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10297b30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxDrawShadowVolume_inner_step_10297b30.h"
+#include "sqgxDrawShadowVolume_do_sq_vec3_copy_10297550.h"
 
 void sqgxDrawShadowVolume_inner_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -216,7 +219,7 @@ E_10297c67:
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-60)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10297550u)(arg4, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-36)), arg8, arg9, arg10);
+    (sqgxDrawShadowVolume_do_sq_vec3_copy(arg4, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-36)), arg8, arg9, arg10, 0u, esi, arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     loc_28 = xi_ld32(pnx_sp0 + (-40));
     loc_2c = xi_ld32(pnx_sp0 + (-44));
     goto L_10297c9a;

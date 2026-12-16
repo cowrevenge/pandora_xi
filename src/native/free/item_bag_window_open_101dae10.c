@@ -4,6 +4,7 @@
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
 #include "CTkSocial_OnKeyDown_shared_step_100f9680.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "Open_9YkWndBankFP13YkWndItemCtrl_101dc880.h"
 #include "TargetMenu_GetByteAE_10160c80.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "YkWndItem_Open_101f23a0.h"
@@ -11,8 +12,9 @@
 #include "mog_house_visiting_owner_get_100f9600.h"
 #include "ntGameTimeGet_101039e0.h"
 #include "player_in_mog_house_or_nomad_101cc070.h"
+#include "system_message_decode_and_put_100a1860.h"
 
-uint32_t item_bag_window_open(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t item_bag_window_open(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -218,7 +220,7 @@ E_101dae9e:
     *out_ebx = arg4;
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101dc880u)(arg2, 0u);
+    t22 = (Open_9YkWndBankFP13YkWndItemCtrl((XI_GLOBAL(uint32_t, 0x10663468u)), arg2, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, esi, 0u), 0u);
     eax = t22;
 E_101daebc:
     *out_ebx = in_ebx;
@@ -288,7 +290,7 @@ E_101daf11:
     *out_ebx = arg4;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t35 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbcu, esi, edx, 0xbcu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t35 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbcu, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0xbcu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t35;
 E_101daf21:
     *out_ebx = in_ebx;
@@ -298,7 +300,7 @@ L_101daf26: ;
 E_101daf26:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1860u)(0x2eu);
+    (system_message_decode_and_put(0u, 0x2eu, in_df, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t36 = machine_edx;
     edx = t36;
 E_101daf2d:
@@ -314,7 +316,7 @@ E_101daf3d:
     *out_ebx = arg4;
     *out_eax = t38;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t39 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101dc880u)(arg2, 0u);
+    t39 = (Open_9YkWndBankFP13YkWndItemCtrl((XI_GLOBAL(uint32_t, 0x10663468u)), arg2, 0u, eax, 0u, (XI_GLOBAL(uint32_t, 0x10663468u)), 0u, edx, esi, 0u), 0u);
     eax = t39;
 L_101daf5c: ;
 E_101daf5c:

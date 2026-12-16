@@ -1,17 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_decode_image_10253ae0.h"
+#include "XiPng_wraps_free_10253820.h"
 #include "png_build_grayscale_palette_102c0815.h"
 #include "png_check_signature_or_error_10253da0.h"
 #include "png_create_info_struct_102c369e.h"
 #include "png_create_read_struct_102bcc41.h"
 #include "png_destroy_read_struct_102bddd9.h"
 #include "png_do_malloc_10253740.h"
+#include "png_get_IHDR_102c2c58.h"
 #include "png_get_PLTE_102c2eff.h"
 #include "png_read_image_102bd998.h"
 #include "png_read_info_102bd021.h"
+#include "png_read_update_info_102bd4d1.h"
 #include "png_set_bgr_102c30ea.h"
 #include "png_set_read_user_transform_fn_102beb98.h"
+#include "png_set_sig_bytes_102c3521.h"
 #include "png_set_strip_16_102be319.h"
 #include "png_set_strip_alpha_102be322.h"
 #include "png_set_user_pointer_102c3b54.h"
@@ -197,6 +201,7 @@ E_10253ae0:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x10389d94u));
     xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-52)));
+
     t1 = (uint32_t)(uintptr_t)((png_create_read_struct(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10389d94u, 0u, 0u, 0u, in_eax, in_edx), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
@@ -219,7 +224,7 @@ E_10253b07:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
 
-    t4 = png_create_info_struct(XI_CAST(unsigned char *, ecx), eax, 0u, ecx, edx, edx, eax, &pnx_callee_ebp);
+    t4 = png_create_info_struct(XI_CAST(unsigned char *, ecx), eax, 0u, ecx, edi, edx, esi, edx, eax, &pnx_callee_ebp);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -232,7 +237,7 @@ E_10253b0d:
     *out_eax = t7;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-56)));
 
-    t8 = png_create_info_struct(XI_CAST(unsigned char *, ecx), t7, 0u, ecx, edx, edx, t7, &pnx_callee_ebp);
+    t8 = png_create_info_struct(XI_CAST(unsigned char *, ecx), t7, 0u, ecx, edi, edx, esi, edx, t7, &pnx_callee_ebp);
     t9 = machine_edx;
     eax = t8;
     edx = t9;
@@ -273,7 +278,7 @@ E_10253b55:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-64)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10253820u)(arg2);
+    (XiPng_wraps_free(XI_CAST(unsigned char *, ecx), arg2, ecx, arg2, esi, arg2, arg2, &pnx_callee_eax, &pnx_callee_edx), 0u);
 E_10253b5e:
     *out_ebx = xi_ld32(pnx_sp0 + (-44));
     *out_esi = xi_ld32(pnx_sp0 + (-48));
@@ -312,7 +317,7 @@ E_10253b8e:
     *out_eax = t20;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-64)));
 
-    t21 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c3521u)(t20, eax);
+    t21 = (png_set_sig_bytes(t20, eax, in_eax, 0u, 0u, in_ecx, edi, edx, esi), 0u);
     eax = t21;
 E_10253b98:
     t22 = xi_ld32(pnx_sp0 + (-12));
@@ -336,7 +341,7 @@ E_10253ba5:
     xi_st32(pnx_sp0 + (-116), (uint32_t)(t25));
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c2c58u)(t25, t24, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-36)), (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, 0u, 0u);
+    png_get_IHDR(0u, t25, t24, (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), (uint32_t)(uintptr_t)(pnx_sp0 + (-36)), (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, 0u, 0u, in_eax, in_ebp, in_ebx, in_ecx, edi, t25, esi, t25, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t26 = machine_edx;
     edx = t26;
 E_10253bc8:
@@ -546,7 +551,7 @@ E_10253cb6:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102bd4d1u)(t60, t59);
+    (png_read_update_info(XI_CAST(unsigned char *, t60), t60, t59, eax, 0u, 0u, t60, edi, edx, esi, eax, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t61 = in_ecx;
     t62 = machine_edx;
     ecx = t61;

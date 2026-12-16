@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_AddLine_10162560.h"
 #include "CTkMsgWinData_CTkMsgWinData_GetPrevString_101292e0.h"
+#include "CTkSpoolMsgBase_EnableDraw_10136560.h"
 #include "CTkSpoolMsg_EnableChatDraw_101371e0.h"
 
 void CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -232,7 +235,7 @@ E_1016260c:
 E_10162617:
                     t13 = xi_ld32(self + (32));
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                    ((uint32_t (*)(void))(uintptr_t)0x10136560u)();
+                    (CTkSpoolMsgBase_EnableDraw(0u, XI_CAST(unsigned char *, t13), eax, t13, edi, edx, in_esi, edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t14 = in_ecx;
                     ecx = t14;
                     loc_c = xi_ld32(pnx_sp0 + (-12));

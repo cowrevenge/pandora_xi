@@ -10,6 +10,7 @@
 #include "YkJpeg_MakeQt_101cf660.h"
 #include "YkJpeg_YkJpeg_Dispose_101d0880.h"
 #include "YkJpeg_YkJpeg_PutBytes_101d09e0.h"
+#include "YkJpeg_fn_101d05e0_101d05e0.h"
 #include "YkJpgBit_ctor_101d08e0.h"
 
 uint32_t YkJpeg_PrepareEncode(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -206,7 +207,7 @@ E_101d06d5:
     *out_edx = edx;
     t22 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t23 = (JpegScreenshot_PutFFThenByte(t22, 0xfeu, t22, 0xfeu), 0u);
+    t23 = (JpegScreenshot_PutFFThenByte(t22, 0xfeu, 0xfeu), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     eax = t23;
@@ -216,7 +217,7 @@ E_101d06e2:
     *out_ebx = (uint16_t)arg2;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t26 = ((uint32_t (*)(void))(uintptr_t)0x101d05e0u)();
+    t26 = (YkJpeg_fn_101d05e0(eax, 0u, ecx, edx, 0u, &pnx_callee_eax), 0u);
     t27 = in_ecx;
     eax = t26;
     ecx = t27;
@@ -249,7 +250,7 @@ E_101d0702:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d05e0u)(edi);
+    t33 = (YkJpeg_fn_101d05e0(eax, 0u, ecx, edx, 0u, &pnx_callee_eax), 0u);
     t34 = machine_edx;
     eax = t33;
     edx = t34;

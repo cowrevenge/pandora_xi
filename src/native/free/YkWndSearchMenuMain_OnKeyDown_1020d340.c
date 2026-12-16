@@ -5,7 +5,9 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FFWCaSetQueryStatus_10107e70.h"
 #include "YkWndAuctionMain_fn_1020a410_1020a410.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "YkWndSearchList_fn_10107ef0_10107ef0.h"
+#include "YkWndSearchMenuComment_Open_1020d7c0.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_10107ff0.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_a_10107fd0.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_b_10107f40.h"
@@ -13,13 +15,17 @@
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_e_10107f10.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_f_10107ed0.h"
 #include "YkWndSearchMenuZone_OpenZone_1020ee70.h"
+#include "YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist_1020f3a0.h"
+#include "YkWndSearchMenuZone_fn_1020f210_1020f210.h"
 #include "YmSePlayBeep_10037c50.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
-void YkWndSearchMenuMain_OnKeyDown(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndSearchMenuMain_OnKeyDown(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -415,7 +421,7 @@ E_1020d567:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t52 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, esi, 1u, 0u, 0u, loc_8);
+    t52 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, esi, 1u, 0u, 0u, loc_8, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), in_edi, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t53 = machine_edx;
     eax = t52;
     edx = t53;
@@ -561,7 +567,7 @@ E_1020d4e4:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t21 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020d7c0u)(1u);
+    t21 = (YkWndSearchMenuComment_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106644c4u))), 1u, 0u, 0u, machine_edx, esi, 0u), 0u);
     t22 = machine_edx;
     eax = t21;
     edx = t22;
@@ -574,7 +580,7 @@ E_1020d4f5:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020d7c0u)(0u);
+    t19 = (YkWndSearchMenuComment_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106644c4u))), 0u, 0u, 0u, machine_edx, esi, 0u), 0u);
     t20 = machine_edx;
     eax = t19;
     edx = t20;
@@ -588,7 +594,7 @@ E_1020d506:
     ecx = (XI_GLOBAL(uint32_t, 0x106644c0u));
 E_1020d510:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x1020f210u)();
+    t15 = (YkWndSearchMenuZone_fn_1020f210(XI_CAST(uint32_t *, ecx), eax, ecx, edx, esi), 0u);
     t16 = machine_edx;
     eax = t15;
     edx = t16;
@@ -613,7 +619,7 @@ E_1020d532:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1020f3a0u)(0u, 0u);
+    t11 = (YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(0u, XI_CAST(struct YkWndSearchMenuZone *, ecx), 0u, 0u, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, in_zf, eax, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t12 = machine_edx;
     eax = t11;
     edx = t12;

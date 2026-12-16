@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Chn_do_sqmoMotionDispatchByType_1027dfe0.h"
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_1027ca10.h"
+#include "sqmoMotionDispatchByType_1028d930.h"
 
 void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -40,7 +42,7 @@ double d10;
         *out_eax = t1;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028d930u)(arg2, t1, in_edi);
+        t2 = (sqmoMotionDispatchByType(arg2, arg2, eax, 0u, 0u, arg2, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax), 0u);
         t3 = machine_edx;
         eax = t2;
         edx = t3;

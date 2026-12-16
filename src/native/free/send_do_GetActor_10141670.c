@@ -5,7 +5,7 @@
 #include "CTkInspect_BeginInspect_101347b0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-void send_do_GetActor(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void send_do_GetActor(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -20,7 +20,7 @@ void send_do_GetActor(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_
     iVar1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       if (iVar1 != 0) {
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (112))) + (368)) != 1) {
-          (CTkInspect_BeginInspect(0u, 0u, 0u, 0u, 0u, in_ecx, in_edi, in_edx, in_esi, in_eax, in_ebp, in_edi, in_edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          (CTkInspect_BeginInspect(0u, 0u, 0u, 0u, 0u, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_eax, in_ebp, in_edi, in_edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
           return;
         }
         CTkInputCtrl_SetTargetActionCallBack(XI_CAST(unsigned char *, in_ecx), 269751984u, 32u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);

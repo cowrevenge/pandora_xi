@@ -4,7 +4,7 @@
 #include "KzObject_KzObject_set_parts_flag_on_1002b3f0.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-uint32_t KzObject_fn_1002c710(uint32_t *sp0, uint32_t ecx_in, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4)
+uint32_t KzObject_fn_1002c710(uint32_t ecx_in, uint32_t eax, uint32_t edx, uint32_t in_edx, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;

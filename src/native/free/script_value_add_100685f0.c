@@ -3,9 +3,11 @@
 #include "script_value_add_100685f0.h"
 #include "CMoSchedularTask_Interpret_forward_helper_shared_step_100699a0.h"
 #include "ScriptMacro_AssignTyped_10068590.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "script_value_get_int_raw_10069a20.h"
 #include "script_value_to_float_100699d0.h"
 #include "script_value_to_int_10069970.h"
+#include "script_value_to_string_10069a50.h"
 
 uint32_t script_value_add(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -184,7 +186,7 @@ L_10068675: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t52 = ((uint32_t (*)(void))(uintptr_t)0x10069a50u)();
+    t52 = script_value_to_string(XI_CAST(unsigned char *, ecx), 0u, ecx, edx, 0u);
     t53 = machine_edx;
     t54 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, &pnx_callee_st, &pnx_callee_top, 0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t52 + t54));
@@ -280,9 +282,9 @@ L_10068721: ;
     d29 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t28;
     xi_fpush(pnx_st, pnx_top, d29);
-    t30 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t30 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t31 = machine_edx;
-    t32 = ((uint32_t (*)(void))(uintptr_t)0x10069a50u)();
+    t32 = script_value_to_string(XI_CAST(unsigned char *, edi), 0u, edi, edx, 0u);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t30 + t32));
     goto L_100687fc;
 L_10068741: ;
@@ -349,7 +351,7 @@ L_100687bf: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10069a50u)();
+    t10 = script_value_to_string(XI_CAST(unsigned char *, ecx), 0u, ecx, edx, 0u);
     t11 = machine_edx;
     t12 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, &pnx_callee_st, &pnx_callee_top, 0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t10 + t12));

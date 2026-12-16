@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018dfd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_Validate64NamesOrClear_1018dfd0.h"
+#include "isalpha_1031471e.h"
 
 void TextInputFiles_Validate64NamesOrClear(unsigned char *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -36,7 +38,7 @@ unsigned af;
     ebp = arg_0x8;
     arg_0x4 = (uint32_t)(0u);
     arg_0x8 = (uint32_t)(0xffffffe9u - ebp);
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     ebx = ebp + 0x17u;
     edi = 0xffffffe9u - ebp;
@@ -48,7 +50,7 @@ L_1018e003: ;
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + esi - 0xfu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031471eu)((uint32_t)(int8_t)eax);
+    t1 = isalpha(XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)eax, edx, edx, &pnx_callee_edx);
     t2 = in_ecx;
     t3 = machine_edx;
     if (t1 == 0u)

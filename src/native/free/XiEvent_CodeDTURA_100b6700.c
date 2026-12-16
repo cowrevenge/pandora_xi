@@ -3,6 +3,7 @@
 #include "XiEvent_CodeDTURA_100b6700.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
+#include "XiEvent_lookatone_100b8810.h"
 
 void XiEvent_CodeDTURA(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
@@ -125,7 +126,7 @@ uint32_t eax;
                     t13 = machine_edx;
                     xi_st32(pnx_sp0 + (-52), (uint32_t)(t12));
                     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-40)));
-                    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100b8810u)(t12, xi_ld32(pnx_sp0 + (-48)), 6u);
+                    (XiEvent_lookatone((unsigned char *)(uintptr_t)(uintptr_t)(self), t12, xi_ld32(pnx_sp0 + (-48)), 6u, 0u), 0u);
                 }
             }
         }

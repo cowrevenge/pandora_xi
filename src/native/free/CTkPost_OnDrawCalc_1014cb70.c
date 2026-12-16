@@ -3,20 +3,30 @@
 #include "CTkPost_OnDrawCalc_1014cb70.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
+#include "CTkPost_PhaseAcceptGetWait_1014d5e0.h"
 #include "CTkPost_PhaseAcceptGet_1014d590.h"
+#include "CTkPost_PhaseAcceptWait_1014d510.h"
 #include "CTkPost_PhaseAccept_1014d4d0.h"
+#include "CTkPost_PhaseCheckPostWait_1014d220.h"
 #include "CTkPost_PhaseCheckPost_1014d1d0.h"
+#include "CTkPost_PhaseDisposeAcceptWait_1014d750.h"
 #include "CTkPost_PhaseDisposeAccept_1014d710.h"
+#include "CTkPost_PhaseDisposeClearWait_1014d810.h"
 #include "CTkPost_PhaseDisposeClear_1014d7d0.h"
 #include "CTkPost_PhaseEnd_1014d8a0.h"
+#include "CTkPost_PhaseGiveup_1014d8b0.h"
 #include "CTkPost_PhaseIntoItemPick_1014d3b0.h"
 #include "CTkPost_PhaseItemPick_1014d3f0.h"
+#include "CTkPost_PhaseRecvWait_1014d310.h"
 #include "CTkPost_PhaseRecv_1014d280.h"
+#include "CTkPost_PhaseRejectWait_1014d6b0.h"
 #include "CTkPost_PhaseReject_1014d670.h"
+#include "CTkPost_PhaseSelectWay_1014d400.h"
 #include "CTkPost_RequestExitPostMode_1014d000.h"
 #include "CTkPost_show_delivery_item_message_1014ca70.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkPost_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkPost_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -129,7 +139,7 @@ E_1014cb7b:
         d4 = xi_fpop(pnx_st, pnx_top);
         *out_edx = t3;
         xi_fpush(pnx_st, pnx_top, d4);
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t6 = machine_edx;
         xi_st32(self + (28), (uint32_t)(xi_ld32(self + (28)) - t5));
         eax = t5;
@@ -218,7 +228,7 @@ E_1014cbbd:
                 *out_ebx = ebx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, edi, machine_edx, in_esi, in_fswx, eax, edi, machine_edx, in_esi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, in_df, eax, in_ebp, ebx, ecx, edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, in_esi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                 t9 = machine_edx;
                 edx = t9;
             }
@@ -296,7 +306,7 @@ L_1014cc24: ;
 E_1014cc24:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d220u)();
+    (CTkPost_PhaseCheckPostWait((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_edx), 0u);
     t30 = machine_edx;
     edx = t30;
     goto L_1014cccd;
@@ -312,7 +322,7 @@ L_1014cc3c: ;
 E_1014cc3c:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d310u)();
+    (CTkPost_PhaseRecvWait((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t28 = machine_edx;
     edx = t28;
     goto L_1014cccd;
@@ -335,7 +345,7 @@ L_1014cc5a: ;
 E_1014cc5a:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d400u)();
+    (CTkPost_PhaseSelectWay((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
     t25 = machine_edx;
     edx = t25;
     goto L_1014cccd;
@@ -351,7 +361,7 @@ L_1014cc6c: ;
 E_1014cc6c:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d510u)();
+    (CTkPost_PhaseAcceptWait((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t23 = machine_edx;
     edx = t23;
     goto L_1014cccd;
@@ -367,7 +377,7 @@ L_1014cc7e: ;
 E_1014cc7e:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d5e0u)();
+    (CTkPost_PhaseAcceptGetWait((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t21 = machine_edx;
     edx = t21;
     goto L_1014cccd;
@@ -383,7 +393,7 @@ L_1014cc90: ;
 E_1014cc90:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d6b0u)();
+    (CTkPost_PhaseRejectWait((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_edx), 0u);
     t19 = machine_edx;
     edx = t19;
     goto L_1014cccd;
@@ -399,7 +409,7 @@ L_1014cca2: ;
 E_1014cca2:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d750u)();
+    (CTkPost_PhaseDisposeAcceptWait((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t17 = machine_edx;
     edx = t17;
     goto L_1014cccd;
@@ -415,7 +425,7 @@ L_1014ccb4: ;
 E_1014ccb4:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d810u)();
+    (CTkPost_PhaseDisposeClearWait((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     edx = t15;
     goto L_1014cccd;
@@ -432,7 +442,7 @@ E_1014ccc6:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x1014d8b0u)();
+    (CTkPost_PhaseGiveup((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
     t13 = machine_edx;
     edx = t13;
     goto L_1014cccd;

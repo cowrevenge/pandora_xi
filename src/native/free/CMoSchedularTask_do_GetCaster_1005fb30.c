@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoSchedularTask_do_GetCaster_1005fb30.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "fn_10026e90_10026e90.h"
 
 uint32_t CMoSchedularTask_do_GetCaster(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -97,7 +98,7 @@ L_1005fb67: ;
     xi_stf32(pnx_sp0 + (-8), (float)((float)d6));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t7 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
     t8 = machine_edx;
     if (t7 == 0u)
     {
@@ -219,7 +220,7 @@ L_1005fb67: ;
             else
             {
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                t9 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t9 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
                 t10 = xi_ld32(pnx_sp0 + (-16));
                 xi_st32(XI_PTR(unsigned char *, t9) + (228), (uint32_t)(t10));
                 t11 = xi_ld32(pnx_sp0 + (-12));
@@ -228,7 +229,7 @@ L_1005fb67: ;
                 xi_st32(XI_PTR(unsigned char *, t9) + (236), (uint32_t)(t12));
                 xi_st32(XI_PTR(unsigned char *, t9) + (240), (uint32_t)(0x3f800000u));
                 *out_edx = 0x3f800000u;
-                t13 = ((uint32_t (*)(void))(uintptr_t)0x1003b6d0u)();
+    t13 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, &pnx_callee_edx));
                 t14 = in_ecx;
                 t15 = machine_edx;
                 xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));

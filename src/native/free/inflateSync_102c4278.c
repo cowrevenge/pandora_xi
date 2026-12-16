@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c4278.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "inflateSync_102c4278.h"
+#include "inflateReset_102c3d20.h"
 
-uint32_t inflateSync(unsigned char *self, uint32_t sp0, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t inflateSync(unsigned char *self, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -114,7 +115,7 @@ const unsigned char *arg_slot = pnx_sp0 + (4);
     uint32_t saved_ebx_local = xi_ld32(self + (20));
 
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102c3d20u)((uint32_t)(uintptr_t)(self));
+    inflateReset((uint32_t)(uintptr_t)(self), eax);
 
     eax = xi_ld32(self + (28));
     xi_st32(self + (8), (uint32_t)(saved_edi_local));

@@ -4,6 +4,8 @@
 #include "SqScriptRead_ReadBlock_1028a110.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqshCurvesNew_10299f00.h"
+#include "sqshPointsNew_10299e60.h"
+#include "sqshTriStripNew_10299c50.h"
 
 uint32_t sqshBuildSQO(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -190,7 +192,7 @@ E_10299bfa:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
 
-    t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10299c50u)(esi, ebx);
+    t14 = sqshTriStripNew(0u, esi, ebx, ebx, ecx, in_edi, edx, esi, in_ebp, ebx, in_edi, edx, esi, esi, ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t14;
 E_10299c01:
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
@@ -204,7 +206,7 @@ E_10299c0b:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10299e60u)(esi, ebx);
+    t15 = sqshPointsNew(0u, esi, ebx, ebx, ecx, in_edi, edx, esi, ebx, in_edi, edx, esi, esi, ebx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t15;
 E_10299c12:
     *out_ebx = xi_ld32(pnx_sp0 + (-12));

@@ -10,9 +10,11 @@
 #include "KzOSM_fn_1002f130_1002f130.h"
 #include "KzOSM_fn_1002f1a0_1002f1a0.h"
 #include "Model_BeginOffscreenPass_10033800.h"
+#include "Model_EndOffscreenPassBindTextures_10033a70.h"
 #include "Model_SkinVerticesCpu_1002f1d0.h"
 #include "ProjTex_BeginPass_10025330.h"
 #include "ProjTex_EndPass_100255c0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CYyModelDt_SkinAndDrawV2(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -2031,7 +2033,7 @@ E_1002eb74:
         t292 = xi_ld32(pnx_sp0 + (-64));
         xi_st32(pnx_sp0 + (-100), (uint32_t)(t292));
         xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10033a70u)(t292);
+        Model_EndOffscreenPassBindTextures(0u, XI_CAST(unsigned char *, arg2 + 0x48u), t292, eax, arg2 + 0x48u, arg2, esi, eax, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
         t293 = machine_edx;
         edx = t293;
 E_1002eb85:
@@ -2225,7 +2227,7 @@ E_1002e171:
                 d93 = xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x104571dau)) * (double)xi_ldf32(pnx_sp0 + (-28)));
                 xi_fpush(pnx_st, pnx_top, d93);
                 xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-                t94 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t94 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t95 = machine_edx;
                 eax = t94;
                 edx = t95;
@@ -2244,7 +2246,7 @@ E_1002e198:
                 d97 = xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x104571d9u)) * (double)xi_ldf32(pnx_sp0 + (-28)));
                 xi_fpush(pnx_st, pnx_top, d97);
                 xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-                t98 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t98 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t99 = in_ecx;
                 t100 = machine_edx;
                 eax = t98;
@@ -2264,7 +2266,7 @@ E_1002e1c1:
                 d102 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(t101, 0u) * (double)xi_ldf32(pnx_sp0 + (-28)));
                 xi_fpush(pnx_st, pnx_top, d102);
                 xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-                t103 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t103 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 eax = t103;
 E_1002e1e6:
                 if (eax > 0xffu)
@@ -2320,7 +2322,7 @@ E_1002e254:
                 *out_edx = edx;
                 xi_fpush(pnx_st, pnx_top, d111);
                 xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-                t112 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t112 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t113 = machine_edx;
                 eax = t112;
                 edx = t113;
@@ -2515,7 +2517,7 @@ E_1002e3ba:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, d131);
     xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-    t132 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t132 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t133 = machine_edx;
     eax = t132;
     edx = t133;
@@ -3376,7 +3378,7 @@ E_1002f07f:
         t424 = xi_ld32(pnx_sp0 + (-64));
         xi_st32(pnx_sp0 + (-100), (uint32_t)(t424));
         xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-96)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10033a70u)(t424);
+        Model_EndOffscreenPassBindTextures(0u, XI_CAST(unsigned char *, arg2 + 0x48u), t424, eax, arg2 + 0x48u, edx, esi, eax, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
 E_1002f090:
         loc_48 = xi_ld32(pnx_sp0 + (-72));
     }

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_set_tRNS_102c88a1.h"
 #include "png_free_data_102c379b.h"
+#include "png_malloc_102c43fc.h"
 
 void png_set_tRNS(unsigned char *self, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -10,6 +11,7 @@ void png_set_tRNS(unsigned char *self, uint32_t arg5, uint32_t arg1, uint32_t ar
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -48,7 +50,7 @@ uint32_t eax;
                 t2 = in_ecx;
                 t3 = machine_edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
-                t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c43fcu)(arg1, 0x100u, arg1);
+                t4 = png_malloc(t2, XI_CAST(unsigned char *, arg1), 0x100u, arg1, machine_eax, 0u, 0u, t2, 0u, t3, 0u, 0u, t3, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t5 = in_ecx;
                 t6 = machine_edx;
                 t7 = arg_0x10;

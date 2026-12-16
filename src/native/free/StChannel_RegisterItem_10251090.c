@@ -4,9 +4,22 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 #include "Mdl_UpdateEntryFlags_1026f9c0.h"
+#include "StChannel_do_sqTimerNow_1026f0a0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
+#include "mdlChannelLinkToCamera_1026efd0.h"
+#include "mdlChannelRegister_1026ef20.h"
 
-uint32_t StChannel_RegisterItem(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StChannel_RegisterItem(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -93,7 +106,7 @@ E_102510ae:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1026ef20u)(t2, eax);
+    t3 = mdlChannelRegister(t2, eax, ecx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t4 = in_ecx;
     t5 = machine_edx;
     eax = t3;
@@ -127,7 +140,7 @@ E_102510f6:
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t13));
         *out_eax = t13;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t14 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1026efd0u)(t13, eax);
+        t14 = mdlChannelLinkToCamera(0u, XI_CAST(unsigned char *, ecx), t13, eax, in_eax, in_ebx, ecx, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t15 = machine_edx;
         eax = t14;
         edx = t15;
@@ -144,7 +157,7 @@ E_102510e2:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t10));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1026f0a0u)(t10, t9, 0u);
+        t11 = StChannel_do_sqTimerNow(0u, XI_CAST(unsigned char *, t9), t10, t9, 0u, in_eax, in_ebp, in_ebx, t9, edi, t10, esi, in_ebp, in_ebx, edi, t10, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t12 = machine_edx;
         eax = t11;
         edx = t12;
@@ -180,7 +193,7 @@ E_1025114f:
             xi_st32(XI_PTR(unsigned char *, edi) + (172), (uint32_t)(t23));
             xi_fpush(pnx_st, pnx_top, d24);
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t25 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             eax = t25;
 E_10251168:
             xi_st32(XI_PTR(unsigned char *, edi) + (152), (uint32_t)(eax * 2u));

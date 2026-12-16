@@ -41,7 +41,7 @@ E_10200080:
 E_10200092:
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x7au));
     xi_st32(pnx_sp0 + (-180), xi_ld32(pnx_sp0 + (-132)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
 E_1020009f:
     *out_esi = xi_ld32(pnx_sp0 + (-132));
     return;

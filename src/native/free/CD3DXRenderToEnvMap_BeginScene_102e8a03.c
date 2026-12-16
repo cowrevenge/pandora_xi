@@ -147,6 +147,7 @@ E_102e8a90:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     t27 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
+
     t28 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t27) + (100))))(t25, t26, t25, t25, t24, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u)));
     t29 = machine_edx;
     eax = t28;
@@ -179,6 +180,7 @@ E_102e8ae5:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     t42 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
+
     t43 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t42) + (104))))(t40, t41, t40, t40, t39, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u)));
     t44 = machine_edx;
     eax = t43;
@@ -274,6 +276,7 @@ E_102e8a33:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     t9 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
+
     t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (80))))(t7, t8, t7, t7, t6, 1u, t5, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u)));
     t11 = machine_edx;
     eax = t10;
@@ -305,6 +308,7 @@ E_102e8a4f:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     t16 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (0));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
+
     t17 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t16) + (80))))(t14, t15, t14, t14, t13, 0u, t12, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u)));
     t18 = machine_edx;
     eax = t17;

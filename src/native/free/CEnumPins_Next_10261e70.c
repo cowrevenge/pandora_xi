@@ -3,6 +3,7 @@
 #include "CEnumPins_Next_10261e70.h"
 #include "CBaseList_AddTailI_10269cb0.h"
 #include "CBaseList_FindI_10269bd0.h"
+#include "CEnumPins_Refresh_10261ff0.h"
 
 uint32_t CEnumPins_Next(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -50,7 +51,7 @@ L_10261e98: ;
         ecx = t4;
         edx = t5;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10261ff0u)(arg1);
+        (CEnumPins_Refresh(arg1, in_eax, in_ecx, edx, &pnx_callee_eax), 0u);
     }
     if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) - xi_ld32(XI_PTR(unsigned char *, arg1) + (4))) >= (int32_t)arg2)
     {

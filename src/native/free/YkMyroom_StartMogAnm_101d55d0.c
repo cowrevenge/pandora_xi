@@ -6,11 +6,16 @@
 #include "YkMyroom_set_moogle_flag_100a17f0.h"
 #include "YmScheduler_IsLoadedSchedulerMoving_10062ed0.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
+#include "system_message_decode_and_put_100a1860.h"
 
-void YkMyroom_StartMogAnm(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_StartMogAnm(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -62,7 +67,7 @@ L_101d560b: ;
         *out_ecx = arg1;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1860u)(0x50u);
+        t3 = (system_message_decode_and_put(0u, 0x50u, in_df, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t4 = in_ecx;
         t5 = machine_edx;
         eax = t3;
@@ -88,7 +93,7 @@ L_101d560b: ;
             esi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (160));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0xbf8u, 0x6e69616du, esi, esi, edx, 0xbf8u, &pnx_callee_eax, &pnx_callee_edx);
+            t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0xbf8u, 0x6e69616du, esi, esi, 0u, 0u, edx, esi, edx, 0xbf8u, &pnx_callee_eax, &pnx_callee_edx);
             t10 = in_ecx;
             t11 = machine_edx;
             if ((uint8_t)t9 == 0u)

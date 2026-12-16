@@ -5,6 +5,7 @@
 #include "png_crc_read_102c4595.h"
 #include "png_error_102bc97e.h"
 #include "png_get_uint_32_102c453c.h"
+#include "png_set_IHDR_102c80a9.h"
 
 void png_handle_IHDR(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -267,7 +268,7 @@ E_102c4a98:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c80a9u)(esi, arg2, t22, t21, edx, ecx, loc_8, t20, ebx);
+    (png_set_IHDR(0u, XI_CAST(unsigned char *, ecx), esi, arg2, t22, t21, edx, ecx, loc_8, t20, ebx, cf, machine_eax, in_ebp, ebx, ecx, edi, edx, esi, of, ebx, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_102c4ad3:
     *out_ebx = xi_ld32(pnx_sp0 + (-28));
     *out_esi = xi_ld32(pnx_sp0 + (-32));

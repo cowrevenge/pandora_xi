@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ab880.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDancerActor_CXiDancerActor_SetAnglesWrapped_100ab880.h"
+#include "XiAtelBuff_CopyAllSPos_100929a0.h"
 #include "fn_10026e90_10026e90.h"
 
 void XiDancerActor_CXiDancerActor_SetAnglesWrapped(struct XiDancerActor *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
@@ -46,7 +47,7 @@ double d10;
         xi_st32(XI_PTR(unsigned char *, ecx) + (60), (uint32_t)(t2));
         *out_eax = t2;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t3 = ((uint32_t (*)(void))(uintptr_t)0x100929a0u)();
+        t3 = (XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, ecx), eax, 0u, 0u, ecx, 0u, edx, 0u, 0u), 0u);
         eax = t3;
     }
     *out_eax = eax;

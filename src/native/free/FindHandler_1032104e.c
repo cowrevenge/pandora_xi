@@ -536,7 +536,7 @@ E_1032118f:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
 
-    (CatchIt(0u, XI_CAST(unsigned char *, ecx), esi, t71, t70, t69, t68, t67, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, ebp, ebx, edi, edx, esi, esi, t71, t69, t68, t67, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))), ebx, t65, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CatchIt(0u, XI_CAST(unsigned char *, ecx), esi, t71, t70, t69, t68, t67, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, eax, ebp, ebx, edi, edx, esi, esi, t71, t69, t68, t67, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))), ebx, t65, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t72 = in_ecx;
     t73 = machine_edx;
     ecx = t72;

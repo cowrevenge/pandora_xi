@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10034620.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Skel_LoadBoneRotTrans_10034620.h"
+#include "KzFQuat_KzFQuat_mul_10032b50.h"
+#include "KzFQuat_KzFQuat_normalize_10032da0.h"
 #include "KzFQuat_fn_10032a70_10032a70.h"
 #include "KzObject_SetPosFromVec_10028200.h"
 #include "MathVector_Nop_100279a0.h"
@@ -98,7 +100,7 @@ L_1003465a: ;
             t6 = 0x1045f030u + ebx * 0x34u;
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
             xi_st32(pnx_sp0 + (120), xi_ld32(pnx_sp0 + (-128)));
-            t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10032b50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)));
+            t7 = (KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, t6), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-96)), 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
             xi_st32(XI_PTR(unsigned char *, t6) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))));
             t8 = xi_ld32(XI_PTR(unsigned char *, t7) + (4));
             xi_st32(XI_PTR(unsigned char *, t6) + (4), (uint32_t)(t8));
@@ -110,7 +112,7 @@ L_1003465a: ;
             *out_edx = t9;
             t11 = (KzFQuat_fn_10032a70(), 0u);
             t12 = machine_edx;
-            ((uint32_t (*)(void))(uintptr_t)0x10032da0u)();
+            (KzFQuat_KzFQuat_normalize(XI_CAST(struct KzFQuat *, t6), 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
             t13 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
             xi_st32(pnx_sp0 + (-108), (uint32_t)(t13));
             t14 = xi_ld32(XI_PTR(unsigned char *, edi) + (16));

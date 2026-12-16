@@ -3,6 +3,7 @@
 #include "recv_0x0E6_ballista_100a21c0.h"
 #include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddMsg_10129de0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "recv_0x0E6_ballista_inner_step_100a23a0.h"
 
@@ -150,7 +151,7 @@ E_100a2259:
     *out_edx = t12;
     xi_fpush(pnx_st, pnx_top, d13);
     xi_st32(pnx_sp0 + (540), xi_ld32(pnx_sp0 + (-536)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = in_edx;
     xi_st32(pnx_sp0 + (-540), (uint32_t)(t14));
@@ -181,7 +182,7 @@ E_100a22b1:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (532), xi_ld32(pnx_sp0 + (-532)));
-    t22 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xdfu, 0u, edx, 0xdfu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t22 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xdfu, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xdfu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t23 = in_edx;
     *out_esi = in_esi;
     *out_edx = t23;

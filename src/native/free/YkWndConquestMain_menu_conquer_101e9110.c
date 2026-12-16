@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndConquestMain_menu_conquer_101e9110.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "YkWndConquestData_Open_101e8500.h"
 #include "YkWndConquestMain_Close_101e6ca0.h"
 
 void YkWndConquestMain_menu_conquer(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
@@ -45,7 +46,7 @@ uint32_t cf;
     if ((XI_GLOBAL(uint32_t, 0x10663648u)) != 0u)
     {
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e8500u)(0u);
+        t1 = YkWndConquestData_Open(0u, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
         if (t1 != 0u)
         {
             edi = t1;

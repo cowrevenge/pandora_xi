@@ -4,6 +4,8 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_GetMoveMode_100844e0.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 
 void XiSkeletonActor_GetMoveVectorRatio(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -294,7 +296,7 @@ E_100c89fa:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(eax);
+    t23 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, eax));
     t24 = machine_edx;
     eax = t23;
     edx = t24;
@@ -313,7 +315,7 @@ E_100c8a0d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(eax);
+    t27 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), eax));
     t28 = machine_edx;
     eax = t27;
     edx = t28;
@@ -399,7 +401,7 @@ E_100c8a95:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t35 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(eax);
+    t35 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, eax));
     t36 = machine_edx;
     eax = t35;
     edx = t36;
@@ -418,7 +420,7 @@ E_100c8aa8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t39 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(eax);
+    t39 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), eax));
     t40 = machine_edx;
     eax = t39;
     edx = t40;

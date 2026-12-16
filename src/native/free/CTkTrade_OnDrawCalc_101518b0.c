@@ -1,15 +1,25 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101518b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTrade_OnDrawCalc_101518b0.h"
+#include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
+#include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuCtrlData_SetCursolShape_1011aaf0.h"
+#include "CTkMenuCtrlData_SetCursol_10118db0.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
+#include "CTkTrade_RequestExitTradeMode_10151d90.h"
 #include "CTkTrade_TradeCancel_10151340.h"
+#include "get_font_by_index_101c8c30.h"
 
-void CTkTrade_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkTrade_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -111,6 +121,7 @@ E_101518bd:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
+
     t1 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10152490u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6cu), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
@@ -128,6 +139,7 @@ E_101518cf:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+
     t4 = (uint32_t)(uintptr_t)(CTkTrade_TradeCancel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax));
     t5 = machine_edx;
     eax = t4;
@@ -137,7 +149,7 @@ E_101518d8:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10151d90u)();
+    t6 = CTkTrade_RequestExitTradeMode(edx, edx, &pnx_callee_edx);
     t7 = machine_edx;
     eax = t6;
     edx = t7;
@@ -185,7 +197,7 @@ E_1015190b:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
 
-            t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8c30u)(loc_1c);
+            t8 = (get_font_by_index(loc_1c, &pnx_callee_eax), 0u);
             t9 = machine_edx;
             eax = t8;
             edx = t9;
@@ -237,7 +249,7 @@ E_1015194c:
                     xi_st32(pnx_sp0 + (-20), (uint32_t)(9u));
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
 
-                    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10118db0u)(9u, 1u);
+                    (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), 9u, 1u, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, edx, in_esi, 9u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t13 = machine_edx;
                     edx = t13;
                     loc_c = xi_ld32(pnx_sp0 + (-12));
@@ -292,7 +304,7 @@ E_101519a9:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e260u)(ecx, eax, 0u, 0u);
+        (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), ecx, eax, 0u, 0u, eax, machine_edx, &pnx_callee_eax), 0u);
         t18 = machine_edx;
         edx = t18;
 E_101519ba:
@@ -309,7 +321,7 @@ E_101519d7:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-            t20 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
+            t20 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), eax, machine_edx, &pnx_callee_eax), 0u);
             t21 = machine_edx;
             eax = t20;
             edx = t21;
@@ -380,7 +392,7 @@ E_10151a3f:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    t28 = ((uint32_t (*)(void))(uintptr_t)0x10151d90u)();
+    t28 = CTkTrade_RequestExitTradeMode(edx, edx, &pnx_callee_edx);
     t29 = machine_edx;
     eax = t28;
     edx = t29;
@@ -397,7 +409,7 @@ E_101519bc:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(0u, 0u);
+    (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 0u, eax, (XI_GLOBAL(uint32_t, 0x10578204u)), edx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t19 = machine_edx;
     edx = t19;
     goto L_101519cb;

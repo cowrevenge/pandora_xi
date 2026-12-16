@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3a60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiLiftActor_SetLift_100c3a60.h"
+#include "Mem_AllocObject_10028640.h"
 #include "SqsSePlay_10072290.h"
 #include "VCalibrate2_fn_1017acd0_1017acd0.h"
 #include "VCalibrate2_fn_1017ad10_1017ad10.h"
@@ -147,7 +148,7 @@ double d10;
         t22 = machine_edx;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t20 << 6u));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-        t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t20 << 6u, 4u);
+        t23 = Mem_AllocObject(XI_CAST(unsigned char *, t21), t20 << 6u, 4u, t22, t22, &pnx_callee_edx);
         t24 = machine_edx;
         xi_st32(self + (1480), (uint32_t)(t23));
         if (t23 == 0u)

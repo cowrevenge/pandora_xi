@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aea30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshCurves_shared_step_102aea30.h"
+#include "game_in_file_sqshCurves_shared_step_102aea30.h"
 
 void game_in_file_sqshCurves_shared_step(uint32_t arg3, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -84,7 +87,7 @@ L_102aea86: ;
     xi_st32(XI_PTR(unsigned char *, ecx * 4u + t14), (uint32_t)(t13));
     xi_st32(XI_PTR(unsigned char *, esi * 4u + t14), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102aea30u)(edi, ecx, esi - 1u);
+    (game_in_file_sqshCurves_shared_step(ecx, edi, ecx, esi - 1u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t16 = xi_ld32(XI_PTR(unsigned char *, edi) + (100));
     t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (104));
     arg_0x4 = (uint32_t)(t17);

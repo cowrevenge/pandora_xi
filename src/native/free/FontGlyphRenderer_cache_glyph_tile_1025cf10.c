@@ -4,13 +4,17 @@
 #include "FontGlyphCache_find_oldest_tile_1025d650.h"
 #include "FontGlyphCache_render_glyph_tile_1025d3d0.h"
 #include "FontGlyphCache_tile_rect_1025d690.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t FontGlyphRenderer_cache_glyph_tile(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 120;
@@ -235,7 +239,7 @@ L_1025d10c: ;
         *out_edx = t47;
         d49 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)xi_ldf32(self + (12)));
         xi_fpush(pnx_st, pnx_top, d49);
-        t50 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t50 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t51 = in_edx;
         t52 = xi_ld32(pnx_sp0 + (-56));
         arg_0x4 = (uint32_t)(t33 + t50);

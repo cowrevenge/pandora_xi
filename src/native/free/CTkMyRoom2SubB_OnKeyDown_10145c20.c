@@ -68,6 +68,7 @@ E_10145c55:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+
     t2 = (uint32_t)(uintptr_t)((send_sendpost_command((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t3 = machine_edx;
     eax = t2;
@@ -80,6 +81,7 @@ E_10145c5d:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+
     t4 = (uint32_t)(uintptr_t)((send_mailbox_command((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u));
     t5 = machine_edx;
     eax = t4;

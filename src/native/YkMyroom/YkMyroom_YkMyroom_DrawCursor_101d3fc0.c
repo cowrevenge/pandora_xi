@@ -4,6 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "YkMyroom_draw_cursor_model_101c8da0.h"
 #include "YmMenuShape_Draw_1011fb60.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkMyroom_YkMyroom_DrawCursor(uint32_t pnx_entry, struct YkMyroom *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -116,7 +117,7 @@ E_101d4008:
         *out_ecx = t8;
         *out_edx = t9;
         xi_fpush(pnx_st, pnx_top, d10);
-        t11 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t12 = in_ecx;
         t13 = in_edx;
         t14 = (self->field_0x858);

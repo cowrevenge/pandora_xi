@@ -3,17 +3,21 @@
 #include "XiSkeletonActor_WalkEffect_100d63f0.h"
 #include "CMoGeneratorClone_CreateInstance_100536c0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
+#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
 #include "YmGenerater_create_elem_task_100531d0.h"
 #include "YmResource_AddRef_10071e90.h"
 
-void XiSkeletonActor_WalkEffect(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiSkeletonActor_WalkEffect(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[80];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
@@ -128,7 +132,7 @@ E_100d6460:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (uint32_t)(uintptr_t)(CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 1u, in_ebp, in_ebx, edi, edx, esi, in_ebp, edi, edx, esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t6 = (uint32_t)(uintptr_t)(CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 1u, eax, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, edx, esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         t7 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, t6) + (100), (uint32_t)(uintptr_t)(self));
         *out_edx = t7;
@@ -145,11 +149,11 @@ E_100d6490:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t10 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, esi), eax, in_ebp, in_ebx, esi, edi, edx, esi, in_fswx, eax, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t10 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, esi), in_df, eax, in_ebp, in_ebx, esi, edi, edx, esi, in_fswx, eax, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t11 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, esi) + (208), (uint32_t)(0x461c4000u));
         xi_st32(XI_PTR(unsigned char *, esi) + (200), (uint32_t)(0u));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x100496f0u)(0u);
+        Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, esi), 0u, t10, in_ebp, in_ebx, esi, edi, machine_edx, esi, in_fswx, t10, in_ebp, in_ebx, edi, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         xi_st32(XI_PTR(unsigned char *, esi) + (200), (uint32_t)(0x461c4400u));
     }
 E_100d64c9:

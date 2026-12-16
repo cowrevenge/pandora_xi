@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b5f70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeCalibrateEntityPos_100b5f70.h"
+#include "VCalibrate2_fn_10181290_10181290.h"
+#include "VCalibrate2_fn_10181300_10181300.h"
 #include "XiAtelBuff_ReqExecHitCheck_1008f2a0.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
@@ -176,7 +178,7 @@ E_100b60ca:
                         *out_eax = t25;
                         *out_edx = t24;
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                        t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10181300u)(t26, t25, t24, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+                        t27 = (VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t26, t25, t24, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (XI_GLOBAL(uint32_t, 0x10631f24u)), 0u, edx, esi, edx, t25, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
                         t28 = machine_edx;
                         if ((uint8_t)t27 != 1u)
                         {
@@ -209,7 +211,7 @@ E_100b6078:
                         *out_eax = t18;
                         *out_edx = t20;
                         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-                        t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10181290u)(t20, t19, t18, 0x42480000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+                        t21 = (VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t20, t19, t18, 0x42480000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), t19, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
                         t22 = machine_edx;
                         if ((uint8_t)t21 != 1u)
                         {

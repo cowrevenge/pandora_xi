@@ -2,16 +2,22 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgx_do_sqgxColor_102a28e0.h"
 #include "SqgxContext_SetPerspective_10283c30.h"
+#include "sqDrawableDraw_10285870.h"
 #include "sqgxColor_10283350.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxMatrixCamera_10283d80.h"
 #include "sqgxMatrixShape_10283e20.h"
 #include "sqgxTextureClear_10282050.h"
+#include "sqgxTextureDraw_102821b0.h"
 
 void sqgx_do_sqgxColor(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[160];
@@ -151,7 +157,7 @@ E_102a2997:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-80)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10284b40u)(0u, 0u);
+    (sqgxContext_SelectShaderMode(0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t19 = in_ecx;
     ecx = t19;
 E_102a29a0:
@@ -186,7 +192,7 @@ E_102a29ea:
         xi_st32(pnx_sp0 + (-64), (uint32_t)(t23));
         *out_ecx = t23;
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t23);
+        (sqDrawableDraw(XI_CAST(unsigned char *, t23), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         t24 = in_ecx;
         ecx = t24;
 E_102a29fc:
@@ -209,7 +215,7 @@ E_102a2a0f:
     *out_ecx = ecx;
     *out_edx = t26;
     xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-40)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102821b0u)(t26, 1u, xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)));
+    (sqgxTextureDraw(0u, t26, 1u, xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), edi, edx, esi, ebx, edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t27 = in_ecx;
     t28 = in_edx;
     ecx = t27;

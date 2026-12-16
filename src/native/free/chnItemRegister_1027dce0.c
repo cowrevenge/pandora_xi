@@ -6,10 +6,12 @@
 #include "SqChannelMotion_CreateWithOwner_102960c0.h"
 #include "SqgxVertexShaderRelease_GetFloat20_10284f40.h"
 #include "fn_10312090_10312090.h"
+#include "sqTimerNow_102750b0.h"
 
 uint32_t chnItemRegister(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -44,7 +46,7 @@ double d10;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t1 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t2 = in_ecx;
     t3 = machine_edx;
     t4 = arg_0x8;
@@ -104,7 +106,7 @@ double d10;
     }
     *out_eax = eax;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-16)));
-    t22 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t22 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (132), (uint32_t)(t22 - ebp));
     t23 = (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0xffffff00u) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) | 0x10u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t23));

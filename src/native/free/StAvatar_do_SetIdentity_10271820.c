@@ -3,14 +3,18 @@
 #include "StAvatar_do_SetIdentity_10271820.h"
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 #include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
+#include "game_in_file_sqshDraw_shared_step_1028bbf0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sqgxContext_BatchIndices_1028a820.h"
 #include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxMatrixShape_10283e20.h"
+#include "sqgxMatrixUpdate_10284430.h"
 #include "sqgxShapeBegin_1028b000.h"
 
 void StAvatar_do_SetIdentity(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -18,8 +22,12 @@ void StAvatar_do_SetIdentity(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax,
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 144;
@@ -440,7 +448,7 @@ E_10271b1f:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
-    t71 = ((uint32_t (*)(void))(uintptr_t)0x10284430u)();
+    t71 = (sqgxMatrixUpdate(0u, eax, 0u, 0u, ecx, 0u, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t72 = in_ecx;
     t73 = in_edx;
     eax = t71;
@@ -476,7 +484,7 @@ E_10271b3a:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-100)));
-    t80 = (sqgxShapeBegin(0u, 0u, eax, 0u, 0u, ecx, 0u, edx, esi, 0u, 0u, 0u, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t80 = (sqgxShapeBegin(0u, 0u, eax, 0u, 0u, ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t81 = in_ecx;
     t82 = in_edx;
     eax = t80;
@@ -501,5 +509,5 @@ E_10271b4a:
     *out_esi = xi_ld32(pnx_sp0 + (-68));
     *out_edi = xi_ld32(pnx_sp0 + (-72));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
+    game_in_file_sqshDraw_shared_step(eax, 0u, ecx, 0u, edx, esi); return;
 }

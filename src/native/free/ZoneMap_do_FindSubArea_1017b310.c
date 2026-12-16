@@ -3,10 +3,17 @@
 #include "ZoneMap_do_FindSubArea_1017b310.h"
 #include "VCalibrate2_fn_10181aa0_10181aa0.h"
 #include "XiZone_FindSubArea_101889c0.h"
+#include "XiZone_fn_10188e00_10188e00.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
-void ZoneMap_do_FindSubArea(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void ZoneMap_do_FindSubArea(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 108;
@@ -81,7 +88,7 @@ E_1017b310:
     d8 = (double)xi_ldf32(self + (234528));
     xi_fpush(pnx_st, pnx_top, d8);
     xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-68)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t10 = in_edx;
     eax = t9;
     edx = t10;
@@ -153,7 +160,7 @@ E_1017b423:
             xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
             xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10188e00u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0u);
+            (XiZone_fn_10188e00(0u, XI_CAST(struct XiZone *, eax), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0u, eax, edx, in_esi, in_fswx, in_esi, (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_1017b430:
             t22 = arg_0x4;
             xi_st32(XI_PTR(unsigned char *, edi) + (64), (uint32_t)(t22));

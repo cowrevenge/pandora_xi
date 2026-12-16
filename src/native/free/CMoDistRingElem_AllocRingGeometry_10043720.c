@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDistRingElem_AllocRingGeometry_10043720.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CMoDistMorphElem_ValidateMorphData_10042d00.h"
 #include "Gfx_CalcFVFStride_1006a560.h"
+#include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 #include "RegisterWithProcessor_10045d40.h"
 #include "StateBlock_ApplyTSS_1006af90.h"
@@ -273,7 +275,7 @@ E_100438ca:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b6u);
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-60)));
-    t20 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10042d00u)(t19, t18, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u));
+    t20 = (uint32_t)(uintptr_t)(CMoDistMorphElem_ValidateMorphData(0u, t19, t18, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u, ebx, ecx, edi, edx, esi, in_fswx, ebx, esi, t18, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t21 = in_ecx;
     t22 = machine_edx;
     if ((uint8_t)t20 == 0u)
@@ -361,7 +363,7 @@ E_1004394b:
             *out_ebx = ebx;
             *out_eax = t42;
             *out_edx = t41;
-            t43 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(5u, t42, edi, t40);
+            t43 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t39), 5u, t42, edi, t40, ebp, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
             t44 = in_ecx;
             t45 = machine_edx;
             if (ebx != 1u)

@@ -87,6 +87,7 @@ E_102355f0:
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-56)));
+
     t1 = (uint32_t)(uintptr_t)((Get_Syllable_Mithra(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), af, cf, in_df, in_eax, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, of, pf, sf, zf, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u));
     t2 = in_ecx;
     t3 = machine_edx;

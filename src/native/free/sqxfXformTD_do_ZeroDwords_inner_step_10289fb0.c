@@ -3,7 +3,7 @@
 #include "sqxfXformTD_do_ZeroDwords_inner_step_10289fb0.h"
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 
-void sqxfXformTD_do_ZeroDwords_inner_step(uint32_t sp0, uint32_t param_1, uint32_t eax, uint32_t arg_0x4)
+void sqxfXformTD_do_ZeroDwords_inner_step(uint32_t param_1, uint32_t eax, uint32_t arg_0x4)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

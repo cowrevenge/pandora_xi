@@ -5,7 +5,9 @@
 #include "fn_10312fd6_10312fd6.h"
 #include "fn_1031329b_1031329b.h"
 #include "fn_103133e9_103133e9.h"
+#include "free_callnewh_1031d1ae_1031d1ae.h"
 #include "free_lock_1031d016_1031d016.h"
+#include "free_old_sbh_alloc_block_1031ca4e_1031ca4e.h"
 #include "free_old_sbh_find_block_1031c9b2_1031c9b2.h"
 #include "free_old_sbh_free_block_1031ca09_1031ca09.h"
 #include "free_old_sbh_resize_block_1031cd7a_1031cd7a.h"
@@ -14,7 +16,7 @@
 #include "free_sbh_free_block_1031b860_1031b860.h"
 #include "free_sbh_resize_block_1031c03e_1031c03e.h"
 
-uint32_t fn_10313110(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t fn_10313110(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -332,7 +334,7 @@ E_1031319c:
                 *out_ecx = arg1;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-64)));
-                t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031c03eu)(eax, arg1, esi, xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)));
+                t10 = free_sbh_resize_block_1031c03e(0u, eax, arg1, esi, xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)), edi, edx, esi, in_of, in_pf, in_sf, in_zf, arg1, 0u, esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t11 = in_ecx;
                 t12 = machine_edx;
                 if (t10 == 0u)
@@ -346,7 +348,7 @@ E_103131b0:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
-                    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031bb89u)(esi, xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)));
+                    t13 = free_sbh_alloc_block_1031bb89(esi, xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)), ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, ebx, edi, esi, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t14 = machine_edx;
                     xi_st32(pnx_sp0 + (-40), (uint32_t)(t13));
                     if (t13 == 0u)
@@ -398,7 +400,7 @@ E_103131cb:
                         *out_ecx = t20;
                         *out_edx = t21;
                         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-80)));
-                        t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031b860u)(t19, arg1, arg1, xi_ld32(pnx_sp0 + (-84)));
+                        t22 = (free_sbh_free_block_1031b860(t19, arg1, arg1, xi_ld32(pnx_sp0 + (-84)), ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, ebx, edi, edx, esi, t19, arg1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                         t23 = in_ecx;
                         t24 = machine_edx;
                         eax = t22;
@@ -488,7 +490,7 @@ E_10313222:
                     *out_ecx = t31;
                     *out_edx = t32;
                     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-76)));
-                    t34 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031b860u)(t33, arg1, xi_ld32(pnx_sp0 + (-84)), arg1);
+                    t34 = (free_sbh_free_block_1031b860(t33, arg1, xi_ld32(pnx_sp0 + (-84)), arg1, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, ebx, edi, edx, esi, t33, arg1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     t35 = in_ecx;
                     t36 = machine_edx;
                     eax = t34;
@@ -568,7 +570,7 @@ E_1031327f:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(esi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t44 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031d1aeu)(esi);
+    t44 = (free_callnewh_1031d1ae(esi, in_eax, edx, &pnx_callee_eax), 0u);
     t45 = machine_edx;
     if (t44 != 0u)
     {
@@ -719,7 +721,7 @@ E_10313326:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-72)));
-                    t55 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031ca4eu)(ebx);
+                    t55 = free_old_sbh_alloc_block_1031ca4e(XI_CAST(unsigned char *, ecx), ebx, 0u, ecx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                     t56 = machine_edx;
                     xi_st32(pnx_sp0 + (-40), (uint32_t)(t55));
                     if (t55 == 0u)
@@ -887,7 +889,7 @@ E_103133d2:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(esi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t84 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031d1aeu)(esi);
+    t84 = (free_callnewh_1031d1ae(esi, in_eax, edx, &pnx_callee_eax), 0u);
     t85 = machine_edx;
     if (t84 != 0u)
     {
@@ -960,7 +962,7 @@ E_10313423:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(esi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t90 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031d1aeu)(esi);
+    t90 = (free_callnewh_1031d1ae(esi, in_eax, edx, &pnx_callee_eax), 0u);
     t91 = machine_edx;
     if (t90 != 0u)
     {

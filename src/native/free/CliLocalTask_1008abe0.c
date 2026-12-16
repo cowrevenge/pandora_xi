@@ -11,6 +11,7 @@
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "YmScheduler_LoadAndKill_10062e80.h"
 #include "YmSoundElem_SetZoneVolume_10035f80.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
 void CliLocalTask(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -365,7 +366,7 @@ E_1008add1:
     t8 = machine_edx;
     d9 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = (XI_GLOBAL(uint32_t, 0x104804c8u)) - t10;
     t12 = (XI_GLOBAL(uint32_t, 0x104804c8u));
     XI_GLOBAL(uint32_t, 0x104804c8u) = (uint32_t)(t11);
@@ -418,7 +419,7 @@ E_1008ae39:
     t51 = machine_edx;
     d52 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d52);
-    t53 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t53 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t54 = (XI_GLOBAL(uint32_t, 0x1047d69cu)) - t53;
     t55 = (XI_GLOBAL(uint32_t, 0x1047d69cu));
     XI_GLOBAL(uint32_t, 0x1047d69cu) = (uint32_t)(t54);

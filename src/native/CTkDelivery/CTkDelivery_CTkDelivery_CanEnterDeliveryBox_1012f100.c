@@ -81,7 +81,7 @@ L_1012f168: ;
         goto L_1012f198;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x51u, 0u, edx, 0x51u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x51u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x51u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return t6 & 0xffffff00u;
 L_1012f183: ;
     if ((uint8_t)arg1 == 0u)

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemUse_UseCallBack_101f31e0.h"
 #include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
+#include "YkWndItemUse_UseCancelCallBack_101f3230.h"
 #include "YkWndItem_GetCurData_101f1120.h"
 
 void YkWndItemUse_UseCallBack(uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -83,5 +84,5 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f3230u)(eax, ecx, edx); return;
+    YkWndItemUse_UseCancelCallBack(0u, 0u, ecx, edi, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

@@ -2,11 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_DrawElement_1017c9c0.h"
 #include "KO_MapLocation_DrawBGModelMIME_1000cc00.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "KO_MapLocation_fn_1000bf30_1000bf30.h"
+#include "KO_MapLocation_fn_1000cb20_1000cb20.h"
 #include "KO_MapLocation_setup_ambient_float_10188fa0.h"
+#include "KO_MapLocation_update_weather_effect_1017a3f0.h"
 #include "Light_ApplyTimeOfDayTint_1000be50.h"
 #include "VisibleCheck_10181bb0.h"
 #include "XiZone_fn_10188b70_10188b70.h"
+#include "XiZone_fn_10188ca0_10188ca0.h"
+#include "XiZone_fn_10188e00_10188e00.h"
+#include "XiZone_fn_10189120_10189120.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void XiZone_DrawElement(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -1012,7 +1019,7 @@ E_1017d41f:
     xi_st32(pnx_sp0 + (-480), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39338u));
     xi_st32(pnx_sp0 + (-484), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39334u));
     xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10189120u)((uint32_t)(uintptr_t)(self + 0x39334u), (uint32_t)(uintptr_t)(self + 0x39338u), (uint32_t)(uintptr_t)(self + 0x3933cu), 0u);
+    (XiZone_fn_10189120(XI_CAST(struct XiZone *, ecx), (uint32_t)(uintptr_t)(self + 0x39334u), (uint32_t)(uintptr_t)(self + 0x39338u), (uint32_t)(uintptr_t)(self + 0x3933cu), 0u, edx, (uint32_t)(uintptr_t)(self + 0x39338u), (uint32_t)(uintptr_t)(self + 0x3933cu), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_1017d43b:
     t115 = xi_ld32(self + (234292));
     xi_st32(pnx_sp0 + (-472), (uint32_t)(t115));
@@ -1038,7 +1045,7 @@ E_1017d466:
     xi_st32(pnx_sp0 + (-476), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10188ca0u)((uint32_t)(uintptr_t)(self + 0x39260u), 0u);
+    (XiZone_fn_10188ca0(XI_CAST(struct XiZone *, ecx), (uint32_t)(uintptr_t)(self + 0x39260u), 0u, ebx, ecx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t119 = machine_edx;
     edx = t119;
 E_1017d46e:
@@ -1301,7 +1308,7 @@ E_1017da74:
 E_1017da7b:
         xi_st32(pnx_sp0 + (-472), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1017a3f0u)(arg2);
+        (KO_MapLocation_update_weather_effect(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_fswx, eax, edi, edx, esi, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t189 = machine_edx;
         edx = t189;
     }
@@ -1527,7 +1534,7 @@ E_1017dc92:
     xi_st32(pnx_sp0 + (-480), (uint32_t)(4u));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cb20u)(4u, 0u, t208);
+    KO_MapLocation_fn_1000cb20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 4u, 0u, t208, 0u, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
 E_1017dca5:
 L_1017ddb4: ;
 E_1017ddb4:
@@ -1868,7 +1875,7 @@ E_1017d5c1:
         xi_st32(pnx_sp0 + (-476), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    t139 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10188ca0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u), 0u));
+    t139 = (uint32_t)(uintptr_t)((XiZone_fn_10188ca0(XI_CAST(struct XiZone *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u), 0u, ebx, ecx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
         eax = t139;
 E_1017d5c9:
         xi_st32(pnx_sp0 + (-472), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u));
@@ -1923,7 +1930,7 @@ E_1017d5dc:
     xi_st32(pnx_sp0 + (-472), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-476), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39330u));
     xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10188e00u)((uint32_t)(uintptr_t)(self + 0x39330u), 0u);
+    (XiZone_fn_10188e00(0u, XI_CAST(struct XiZone *, xi_ld32(self + (233784))), (uint32_t)(uintptr_t)(self + 0x39330u), 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (233784))), edx, esi, in_fswx, esi, (uint32_t)(uintptr_t)(self + 0x39330u), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_1017d5fc:
     t143 = xi_ld32(self + (234288));
     xi_st32(pnx_sp0 + (-472), (uint32_t)(t143));
@@ -1974,7 +1981,7 @@ E_1017d951:
     xi_st32(pnx_sp0 + (-476), (uint32_t)(0x100u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(0x100u, loc_1d8);
+    (KO_MapLocation_fn_1000bd50((XI_GLOBAL(uint32_t, 0x1045666cu)), 0x100u, loc_1d8, (XI_GLOBAL(uint32_t, 0x1045666cu)), edx), 0u);
     t179 = machine_edx;
     edx = t179;
     goto L_1017d961;
@@ -2194,7 +2201,7 @@ E_1017dcf2:
     d219 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (108)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (348)));
     xi_fpush(pnx_st, pnx_top, d219);
     xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    t220 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t220 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t221 = machine_edx;
     eax = t220;
     edx = t221;
@@ -2265,7 +2272,7 @@ E_1017dd9b:
     xi_st32(pnx_sp0 + (-480), (uint32_t)(t235));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (468), xi_ld32(pnx_sp0 + (-468)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cb20u)(t235, 0u, t234);
+    KO_MapLocation_fn_1000cb20(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), t235, 0u, t234, 0u, ebx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
 E_1017ddb0:
     edi = xi_ld32(pnx_sp0 + (-428));
     goto L_1017ddb4;

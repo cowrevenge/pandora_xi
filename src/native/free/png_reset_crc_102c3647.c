@@ -10,7 +10,7 @@ void png_reset_crc(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = crc32(in_ecx, in_edx, in_eax, in_eax, in_eax, in_eax, &pnx_callee_edx);
+    uVar1 = crc32(in_ecx, in_eax, in_eax, in_eax, in_eax, &pnx_callee_edx);
       *(uint32_t *)((char *)(param_1) + 272u) = (uint32_t)(uVar1);
 ;
       return;

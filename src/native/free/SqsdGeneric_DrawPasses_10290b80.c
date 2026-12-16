@@ -8,6 +8,7 @@
 #include "Sqgx_SetParam9cc_102a3560.h"
 #include "SqsdGeneric_DrawPasses_shared_step_10282de0.h"
 #include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
+#include "sqDrawableDraw_10285870.h"
 #include "sqgxBlendAdd_102826e0.h"
 #include "sqgxBlendLin_10282a50.h"
 #include "sqgxBlendOff_10283240.h"
@@ -407,7 +408,7 @@ L_10290d1b: ;
         *out_ecx = t33;
         *out_edx = arg2;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0)));
+        (sqDrawableDraw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         t34 = in_ecx;
         t35 = in_edx;
         ecx = t34;
@@ -481,7 +482,7 @@ L_10290d1b: ;
         *out_edx = t51;
         t52 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t52);
+        (sqDrawableDraw(XI_CAST(unsigned char *, t52), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         t53 = in_ecx;
         t54 = in_edx;
         ecx = t53;
@@ -560,7 +561,7 @@ L_10290d1b: ;
         *out_edx = t74;
         t75 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-60)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t75);
+        (sqDrawableDraw(XI_CAST(unsigned char *, t75), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         t76 = in_ecx;
         t77 = in_edx;
         ecx = t76;
@@ -629,7 +630,7 @@ L_10290d1b: ;
         *out_edx = t97;
         t98 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
-        t99 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t98);
+        t99 = (sqDrawableDraw(XI_CAST(unsigned char *, t98), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         t100 = in_ecx;
         t101 = in_edx;
         xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));
@@ -723,7 +724,7 @@ L_10290f74: ;
         *out_edx = arg2;
         t126 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-52)));
-        t127 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10285870u)(t126);
+        t127 = (sqDrawableDraw(XI_CAST(unsigned char *, t126), eax, ecx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
         t128 = in_ecx;
         t129 = in_edx;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(1u));

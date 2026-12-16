@@ -20,7 +20,7 @@ uint32_t ecx;
     arg_0x4 = (uint32_t)(t3);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t3;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (44))))(t2, ecx, t3); return;
 L_10117f2c: ;
     return;
 }

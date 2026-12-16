@@ -7,6 +7,8 @@
 uint32_t CTkTrade_SetTrade(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -87,7 +89,7 @@ E_101511e3:
 E_101511e8:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ebb00u)(0u, arg3, 0u);
+    t3 = gcItemTradeMyListSet(0u, 0u, arg3, 0u, eax, in_ebx, ecx, edx, eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t3;
 L_101512dc: ;
 E_101512dc:
@@ -158,7 +160,7 @@ E_101512a5:
 E_101512bf:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ebb00u)(arg1, 0u, loc_14);
+            t6 = gcItemTradeMyListSet(0u, arg1, 0u, loc_14, eax, in_ebx, ecx, edx, eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
             eax = t6;
         }
         else
@@ -167,7 +169,7 @@ E_101512bf:
 E_101512b2:
             *out_eax = arg3;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ebb00u)(arg1, arg3, loc_14);
+            t5 = gcItemTradeMyListSet(0u, arg1, arg3, loc_14, eax, in_ebx, ecx, edx, eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
             eax = t5;
         }
     }
@@ -178,7 +180,7 @@ E_101512b2:
 E_10151298:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ebb00u)(arg1, arg3, loc_14);
+        t4 = gcItemTradeMyListSet(0u, arg1, arg3, loc_14, eax, in_ebx, ecx, edx, eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
         eax = t4;
     }
     goto L_101512dc;
@@ -190,7 +192,7 @@ L_101512c9: ;
 E_101512c9:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100ebb00u)(0u, 0u, loc_4);
+    t7 = gcItemTradeMyListSet(0u, 0u, 0u, loc_4, eax, in_ebx, ecx, edx, eax, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     eax = t7;
     goto L_101512dc;
     return eax;

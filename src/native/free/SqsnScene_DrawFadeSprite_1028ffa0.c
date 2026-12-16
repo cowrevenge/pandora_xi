@@ -1,11 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028ffa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_DrawFadeSprite_1028ffa0.h"
+#include "SqsnScene_do_sqgxZMask_10280e00.h"
 #include "sqgxTextureDecal_10281c70.h"
+#include "sqgxTextureDraw_102821b0.h"
 #include "sqgxTextureSet_10281c40.h"
+#include "sqgxZTest_10282370.h"
 
-void SqsnScene_DrawFadeSprite(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void SqsnScene_DrawFadeSprite(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -45,7 +57,7 @@ uint32_t eax;
     }
 E_1028ffa0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10282370u)(0u);
+    (sqgxZTest(0u, in_ecx, in_edx), 0u);
 E_1028ffa8:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (96));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
@@ -55,7 +67,7 @@ E_1028ffa8:
     t3 = arg_0x4;
     t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2204));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102821b0u)(t1, 0u);
+    t5 = (sqgxTextureDraw(0u, t1, 0u, eax, in_ebx, ecx, in_edi, edx, esi, in_ebx, in_edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     eax = t5;
@@ -87,7 +99,7 @@ E_1028ffc8:
 E_1028ffcf:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280e00u)(0u, 0u, 0x100u, 0x100u, 0u, 0u, 0xffffffffu, 0xffffffffu);
+    t14 = (SqsnScene_do_sqgxZMask(XI_CAST(unsigned char *, edx), ecx, 0u, 0u, 0x100u, 0x100u, 0u, 0u, 0xffffffffu, 0xffffffffu, 0u, edx, esi, edx, 0u, 0x100u, 0x100u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t15 = in_ecx;
     t16 = machine_edx;
     eax = t14;
@@ -98,7 +110,7 @@ E_1028ffec:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-48)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102821b0u)(esi, 1u, 0u, 0u, 0x100u);
+    t17 = (sqgxTextureDraw(0u, esi, 1u, 0u, 0u, 0x100u, in_edi, edx, esi, in_ebx, in_edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     eax = t17;
@@ -109,6 +121,6 @@ E_1028fff4:
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10282370u)(eax, ecx, edx); return;
+    sqgxZTest(ecx, ecx, edx); return;
     return;
 }

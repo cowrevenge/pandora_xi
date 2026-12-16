@@ -164,7 +164,7 @@ E_101bb718:
     xi_st32(pnx_sp0 + (-92), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x218u));
     xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    FsWordCompletion_AddItem((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), (uint32_t)(uintptr_t)(self + 0x218u), 0x13u, edx, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
+    FsWordCompletion_AddItem((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), (uint32_t)(uintptr_t)(self + 0x218u), 0x13u, 0u, edx, 0u, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-80));
     *out_edi = xi_ld32(pnx_sp0 + (-84));
     return (xi_ld32(self + (536)) & 0xffffff00u) | (int32_t)xi_ld32(self + (536)) >= 0;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1017c820.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_fn_1017c820_1017c820.h"
+#include "KO_fn_1017c820_1017c820.h"
 
 void KO_fn_1017c820(struct KO *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0xc)
 {
@@ -47,7 +48,7 @@ L_1017c87f: ;
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(arg2 + eax));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1017c820u)(arg1, arg2, arg2 + eax);
+        (KO_fn_1017c820(XI_PTRP(struct KO *, self), arg1, arg2, arg2 + eax, edx, arg2 + eax), 0u);
         t3 = machine_edx;
         edx = t3;
     }

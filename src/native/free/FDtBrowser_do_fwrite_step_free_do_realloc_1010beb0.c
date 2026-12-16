@@ -1,12 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010beb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtBrowser_do_fwrite_step_free_do_realloc_1010beb0.h"
+#include "FDtBrowser_do_IsDone_1010c190.h"
+#include "FDtBrowser_do__InputCB_shared_step_1010bda0.h"
 #include "FDtBrowser_do_text_ctor_1010c000.h"
+#include "fn_1010c7c0_1010c7c0.h"
 
-void FDtBrowser_do_fwrite_step_free_do_realloc(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FDtBrowser_do_fwrite_step_free_do_realloc(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -65,7 +72,7 @@ uint32_t eax;
 E_1010beb0:
     t1 = arg_0xc;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010c7c0u)(0u, 8u);
+    t2 = fn_1010c7c0(0u, XI_CAST(unsigned char *, t1), 0u, 8u, in_df, eax, ebp, in_ebx, t1, edi, in_edx, esi, in_ebx, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t3 = machine_edx;
     if (t2 != 0u)
     {
@@ -91,7 +98,7 @@ E_1010bef0:
         xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(0xff000101u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010c7c0u)(0u, 0x18u);
+        t4 = fn_1010c7c0(0u, XI_CAST(unsigned char *, edi), 0u, 0x18u, in_df, eax, ebp, in_ebx, edi, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t5 = machine_edx;
         arg_0xc = (uint32_t)(t4);
         if (t4 == 0u)
@@ -106,7 +113,7 @@ E_1010bef0:
 E_1010bf0e:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010c7c0u)(0u, 8u);
+            t6 = fn_1010c7c0(0u, XI_CAST(unsigned char *, arg2), 0u, 8u, in_df, eax, ebp, in_ebx, arg2, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (8))) + (4)) + 1u;
             xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (8))) + (4), (uint32_t)(t7));
             if (t6 == 0u)
@@ -162,18 +169,18 @@ E_1010bf70:
 E_1010bf73:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t11 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg4, arg1 + 8u);
+            t11 = FDtBrowser_do__InputCB_shared_step(0u, arg4, arg1 + 8u, in_df, eax, in_ebx, ecx, edi, edx, esi, in_zf, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             xi_st32(XI_PTR(unsigned char *, arg_0xc) + (4), (uint32_t)(t11));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg4, arg1 + 0x18u);
+            t12 = FDtBrowser_do__InputCB_shared_step(0u, arg4, arg1 + 0x18u, in_df, eax, in_ebx, ecx, edi, edx, esi, in_zf, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             xi_st32(XI_PTR(unsigned char *, arg_0xc) + (8), (uint32_t)(t12));
             *out_edx = arg1 + 0x10u;
-            t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010bda0u)(arg4, arg1 + 0x10u);
+            t13 = FDtBrowser_do__InputCB_shared_step(0u, arg4, arg1 + 0x10u, in_df, eax, in_ebx, ecx, edi, edx, esi, in_zf, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t14 = machine_edx;
             xi_st32(XI_PTR(unsigned char *, arg_0xc) + (12), (uint32_t)(t13));
             *out_edx = t14;
     t15 = (uint32_t)(uintptr_t)((FDtBrowser_do_text_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, ebp, 0u, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
             t16 = machine_edx;
-            t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1010c190u)(arg1, edi, arg4);
+    t17 = (uint32_t)(uintptr_t)((FDtBrowser_do_IsDone((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, ebp, 0u, (uint32_t)(uintptr_t)(self), edi, t16, esi, 0u, t16, arg1, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
             t18 = machine_edx;
             eax = t17;
             edx = t18;
@@ -182,7 +189,7 @@ E_1010bf73:
 E_1010bfcd:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-        t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1010c7c0u)(0u, 4u);
+        t19 = fn_1010c7c0(0u, XI_CAST(unsigned char *, edi), 0u, 4u, in_df, eax, ebp, in_ebx, edi, edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         if (t19 != 0u)
         {
             eax = t19;

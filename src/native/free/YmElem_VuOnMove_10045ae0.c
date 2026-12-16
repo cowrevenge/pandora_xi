@@ -1,13 +1,24 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10045ae0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmElem_VuOnMove_10045ae0.h"
+#include "CMoElem_AdvanceTimer_10044ae0.h"
+#include "ElemFog_UpdateTransform_10044d40.h"
+#include "YmElem_ComputeViewDepthKey_10044f10.h"
+#include "YmElem_YmElem_BuildDrawMatrixAndTest_10045920.h"
+#include "YmElem_YmElem_update_life_fade_100458f0.h"
 #include "YmElem_fn_10047450_10047450.h"
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
 
-uint32_t YmElem_VuOnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmElem_VuOnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -60,7 +71,7 @@ double d12;
     }
 E_10045ae0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10044ae0u)();
+    t1 = (uint32_t)(uintptr_t)(CMoElem_AdvanceTimer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_zf, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t2 = machine_edx;
     if ((uint8_t)t1 == 0u)
     {
@@ -105,7 +116,7 @@ E_10045b16:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x10044f10u)();
+    t3 = (uint32_t)(uintptr_t)((YmElem_ComputeViewDepthKey(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_fswx, edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t4 = machine_edx;
     d5 = (double)xi_ldf32(self + (312));
     if (d5 == (double)(XI_GLOBAL(uint32_t, 0x103295d8u)))
@@ -120,7 +131,7 @@ E_10045b16:
 E_10045b30:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x10044d40u)();
+    t6 = (uint32_t)(uintptr_t)((ElemFog_UpdateTransform(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, eax, in_ebp, in_edi, machine_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
         t7 = machine_edx;
         *out_edx = t7;
     t8 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx));
@@ -165,7 +176,7 @@ E_10045b42:
 E_10045b97:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t22 = ((uint32_t (*)(void))(uintptr_t)0x10045920u)();
+    t22 = (uint32_t)(uintptr_t)(YmElem_YmElem_BuildDrawMatrixAndTest(0u, (struct YmElem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, machine_edx, in_esi, in_fswx, eax, machine_edx, in_esi, &pnx_callee_edx, &pnx_callee_esi));
         t23 = machine_edx;
         if ((uint8_t)t22 == 0u)
         {
@@ -179,7 +190,7 @@ E_10045b97:
 E_10045ba2:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t24 = ((uint32_t (*)(void))(uintptr_t)0x100458f0u)();
+    t24 = (uint32_t)(uintptr_t)((YmElem_YmElem_update_life_fade((struct YmElem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u));
             t25 = machine_edx;
             eax = t24;
             edx = t25;

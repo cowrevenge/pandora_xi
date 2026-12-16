@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b5c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeSetEventPos_100b5c50.h"
+#include "VCalibrate2_fn_10181290_10181290.h"
+#include "VCalibrate2_fn_10181300_10181300.h"
 #include "XiAtelBuff_ReqExecHitCheck_1008f2a0.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_update_event_position_10092f90.h"
@@ -115,7 +117,7 @@ E_100b5d4f:
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(t14));
                 *out_eax = t14;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10181300u)(t14, loc_8, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+                t15 = (VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t14, loc_8, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (XI_GLOBAL(uint32_t, 0x10631f24u)), 0u, edx, 0u, edx, loc_8, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
                 eax = t15;
             }
             else
@@ -134,7 +136,7 @@ E_100b5d1b:
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(t12));
                 *out_eax = t12;
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10181290u)(t12, loc_8, edx, 0x42480000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+                t13 = (VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t12, loc_8, edx, 0x42480000u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), loc_8, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
                 eax = t13;
             }
 E_100b5d7c:

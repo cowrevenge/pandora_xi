@@ -11,6 +11,7 @@
 #include "app_get_bg_width_10015680.h"
 #include "camera_manager_get_current_camera_10015250.h"
 #include "flare_draw_pieces_1003ebf0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "occlusion_query_entry_1006c280.h"
 
 void YmLfdElem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -568,7 +569,7 @@ E_10054ca7:
                     *out_edx = edx;
                     xi_fpush(pnx_st, pnx_top, x1);
                     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                    t104 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t104 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t105 = in_ecx;
                     t106 = machine_edx;
                     eax = t104;
@@ -598,7 +599,7 @@ E_10054cdb:
                     *out_edx = edx;
                     xi_fpush(pnx_st, pnx_top, x1);
                     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                    t109 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t109 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t110 = machine_edx;
                     eax = t109;
                     edx = t110;
@@ -625,7 +626,7 @@ E_10054d10:
                     *out_ecx = ecx;
                     xi_fpush(pnx_st, pnx_top, x1);
                     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                    t113 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t113 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t114 = in_ecx;
                     eax = t113;
                     ecx = t114;
@@ -654,7 +655,7 @@ E_10054d43:
                     *out_edx = edx;
                     xi_fpush(pnx_st, pnx_top, x0);
                     xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-                    t117 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t117 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t118 = in_ecx;
                     t119 = machine_edx;
                     eax = t117;

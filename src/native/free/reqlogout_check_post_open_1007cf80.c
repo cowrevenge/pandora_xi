@@ -40,7 +40,7 @@ uint32_t eax;
     }
     edx = t2;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x54u, 0u, edx, 0x54u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x54u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x54u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return (t3 & 0xffffff00u) | 1u;
 L_1007cfa3: ;
     if ((XI_GLOBAL(uint32_t, 0x10578450u)) == 0u) goto L_1007cfc6;
@@ -56,7 +56,7 @@ L_1007cfa3: ;
     }
     edx = t5;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x55u, 0u, edx, 0x55u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t6 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x55u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x55u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return (t6 & 0xffffff00u) | 1u;
 L_1007cfc6: ;
     return eax & 0xffffff00u;

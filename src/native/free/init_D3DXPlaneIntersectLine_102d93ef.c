@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d93ef.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "init_D3DXPlaneIntersectLine_102d93ef.h"
+#include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t *sp0, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10)
+uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -12,7 +17,7 @@ uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t *sp0, uint32_
     /* 102d93ef: push 1
        102d93f1: call 0x102e7670
        The callee ends in ret 4, so it is stdcall with one stack argument. */
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102e7670u)(1u);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 102d93f6: jmp dword ptr [0x103cc468]
        Tail call through an import slot.  The target is a stdcall Windows API

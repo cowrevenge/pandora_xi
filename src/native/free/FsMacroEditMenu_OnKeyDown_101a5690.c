@@ -396,7 +396,7 @@ E_101a5779:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t30 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t29, 0u, edi, edx, in_esi, in_fswx, t29, edi, edx, in_esi, t29, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t30 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t29, 0u, in_df, t29, in_ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), edi, edx, in_esi, in_fswx, of, pf, sf, zf, t29, edi, edx, in_esi, t29, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t31 = machine_edx;
     eax = t30;
     edx = t31;
@@ -423,7 +423,7 @@ E_101a579c:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t25 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t24, 0u, edi, edx, in_esi, in_fswx, eax, edi, edx, in_esi, t24, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t25 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t24, 0u, in_df, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), edi, edx, in_esi, in_fswx, of, pf, sf, zf, eax, edi, edx, in_esi, t24, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t26 = machine_edx;
     eax = t25;
     edx = t26;
@@ -498,7 +498,7 @@ E_101a57f4:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t12 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, edi), t11, 0u, edi, t11, in_esi, in_fswx, eax, edi, t11, in_esi, t11, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t12 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, edi), t11, 0u, in_df, eax, in_ebp, ebx, edi, edi, t11, in_esi, in_fswx, of, pf, sf, zf, eax, edi, t11, in_esi, t11, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t13 = machine_edx;
     eax = t12;
     edx = t13;

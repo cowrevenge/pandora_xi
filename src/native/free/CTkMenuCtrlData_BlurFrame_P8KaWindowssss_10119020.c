@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuCtrlData_BlurFrame_P8KaWindowssss_10119020.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CTkMenuCtrlData_BlurFrame_P8KaWindowssss(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -53,7 +54,7 @@ double d10;
     *out_edx = t3;
     d6 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d5);
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = in_edx;
     d10 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_ldf32(pnx_sp0 + (-4)));
@@ -64,7 +65,7 @@ double d10;
     *out_edx = t9;
     d12 = xi_fr(pnx_fcw, (double)(int32_t)t11 * (double)xi_as_f32(arg_0x4));
     xi_fpush(pnx_st, pnx_top, d12);
-    t13 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t14 = in_edx;
     xi_st16(self + (60), (uint16_t)((uint16_t)t13));
     t15 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t4) + (4));
@@ -72,14 +73,14 @@ double d10;
     *out_ecx = t15;
     d16 = xi_fr(pnx_fcw, (double)(int32_t)t15 * d5);
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t18 = in_ecx;
     xi_st16(self + (62), (uint16_t)((uint16_t)t17));
     t19 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t4) + (6));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t19));
     d20 = xi_fr(pnx_fcw, (double)(int32_t)t19 * (double)xi_as_f32(arg_0x4));
     xi_fpush(pnx_st, pnx_top, d20);
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t21 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st16(self + (64), (uint16_t)((uint16_t)t21));
     return;
 L_101190ce: ;

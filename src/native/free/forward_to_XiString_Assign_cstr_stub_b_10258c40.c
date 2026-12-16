@@ -3,7 +3,7 @@
 #include "forward_to_XiString_Assign_cstr_stub_b_10258c40.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-uint32_t forward_to_XiString_Assign_cstr_stub_b(unsigned char *self, uint32_t sp0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t forward_to_XiString_Assign_cstr_stub_b(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t adjusted_self = 0u;
     unsigned char pnx_frame[72];

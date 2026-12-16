@@ -3,14 +3,18 @@
 #include "sqMemRealloc_10275eb0.h"
 #include "SqMem_ClassifyBlock_10275310.h"
 #include "SqMem_FindArena_10275690.h"
+#include "SqMem_HexDump_102755e0.h"
+#include "sqMemFree_10276110.h"
+#include "sqMemPoolAlloc_10275da0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqMemRealloc(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[96];
+    unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
 uint32_t eax;
@@ -110,7 +114,7 @@ E_10275ebd:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10275da0u)(in_eax, (uint32_t)(uintptr_t)(self), in_edx));
+    return (uint32_t)(uintptr_t)(sqMemPoolAlloc(0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (12))), 0u, in_eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)));
 L_10275ed1: ;
 E_10275ed1:
     if ((arg2 & 0xfffffff0u) == arg2)
@@ -227,7 +231,7 @@ E_10275f76:
 E_10275f7b:
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102755e0u)(ebp, 0x100u);
+    (SqMem_HexDump(ebp, 0x100u, machine_eax, ebx, in_ecx, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx), 0u);
 E_10275f86:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -371,7 +375,7 @@ E_102760b5:
 ;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10276110u)(t32, arg3, arg4);
+    sqMemFree(t32, arg3, arg4, 0u, eax, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 E_102760d3:
     XI_GLOBAL(uint32_t, 0x103b2848u) = (uint32_t)(0xabbadabau);
 ;

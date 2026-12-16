@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e7010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "friend_switch_routine_100e7010.h"
+#include "gcFriendSortFunc_100e6da0.h"
 
-void friend_switch_routine(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4)
+void friend_switch_routine(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -32,35 +34,35 @@ uint32_t eax;
 L_100e7021: ;
     arg_0x4 = (uint32_t)(0x100e70b0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e702e: ;
     arg_0x4 = (uint32_t)(0x100e7120u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e703b: ;
     arg_0x4 = (uint32_t)(0x100e70d0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e7048: ;
     arg_0x4 = (uint32_t)(0x100e7140u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e7055: ;
     arg_0x4 = (uint32_t)(0x100e71b0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e7062: ;
     arg_0x4 = (uint32_t)(0x100e71f0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e706f: ;
     arg_0x4 = (uint32_t)(0x100e71d0u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e707c: ;
     arg_0x4 = (uint32_t)(0x100e7240u);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100e6da0u)(eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    gcFriendSortFunc((uint32_t)(uintptr_t)(self), in_edx, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, &pnx_callee_edx); return;
 L_100e7089: ;
     return;
 }

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027a270.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmdModel_FreeItems_1027a270.h"
+#include "SqObject_Release_10285760.h"
 #include "sqMemFree_10276110.h"
 
 void SqmdModel_FreeItems(uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4)
@@ -40,7 +41,7 @@ L_1027a27c: ;
             ecx = t2;
             xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
             xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)));
+            (SqObject_Release((uint32_t)(uintptr_t)(pnx_sp0 + (4)), edx, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (4)), &pnx_callee_ecx, &pnx_callee_edx), 0u);
             xi_st32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (96))), (uint32_t)(0u));
         }
     }
@@ -68,7 +69,7 @@ L_1027a2b9: ;
                     ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (32));
                     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                    ((uint32_t (*)(uint32_t))(uintptr_t)0x10285760u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)));
+                    (SqObject_Release((uint32_t)(uintptr_t)(pnx_sp0 + (4)), edx, edx, (uint32_t)(uintptr_t)(pnx_sp0 + (4)), &pnx_callee_ecx, &pnx_callee_edx), 0u);
                 }
                 else
                 {

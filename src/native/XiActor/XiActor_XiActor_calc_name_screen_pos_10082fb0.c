@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_XiActor_calc_name_screen_pos_10082fb0.h"
 #include "KzObject_SetPosFromVec_10028200.h"
+#include "KzObject_fn_10027d10_10027d10.h"
 #include "Mat4_TransformCoordInPlace_10028320.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -9,6 +10,7 @@
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "app_get_projection_matrix_10015270.h"
 #include "app_get_view_matrix_10015220.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t XiActor_XiActor_calc_name_screen_pos(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -177,7 +179,7 @@ E_1008302c:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(eax));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(eax);
+    (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), eax, 0u, 0u, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t20 = machine_edx;
     edx = t20;
 E_10083036:
@@ -214,7 +216,7 @@ E_10083067:
     d26 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-80)) * (double)(XI_GLOBAL(uint32_t, 0x1032d3d8u)));
     xi_fpush(pnx_st, pnx_top, d26);
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t27 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t27 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t28 = in_ecx;
     t29 = machine_edx;
     eax = t27;
@@ -227,7 +229,7 @@ E_10083076:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, d30);
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t31 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t31 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t32 = in_ecx;
     t33 = machine_edx;
     eax = t31;
@@ -239,7 +241,7 @@ E_1008308b:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, d34);
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t35 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t35 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t36 = machine_edx;
     eax = t35;
     edx = t36;

@@ -3,7 +3,7 @@
 #include "YkWndPartyLeader1_fn_10206330_10206330.h"
 #include "YkWndPartyLeader1_fn_10202d30_10202d30.h"
 
-uint32_t YkWndPartyLeader1_fn_10206330(struct YkWndPartyLeader1 *self, uint32_t arg, uint32_t sp0, uint32_t ecx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t YkWndPartyLeader1_fn_10206330(struct YkWndPartyLeader1 *self, uint32_t arg, uint32_t ecx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

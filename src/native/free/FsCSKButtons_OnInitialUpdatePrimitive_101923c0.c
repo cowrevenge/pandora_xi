@@ -8,7 +8,7 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "FsCSKLogic_initialUpdate_10190bb0.h"
 
-void FsCSKButtons_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+void FsCSKButtons_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -65,7 +65,7 @@ L_101923c9: ;
     t4 = in_ecx;
     t5 = machine_edx;
     t6 = (t4 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (20));
-    (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t6, 0u, in_edi, machine_edx, esi, in_fswx, (uint32_t)(uintptr_t)(xi_ld32(self + (24))), in_edi, machine_edx, esi, t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t6, 0u, in_df, (uint32_t)(uintptr_t)(xi_ld32(self + (24))), in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (8))), in_edi, machine_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, (uint32_t)(uintptr_t)(xi_ld32(self + (24))), in_edi, machine_edx, esi, t6, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (20)) == 0xau)
     {
         edx = xi_ld32(self + (24));

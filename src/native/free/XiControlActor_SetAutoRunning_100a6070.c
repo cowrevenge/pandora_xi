@@ -55,7 +55,7 @@ uint32_t eax;
         edx = t6;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t7 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x41u, 0u, edx, 0x41u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        t7 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x41u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x41u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t8 = in_edx;
         eax = t7;
         edx = t8;

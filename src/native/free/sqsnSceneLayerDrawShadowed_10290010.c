@@ -1,9 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10290010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsnSceneLayerDrawShadowed_10290010.h"
+#include "SqShadowVolumeDraw_ContainsInt_102a2180.h"
+#include "SqsnScene_DrawFadeSprite_1028ffa0.h"
+#include "sqgxMatrixCamera_10283d80.h"
+#include "sqrdCamera_Apply_10291200.h"
+#include "sqsnPlanarShadowDraw_102a2550.h"
 
-void sqsnSceneLayerDrawShadowed(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqsnSceneLayerDrawShadowed(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -104,11 +118,11 @@ E_10290010:
     t2 = arg_0x8;
     t3 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10291200u)(t1);
+    (sqrdCamera_Apply(t1, eax, ecx, edx), 0u);
     t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (24)) + xi_ld32(XI_PTR(unsigned char *, t2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, t3) + (72)) + 8u)) * 0xcu + 4u));
     *out_ecx = t4;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)(t4);
+    (sqgxMatrixCamera(t4, eax, ecx, edx), 0u);
     t5 = in_ecx;
     if (xi_ld32(XI_PTR(unsigned char *, t2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, t3) + (72)) + 4u)) != 0u)
     {
@@ -130,7 +144,7 @@ E_10290084:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a2550u)(esi, edi);
+            (sqsnPlanarShadowDraw(0u, esi, edi, ebx, in_ecx, edi, in_edx, esi, in_fswx, ebp, ebx, edi, esi, esi, edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             t6 = in_ecx;
             t7 = in_edx;
             ecx = t6;
@@ -347,7 +361,7 @@ E_1029024f:
                             *out_ecx = ecx;
                             *out_edx = edx;
                             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                            t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a2180u)(edi, ebx);
+                            t26 = (SqShadowVolumeDraw_ContainsInt(edi, ebx, &pnx_callee_eax), 0u);
                             t27 = in_ecx;
                             t28 = in_edx;
                             if (t26 != 0u)
@@ -356,7 +370,7 @@ E_1029024f:
                                 edx = t28;
 E_1029025d:
                                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                                ((uint32_t (*)(uint32_t))(uintptr_t)0x10291200u)(loc_4);
+                                (sqrdCamera_Apply(loc_4, eax, ecx, edx), 0u);
                                 t29 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (24)) + xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, esi) + (72)) + 8u)) * 0xcu + 4u));
                                 *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
                                 *out_ecx = t29;
@@ -364,7 +378,7 @@ E_1029025d:
                                 t30 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
                                 t31 = xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, esi) + (72)) + 8u));
                                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
-                                t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)(t29);
+                                t32 = (sqgxMatrixCamera(t29, eax, ecx, edx), 0u);
                                 t33 = in_ecx;
                                 t34 = in_edx;
                                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-4)));
@@ -404,7 +418,7 @@ E_102902b6:
 E_102902c2:
             *out_ebp = ebp;
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x1028ffa0u)(esi);
+            (SqsnScene_DrawFadeSprite(0u, esi, ebx, in_ecx, edi, edx, esi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }
     }
 E_102902cb:

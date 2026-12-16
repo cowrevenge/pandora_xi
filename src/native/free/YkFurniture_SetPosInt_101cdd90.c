@@ -12,11 +12,14 @@
 #include "YkFurniture_YkFurniture_get_fourth_actor_model_101cda30.h"
 #include "YkFurniture_YkFurniture_get_second_actor_model_101cda00.h"
 #include "fn_10026e90_10026e90.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkFurniture_SetPosInt(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -103,21 +106,21 @@ double d11;
         *out_edx = t10;
         d11 = xi_fr(pnx_fcw, (double)(int32_t)arg3 - (double)xi_ldf32(XI_PTR(unsigned char *, t8) + (4)));
         xi_fpush(pnx_st, pnx_top, d11);
-        t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t13 = in_ecx;
         t14 = machine_edx;
         *out_ecx = t13;
         *out_edx = t14;
         d15 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x10 - (double)xi_ldf32(XI_PTR(unsigned char *, t8) + (8)));
         xi_fpush(pnx_st, pnx_top, d15);
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t17 = in_ecx;
         t18 = machine_edx;
         arg_0x10 = (uint32_t)(t16);
         *out_edx = t18;
         d19 = xi_fr(pnx_fcw, (double)(int32_t)arg2 - (double)xi_ldf32(XI_PTR(unsigned char *, t8) + (0)));
         xi_fpush(pnx_st, pnx_top, d19);
-        t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t21 = machine_edx;
         arg_0x4 = (uint32_t)(t20);
         t22 = arg_0x4;

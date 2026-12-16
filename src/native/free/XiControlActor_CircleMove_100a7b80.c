@@ -668,7 +668,7 @@ E_100a7f6b:
     xi_st32(pnx_sp0 + (-156), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-152)));
-    t114 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, eax, (uint32_t)(uintptr_t)(self), eax));
+    t114 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t)(uintptr_t)(self), eax));
     eax = t114;
 E_100a7f73:
     if ((uint8_t)eax != 0u) goto L_100a7f85;

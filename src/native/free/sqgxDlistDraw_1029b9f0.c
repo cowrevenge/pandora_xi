@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029b9f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxDlistDraw_1029b9f0.h"
+#include "game_in_file_sqshDraw_shared_step_1028bbf0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sqgxShapeBegin_1028b000.h"
 
@@ -67,7 +68,7 @@ uint32_t eax;
     t3 = machine_edx;
     *out_ecx = t2;
     *out_edx = t3;
-    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, 0u, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t4 = in_ecx;
     t5 = machine_edx;
     if (!(xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2608)) & 1u))
@@ -201,6 +202,6 @@ L_1029ba77: ;
     }
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
+    game_in_file_sqshDraw_shared_step(eax, 0u, ecx, edi, edx, esi); return;
     return;
 }

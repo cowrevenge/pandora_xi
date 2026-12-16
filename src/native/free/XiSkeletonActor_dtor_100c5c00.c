@@ -5,6 +5,8 @@
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "CMoSchedularTask_do_Stop_100543a0.h"
 #include "CMoTask_unlink_from_list_10055250.h"
+#include "CTkInputCtrl_FreeNotice_10157660.h"
+#include "CYyModel_Destructor_1002b550.h"
 #include "MathVector_Nop_100279a0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_DeleteAttachments_10082b10.h"
@@ -13,7 +15,7 @@
 #include "YmElem_release_owned_object_1006c270.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void XiSkeletonActor_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiSkeletonActor_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
@@ -130,7 +132,7 @@ E_100c5c23:
             t3 = machine_edx;
             *out_edx = t3;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-            (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, t2), edi, in_ebp, in_ebx, t2, edi, edx, in_esi, in_pf, in_sf, in_zf, edx, in_esi, edi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+            (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, t2), edi, in_ebp, in_ebx, t2, edi, edx, in_esi, in_fswx, in_pf, in_sf, in_zf, edx, in_esi, edi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
             t4 = machine_edx;
             xi_st32(self + (1892), (uint32_t)(0u));
             edx = t4;
@@ -164,7 +166,7 @@ E_100c5c57:
                     t7 = machine_edx;
                     *out_edx = t7;
                     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-                    t8 = (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, t6), edi, in_ebp, in_ebx, t6, edi, edx, in_esi, in_pf, in_sf, in_zf, edx, in_esi, edi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+                    t8 = (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, t6), edi, in_ebp, in_ebx, t6, edi, edx, in_esi, in_fswx, in_pf, in_sf, in_zf, edx, in_esi, edi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
                     t9 = machine_edx;
                     eax = t8;
                     edx = t9;
@@ -228,7 +230,7 @@ E_100c5cae:
 E_100c5cb8:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10157660u)(0u);
+            (CTkInputCtrl_FreeNotice(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, (XI_GLOBAL(uint32_t, 0x1057876cu)), edx, edx, &pnx_callee_edx), 0u);
             t19 = machine_edx;
             edx = t19;
         }
@@ -282,7 +284,7 @@ E_100c5d12:
     *out_edx = t28;
     t29 = (uint32_t)(uintptr_t)((ActorHandle_Destructor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7a8u)), 0u));
     t30 = machine_edx;
-    t31 = ((uint32_t (*)(void))(uintptr_t)0x1002b550u)();
+    t31 = (uint32_t)(uintptr_t)((CYyModel_Destructor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), eax, t30, t30, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t32 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;

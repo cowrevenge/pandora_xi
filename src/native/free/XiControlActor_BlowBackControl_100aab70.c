@@ -11,6 +11,7 @@
 
 void XiControlActor_BlowBackControl(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[124];
@@ -140,7 +141,7 @@ E_100aac93:
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t21 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aab30u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x150u), 0x3f4f5c28u));
+    t21 = (uint32_t)(uintptr_t)(XiControlActor_XiControlActor_project_onto_plane((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x150u), 0x3f4f5c28u, 0u, 0x3f4f5c28u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
             t22 = in_ecx;
             t23 = machine_edx;
             if ((uint8_t)t21 != 0u)
@@ -247,7 +248,7 @@ E_100aac00:
             *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x150u);
             *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-28)));
-    t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100aab30u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x150u), 0x3f4f5c28u));
+    t10 = (uint32_t)(uintptr_t)(XiControlActor_XiControlActor_project_onto_plane((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x150u), 0x3f4f5c28u, 0u, 0x3f4f5c28u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
             t11 = in_ecx;
             t12 = machine_edx;
             if ((uint8_t)t10 != 0u)

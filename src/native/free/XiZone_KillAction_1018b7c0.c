@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018b7c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_KillAction_1018b7c0.h"
+#include "Scheduler_Kill_10056ef0.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-uint32_t XiZone_KillAction(unsigned char *self, uint32_t sp0, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiZone_KillAction(unsigned char *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -72,7 +76,7 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+    (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
 
     /*
        After FUN_10072fb0 returns with ret 4, the original stack is:
@@ -88,7 +92,7 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10056ef0u)(edx, arg_0xc);
+    (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, edx, &pnx_callee_edx), 0u);
 
     /*
        The original ends with ret 0xc.  The final eax and edx are

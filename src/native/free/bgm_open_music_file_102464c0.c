@@ -2,15 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "bgm_open_music_file_102464c0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "SqsIopCommandEntry_1024c080.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
 #include "fn_10312031_10312031.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t bgm_open_music_file(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t bgm_open_music_file(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -231,7 +233,7 @@ E_10246594:
         *out_edx = t16;
         t18 = (XI_GLOBAL(uint32_t, 0x106690b0u));
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
-        t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1024c080u)(7u, ebp, t17, arg3, 0u, 0u, 0u, 0u);
+        t19 = SqsIopCommandEntry(0u, 7u, ebp, t17, arg3, 0u, 0u, 0u, 0u, in_df, eax, ebx, ecx, edi, edx, esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t20 = in_ecx;
         t21 = machine_edx;
         eax = t19;

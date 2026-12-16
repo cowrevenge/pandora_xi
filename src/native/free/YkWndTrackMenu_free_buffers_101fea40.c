@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fea40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndTrackMenu_free_buffers_101fea40.h"
+#include "TargetMenu_SetText_10150ce0.h"
 #include "file_buffer_free_101c8230.h"
 #include "operator_delete_10311bf0.h"
 
@@ -8,7 +9,7 @@ void YkWndTrackMenu_free_buffers(unsigned char *self, uint32_t in_ecx, uint32_t 
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
+    unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -61,5 +62,5 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10150ce0u)(t7, t8, edx); return;
+    TargetMenu_SetText(XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), t7, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

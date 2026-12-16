@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100573e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSchedulerTask_fn_100573e0_100573e0.h"
+#include "YmSchedulerTask_fn_10057cc0_10057cc0.h"
 
 void YmSchedulerTask_fn_100573e0(struct YmSchedulerTask *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
@@ -19,7 +20,7 @@ uint32_t eax;
     self->field_0xac = (uint32_t)(0u);
 ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10057cc0u)(arg3);
+    (YmSchedulerTask_fn_10057cc0(XI_PTRP(struct YmSchedulerTask *, self), arg3, arg3), 0u);
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
     self->field_0x80 = (uint32_t)(t1);
 ;

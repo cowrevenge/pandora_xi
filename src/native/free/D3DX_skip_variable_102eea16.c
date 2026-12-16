@@ -42,7 +42,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t1);
     if (t5 != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = t2;
         esi = t3;

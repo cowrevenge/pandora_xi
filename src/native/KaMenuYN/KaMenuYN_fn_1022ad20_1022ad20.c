@@ -34,5 +34,5 @@ L_1022ad48: ;
     t3 = arg_0x4;
     arg_0x4 = (uint32_t)(t3);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    KaMenuEvitem_LBoxOnDrawCalc(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, in_edx, 0u, (uint32_t *)(uintptr_t)(out_edx)); return;
+    KaMenuEvitem_LBoxOnDrawCalc(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, in_edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t *)(uintptr_t)(out_edx)); return;
 }

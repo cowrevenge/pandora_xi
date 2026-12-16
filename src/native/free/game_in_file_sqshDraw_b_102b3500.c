@@ -4,6 +4,7 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqVec_Normalize_10274910.h"
 #include "game_in_file_sqshDraw_a_shared_step_c_1028a770.h"
+#include "game_in_file_sqshDraw_shared_step_1028bbf0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sqMemFree_10276110.h"
 #include "sq_debug_printf_102858b0.h"
@@ -284,7 +285,7 @@ E_102b35ef:
     t23 = machine_edx;
     *out_edx = t23;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
-    t24 = (sqgxShapeBegin(0u, 0u, eax, ebp, ebx, ecx, edi, edx, esi, ebp, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t24 = (sqgxShapeBegin(0u, 0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, ebp, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t25 = machine_edx;
     *out_ecx = loc_8;
     *out_edx = t25;
@@ -293,7 +294,7 @@ E_102b35ef:
     t28 = machine_edx;
     *out_ecx = t27;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-24)));
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x1028bbf0u)();
+    t29 = game_in_file_sqshDraw_shared_step(eax, ebp, ecx, edi, edx, esi);
     t30 = in_ecx;
     if ((int32_t)(ebx + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (68)))
     {

@@ -9,6 +9,7 @@
 #include "CTkMenuMng_CTkMenuMng_AddDrawMenu_1015db10.h"
 #include "CTkMenuMng_CTkMenuMng_IsAreaWindow_1015ed10.h"
 #include "CTkMenuMng_CTkMenuMng_IsEnableCreateDrawMenu_1015e0f0.h"
+#include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 #include "CTkMenuMng_GetMenuCtrlData_1015dc10.h"
 #include "CTkMenuMng_GetResourceMenu_1015e030.h"
 #include "CTkMenuMng_MenuPrimitiveLink_1015e950.h"
@@ -472,7 +473,7 @@ E_1015e505:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t48 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1015e530u)(esi);
+    t48 = (uint32_t)(uintptr_t)((CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, (struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, in_ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, in_edx, esi, eax, in_ebp, ebx, in_edi, in_edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t49 = in_edx;
     eax = t48;
     edx = t49;

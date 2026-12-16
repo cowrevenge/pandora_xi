@@ -24,7 +24,7 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         edx = in_edx;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_1021c77d;
     }
     t1 = arg_0x4;

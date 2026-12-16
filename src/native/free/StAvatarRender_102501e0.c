@@ -11,6 +11,7 @@
 #include "sqgxBlendLin_10282a50.h"
 #include "sqgxColor_10283350.h"
 #include "sqgxTextureSet_10281c40.h"
+#include "sqgxZTest_10282370.h"
 
 void StAvatarRender(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -174,7 +175,7 @@ double d35;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
             *out_ecx = t37;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-            t39 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10282370u)(0u);
+            t39 = (sqgxZTest(0u, in_ecx, t38), 0u);
             t40 = in_ecx;
             t41 = machine_edx;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -194,7 +195,7 @@ double d35;
             t44 = machine_edx;
             xi_st32(pnx_sp0 + (-68), (uint32_t)(1u));
             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-64)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10282370u)(1u);
+            (sqgxZTest(1u, in_ecx, t44), 0u);
         }
     }
     return;

@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e5c3a.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXCodecYUV_Encode_102e5c3a.h"
+#include "CD3DXCodecYUV_Fetch_102e5838.h"
 #include "CD3DXCodec_Convert_102e17b2.h"
 
-void CD3DXCodecYUV_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edx, uint32_t arg_0xc, uint32_t *out_edx)
+void CD3DXCodecYUV_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0xc, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -43,7 +46,7 @@ uint32_t eax;
     t5 = arg1 + xi_ld32(self + (4148));
     *out_edx = t3;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102e5838u)(t5, t4, t3);
+    t6 = (uint32_t)(uintptr_t)(CD3DXCodecYUV_Fetch(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, t4, t3, edi, edx, esi, in_fswx, eax, in_ebx, edi, esi, t5, t4, t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
     t7 = in_edx;
     if ((int32_t)t6 < 0)
     {

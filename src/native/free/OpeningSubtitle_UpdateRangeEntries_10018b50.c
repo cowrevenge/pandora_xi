@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10018b50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OpeningSubtitle_UpdateRangeEntries_10018b50.h"
+#include "YmMenuShape_Draw_1011fb60.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
-void OpeningSubtitle_UpdateRangeEntries(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void OpeningSubtitle_UpdateRangeEntries(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -69,10 +79,10 @@ double d1;
                     d10 = xi_fr(pnx_fcw, (double)(int32_t)t6 - xi_fr(pnx_fcw, (double)(int32_t)t7 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))));
                     xi_fpush(pnx_st, pnx_top, d10);
                     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-                    t11 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                    t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                     t12 = in_edx;
                     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-                    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011fb60u)(t11, t5, 0x80808080u, 0u, 0u);
+                    t13 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t9), t11, t5, 0x80808080u, 0u, 0u, in_ebp, in_ebx, t9, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                     eax = t13;
                     loc_4 = t7;
                 }

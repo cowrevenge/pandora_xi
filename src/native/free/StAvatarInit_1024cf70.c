@@ -3,6 +3,8 @@
 #include "StAvatarInit_1024cf70.h"
 #include "PackVec4_10274d60.h"
 #include "SceneRecord_InitRecord_102738f0.h"
+#include "StAvatarInit_step_InitDefaults_1026e420.h"
+#include "StAvatarScene_InitScene_10270b80.h"
 #include "StAvatar_InitEntriesFromTables_1024d150.h"
 #include "StAvatar_InitIndices_10250da0.h"
 #include "StAvatar_InitSlotRecord_102524d0.h"
@@ -10,10 +12,19 @@
 #include "StAvatar_SetSceneValue2_10271ca0.h"
 #include "StModelItem_Init_10252ca0.h"
 #include "scnFini_10271b60.h"
+#include "sqTimerNow_102750b0.h"
 
 uint32_t StAvatarInit(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -109,7 +120,7 @@ E_1024cf70:
     xi_st32(XI_PTR(unsigned char *, t1) + (36), (uint32_t)(0xffffffffu));
     *out_eax = 0xffffffffu;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t2 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t3 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t1) + (40), (uint32_t)(t2));
     xi_st32(XI_PTR(unsigned char *, t1) + (44), (uint32_t)(0u));
@@ -244,7 +255,7 @@ E_1024d0d7:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t33 = ((uint32_t (*)(void))(uintptr_t)0x10270b80u)();
+    t33 = StAvatarScene_InitScene(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, ebx, ecx, edi, edx, esi, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t34 = in_ecx;
     t35 = machine_edx;
     if (t33 == 0u)
@@ -301,7 +312,7 @@ E_1024d107:
     t50 = machine_edx;
     *out_ecx = t49;
     *out_edx = t50;
-    t51 = ((uint32_t (*)(void))(uintptr_t)0x1026e420u)();
+    t51 = (StAvatarInit_step_InitDefaults(t48, in_ecx, machine_edx, &pnx_callee_eax), 0u);
     t52 = in_ecx;
     t53 = machine_edx;
     if (t51 == 0u)

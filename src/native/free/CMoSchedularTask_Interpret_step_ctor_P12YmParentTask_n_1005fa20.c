@@ -3,6 +3,7 @@
 #include "CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_n_1005fa20.h"
 #include "CMoAttachments_Construct_1003b540.h"
 #include "CMoAttachments_SetCaster_1003b7b0.h"
+#include "YmTask_ctor_P12YmParentTask_10074790.h"
 
 uint32_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_n(unsigned char *self, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t machine_edx, float arg_0x10, float arg_0x14, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -25,7 +26,7 @@ double d11;
     uint32_t t8;
     uint32_t t9;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10074790u)(arg1);
+    (YmTask_ctor_P12YmParentTask((uint32_t)(uintptr_t)(self), arg1, 0u, in_edx, 0u, &pnx_callee_eax), 0u);
     t1 = machine_edx;
     *out_edx = t1;
     t2 = (uint32_t)(uintptr_t)((CMoAttachments_Construct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), 0u, 0u, &pnx_callee_eax), 0u));

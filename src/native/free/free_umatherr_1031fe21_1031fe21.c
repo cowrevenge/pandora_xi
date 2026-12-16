@@ -10,7 +10,6 @@ uint32_t free_umatherr_1031fe21(uint32_t arg7, uint32_t arg8, uint32_t arg9, uin
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_fcw = 0u;
     unsigned char pnx_frame[108];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 68;
@@ -43,7 +42,7 @@ uint32_t eax;
     edx = t2;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
-    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, arg2), arg9, 0xffffu, 0xffffu, &pnx_callee_fcw);
+    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, arg2), arg9, 0xffffu, 0xffffu, &pnx_fcw);
     t3 = in_ecx;
     t4 = machine_edx;
     *out_ecx = t3;
@@ -73,7 +72,7 @@ uint32_t eax;
 L_1031fe8c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-28)));
-    t9 = free_ctrlfp_1031ff40(XI_CAST(unsigned char *, arg2), arg9, 0xffffu, 0xffffu, &pnx_callee_fcw);
+    t9 = free_ctrlfp_1031ff40(XI_CAST(unsigned char *, arg2), arg9, 0xffffu, 0xffffu, &pnx_fcw);
     t10 = in_ecx;
     t11 = machine_edx;
     *out_edx = t11;

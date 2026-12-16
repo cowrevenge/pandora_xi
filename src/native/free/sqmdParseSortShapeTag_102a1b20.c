@@ -1,12 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a1b20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdParseSortShapeTag_102a1b20.h"
+#include "SqmdModel_AppendPair44_10279550.h"
 #include "SqmdModel_AppendPairFlagged_1027a240.h"
 #include "SqmdModel_ItemKindName_1027a1e0.h"
 #include "fn_10312031_10312031.h"
+#include "sqParserIsDelimiter_102afbc0.h"
 #include "sqScript_TokenEquals_1028a170.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdModelFindSnapByName_10279d90.h"
+#include "sqmdModel_ptr_list_append_102799e0.h"
+#include "sqmdModel_ptr_list_find_10279a80.h"
+#include "sqmdParseInt_102afcb0.h"
 
 uint32_t sqmdParseSortShapeTag(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -15,6 +20,8 @@ uint32_t sqmdParseSortShapeTag(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[412];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 372;
@@ -156,7 +163,7 @@ E_102a1b20:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-268));
     xi_st32(pnx_sp0 + (-344), xi_ld32(pnx_sp0 + (-276)));
 
-    t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-268)));
+    t1 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-268)), in_eax, &pnx_callee_eax);
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -207,7 +214,7 @@ E_102a1b70:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (288), xi_ld32(pnx_sp0 + (-276)));
 
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279a80u)(t10, t9, 3u);
+    t11 = (sqmdModel_ptr_list_find(t10, t9, 3u, eax, ecx, edx, &pnx_callee_eax), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;
@@ -265,7 +272,7 @@ E_102a1bc9:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272));
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-276)));
 
-    t22 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272)));
+    t22 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272)), in_eax, &pnx_callee_eax);
     t23 = in_ecx;
     t24 = machine_edx;
     eax = t22;
@@ -295,7 +302,7 @@ E_102a1bf4:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-264));
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
 
-    t29 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afcb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-264)));
+    t29 = sqmdParseInt(ecx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-264)), ecx, &pnx_callee_st, &pnx_callee_top, 0u);
     t30 = in_ecx;
     t31 = machine_edx;
     eax = t29;
@@ -309,7 +316,7 @@ E_102a1c05:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272));
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
 
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272)));
+    t32 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272)), in_eax, &pnx_callee_eax);
     t33 = in_ecx;
     t34 = machine_edx;
     eax = t32;
@@ -322,7 +329,7 @@ E_102a1c16:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (276), xi_ld32(pnx_sp0 + (-276)));
 
-    t35 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102afbc0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272)));
+    t35 = sqParserIsDelimiter((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-272)), in_eax, &pnx_callee_eax);
     t36 = in_ecx;
     t37 = machine_edx;
     eax = t35;
@@ -511,7 +518,7 @@ E_102a1d35:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
     xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-308)));
 
-    t68 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102799e0u)(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 2u, t67);
+    t68 = (sqmdModel_ptr_list_append(XI_CAST(unsigned char *, t67), esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 2u, t67, eax, 0u, 0u, t67, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t69 = in_ecx;
     t70 = machine_edx;
     eax = t68;
@@ -524,7 +531,7 @@ E_102a1d46:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (308), xi_ld32(pnx_sp0 + (-324)));
 
-    t71 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279550u)(esi, edi);
+    t71 = (SqmdModel_AppendPair44(XI_CAST(unsigned char *, ecx), esi, edi, eax, 0u, edi, edx, esi, edx, &pnx_callee_edx), 0u);
     t72 = in_ecx;
     t73 = machine_edx;
     eax = t71;

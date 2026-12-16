@@ -3,7 +3,7 @@
 #include "sjis_pair_is_legal_101532f0.h"
 #include "IsMbcLegal_101532b0.h"
 
-uint32_t sjis_pair_is_legal(uint32_t *sp0, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t sjis_pair_is_legal(uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];

@@ -9,10 +9,12 @@
 #include "YkWndAuctionItem_wraps_GetCurPos_101d7da0.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "system_message_show_formatted_100a1ab0.h"
 
-uint32_t YkWndItemCtrlAuction_fn_101d8580(struct YkWndItemCtrlAuction *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndItemCtrlAuction_fn_101d8580(struct YkWndItemCtrlAuction *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -119,7 +121,7 @@ L_101d8607: ;
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x6eu));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-    t15 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x6eu, esi, edx, 0x6eu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t15 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x6eu, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x6eu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t16 = machine_edx;
     *out_esi = xi_ld32(pnx_sp0 + (-88));
     *out_edx = t16;
@@ -216,7 +218,7 @@ L_101d8674: ;
     *out_ecx = t30;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-84)));
+    system_message_show_formatted(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)), in_df, eax, in_ebp, ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t31 = in_ecx;
     t32 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(esi));
@@ -241,7 +243,7 @@ L_101d86c8: ;
     *out_ecx = t24;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84));
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-92)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1ab0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-84)));
+    system_message_show_formatted(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)), in_df, eax, in_ebp, ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t25 = in_ecx;
     t26 = machine_edx;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(esi));

@@ -145,7 +145,7 @@ E_102c462d:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (png_chunk_error(arg1, XI_CAST(unsigned char *, 0x103c86a4u), in_edi, in_esi, ecx, edx, edx, arg1, 0x103c86a4u, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (png_chunk_error(arg1, XI_CAST(unsigned char *, 0x103c86a4u), in_edi, in_esi, 0u, ebx, ecx, edi, edx, 0u, edx, arg1, 0x103c86a4u, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t8 = machine_edx;
     edx = t8;
     goto L_102c4638;

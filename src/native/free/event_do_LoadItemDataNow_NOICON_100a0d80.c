@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0d80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "event_do_LoadItemDataNow_NOICON_100a0d80.h"
+#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 
-uint32_t event_do_LoadItemDataNow_NOICON(uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_edx)
+uint32_t event_do_LoadItemDataNow_NOICON(uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -70,7 +75,7 @@ L_100a0e12: ;
     *out_edx = edx;
     t8 = (XI_GLOBAL(uint32_t, 0x10621808u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1015bc40u)((uint16_t)eax);
+    t9 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t8), (uint16_t)eax, eax, t8, in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t10 = in_ecx;
     t11 = in_edx;
     if (t9 == 0u)
@@ -114,7 +119,7 @@ L_100a0e9f: ;
         *out_edx = edx;
         t15 = (XI_GLOBAL(uint32_t, 0x10621808u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t16 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1015bc40u)((uint16_t)eax);
+        t16 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t15), (uint16_t)eax, eax, t15, in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t17 = in_ecx;
         t18 = in_edx;
         if (t16 == 0u)

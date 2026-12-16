@@ -9,6 +9,7 @@
 #include "SeekIdByString_1007a1c0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "YkCommon_ActorPairTest1FF_101cc220.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "cmd_parse_on_off_10079170.h"
 #include "gcZoneCharID_100fc510.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
@@ -142,7 +143,7 @@ uint32_t eax;
 E_1007a7a0:
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
 
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x44u, 0u);
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x44u, 0u, in_eax, ebx, in_ecx, in_edx, in_edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t2 = machine_edx;
     eax = t1;
     edx = t2;
@@ -273,7 +274,7 @@ E_1007a882:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x95u, esi, edx, 0x95u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x95u, 0u, 0u, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x95u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t26 = machine_edx;
     edx = t26;
 E_1007a892:

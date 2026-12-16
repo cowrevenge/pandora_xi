@@ -104,7 +104,7 @@ E_10143ed7:
     *out_ebx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
 
-    t11 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t10), t9, 0u, edi, t9, esi, in_fswx, eax, edi, t9, esi, t9, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t11 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t10), t9, 0u, in_df, eax, in_ebp, in_ebx, t10, edi, t9, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, t9, esi, t9, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t12 = machine_edx;
     eax = t11;
     edx = t12;

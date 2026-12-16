@@ -1,19 +1,27 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f27a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItem_OnCalc_101f27a0.h"
+#include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
+#include "CTkItemInfo_OpenInfo_1013e410.h"
 #include "CTkItemInfo_fn_1013cb60_1013cb60.h"
 #include "CTkItemInfo_fn_1013cb80_1013cb80.h"
 #include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
+#include "CTkMouse_IsLockedByMenu_101262e0.h"
 #include "YkWndItem_GetCurData_101f1120.h"
+#include "YkWndItem_YkWndItem_MakeList_101f1230.h"
 #include "item_index_is_none_1013e730.h"
 
-void YkWndItem_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndItem_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -166,7 +174,7 @@ E_101f27b3:
     eax = eax + 2u;
 E_101f27c2:
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(void))(uintptr_t)0x101f1230u)();
+    (YkWndItem_YkWndItem_MakeList(0u, (struct YkWndItem *)(uintptr_t)(uintptr_t)(self), in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, 0xffffffffu, esi, ebp, ebx, in_edi, 0xffffffffu, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t1 = in_edx;
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
@@ -259,7 +267,7 @@ E_101f285b:
                     *out_edx = t25;
                     t26 = (XI_GLOBAL(uint32_t, 0x10578204u));
                     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-24)));
-                    t27 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e410u)(t24, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 0u, 0u);
+                    t27 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, t26), t24, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 0u, 0u, ebx, 0u, in_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
                     t28 = in_ecx;
                     t29 = in_edx;
                     eax = t27;
@@ -276,7 +284,7 @@ E_101f2812:
             xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(esi, 1u);
+            t12 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), esi, 1u, eax, ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             t13 = in_ecx;
             t14 = in_edx;
             eax = t12;
@@ -317,7 +325,7 @@ L_101f28a0: ;
 E_101f28a0:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t47 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(loc_20, 1u);
+        t47 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), loc_20, 1u, eax, ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t48 = in_edx;
         eax = t47;
         edx = t48;
@@ -325,7 +333,7 @@ L_101f28a5: ;
 E_101f28a5:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t49 = ((uint32_t (*)(void))(uintptr_t)0x101262e0u)();
+        t49 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), eax, in_edx, &pnx_callee_eax), 0u);
         t50 = in_edx;
         if ((uint8_t)t49 == 0u)
         {
@@ -481,7 +489,7 @@ E_101f288d:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    t45 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013e2f0u)(0u, 1u);
+    t45 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 1u, eax, ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t46 = in_edx;
     eax = t45;
     ecx = (XI_GLOBAL(uint32_t, 0x10578208u));
@@ -535,7 +543,7 @@ E_101f2a0c:
         t40 = (XI_GLOBAL(uint32_t, 0x10578208u));
         t41 = (XI_GLOBAL(uint32_t, 0x105781a8u));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013e410u)(5u, ebp, ebx, eax, esi + 0x10u, t41, (XI_GLOBAL(uint32_t, 0x10663740u)));
+        (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, t40), 5u, ebp, ebx, eax, esi + 0x10u, t41, (XI_GLOBAL(uint32_t, 0x10663740u)), ebx, 0u, in_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t42 = in_ecx;
         t43 = in_edx;
         t44 = (XI_GLOBAL(uint32_t, 0x10578208u));

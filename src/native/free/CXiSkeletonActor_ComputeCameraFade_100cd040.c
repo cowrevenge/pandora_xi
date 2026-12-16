@@ -9,6 +9,8 @@
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_XiActor_clear_flag_10085ab0.h"
 #include "XiActor_XiActor_set_flag_10085ac0.h"
+#include "XiActor_fn_10085ad0_10085ad0.h"
+#include "XiActor_fn_10085b10_10085b10.h"
 #include "XiAtelBuff_fn_100956c0_100956c0.h"
 #include "camera_manager_get_current_camera_10015250.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
@@ -706,7 +708,7 @@ E_100cd38d:
 E_100cd391:
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-                t66 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10085b10u)(0u);
+    t66 = (uint32_t)(uintptr_t)((XiActor_fn_10085b10((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
                 eax = t66;
             }
         }
@@ -746,7 +748,7 @@ E_100cd3c3:
     {
 E_100cd3c7:
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-        t63 = ((uint32_t (*)(void))(uintptr_t)0x10085ad0u)();
+    t63 = (uint32_t)(uintptr_t)((XiActor_fn_10085ad0((uint32_t)(uintptr_t)(self), eax, 0u, ebx, (uint32_t)(uintptr_t)(self), 0u, edx, esi, 0u), 0u));
         eax = t63;
 E_100cd3ce: ;
     }

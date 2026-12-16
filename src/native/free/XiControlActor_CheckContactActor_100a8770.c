@@ -14,6 +14,7 @@
 #include "XiActor_GetHead_10085240.h"
 #include "XiActor_GetNext_10085270.h"
 #include "XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState_1008e140.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sceVu0InnerProduct_10027530.h"
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_sub_10027120.h"
@@ -495,7 +496,7 @@ E_100a896d:
     d56 = (double)xi_ldf32(pnx_sp0 + (-28));
     xi_fpush(pnx_st, pnx_top, d56);
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t57 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t57 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st16(self + (1452), (uint16_t)((uint16_t)(xi_ld16(self + (1452)) - (uint16_t)t57)));
     if ((int16_t)xi_ld16(self + (1452)) < 0)
     {

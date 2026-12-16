@@ -5,6 +5,7 @@
 #include "SqmdModel_GetItemKind0_10279850.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmdModel_GetItemName_wrapper_a_10279b20.h"
 
 void sqmdIOWriteTextures(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -118,7 +119,7 @@ E_1028c462:
             *out_ecx = t4;
             *out_edx = t5;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b20u)(arg1, ebp);
+            t6 = (sqmdModel_GetItemName_wrapper_a(arg1, ebp, eax, ecx, edx, esi), 0u);
             t7 = in_ecx;
             t8 = machine_edx;
             if (!(xi_ld32(XI_PTR(unsigned char *, t3) + (32)) & 1u))

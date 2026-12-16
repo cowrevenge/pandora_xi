@@ -4,6 +4,7 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "XiControlActor_SetAutoRunning_100a6070.h"
 
 void menu_mp_pmode_OnKeyDown_step_GetActor(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -56,7 +57,7 @@ L_1014177a: ;
     arg_0x4 = (uint32_t)(0u);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a6070u)(eax, eax, edx); return;
+    XiControlActor_SetAutoRunning(eax, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10141794: ;
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))) + (89), (uint8_t)(1u));

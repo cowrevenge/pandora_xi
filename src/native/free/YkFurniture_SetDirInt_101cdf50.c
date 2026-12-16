@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cdf50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkFurniture_SetDirInt_101cdf50.h"
+#include "XiDancerActor_CXiDancerActor_SetAnglesWrapped_100ab880.h"
 #include "XiModelActor_fn_100c4050_100c4050.h"
 #include "YkFurniture_CanBePut_101cebf0.h"
 #include "YkFurniture_RotChild_101cd2d0.h"
@@ -154,7 +155,7 @@ E_101cdf89:
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)(self));
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                        (YkFurniture_RotChild(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), arg1, edx, (uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_edx), 0u);
+                        (YkFurniture_RotChild(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), arg1, esi, 0u, edx, (uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_edx), 0u);
                         t3 = machine_edx;
                         edx = t3;
                     }
@@ -203,7 +204,7 @@ L_101ce00c: ;
 E_101ce00c:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x100ab880u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)));
+            (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_CAST(struct XiDancerActor *, eax), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, eax, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t21 = in_ecx;
             t22 = machine_edx;
             ecx = t21;

@@ -3,8 +3,12 @@
 #include "CYySoundElem_UpdateTimerAndPosition_100364e0.h"
 #include "CMoGeneratorClone_ExecuteCmdList_1004e720.h"
 #include "CYySoundElem_IsTimerPositive_100367c0.h"
+#include "SqsSeVolumeDirect_10038470.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
+#include "YmSoundElem_YmSoundElem_set_volume_scaled_100363b0.h"
+#include "YmSoundElem_YmSoundElem_stop_sep_10036420.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sound_set_world_position_10038440.h"
 
 uint32_t CYySoundElem_UpdateTimerAndPosition(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -264,7 +268,7 @@ E_10036625:
     d23 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + (-32)) * (double)(XI_GLOBAL(uint32_t, 0x10351704u)));
     xi_fpush(pnx_st, pnx_top, d23);
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t24));
     if (xi_ld32(self + (480)) != 0u)
@@ -282,7 +286,7 @@ E_10036642:
         xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100363b0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax);
+        (YmSoundElem_YmSoundElem_set_volume_scaled((struct YmSoundElem *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), (uint32_t)(uintptr_t)(self), machine_edx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t26 = machine_edx;
         edx = t26;
         loc_20 = xi_ld32(pnx_sp0 + (-32));
@@ -360,7 +364,7 @@ E_10036706:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t40));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t41 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10038470u)(t40, eax, 0u);
+    t41 = (SqsSeVolumeDirect(t40, eax, 0u, eax, &pnx_callee_eax), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-36));
     *out_edi = in_edi;
     return t41 & 0xffffff00u;
@@ -404,7 +408,7 @@ E_1003672f:
 E_10036733:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t48 = ((uint32_t (*)(void))(uintptr_t)0x10036420u)();
+    t48 = (uint32_t)(uintptr_t)((YmSoundElem_YmSoundElem_stop_sep((struct YmSoundElem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx), 0u));
     eax = t48;
 L_1003673a: ;
 E_1003673a:
@@ -431,7 +435,7 @@ E_1003674b:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)(self));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        (CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t49 = machine_edx;
         edx = t49;
         loc_24 = xi_ld32(pnx_sp0 + (-36));

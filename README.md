@@ -2,32 +2,32 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 98.2% native, 1.7% judged gold on the 32-bit judge (371 gold of 1,293 judged there), pass rate 28.7% (gold / judged). 360 of that gold survived the sabotage control on that judge.
+## Pandora XI: 98.5% native, 1.9% judged gold on the 32-bit judge (409 gold of 1,401 judged there), pass rate 29.2% (gold / judged). 398 of that gold survived the sabotage control on that judge.
 
-x64 DLL: LINKED (24,139 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,280 units on disk)
+x64 DLL: LINKED (27,081 objects) | x64 errors 1 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 1 | measured by existing objects on disk (all 21,280 units on disk)
 
 ```
-native   ####################  98.2%  21,108 / 21,505 functions
-judged   #...................   1.7%  371 / 21,505  (32-bit judge; 1,293 rows judged there)
+native   ####################  98.5%  21,180 / 21,505 functions
+judged   #...................   1.9%  409 / 21,505  (32-bit judge; 1,401 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 21,108 | 98.2% |
-| of which judged gold (x64 backlog store) | 4,850 | 23.0% |
-| compiled x64, not judged yet | 16,430 | 76.4% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 21,180 | 98.5% |
+| of which judged gold (x64 backlog store) | 4,851 | 22.9% |
+| compiled x64, not judged yet | 16,428 | 76.4% |
 | judged, failed (vendor lift is the reference) | 7,564 | 35.2% |
-| still vendor lift, not native yet | 397 | 1.8% |
+| still vendor lift, not native yet | 325 | 1.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 | | |
 | :-- | --: |
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 371 |
-| of those, survived the sabotage control on THAT judge | 360 |
-| rows judged on the 32-bit judge so far | 1,293 |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 409 |
+| of those, survived the sabotage control on THAT judge | 398 |
+| rows judged on the 32-bit judge so far | 1,401 |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
 | raw call (a unit that still calls a constant address is not native) | 6,315 |
 | not converted (no unit on disk) | 225 |
@@ -46,24 +46,26 @@ Classes offset-free / total: 0 / 514
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 172 still guest-shaped and listed) | 21,280 |
+| Units on disk (generated, incl. 100 still guest-shaped and listed) | 21,280 |
 | Registry entries (what nativeize shipped) | 21,280 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,369 |
 | Unknown fields | 1,192 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 394,357 |
+| HAZARDS.csv rows | 421,616 |
 
 Biggest blockers (top 6, units each, from live_refusals_91.csv): esp used beyond a push or a slot 44 | guest call: bridge target not native yet 31 | guest plumbing left after rewrite 28 | callee 0x10080dc0 not native yet (cow_cdecl) 7 | hand-written model does not compile against our  4 | callee 0x102bc88e not native yet (cow_stdcall) 4
 
 Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
 
-Last pass: pass 201: the ordinary-call seam TRIED AND REVERTED, plus the release fix it exposed. Group makes_calls x fault (354 rows). Side A routes a stubbed call through the vendor cow_stub_call (vendor/tools/cow/cowdiff.c:717); side B called the real unit. Routed side B the same way and it worked - but bought 1 gold against 9 link errors, so per never ship a rule that gains 0 the station rule came out and the two strictly-correct judge fixes stayed in. | group taken: makes_calls x fault, 354 rows. Smallest unit 10015290 (YmDB_SetProjection). Evidence: COWDIFF CALLS went from "A made 1, B made 0" to "A made 1, B made 1", esp became equal, and the first mismatch moved fault -> eax. Control: 193/354 moved, 0 unexplained, predicate 8/8, compile 40/40 both widths, no-drift 3/120 gold moved. Released 216, re-judged: +1 gold (10002c00), 9 error/link_error, 1 gold lost (10003640, a double pop on a TAIL entry - side B 4 bytes above side A, reg=esp 0fbc37d4/0fbc37d8), fixed by ordinary_call_seam_ok_201 and restored. | rule changed: no station rule shipped. KEPT: tools/judge_native.py link_files_for compiles the shim when the unit names either wrapper (pnx_tail_ or pnx_call_) and callee_closure follows the registry call_seams - both data-gated and inert while no row carries call_seams (verified 0). REVERTED: PNX_CALLSEAM201 and the ordinary-only guard, newest-first, and the 216 rows re-rendered back (0 pnx_call_ left in src/native, units on disk 21,280 == registry 21,280). The reopening condition is the link-closure DEPTH: a seamed callee still has unresolved externals of its own (_CApp_CApp_start_main_loop_flag, _nt_game_shutdown_if_running, _operator_delete, _Acter_ShutdownGlobals -> LNK1120). | +0 native, +7 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
+Last pass: pass 202: the shim was handing units their arguments in the wrong order. Group pnx_frame x fault. Found by asking the files the judge compiles: the unit declares one parameter order and the shim called in another, and every parameter is a uint32_t so C cannot see the swap. | group taken: pnx_frame x fault, 304 rows (195 at zero coverage), head 101201c0 (fail/fault blocks=0/16 clean=0). The full-tree scan: same 18,348 | PERMUTATION 2,829 | arity 92 | other 10 over 21,280 installed rows. Only 3 of the 2,829 are gold today; 199 are fail/fault. Head row evidence: declares (param_1, esi, in_eax, in_ecx, in_edx, arg_0x0, *out_esi), shim called (param_1, arg_0x0, esi, in_eax, in_ecx, in_edx, &out_esi_v) - so the body's in_ecx, the object of its tail call, was handed the value of in_edx. | rule changed: build/patch_shimorder202.py: build the shim call as (name, expression) pairs from the SAME generators and _shim_arg, then ORDER THEM BY THE DECLARATION (args, which is what build_signature returns and what the header publishes to callers). Fail closed by greedy matching - if a complete matching does not exist the row keeps the generators' order, which is the pre-202 behaviour word for word; PNX_SHIMORDER202=0 restores it for every row and the control verifies that switch equals HEAD. Also build/patch_envcap202.py: extra_srcs_env() trims COW_LIFT_EXTRA_SRCS to fit the Windows 32,767-character per-variable cap (from the END, since link_closure returns the most-needed callees first) and the 32-bit compile spawn retries without it on ValueError, so a machinery limit stops being booked as a verdict - it had just turned 6 rows into error. | +0 native, +38 gold, x64 errors 0 -> 0  |  groups walled (notes/WALL.md): 1
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,280 ok / 0 fail, x86 21,280 ok / 0 fail.
+sabotage control. Compiled is a third: x64 21,279 ok / 1 fail, x86 21,279 ok / 1 fail.
+
+> UNMEASURED: 1 (x64) and 1 (x86) units were not compiled this run (--no-build). Those are NOT counted as ok.
 
 <!-- PANDORA-STATUS:END -->
 

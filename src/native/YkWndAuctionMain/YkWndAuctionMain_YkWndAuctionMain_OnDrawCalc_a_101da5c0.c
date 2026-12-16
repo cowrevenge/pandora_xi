@@ -2,12 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndAuctionMain_YkWndAuctionMain_OnDrawCalc_a_101da5c0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#include "YkWndAuctionMain_YkWndAuctionMain_do_sys_get_frame_delta_clamped_101d7ac0.h"
 #include "gcZoneActIndex_100fc2e0.h"
 
 void YkWndAuctionMain_YkWndAuctionMain_OnDrawCalc_a(uint32_t pnx_entry, struct YkWndAuctionMain *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -77,7 +81,7 @@ E_101da60b:
 E_101da61b:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d7ac0u)(0u);
+    t11 = (YkWndAuctionMain_YkWndAuctionMain_do_sys_get_frame_delta_clamped(XI_CAST(struct YkWndAuctionMain *, in_ecx), 0u, 0u, eax, 0u, in_ecx, 0u, machine_edx, 0u, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t12 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t12;

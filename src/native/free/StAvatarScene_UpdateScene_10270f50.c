@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10270f50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarScene_UpdateScene_10270f50.h"
+#include "SceneCamera_UpdateCameraBlend_10273580.h"
 #include "SqMatrix4_ScaleAxes_102806d0.h"
 #include "SqQuatMul_Mul_1027b190.h"
 #include "StAvatar_ApplyEffectFlags_10271610.h"
@@ -8,6 +9,9 @@
 
 void StAvatarScene_UpdateScene(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -77,7 +81,7 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x1099b0d8u));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10273580u)(esi);
+        t7 = (SceneCamera_UpdateCameraBlend(esi, machine_edx, 0u, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t8 = machine_edx;
         eax = t7;
         edx = t8;

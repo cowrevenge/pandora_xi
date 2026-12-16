@@ -3,6 +3,7 @@
 #include "KaHelpMes_Exec_102213e0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "KaHelpMes_update_scroll_10220e90.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void KaHelpMes_Exec(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -76,7 +77,7 @@ unsigned af;
             *out_edx = t24;
             d26 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) - d25);
             xi_fpush(pnx_st, pnx_top, d26);
-            t27 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t27 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t28 = machine_edx;
             xi_st32(self + (84), (uint32_t)(t27));
             if ((int32_t)t27 > 0)
@@ -124,7 +125,7 @@ unsigned af;
                 *out_ecx = t10;
                 d13 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 * (double)(XI_GLOBAL(uint32_t, 0x1032a1acu))) + (double)(int32_t)xi_ld32(self + (76)));
                 xi_fpush(pnx_st, pnx_top, d13);
-                t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t15 = in_ecx;
                 xi_st32(self + (76), (uint32_t)(t14));
                 if ((int32_t)(uint32_t)((int32_t)t14 >> 4u) <= (int32_t)t6)

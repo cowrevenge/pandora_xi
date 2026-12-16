@@ -2,10 +2,19 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AtelIdle_do_sys_get_frame_delta_clamped_10087480.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "TextCommand_TargetActionToPacket_1007bf30.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void AtelIdle_do_sys_get_frame_delta_clamped(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void AtelIdle_do_sys_get_frame_delta_clamped(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
@@ -87,7 +96,7 @@ E_10087495:
     t6 = machine_edx;
     d7 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d7);
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     if ((int32_t)(uint8_t)(XI_GLOBAL(uint32_t, 0x10487e54u)) <= (int32_t)t8)
     {
         eax = t8;
@@ -196,7 +205,7 @@ E_1008758a:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007bf30u)(edi, 0u, 0u, 0u, 1u);
+    t14 = TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), edi, 0u, 0u, 0u, 1u, in_df, eax, in_ebp, ebx, in_ecx, edi, machine_edx, esi, in_fswx, eax, in_ebp, ebx, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t15 = machine_edx;
     if (t14 == 0u)
     {

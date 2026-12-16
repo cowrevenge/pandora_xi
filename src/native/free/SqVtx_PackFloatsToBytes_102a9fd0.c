@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a9fd0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqVtx_PackFloatsToBytes_102a9fd0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
 
@@ -13,6 +14,8 @@ void SqVtx_PackFloatsToBytes(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint3
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -71,7 +74,7 @@ L_102aa040: ;
                 d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)) * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
                 xi_fpush(pnx_st, pnx_top, d4);
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-28)));
-                t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t6 = in_edx;
                 t7 = loc_10 | (uint32_t)(int8_t)t5 << (edi & 0x1fu);
                 if (ebx != 1u)

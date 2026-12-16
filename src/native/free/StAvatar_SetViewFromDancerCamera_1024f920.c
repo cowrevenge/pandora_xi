@@ -1,18 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024f920.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_SetViewFromDancerCamera_1024f920.h"
+#include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 #include "M4fTransform_1027ef40.h"
 #include "M4fTranspose_1027f090.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
+#include "SqMat44_Multiply_10280160.h"
+#include "YmDB_set_camera_from_manager_100150d0.h"
 #include "app_get_projection_matrix_10015270.h"
 #include "app_get_view_matrix_10015220.h"
+#include "camera_manager_set_view_matrix_100151f0.h"
 #include "scnCameraGetInfo_10273390.h"
 #include "scnGetFlags_10271eb0.h"
 
 void StAvatar_SetViewFromDancerCamera(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[444];
@@ -165,7 +170,7 @@ E_1024f979:
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
         *out_edx = t11;
         xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-364)));
-        ((uint32_t (*)(void))(uintptr_t)0x100151f0u)();
+        (camera_manager_set_view_matrix(0u, edi, edx, esi, edx, &pnx_callee_edx), 0u);
         t12 = machine_edx;
         t13 = xi_ld32(pnx_sp0 + (-288)) + 0x1cu;
         xi_st32(pnx_sp0 + (-368), (uint32_t)(t13));
@@ -191,7 +196,7 @@ E_1024f979:
         xi_st32(pnx_sp0 + (-316), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
         xi_st32(pnx_sp0 + (-320), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
         xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-308)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-280)));
+        (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-280)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-276));
         ecx = 3u;
         loc_118_f = (double)xi_ldf32(pnx_sp0 + (-280));
@@ -292,7 +297,7 @@ E_1024fa9b:
         *out_ecx = ecx;
         *out_edx = t26;
         xi_st32(pnx_sp0 + (308), xi_ld32(pnx_sp0 + (-364)));
-        t39 = ((uint32_t (*)(void))(uintptr_t)0x100150d0u)();
+        t39 = (YmDB_set_camera_from_manager(0u, edi, edx, esi, edx, &pnx_callee_edx), 0u);
         t40 = in_ecx;
         t41 = machine_edx;
         *out_edx = t41;
@@ -302,7 +307,7 @@ E_1024fa9b:
         xi_st32(pnx_sp0 + (-304), (uint32_t)(t42));
         xi_st32(pnx_sp0 + (-308), (uint32_t)(2u));
         *out_edx = t43;
-        t44 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1000bd50u)(2u, t42);
+        t44 = (KO_MapLocation_fn_1000bd50((XI_GLOBAL(uint32_t, 0x1045666cu)), 2u, t42, (XI_GLOBAL(uint32_t, 0x1045666cu)), edx), 0u);
         t45 = machine_edx;
         eax = t44;
         edx = t45;

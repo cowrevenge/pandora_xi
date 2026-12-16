@@ -19,6 +19,8 @@ void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(uint32_t pnx_entry, unsig
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[180];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 140;
@@ -564,7 +566,7 @@ E_10293335:
     *out_ecx = t32;
     *out_edx = t31;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10293860u)(t32, ebp, t30, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)));
+    (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(t32, ebp, t30, (uint32_t)(uintptr_t)(pnx_sp0 + (-20)), 0u, ebp, t30, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t33 = in_ecx;
     t34 = machine_edx;
     if ((int32_t)xi_ld32(pnx_sp0 + (-20)) < 32)

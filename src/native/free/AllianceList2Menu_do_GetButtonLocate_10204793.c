@@ -3,15 +3,19 @@
 #include "AllianceList2Menu_do_GetButtonLocate_10204793.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "YkPartyListBaseSubA_do_GetStateColor_10202720.h"
+#include "YkPartyListBaseSubA_do_GetTargetCharID_10202110.h"
 #include "YkWindows_do_GetButtonStatus_10201f80.h"
 #include "YkWindows_do_GetButtonStatus_a_10201f50.h"
 
-void AllianceList2Menu_do_GetButtonLocate(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void AllianceList2Menu_do_GetButtonLocate(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[120];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -105,7 +109,7 @@ E_102047cd:
         *out_edx = t5;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
 
-        t6 = (YkPartyListBaseSubA_do_GetStateColor(XI_CAST(unsigned char *, in_edi), 2u, t5, t4, ebp, ebp, 0u, in_edi, 0u, edx, esi, ebp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t6 = (YkPartyListBaseSubA_do_GetStateColor(XI_CAST(unsigned char *, in_edi), 2u, t5, t4, ebp, ebp, 0u, in_edi, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, ebp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t7 = machine_edx;
         eax = t6;
         edx = t7;
@@ -137,7 +141,7 @@ E_102047ff:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
 
-    t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10202110u)(2u, 0xffffffffu, 0xffffffffu);
+    t12 = YkPartyListBaseSubA_do_GetTargetCharID(0u, XI_CAST(unsigned char *, in_edi), 2u, 0xffffffffu, 0xffffffffu, in_df, eax, ebp, in_ebx, in_edi, in_edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t13 = machine_edx;
     eax = t12;
     edx = t13;

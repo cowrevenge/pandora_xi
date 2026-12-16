@@ -90,7 +90,7 @@ L_101cc192: ;
             *out_ebx = ebx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t27 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), esi, esi, edx, esi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+            t27 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), esi, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
             t28 = machine_edx;
             eax = t27;
             edx = t28;

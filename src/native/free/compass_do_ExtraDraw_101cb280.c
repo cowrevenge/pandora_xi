@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "compass_do_ExtraDraw_101cb280.h"
 #include "YmMenuShape_ExtraDraw_1011fc80.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void compass_do_ExtraDraw(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0x1c, float arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -91,14 +92,14 @@ L_101cb2f1: ;
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3c8u))) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d5);
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-24)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = machine_edx;
     d9 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) * (double)(XI_GLOBAL(uint32_t, 0x1032a3c8u)));
     arg_0x1c = (uint32_t)(t6);
     d10 = xi_fr(pnx_fcw, d9 + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d10);
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     if (t11 == 0u)
     {
         edi = (in_edi & 0xffff0000u) | arg_0x8;
@@ -139,7 +140,7 @@ L_101cb2f1: ;
         d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)xi_ldf32(pnx_sp0 + (-4))) * (double)arg_0x20);
         xi_fpush(pnx_st, pnx_top, d19);
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-52)));
-        t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t21 = t20 + (uint32_t)(int16_t)arg1 + 4u;
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t21));
         xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-24)));

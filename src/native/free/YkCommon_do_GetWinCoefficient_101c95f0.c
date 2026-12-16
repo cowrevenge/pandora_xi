@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkCommon_do_GetWinCoefficient_101c95f0.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "get_font_by_index_101c8c30.h"
 
 uint32_t YkCommon_do_GetWinCoefficient(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -148,7 +149,7 @@ E_101c9691:
             d7 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (double)xi_ldf32(pnx_sp0 + (-8)));
             xi_fpush(pnx_st, pnx_top, d7);
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-            t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t9 = machine_edx;
             eax = t8;
             edx = t9;

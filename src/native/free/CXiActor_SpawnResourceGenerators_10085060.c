@@ -3,16 +3,26 @@
 #include "CXiActor_SpawnResourceGenerators_10085060.h"
 #include "CMoGeneratorClone_CreateInstance_100536c0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "Generator_StopGenerators_10053a00.h"
 #include "ResourceIter_FindNext_100745c0.h"
+#include "XiSkeletonActor_fn_100742b0_100742b0.h"
 
-void CXiActor_SpawnResourceGenerators(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CXiActor_SpawnResourceGenerators(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[668];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 628;
@@ -130,7 +140,7 @@ E_1008509a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (580), xi_ld32(pnx_sp0 + (-580)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100742b0u)(eax, 5u, 0u, 0xffffffffu);
+    t4 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540))), XI_CAST(uint32_t *, eax), 5u, 0u, 0xffffffffu, eax, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-540)), edx, esi), 0u);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0u));
     *out_edx = t5;
@@ -178,7 +188,7 @@ E_100850f9:
         xi_st32(pnx_sp0 + (-584), (uint32_t)(0u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (580), xi_ld32(pnx_sp0 + (-580)));
-    t10 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10053a00u)((uint32_t)(uintptr_t)(self), 0u, 0u, 0u));
+    t10 = (uint32_t)(uintptr_t)(Generator_StopGenerators(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
         t11 = machine_edx;
         eax = t10;
         edx = t11;
@@ -220,7 +230,7 @@ E_10085129:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (580), xi_ld32(pnx_sp0 + (-580)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100742b0u)(eax, 5u, 0u, 0xffffffffu);
+    t15 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-568))), XI_CAST(uint32_t *, eax), 5u, 0u, 0xffffffffu, eax, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-568)), edx, esi), 0u);
     t16 = machine_edx;
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0u));
     *out_edx = t16;
@@ -312,7 +322,7 @@ E_100851bb:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (580), xi_ld32(pnx_sp0 + (-580)));
-    t26 = (uint32_t)(uintptr_t)(CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516))))), (uint32_t)(uintptr_t)(self), 0u, 1u, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_edi, edx, esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t26 = (uint32_t)(uintptr_t)(CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-516))))), (uint32_t)(uintptr_t)(self), 0u, 1u, eax, in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_edi, edx, esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t27 = machine_edx;
     if (esi != 1u)
     {

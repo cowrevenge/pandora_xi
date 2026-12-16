@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseDispatch_GetTypeInfoCount_one_10267070.h"
 
-uint32_t CBaseDispatch_GetTypeInfoCount_one(uint32_t *sp0, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CBaseDispatch_GetTypeInfoCount_one(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

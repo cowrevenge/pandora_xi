@@ -4,7 +4,9 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "FDtXiGetGmNoticeCount_10115250.h"
 #include "YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step_102014c0.h"
+#include "YkWndNetStat_wraps_YmSePlayGetMessage_102010e0.h"
 #include "YkWndNetStat_wraps_YmSePlayGetMessage_a_102010a0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "gcPMsgNumberOfReceivedMail_100f6f00.h"
 #include "gcPMsgNumberOfSystemMessage_100f6f90.h"
 #include "gcPMsgNumberOfUnreadMessage_100f6f30.h"
@@ -56,7 +58,7 @@ double d4;
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     xi_fpush(pnx_st, pnx_top, d4);
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t6 = machine_edx;
     t7 = t5 + xi_ld32(self + (24));
     t8 = xi_ld32(self + (20));
@@ -105,7 +107,7 @@ L_10201566: ;
     t15 = (gcPMsgNumberOfReceivedMail(&pnx_callee_eax), 0u);
     t16 = machine_edx;
     *out_edx = t16;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102010e0u)((uint16_t)t15);
+    (YkWndNetStat_wraps_YmSePlayGetMessage((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t15, (uint32_t)(uintptr_t)(self + 0x1cu), edx), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     *out_ecx = t17;

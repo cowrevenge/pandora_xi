@@ -5,20 +5,25 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FFWCaSetQueryStatus_10107e70.h"
 #include "YkWndAuctionMain_fn_1020a410_1020a410.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "YkWndSearchList_fn_10107ef0_10107ef0.h"
+#include "YkWndSearchMenuComment_Open_1020d7c0.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_10107ff0.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_a_10107fd0.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_b_10107f40.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_e_10107f10.h"
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_f_10107ed0.h"
 #include "YkWndSearchMenuZone_OpenZone_1020ee70.h"
+#include "YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist_1020f3a0.h"
 #include "YmSePlayBeep_10037c50.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
-void YkWndSearchMenuSlim_OnKeyDown(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndSearchMenuSlim_OnKeyDown(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -409,7 +414,7 @@ E_1020d06a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t58 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, esi, 1u, 0u, 0u, 0u);
+    t58 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, esi, 1u, 0u, 0u, 0u, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), in_edi, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t59 = machine_edx;
     eax = t58;
     edx = t59;
@@ -476,7 +481,7 @@ E_1020d0cd:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t49 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, esi, 1u, 0u, 0u, 1u);
+    t49 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, esi, 1u, 0u, 0u, 1u, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), in_edi, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t50 = machine_edx;
     eax = t49;
     edx = t50;
@@ -545,7 +550,7 @@ E_1020d130:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, esi, 1u, 0u, 0u, 2u);
+    t36 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, esi, 1u, 0u, 0u, 2u, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), in_edi, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t37 = machine_edx;
     eax = t36;
     edx = t37;
@@ -583,7 +588,7 @@ E_1020d16a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, esi, 1u, 0u, 0u, 0u);
+    t22 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, esi, 1u, 0u, 0u, 0u, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), in_edi, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t23 = machine_edx;
     eax = t22;
     edx = t23;
@@ -621,7 +626,7 @@ E_1020d1a4:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1020a9d0u)(1u, esi, 1u, 0u, 0u, 0u);
+    t16 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, esi, 1u, 0u, 0u, 0u, in_df, eax, in_ebp, in_ebx, (XI_GLOBAL(uint32_t, 0x10664494u)), in_edi, machine_edx, esi, eax, machine_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t17 = machine_edx;
     eax = t16;
     edx = t17;
@@ -643,7 +648,7 @@ E_1020d1d0:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(2u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1020d7c0u)(2u);
+    t12 = (YkWndSearchMenuComment_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106644c4u))), 2u, 0u, 0u, machine_edx, esi, 0u), 0u);
     t13 = machine_edx;
     eax = t12;
     edx = t13;
@@ -660,7 +665,7 @@ E_1020d1eb:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1020f3a0u)(0u, 0u);
+        t8 = (YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(0u, XI_CAST(struct YkWndSearchMenuZone *, ecx), 0u, 0u, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, in_zf, eax, edx, esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t9 = machine_edx;
         eax = t8;
         edx = t9;

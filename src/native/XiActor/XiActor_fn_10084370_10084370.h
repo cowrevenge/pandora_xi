@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiActor_fn_10084370(struct XiActor *self, uint32_t eax_in, uint32_t sp0, uint32_t eax, uint32_t ecx, uint32_t arg_0x4);
+uint32_t XiActor_fn_10084370(struct XiActor *self, uint32_t eax_in, uint32_t eax, uint32_t ecx, uint32_t arg_0x4);

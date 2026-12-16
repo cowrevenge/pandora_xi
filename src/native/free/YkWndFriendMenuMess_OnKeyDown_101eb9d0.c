@@ -6,6 +6,7 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "YkWndFriendMenuMess_fn_101eacf0_101eacf0.h"
 #include "YkWndMessageList_YkWndMessageList_Open_10200be0.h"
+#include "YkWndMessage_YkWndMessage_menu_msgline_a_101ffb60.h"
 #include "fn_10312031_10312031.h"
 #include "gcFriendConditionSearch_100e81a0.h"
 #include "operator_delete_10311bf0.h"
@@ -228,7 +229,7 @@ E_101eba95:
     t16 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
     *out_edx = t15;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ffb60u)(t16, t15, t14);
+    t17 = (YkWndMessage_YkWndMessage_menu_msgline_a(XI_CAST(struct YkWndMessage *, ecx), t16, t15, t14, ebx, edi, machine_edx, esi, zf), 0u);
     t18 = machine_edx;
     eax = t17;
     edx = t18;
@@ -267,7 +268,7 @@ E_101ebadc:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t12 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, esi, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t12 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, cf, 0u, 0u, ebx, edi, edx, esi, of, pf, sf, zf, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t13 = machine_edx;
     eax = t12;
     edx = t13;

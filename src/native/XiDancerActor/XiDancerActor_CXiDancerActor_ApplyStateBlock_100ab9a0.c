@@ -3,10 +3,15 @@
 #include "XiDancerActor_CXiDancerActor_ApplyStateBlock_100ab9a0.h"
 #include "Acter_CopySixDwordsTo7C_10093430.h"
 #include "CopyPair_CopyReturnZ_100abc70.h"
+#include "XiDancerActor_CXiDancerActor_SetAnglesWrapped_100ab880.h"
 #include "XiDancerActor_CXiDancerActor_SetPosition_100ab830.h"
 
 void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct XiDancerActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,7 +61,7 @@ uint32_t eax;
     t8 = (CopyPair_CopyReturnZ(XI_CAST(uint32_t *, arg1 + 0x14u), XI_CAST(uint32_t *, arg3)), 0u);
     t9 = machine_edx;
     *out_edx = t9;
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x100ab880u)(arg3);
+    (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_PTRP(struct XiDancerActor *, self), arg3, eax, (uint32_t)(uintptr_t)(self), edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, arg1) + (238), (uint8_t)(0u));
     t11 = xi_ld32(XI_PTR(unsigned char *, arg1) + (288));

@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdDMBWordSave_10285fb0.h"
 #include "SqScriptRead_ReturnZero_1028a100.h"
+#include "fn_103122d6_103122d6.h"
+#include "fn_10313de9_10313de9.h"
 #include "fn_10314d95_10314d95.h"
 
 uint32_t sqmdDMBWordSave(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -70,7 +72,7 @@ uint32_t ebx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103122d6u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 1u, 4u, arg2, in_edi, in_esi);
+    t6 = (fn_103122d6((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 1u, 4u, arg2, in_eax, ebx, in_ecx, 0u, edx, esi, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     t8 = machine_edx;
     if ((XI_GLOBAL(uint32_t, 0x109a2788u)) == 0u)
@@ -86,7 +88,7 @@ uint32_t ebx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg2));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg2, esi, xi_ld32(pnx_sp0 + (-12)));
+    t9 = (fn_10313de9(arg2, in_eax, ebx, in_ecx, 0u, edx, esi, 0u, &pnx_callee_eax), 0u);
     t10 = in_ecx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t9));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x103b8028u));
@@ -102,7 +104,7 @@ L_10286033: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg2));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg2, esi, xi_ld32(pnx_sp0 + (-12)));
+    t11 = (fn_10313de9(arg2, in_eax, ebx, in_ecx, 0u, edx, esi, 0u, &pnx_callee_eax), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t11));
@@ -118,7 +120,7 @@ L_10286068: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg2, esi, xi_ld32(pnx_sp0 + (-12)));
+    t14 = (fn_10313de9(arg2, in_eax, ebx, in_ecx, 0u, edx, esi, 0u, &pnx_callee_eax), 0u);
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x103b7fb8u));
@@ -134,7 +136,7 @@ L_102860a1: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313de9u)(arg2, esi, esi);
+    t16 = (fn_10313de9(arg2, in_eax, ebx, in_ecx, 0u, edx, esi, 0u, &pnx_callee_eax), 0u);
     t17 = in_ecx;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t16));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x103b7f88u));

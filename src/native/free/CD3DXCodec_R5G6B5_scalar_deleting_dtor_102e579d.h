@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(uint32_t sp0, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_ecx);
+uint32_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_ecx);

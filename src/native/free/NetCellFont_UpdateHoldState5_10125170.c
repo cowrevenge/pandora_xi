@@ -3,6 +3,7 @@
 #include "NetCellFont_UpdateHoldState5_10125170.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_keytops3_fn_102394b0_102394b0.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
@@ -161,7 +162,7 @@ E_101251fe:
     t13 = machine_edx;
     d14 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     d16 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (120)) - (double)(int32_t)(uint32_t)(int16_t)t15);
     xi_stf32(self + (120), (float)((float)d16));
     eax = (uint32_t)(int16_t)t15;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ee7b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_cnqframe_fn_101ee7b0_101ee7b0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_cnqframe_fn_101ee5f0_101ee5f0.h"
 #include "menu_cnqframe_fn_101ee650_101ee650.h"
 
@@ -8,6 +9,8 @@ void menu_cnqframe_fn_101ee7b0(uint32_t pnx_entry, struct menu_cnqframe *self, u
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -191,14 +194,14 @@ E_101ee805:
     d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)(self->field_0x24)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d10);
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t12 = (self->field_0x6e);
     t13 = xi_ld16(XI_PTR(unsigned char *, ebp) + (8));
     arg_0x4 = (uint32_t)(t11);
     t14 = (uint32_t)(int16_t)t13 - (uint32_t)(int16_t)t12;
     d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t14 - (double)(self->field_0x28)) * (double)(self->field_0x58)) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d15);
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, ebp) + (0)) & 0x10u) != 0u)
     {
         eax = (t16 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebp) + (0));

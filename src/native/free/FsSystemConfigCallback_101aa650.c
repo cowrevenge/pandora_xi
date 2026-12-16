@@ -10,6 +10,7 @@
 #include "FsSystemConfigCallback_set_global_helper_e_10002e20.h"
 #include "FsSystemConfigCallback_set_global_helper_f_10002e40.h"
 #include "Gfx_IsGammaSupported_10002be0.h"
+#include "Gfx_SetAspectIndex_10002e60.h"
 #include "Gfx_SetGammaB_10002cd0.h"
 #include "Gfx_SetGammaG_10002c80.h"
 #include "Gfx_SetGammaR_10002c30.h"
@@ -436,7 +437,7 @@ E_101aa852:
     t7 = arg_0x8;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10002e60u)(t7);
+    (Gfx_SetAspectIndex(t7, eax, ecx, edx), 0u);
     t8 = machine_edx;
     edx = t8;
 E_101aa85c:

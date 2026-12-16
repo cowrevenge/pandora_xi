@@ -4,7 +4,7 @@
 #include "CD3DXRenderToEnvMap_Render_102ea0b5.h"
 #include "D3DXFilterTexture_102d4c17.h"
 
-uint32_t CD3DXRenderToEnvMap_EndScene(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CD3DXRenderToEnvMap_EndScene(unsigned char *self, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -135,7 +135,7 @@ L_102ea6bb: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t22));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t23 = D3DXFilterTexture(0u, XI_CAST(unsigned char *, edx), ecx, t22, 0u, 0u, 0xffffffffu, in_edi, edx, in_esi, in_edi, edx, in_esi, t22, 0u, 0xffffffffu, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        t23 = D3DXFilterTexture(0u, XI_CAST(unsigned char *, edx), ecx, t22, 0u, 0u, 0xffffffffu, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, edx, in_esi, t22, 0u, 0xffffffffu, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t24 = machine_edx;
         eax = t23;
         edx = t24;

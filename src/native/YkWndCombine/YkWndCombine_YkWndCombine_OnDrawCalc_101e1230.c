@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e1230.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndCombine_YkWndCombine_OnDrawCalc_101e1230.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
@@ -68,7 +69,7 @@ uint32_t eax;
         t2 = machine_edx;
         *out_edx = t2;
         t3 = (XI_GLOBAL(uint32_t, 0x105781f8u));
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t1, 2u);
+        t4 = (CTkHelp_SetHelpString(eax, t3, edx), 0u);
         t5 = in_ecx;
         t6 = machine_edx;
         eax = t4;

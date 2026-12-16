@@ -64,7 +64,7 @@ uint32_t eax;
             edx = t6;
             edi = t5;
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            CD3DXFont_scalar_deleting_dtor(XI_CAST(unsigned char *, edx), XI_CAST(uint32_t *, esi), 1u, 1u, &pnx_callee_ecx, &pnx_callee_esi);
+            CD3DXFont_scalar_deleting_dtor(XI_CAST(unsigned char *, esi), 1u, edx, esi, esi, 1u, &pnx_callee_ecx, &pnx_callee_esi);
             eax = edi;
         }
     }

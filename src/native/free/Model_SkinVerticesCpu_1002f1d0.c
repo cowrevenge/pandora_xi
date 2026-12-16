@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002f1d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Model_SkinVerticesCpu_1002f1d0.h"
+#include "KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoP12YmTexI_10030a40.h"
+#include "KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoUl_100309b0.h"
 #include "KzOSM_fn_1000d680_1000d680.h"
 #include "KzObject_SetPos_10028230.h"
 #include "Mat4_TransformNormal_100282c0.h"
@@ -629,7 +631,7 @@ E_10030143:
         *out_sf = (int32_t)(eax << 4u) < 0;
         *out_of = eax << 4u >> 0x1fu ^ (eax >> 0x1cu & 1u);
         xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100309b0u)(t204, loc_18, edi, edi + loc_1c);
+        (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoUl(t204, loc_18, edi, edi + loc_1c, ecx, edx), 0u);
         t205 = xi_ld32(pnx_sp0 + (-24)) + 0x18u;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t205));
         if ((int32_t)(esi + 1u) < (int32_t)(uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)))
@@ -712,7 +714,7 @@ E_10030205:
         *out_of = eax << 4u >> 0x1fu ^ (eax >> 0x1cu & 1u);
         *out_edx = t209;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10030a40u)(t209, t208, loc_18, edi, edi + loc_1c);
+        (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoP12YmTexI(t209, t208, loc_18, edi, edi + loc_1c, ecx, edx), 0u);
         t210 = machine_edx;
         t211 = xi_ld32(pnx_sp0 + (-24)) + 0x38u;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t211));
@@ -807,7 +809,7 @@ E_10030340:
             *out_sf = (int32_t)(ecx << 4u) < 0;
             *out_of = ecx << 4u >> 0x1fu ^ (ecx >> 0x1cu & 1u);
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10030a40u)(t221, t220, t219, loc_18, edi + loc_18);
+            (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoP12YmTexI(t221, t220, t219, loc_18, edi + loc_18, ecx, edx), 0u);
             edi = xi_ld32(pnx_sp0 + (-28));
         }
         else
@@ -839,7 +841,7 @@ E_100302dc:
             *out_sf = (int32_t)(ecx << 4u) < 0;
             *out_of = ecx << 4u >> 0x1fu ^ (ecx >> 0x1cu & 1u);
             xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100309b0u)(t214, t213, loc_18, edi + loc_18);
+            (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoUl(t214, t213, loc_18, edi + loc_18, ecx, edx), 0u);
         }
 E_10030378:
         t222 = xi_ld32(pnx_sp0 + (-16)) + 1u;
@@ -1680,7 +1682,7 @@ E_100304a6:
         *out_sf = (int32_t)(edi + loc_30) < 0;
         *out_of = ((loc_30 ^ edi + loc_30) & (edi ^ edi + loc_30)) >> 0x1fu;
         xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-72)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100309b0u)(t236, ebx + loc_c, edi, edi + loc_30);
+        (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoUl(t236, ebx + loc_c, edi, edi + loc_30, ecx, edx), 0u);
         t237 = edi + xi_ld32(pnx_sp0 + (-44));
         xi_st32(pnx_sp0 + (-92), (uint32_t)(t237));
         t238 = edi + xi_ld32(pnx_sp0 + (-40));
@@ -1696,7 +1698,7 @@ E_100304a6:
         *out_sf = (int32_t)(ebx + xi_ld32(XI_PTR(unsigned char *, esi) + (118))) < 0;
         *out_of = ((xi_ld32(XI_PTR(unsigned char *, esi) + (118)) ^ ebx + xi_ld32(XI_PTR(unsigned char *, esi) + (118))) & (ebx ^ ebx + xi_ld32(XI_PTR(unsigned char *, esi) + (118)))) >> 0x1fu;
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-88)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100309b0u)(t240, t239, t238, t237);
+        (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoUl(t240, t239, t238, t237, ecx, edx), 0u);
         t241 = xi_ld32(pnx_sp0 + (-24)) + 1u;
         t242 = xi_ld32(pnx_sp0 + (-24));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t241));
@@ -1819,7 +1821,7 @@ E_10030649:
         *out_sf = (int32_t)(loc_14 + loc_8) < 0;
         *out_of = ((loc_14 ^ loc_14 + loc_8) & (loc_8 ^ loc_14 + loc_8)) >> 0x1fu;
         xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-72)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10030a40u)(t258, t257, loc_14 + loc_8, edi, edi + loc_30);
+        (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoP12YmTexI(t258, t257, loc_14 + loc_8, edi, edi + loc_30, ecx, edx), 0u);
         t259 = edi + xi_ld32(pnx_sp0 + (-44));
         xi_st32(pnx_sp0 + (-96), (uint32_t)(t259));
         t260 = edi + xi_ld32(pnx_sp0 + (-40));
@@ -1838,7 +1840,7 @@ E_10030649:
         *out_of = ((xi_ld32(XI_PTR(unsigned char *, esi) + (118)) + (uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) * 0x18u ^ xi_ld32(XI_PTR(unsigned char *, esi) + (118)) + xi_ld32(pnx_sp0 + (-20)) + (uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) * 0x18u) & (xi_ld32(pnx_sp0 + (-20)) ^ xi_ld32(XI_PTR(unsigned char *, esi) + (118)) + xi_ld32(pnx_sp0 + (-20)) + (uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) * 0x18u)) >> 0x1fu;
         *out_eax = t263;
         xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-92)));
-        t264 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10030a40u)(t263, t262, t261, t260, t259);
+        t264 = (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoP12YmTexI(t263, t262, t261, t260, t259, ecx, edx), 0u);
         t265 = xi_ld32(pnx_sp0 + (-20)) + 0x38u;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t265));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx + 1u));
@@ -1979,7 +1981,7 @@ E_10030905:
             *out_sf = (int32_t)(eax * 0x38u) < 0;
             *out_of = eax * 0x38u >> 0x1fu ^ ((eax * 8u - eax) >> 0x1du & 1u);
             xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-72)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10030a40u)(t292, t291, t290, ebx, ebx + loc_30);
+            (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoP12YmTexI(t292, t291, t290, ebx, ebx + loc_30, ecx, edx), 0u);
             t293 = ebx + xi_ld32(pnx_sp0 + (-44));
             xi_st32(pnx_sp0 + (-96), (uint32_t)(t293));
             t294 = ebx + xi_ld32(pnx_sp0 + (-40));
@@ -1997,7 +1999,7 @@ E_10030905:
             *out_sf = (int32_t)(eax * 0x38u + xi_ld32(XI_PTR(unsigned char *, esi) + (118)) + (uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) * 0x18u) < 0;
             *out_of = ((eax * 0x38u + (uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) * 0x18u ^ eax * 0x38u + xi_ld32(XI_PTR(unsigned char *, esi) + (118)) + (uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) * 0x18u) & (xi_ld32(XI_PTR(unsigned char *, esi) + (118)) ^ eax * 0x38u + xi_ld32(XI_PTR(unsigned char *, esi) + (118)) + (uint16_t)(XI_GLOBAL(uint32_t, 0x1045b618u)) * 0x18u)) >> 0x1fu;
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-92)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10030a40u)(t297, t296, t295, t294, t293);
+            (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoP12YmTexI(t297, t296, t295, t294, t293, ecx, edx), 0u);
             ebp = xi_ld32(pnx_sp0 + (-36));
         }
         else
@@ -2060,7 +2062,7 @@ E_100307df:
             *out_sf = (int32_t)(eax * 0x18u) < 0;
             *out_of = eax * 0x18u >> 0x1fu ^ (eax * 3u >> 0x1du & 1u);
             xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-72)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100309b0u)(t273, t272, ebx, ebx + loc_30);
+            (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoUl(t273, t272, ebx, ebx + loc_30, ecx, edx), 0u);
             t274 = ebx + xi_ld32(pnx_sp0 + (-44));
             xi_st32(pnx_sp0 + (-92), (uint32_t)(t274));
             t275 = ebx + xi_ld32(pnx_sp0 + (-40));
@@ -2076,7 +2078,7 @@ E_100307df:
             *out_sf = (int32_t)(eax * 0x18u + xi_ld32(XI_PTR(unsigned char *, esi) + (118))) < 0;
             *out_of = ((xi_ld32(XI_PTR(unsigned char *, esi) + (118)) ^ eax * 0x18u + xi_ld32(XI_PTR(unsigned char *, esi) + (118))) & (eax * 0x18u ^ eax * 0x18u + xi_ld32(XI_PTR(unsigned char *, esi) + (118)))) >> 0x1fu;
             xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-88)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100309b0u)(t277, t276, t275, t274);
+            (KzOSM_MakeGroupPacket_SetupTexture_P16KzObjectDrawInfoUl(t277, t276, t275, t274, ecx, edx), 0u);
         }
 E_1003097f:
         t298 = xi_ld32(pnx_sp0 + (-20)) + 1u;

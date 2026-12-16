@@ -2,8 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_UpdateInput_1024dd30.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
+#include "StAvatarCore_MoveByAnalogStick_1024e2a0.h"
 #include "StAvatar_SetOffsets_10271c50.h"
 #include "StAvatar_UpdateCameraFollow_1024e000.h"
+#include "StAvatar_UpdateSteer_1024f600.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void StAvatar_UpdateInput(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -99,7 +102,7 @@ double d13;
             d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(uint32_t, 0x1033cd50u)));
             xi_fpush(pnx_st, pnx_top, d9);
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t11 = machine_edx;
             t12 = xi_ld8(XI_PTR(unsigned char *, t8) + (594)) - 0x80u;
             arg_0x8 = (uint32_t)(t12);
@@ -108,7 +111,7 @@ double d13;
             d13 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)(XI_GLOBAL(uint32_t, 0x1032a9f0u)));
             xi_fpush(pnx_st, pnx_top, d13);
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-            t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t15 = in_ecx;
             t16 = machine_edx;
             eax = t14;
@@ -157,7 +160,7 @@ double d13;
     d28 = xi_fr(pnx_fcw, -d27 * (double)(XI_GLOBAL(uint32_t, 0x1032a40cu)));
     xi_fpush(pnx_st, pnx_top, d28);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t29 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t30 = in_ecx;
     t31 = machine_edx;
     *out_ecx = t30;
@@ -165,7 +168,7 @@ double d13;
     d32 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x8) * (double)(XI_GLOBAL(uint32_t, 0x1032a40cu)));
     xi_fpush(pnx_st, pnx_top, d32);
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    t33 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t33 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t34 = in_ecx;
     t35 = machine_edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
@@ -179,7 +182,7 @@ L_1024de08: ;
     *out_eax = eax;
     *out_edx = t36;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-4)));
-    t37 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1024f600u)(arg1, t36);
+    t37 = (uint32_t)(uintptr_t)((StAvatar_UpdateSteer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t36, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, edx, in_esi, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t38 = in_ecx;
     t39 = machine_edx;
     *out_ecx = t38;
@@ -194,7 +197,7 @@ L_1024de08: ;
 L_1024de30: ;
     t43 = arg_0x8;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1024e2a0u)(arg1, t43);
+    (StAvatarCore_MoveByAnalogStick(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, t43, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, edx, in_esi, arg1, t43, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_1024de3e: ;
     return;
 }

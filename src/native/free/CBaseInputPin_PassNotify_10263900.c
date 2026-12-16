@@ -91,7 +91,7 @@ E_10263939:
     {
         edx = in_edx;
         edi = 0x80040216u;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         loc_8 = in_ebx;
         loc_c = in_esi;
         loc_10 = in_edi;

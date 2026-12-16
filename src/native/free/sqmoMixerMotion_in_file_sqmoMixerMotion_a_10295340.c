@@ -5,6 +5,7 @@
 #include "game_in_file_sqmoMixerMotion_b_shared_step_a_1027d0d0.h"
 #include "game_in_file_sqmoMixerMotion_b_shared_step_b_1027d0a0.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmoMotionDispatchByType_1028d930.h"
 #include "vec4_copy_1027a720.h"
 
 void sqmoMixerMotion_in_file_sqmoMixerMotion_a(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -269,7 +270,7 @@ E_1029541d:
     t12 = xi_ld32(pnx_sp0 + (-188));
     xi_st32(pnx_sp0 + (208), xi_ld32(pnx_sp0 + (-204)));
 
-    t13 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028d930u)(t11, t10);
+    t13 = (sqmoMotionDispatchByType(t11, t10, eax, ebp, ebx, arg_0x4, edi, edx, esi, 0u, of, pf, sf, zf, &pnx_callee_eax), 0u);
     eax = t13;
     esi = t12;
 E_1029543c:
@@ -486,7 +487,7 @@ E_10295521:
         *out_eax = t21;
         xi_st32(pnx_sp0 + (212), xi_ld32(pnx_sp0 + (-204)));
 
-        t22 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028d930u)(t21, t20);
+        t22 = (sqmoMotionDispatchByType(t21, t20, eax, ebp, ebx, arg_0x4, edi, edx, esi, 0u, of, pf, sf, zf, &pnx_callee_eax), 0u);
         eax = t22;
 E_1029553c:
         if ((int32_t)ebp <= 0)

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_UpdateHeadLook_100d5b10.h"
 #include "Acter_IsEvent_10087060.h"
+#include "CTkInputCtrl_GetTargetACTORwithCheck_10157cf0.h"
 #include "CXiActor_GetModelByteEE_10084400.h"
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_SetPosFromVec_10028200.h"
@@ -11,6 +12,9 @@
 #include "XiActor_GetFaceTarget_100845e0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_XiActor_GetRenderFlags0_Bit5_10084670.h"
+#include "XiActor_fn_10084330_10084330.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 #include "matrix44_rotate_y_10027bd0.h"
 #include "matrix44_set_identity_100279b0.h"
@@ -396,7 +400,7 @@ E_100d5b87:
 E_100d5b7a:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (112), xi_ld32(pnx_sp0 + (-112)));
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x10157cf0u)();
+        t8 = CTkInputCtrl_GetTargetACTORwithCheck(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), eax, machine_edx, machine_edx, &pnx_callee_edx);
         t9 = machine_edx;
         eax = t8;
         edx = t9;
@@ -534,7 +538,7 @@ E_100d5c18:
             t29 = machine_edx;
             xi_st32(pnx_sp0 + (-116), (uint32_t)(t28));
             *out_edx = t29;
-            t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084330u)(t28);
+    t30 = (uint32_t)(uintptr_t)(XiActor_fn_10084330((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t28, eax, t28));
             t31 = machine_edx;
             if ((uint8_t)t30 != 0u)
             {
@@ -564,7 +568,7 @@ E_100d5c37:
             t35 = machine_edx;
             xi_st32(pnx_sp0 + (-116), (uint32_t)(t34));
             *out_edx = t35;
-            t36 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t34);
+    t36 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t34, eax, t34));
             t37 = machine_edx;
             if ((uint8_t)t36 != 0u)
             {
@@ -581,7 +585,7 @@ E_100d5c4a:
             t39 = machine_edx;
             xi_st32(pnx_sp0 + (-116), (uint32_t)(t38));
             *out_edx = t39;
-            t40 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t38);
+    t40 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t38, eax, (uint32_t)(uintptr_t)(self), t38));
             t41 = machine_edx;
             if ((uint8_t)t40 == 0u) goto L_100d5cae;
             edx = t41;

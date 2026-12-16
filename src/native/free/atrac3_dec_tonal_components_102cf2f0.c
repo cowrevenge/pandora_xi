@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_tonal_components_102cf2f0.h"
 #include "atrac3_dec_get_bit_102cf4a0.h"
+#include "atrac3_dec_read_mantissas_102cf4d0.h"
 
 uint32_t atrac3_dec_tonal_components(uint32_t arg5, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -216,7 +219,7 @@ L_102cf3d9: ;
     t29 = xi_ld32(XI_PTR(unsigned char *, 0x103cc308u + edi * 4u));
     *out_edx = t28;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102cf4d0u)(esi, loc_8, ebp, t29, t28, t27, in_edi, in_esi, in_ebp, in_ebx, loc_20, loc_1c, loc_18);
+    (atrac3_dec_read_mantissas(loc_8, esi, loc_8, ebp, t29, t28, t27, in_edi, XI_CAST(double *, in_esi), &pnx_callee_top, 0u, &pnx_callee_eax), 0u);
     t30 = in_ecx;
     t31 = machine_edx;
     if ((int32_t)(loc_1c - 1u) >= 0)

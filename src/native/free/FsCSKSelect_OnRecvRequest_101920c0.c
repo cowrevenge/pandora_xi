@@ -6,6 +6,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FsCSKLogic_FsCSKLogic_get_activeMenuNum_101911e0.h"
 #include "FsTextInput_isDialog_101b5c70.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
 void FsCSKSelect_OnRecvRequest(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
@@ -148,7 +149,7 @@ L_101921a9: ;
         goto L_101921cc;
     }
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+    (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), in_edx, &pnx_callee_eax), 0u);
     t16 = machine_edx;
     *out_edx = t16;
     t17 = (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, eax, (XI_GLOBAL(uint32_t, 0x10662da0u)), edx, &pnx_callee_eax), 0u);

@@ -295,7 +295,7 @@ L_1019ac19: ;
     *out_ebx = 0u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t42 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t41), loc_14, 0u, in_edi, machine_edx, in_esi, in_fswx, eax, in_edi, machine_edx, in_esi, loc_14, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t42 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t41), loc_14, 0u, in_df, eax, in_ebp, in_ebx, t41, in_edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_edi, machine_edx, in_esi, loc_14, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t43 = machine_edx;
     *out_edx = t43;
     t44 = (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, t41), in_af, in_cf, in_df, eax, in_ebp, in_ebx, t41, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);

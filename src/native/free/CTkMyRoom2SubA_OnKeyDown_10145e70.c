@@ -6,7 +6,7 @@
 #include "item_bag_window_open_101dae10.h"
 #include "item_bag_window_open_by_container_101daf70.h"
 
-void CTkMyRoom2SubA_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMyRoom2SubA_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -194,7 +194,7 @@ E_10145ecc:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t48 = item_bag_window_open(0u, loc_10, loc_c, loc_8, loc_4, eax, in_ebx, in_ecx, in_edi, machine_edx, in_esi, in_zf, eax, in_ebx, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    t48 = item_bag_window_open(0u, loc_10, loc_c, loc_8, loc_4, in_df, eax, in_ebp, in_ebx, in_ecx, in_edi, machine_edx, in_esi, in_zf, eax, in_ebx, machine_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     t49 = in_ecx;
     t50 = machine_edx;
     if ((uint8_t)t48 != 0u)

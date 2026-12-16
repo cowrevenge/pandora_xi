@@ -4,6 +4,7 @@
 #include "CKaTarget_GetTargetActor_101598a0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "CKaTarget_IsTargetMonster_101595d0.h"
+#include "CTkInputCtrl_SetOldTarget_10159040.h"
 #include "CTkInputCtrl_fn_10159830_10159830.h"
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
@@ -15,7 +16,7 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-void CTkInputCtrl_ExecTargetAction(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkInputCtrl_ExecTargetAction(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -212,7 +213,7 @@ E_10158e3f:
     *out_edx = t13;
     t14 = (YmSePlayTarget(XI_CAST(unsigned char *, t12), t12, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t15 = machine_edx;
-    ((uint32_t (*)(void))(uintptr_t)0x10159040u)();
+    (CTkInputCtrl_SetOldTarget((unsigned char *)(uintptr_t)(uintptr_t)(self), t14, machine_edx, machine_edx, &pnx_callee_edx), 0u);
     xi_st8(self + (34), (uint8_t)(0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -251,7 +252,7 @@ E_10158e80:
 E_10158e84:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), ecx, 0u, 0u, 0u, 0u, eax, ebp, ebx, in_ecx, edi, machine_edx, esi, in_fswx, eax, ebp, ebx, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), ecx, 0u, 0u, 0u, 0u, in_df, eax, ebp, ebx, in_ecx, edi, machine_edx, esi, in_fswx, eax, ebp, ebx, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -409,7 +410,7 @@ E_10158f71:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t32 = TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), esi, 0u, 0u, 0u, 0u, eax, ebp, ebx, in_ecx, edi, machine_edx, esi, in_fswx, eax, ebp, ebx, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t32 = TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), esi, 0u, 0u, 0u, 0u, in_df, eax, ebp, ebx, in_ecx, edi, machine_edx, esi, in_fswx, eax, ebp, ebx, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t33 = in_ecx;
     t34 = machine_edx;
     if (t32 == 0u) goto L_10158fdd;

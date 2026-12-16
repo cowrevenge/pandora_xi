@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015e8a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuMng_DeleteDrawMenu_1015e8a0.h"
+#include "CTkMenuCtrlData_RemovePrimitive_10118f40.h"
 #include "CTkMenuCtrlData_RemoveResourceData_101180f0.h"
 #include "CTkMenuCtrlData_dtor_10117460.h"
 #include "CTkMenuMng_CTkMenuMng_RemoveFromDrawList_1015dbd0.h"
@@ -81,7 +82,7 @@ L_1015e8d6: ;
     *out_edx = t6;
     t7 = (uint32_t)(uintptr_t)((CTkMenuMng_CTkMenuMng_RemoveFromDrawList((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx), 0u));
     t8 = machine_edx;
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10118f40u)();
+    t9 = (CTkMenuCtrlData_RemovePrimitive(edi, eax, edi, t8), 0u);
     t10 = machine_edx;
     if (xi_ld32(self + (88)) != edi)
     {

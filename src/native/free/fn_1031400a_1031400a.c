@@ -3,12 +3,18 @@
 #include "fn_1031400a_1031400a.h"
 #include "fn_10317480_10317480.h"
 #include "free_ftbuf_1031f0c6_1031f0c6.h"
+#include "free_fwrite_lk_10312305_10312305.h"
+#include "free_lock_file_103171ad_103171ad.h"
 #include "free_unlock_file_103171ff_103171ff.h"
 
-uint32_t fn_1031400a(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fn_1031400a(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,7 +43,7 @@ uint32_t t1;
     t4 = machine_edx;
     *out_ecx = t3;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x103171adu)(arg2);
+    (free_lock_file_103171ad(arg2, machine_eax, 0u, 0u, t4, 0u, t4, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     *out_ecx = t5;
@@ -49,7 +55,7 @@ uint32_t t1;
     t10 = arg_0x4;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t11 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10312305u)(t10, 1u, t2, arg2, arg2);
+    t11 = free_fwrite_lk_10312305(0u, t8, t10, 1u, t2, t8, in_edi, in_edx, in_esi, in_ebx, in_edi, in_edx, in_esi, t10, arg2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t12 = in_ecx;
     t13 = machine_edx;
     arg_0x4 = (uint32_t)(t11);

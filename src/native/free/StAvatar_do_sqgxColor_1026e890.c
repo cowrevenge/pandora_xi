@@ -7,7 +7,7 @@
 #include "sqgxContext_BatchIndices_1028a820.h"
 #include "sqgxShapeBegin_1028b000.h"
 
-void StAvatar_do_sqgxColor(uint32_t param_1, uint32_t *param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf)
+void StAvatar_do_sqgxColor(uint32_t param_1, uint32_t *param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -39,7 +39,7 @@ void StAvatar_do_sqgxColor(uint32_t param_1, uint32_t *param_2, uint32_t param_3
         param_3 = (param_3 - 1 | 0xfffffff0) + 1;
       }
       (sqgxColor(XI_CAST(uint32_t *, 0x103b11a8u + param_3 * 0x10)), 0u);
-      (sqgxShapeBegin(0u, 0u, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (sqgxShapeBegin(0u, 0u, in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       (game_in_file_sqshDraw_shared_step_a(278507352u, 2u), 0u);
       (sqgxContext_BatchIndices(0u, 0u, 3u, 2u, 272306568u, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, 2u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       game_in_file_sqshDraw_shared_step(0u, 0u, 0u, 0u, 0u, 0u);

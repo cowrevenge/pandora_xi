@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028fdf0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqsnSceneLayerDraw_1028fdf0.h"
+#include "SqsnScene_DrawFadeSprite_1028ffa0.h"
+#include "sqgxMatrixCamera_10283d80.h"
+#include "sqrdCamera_Apply_10291200.h"
 
 void sqsnSceneLayerDraw(uint32_t pnx_entry, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -63,10 +70,10 @@ E_1028fdf0:
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (24)) + xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (72)) + 8u)) * 0xcu));
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10291200u)(t1);
+    (sqrdCamera_Apply(t1, eax, ecx, edx), 0u);
     t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (24)) + xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, t2) + (72)) + 8u)) * 0xcu + 4u));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10283d80u)(t3);
+    (sqgxMatrixCamera(t3, eax, ecx, edx), 0u);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, t2) + (72)) + 4u)) <= 0)
     {
         edi = t2;
@@ -220,7 +227,7 @@ E_1028ff7a:
 E_1028ff85:
         *out_ebp = arg2 * 0x2cu;
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x1028ffa0u)(edi);
+        (SqsnScene_DrawFadeSprite(0u, edi, ebx, in_ecx, edi, edx, esi, edx, esi, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
 E_1028ff8e:
     *out_ebx = in_ebx;

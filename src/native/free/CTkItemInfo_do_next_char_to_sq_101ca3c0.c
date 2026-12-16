@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ca3c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkItemInfo_do_next_char_to_sq_101ca3c0.h"
+#include "font_char_advance_width_101ca390.h"
 #include "mojishadow_10129f00.h"
 
 uint32_t CTkItemInfo_do_next_char_to_sq(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -47,7 +48,7 @@ L_101ca3d3: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
     *out_edx = t4;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101ca390u)(t2);
+    t5 = font_char_advance_width(t2);
     t6 = machine_edx;
     if (xi_ld8(XI_PTR(unsigned char *, arg_0xc) + (0)) != 0u)
     {

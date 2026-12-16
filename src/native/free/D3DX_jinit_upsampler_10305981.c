@@ -134,6 +134,7 @@ E_10305981:
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (4));
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-40)));
+
     t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))))(t2, (uint32_t)(uintptr_t)(self), in_edx, t1, 1u, 0xa0u));
     t4 = in_ecx;
     t5 = machine_edx;

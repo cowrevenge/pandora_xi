@@ -12,7 +12,6 @@ uint32_t fn_1031731c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uin
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_fcw = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
@@ -59,7 +58,8 @@ double d3;
 E_1031731c:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = (uint32_t)(uintptr_t)(free_ctrlfp_1031ff40((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x133fu, 0xffffu, 0xffffu, &pnx_callee_fcw));
+
+    t1 = (uint32_t)(uintptr_t)(free_ctrlfp_1031ff40((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x133fu, 0xffffu, 0xffffu, &pnx_fcw));
     t2 = machine_edx;
     eax = t1;
     edx = t2;
@@ -70,7 +70,7 @@ E_10317333:
 E_103173b0:
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-        free_ctrlfp_1031ff40(XI_CAST(unsigned char *, 0xffffu), edi, 0xffffu, 0xffffu, &pnx_callee_fcw);
+        free_ctrlfp_1031ff40(XI_CAST(unsigned char *, 0xffffu), edi, 0xffffu, 0xffffu, &pnx_fcw);
         loc_1c = edi;
 E_103173c8:
         x0 = cow_bits2d(arg1, arg2 & 0x7fffffffu);
@@ -98,7 +98,7 @@ E_10317351:
 E_103173a2:
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
 
-            free_ctrlfp_1031ff40(XI_CAST(unsigned char *, ecx), edi, 0xffffu, 0xffffu, &pnx_callee_fcw);
+            free_ctrlfp_1031ff40(XI_CAST(unsigned char *, ecx), edi, 0xffffu, 0xffffu, &pnx_fcw);
             loc_1c = edi;
 E_103173a9:
             x0 = arg_0x4;
@@ -114,7 +114,7 @@ E_10317356:
 E_10317392:
                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
 
-                free_ctrlfp_1031ff40(XI_CAST(unsigned char *, ecx), edi, 0xffffu, 0xffffu, &pnx_callee_fcw);
+                free_ctrlfp_1031ff40(XI_CAST(unsigned char *, ecx), edi, 0xffffu, 0xffffu, &pnx_fcw);
                 loc_1c = edi;
 E_10317399:
                 x0 = -arg_0x4;

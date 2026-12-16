@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043320.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoDistModelElem_BuildDistortedMesh_10043320.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "CMoD3bElem_wraps_GetGlobalByte_10002d80.h"
 #include "CMoDX_SetWorldMatrix_1006a480.h"
 #include "CMoDistModelElem_DrawMesh_10040670.h"
 #include "CMoDistModelElem_IsDistortedMode_1003fcb0.h"
+#include "CMoDistMorphElem_ValidateMorphData_10042d00.h"
 #include "DynVB_Lock_10044130.h"
 #include "Mem_AllocObject_10028640.h"
 #include "YmScheduler_fn_1003fd70_1003fd70.h"
@@ -236,7 +238,7 @@ E_100433ce:
         xi_st32(XI_PTR(unsigned char *, t14) + (2704), (uint32_t)(t13));
         *out_edx = ebx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+        (BeginEffectOffscreenPass_shared_step(eax, t15, edx), 0u);
         t16 = machine_edx;
         edx = t16;
         ebx = t15;
@@ -290,7 +292,7 @@ E_1004347f:
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-        t26 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10042d00u)(ecx, eax, ebx, 1u);
+        t26 = CMoDistMorphElem_ValidateMorphData(0u, ecx, eax, ebx, 1u, ebx, ecx, edi, edx, esi, in_fswx, ebx, esi, eax, ebx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t27 = in_ecx;
         t28 = machine_edx;
         eax = t26;
@@ -357,7 +359,7 @@ E_100434f0:
                 eax = xi_ld32(self + (260));
 E_10043510:
                 xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                (CMoDistModelElem_DrawMesh(0u, XI_CAST(unsigned char *, 0u), edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, edi, machine_edx, esi, eax, ebp, ebx, edi, machine_edx, esi, edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                (CMoDistModelElem_DrawMesh(0u, XI_CAST(unsigned char *, 0u), edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, edi, machine_edx, esi, in_fswx, eax, ebp, ebx, edi, machine_edx, esi, edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_1004351f: ;
             }
             else
@@ -365,7 +367,7 @@ E_1004351f: ;
                 eax = xi_ld32(self + (260));
 E_100434fe:
                 xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                (CMoDistModelElem_DrawMesh(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, edi, machine_edx, esi, eax, ebp, ebx, edi, machine_edx, esi, edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                (CMoDistModelElem_DrawMesh(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, edi, machine_edx, esi, in_fswx, eax, ebp, ebx, edi, machine_edx, esi, edx, 0x1047bc0cu, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_1004350e: ;
             }
         }

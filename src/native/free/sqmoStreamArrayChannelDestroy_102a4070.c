@@ -75,7 +75,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    free_close_wrapper_1027d9a0(ecx, eax, esi, esi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi); return;
+    free_close_wrapper_1027d9a0(ecx, eax, esi, esi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi); return;
     return;
 L_102a40e1: ;
     return;

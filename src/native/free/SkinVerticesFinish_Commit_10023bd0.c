@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SkinVerticesFinish_Commit_10023bd0.h"
 #include "KzFreeMFIFO_1002b390.h"
+#include "Skel_get_first_entry_data_10035290.h"
 #include "Skel_get_vertex_remap_10023ff0.h"
 #include "SkinVerticesFinish_Commit_step_vec3_sub_10024020.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
@@ -165,7 +166,7 @@ E_10023bd0:
     t1 = arg_0x8;
     xi_st32(pnx_sp0 + (-108), xi_ld32(pnx_sp0 + (-76)));
 
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10035290u)();
+    t2 = (Skel_get_first_entry_data(eax, t1 + 8u, edx, &pnx_callee_eax), 0u);
     eax = t2;
 E_10023be5:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
@@ -225,6 +226,7 @@ E_10023c52:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
+
     t7 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), ebp, &pnx_callee_eax), 0u));
             t8 = in_edx;
             eax = t7;
@@ -346,6 +348,7 @@ E_10023d54:
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-76)));
+
     t25 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), ebp, &pnx_callee_eax), 0u));
             t26 = in_edx;
             eax = t25;
@@ -444,6 +447,7 @@ E_10023e16:
         *out_eax = eax;
         *out_edx = loc_34;
         xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-76)));
+
     t39 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), loc_34, &pnx_callee_eax), 0u));
         t40 = in_edx;
         eax = t39;
@@ -496,6 +500,7 @@ E_10023e8c:
                 xi_st32(pnx_sp0 + (-104), (uint32_t)(ebx));
                 *out_eax = t47;
                 xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
+
     t48 = (uint32_t)(uintptr_t)((SkinVerticesFinish_Commit_step_vec3_sub((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), t47, (uint16_t)eax, t46, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), edx, 0u, 0u, ebp, ebx, edi, 0u, t47, t46, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
                 eax = t48;
 E_10023eb5:
@@ -570,6 +575,7 @@ E_10023f44:
                 *out_eax = (uint16_t)eax;
                 *out_edx = t55;
                 xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
+
     t57 = (uint32_t)(uintptr_t)((SkinVerticesFinish_Commit_step_vec3_sub((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), t56, (uint16_t)eax, t55, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), edx, 0u, 0u, ebp, ebx, edi, 0u, t56, t55, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
                 t58 = in_edx;
                 eax = t57;

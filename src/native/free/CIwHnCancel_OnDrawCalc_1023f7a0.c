@@ -1,15 +1,21 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023f7a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwHnCancel_OnDrawCalc_1023f7a0.h"
+#include "CTkMenuCtrlData_IsOnButton_10118cb0.h"
+#include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "CTkMenuMng_CTkMenuMng_IsNoWindow_1015dce0.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 
-void CIwHnCancel_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void CIwHnCancel_OnDrawCalc(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[100];
@@ -95,7 +101,7 @@ uint32_t eax;
                         arg_0x4 = (uint32_t)(0u);
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                        t7 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10118cb0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)));
+                        t7 = CTkMenuCtrlData_IsOnButton(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, 0u, edi, edi, machine_edx, esi, 0u, machine_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                         t8 = machine_edx;
                         if ((int16_t)t7 <= 0)
                         {
@@ -112,7 +118,7 @@ uint32_t eax;
                                 xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
                                 xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
                                 xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10118db0u)(esi, 0u);
+                                (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, edi), esi, 0u, in_df, eax, in_ebp, in_ebx, edi, edi, machine_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, esi, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                                 t9 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
                                 xi_st16(XI_PTR(unsigned char *, t9) + (26), (uint16_t)((uint16_t)esi));
                                 xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066903cu))) + (40), (uint32_t)(esi - 1u));

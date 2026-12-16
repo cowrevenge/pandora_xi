@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Gfx_do_CreateVertexBuffer_1006a630.h"
 #include "Gfx_forward_indirect_shared_step_1006a9d0.h"
+#include "Mem_AllocObject_10028640.h"
 
 void Gfx_do_CreateVertexBuffer(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -297,7 +298,7 @@ E_1006a751:
     t19 = xi_ld32(XI_PTR(unsigned char *, ecx) + (8)) * 2u;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t19));
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t19, 4u);
+    t20 = Mem_AllocObject(XI_CAST(unsigned char *, t19), t19, 4u, edx, edx, &pnx_callee_edx);
     t21 = arg_0x4;
     xi_st32(self + (24), (uint32_t)(t20));
     t22 = xi_ld32(XI_PTR(unsigned char *, t21) + (12));

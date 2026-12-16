@@ -7,13 +7,16 @@
 #include "fn_10320960_10320960.h"
 #include "fn_10322bb0_10322bb0.h"
 #include "fn_10322bf0_10322bf0.h"
+#include "free_expandlocale_10317d0a_10317d0a.h"
 #include "free_lock_1031d016_1031d016.h"
+#include "free_setlocale_get_all_10317c51_10317c51.h"
 #include "free_unlock_1031d077_1031d077.h"
 
 uint32_t setlocale(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -498,7 +501,7 @@ E_10317a8d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-156)));
-    t44 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10317d0au)(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), 0u, 0u);
+    t44 = free_expandlocale_10317d0a(edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), 0u, ebx, in_ecx, edi, machine_edx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     t45 = in_ecx;
     t46 = machine_edx;
     eax = t44;
@@ -576,7 +579,7 @@ E_10317af3:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-152)));
-    t55 = ((uint32_t (*)(void))(uintptr_t)0x10317c51u)();
+    t55 = free_setlocale_get_all_10317c51(0u, XI_CAST(unsigned char *, in_ecx), in_cf, machine_eax, in_ebp, ebx, in_ecx, edi, edx, esi, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t56 = in_ecx;
     t57 = machine_edx;
     eax = t55;
@@ -616,7 +619,7 @@ E_10317b16:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (144), xi_ld32(pnx_sp0 + (-152)));
-    t63 = ((uint32_t (*)(void))(uintptr_t)0x10317c51u)();
+    t63 = free_setlocale_get_all_10317c51(0u, XI_CAST(unsigned char *, in_ecx), in_cf, machine_eax, in_ebp, ebx, in_ecx, edi, edx, esi, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t64 = in_ecx;
     t65 = machine_edx;
     eax = t63;

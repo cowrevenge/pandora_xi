@@ -89,7 +89,7 @@ E_10303151:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_edi));
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, t1) + (288)) <= 0)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         esi = t1;
         edi = xi_ld32(XI_PTR(unsigned char *, t1) + (388));

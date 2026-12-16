@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028a170.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqScript_TokenEquals_1028a170.h"
+#include "tolower_103145e4.h"
 
 uint32_t sqScript_TokenEquals(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -33,12 +37,12 @@ uint32_t ebx;
     t1 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (0));
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103145e4u)(t1);
+    t3 = (uint32_t)(uintptr_t)(tolower((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_eax, in_edx, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t4 = in_ecx;
     t5 = machine_edx;
     t6 = xi_ld8(XI_PTR(unsigned char *, arg2) + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103145e4u)((uint32_t)(int8_t)t6);
+    t7 = tolower(XI_CAST(unsigned char *, t4), (uint32_t)(int8_t)t6, 0u, t4, edi, t5, esi, in_eax, t5, (uint32_t)(int8_t)t6, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     arg_0x4 = (uint32_t)((uint8_t)t7);
@@ -57,12 +61,12 @@ L_1028a1a1: ;
     if ((uint8_t)ebx == 0u) goto L_1028a1e4;
     t10 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103145e4u)((uint32_t)(int8_t)t10);
+    t11 = tolower(XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)t10, 0u, ecx, edi, edx, esi, in_eax, edx, (uint32_t)(int8_t)t10, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     t14 = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x103145e4u)((uint32_t)(int8_t)t14);
+    t15 = tolower(XI_CAST(unsigned char *, t12), (uint32_t)(int8_t)t14, 0u, t12, edi, t13, esi, in_eax, t13, (uint32_t)(int8_t)t14, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t16 = in_ecx;
     t17 = machine_edx;
     arg_0x4 = (uint32_t)((uint8_t)t15);

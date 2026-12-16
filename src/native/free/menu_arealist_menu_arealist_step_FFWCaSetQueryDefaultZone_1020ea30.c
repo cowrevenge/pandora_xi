@@ -9,10 +9,11 @@
 #include "menu_arealist_fn_1020f260_1020f260.h"
 #include "menu_arealist_menu_arealist_shared_step_c_100fc6e0.h"
 
-void menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -131,7 +132,7 @@ E_1020ea49:
         *out_edx = edx;
         t1 = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fc6e0u)(t1);
+        t2 = menu_arealist_menu_arealist_shared_step_c(0u, t1, eax, ecx, in_esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
         t3 = in_ecx;
         t4 = machine_edx;
         if ((uint8_t)t2 == 0u)

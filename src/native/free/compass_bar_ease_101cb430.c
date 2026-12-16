@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb430.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "compass_bar_ease_101cb430.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void compass_bar_ease(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,7 +60,7 @@ uint32_t cf;
     *out_ecx = t3;
     d6 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x20 * (double)(XI_GLOBAL(uint32_t, 0x1032ae5cu)));
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t8 = in_ecx;
     if (t7 == 0u)
     {

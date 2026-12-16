@@ -24,7 +24,7 @@ void IgnoreYNCallBack1(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint3
         cVar1 = gcFriendReRegist(XI_CAST(unsigned char *, in_ecx), 1, 0, iVar2, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
       }
       if (cVar1 != '\0') {
-        CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, in_ecx), in_edx, in_eax, 24u, 24u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, in_ecx), in_edx, in_eax, 24u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 24u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

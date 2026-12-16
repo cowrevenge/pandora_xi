@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10045d40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RegisterWithProcessor_10045d40.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "ElemFog_GetFlaggedMatrix_10045c50.h"
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
 
@@ -164,7 +165,7 @@ E_10045da7:
     xi_st32(self + (216), (uint32_t)(t7));
     *out_edx = t7;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+    (BeginEffectOffscreenPass_shared_step(eax, loc_8, edx), 0u);
     t8 = machine_edx;
     edx = t8;
     esi = loc_8;

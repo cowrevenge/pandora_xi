@@ -188,7 +188,7 @@ E_101d4ac1:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t13 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0x13aeu, 0x6e69616du, edi, eax, edx, 0x13aeu, &pnx_callee_eax, &pnx_callee_edx);
+        t13 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0x13aeu, 0x6e69616du, edi, eax, 0u, edi, edx, 0u, edx, 0x13aeu, &pnx_callee_eax, &pnx_callee_edx);
         t14 = in_ecx;
         t15 = machine_edx;
         if ((uint8_t)t13 != 0u)
@@ -305,7 +305,7 @@ E_101d4b6a:
     self->field_0x23 = (uint8_t)((uint8_t)t39);
 ;
     *out_edx = t40;
-    t41 = (YkMyroom_YkMyroom_CheckMogTimer(XI_PTRP(struct YkMyroom *, self), 0u, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t41 = (YkMyroom_YkMyroom_CheckMogTimer(XI_PTRP(struct YkMyroom *, self), 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), edi, edx, 0u, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t42 = machine_edx;
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = t42;

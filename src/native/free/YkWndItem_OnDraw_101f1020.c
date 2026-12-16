@@ -4,6 +4,7 @@
 #include "YkWindows_Return8_101effd0.h"
 #include "YkWndItem_container_string_id_101effe0.h"
 #include "gcItemSpaceNumGet_100eb8d0.h"
+#include "item_window_draw_gil_and_counts_101cb590.h"
 
 uint32_t YkWndItem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -172,7 +173,7 @@ E_101f10cb:
     *out_eax = arg2 - ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cb590u)(arg2 - ebx, edi);
+    t15 = (item_window_draw_gil_and_counts(arg2 - ebx, edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, edx, &pnx_callee_edx), 0u);
     t16 = in_edx;
     *out_ebx = in_ebx;
     *out_esi = in_esi;

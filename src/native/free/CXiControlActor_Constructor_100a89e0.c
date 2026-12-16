@@ -75,12 +75,12 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        CTkInputCtrl_KeyEventRecvCallBack(XI_CAST(uint32_t *, 3u), 0x100a8c20u, eax, ecx, 0x100a8c20u, &pnx_callee_ecx);
+        CTkInputCtrl_KeyEventRecvCallBack(3u, 0x100a8c20u, ecx, 0x100a8c20u, &pnx_callee_ecx);
         t5 = in_ecx;
         t6 = machine_edx;
         *out_edx = t6;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        CTkInputCtrl_KeyEventRecvCallBack(XI_CAST(uint32_t *, 2u), 0x100a8c40u, eax, ecx, 0x100a8c40u, &pnx_callee_ecx);
+        CTkInputCtrl_KeyEventRecvCallBack(2u, 0x100a8c40u, ecx, 0x100a8c40u, &pnx_callee_ecx);
         t7 = machine_edx;
         if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (80)) != 1u)
         {

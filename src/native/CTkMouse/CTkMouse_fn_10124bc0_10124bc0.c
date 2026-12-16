@@ -4,6 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "config_get_value_10193850.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
 void CTkMouse_fn_10124bc0(uint32_t pnx_entry, struct CTkMouse *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -213,7 +214,7 @@ E_10124c44:
         d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t17 / (double)(int32_t)t18) * (double)(int32_t)xi_ld32(pnx_sp0 + (-24)));
         xi_fpush(pnx_st, pnx_top, d19);
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-44)));
-        t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t21 = xi_ld32(pnx_sp0 + (-4));
         t22 = t21 - xi_ld32(pnx_sp0 + (-12));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t22));
@@ -224,7 +225,7 @@ E_10124c44:
         t24 = xi_ld32(pnx_sp0 + (-12));
         d25 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t22 / (double)(int32_t)t23) * (double)(int32_t)xi_ld32(pnx_sp0 + (-20)));
         xi_fpush(pnx_st, pnx_top, d25);
-        t26 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t26 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t27 = in_ecx;
         t28 = machine_edx;
         eax = t26;
@@ -364,7 +365,7 @@ E_10124d47:
             d39 = xi_fpop(pnx_st, pnx_top);
             *out_edx = t38;
             xi_fpush(pnx_st, pnx_top, d39);
-            t40 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t40 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t41 = machine_edx;
             xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(int16_t)t40));
             d42 = xi_fr(pnx_fcw, (double)(self->field_0x9c) - (double)(int32_t)(uint32_t)(int16_t)t40);

@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d6a57.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "init_D3DXVec4Normalize_102d6a57.h"
+#include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXVec4Normalize(uint32_t sp0, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8)
+uint32_t init_D3DXVec4Normalize(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -14,7 +19,7 @@ uint32_t init_D3DXVec4Normalize(uint32_t sp0, uint32_t in_eax, uint32_t arg_0x4,
        The callee is stdcall and ends in ret 4, so it pops its one argument
        word.  This leaves esp equal to (uint32_t)(uintptr_t)(pnx_sp0 + (0)) again before the tail jump.
     */
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102e7670u)(1u);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /*
        102d6a5e: jmp dword ptr [0x103cc430]

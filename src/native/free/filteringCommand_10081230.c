@@ -6,6 +6,8 @@
 #include "CTkMenuMng_CTkMenuMng_IsPropertyWindow_1015ecc0.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
+#include "CalcMove_fn_10095680_10095680.h"
+#include "CalcMove_fn_100956a0_100956a0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "YkWndSearchMain_fn_10201f00_10201f00.h"
 #include "call_player_actor_status_is_stub_101cbe70.h"
@@ -161,7 +163,7 @@ L_1008129d: ;
 L_1008127c: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095680u)(eax);
+    t4 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, esi), eax);
     t5 = machine_edx;
     if ((uint8_t)t4 != 0u)
     {
@@ -173,7 +175,7 @@ L_1008127c: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (368));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100956a0u)(t6);
+    t7 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, esi), t6);
     t8 = machine_edx;
     if ((uint8_t)t7 == 0u)
     {
@@ -215,7 +217,7 @@ L_1008133d: ;
     if (loc_4 >> 0x18u == 0u) goto L_1008135f;
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t17 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x97u, esi, edx, 0x97u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t17 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x97u, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x97u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return t17 & 0xffffff00u;
 L_1008135f: ;
@@ -332,7 +334,7 @@ L_1008140a: ;
     edx = t38;
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t39 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9eu, esi, edx, 0x9eu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t39 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x9eu, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, edx, 0x9eu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return t39 & 0xffffff00u;
 L_10081436: ;

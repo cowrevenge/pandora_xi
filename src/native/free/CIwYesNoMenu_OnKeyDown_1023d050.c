@@ -192,7 +192,7 @@ E_1023d105:
     xi_st32(self + (20), (uint32_t)(t5));
     xi_st32(self + (42564), (uint32_t)(0xffffffffu));
     eax = 0x10376470u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_1023d133: ;
 E_1023d133:
     t6 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
@@ -245,5 +245,5 @@ E_1023d15a:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = 1u;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))))(t2, (uint32_t)(uintptr_t)(self), 1u); return;
 }

@@ -4,6 +4,7 @@
 #include "DebugHandler1_1000e0a0.h"
 #include "call_CharNextA_1000eec0.h"
 #include "call_RegCloseKey_1000ec90.h"
+#include "com_registrar_update_typelib_keys_1000e250.h"
 #include "com_registrar_update_typelib_keys_inner_step_1000f420.h"
 #include "com_registrar_update_typelib_keys_inner_step_a_1000f370.h"
 #include "com_registrar_update_typelib_keys_inner_step_b_1000f320.h"
@@ -678,6 +679,7 @@ E_1000e25d:
     *out_edx = in_edx;
     t2 = arg_0x4;
     xi_st32(pnx_sp0 + (-8772), xi_ld32(pnx_sp0 + (-8764)));
+
     t3 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t4 = machine_edx;
     eax = t3;
@@ -714,7 +716,8 @@ L_1000e29e: ;
 E_1000e29e:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), xi_ld32(pnx_sp0 + (-8764)));
-    t8 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
+
+    t8 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
     t9 = in_ecx;
     t10 = machine_edx;
     eax = t8;
@@ -863,6 +866,7 @@ E_1000e385:
     *out_edx = edx;
     t38 = arg_0x4;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t39 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t40 = machine_edx;
     eax = t39;
@@ -898,7 +902,8 @@ L_1000e3ae: ;
 E_1000e3ae:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
-    t44 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
+
+    t44 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
     t45 = in_ecx;
     t46 = machine_edx;
     eax = t44;
@@ -1182,6 +1187,7 @@ E_1000e557:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t94 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t95 = machine_edx;
     eax = t94;
@@ -1217,7 +1223,8 @@ L_1000e57f: ;
 E_1000e57f:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
-    t99 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
+
+    t99 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
     t100 = in_ecx;
     t101 = machine_edx;
     eax = t99;
@@ -1325,6 +1332,7 @@ E_1000e629:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t121 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, ebx, &pnx_callee_eax, &pnx_callee_edx));
     t122 = machine_edx;
     eax = t121;
@@ -1335,6 +1343,7 @@ E_1000e639:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t123 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t124 = machine_edx;
     eax = t123;
@@ -1343,6 +1352,7 @@ E_1000e640:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4656))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t125 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4656)), edx, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4656)), &pnx_callee_eax, &pnx_callee_edx));
     t126 = machine_edx;
     eax = t125;
@@ -1353,6 +1363,7 @@ E_1000e656:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t127 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, ebx, &pnx_callee_eax, &pnx_callee_edx));
     t128 = machine_edx;
     eax = t127;
@@ -1403,7 +1414,7 @@ E_1000e966:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
 
-    t272 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000e250u)(ebx, t271, t270, 0u);
+    t272 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, t271, t270, 0u, edi, edx, in_esi, sf, ebx, edi, edx, in_esi, ebx, t271, t270, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t273 = machine_edx;
     eax = t272;
     edx = t273;
@@ -1418,6 +1429,7 @@ E_1000e982:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t307 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, ebx, &pnx_callee_eax, &pnx_callee_edx));
     t308 = in_ecx;
     t309 = machine_edx;
@@ -1646,6 +1658,7 @@ E_1000e696:
     *out_edx = edx;
     t139 = arg_0x4;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t140 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t141 = machine_edx;
     eax = t140;
@@ -1681,7 +1694,8 @@ L_1000e6c2: ;
 E_1000e6c2:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
-    t145 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
+
+    t145 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
     t146 = in_ecx;
     t147 = machine_edx;
     eax = t145;
@@ -1804,6 +1818,7 @@ E_1000e77d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t171 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t172 = machine_edx;
     eax = t171;
@@ -1848,7 +1863,8 @@ L_1000e7a9: ;
 E_1000e7a9:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
-    t176 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
+
+    t176 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
     t177 = in_ecx;
     t178 = machine_edx;
     eax = t176;
@@ -1957,6 +1973,7 @@ E_1000e845:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t196 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t197 = machine_edx;
     eax = t196;
@@ -1992,7 +2009,8 @@ L_1000e86d: ;
 E_1000e86d:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
-    t201 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
+
+    t201 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
     t202 = in_ecx;
     t203 = machine_edx;
     eax = t201;
@@ -2358,6 +2376,7 @@ E_1000e9c7:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(edi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t240 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, edx, edx, edi, &pnx_callee_eax, &pnx_callee_edx));
     t241 = machine_edx;
     eax = t240;
@@ -2367,12 +2386,14 @@ E_1000e9cf:
 E_1000e9d7:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t242 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     eax = t242;
 E_1000e9de:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8752))));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t243 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8752)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8752)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8752)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8752)), &pnx_callee_eax, &pnx_callee_edx));
     t244 = machine_edx;
     eax = t243;
@@ -2383,6 +2404,7 @@ E_1000e9f4:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(edi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t245 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, edx, edx, edi, &pnx_callee_eax, &pnx_callee_edx));
     t246 = in_ecx;
     t247 = machine_edx;
@@ -2487,6 +2509,7 @@ E_1000ea7f:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (8764), (uint32_t)(sp2));
+
     t258 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, ebx, &pnx_callee_eax, &pnx_callee_edx));
     t259 = in_ecx;
     t260 = machine_edx;
@@ -2590,6 +2613,7 @@ E_1000eb02:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(t279));
     *out_eax = t279;
     xi_st32(pnx_sp0 + (9024), (uint32_t)(sp2));
+
     t280 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_inner_step_b(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t279, &pnx_callee_eax));
     t281 = machine_edx;
     eax = t280;
@@ -2613,6 +2637,7 @@ E_1000eb24:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (9024), (uint32_t)(sp2));
+
     t285 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, ebx, &pnx_callee_eax, &pnx_callee_edx));
     t286 = machine_edx;
     eax = t285;
@@ -2628,6 +2653,7 @@ E_1000eb36:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (9024), (uint32_t)(sp2));
+
     t287 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, 0u, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t288 = in_ecx;
     t289 = machine_edx;
@@ -2655,7 +2681,7 @@ E_1000eb4d:
     *out_edx = t291;
     xi_st32(pnx_sp0 + (9024), (uint32_t)(sp2));
 
-    t293 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000e250u)(ebx, t292, 0u, t291);
+    t293 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, t292, 0u, t291, edi, edx, in_esi, sf, ebx, edi, edx, in_esi, ebx, t292, 0u, t291, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t294 = machine_edx;
     eax = t293;
     edx = t294;
@@ -2681,6 +2707,7 @@ E_1000ec0f:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (9024), (uint32_t)(sp2));
+
     t318 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, edx, edx, ebx, &pnx_callee_eax, &pnx_callee_edx));
     t319 = machine_edx;
     eax = t318;
@@ -2696,6 +2723,7 @@ E_1000ec1d:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (9024), (uint32_t)(sp2));
+
     t320 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, 0u, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t321 = in_ecx;
     t322 = machine_edx;
@@ -2720,6 +2748,7 @@ E_1000eb89:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(t296));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (9024), (uint32_t)(sp2));
+
     t297 = (uint32_t)(uintptr_t)(com_registrar_update_typelib_keys_inner_step_b(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t296, &pnx_callee_eax));
     t298 = in_ecx;
     t299 = machine_edx;

@@ -1,10 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055300.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OtLink_Init_10055300.h"
+#include "Mem_AllocObject_10028640.h"
 #include "OtLink_RelinkEntries_100554b0.h"
 
 void OtLink_Init(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -38,7 +40,7 @@ double d11;
     d7 = xi_fr(pnx_fcw, (double)(int32_t)t6 / (double)xi_as_f32(arg_0xc));
     xi_stf32(self + (20), (float)((float)d7));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t5, 4u);
+    t8 = Mem_AllocObject(XI_CAST(unsigned char *, t2), t5, 4u, t3, t3, &pnx_callee_edx);
     t9 = in_edx;
     xi_st32(self + (4), (uint32_t)(t8));
     (OtLink_RelinkEntries((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);

@@ -9,6 +9,7 @@
 #include "camera_manager_set_fog_far_10014ed0.h"
 #include "camera_manager_set_fog_near_10014eb0.h"
 #include "camera_manager_set_near_clip_10014e60.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void ZoneMap_SetRecord(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -72,7 +73,7 @@ double d13;
     d4 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
     xi_fpush(pnx_st, pnx_top, d4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = xi_ld8(XI_PTR(unsigned char *, edi) + (57));
     arg_0x4 = (uint32_t)(t7);
@@ -81,7 +82,7 @@ double d13;
     d8 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
     xi_fpush(pnx_st, pnx_top, d8);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t10 = in_ecx;
     t11 = in_edx;
     t12 = xi_ld8(XI_PTR(unsigned char *, edi) + (56));
@@ -91,7 +92,7 @@ double d13;
     d13 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
     xi_fpush(pnx_st, pnx_top, d13);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = in_edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));

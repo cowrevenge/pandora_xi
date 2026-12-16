@@ -3,12 +3,15 @@
 #include "CDx_do_GetRenderTargetTop_a_1000aea0.h"
 #include "CAcc_fn_10009e00_10009e00.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CDx_do_GetRenderTargetTop_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -182,7 +185,7 @@ E_1000aea0:
     xi_fpush(pnx_st, pnx_top, d1);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
 
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2;
@@ -194,7 +197,7 @@ E_1000aeb2:
     xi_fpush(pnx_st, pnx_top, d5);
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
 
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = machine_edx;
     edx = t7;
     edi = (uint32_t)(uintptr_t)(eax);
@@ -259,7 +262,7 @@ E_1000af30:
         xi_fpush(pnx_st, pnx_top, d20);
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
 
-        t21 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t21 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t22 = in_ecx;
         t23 = machine_edx;
         eax = t21;
@@ -273,7 +276,7 @@ E_1000af5c:
         xi_fpush(pnx_st, pnx_top, loc_10_f);
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
 
-        t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t25 = in_ecx;
         t26 = machine_edx;
         ecx = t25;
@@ -285,7 +288,7 @@ E_1000af76:
         xi_fpush(pnx_st, pnx_top, loc_c_f);
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
 
-        t27 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t27 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t28 = machine_edx;
         edx = t28;
         ebx = (ebx | (uint8_t)(uint32_t)(uintptr_t)(eax)) << 8u;
@@ -306,6 +309,7 @@ E_1000afa4:
         *out_eax = (uint32_t)(uintptr_t)(eax);
         *out_edx = edx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-36)));
+
     t29 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
         t30 = in_ecx;
         t31 = machine_edx;
@@ -330,6 +334,7 @@ E_1000afc6:
 ;
         *out_eax = (uint32_t)(uintptr_t)(eax);
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+
     t36 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
         t37 = in_ecx;
         eax = t36;
@@ -366,6 +371,7 @@ E_1000b015:
 ;
         *out_eax = (uint32_t)(uintptr_t)(eax);
         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+
     t46 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
         t47 = in_ecx;
         eax = t46;

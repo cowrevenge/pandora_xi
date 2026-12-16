@@ -5,6 +5,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "ZoneMap_QueryBoxHeightGlobal_10177770.h"
 #include "config_get_value_10193850.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CTkItemDataMenber_Init(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -110,7 +111,7 @@ double d16;
     d16 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t15;
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(int16_t)t17));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0xc4u));

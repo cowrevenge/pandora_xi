@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100421a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoOtTask_GetColor_100421a0.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "CMoDX_SetWorldMatrix_1006a480.h"
 #include "CMoDistMorphElem_do_Insert_1006ae30.h"
 #include "Gfx_CalcFVFStride_1006a560.h"
@@ -10,6 +11,7 @@
 #include "TexRef_SetTexture_10075960.h"
 #include "fn_10312031_10312031.h"
 #include "fn_103134c6_103134c6.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CMoOtTask_GetColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -20,6 +22,8 @@ void CMoOtTask_GetColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_af,
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[392];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 352;
@@ -172,7 +176,7 @@ E_100421f4:
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) * 4u + 0xa10u));
     xi_st32(XI_PTR(unsigned char *, t5) + (2704), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-304)));
-    ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+    (BeginEffectOffscreenPass_shared_step(eax, t6, edx), 0u);
     ebp = t6;
 E_10042214:
     xi_st32(pnx_sp0 + (-308), (uint32_t)(ebp));
@@ -274,7 +278,7 @@ E_100422e0:
     d33 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-288))) + (176))) * (double)(XI_GLOBAL(uint32_t, 0x1032ae60u)));
     xi_fpush(pnx_st, pnx_top, d33);
     xi_st32(pnx_sp0 + (304), xi_ld32(pnx_sp0 + (-304)));
-    t34 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t34 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t35 = in_edx;
     eax = t34;
     edx = t35;

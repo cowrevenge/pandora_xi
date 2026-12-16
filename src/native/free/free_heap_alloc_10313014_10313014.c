@@ -4,12 +4,14 @@
 #include "free_heap_alloc_finally_unlock_1031307b_1031307b.h"
 #include "free_heap_alloc_finally_unlock_b_103130da_103130da.h"
 #include "free_lock_1031d016_1031d016.h"
+#include "free_old_sbh_alloc_block_1031ca4e_1031ca4e.h"
 #include "free_sbh_alloc_block_1031bb89_1031bb89.h"
 
 void free_heap_alloc_10313014(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -74,7 +76,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(esi));
     *out_esi = esi;
     *out_edx = t3;
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031bb89u)(esi, in_edi, in_esi);
+    t4 = free_sbh_alloc_block_1031bb89(esi, in_edi, in_esi, 0u, ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, 0u, esi, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
@@ -131,7 +133,7 @@ L_10313084: ;
     *out_eax = esi >> 4u;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031ca4eu)(esi >> 4u);
+    t10 = free_old_sbh_alloc_block_1031ca4e(XI_CAST(unsigned char *, 9u), esi >> 4u, 0u, 9u, 0u, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));

@@ -3,7 +3,7 @@
 #include "init_D3DXQuaternionNormalize_102d8dfb.h"
 #include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXQuaternionNormalize(uint32_t sp0, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8)
+uint32_t init_D3DXQuaternionNormalize(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;

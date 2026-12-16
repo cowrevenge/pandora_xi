@@ -1,9 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031dd70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_cintrindisp2_1031dd70_1031dd70.h"
+#include "free_ctrandisp2_1031de3a_1031de3a.h"
 
 uint32_t free_cintrindisp2_1031dd70(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_c0 = 0u;
+    uint32_t pnx_callee_c2 = 0u;
+    uint32_t pnx_callee_c3 = 0u;
+    uint32_t pnx_callee_df = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[800];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 760;
@@ -75,7 +85,7 @@ E_1031dd90:
     xi_fpush(pnx_st, pnx_top, x1);
     xi_st32(pnx_sp0 + (728), xi_ld32(pnx_sp0 + (-728)));
 
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x1031de3au)();
+    t9 = (free_ctrandisp2_1031de3a(0u, 0u, 0u, 0u, 0u, 0u, eax, 0u, ebx, 0u, 0u, 0u, eax, 0u, ebx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_c0, &pnx_callee_c2, &pnx_callee_c3, &pnx_callee_df, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t10 = machine_edx;
     d11 = xi_fpop(pnx_st, pnx_top);
     (*pnx_top) = ((*pnx_top) - 1u) & 7u;

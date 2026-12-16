@@ -159,7 +159,7 @@ E_1010dedd:
     loc_24 = in_ebx;
     loc_28 = in_esi;
     loc_2c = in_edi;
-    loc_1c = (uint32_t)(uintptr_t)(self);
+    loc_1c = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     loc_20 = 3u;
 L_1010dee9: ;
 E_1010dee9:

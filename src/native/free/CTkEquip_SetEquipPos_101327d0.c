@@ -3,16 +3,19 @@
 #include "CTkEquip_SetEquipPos_101327d0.h"
 #include "CTkEquip_CTkEquip_SetEquipPos_step_player_get_equip_lock_flags_10132180.h"
 #include "CTkEquip_CanEquipment_10132050.h"
+#include "CTkEquip_do_ResetState_1015a680.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "equip_slot_is_armor_1015aa70.h"
 #include "gcEquipLookNext_100e52c0.h"
+#include "gcEquipLookStart_100e5290.h"
 #include "menu_level_fn_100fd350_100fd350.h"
 
 uint32_t CTkEquip_SetEquipPos(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -161,7 +164,7 @@ E_101327e5:
     t1 = xi_ld32(pnx_sp0 + (-16));
     t2 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t3 = ((uint32_t (*)(void))(uintptr_t)0x100e5290u)();
+    t3 = gcEquipLookStart(edx, &pnx_callee_eax);
     t4 = in_ecx;
     t5 = machine_edx;
     if (t3 == 0u)
@@ -314,7 +317,7 @@ E_101328d7:
     xi_st8(XI_PTR(unsigned char *, esi) + (435), (uint8_t)((uint8_t)(t20 + 1u)));
     *out_eax = (eax & 0xffffff00u) | (uint8_t)(t20 + 1u);
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
-    t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1015a680u)(esi, in_edi, in_esi);
+    t21 = CTkEquip_do_ResetState(esi, machine_eax, in_ecx, edi, edx, esi, edx, &pnx_callee_ecx, &pnx_callee_edx);
     t22 = machine_edx;
     if (arg2 != 1u)
     {
@@ -364,7 +367,7 @@ E_10132950:
     *out_ebx = ebx;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    t23 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x8bu, esi, edx, 0x8bu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t23 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x8bu, 0u, 0u, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x8bu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t23;
 L_10132a3c: ;
 E_10132a3c:
@@ -436,7 +439,7 @@ E_101329cd:
     *out_eax = eax;
     t34 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t35 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t34), 0x99u, esi, edx, 0x99u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t35 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t34), 0x99u, 0u, 0u, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x99u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t36 = in_ecx;
     xi_st8(XI_PTR(unsigned char *, esi) + (435), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (435)) - 1u)));
     t37 = xi_ld8(XI_PTR(unsigned char *, edi) + (435));
@@ -486,7 +489,7 @@ E_10132a4e:
     *out_ebx = ebx;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t39 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x98u, esi, edx, 0x98u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t39 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x98u, 0u, 0u, ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0x98u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     eax = t39;
     goto L_10132a3c;
 L_10132a60: ;

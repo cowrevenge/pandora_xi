@@ -2,12 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCompletion_AddItem_101bb5a0.h"
 #include "FsWordCategory_init_101ba5c0.h"
+#include "FsWordCompletion_BuildItems_101bb4b0.h"
 #include "TextInputFiles_AppendPadded_101bca40.h"
 #include "TextInputFiles_ReserveZeroed_101bcac0.h"
 
-uint32_t FsWordCompletion_AddItem(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t FsWordCompletion_AddItem(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -46,7 +52,7 @@ uint32_t eax;
     t6 = xi_ld32(XI_PTR(unsigned char *, ebx) + (72));
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bb4b0u)(ebp, t6, arg3);
+    (FsWordCompletion_BuildItems(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, t6, arg3, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), in_edi, t6, in_esi, eax, ebx, in_edi, t6, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t7 = machine_edx;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) >= 0)
     {

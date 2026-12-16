@@ -3,6 +3,8 @@
 #include "XiSkeletonActor_SetDamageMotion_100cdd60.h"
 #include "CXiSkeletonActor_SetMotionFromSources_100cd920.h"
 #include "XiActor_GetGameStatus_10084390.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "XiAtelBuff_is_dead_status_10097a60.h"
 
 void XiSkeletonActor_SetDamageMotion(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
@@ -56,7 +58,7 @@ L_100cdd8e: ;
     t3 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t4 = machine_edx;
     *out_edx = t4;
-    t5 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t3);
+    t5 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, eax, t3));
     t6 = machine_edx;
     if ((uint8_t)t5 == 0u)
     {
@@ -65,7 +67,7 @@ L_100cdd8e: ;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
     t7 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
         t8 = machine_edx;
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t7);
+    t9 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t7, eax, (uint32_t)(uintptr_t)(self), t7));
         if ((uint8_t)t9 == 0u)
         {
             if (xi_ld32(self + (128)) == 0u)

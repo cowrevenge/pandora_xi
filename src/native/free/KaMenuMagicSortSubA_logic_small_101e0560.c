@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e0560.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuMagicSortSubA_logic_small_101e0560.h"
+#include "send_do_send_0x102_extended_job_a_100fd100.h"
 
-uint32_t KaMenuMagicSortSubA_logic_small(uint32_t *sp0, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x8, uint32_t *out_eax)
+uint32_t KaMenuMagicSortSubA_logic_small(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x8, uint32_t *out_eax)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -29,6 +31,6 @@ uint32_t KaMenuMagicSortSubA_logic_small(uint32_t *sp0, uint32_t arg1, uint32_t 
      * The target sees the first stack argument and the modified second slot (0x1000).
      * It is cdecl and ends in a bare ret, so the caller pops the arguments.
      */
-    return ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100fd100u)(arg1, 0x1000u);
+    return send_do_send_0x102_extended_job_a(arg1, 0x1000u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
     return 0u;
 }

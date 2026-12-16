@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10319c9b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_loctotime_t_10319c9b_10319c9b.h"
+#include "free_isindst_10320284_10320284.h"
+#include "free_tzset_1031ffb9_1031ffb9.h"
 
 uint32_t free_loctotime_t_10319c9b(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[124];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 84;
@@ -62,7 +66,7 @@ E_10319cd9:
 E_10319cda:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-52)));
-    ((uint32_t (*)(void))(uintptr_t)0x1031ffb9u)();
+    (free_tzset_1031ffb9((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, esi, eax, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg4));
@@ -93,7 +97,7 @@ E_10319d3c:
     *out_ebx = ebx;
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-44)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10320284u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)));
+    t2 = (free_isindst_10320284((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), in_eax, 0u, ecx, 0u, arg6, esi, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     if (t2 == 0u)
     {

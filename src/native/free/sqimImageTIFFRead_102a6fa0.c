@@ -3,6 +3,8 @@
 #include "sqimImageTIFFRead_102a6fa0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "fn_10311f70_10311f70.h"
+#include "fn_103121bf_103121bf.h"
+#include "fn_10313d30_10313d30.h"
 #include "mdlview_printf_to_output_10291220.h"
 #include "ntIPtryDHCP_102a7880.h"
 #include "ntIPtryDHCP_can_position_in_the_file_102a7750.h"
@@ -471,7 +473,7 @@ E_102a710d:
         xi_st32(pnx_sp0 + (-108), (uint32_t)(esi));
         *out_eax = t40;
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-96)));
-        t41 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313d30u)(esi, t40, 0u);
+        t41 = (fn_10313d30(esi, t40, 0u, in_eax, in_ecx, t39, &pnx_callee_eax), 0u);
         xi_st32(pnx_sp0 + (-112), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (-116), (uint32_t)(1u));
         t42 = xi_ld32(XI_PTR(unsigned char *, ebx) + (1584));
@@ -480,7 +482,7 @@ E_102a710d:
         *out_ecx = t42;
         t43 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
         xi_st32(pnx_sp0 + (96), xi_ld32(pnx_sp0 + (-100)));
-        t44 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)(t43, t42, 1u, esi, xi_ld32(pnx_sp0 + (-108)), xi_ld32(pnx_sp0 + (-104)));
+        t44 = (fn_103121bf(t43, t42, 1u, esi, in_eax, ebx, in_ecx, (uint32_t)(uintptr_t)(edi), t43, esi, &pnx_callee_eax), 0u);
         t45 = in_ecx;
         t46 = machine_edx;
         xi_st32(pnx_sp0 + (-128), (uint32_t)(0x98u));

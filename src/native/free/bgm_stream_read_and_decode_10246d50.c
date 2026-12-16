@@ -5,6 +5,8 @@
 #include "bgm_stream_decode_block_shared_step_a_10246a90.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_1031201e_1031201e.h"
+#include "fn_103121bf_103121bf.h"
+#include "fn_10313d30_10313d30.h"
 
 uint32_t bgm_stream_read_and_decode(uint32_t pnx_entry, uint32_t arg4, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
@@ -315,7 +317,7 @@ E_10246e79:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(loc_c));
     *out_eax = loc_c;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313d30u)(loc_c, esi, 0u);
+    t14 = (fn_10313d30(loc_c, esi, 0u, in_eax, in_ecx, edx, &pnx_callee_eax), 0u);
     t15 = in_edx;
     eax = t14;
     edx = t15;
@@ -328,7 +330,7 @@ E_10246e86:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t17));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103121bfu)(t17, 1u, edi, t16, xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)));
+    t18 = (fn_103121bf(t17, 1u, edi, t16, in_eax, ebx, in_ecx, edi, edx, esi, &pnx_callee_eax), 0u);
     t19 = in_edx;
     eax = t18;
     edx = t19;

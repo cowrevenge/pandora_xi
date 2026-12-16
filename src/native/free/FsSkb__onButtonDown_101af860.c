@@ -5,6 +5,7 @@
 #include "FsSkb__GetCurrentKeyTableData_wrapper_a_101afb80.h"
 #include "FsSkb__onModeSet_101aebe0.h"
 #include "FsSkb__onShift_101afbe0.h"
+#include "FsSkb__openConfig_101afc40.h"
 #include "YmSePlayBeep_10037c50.h"
 
 void FsSkb__onButtonDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -307,7 +308,7 @@ E_101af99a:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x101afc40u)();
+    t7 = (uint32_t)(uintptr_t)(FsSkb__openConfig((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t8 = in_ecx;
     t9 = in_edx;
     if ((uint8_t)t7 != 0u)

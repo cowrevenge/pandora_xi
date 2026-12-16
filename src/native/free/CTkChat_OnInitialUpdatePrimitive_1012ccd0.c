@@ -3,6 +3,7 @@
 #include "CTkChat_OnInitialUpdatePrimitive_1012ccd0.h"
 #include "CTkChat_OnInitialUpdatePrimitive_test_member_helper_100a3600.h"
 #include "CTkChat_SetChatMode_1012cc20.h"
+#include "CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp_101186a0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
@@ -11,9 +12,10 @@
 #include "gcGroupComlinkActiveGet_100e9730.h"
 #include "player_get_linkshell_id_100e3730.h"
 
-void CTkChat_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void CTkChat_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -101,11 +103,11 @@ L_1012cd2e: ;
     *out_ebx = 0u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t6), t7, 0u, in_edi, machine_edx, in_esi, in_fswx, t7, in_edi, machine_edx, in_esi, t7, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t8 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t6), t7, 0u, in_df, t7, in_ebp, in_ebx, t6, in_edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, t7, in_edi, machine_edx, in_esi, t7, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t9 = machine_edx;
     *out_edi = t6;
     *out_edx = t9;
-    ((uint32_t (*)(void))(uintptr_t)0x101186a0u)();
+    (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, t6), in_af, in_cf, in_df, eax, in_ebp, in_ebx, t6, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t10 = machine_edx;
     t11 = (XI_GLOBAL(uint32_t, 0x10578474u));
     xi_st32(XI_PTR(unsigned char *, t11) + (40), (uint32_t)(0u));

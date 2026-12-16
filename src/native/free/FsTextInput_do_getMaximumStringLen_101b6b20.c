@@ -1,12 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b6b20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_do_getMaximumStringLen_101b6b20.h"
+#include "FsPhraseConstructor_FsPhraseConstructor_addString_101abc50.h"
 #include "FsPhraseConstructor_getMaximumStringLen_101ac230.h"
+#include "FsTextBuffer_append_101b4c20.h"
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 #include "FsTextInput_isAcceptedChar_101b6d50.h"
 #include "FsTextInput_updateWordCompletion_101b6ee0.h"
 
-void FsTextInput_do_getMaximumStringLen(unsigned char *self, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FsTextInput_do_getMaximumStringLen(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -82,10 +84,10 @@ uint32_t eax;
     *out_eax = eax;
     t6 = arg_0x4;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b4c20u)(t5);
+    t7 = (uint32_t)(uintptr_t)(FsTextBuffer_append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), t5, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), 0u, edx, 0u, &pnx_callee_ecx));
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t6));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b4c20u)(t6);
+    t9 = (uint32_t)(uintptr_t)(FsTextBuffer_append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), t6, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), 0u, t8, 0u, &pnx_callee_ecx));
     t10 = machine_edx;
     *out_edx = t10;
     t11 = (uint32_t)(uintptr_t)((FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t9, &pnx_callee_eax), 0u));
@@ -162,7 +164,7 @@ L_101b6bac: ;
             *out_eax = (uint8_t)(ebx >> 8u);
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t24 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101abc50u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 2u);
+    t24 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_addString(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 2u, in_af, in_cf, in_df, eax, in_ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
             t25 = machine_edx;
             eax = t24;
             edx = t25;

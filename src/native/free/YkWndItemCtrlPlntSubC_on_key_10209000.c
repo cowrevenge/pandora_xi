@@ -421,7 +421,7 @@ E_1020921c:
     *out_edx = edx;
     t45 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t46 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t45), 0xb8u, esi, edx, 0xb8u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t46 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t45), 0xb8u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, edx, 0xb8u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t47 = in_ecx;
     t48 = machine_edx;
     eax = t46;

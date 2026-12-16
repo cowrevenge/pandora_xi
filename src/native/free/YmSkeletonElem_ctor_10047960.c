@@ -3,9 +3,12 @@
 #include "YmSkeletonElem_ctor_10047960.h"
 #include "CMoElem_Constructor_10044890.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
+#include "CXiSkeletonActor_Constructor_1Arg_100c52a0.h"
 #include "XiActor_SetModel_10085010.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 #include "fn_10026e90_10026e90.h"
+#include "glow_tasks_walk_100749b0.h"
 
 uint32_t YmSkeletonElem_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -105,7 +108,7 @@ E_10047960:
     t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xa0cu, 4u);
     t5 = machine_edx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-24)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t6 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t4), t5, &pnx_callee_edx), 0u);
     t7 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -125,7 +128,7 @@ E_100479ae:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t8 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100c52a0u)(0u);
+        t8 = (CXiSkeletonActor_Constructor_1Arg(edi, 0u, eax, 0u, ebx, edi, edi, edx, 0u, 0u, &pnx_callee_eax), 0u);
         t9 = machine_edx;
         eax = t8;
         edx = t9;
@@ -136,7 +139,7 @@ E_100479ba:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t10 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100749b0u)(4u);
+    t10 = (glow_tasks_walk(eax, 4u, eax, eax, edi, edx, 0u), 0u);
     t11 = machine_edx;
     *out_edx = t11;
     t12 = (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), t10, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), machine_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);

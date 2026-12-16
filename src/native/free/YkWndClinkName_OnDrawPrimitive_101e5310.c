@@ -3,6 +3,7 @@
 #include "YkWndClinkName_OnDrawPrimitive_101e5310.h"
 #include "CTkItemData_IsLoaded_1015bd70.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
 #include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "YmMenuShape_ExtraDraw_1011fc80.h"
@@ -12,6 +13,7 @@ void YkWndClinkName_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -53,7 +55,7 @@ double d11;
     xi_st16(pnx_sp0 + (-4), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-8)));
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), edi, in_edx, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     t2 = (uint32_t)(int8_t)xi_ld8(self + (49)) * 0xd00u + 0x3800u | (uint32_t)(int8_t)xi_ld8(self + (50)) * 0xdu + 0x38u | ((uint32_t)(int8_t)xi_ld8(self + (48)) * 0xdu << 0x10u) + 0x380000u | 0x80000000u;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t2));

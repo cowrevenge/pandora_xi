@@ -1,15 +1,28 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1004e720.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoGeneratorClone_ExecuteCmdList_1004e720.h"
+#include "CMoSpline_ReleaseRef_10063b20.h"
 #include "Generator_ClearSubobjectOrSetFlag_10053890.h"
+#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
 #include "Scheduler_Execute_10056c70.h"
+#include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
+#include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
 #include "YmGenerater_IsNever_100539e0.h"
+#include "YmGenerater_Stop_100538e0.h"
 #include "YmGenerater_create_kill_task_10053370.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
-void CMoGeneratorClone_ExecuteCmdList(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CMoGeneratorClone_ExecuteCmdList(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -191,7 +204,7 @@ E_1004e7c2:
 E_1004e7d7:
             xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-24)));
 
-            ((uint32_t (*)(void))(uintptr_t)0x10063b20u)();
+            (CMoSpline_ReleaseRef(0x30u, eax, 0x30u, edx), 0u);
 E_1004e7e1:
             loc_c = xi_ld32(pnx_sp0 + (-12));
             loc_10 = xi_ld32(pnx_sp0 + (-16));
@@ -206,7 +219,7 @@ E_1004e7e1:
 E_1004e7c8:
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-            ((uint32_t (*)(void))(uintptr_t)0x10063b20u)();
+            (CMoSpline_ReleaseRef(xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 0x30u, eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 0x30u), edx), 0u);
 E_1004e7d2:
             loc_c = xi_ld32(pnx_sp0 + (-12));
             loc_10 = xi_ld32(pnx_sp0 + (-16));
@@ -249,7 +262,7 @@ E_1004e80d:
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-                t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100538e0u)(0u);
+                t12 = YmGenerater_Stop(0u, XI_CAST(unsigned char *, edi), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), ebp, ebx, edi, edi, in_edx, esi, in_fswx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)), ebp, edi, in_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                 t13 = in_edx;
                 eax = t12;
                 edx = t13;
@@ -260,7 +273,7 @@ E_1004e81d:
             xi_fpush(pnx_st, pnx_top, d14);
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-            t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t16 = in_edx;
             eax = t15;
             edx = t16;
@@ -279,7 +292,7 @@ E_1004e84c:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-            t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100496f0u)(t19);
+            t20 = Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, edi), t19, eax, ebp, ebx, edi, edi, in_edx, esi, in_fswx, eax, ebp, ebx, edi, in_edx, esi, t19, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t21 = in_edx;
             eax = t20;
             edx = t21;
@@ -313,7 +326,7 @@ E_1004e871:
         t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1003b700u)(0u, 0u);
+        t4 = YmAttachments_YmAttachments_GetTarget(XI_CAST(struct YmAttachments *, ecx + 0x30u), edx, edx, &pnx_callee_edx);
         t5 = in_edx;
         eax = t4;
         edx = t5;
@@ -325,7 +338,7 @@ E_1004e881:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
 
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1003b6d0u)(eax);
+        t6 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, edi), edx, edx, &pnx_callee_edx);
         t7 = in_edx;
         eax = t6;
         edx = t7;

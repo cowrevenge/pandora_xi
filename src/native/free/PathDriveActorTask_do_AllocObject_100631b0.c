@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100631b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "PathDriveActorTask_do_AllocObject_100631b0.h"
+#include "Mem_AllocObject_10028640.h"
 
 void PathDriveActorTask_do_AllocObject(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -75,11 +77,11 @@ double d13;
     t6 = arg_0x8 * 8u;
     t7 = arg_0x8;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t6, 4u);
+    t8 = Mem_AllocObject(XI_CAST(unsigned char *, t6), t6, 4u, edx, edx, &pnx_callee_edx);
     t9 = in_ecx;
     xi_st32(self + (4), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t7 << 6u, 4u);
+    t10 = Mem_AllocObject(XI_CAST(unsigned char *, t9), t7 << 6u, 4u, t7 << 6u, t7 << 6u, &pnx_callee_edx);
     xi_st32(self + (8), (uint32_t)(t10));
     t11 = xi_ld32(self + (4));
     xi_st32(self + (12), (uint32_t)(t7));

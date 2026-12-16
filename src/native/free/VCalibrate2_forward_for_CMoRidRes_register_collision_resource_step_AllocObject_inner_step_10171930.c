@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10171930.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_inner_step_10171930.h"
+#include "Mem_AllocObject_10028640.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_inner_step(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1976];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1936;
@@ -976,7 +981,7 @@ E_10172012:
     d70 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-1880)) * (double)(XI_GLOBAL(uint32_t, 0x10329ce4u)));
     xi_fpush(pnx_st, pnx_top, d70);
     xi_st32(pnx_sp0 + (-1908), xi_ld32(pnx_sp0 + (-1896)));
-    t71 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t71 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t72 = machine_edx;
     eax = t71;
     edx = t72;
@@ -1005,7 +1010,7 @@ E_1017204f:
     d75 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x10329ce4u)) * x0);
     xi_fpush(pnx_st, pnx_top, d75);
     xi_st32(pnx_sp0 + (1896), xi_ld32(pnx_sp0 + (-1896)));
-    t76 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t76 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t77 = in_ecx;
     eax = t76;
     ecx = t77;
@@ -1107,7 +1112,7 @@ E_101720f6:
     xi_st32(pnx_sp0 + (-1900), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-1904), (uint32_t)(loc_6bc * 0x1f0u));
     xi_st32(pnx_sp0 + (1896), xi_ld32(pnx_sp0 + (-1896)));
-    t85 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(loc_6bc * 0x1f0u, 4u);
+    t85 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), loc_6bc * 0x1f0u, 4u, edx, edx, &pnx_callee_edx);
     eax = t85;
     ebx = loc_6bc * 0x1f0u;
 E_1017210f:

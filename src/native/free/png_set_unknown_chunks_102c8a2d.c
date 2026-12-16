@@ -2,11 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_set_unknown_chunks_102c8a2d.h"
 #include "fn_10317500_10317500.h"
+#include "png_free_102c447c.h"
+#include "png_malloc_102c43fc.h"
 #include "png_malloc_warn_102c44bf.h"
 #include "png_warning_102bca0a.h"
 
 void png_set_unknown_chunks(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -91,7 +94,7 @@ E_102c8a86:
                     t8 = machine_edx;
                     t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (188));
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
-                    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, t9);
+                    (png_free(0u, arg1, t9, in_eax, t8, t8, &pnx_callee_edx), 0u);
                     t10 = machine_edx;
                     xi_st32(XI_PTR(unsigned char *, esi) + (188), (uint32_t)(0u));
                     arg_0x8 = (uint32_t)(0u);
@@ -112,7 +115,7 @@ E_102c8ac4:
                         t14 = machine_edx;
                         t15 = machine_edi;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-                        t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c43fcu)(arg1, xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t11);
+                        t16 = png_malloc(t13, XI_CAST(unsigned char *, arg1), xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t11, in_eax, 0u, ebx, t13, edi, t14, esi, edi, t14, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                         t17 = in_ecx;
                         t18 = machine_edx;
                         xi_st32(XI_PTR(unsigned char *, t11) + (8), (uint32_t)(t16));

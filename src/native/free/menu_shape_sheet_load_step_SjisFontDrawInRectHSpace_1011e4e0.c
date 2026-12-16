@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_shape_sheet_load_step_SjisFontDrawInRectHSpace_1011e4e0.h"
 #include "SjisFontDrawInRectHSpace_1011e6d0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void menu_shape_sheet_load_step_SjisFontDrawInRectHSpace(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
@@ -356,7 +358,7 @@ E_1011e608:
             *out_edx = edx;
             xi_fpush(pnx_st, pnx_top, x0);
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
-            t32 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t32 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t33 = in_ecx;
             t34 = machine_edx;
             eax = t32;
@@ -453,7 +455,7 @@ E_1011e697:
 E_1011e6c1:
     *out_ebx = ebx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-20)));
-    SjisFontDrawInRectHSpace((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, ebx, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
+    SjisFontDrawInRectHSpace((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, ebp, ebx, edi, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
 E_1011e6c8:
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-16));

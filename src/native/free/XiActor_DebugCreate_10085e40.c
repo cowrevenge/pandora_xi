@@ -3,19 +3,25 @@
 #include "XiActor_DebugCreate_10085e40.h"
 #include "CXiActor_GetModelByteEE_10084400.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
+#include "CXiSkeletonActor_Constructor_1Arg_100c52a0.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiActor_SetModel_10085010.h"
 #include "XiActor_XiActor_clear_debug_counters_10084300.h"
+#include "XiSkeletonActor_XiSkeletonActor_Create_100d4330.h"
 #include "YmCameraManager_GetFront_1001e6d0.h"
 #include "YmResource_AddRef_10071e90.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 #include "camera_manager_get_current_camera_10015250.h"
 #include "fn_10026e90_10026e90.h"
 
-uint32_t XiActor_DebugCreate(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiActor_DebugCreate(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[128];
@@ -191,7 +197,7 @@ E_10085e52:
     t8 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xa0cu, 4u);
     t9 = in_edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-40)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t10 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t8), t9, &pnx_callee_edx), 0u);
     t11 = in_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -212,7 +218,7 @@ E_10085eb3:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-        t12 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100c52a0u)(0u);
+        t12 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, eax, 0u, 0u, esi, edi, edx, esi, 0u, &pnx_callee_eax), 0u);
         t13 = in_edx;
         eax = t12;
         edx = t13;
@@ -442,7 +448,7 @@ E_10085f4c:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t38 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100d4330u)(0xffffffffu);
+    t38 = XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, esi), 0xffffffffu, eax, in_ebp, in_ebx, esi, edi, edx, esi, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t39 = in_edx;
     eax = t38;
     edx = t39;
@@ -468,7 +474,7 @@ E_10086058:
     t59 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0xa0cu, 4u);
     t60 = in_edx;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-40)));
-    t61 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t61 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t59), t60, &pnx_callee_edx), 0u);
     t62 = in_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -489,7 +495,7 @@ E_100860cb:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-        t63 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100c52a0u)(0u);
+        t63 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, eax, 0u, 0u, esi, edi, edx, esi, 0u, &pnx_callee_eax), 0u);
         t64 = in_edx;
         eax = t63;
         edx = t64;

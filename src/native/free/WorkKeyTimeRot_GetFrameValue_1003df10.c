@@ -1,11 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003df10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "WorkKeyTimeRot_GetFrameValue_1003df10.h"
+#include "ElemCurve_EvaluateEaseInOut_100547a0.h"
+#include "ElemCurve_Evaluate_10054500.h"
 #include "free_CIfmod_103138fa_103138fa.h"
 
 uint32_t WorkKeyTimeRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -56,7 +60,7 @@ E_1003df2e:
         *out_edx = t6;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-        t7 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10054500u)(t6);
+        t7 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), t6, eax, machine_edx, in_fswx, t6, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
         t8 = in_ecx;
         t9 = machine_edx;
         d10 = xi_fpop(pnx_st, pnx_top);
@@ -74,7 +78,7 @@ E_1003df20:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
 
-        t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100547a0u)(t1);
+        t2 = ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, eax), t1, eax, machine_edx, in_fswx, eax, t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
         t3 = in_ecx;
         t4 = machine_edx;
         d5 = xi_fpop(pnx_st, pnx_top);

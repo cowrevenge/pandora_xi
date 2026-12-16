@@ -3,10 +3,12 @@
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b_10292aa0.h"
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a_1027d130.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmoKeyChannel_Sample_10292dd0.h"
 
-uint32_t SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b(unsigned char *self, uint32_t arg2, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -94,13 +96,13 @@ double d3;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(esi));
         *out_edx = ebx + 1u;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10292dd0u)(esi, ebx + 1u);
+        t9 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, arg2), esi, ebx + 1u, eax, in_ebp, ebx, arg2, edi, edx, esi, in_ebp, ebx, edi, edx, esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t10 = in_ecx;
         t11 = machine_edx;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(ebx));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-        t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292dd0u)(esi, ebx, xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)), in_edi, xi_ld32(pnx_sp0 + (-12)), xi_ld32(pnx_sp0 + (-8)), xi_ld32(pnx_sp0 + (-4)));
+        t12 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, t10), esi, ebx, xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)), in_edi, t10, edi, edx, esi, in_ebp, ebx, edi, edx, esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         eax = t12;
         edi = t9;
     }
@@ -110,13 +112,13 @@ double d3;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(esi));
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10292dd0u)(esi, ebx);
+        sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, arg2), esi, ebx, eax, in_ebp, ebx, arg2, edi, edx, esi, in_ebp, ebx, edi, edx, esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t6 = in_ecx;
         t7 = machine_edx;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (0)));
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10292dd0u)(esi, 1u, xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)), in_edi, xi_ld32(pnx_sp0 + (-12)), xi_ld32(pnx_sp0 + (-8)), xi_ld32(pnx_sp0 + (-4)));
+        t8 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, t6), esi, 1u, xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)), in_edi, t6, edi, edx, esi, in_ebp, ebx, edi, edx, esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (60));
         edi = t8;
     }
@@ -140,7 +142,7 @@ L_10292b54: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10292dd0u)(esi, ebx);
+    t17 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, arg2), esi, ebx, eax, in_ebp, ebx, arg2, edi, edx, esi, in_ebp, ebx, edi, edx, esi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     return t17;

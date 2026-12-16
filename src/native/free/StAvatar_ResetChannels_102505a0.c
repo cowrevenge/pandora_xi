@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102505a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_ResetChannels_102505a0.h"
+#include "StAvatar_UpdateFlag2_10251340.h"
 
 uint32_t StAvatar_ResetChannels(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -77,7 +80,7 @@ E_102505cb:
     *out_ecx = arg1 + 0x198u;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10251340u)(arg1 + 0x198u, esi, in_esi);
+    t2 = StAvatar_UpdateFlag2(arg1 + 0x198u, esi, in_esi, machine_edx, esi, esi, arg1 + 0x198u, esi, &pnx_callee_eax, &pnx_callee_esi);
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2;
@@ -85,7 +88,7 @@ E_102505cb:
     edx = t4;
 E_102505d8:
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10251340u)(arg1 + 0x208u, esi, arg1 + 0x198u);
+    StAvatar_UpdateFlag2(arg1 + 0x208u, esi, arg1 + 0x198u, machine_edx, esi, esi, arg1 + 0x208u, esi, &pnx_callee_eax, &pnx_callee_esi);
 E_102505e5:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -98,7 +101,7 @@ E_102505ed:
     {
 E_1025060c:
         arg_0x8 = (uint32_t)(esi);
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
     }
     else
@@ -121,7 +124,7 @@ E_1025061d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10251340u)(ebx, esi, in_ebp);
+    t8 = StAvatar_UpdateFlag2(ebx, esi, in_ebp, machine_edx, esi, esi, ebx, esi, &pnx_callee_eax, &pnx_callee_esi);
     t9 = in_ecx;
     t10 = machine_edx;
     eax = t8;
@@ -138,7 +141,7 @@ E_1025062d:
     *out_ecx = ecx;
     *out_edx = arg1 + 0x160u;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10251340u)(arg1 + 0x160u, esi, in_ebp);
+    StAvatar_UpdateFlag2(arg1 + 0x160u, esi, in_ebp, machine_edx, esi, esi, arg1 + 0x160u, esi, &pnx_callee_eax, &pnx_callee_esi);
     t11 = in_ecx;
     t12 = machine_edx;
     ecx = t11;
@@ -147,7 +150,7 @@ E_1025063a:
     t13 = arg_0x8;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t14 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10251340u)(arg1 + 0x198u, t13, arg1 + 0x160u);
+    t14 = StAvatar_UpdateFlag2(arg1 + 0x198u, t13, arg1 + 0x160u, machine_edx, esi, esi, arg1 + 0x198u, t13, &pnx_callee_eax, &pnx_callee_esi);
     t15 = machine_edx;
     eax = t14;
     edx = t15;
@@ -156,7 +159,7 @@ E_1025064b:
     *out_ecx = arg1 + 0x1d0u;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10251340u)(arg1 + 0x1d0u, esi, arg1 + 0x198u);
+    t16 = StAvatar_UpdateFlag2(arg1 + 0x1d0u, esi, arg1 + 0x198u, machine_edx, esi, esi, arg1 + 0x1d0u, esi, &pnx_callee_eax, &pnx_callee_esi);
     t17 = in_ecx;
     t18 = machine_edx;
     eax = t16;
@@ -164,7 +167,7 @@ E_1025064b:
     edx = t18;
 E_10250658:
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10251340u)(arg1 + 0x208u, ebx, arg1 + 0x1d0u);
+    StAvatar_UpdateFlag2(arg1 + 0x208u, ebx, arg1 + 0x1d0u, machine_edx, esi, esi, arg1 + 0x208u, ebx, &pnx_callee_eax, &pnx_callee_esi);
 E_10250665:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

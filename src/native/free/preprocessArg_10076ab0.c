@@ -8,6 +8,7 @@
 #include "CTkMenuMng_CTkMenuMng_IsPropertyWindow_1015ecc0.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
+#include "CommandCalcCancelCallBack_10077a00.h"
 #include "YkWndPartyLeader1_fn_10202d30_10202d30.h"
 #include "chat_is_ver_command_10077b40.h"
 #include "fn_10312090_10312090.h"
@@ -1000,7 +1001,7 @@ E_10076f8f:
     t65 = (XI_GLOBAL(uint32_t, 0x1057876cu));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
 
-    t66 = (CTkInputCtrl_ExecTargetAction(0u, XI_CAST(unsigned char *, t65), 1u, eax, ebp, ebx, t65, edi, edx, esi, in_fswx, zf, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t66 = (CTkInputCtrl_ExecTargetAction(0u, XI_CAST(unsigned char *, t65), 1u, in_df, eax, ebp, ebx, t65, edi, edx, esi, in_fswx, zf, ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t67 = in_ecx;
     t68 = machine_edx;
     eax = t66;
@@ -1030,7 +1031,7 @@ E_10076fc6:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
 
-    t71 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10077a00u)(0u, 0u);
+    t71 = (CommandCalcCancelCallBack(0u, eax, &pnx_callee_eax), 0u);
     t72 = machine_edx;
     eax = t71;
     edx = t72;

@@ -21,7 +21,7 @@ uint32_t ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     t1 = YkWndSearchList_wraps_AddMsg_shared_step(XI_CAST(unsigned char *, ecx), arg1, 0u, in_edx);
     t2 = machine_edx;
-    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x141u, 0u, 0u, 0x141u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x141u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x141u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return (t3 & 0xffffff00u) | 1u;
 L_1020c439: ;
     return in_eax & 0xffffff00u;

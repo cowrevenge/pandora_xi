@@ -3,8 +3,10 @@
 #include "FsWordCategory_loadData_101baac0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FsWordCategory_FsWordCategory_load_entries_101ba830.h"
+#include "FsWordCategory_FsWordCategory_set_entries_101ba6e0.h"
 #include "FsWordCategory__loadEngData_101ba9d0.h"
 #include "FsWordCategory__loadJpnData_101ba740.h"
+#include "FsWordEntry_FsWordEntry_set_PciPci5FS_ID_101bc7f0.h"
 #include "FsWordEntry_ctor_101bc740.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
 
@@ -423,7 +425,7 @@ E_101bac20:
     *out_eax = eax;
     *out_edx = t26;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t28 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bc7f0u)(t26, t27, t24 + 0x24u, t25, t23);
+    t28 = (uint32_t)(uintptr_t)(FsWordEntry_FsWordEntry_set_PciPci5FS_ID((struct FsWordEntry *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t26, t27, t24 + 0x24u, t25, t23));
     t29 = machine_edx;
     eax = t28;
     edx = t29;
@@ -444,7 +446,7 @@ E_101bac6b:
     *out_edx = t34;
     t35 = xi_ld32(self + (24));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t36 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bc7f0u)(t34, t33, t32, t31, t30);
+    t36 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, xi_ld32(XI_PTR(unsigned char *, t35) + (0))), t34, t33, t32, t31, t30);
     t37 = machine_edx;
     eax = t36;
     edx = t37;
@@ -467,7 +469,7 @@ E_101bac95:
     *out_edx = t40;
     t43 = xi_ld32(self + (24));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t44 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101bc7f0u)(t42, t41, t40, t39, t38);
+    t44 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, xi_ld32(XI_PTR(unsigned char *, t43) + (4))), t42, t41, t40, t39, t38);
     t45 = machine_edx;
     eax = t44;
     edx = t45;
@@ -491,7 +493,7 @@ E_101baccc:
     *out_eax = t46;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t47 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ba6e0u)(t46, edx, ecx);
+    t47 = (uint32_t)(uintptr_t)(FsWordCategory_FsWordCategory_set_entries((struct FsWordCategory *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t46, edx, 0u));
     t48 = machine_edx;
     eax = t47;
     edx = t48;
@@ -521,7 +523,7 @@ E_101bacff:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t49 = (uint32_t)(uintptr_t)(FsWordCategory__loadEngData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t49 = (uint32_t)(uintptr_t)(FsWordCategory__loadEngData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, cf, 0u, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, of, pf, sf, zf, edx, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t50 = machine_edx;
     eax = t49;
     edx = t50;
@@ -626,7 +628,7 @@ E_101bad18:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t51 = (uint32_t)(uintptr_t)(FsWordCategory_FsWordCategory_load_entries(0u, (struct FsWordCategory *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, ecx, loc_28, loc_24, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebp, ebx, edi, edx, in_esi, edx, loc_24, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t51 = (uint32_t)(uintptr_t)(FsWordCategory_FsWordCategory_load_entries(0u, (struct FsWordCategory *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, ecx, loc_28, loc_24, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, of, pf, sf, zf, ebp, ebx, edi, edx, in_esi, edx, loc_24, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t52 = machine_edx;
     eax = t51;
     edx = t52;

@@ -4,13 +4,16 @@
 #include "fn_10316dd0_10316dd0.h"
 #include "fn_10317689_10317689.h"
 #include "fn_10317712_10317712.h"
+#include "free_callnewh_1031d1ae_1031d1ae.h"
 #include "free_lock_1031d016_1031d016.h"
+#include "free_old_sbh_alloc_block_1031ca4e_1031ca4e.h"
 #include "free_sbh_alloc_block_1031bb89_1031bb89.h"
 
 uint32_t fn_103175f0(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -172,7 +175,7 @@ E_1031765c:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
     *out_esi = esi;
     *out_edx = t5;
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1031bb89u)(edi, xi_ld32(pnx_sp0 + (-56)), xi_ld32(pnx_sp0 + (-52)));
+    t6 = free_sbh_alloc_block_1031bb89(edi, xi_ld32(pnx_sp0 + (-56)), xi_ld32(pnx_sp0 + (-52)), 0u, ecx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
@@ -258,7 +261,7 @@ E_103176fc:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(esi));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-    t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031d1aeu)(esi);
+    t27 = (free_callnewh_1031d1ae(esi, in_eax, edx, &pnx_callee_eax), 0u);
     t28 = machine_edx;
     if (t27 != 0u)
     {
@@ -314,7 +317,7 @@ E_1031769f:
     *out_eax = esi >> 4u;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t14 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1031ca4eu)(esi >> 4u);
+    t14 = free_old_sbh_alloc_block_1031ca4e(XI_CAST(unsigned char *, 9u), esi >> 4u, 0u, 9u, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t15 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));

@@ -3,7 +3,9 @@
 #include "CIwPassMenu_OnKeyDown_10238d60.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
+#include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_setString_101c5f30.h"
+#include "XiTextInputManager_doKeydown_101c6920.h"
 
 void CIwPassMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
@@ -64,7 +66,7 @@ double d15;
 L_10238d8a: ;
     t16 = (XI_GLOBAL(uint32_t, 0x10662da0u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+    t17 = (TextInputFiles_CloseTextInput(t16, (uint32_t)(int16_t)arg1 - 3u, t16, in_edx, &pnx_callee_eax), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     xi_st32(self + (40), (uint32_t)(1u));
@@ -77,7 +79,7 @@ L_10238d8a: ;
 L_10238da5: ;
     t6 = (XI_GLOBAL(uint32_t, 0x10662da0u));
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(void))(uintptr_t)0x101c68a0u)();
+    (TextInputFiles_CloseTextInput(t6, (uint32_t)(int16_t)arg1 - 3u, t6, in_edx, &pnx_callee_eax), 0u);
     t7 = in_ecx;
     eax = 0x103d3c84u;
     ecx = t7;
@@ -108,14 +110,14 @@ L_10238dba: ;
 L_10238de5: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(5u);
+    t4 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 5u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t5 = machine_edx;
     *out_edx = t5;
     return;
 L_10238df7: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t2 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c6920u)(4u);
+    t2 = (XiTextInputManager_doKeydown((XI_GLOBAL(uint32_t, 0x10662da0u)), 4u, (uint32_t)(int16_t)arg1 - 3u, (XI_GLOBAL(uint32_t, 0x10662da0u)), machine_edx, &pnx_callee_eax), 0u);
     t3 = machine_edx;
     eax = t2;
     edx = t3;

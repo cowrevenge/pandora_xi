@@ -77,7 +77,7 @@ uint32_t AllianceList1Menu_close(unsigned char *self, uint32_t eax, uint32_t ebp
      * its own epilogue, leaving eax/edx as the original would at the final
      * ret.
      */
-    (AllianceList1Menu_do_GetButtonLocate(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (AllianceList1Menu_do_GetButtonLocate(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /*
      * The continuation returns through the same epilogue:

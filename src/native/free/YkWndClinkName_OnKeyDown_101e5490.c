@@ -156,7 +156,7 @@ E_101e549c:
         t1 = xi_ld32(self + (8));
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t2 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t1), eax, 0u, edi, machine_edx, in_esi, in_fswx, eax, edi, machine_edx, in_esi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        t2 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t1), eax, 0u, in_df, eax, in_ebp, ebx, t1, edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, edi, machine_edx, in_esi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t3 = machine_edx;
         *out_edi = t1;
         *out_edx = t3;

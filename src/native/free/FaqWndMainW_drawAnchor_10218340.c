@@ -1,12 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10218340.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqWndMainW_drawAnchor_10218340.h"
+#include "CTkMouse_CTkMouse_SetMousePoint_10124700.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "FaqWndMainW_FaqWndMainW_touch_globals_for_drawAnchor_10218540.h"
 
 uint32_t FaqWndMainW_drawAnchor(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
@@ -283,7 +288,7 @@ E_102184e3:
             t16 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (2)) + (xi_ld16(XI_PTR(unsigned char *, arg4) + (10)) >> 1u);
             xi_st32(pnx_sp0 + (-4), (uint32_t)(t16));
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10124700u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u);
+            t17 = (CTkMouse_CTkMouse_SetMousePoint(XI_CAST(struct CTkMouse *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, (XI_GLOBAL(uint32_t, 0x104e1d4cu)), edi, in_edx, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
             xi_st8(self + (75), (uint8_t)(0u));
             xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
             eax = t17;

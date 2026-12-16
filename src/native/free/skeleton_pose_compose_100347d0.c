@@ -5,6 +5,7 @@
 #include "KzObject_GetPos_10027cf0.h"
 #include "KzObject_SetScale_10027b30.h"
 #include "KzObject_fn_10027340_10027340.h"
+#include "KzObject_fn_10027d10_10027d10.h"
 #include "Mat4_PreMultiply_10027e90.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -400,7 +401,7 @@ E_10034992:
             t24 = esi * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
             xi_st32(pnx_sp0 + (-92), (uint32_t)(t24));
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(t24);
+            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, ebp + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t24, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
 E_100349a8:
             t25 = arg_0x10;
             t26 = xi_ld32(pnx_sp0 + (-72));
@@ -549,7 +550,7 @@ E_10034b15:
             *out_edx = edx;
             t52 = (XI_GLOBAL(uint32_t, 0x1045ec20u));
             xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(t51);
+            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, ebx + t52), t51, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t53 = in_ecx;
             t54 = machine_edx;
             ecx = t53;
@@ -592,7 +593,7 @@ E_10034a88:
         *out_edx = arg1;
         t38 = (XI_GLOBAL(uint32_t, 0x1045ec20u));
         xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-88)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(arg1);
+        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, t38), arg1, ebx, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t39 = in_ecx;
         t40 = machine_edx;
         ecx = t39;

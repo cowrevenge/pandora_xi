@@ -159,6 +159,10 @@ def compare(entry):
 
 def main():
     ents = sys.argv[1:]
+    if len(ents) == 1 and ents[0].lower().endswith('.json'):
+        # a release check asks a LIST, not a command line (2,578 entries will not fit in argv)
+        p = ents[0] if os.path.exists(ents[0]) else os.path.join(HERE, ents[0])
+        ents = json.load(open(p, encoding='utf-8'))
     if not ents:
         ents = sorted(REG)
     counts = {}

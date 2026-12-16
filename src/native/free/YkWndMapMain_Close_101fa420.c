@@ -3,12 +3,16 @@
 #include "YkWndMapMain_Close_101fa420.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FsConfig_setConfigValue_10193830.h"
+#include "YkWndMapMain_OnRecvRequest_101f82b0.h"
 #include "YkWndMapMain_fn_101f9370_101f9370.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkWndMapMain_Close(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -79,7 +83,7 @@ double d11;
             t5 = (uint32_t)(int16_t)xi_ld16(self + (258));
             t6 = (uint32_t)(int16_t)xi_ld16(self + (256));
             xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101f82b0u)(t6, t5);
+            (YkWndMapMain_OnRecvRequest((unsigned char *)(uintptr_t)(uintptr_t)(self), t6, t5, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, &pnx_callee_edx), 0u);
             t7 = in_ecx;
             xi_st8(self + (2628), (uint8_t)(0u));
             ecx = t7;
@@ -98,7 +102,7 @@ double d11;
         d12 = xi_fr(pnx_fcw, d11 / xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u))));
         xi_fpush(pnx_st, pnx_top, d12);
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t13 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t13 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t14 = in_ecx;
         t15 = machine_edx;
         *out_edx = t15;

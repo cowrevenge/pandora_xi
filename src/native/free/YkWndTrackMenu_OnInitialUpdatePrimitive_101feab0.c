@@ -2,17 +2,23 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndTrackMenu_OnInitialUpdatePrimitive_101feab0.h"
 #include "CTkPersonaMainSubB_OnCalc_shared_step_101ec330.h"
+#include "XiAtelMess_expand_entry_text_101c8450.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 #include "YkWndItemCtrlPlntSubC_update_cursor_help_shared_step_101ec2f0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
+#include "YkWndMapList_fn_101fd220_101fd220.h"
 #include "menu_bluinven_fn_101fd9f0_101fd9f0.h"
 
-void YkWndTrackMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndTrackMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[80];
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char pnx_frame[84];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 40;
 uint32_t eax;
@@ -136,7 +142,7 @@ E_101feb89:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101fd220u)(esi, 1u);
+    t18 = YkWndMapList_fn_101fd220(XI_CAST(struct YkWndMapList *, ecx), esi, 1u, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
     t19 = in_edx;
     eax = t18;
     edx = t19;
@@ -164,7 +170,7 @@ E_101feb23:
         *out_edx = t7;
         t8 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663aacu))) + (48));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(t7);
+        t9 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, xi_ld32(self + (20))), t7, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (20))), in_edi, edx, esi, in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t10 = in_edx;
         *out_edx = t10;
         t11 = (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t9, &pnx_callee_edx), 0u);
@@ -201,5 +207,5 @@ E_101feb96:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    YkWndMapList_fn_101fd220(XI_CAST(struct YkWndMapList *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
 }

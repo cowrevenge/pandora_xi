@@ -13,6 +13,7 @@ uint32_t XiControlActor_GetMoveVecDirId(unsigned char *self, uint32_t arg1, uint
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[220];
@@ -75,7 +76,7 @@ L_100a8105: ;
     xi_stf32(pnx_sp0 + (-104), (float)((float)d6));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-128)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10027510u)((uint32_t)(uintptr_t)(pnx_sp0 + (-112)), (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), in_edi);
+    vec3_normalize_copy((uint32_t)(uintptr_t)(pnx_sp0 + (-112)), (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), in_edi, eax, 0u, eax, 0u, 0u, &pnx_callee_eax, &pnx_callee_esi);
     t7 = machine_edx;
     *out_edx = t7;
     xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-132)));

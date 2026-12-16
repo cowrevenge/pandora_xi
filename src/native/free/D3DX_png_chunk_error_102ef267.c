@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ef267.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_png_chunk_error_102ef267.h"
+#include "D3DX_png_error_102ef234.h"
 #include "D3DX_png_format_buffer_102ef17e.h"
 
-void D3DX_png_chunk_error(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+void D3DX_png_chunk_error(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[172];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 132;
@@ -42,6 +46,6 @@ E_102ef27b:
     xi_st32(pnx_sp0 + (-100), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-92)));
 
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102ef234u)(t5, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)));
+    (D3DX_png_error(0u, XI_CAST(unsigned char *, ecx), t5, (uint32_t)(uintptr_t)(pnx_sp0 + (-84)), in_eax, ecx, edx, edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     XI_TRAP(0x102ef282u, "no way on");
 }

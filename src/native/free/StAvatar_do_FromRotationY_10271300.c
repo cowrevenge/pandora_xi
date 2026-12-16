@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10271300.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_do_FromRotationY_10271300.h"
+#include "SqMat44_Multiply_10280160.h"
 #include "SqMatrix4_SetFields_10280670.h"
 #include "SqQuatMul_Mul_1027b190.h"
 #include "SqQuat_FromRotationX_1027abc0.h"
@@ -286,7 +287,7 @@ double d1;
     xi_st32(pnx_sp0 + (-172), (uint32_t)(esi + 0x1cu));
     xi_st32(pnx_sp0 + (-176), (uint32_t)(esi + 0x1cu));
     xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-164)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)(esi + 0x1cu, esi + 0x1cu, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
+    (SqMat44_Multiply(esi + 0x1cu, esi + 0x1cu, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-128));
     *out_esi = xi_ld32(pnx_sp0 + (-132));
     *out_edi = xi_ld32(pnx_sp0 + (-136));

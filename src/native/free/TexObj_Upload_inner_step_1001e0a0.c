@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001e0a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TexObj_Upload_inner_step_1001e0a0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void TexObj_Upload_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[156];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 116;
@@ -150,19 +154,19 @@ E_1001e1cb:
                 d15 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032a34cu)) / xi_fr(pnx_fcw, sqrt((double)(int64_t)cow_i64(eax, 0u))));
                 xi_fpush(pnx_st, pnx_top, d14);
                 xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-84)));
-                t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t17 = in_ecx;
                 t18 = in_edx;
                 *out_ecx = t17;
                 *out_edx = t18;
                 d19 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d15);
                 xi_fpush(pnx_st, pnx_top, d19);
-                t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t21 = in_ecx;
                 t22 = in_edx;
                 d23 = xi_fr(pnx_fcw, d15 * (double)(XI_GLOBAL(uint32_t, 0x1032a348u)));
                 xi_fpush(pnx_st, pnx_top, d23);
-                t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 ecx = 0x80u - t24;
                 esi = t16 + 0x80u;
                 edi = t20 + 0x80u;

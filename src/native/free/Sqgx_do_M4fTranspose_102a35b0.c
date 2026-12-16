@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_do_M4fTranspose_102a35b0.h"
 #include "M4fTranspose_1027f090.h"
+#include "Mat4x4_TransformVec4_1027f000.h"
+#include "SqMat44_Multiply_10280160.h"
 
 void Sqgx_do_M4fTranspose(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[548];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 508;
@@ -105,7 +109,7 @@ E_102a3614:
     xi_st32(pnx_sp0 + (-464), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320))));
     xi_st32(pnx_sp0 + (444), xi_ld32(pnx_sp0 + (-452)));
 
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)(pnx_sp0 + (-320)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-384)));
+    (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-320)), (uint32_t)(uintptr_t)(pnx_sp0 + (-128)), (uint32_t)(uintptr_t)(pnx_sp0 + (-384)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
 E_102a362e:
     xi_st32(pnx_sp0 + (-468), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320))));
     xi_st32(pnx_sp0 + (-472), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192))));
@@ -114,7 +118,7 @@ E_102a362e:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320));
     xi_st32(pnx_sp0 + (452), xi_ld32(pnx_sp0 + (-464)));
 
-    t7 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10280160u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320)));
+    t7 = (SqMat44_Multiply((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-320)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t8 = in_edx;
     eax = t7;
     edx = t8;
@@ -161,7 +165,7 @@ E_102a3681:
         xi_stf32(pnx_sp0 + (-392), (float)((float)(double)(float)d14));
         xi_st32(pnx_sp0 + (464), xi_ld32(pnx_sp0 + (-436)));
 
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027f000u)((uint32_t)(uintptr_t)(pnx_sp0 + (-420)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-400)));
+        (Mat4x4_TransformVec4((uint32_t)(uintptr_t)(pnx_sp0 + (-420)), (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), (uint32_t)(uintptr_t)(pnx_sp0 + (-400)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
 E_102a36d3:
         t15 = xi_ld32(pnx_sp0 + (-404)) - 1u;
         t16 = xi_ld32(pnx_sp0 + (-404));

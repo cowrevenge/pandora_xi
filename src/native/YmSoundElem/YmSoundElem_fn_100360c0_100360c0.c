@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100360c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSoundElem_fn_100360c0_100360c0.h"
+#include "YmSoundElem_fn_100360f0_100360f0.h"
 
 void YmSoundElem_fn_100360c0(uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -37,6 +41,6 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t4);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
     *out_edx = edx;
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100360f0u)(eax, t4, edx); return;
+    YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, edx), t4, t4, edx, 0u, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

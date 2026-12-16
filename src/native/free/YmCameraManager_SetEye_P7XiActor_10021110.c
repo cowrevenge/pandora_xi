@@ -2,13 +2,23 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmCameraManager_SetEye_P7XiActor_10021110.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "YmCameraManager_GetOwnViewCamera_10020ba0.h"
+#include "YmCameraManager_MakeMatrix_10021c10.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sceVu0InnerProduct_10027530.h"
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_scale_inplace_100272b0.h"
 #include "vec3_sub_10027120.h"
 
-void YmCameraManager_SetEye_P7XiActor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmCameraManager_SetEye_P7XiActor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[152];
@@ -90,7 +100,7 @@ double d10;
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_edx = arg1;
         xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-52)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10020ba0u)(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)));
+        (YmCameraManager_GetOwnViewCamera(0u, in_ecx, arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), in_ebp, in_ebx, in_ecx, edi, in_edx, esi, in_fswx, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), in_ebp, in_ebx, edi, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t1 = in_edx;
         xi_st32(pnx_sp0 + (-64), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
         xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
@@ -131,7 +141,7 @@ double d10;
             *out_ecx = t8;
             *out_edx = t9;
             xi_fpush(pnx_st, pnx_top, d10);
-            t11 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t11 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t12 = in_ecx;
             t13 = in_edx;
             if ((int32_t)t11 <= 0)
@@ -176,7 +186,7 @@ L_10021193: ;
             *out_ecx = t21;
             *out_edx = t22;
             xi_fpush(pnx_st, pnx_top, d23);
-            t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t25 = in_ecx;
             t26 = in_edx;
             if ((int32_t)(edi + 1u) < (int32_t)t24)
@@ -222,7 +232,7 @@ L_100211cf: ;
             *out_ecx = t32;
             *out_edx = t33;
             xi_fpush(pnx_st, pnx_top, d34);
-            t35 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t35 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t36 = in_ecx;
             t37 = in_edx;
             if ((int32_t)t35 <= 0)
@@ -267,7 +277,7 @@ L_10021215: ;
             *out_ecx = t45;
             *out_edx = t46;
             xi_fpush(pnx_st, pnx_top, d47);
-            t48 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t48 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t49 = in_ecx;
             t50 = in_edx;
             if ((int32_t)(edi + 1u) < (int32_t)t48)
@@ -281,7 +291,7 @@ L_10021215: ;
         }
 L_10021251: ;
         xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t51 = ((uint32_t (*)(void))(uintptr_t)0x10021c10u)();
+    t51 = (uint32_t)(uintptr_t)(YmCameraManager_MakeMatrix((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)(self), edi, edx, esi, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         d52 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (72)) - (double)xi_ldf32(self + (84)));
         if (!(d52 < (double)(XI_GLOBAL(uint32_t, 0x103295d8u))))
         {

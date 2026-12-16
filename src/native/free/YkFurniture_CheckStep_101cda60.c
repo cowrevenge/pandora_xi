@@ -11,12 +11,20 @@
 #include "YkFurniture_YkFurniture_info_is_wall_mounted_101cec10.h"
 #include "YkMyroom_YkMyroom_GetPlantModelNo_101d5ec0.h"
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
+#include "YkWndItem_Open_101f23a0.h"
+#include "YmResourceFile_ReferenceLoad_100731b0.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 #include "fn_10026e90_10026e90.h"
 
-uint32_t YkFurniture_CheckStep(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkFurniture_CheckStep(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -289,7 +297,7 @@ E_101cdb8c:
                                             xi_st32(pnx_sp0 + (-36), (uint32_t)(eax));
                                             *out_ebx = 0u;
                                             xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                                            ((uint32_t (*)(uint32_t))(uintptr_t)0x101f23a0u)(eax);
+                                            (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), eax, eax, ebx, (XI_GLOBAL(uint32_t, 0x10663740u)), edi, edx, in_esi, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
                                         }
                                     }
                                 }
@@ -331,7 +339,7 @@ E_101cdbbb:
                         xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
                         *out_edx = t31;
                         t32 = (XI_GLOBAL(uint32_t, 0x1047d128u));
-                        t33 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100731b0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), t30);
+                        t33 = (YmResourceFile_ReferenceLoad(0u, XI_CAST(unsigned char *, t32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), t30, eax, in_ebp, ebx, t32, edi, edx, in_esi, in_ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                         t34 = in_ecx;
                         t35 = machine_edx;
                         xi_st32(XI_PTRP(unsigned char *, self) + (92), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t33) + (0))));
@@ -355,7 +363,7 @@ E_101cdbe1:
                             t36 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x794u, 4u);
                             t37 = machine_edx;
                             xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
-                            t38 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+                            t38 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t36), t37, &pnx_callee_edx), 0u);
                             t39 = machine_edx;
                             XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;

@@ -10,7 +10,6 @@ uint32_t free_handle_qnan2_1031f7ba(unsigned char *self, uint32_t arg6, uint32_t
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_fcw = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -45,7 +44,7 @@ L_1031f7fb: ;
     t7 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, t5) + (0), (uint32_t)(0x21u));
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, t6), arg6, 0xffffu, 0xffffu, &pnx_callee_fcw);
+    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, t6), arg6, 0xffffu, 0xffffu, &pnx_fcw);
     xi_fpush(pnx_st, pnx_top, loc_c_d);
     return 0u;
     return 0u;

@@ -9,6 +9,7 @@
 #include "fishing_target_water_ahead_10177730.h"
 #include "fishing_update_target_window_10088bd0.h"
 #include "frame_rate_set_divisor_1008a0e0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "input_action_check_wrapper_10088bb0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -489,7 +490,7 @@ E_100884d1:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t144 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t144 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t145 = in_ecx;
     t146 = machine_edx;
     eax = t144;
@@ -535,7 +536,7 @@ E_100884f5:
 E_100884fa:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t158 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t158 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     eax = t158;
 E_100884ff:
     self->field_0x1e0 = (uint16_t)((uint16_t)((self->field_0x1e0) - (uint16_t)eax));
@@ -644,7 +645,7 @@ E_100885b6:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t89 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t89 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t90 = in_ecx;
     t91 = machine_edx;
     eax = t89;
@@ -806,7 +807,7 @@ E_100886b8:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t120 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t120 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t121 = machine_edx;
     eax = t120;
     edx = t121;
@@ -918,7 +919,7 @@ E_10088799:
     t129 = (XI_GLOBAL(uint32_t, 0x10487edcu));
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t130 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t130 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t131 = in_ecx;
     t132 = machine_edx;
     eax = t130;

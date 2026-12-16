@@ -15,6 +15,7 @@
 #include "MathVector_ReturnThis_10027990.h"
 #include "VertexProc_12KzAfterImageFv_1001c260.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "XiSkeletonActor_XiSkeletonActor_build_trail_matrix_100d4a20.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 #include "project_world_to_screen_100276f0.h"
 #include "sceVu0InnerProduct_10027530.h"
@@ -364,7 +365,7 @@ E_1001bd9d:
     *out_ebx = ebx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
     xi_st32(pnx_sp0 + (180), xi_ld32(pnx_sp0 + (-180)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100d4a20u)(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)));
+    XiSkeletonActor_XiSkeletonActor_build_trail_matrix(XI_CAST(struct XiSkeletonActor *, ebp), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), ebx, edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
     t21 = machine_edx;
     edx = t21;
 E_1001bdab:

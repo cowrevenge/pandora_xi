@@ -7,7 +7,7 @@
 #include "CTkStringDlg_SetMode_1014f250.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkDelivery_On_OK_with_BUTTON_SLOTS(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkDelivery_On_OK_with_BUTTON_SLOTS(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -80,7 +80,7 @@ L_1012ee9e: ;
     (CTkStringDlg_SetMode(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578470u))), 2u, eax, edx), 0u);
     t3 = in_edx;
     t4 = (XI_GLOBAL(uint32_t, 0x10578470u));
-    t5 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (8))), 2u, 0u, in_edi, in_edx, esi, in_fswx, t4, in_edi, in_edx, esi, 2u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t5 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (8))), 2u, 0u, in_df, t4, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))), in_edi, in_edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, t4, in_edi, in_edx, esi, 2u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578470u))) + (8));
     (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t6, 0u, t6, &pnx_callee_edx), 0u);
     return;

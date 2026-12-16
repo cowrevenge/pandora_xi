@@ -1,9 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6df0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendSortFunc_shared_step_100e6df0.h"
+#include "gcFriendSortFunc_shared_step_100e6df0.h"
 
 void gcFriendSortFunc_shared_step(uint32_t pnx_entry, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -243,7 +250,7 @@ E_100e6f99:
 E_100e6fa1:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t38 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100e6df0u)(eax, edi);
+        t38 = (gcFriendSortFunc_shared_step(0u, eax, edi, ebp, ebx, ecx, edi, edx, esi, ebp, ebx, edi, esi, eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         eax = t38;
     }
 E_100e6fab:

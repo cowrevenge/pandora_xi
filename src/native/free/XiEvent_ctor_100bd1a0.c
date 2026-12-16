@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "XiAtelBuff_IdleDefMotionReset_1008d980.h"
 #include "XiAtelBuff_SetEventHideFlag_1008e4b0.h"
+#include "XiAtelBuff_fn_10095790_10095790.h"
 #include "XiEvent_XiEvent_return_this_100bd180.h"
 
 uint32_t XiEvent_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -349,7 +350,7 @@ E_100bd431:
 E_100bd43a:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t23 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095790u)(0xffu);
+    t23 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), 0xffu);
     if ((uint8_t)t23 != 0u) goto L_100bd458;
 E_100bd448:
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))) + (368)) != 0x30u)

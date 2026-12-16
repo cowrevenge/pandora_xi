@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10143470.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SynthFavoriteToggleMenuSubD_update_cursor_help_10143470.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 
 void SynthFavoriteToggleMenuSubD_update_cursor_help(uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
@@ -17,5 +18,5 @@ uint32_t t1;
     arg_0x8 = (uint32_t)(1u);
     arg_0x4 = (uint32_t)(t1);
     *out_edx = t2;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1013a320u)(t1, t3, t2); return;
+    CTkHelp_SetHelpString(t1, t3, t2); return;
 }

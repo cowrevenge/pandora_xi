@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "album_do_dtor_wrapper_a_101c7130.h"
 #include "YkBitmap_dtor_wrapper_a_101c71a0.h"
+#include "album_do_dtor_101c70d0.h"
 
 uint32_t album_do_dtor_wrapper_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -109,7 +111,7 @@ E_101c7177:
     *out_ebx = ebx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c70d0u)(esi, ebp, t3);
+    album_do_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), esi, ebp, t3, eax, ebp, (uint32_t)(uintptr_t)(self), edx, esi, &pnx_callee_eax, &pnx_callee_edx);
     t4 = machine_edx;
     edx = t4;
 E_101c7185:

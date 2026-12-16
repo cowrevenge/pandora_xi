@@ -25,7 +25,7 @@ addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) +
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_eax = 0u;
 
-    CD3DXFont_scalar_deleting_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), XI_CAST(uint32_t *, 1u), 0u, 1u, &pnx_callee_ecx, &pnx_callee_esi);
+    CD3DXFont_scalar_deleting_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0u, 0u, 0u, 1u, &pnx_callee_ecx, &pnx_callee_esi);
 
     /* xor eax, eax */
     return 0u;

@@ -8,18 +8,22 @@
 #include "CXiSchStatus_Destructor_1018c620.h"
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
 #include "CXiSchStatus_GetTargetAtelBuf_1018c8c0.h"
+#include "CXiSchStatus_fn_1018ca20_1018ca20.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiActor_SetCastMagicID_10085450.h"
 #include "XiAtelBuff_AddLockStatus_100a4140.h"
 #include "XiControlActor_XiControlActor_get_magic_caster_100a96b0.h"
 #include "XiControlActor_fn_100a8cf0_100a8cf0.h"
+#include "XiSkeletonActor_ReadTechRes_100d25e0.h"
 #include "YmResource_fn_100710f0_100710f0.h"
+#include "YmTask_fn_100748f0_100748f0.h"
 #include "operator_delete_10311bf0.h"
 
 void CXiControlActor_UseMagic_SchStatus(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -201,7 +205,7 @@ E_100a9276:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t11 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
+    t11 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, edi), edx, esi, &pnx_callee_edx);
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t11));
     t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (12))) + (12));
@@ -425,7 +429,7 @@ E_100a93d5:
     *out_eax = eax;
     t41 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t42 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x100d25e0u)(t40, edx);
+    t42 = (XiSkeletonActor_ReadTechRes(XI_CAST(unsigned char *, t41), t40, edx, eax, ebp, ebx, t41, edi, t40, esi, t40, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t43 = in_ecx;
     t44 = machine_edx;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
@@ -436,7 +440,7 @@ E_100a93d5:
     t45 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028fd0u)(0x3cu, 4u);
     t46 = machine_edx;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-32)));
-    t47 = ((uint32_t (*)(void))(uintptr_t)0x100748f0u)();
+    t47 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t45), t46, &pnx_callee_edx), 0u);
     t48 = machine_edx;
     XI_GLOBAL(uint32_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -534,7 +538,7 @@ E_100a94ba:
     arg_0x4 = (uint32_t)(t53);
     xi_st32(XI_PTR(unsigned char *, esi) + (44), (uint32_t)(eax + ebx));
     *out_eax = t53;
-    t54 = ((uint32_t (*)(void))(uintptr_t)0x1018ca20u)();
+    t54 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, edi), edx, esi, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t54));
     t55 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t55));

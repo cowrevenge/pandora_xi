@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "getKeyboard_step_IsCursorActive_10124150.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
+#include "Input_IsCursorActive_10008830.h"
 
 uint32_t getKeyboard_step_IsCursorActive(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
@@ -61,24 +62,24 @@ uint32_t ecx;
 L_10124165: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t31 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008830u)(0x4du);
+    t31 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x4du, 0x4du, &pnx_callee_eax);
     t32 = machine_edx;
     if ((uint8_t)t31 != 0u) goto L_101241be;
     edx = t32;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t33 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008830u)(0x4bu);
+    t33 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x4bu, 0x4bu, &pnx_callee_eax);
     if ((uint8_t)t33 == 0u) goto L_1012426d;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032a3f0u)));
     return 0u;
 L_10124194: ;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t28 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008830u)(0x48u);
+    t28 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x48u, 0x48u, &pnx_callee_eax);
     t29 = machine_edx;
     if ((uint8_t)t28 != 0u) goto L_10124264;
     edx = t29;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t30 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10008830u)(0x50u);
+    t30 = Input_IsCursorActive(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10455c20u))), 0x50u, 0x50u, &pnx_callee_eax);
     if ((uint8_t)t30 == 0u) goto L_1012426d;
 L_101241be: ;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)));

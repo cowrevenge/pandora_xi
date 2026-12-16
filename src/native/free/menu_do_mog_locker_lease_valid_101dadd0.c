@@ -17,7 +17,7 @@ void menu_do_mog_locker_lease_valid(uint32_t param_1, uint32_t in_eax, uint32_t 
     cVar1 = (mog_locker_lease_valid(0u, 0u, 0u, &pnx_callee_eax), 0u);
       if (cVar1 == '\0') {
         (YkWndItem_Open(0u, XI_CAST(unsigned char *, 0u), in_ecx, param_1, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 182u, 182u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 182u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 182u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
       }
       *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;

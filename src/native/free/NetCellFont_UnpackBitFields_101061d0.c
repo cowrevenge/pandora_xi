@@ -96,7 +96,7 @@ uint32_t cf;
     {
         edx = t2;
         ebp = t1;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_10106bb0;
     }
     eax = eax & 0xffffff00u;
@@ -104,7 +104,7 @@ uint32_t cf;
     ebx = t3;
     ebp = t1;
     esi = 8u;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_10106200: ;
     if ((int16_t)(uint8_t)arg4 <= 0)
     {

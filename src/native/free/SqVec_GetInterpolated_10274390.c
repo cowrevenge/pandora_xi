@@ -2,10 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqVec_GetInterpolated_10274390.h"
 #include "SqMatrixConnect_IsConnected_1027e460.h"
+#include "sqmoChannelGetValue_10284f70.h"
 
 uint32_t SqVec_GetInterpolated(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -47,7 +51,7 @@ double d7;
     arg_0x8 = xi_as_u32((float)((float)d7));
     t8 = arg_0x8;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t9 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10284f70u)(t6, t8, in_esi);
+    t9 = sqmoChannelGetValue(in_ecx, XI_CAST(unsigned char *, t6), t8, in_esi, in_eax, in_ecx, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     if (arg3 == 0u)
     {
         eax = t9;

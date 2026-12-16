@@ -5,6 +5,7 @@
 #include "YmMenuShape_ExtraDraw_1011fc80.h"
 #include "draw_string_101c9780.h"
 #include "fn_10312031_10312031.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CIwSelectMenu_OnDrawPrimitive(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -75,7 +76,7 @@ double d1;
     t4 = (XI_GLOBAL(uint32_t, 0x106218b4u));
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) - d1) * (double)(int32_t)t2) - (double)(XI_GLOBAL(uint32_t, 0x1033cb64u)));
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >= 0)
     {

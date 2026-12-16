@@ -5,12 +5,17 @@
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 #include "KzMotionQueList_GetTail_1001b1a0.h"
 #include "KzMotionQue_ctor_1001a800.h"
+#include "KzQue_Kill_f_1001b520.h"
+#include "Mem_AllocDefault_1002c890.h"
+#include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "YmResource_AddRef_10071e90.h"
 
 void KzMotionQueList_AppendSync(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, float arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -134,6 +139,7 @@ E_1001ad00:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
+
     t1 = (uint32_t)(uintptr_t)((KzMotionQueList_GetTail((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t2 = in_ecx;
     t3 = machine_edx;
@@ -166,7 +172,7 @@ E_1001ad29:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-    t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1002c890u)(0x40u);
+    t4 = (Mem_AllocDefault(0x40u, edx, edx, &pnx_callee_edx), 0u);
     t5 = in_ecx;
     t6 = machine_edx;
     eax = t4;
@@ -308,7 +314,7 @@ E_1001ae31:
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-                t27 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(eax);
+                t27 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
                 eax = t27;
 E_1001ae3d:
                 t28 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (52));
@@ -322,7 +328,7 @@ E_1001ae3d:
                 *out_edx = t29;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-                t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10072fb0u)(t29);
+                t32 = (YmResourceFile_fn_10072fb0(t29, &pnx_callee_eax), 0u);
                 t33 = machine_edx;
                 eax = t32;
                 edx = t33;
@@ -406,7 +412,7 @@ E_1001af1d:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-        t50 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001b520u)(t49);
+        t50 = (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t49, 0u, t49, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t51 = machine_edx;
         eax = t50;
         edx = t51;
@@ -416,6 +422,7 @@ E_1001af29:
     *out_edx = edx;
     t52 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+
     t53 = (uint32_t)(uintptr_t)((CYyMotionQue_IsActive((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
     t54 = machine_edx;
     eax = t53;
@@ -433,7 +440,7 @@ E_1001af3b:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
 
-        t55 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1001b520u)(0x3f800000u);
+        t55 = (KzQue_Kill_f(XI_CAST(unsigned char *, esi), 0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t56 = machine_edx;
         eax = t55;
         edx = t56;

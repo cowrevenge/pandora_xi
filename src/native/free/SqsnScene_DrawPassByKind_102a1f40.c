@@ -9,7 +9,7 @@
 #include "SqsdSampling_DrawPasses_102990b0.h"
 #include "SqsnScene_DrawPassByKind_step_ApplyLighting_102b2b40.h"
 
-void SqsnScene_DrawPassByKind(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4)
+void SqsnScene_DrawPassByKind(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0x8)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -20,7 +20,7 @@ void SqsnScene_DrawPassByKind(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_e
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[76];
+    unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
@@ -98,7 +98,7 @@ L_102a1f8e: ;
 E_102a1f8e:
     arg_0x4 = (uint32_t)(eax);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    SqsnScene_DrawPassByKind_step_ApplyLighting(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), eax, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    SqsnScene_DrawPassByKind_step_ApplyLighting(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), arg_0x8, eax, in_ebp, in_ebx, ecx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
     return;
 L_102a1f97: ;
 E_102a1f97:

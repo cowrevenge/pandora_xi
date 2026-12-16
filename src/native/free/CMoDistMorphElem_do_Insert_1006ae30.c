@@ -109,6 +109,7 @@ E_1006aeb9:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         t8 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+
     t9 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (212))))((XI_GLOBAL(uint32_t, 0x1047bfa8u)), t7, (uint32_t)(uintptr_t)(self)));
         t10 = machine_edx;
         eax = t9;

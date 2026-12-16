@@ -3,7 +3,9 @@
 #include "PlayFootSteps_15XiSkeletonActorFv_100d4bc0.h"
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "CMoAttachments_SetTarget_1003b830.h"
+#include "ElemGenerate_11YmGeneraterFP6YmElem_1004e8d0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "Idle_11YmGeneraterFP6YmElem_100496f0.h"
 #include "SqsSePlay_10072290.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "XiArea_GetCurrentWeatherID_101880b0.h"
@@ -15,11 +17,12 @@
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 #include "YmSepRes_PlayHere_10036fa0.h"
 #include "camera_manager_get_current_camera_10015250.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sceVu0InnerProduct_10027530.h"
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_sub_10027120.h"
 
-void PlayFootSteps_15XiSkeletonActorFv(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void PlayFootSteps_15XiSkeletonActorFv(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -571,7 +574,7 @@ E_100d4cd9:
         eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d30, (double)(XI_GLOBAL(uint32_t, 0x1032a3d8u)), (*pnx_top), 0u, in_fswx);
 E_100d4cf4:
         xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-128)));
-    t31 = (uint32_t)(uintptr_t)((XiSkeletonActor_EnterWater((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebx, edi, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    t31 = (uint32_t)(uintptr_t)((XiSkeletonActor_EnterWater((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, ebp, ebx, edi, edx, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx), 0u));
         eax = t31;
 E_100d4cfb:
 L_100d4d08: ;
@@ -1240,7 +1243,7 @@ E_100d5183:
             *out_edx = edx;
             xi_fpush(pnx_st, pnx_top, x0);
             xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-            t110 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t110 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t111 = machine_edx;
             eax = t110;
             edx = t111;
@@ -1475,7 +1478,7 @@ E_100d5313:
                         xi_st32(pnx_sp0 + (-144), (uint32_t)(0u));
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                        ((uint32_t (*)(uint32_t))(uintptr_t)0x1004e8d0u)(0u);
+                        ElemGenerate_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, eax), 0u, in_df, eax, ebp, ebx, eax, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                         t142 = machine_edx;
                         edx = t142;
                     }
@@ -1521,7 +1524,7 @@ E_100d5365:
                         xi_st32(pnx_sp0 + (-144), (uint32_t)(eax));
                         *out_ebp = ebp;
                         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                        (XiSkeletonActor_WalkEffect(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_fswx, ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                        (XiSkeletonActor_WalkEffect(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_df, eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_fswx, ebp, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                         t147 = machine_edx;
                         edx = t147;
                     }
@@ -1551,7 +1554,7 @@ E_100d538f:
                                     *out_eax = eax;
                                     *out_edx = edx;
                                     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                                    t149 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, ecx), eax, ebp, ebx, ecx, edi, edx, in_esi, in_fswx, eax, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+                                    t149 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, ecx), in_df, eax, ebp, ebx, ecx, edi, edx, in_esi, in_fswx, eax, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
                                     t150 = machine_edx;
                                     eax = t149;
                                     edx = t150;
@@ -1560,7 +1563,7 @@ E_100d539a:
                                     xi_st32(XI_PTR(unsigned char *, edi) + (208), (uint32_t)(0x461c4000u));
                                     xi_st32(XI_PTR(unsigned char *, edi) + (200), (uint32_t)(0u));
                                     xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-                                    ((uint32_t (*)(uint32_t))(uintptr_t)0x100496f0u)(xi_ld32(pnx_sp0 + (-144)));
+                                    Idle_11YmGeneraterFP6YmElem(0u, XI_CAST(unsigned char *, edi), xi_ld32(pnx_sp0 + (-144)), eax, ebp, ebx, edi, edi, machine_edx, in_esi, in_fswx, eax, ebp, ebx, edi, machine_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-144))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 E_100d53b2:
                                     xi_st32(XI_PTR(unsigned char *, edi) + (200), (uint32_t)(0x461c4400u));
                                 }

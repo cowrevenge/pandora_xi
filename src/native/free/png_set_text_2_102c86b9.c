@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_set_text_2_102c86b9.h"
 #include "fn_10317480_10317480.h"
+#include "png_free_102c447c.h"
 #include "png_malloc_warn_102c44bf.h"
 #include "png_warning_102bca0a.h"
 
@@ -134,7 +135,7 @@ E_102c86f7:
 E_102c8712:
     t6 = arg_0x8;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, t6);
+    (png_free(0u, arg1, t6, in_eax, edx, edx, &pnx_callee_edx), 0u);
 L_102c871f: ;
 E_102c871f:
     eax = 1u;
@@ -157,7 +158,7 @@ E_102c8727:
     t11 = arg_0x8;
     *out_ecx = t9;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-36)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, t11);
+    (png_free(0u, arg1, t11, in_eax, t10, t10, &pnx_callee_edx), 0u);
     t12 = in_ecx;
     t13 = machine_edx;
     ecx = t12;

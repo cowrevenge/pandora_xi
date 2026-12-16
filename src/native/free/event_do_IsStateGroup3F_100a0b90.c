@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0b90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "event_do_IsStateGroup3F_100a0b90.h"
+#include "XiAtelBuff_fn_10095790_10095790.h"
 #include "event_do_IsStateGroup3F_inner_step_100a0d40.h"
 #include "event_do_IsStateGroup3F_inner_step_a_100a0d00.h"
 #include "event_do_IsStateGroup3F_inner_step_b_100a0ce0.h"
@@ -9,6 +10,7 @@
 uint32_t event_do_IsStateGroup3F(uint32_t pnx_entry, uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -85,7 +87,7 @@ E_100a0bd6:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-        t1 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095790u)(0xffu);
+        t1 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), 0xffu);
         t2 = in_ecx;
         t3 = in_edx;
         if ((uint8_t)t1 == 0u)
@@ -103,7 +105,7 @@ E_100a0c17:
                 *out_esi = 0x10480af0u + (uint16_t)arg1 * 4u;
                 *out_eax = arg6;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100a0d80u)(edx, arg4, arg6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)));
+                t6 = event_do_LoadItemDataNow_NOICON(edx, arg4, arg6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), arg4, arg6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), &pnx_callee_edx);
                 eax = t6;
             }
             else

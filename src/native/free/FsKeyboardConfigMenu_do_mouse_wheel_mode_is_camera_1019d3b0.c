@@ -63,7 +63,7 @@ uint32_t eax;
     xi_st32(self + (20), (uint32_t)(0u));
     *out_edx = edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t3), 1u, 0u, in_edi, machine_edx, in_esi, in_fswx, eax, in_edi, machine_edx, in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t4 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t3), 1u, 0u, in_df, eax, in_ebp, in_ebx, t3, in_edi, machine_edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, in_edi, machine_edx, in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t5 = machine_edx;
     *out_edi = t3;
     *out_edx = t5;

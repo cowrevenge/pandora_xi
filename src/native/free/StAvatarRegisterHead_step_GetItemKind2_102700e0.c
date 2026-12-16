@@ -2,11 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarRegisterHead_step_GetItemKind2_102700e0.h"
 #include "SqSnapRef_CreateRef_1028de30.h"
+#include "SqmdModel_AppendPair44_10279550.h"
 #include "SqmdModel_AppendPairFlagged_1027a240.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
 
 void StAvatarRegisterHead_step_GetItemKind2(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -149,7 +151,7 @@ E_102701ab:
                         *out_eax = eax;
                         *out_edx = edx;
                         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-                        t12 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10279550u)(edi, esi, in_edi, in_esi, in_ebp);
+                        t12 = (SqmdModel_AppendPair44(XI_CAST(unsigned char *, ecx), edi, esi, eax, ebp, edi, edx, esi, edx, &pnx_callee_edx), 0u);
                         t13 = in_ecx;
                         t14 = in_edx;
                         eax = t12;

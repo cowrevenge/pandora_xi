@@ -7,19 +7,28 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqgxAmbient_102833a0.h"
 #include "sqgxColorUpdate_10283440.h"
+#include "sqgxMatrixUpdate_10284430.h"
 #include "sqgxTextureGetSize_10281b80.h"
 #include "sqgxTextureUpdate_10281dd0.h"
 #include "sqgxZMask_10282490.h"
 
 void SqsnScene_do_sqgxZMask(unsigned char *self, uint32_t arg5, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char pnx_frame[208];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 168;
@@ -150,7 +159,7 @@ double d50;
     *out_ecx = t8;
     *out_edx = t9;
     xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-120)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10284430u)();
+    t10 = (sqgxMatrixUpdate(0u, eax, 0u, ebx, ecx, edi, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t11 = in_ecx;
     t12 = machine_edx;
     *out_ecx = t11;

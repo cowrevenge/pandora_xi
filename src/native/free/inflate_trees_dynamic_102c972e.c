@@ -89,6 +89,7 @@ E_102c972e:
     *out_edx = in_edx;
     t2 = arg_0x24;
     xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-12)));
+
     t3 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (32))))((uint32_t)(uintptr_t)(self), t1, 0x120u, 4u));
     t4 = in_ecx;
     t5 = machine_edx;

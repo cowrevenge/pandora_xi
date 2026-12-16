@@ -23,5 +23,5 @@ uint32_t t1;
     arg_0x4 = (uint32_t)(t5);
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_edx = t5;
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))))(t3, t4, t5); return;
 }

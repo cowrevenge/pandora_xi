@@ -1,18 +1,23 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102442f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiFileImpl_execUserDirectory_102442f0.h"
+#include "TextInputFiles_FileMngSubmitPathKind3_101c4920.h"
 #include "XiFileImpl_execUserDirectory_step_Checksum_10244680.h"
 #include "XiFileImpl_stamp_md5_into_header_10244540.h"
 #include "XiFileImpl_wraps_Swap16_102447a0.h"
 #include "fn_10312800_10312800.h"
 #include "fn_10312980_10312980.h"
 
-uint32_t XiFileImpl_execUserDirectory(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiFileImpl_execUserDirectory(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -101,7 +106,7 @@ unsigned af;
 L_10244510: ;
     *out_eax = arg4;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t28 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101c4920u)(arg1, arg2, ebp, 0u, arg4);
+    t28 = (TextInputFiles_FileMngSubmitPathKind3(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
     return (t28 & 0xffffff00u) | 1u;
 L_10244358: ;
     esi = arg1;
@@ -288,7 +293,7 @@ L_10244496: ;
         ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10669091u));
         *out_edx = arg1;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10244680u)(arg2, ebp);
+        (XiFileImpl_execUserDirectory_step_Checksum(0u, arg2, ebp, ebp, in_ebx, ecx, edi, edx, esi, ebp, in_ebx, edi, edx, esi, arg2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t16 = machine_edx;
         edx = t16;
     }

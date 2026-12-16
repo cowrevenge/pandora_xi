@@ -1,13 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10295c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoKeyChannelLoad_10295c50.h"
+#include "SqmoKeyChannel_in_file_sqmoKeyChannel_10295cc7.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t sqmoKeyChannelLoad(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t sqmoKeyChannelLoad(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[172];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 132;
@@ -118,6 +122,6 @@ E_10010295cc7:
     xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-84)));
     *out_edi = edi;
     *out_edx = edx;
-    return ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10295cc7u)(eax, ecx, edx);
+    return SqmoKeyChannel_in_file_sqmoKeyChannel(0u, ecx, eax, in_ebp, in_ebx, ecx, edi, edx, in_esi, in_ebp, in_ebx, edi, edx, in_esi, arg_0x4, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return eax;
 }

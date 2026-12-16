@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10023700.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "cloth_solver_step_10023700.h"
+#include "Mem_AllocObject_10028640.h"
+#include "SkinVerticesFinish_Commit_10023bd0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "Vec3_SubInPlace_100270a0.h"
 #include "sceVu0InnerProduct_10027530.h"
@@ -12,7 +14,11 @@
 void cloth_solver_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[184];
@@ -536,7 +542,7 @@ E_10023953:
     t54 = xi_ld16(self + (100));
     t55 = xi_ld16(self + (102));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-76)));
-    t56 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t53, 4u);
+    t56 = Mem_AllocObject(XI_CAST(unsigned char *, t54), t53, 4u, (uint32_t)((int32_t)(t54 + t55) >> 0x1fu) & 3u, (uint32_t)((int32_t)(t54 + t55) >> 0x1fu) & 3u, &pnx_callee_edx);
     t57 = in_ecx;
     t58 = in_edx;
     eax = t56;
@@ -798,7 +804,7 @@ E_10023b97:
         xi_st32(pnx_sp0 + (-92), (uint32_t)(arg2));
         *out_edx = arg2;
         xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10023bd0u)(arg2, arg3, arg4, arg5);
+        (SkinVerticesFinish_Commit(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, arg3, arg4, arg5, in_edi, edx, esi, in_fswx, ebp, ebx, in_edi, esi, arg2, arg3, arg4, arg5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t107 = in_ecx;
         t108 = in_edx;
         ecx = t107;

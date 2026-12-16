@@ -9,6 +9,7 @@
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
 #include "YmResource_dtor_1003b5c0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -139,7 +140,7 @@ L_10060ceb: ;
     d16 = (double)xi_ldf32(self + (132));
     xi_fpush(pnx_st, pnx_top, d16);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-44)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t17));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(0x3f800000u));

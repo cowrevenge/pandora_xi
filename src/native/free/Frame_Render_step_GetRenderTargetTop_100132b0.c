@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Frame_Render_step_GetRenderTargetTop_100132b0.h"
 #include "CAcc_fn_10009e00_10009e00.h"
+#include "CEnv_CEnv_IsStereoMode_1000d660.h"
 #include "KO_MapLocation_fn_10009e20_10009e20.h"
 #include "KO_MapLocation_fn_1000a1d0_1000a1d0.h"
 #include "KO_MapLocation_fn_1000a4f0_1000a4f0.h"
@@ -285,7 +286,7 @@ L_100133a7: ;
     *out_edx = t27;
     KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, 0x103501a8u, 0x14u, 0u, 0u, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
     t28 = machine_edx;
-    t29 = ((uint32_t (*)(void))(uintptr_t)0x1000d660u)();
+    t29 = CEnv_CEnv_IsStereoMode(XI_CAST(struct CEnv *, (XI_GLOBAL(uint32_t, 0x104566e8u))));
     if ((uint8_t)t29 != 0u)
     {
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
@@ -501,7 +502,7 @@ L_100135f7: ;
     XI_GLOBAL(uint32_t, 0x10456930u) = (uint32_t)(ecx);
 ;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-40)));
-    t43 = ((uint32_t (*)(void))(uintptr_t)0x1000d660u)();
+    t43 = CEnv_CEnv_IsStereoMode(XI_CAST(struct CEnv *, (XI_GLOBAL(uint32_t, 0x104566e8u))));
     if ((uint8_t)t43 != 0u)
     {
         XI_GLOBAL(uint32_t, 0x10456934u) = (uint32_t)(1u);

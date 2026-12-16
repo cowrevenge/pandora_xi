@@ -4,6 +4,7 @@
 #include "CMoElem_PrepareDraw_10045a40.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "Scheduler_Execute_10056c70.h"
+#include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 
 uint32_t YmSkeletonElem_OnMove(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -123,7 +124,7 @@ double d11;
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1003b700u)(0u, 0u);
+                    t4 = YmAttachments_YmAttachments_GetTarget(XI_CAST(struct YmAttachments *, esi + 0x30u), edx, edx, &pnx_callee_edx);
                     t5 = machine_edx;
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
                     t6 = xi_ld32(self + (469));

@@ -7,6 +7,7 @@
 #include "StAvatar_SelectEntry_10271d90.h"
 #include "fn_10311ef0_10311ef0.h"
 #include "sqMemFree_10276110.h"
+#include "sq_path_ends_with_slash_1028a2b0.h"
 
 uint32_t ModelMinMax_in_file_mdl(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -124,7 +125,7 @@ E_1026fcae:
     *out_edx = ecx * 0x15u;
     t5 = (XI_GLOBAL(uint32_t, 0x1099aed0u));
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1028a2b0u)(t4);
+    t6 = sq_path_ends_with_slash(t4, 0u, eax, t5, edx, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = machine_edx;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t6));

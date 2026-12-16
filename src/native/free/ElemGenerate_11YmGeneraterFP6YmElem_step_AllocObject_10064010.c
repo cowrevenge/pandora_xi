@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10064010.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_10064010.h"
+#include "ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_shared_step_10074700.h"
+#include "Mem_AllocObject_10028640.h"
+#include "Rand_SignedUniformTimes_1006bfd0.h"
 
 void ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[164];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 124;
@@ -67,7 +73,7 @@ E_10064010:
     t3 = (uint32_t)(int16_t)t1 * 0x24u;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-80)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10028640u)(t3, 4u);
+    t4 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, 4u, in_edx, in_edx, &pnx_callee_edx));
     t5 = in_ecx;
     t6 = machine_edx;
     d7 = (double)xi_ldf32(self + (12));
@@ -97,7 +103,7 @@ E_1006406d:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006bfd0u)(0x3f800000u);
+    t11 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     d14 = xi_fpop(pnx_st, pnx_top);
@@ -106,14 +112,14 @@ E_1006406d:
     *out_ecx = t12;
     *out_edx = t13;
     xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-84)));
-    t15 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1006bfd0u)(0x3f800000u);
+    t15 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     t16 = in_ecx;
     t17 = machine_edx;
     d18 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(pnx_sp0 + (-68), (float)((float)(double)(float)d18));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1006bfd0u)(0x3f800000u);
+    Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
     d19 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(pnx_sp0 + (-60), (float)((float)(double)(float)d19));
     t20 = xi_ld32(pnx_sp0 + (-68));
@@ -130,7 +136,7 @@ E_1006406d:
     xi_stf32(pnx_sp0 + (-28), (float)((float)(double)(float)d24));
     xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(cow_f2bits((double)(float)d24)));
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-80)));
-    ((uint32_t (*)(void))(uintptr_t)0x10074700u)();
+    (ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_shared_step(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-60)), edx), 0u);
     t25 = xi_ld32(pnx_sp0 + (-60));
     xi_st32(XI_PTR(unsigned char *, edi) + (12), (uint32_t)(t25));
     t26 = xi_ld32(pnx_sp0 + (-56));

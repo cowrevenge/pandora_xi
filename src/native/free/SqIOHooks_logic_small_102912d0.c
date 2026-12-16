@@ -27,7 +27,7 @@ E_102912d0:
 E_102912db:
     arg_0x4 = (uint32_t)(ecx);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)(eax))(eax, ecx, in_edx); return;
 L_102912e1: ;
 E_102912e1:
     return;

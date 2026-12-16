@@ -4,9 +4,11 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "SqQuatMul_Mul_1027b190.h"
+#include "SqQuatMul_RotateVec_1027b0a0.h"
 #include "SqQuat_FromRotationX_1027abc0.h"
 #include "SqQuat_FromRotationY_1027abf0.h"
 #include "StAvatarControlCameraUpdate_do_CrossProduct_1027ad10.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sceVu0InnerProduct_10027530.h"
 #include "sceVu0OuterProduct_10027550.h"
 #include "scnCameraGetInfo_10273390.h"
@@ -433,7 +435,7 @@ E_1024e8de:
 E_1024e8e3:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-236)));
-    t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     eax = t24;
 E_1024e8e8:
     if ((int32_t)eax <= 0)
@@ -686,7 +688,7 @@ E_1024eb65:
 E_1024eb72:
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-236)));
-        t79 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t79 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         eax = t79;
 E_1024eb77:
         if ((int32_t)eax <= 0)
@@ -814,7 +816,7 @@ E_1024ec7e:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216));
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-284)));
-    t99 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b0a0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)));
+    t99 = (SqQuatMul_RotateVec(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), edx, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t100 = in_ecx;
     eax = t99;
     ecx = t100;
@@ -840,7 +842,7 @@ E_1024ecd3:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
     xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-236)));
-    t103 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b0a0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)));
+    t103 = (SqQuatMul_RotateVec(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), edx, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t104 = in_edx;
     eax = t103;
     edx = t104;
@@ -1120,7 +1122,7 @@ E_1024ef2d:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216));
     xi_st32(pnx_sp0 + (296), xi_ld32(pnx_sp0 + (-236)));
-    t151 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b0a0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)));
+    t151 = (SqQuatMul_RotateVec(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), edx, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t152 = in_edx;
     eax = t151;
     edx = t152;
@@ -1146,7 +1148,7 @@ E_1024ef85:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216));
     xi_st32(pnx_sp0 + (236), xi_ld32(pnx_sp0 + (-236)));
-    t155 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b0a0u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)));
+    t155 = (SqQuatMul_RotateVec(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), edx, in_esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-216)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t156 = in_ecx;
     eax = t155;
     ecx = t156;

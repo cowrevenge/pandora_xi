@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003e500.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SkyDome_AddScaledWordsSaturated_1003e500.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void SkyDome_AddScaledWordsSaturated(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -43,7 +47,7 @@ double d14;
     d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d4);
     xi_fpush(pnx_st, pnx_top, d5);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;
     t8 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3) + (4));
     arg_0x4 = (uint32_t)(t8);
@@ -51,7 +55,7 @@ double d14;
     *out_edx = t8;
     d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d4);
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = in_ecx;
     t12 = in_edx;
     t13 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3) + (6));
@@ -59,13 +63,13 @@ double d14;
     *out_edx = t12;
     d14 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d4);
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t16 = in_edx;
     t17 = xi_ld16(XI_PTR(unsigned char *, t3) + (0));
     arg_0x4 = (uint32_t)((uint32_t)(int16_t)t17);
     d18 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d4);
     xi_fpush(pnx_st, pnx_top, d18);
-    t19 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t19 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     if ((int32_t)((uint32_t)(int16_t)t19 + xi_ld8(self + (2)) * 0x100u) <= 65535)
     {
         eax = (uint32_t)(int16_t)t19 + xi_ld8(self + (2)) * 0x100u;

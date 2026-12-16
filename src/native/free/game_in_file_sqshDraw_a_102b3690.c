@@ -6,6 +6,7 @@
 #include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
 #include "game_in_file_sqshDraw_a_shared_step_b_1028a790.h"
 #include "game_in_file_sqshDraw_a_shared_step_c_1028a770.h"
+#include "game_in_file_sqshDraw_shared_step_1028bbf0.h"
 #include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqgxContext_BatchIndices_1028a820.h"
@@ -166,7 +167,7 @@ E_102b36f6:
     *out_ecx = t22;
     *out_edx = t23;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, ebx, 0u, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (sqgxShapeBegin(0u, 0u, eax, 0u, ebx, ecx, 0u, edx, esi, 0u, 0u, ebx, 0u, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (20)) <= 0)
@@ -216,7 +217,7 @@ E_102b3732:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t28;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(t26, t27, t28); return;
+    game_in_file_sqshDraw_shared_step(t26, 0u, t27, 0u, t28, esi); return;
 L_102b3746: ;
 E_102b3746:
     *out_eax = eax;
@@ -236,7 +237,7 @@ E_102b3752:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028bbf0u)(eax, ecx, edx); return;
+    game_in_file_sqshDraw_shared_step(eax, 0u, ecx, 0u, edx, esi); return;
 L_102b375a: ;
 E_102b375a:
     *out_ebx = ebx;

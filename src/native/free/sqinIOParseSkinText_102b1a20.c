@@ -6,12 +6,14 @@
 #include "fn_103128b2_103128b2.h"
 #include "fn_103129b8_103129b8.h"
 #include "fn_10313683_10313683.h"
+#include "fn_10313922_10313922.h"
 #include "fn_10313fa8_10313fa8.h"
 #include "fn_10315210_10315210.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqinClusterNew_102af560.h"
+#include "sqinIOParseSkinText_in_file_sqinIO_102b1fd0.h"
 #include "sqskSkeleton_GetNodeByIndex_1029a440.h"
 
 void sqinIOParseSkinText(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -23,6 +25,8 @@ void sqinIOParseSkinText(uint32_t pnx_entry, unsigned char *self, uint32_t in_af
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[1184];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 1144;
@@ -625,7 +629,7 @@ E_102b1c0f:
     *out_eax = t47;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1068), xi_ld32(pnx_sp0 + (-1096)));
-    t49 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b1fd0u)(t48, t47, xi_ld32(pnx_sp0 + (-1104)), xi_ld32(pnx_sp0 + (-1100)));
+    t49 = sqinIOParseSkinText_in_file_sqinIO(0u, XI_CAST(unsigned char *, t48), t48, t47, af, cf, in_df, eax, ebp, ebx, t48, edi, edx, esi, of, pf, sf, zf, eax, ebp, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t50 = in_ecx;
     t51 = machine_edx;
     eax = t49;
@@ -710,7 +714,7 @@ E_102b1c7e:
     *out_eax = t66;
     *out_edx = t65;
     xi_st32(pnx_sp0 + (1072), xi_ld32(pnx_sp0 + (-1076)));
-    t67 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102b1fd0u)(t66, t65, xi_ld32(pnx_sp0 + (-1084)), xi_ld32(pnx_sp0 + (-1080)));
+    t67 = sqinIOParseSkinText_in_file_sqinIO(0u, XI_CAST(unsigned char *, ecx), t66, t65, af, cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, of, pf, sf, zf, eax, ebp, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t68 = in_ecx;
     t69 = machine_edx;
     eax = t67;
@@ -737,7 +741,7 @@ E_102b1ca8:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1072)));
-    t73 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313922u)(eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)));
+    t73 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), ecx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t74 = machine_edx;
     d75 = xi_fpop(pnx_st, pnx_top);
     eax = t73;
@@ -771,7 +775,7 @@ E_102b1ccc:
     *out_ebx = ebx;
     *out_eax = eax;
     xi_st32(pnx_sp0 + (1064), xi_ld32(pnx_sp0 + (-1072)));
-    t80 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x10313922u)(eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)));
+    t80 = fn_10313922(XI_CAST(unsigned char *, ecx), eax, xi_ld32(pnx_sp0 + (-1080)), xi_ld32(pnx_sp0 + (-1076)), ecx, edi, edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t81 = in_ecx;
     d82 = xi_fpop(pnx_st, pnx_top);
     eax = t80;

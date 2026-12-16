@@ -14,7 +14,7 @@ uint32_t t1;
     self->field_0x88 = (uint32_t)(0u);
 ;
     *out_eax = 0u;
-    t1 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x13bu, 0u, 0u, 0x13bu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t1 = CTkMsgWinData_CTkMsgWinData_AddMsg(XI_CAST(struct CTkMsgWinData *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x13bu, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x13bu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return (t1 & 0xffffff00u) | 1u;
     return 0u;
 }

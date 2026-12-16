@@ -27,6 +27,7 @@
 #include "fn_10312031_10312031.h"
 #include "format_game_date_time_string_101c92b0.h"
 #include "format_number_with_separators_101c9440.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sound_play_message_effect_100382c0.h"
 
 uint32_t XiAtelMess_MesDecode(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -2687,7 +2688,7 @@ E_100c2772:
         d19 = xi_fr(pnx_fcw, d18 * (double)(XI_GLOBAL(uint32_t, 0x10330270u)));
         xi_fpush(pnx_st, pnx_top, d19);
         xi_st32(pnx_sp0 + (216), xi_ld32(pnx_sp0 + (-220)));
-        t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t21 = in_ecx;
         t22 = in_edx;
         if ((int32_t)(t20 & 0x80000007u) >= 0)

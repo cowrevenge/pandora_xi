@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10076ff0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "getNounFromPronoun_10076ff0.h"
+#include "Acter_CopyNameToBuffer_10077cf0.h"
 #include "Acter_GetCurrentIdRef_10077d40.h"
 #include "Acter_GetDwordIfIdMatch_10087610.h"
 #include "Arg_StripQuotes_10076a70.h"
@@ -14,6 +15,8 @@
 #include "MenuPanels_FindByTypeIndex_10223040.h"
 #include "MenuPanels_FindRecordIdByText_10222e20.h"
 #include "MenuPanels_FindTableIdByText_1022b430.h"
+#include "MenuPanels_GetSlotInfo_10222c90.h"
+#include "SeekBattleActor_10077d80.h"
 #include "XiAtelMess_fn_10223930_10223930.h"
 #include "YkPartyListBase_GetMemberName_10202c90.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
@@ -467,7 +470,7 @@ E_100770af:
 E_100770b2:
     xi_st32(pnx_sp0 + (-344), (uint32_t)(eax + 0x74u));
     xi_st32(pnx_sp0 + (340), xi_ld32(pnx_sp0 + (-340)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10077cf0u)(eax + 0x74u);
+    (Acter_CopyNameToBuffer(eax + 0x74u, edx, &pnx_callee_edx), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-336));
     *out_esi = xi_ld32(pnx_sp0 + (-332));
     *out_edi = xi_ld32(pnx_sp0 + (-340));
@@ -483,7 +486,7 @@ E_100770cb:
     eax = (eax & 0xffffff00u) | (uint8_t)arg2;
 E_100770da:
     xi_st32(pnx_sp0 + (340), xi_ld32(pnx_sp0 + (-340)));
-    t116 = ((uint32_t (*)(void))(uintptr_t)0x10077d80u)();
+    t116 = SeekBattleActor(eax, ebx, edi, machine_edx, esi, machine_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t116;
 L_100770df: ;
 E_100770df:
@@ -1485,7 +1488,7 @@ E_10077832:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (312), xi_ld32(pnx_sp0 + (-340)));
-        t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10222c90u)(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-324)));
+        t20 = (MenuPanels_GetSlotInfo(eax, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-324))), eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-324)), edx, &pnx_callee_eax), 0u);
         t21 = in_ecx;
         t22 = machine_edx;
         eax = t20;

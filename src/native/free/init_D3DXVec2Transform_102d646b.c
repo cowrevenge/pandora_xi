@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d646b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "init_D3DXVec2Transform_102d646b.h"
+#include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXVec2Transform(uint32_t sp0, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t init_D3DXVec2Transform(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,7 +21,7 @@ uint32_t init_D3DXVec2Transform(uint32_t sp0, uint32_t eax, uint32_t edx, uint32
        FUN_102e7670 is stdcall and ends in ret 4, so it pops its own one
        stack argument.  The original returns to esp == (uint32_t)(uintptr_t)(pnx_sp0 + (0)) after this call.
     */
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x102e7670u)(1u);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /*
        102d6472: jmp dword ptr [0x103cc410]

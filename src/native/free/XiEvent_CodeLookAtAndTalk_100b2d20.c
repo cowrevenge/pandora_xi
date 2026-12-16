@@ -3,6 +3,7 @@
 #include "XiEvent_CodeLookAtAndTalk_100b2d20.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
+#include "XiEvent_lookatone_100b8810.h"
 
 void XiEvent_CodeLookAtAndTalk(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
@@ -67,7 +68,7 @@ double d4;
             t8 = xi_ld32(self + (8));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t8));
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x100b8810u)(t8, t6, 6u);
+            (XiEvent_lookatone((unsigned char *)(uintptr_t)(uintptr_t)(self), t8, t6, 6u, 0u), 0u);
         }
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 5u)));

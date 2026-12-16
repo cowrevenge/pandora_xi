@@ -3,6 +3,7 @@
 #include "Blend_Update_1018ade0.h"
 #include "Blend_AllocResult_1018aeb0.h"
 #include "Blend_FreeResult_1018ada0.h"
+#include "Blend_Update_1018ade0.h"
 #include "Env_BlendKeys_10189490.h"
 #include "Env_BlendTimeOfDay_1018a340.h"
 #include "Time_Normalize_1018bc40.h"
@@ -74,7 +75,7 @@ E_1018ade0:
         ecx = xi_ld32(self + (8));
 E_1018adef:
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        ((uint32_t (*)(void))(uintptr_t)0x1018ade0u)();
+        (Blend_Update(0u, XI_CAST(unsigned char *, ecx), in_eax, in_ebx, ecx, edi, in_edx, in_esi, in_eax, in_ebx, edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t1 = machine_edx;
         edx = t1;
     }
@@ -157,7 +158,7 @@ E_1018ae6f:
                 t17 = xi_ld32(self + (32));
                 *out_eax = t17;
                 *out_edx = t16;
-                t18 = (Env_BlendKeys(XI_CAST(unsigned char *, t14), t17, t16, t15, 0u, 0u, t14, edi, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                t18 = (Env_BlendKeys(XI_CAST(unsigned char *, t14), t17, t16, t15, 0u, 0u, t14, edi, edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                 t19 = machine_edx;
                 (Blend_FreeResult((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx), 0u);
                 t20 = xi_ld32(self + (8));

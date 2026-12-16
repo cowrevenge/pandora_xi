@@ -6,6 +6,7 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqshQuadMeshCalcVertexIndices_do_Create_102a9aa0.h"
 #include "sqshQuadMeshCalcVertexIndices_in_file_sqshIndex_102bac40.h"
+#include "sqshTriMeshCalcVertexNormals_102b5650.h"
 
 void sqshTriMeshCalcVertexIndices(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -284,7 +285,7 @@ E_102b582d:
             *out_ecx = ecx;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x102b5650u)(esi);
+            (sqshTriMeshCalcVertexNormals(esi, ecx, edi, edx), 0u);
             t21 = in_ecx;
             t22 = machine_edx;
             ecx = t21;

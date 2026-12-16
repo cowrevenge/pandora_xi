@@ -4,6 +4,7 @@
 #include "png_crc_finish_102c45b9.h"
 #include "png_crc_read_102c4595.h"
 #include "png_error_102bc97e.h"
+#include "png_free_102c447c.h"
 #include "png_get_uint_16_102c4582.h"
 #include "png_malloc_102c43fc.h"
 #include "png_set_sPLT_102c892a.h"
@@ -168,7 +169,7 @@ E_102c55d0:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-32)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, edi);
+    (png_free(0u, arg1, edi, in_eax, edx, edx, &pnx_callee_edx), 0u);
 L_102c5723: ;
 E_102c5723:
     *out_ebx = xi_ld32(pnx_sp0 + (-24));
@@ -234,7 +235,7 @@ E_102c5610:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, edi);
+    t17 = (png_free(0u, arg1, edi, in_eax, edx, edx, &pnx_callee_edx), 0u);
     t18 = in_ecx;
     t19 = machine_edx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x103c8dd0u));
@@ -271,7 +272,7 @@ E_102c5643:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-32)));
-    t23 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, edi);
+    t23 = (png_free(0u, arg1, edi, in_eax, edx, edx, &pnx_callee_edx), 0u);
     t24 = in_ecx;
     t25 = machine_edx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x103c8db4u));
@@ -397,13 +398,13 @@ E_102c56f8:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
     *out_ecx = t46;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-48)));
-    t48 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, edi);
+    t48 = (png_free(0u, arg1, edi, in_eax, t47, t47, &pnx_callee_edx), 0u);
     t49 = in_ecx;
     t50 = machine_edx;
     t51 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t51));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(arg1, t51);
+    (png_free(0u, arg1, t51, in_eax, t50, t50, &pnx_callee_edx), 0u);
     goto L_102c5723;
 }

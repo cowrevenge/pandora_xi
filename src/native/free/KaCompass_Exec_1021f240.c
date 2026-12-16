@@ -2,9 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaCompass_Exec_1021f240.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "KaCompass_CheckJob_1021ef60.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void KaCompass_Exec(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -60,7 +63,7 @@ double d1;
     d5 = xi_fpop(pnx_st, pnx_top);
     d6 = xi_fr(pnx_fcw, d1 - d5);
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(self + (28), (uint32_t)(t7));
     if ((int32_t)t7 > 0)
     {
@@ -91,7 +94,7 @@ L_1021f2b9: ;
     d15 = xi_fpop(pnx_st, pnx_top);
     d16 = xi_fr(pnx_fcw, d11 - d15);
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(self + (28), (uint32_t)(t17));
     if ((int32_t)t17 > 0)
     {
@@ -118,7 +121,7 @@ L_1021f327: ;
     t22 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485642u)));
         t23 = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint32_t, 0x10485640u));
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1021ef60u)(t23, t22, t21);
+        (KaCompass_CheckJob(t23, t22, t21, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
         xi_st8(self + (13), (uint8_t)(2u));
     }
 L_1021f354: ;

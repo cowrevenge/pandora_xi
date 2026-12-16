@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_in_file_sqgxPhong_1029c710.h"
 #include "free_CIpow_10312cd0_10312cd0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "sqMemPoolAlloc_10275da0.h"
 
 uint32_t Sqgx_in_file_sqgxPhong(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -13,6 +14,8 @@ uint32_t Sqgx_in_file_sqgxPhong(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -84,7 +87,7 @@ E_1029c710:
     d5 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(uint32_t, 0x1032961cu)) / (double)xi_as_f32(arg_0x8));
     xi_fpush(pnx_st, pnx_top, d5);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
-    t6 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t6 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t7 = in_ecx;
     if ((int32_t)t1 <= 0)
     {
@@ -139,7 +142,7 @@ E_1029c7ce:
             d19 = xi_fr(pnx_fcw, d15 * (double)(XI_GLOBAL(uint32_t, 0x10329a20u)));
             xi_fpush(pnx_st, pnx_top, d19);
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-40)));
-            t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t21 = machine_edx;
             if ((int32_t)t20 <= 255)
             {

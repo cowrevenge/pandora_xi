@@ -12,7 +12,7 @@ void CTkDelivery_PhaseGiveup(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx,
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10578158u)) != 0) {
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 133u, 133u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 133u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 133u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       }
       xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (438), (uint16_t)(0x18));

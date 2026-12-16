@@ -1,8 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10162140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawMessageWindow_draw_line_text_10162140.h"
+#include "CTkDrawMessageWindow_kaipageDraw_101622a0.h"
+#include "CTkMsgWinData_fn_10129c70_10129c70.h"
 #include "TargetMenu_SetTopByte_10161ff0.h"
 #include "font_char_advance_1011d840.h"
+#include "font_glyph_bridge_1011bf40.h"
+#include "menu_query_fn_101620d0_101620d0.h"
 #include "menu_set_draw_origin_1011bf20.h"
 
 void CTkDrawMessageWindow_draw_line_text(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -159,7 +163,7 @@ E_101621f6:
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
 
-                t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10129c70u)(0xfffffe00u - eax);
+                t17 = CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_ecx), 0xfffffe00u - eax, in_ecx, 0xfffffe00u - eax, 0xfffffe00u - eax, 0xfffffe00u - eax, &pnx_callee_ecx, &pnx_callee_edx);
                 t18 = in_ecx;
                 t19 = in_edx;
                 eax = t17;
@@ -234,7 +238,7 @@ E_101621ab:
             *out_ecx = t9;
             xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
 
-            t10 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1011bf40u)(t9, t8, 0x44u, 0x3f800000u, 0x3f800000u);
+            t10 = font_glyph_bridge(t9, t8, 0x44u, 0x3f800000u, 0x3f800000u, in_eax, ebp, ebx, in_ecx, edi, edx, esi, 0u);
             t11 = in_ecx;
             eax = t10;
             ecx = t11;
@@ -299,7 +303,7 @@ E_1016227b:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-12)));
 
-        t26 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101622a0u)(loc_8, loc_4 + 4u);
+        t26 = (CTkDrawMessageWindow_kaipageDraw(loc_8, loc_4 + 4u, eax, ebp, ebx, edi, edx, esi, 0u, edx, &pnx_callee_edx), 0u);
         t27 = in_ecx;
         t28 = in_edx;
         eax = t26;
@@ -314,7 +318,7 @@ E_10162294:
     *out_edi = edi;
     *out_ebp = ebp;
     *out_edx = edx;
-    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101620d0u)(eax, ecx, edx); return;
+    menu_query_fn_101620d0(eax, ecx, edx); return;
 L_10162212: ;
 E_10162212:
     if ((int16_t)eax > -256) goto L_10162244;

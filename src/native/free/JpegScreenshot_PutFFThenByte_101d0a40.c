@@ -3,7 +3,7 @@
 #include "JpegScreenshot_PutFFThenByte_101d0a40.h"
 #include "YkJpgBit_WriteByte_101d09c0.h"
 
-void JpegScreenshot_PutFFThenByte(uint32_t sp0, uint32_t eax, uint32_t in_ecx, uint32_t arg_0x4)
+void JpegScreenshot_PutFFThenByte(uint32_t eax, uint32_t in_ecx, uint32_t arg_0x4)
 {
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);

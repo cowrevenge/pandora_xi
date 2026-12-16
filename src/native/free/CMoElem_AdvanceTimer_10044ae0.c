@@ -106,7 +106,7 @@ E_10044b3d:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (uint32_t)(uintptr_t)((CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, edi, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
+    t5 = (uint32_t)(uintptr_t)((CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, edi, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
     t6 = machine_edx;
     d7 = (double)xi_ldf32(self + (272));
     if (!(d7 < (double)(XI_GLOBAL(uint32_t, 0x1032961cu))))

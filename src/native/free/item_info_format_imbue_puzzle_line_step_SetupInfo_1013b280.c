@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_info_format_imbue_puzzle_line_step_SetupInfo_1013b280.h"
 #include "CTkItemInfo_SetupInfo_1013b010.h"
+#include "XiAtelMess_expand_entry_text_101c8450.h"
 #include "fn_10312031_10312031.h"
+#include "item_info_element_tags_1013b9c0.h"
 
 void item_info_format_imbue_puzzle_line_step_SetupInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -1060,7 +1062,7 @@ E_1013b991:
     *out_ebx = ebx;
     *out_eax = arg2;
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t143 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1013b9c0u)(arg2);
+    t143 = (item_info_element_tags(XI_CAST(unsigned char *, ecx), arg2, eax, ecx, edx, esi, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     eax = t143;
 E_1013b99b:
     ebp = xi_ld32(pnx_sp0 + (-84));
@@ -1282,7 +1284,7 @@ E_1013b7c5:
     arg_0x10 = (uint32_t)((uint8_t)(t102 + 0x41u));
     *out_eax = (eax & 0xffffff00u) | (uint8_t)(t102 + 0x41u);
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-84)));
-    t104 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(0x3fu);
+    t104 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, t103), 0x3fu, eax, ebp, ebx, t103, edi, edx, esi, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t104;
 E_1013b7db:
     if (eax != 0u)
@@ -1419,7 +1421,7 @@ E_1013b857:
     arg_0x10 = (uint32_t)((uint8_t)(t116 + 0x41u));
     *out_eax = (eax & 0xffffff00u) | (uint8_t)(t116 + 0x41u);
     xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-    t118 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(0x3bu);
+    t118 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, t117), 0x3bu, eax, ebp, ebx, t117, edi, edx, esi, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t118;
 E_1013b86d:
     t119 = xi_ld32(XI_PTR(unsigned char *, ebx) + (316));
@@ -1485,7 +1487,7 @@ E_1013b8cf:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0x3du));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-84)));
-    t130 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101c8450u)(0x3du);
+    t130 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, xi_ld32(self + (20))), 0x3du, eax, ebp, ebx, (uint32_t)(uintptr_t)(xi_ld32(self + (20))), edi, edx, esi, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t130;
 E_1013b8d9:
     if (xi_ld32(XI_PTR(unsigned char *, ebx) + (352)) - 1u > 3u)

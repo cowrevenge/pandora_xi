@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a75a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "macro_set_default_name_wrapper_101a75a0.h"
+#include "macro_set_default_name_101a7530.h"
 
 void macro_set_default_name_wrapper(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -16,7 +19,7 @@ uint32_t eax;
     arg_0x8 = (uint32_t)(eax);
     arg_0x4 = (uint32_t)(ecx);
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101a7530u)(eax, ecx, in_edx); return;
+    macro_set_default_name(ecx, in_edx, eax, 0u, ecx, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx); return;
     return;
 L_101a75bd: ;
     return;

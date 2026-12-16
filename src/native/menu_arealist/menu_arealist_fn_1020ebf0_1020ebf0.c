@@ -315,7 +315,7 @@ E_1020ec8e:
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t19 = (search_menu_get_string_id(ecx - 2u, &pnx_callee_eax), 0u);
     t20 = machine_edx;
-    t21 = (menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone(0u, XI_PTRP(unsigned char *, self), t19, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebp, ebx, edi, edx, in_esi, t19, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t21 = (menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone(0u, XI_PTRP(unsigned char *, self), t19, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, in_esi, t19, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -685,7 +685,7 @@ E_1020ece3:
     t92 = (search_menu_get_string_id(edi, &pnx_callee_eax), 0u);
     t93 = machine_edx;
     *out_edx = t93;
-    t94 = (menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone(0u, XI_PTRP(unsigned char *, self), t92, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, ebp, ebx, edi, edx, in_esi, t92, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t94 = (menu_arealist_menu_arealist_step_FFWCaSetQueryDefaultZone(0u, XI_PTRP(unsigned char *, self), t92, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, edx, in_esi, t92, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t95 = in_ecx;
     t96 = machine_edx;
     if ((int32_t)(edi + 1u) < (int32_t)ebx)

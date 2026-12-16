@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_onChar_101b6810.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "FsPhraseConstructor_FsPhraseConstructor_addString_101abc50.h"
 #include "FsPhraseConstructor_getMaximumStringLen_101ac230.h"
+#include "FsTextBuffer_append_101b4c20.h"
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 #include "FsTextInput_isAcceptedChar_101b6d50.h"
 #include "FsTextInput_onFinalize_101b6c00.h"
@@ -302,7 +304,7 @@ E_101b692c:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(ebx));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t17 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b4c20u)(ebx);
+    t17 = (uint32_t)(uintptr_t)(FsTextBuffer_append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), ebx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), edi, edx, 0u, &pnx_callee_ecx));
     t18 = machine_edx;
     *out_edx = t18;
     t19 = (uint32_t)(uintptr_t)((FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t17, &pnx_callee_eax), 0u));
@@ -416,7 +418,7 @@ E_101b6a05:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t31));
     *out_eax = t31;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101b4c20u)(t31);
+    t32 = (uint32_t)(uintptr_t)(FsTextBuffer_append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), t31, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8aacu), edi, edx, 0u, &pnx_callee_ecx));
     t33 = machine_edx;
     if ((int32_t)(edi + 1u) < (int32_t)ebx)
     {
@@ -494,7 +496,7 @@ E_101b6a88:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101abc50u)((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edi);
+    FsPhraseConstructor_FsPhraseConstructor_addString(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)(self + 0x7e30u), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edi, af, cf, in_df, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self + 0x7e30u), edi, edx, in_esi, of, pf, sf, zf, in_ebp, ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     *out_ebx = xi_ld32(pnx_sp0 + (-36));
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));
@@ -530,7 +532,7 @@ E_101b6acb:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101abc50u)((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edi);
+    FsPhraseConstructor_FsPhraseConstructor_addString(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)(self + 0x7e30u), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), edi, af, cf, in_df, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self + 0x7e30u), edi, edx, in_esi, of, pf, sf, zf, in_ebp, ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     *out_ebx = xi_ld32(pnx_sp0 + (-36));
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));

@@ -12,6 +12,7 @@
 #include "gcZone_do_gcZone_set_pending_zone_id_inner_step_101039a0.h"
 #include "gcZone_set_pending_zone_id_100fa940.h"
 #include "ntGameTimeGet_101039e0.h"
+#include "ntSysChatPrint_wrapper_100fb6f0.h"
 #include "packet_byte_to_radians_100dd990.h"
 
 uint32_t gcZone_do_gcZone_set_pending_zone_id(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -835,7 +836,7 @@ E_100fae35:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-        t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100fb6f0u)(ebx);
+        t42 = (ntSysChatPrint_wrapper(ecx, ebx, 0u, 0u, 0u, eax, 0u, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u), 0u);
         t43 = in_ecx;
         t44 = machine_edx;
         eax = t42;

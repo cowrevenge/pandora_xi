@@ -66,7 +66,7 @@ E_1022aef1:
                     t4 = (CTkSocial_fn_10153ff0(t1, t2, t3, &pnx_callee_eax), 0u);
                     t5 = in_edx;
                     *out_edx = t5;
-                    t6 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t4), xi_ld32(pnx_sp0 + (-28)), (uint32_t)0, eax, t4, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
+                    t6 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t4), xi_ld32(pnx_sp0 + (-28)), eax, t4, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
                     t7 = in_edx;
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(t6 + 1u));
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_shape_sheet_create_1011e0b0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkMenuMng_fn_10126480_10126480.h"
 #include "NetCellFont_ClearWords_10126320.h"
 #include "menu_do_GetHeadPosition_1011e2f0.h"
 #include "menu_shape_sheet_create_step_ClearWords_1011e2d0.h"
@@ -173,7 +174,7 @@ E_1011e0fe:
     xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(t14));
     *out_edx = esi + 4u;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10126480u)(esi);
+    (CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)(self + 4u), esi, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     edx = t15;
 E_1011e137:

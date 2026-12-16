@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d8c60.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "net_do_wraps_do_do_FFWCaInitQueryInfo_shared_step_100d8c60.h"
+#include "FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step_101041e0.h"
 
 uint32_t net_do_wraps_do_do_FFWCaInitQueryInfo_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -104,7 +105,7 @@ E_100d8c98:
                 xi_st16(XI_PTR(unsigned char *, arg1) + (1162), (uint16_t)(0u));
                 *out_eax = eax;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-                t6 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101041e0u)(t4, arg1 + 0x48cu);
+                t6 = (FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(t4, arg1 + 0x48cu, 0u, 0u, 0u, 0u, ebx, ecx, edi, edx, esi, 0u, 0u, 0u, 0u), 0u);
                 eax = t6;
                 ebx = t4;
 E_100d8cd2:

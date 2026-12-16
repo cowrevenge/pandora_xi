@@ -7,6 +7,7 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a_101d7600.h"
+#include "YkWndItem_Close_101f2600.h"
 #include "auction_do_send_0x04E_auc_b_100dfad0.h"
 
 void PriceYnCallBack_do_Close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -63,7 +64,7 @@ uint32_t eax;
     t7 = auction_do_send_0x04E_auc_b(eax, t5, t6, t4, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t8 = machine_edx;
     *out_edx = t8;
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x101f2600u)();
+    t9 = (YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, edx, 0u, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     eax = t9;
     edx = t10;
@@ -94,7 +95,7 @@ L_101d7555: ;
     if ((int32_t)eax >= 0) goto L_101d7566;
 L_101d7559: ;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x6du, 0u, edx, 0x6du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x6du, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x6du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
 L_101d7566: ;
     t11 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (8));
     *out_eax = t11;

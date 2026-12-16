@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10115d50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ntTcpDLLStatus_10115d50.h"
+#include "debug_print_md5_10116d30.h"
 #include "ntTcpDLLStatus_inner_step_10116520.h"
 #include "operator_delete_10311bf0.h"
 #include "perror_fragment_wrapper_e_1026dbaf.h"
@@ -10,6 +11,7 @@ uint32_t ntTcpDLLStatus(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, 
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
@@ -760,7 +762,7 @@ E_1011613f:
     *out_eax = t45;
     *out_edx = t46;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    t48 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10116d30u)(edi, t45);
+    t48 = debug_print_md5(edi, t45, eax, 0u, ecx, edx, esi, &pnx_callee_ecx);
     t49 = machine_edx;
     xi_st32(XI_PTR(unsigned char *, edi) + (312), (uint32_t)(t48));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));

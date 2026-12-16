@@ -5,6 +5,7 @@
 #include "CTkMenuCtrlData_RePosition_10119110.h"
 #include "CTkMenuMng_fn_10160290_10160290.h"
 #include "CTkMenuMng_fn_101602c0_101602c0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CIwRaceMenuSubB_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
@@ -67,7 +68,7 @@ double d13;
     t8 = (XI_GLOBAL(uint32_t, 0x106218b4u));
     d9 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)(int32_t)t6));
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     CTkMenuMng_fn_101602c0(XI_CAST(struct CTkMenuMng *, 0x10621838u), 1u, &pnx_callee_st, &pnx_callee_top, 0u);
@@ -80,7 +81,7 @@ double d13;
     *out_edx = t14;
     d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)(int32_t)t14) + (double)(int32_t)t15);
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t17 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t17));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));

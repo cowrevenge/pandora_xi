@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "QfInvert_1027afd0.h"
 #include "SqQuat_SetIdentity_1027ae70.h"
+#include "Sq_PrintFloat4Indented_1027b4a0.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t QfInvert(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -70,7 +71,7 @@ L_1027b03e: ;
     *out_ecx = t14;
     *out_edx = t15;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1027b4a0u)(arg1, 0u, 0u);
+    t16 = (Sq_PrintFloat4Indented(0u, XI_CAST(unsigned char *, arg1), 0u, 0u, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t17 = in_ecx;
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));

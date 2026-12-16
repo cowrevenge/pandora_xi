@@ -6,6 +6,7 @@
 #include "Generator_ClearSubobjectOrSetFlag_10053890.h"
 #include "ResourceIter_FindNext_100745c0.h"
 #include "ResourceIter_Start_10074310.h"
+#include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
 #include "YmGenerater_Stop_100538e0.h"
 #include "YmResourceFile_fn_10073b20_10073b20.h"
 #include "YmResource_AddRef_10071e90.h"
@@ -216,7 +217,7 @@ L_10053abc: ;
     *out_ebp = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t13 = (uint32_t)(uintptr_t)(YmGenerater_Stop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, eax, in_ebp, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t13 = (uint32_t)(uintptr_t)(YmGenerater_Stop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, eax, in_ebp, ebx, (uint32_t)(uintptr_t)(self), edi, machine_edx, esi, in_fswx, eax, in_ebp, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     t14 = machine_edx;
     eax = t13;
     edx = t14;
@@ -241,7 +242,7 @@ L_10053ad5: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x1003b700u)();
+    t15 = YmAttachments_YmAttachments_GetTarget(XI_CAST(struct YmAttachments *, esi + 0x30u), edx, edx, &pnx_callee_edx);
     t16 = machine_edx;
     if (t15 == 0u)
     {
@@ -255,7 +256,7 @@ L_10053ad5: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-    t17 = ((uint32_t (*)(void))(uintptr_t)0x1003b700u)();
+    t17 = YmAttachments_YmAttachments_GetTarget(XI_CAST(struct YmAttachments *, edi), edx, edx, &pnx_callee_edx);
     t18 = machine_edx;
     if (t17 != arg2)
     {
@@ -326,7 +327,7 @@ L_10053b58: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg4));
     *out_ebp = (uint32_t)(uintptr_t)(self);
     *out_edx = t26;
-    t27 = YmGenerater_Stop(0u, XI_CAST(unsigned char *, esi), arg4, arg4, in_ebp, ebx, esi, edi, machine_edx, esi, arg4, in_ebp, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t27 = YmGenerater_Stop(0u, XI_CAST(unsigned char *, esi), arg4, arg4, in_ebp, ebx, esi, edi, machine_edx, esi, in_fswx, arg4, in_ebp, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t28 = machine_edx;
     t29 = in_cf;
     t30 = in_pf;
@@ -488,7 +489,7 @@ L_10053c38: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg4));
     *out_ebp = arg4;
     *out_edx = t55;
-    t56 = YmGenerater_Stop(0u, XI_CAST(unsigned char *, esi), arg4, t54, in_ebp, ebx, esi, edi, machine_edx, esi, t54, in_ebp, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t56 = YmGenerater_Stop(0u, XI_CAST(unsigned char *, esi), arg4, t54, in_ebp, ebx, esi, edi, machine_edx, esi, in_fswx, t54, in_ebp, edi, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t57 = machine_edx;
     t58 = in_cf;
     t59 = in_pf;

@@ -91,7 +91,14 @@ def installed_files():
 
 def callers_of(entries, processed):
     """installed rows that CALL one of `entries` by a name that entry owns (registry name, or the on-disk stem:
-    a renamed unit can leave the old spelling in a caller). One walk, one compiled alternation."""
+    a renamed unit can leave the old spelling in a caller). One walk, one compiled alternation.
+
+    `processed` is only a hint, not a veto: a row rendered early in the batch must be allowed to render AGAIN
+    if one of its callees changed afterwards. The whole-tree build proved this the hard way - excluding
+    processed rows left 38 callers with `too few arguments to function call` after the pass-202 release,
+    because they had already been rendered against the old header. A row may be re-rendered while it is under
+    RENDER_MAX; the round cap bounds the total.
+    """
     if not entries:
         return []
     nset = set()
@@ -107,12 +114,19 @@ def callers_of(entries, processed):
     if not nset:
         print('  %d changed callees have no name a caller could use' % len(entries))
         return []
-    hit = re.compile(r'(?<![\w])(%s)\s*\(' % '|'.join(re.escape(n) for n in sorted(nset)))
+    # one cheap call-token pattern + a SET intersection, never an alternation of thousands of names
+    # (that shape cost 40 minutes of CPU with no output in pass 199)
+    calltok = re.compile(r'(?<![\w])([A-Za-z_]\w*)\s*\(')
     out = []
     for e, _p, text in FILES:
-        if e is None or e in entries or e in processed:
+        if e is None:
             continue
-        if hit.search(text):
+        # a unit can be a callee AND a caller; excluding the batch's own entries left 12 rows with
+        # `too few arguments` after the release, because they were never rendered as callers. Re-rendering is
+        # idempotent, and RENDER_COUNT/rounds bound it.
+        if e in processed and RENDER_COUNT.get(e, 0) >= RENDER_MAX:
+            continue
+        if set(calltok.findall(text)) & nset:
             out.append(e)
     return sorted(set(out))
 
@@ -121,19 +135,25 @@ reshipped, listed = [], []
 NEW_HAZ = []
 PROCESSED = set()
 CHANGED = set()
+# A row may be rendered more than once: it can be rendered before one of its callees changes, and then it must
+# be rendered AGAIN or the tree keeps a stale call (measured: 38 `too few arguments` after the pass-202 release).
+# Bounded, so a cycle cannot make this run forever.
+RENDER_MAX = int(os.environ.get('RENDER_MAX', '3'))
+RENDER_COUNT = {}
 QUEUE = list(ENTRIES)
 ROUNDS = 0
 FILES = installed_files()
 
-while QUEUE and ROUNDS < 6:
+while QUEUE and ROUNDS < 10:
     if ROUNDS:
         print('\n--- caller round %d: %d installed caller rows must follow the new signatures ---'
               % (ROUNDS, len(QUEUE)), flush=True)
     batch, QUEUE = QUEUE, []
     for e in batch:
-        if e in PROCESSED:
+        if RENDER_COUNT.get(e, 0) >= RENDER_MAX:
             continue
         PROCESSED.add(e)
+        RENDER_COUNT[e] = RENDER_COUNT.get(e, 0) + 1
         text = vendor(e)
         if not text:
             listed.append((e, 'no lift'))

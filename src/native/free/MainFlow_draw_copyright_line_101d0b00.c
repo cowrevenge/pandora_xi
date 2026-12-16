@@ -4,6 +4,8 @@
 #include "CAcc_fn_10009e00_10009e00.h"
 #include "CTkMenuMng_CTkMenuMng_IsHideMode_10160700.h"
 #include "draw_string_right_101c9b50.h"
+#include "format_copyright_line_101d0c40.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void MainFlow_draw_copyright_line(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -103,7 +105,7 @@ L_101d0bbb: ;
                         t14 = (XI_GLOBAL(uint32_t, 0x106218b8u));
                         t15 = (XI_GLOBAL(uint32_t, 0x106218b4u));
                         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-36)));
-                        t16 = ((uint32_t (*)(void))(uintptr_t)0x101d0c40u)();
+                        t16 = (format_copyright_line(eax, 0u, t15, edx, 0u, &pnx_callee_eax), 0u);
                         t17 = machine_edx;
                         t18 = (uint32_t)(int16_t)(t12 - t13);
                         xi_st32(pnx_sp0 + (-4), (uint32_t)(t18));
@@ -112,7 +114,7 @@ L_101d0bbb: ;
                         d19 = xi_fr(pnx_fcw, (double)(int32_t)t18 - xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) * (double)(XI_GLOBAL(uint32_t, 0x10329fd8u))));
                         xi_fpush(pnx_st, pnx_top, d19);
                         xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
-                        t20 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                        t20 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                         t21 = in_ecx;
                         t22 = (uint32_t)(int16_t)(t14 - t15);
                         xi_st32(pnx_sp0 + (-4), (uint32_t)(t22));
@@ -122,7 +124,7 @@ L_101d0bbb: ;
                         d23 = xi_fr(pnx_fcw, (double)(int32_t)t22 - xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) * (double)(XI_GLOBAL(uint32_t, 0x1032a1acu))));
                         xi_fpush(pnx_st, pnx_top, d23);
                         xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
-                        t24 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                        t24 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                         t25 = in_ecx;
                         t26 = machine_edx;
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(t24));

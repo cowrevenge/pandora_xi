@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f8d50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_fn_101f8d50_101f8d50.h"
+#include "YkWndMapMain_AddMark_iiss_101f8cf0.h"
 
 void YkWndMapMain_fn_101f8d50(uint32_t pnx_entry, struct YkWndMapMain *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_esi)
 {
@@ -49,7 +50,7 @@ E_101f8d77:
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f8cf0u)(arg1, arg2, t4, t3);
+        (YkWndMapMain_AddMark_iiss((uint32_t)(uintptr_t)(self), arg1, arg2, t4, t3, eax, 0u), 0u);
         loc_4 = xi_ld32(pnx_sp0 + (-4));
     }
 E_101f8d95:

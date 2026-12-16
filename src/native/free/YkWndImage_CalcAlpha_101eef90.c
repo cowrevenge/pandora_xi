@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndImage_CalcAlpha_101eef90.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkWndImage_CalcAlpha(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -69,7 +71,7 @@ double d13;
     d7 = xi_fpop(pnx_st, pnx_top);
     d8 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)(int32_t)t3));
     xi_fpush(pnx_st, pnx_top, d8);
-    t9 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     if ((int32_t)t9 >= 0)
     {
         eax = t9;
@@ -91,7 +93,7 @@ L_101ef008: ;
     *out_ecx = t11;
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)(XI_GLOBAL(uint32_t, 0x1033a058u))) + (double)(int32_t)arg_0x4);
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t16 = in_ecx;
     if ((int32_t)t15 <= 128)
     {
@@ -131,7 +133,7 @@ L_101ef05f: ;
     d21 = xi_fpop(pnx_st, pnx_top);
     d22 = xi_fr(pnx_fcw, (double)arg_0x4 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d21 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * (double)(XI_GLOBAL(uint32_t, 0x1033a058u))));
     xi_fpush(pnx_st, pnx_top, d22);
-    t23 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t23 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     if ((int32_t)t23 >= 0)
     {
         eax = t23;

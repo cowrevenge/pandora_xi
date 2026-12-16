@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "module_do_qsort_100fde80.h"
 #include "fn_103156f3_103156f3.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "module_do_qsort_inner_step_100fddf0.h"
 #include "module_do_qsort_shared_step_100fde50.h"
 
@@ -14,6 +15,8 @@ void module_do_qsort(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -77,7 +80,7 @@ L_100fde9d: ;
                 d6 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(esi, 0u) / (double)(int32_t)eax);
                 xi_fpush(pnx_st, pnx_top, d6);
                 xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-32)));
-                t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+                t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
                 t8 = in_ecx;
                 t9 = machine_edx;
                 xi_st32(XI_PTR(unsigned char *, arg1 + ebx * 8u + 4u), (uint32_t)(t7));

@@ -25,7 +25,7 @@ uint32_t eax;
         eax = eax + 1u;
         edx = 1u;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = in_ebx;
 L_100a3ff5: ;
     if (edx != 0u)

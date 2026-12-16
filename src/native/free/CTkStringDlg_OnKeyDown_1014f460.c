@@ -27,7 +27,7 @@ uint32_t eax;
         *out_eax = t6;
         *out_edx = t5;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)((CTkStringDlg_SendOpe((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t6, t5, edx, 0u, 0u, edx, t6, t5, &pnx_callee_edx), 0u));
+    t7 = (uint32_t)(uintptr_t)((CTkStringDlg_SendOpe((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t6, t5, 0u, (uint32_t)(uintptr_t)(self), 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, t6, t5, &pnx_callee_edx), 0u));
         t8 = machine_edx;
         eax = t7;
         edx = t8;

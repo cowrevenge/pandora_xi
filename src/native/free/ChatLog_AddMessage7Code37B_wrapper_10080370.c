@@ -11,7 +11,7 @@ void ChatLog_AddMessage7Code37B_wrapper(uint32_t in_eax, uint32_t in_ecx, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 158u, 158u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, in_ecx), in_edx, in_eax, 158u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 158u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkCmdBefriend(uint32_t arg2, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+void YkCmdBefriend(uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);

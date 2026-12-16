@@ -2,7 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmdIOWriteSkeletonShapes_1028d370.h"
 #include "SqmdModel_FindItemName_10279bc0.h"
+#include "SqmdModel_GetItemNameKind3_10279b60.h"
 #include "fn_10314d95_10314d95.h"
+#include "sqmdIOWriteShadowFlags_1028cf60.h"
+#include "sqmdModel_GetShaderName_10279b40.h"
 
 void sqmdIOWriteSkeletonShapes(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -182,7 +185,7 @@ E_1028d3fc:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-                t9 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b60u)(arg1, edi);
+                t9 = (SqmdModel_GetItemNameKind3(arg1, edi, eax, ecx, edx, esi), 0u);
                 t10 = in_ecx;
                 t11 = machine_edx;
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
@@ -198,7 +201,7 @@ E_1028d3fc:
                 *out_edx = t13;
                 t14 = xi_ld32(XI_PTR(unsigned char *, arg1) + (152));
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
-                t15 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b40u)(arg1, t13);
+                t15 = (sqmdModel_GetShaderName(arg1, t13, eax, ecx, edx, esi), 0u);
                 t16 = in_ecx;
                 t17 = machine_edx;
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(t9));
@@ -255,7 +258,7 @@ E_1028d3fc:
                 *out_ecx = t30;
                 *out_edx = t31;
                 xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-48)));
-                t32 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x1028cf60u)(arg1, esi, edi);
+                t32 = (sqmdIOWriteShadowFlags(arg1, esi, edi, 0u, ebp, ecx, edi, edx, esi, &pnx_callee_ecx), 0u);
                 t33 = in_ecx;
                 t34 = machine_edx;
                 xi_st32(pnx_sp0 + (-64), (uint32_t)(0x103b3238u));

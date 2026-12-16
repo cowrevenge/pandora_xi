@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022cf30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CheckUse_i_1022cf30.h"
+#include "Acter_NoneOfIdsInTable_shared_step_1021e670.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
 #include "CheckUse_i_inner_step_10102050.h"
 #include "CheckUse_i_shared_step_10101d00.h"
@@ -395,7 +396,7 @@ E_1022d105:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t42 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x1e5u);
+    t42 = Acter_NoneOfIdsInTable_shared_step(0x1e5u);
     t43 = in_ecx;
     t44 = machine_edx;
     if ((uint8_t)t42 != 1u)
@@ -415,7 +416,7 @@ L_1022d11c: ;
 E_1022d11c:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t45 = ((uint32_t (*)(uint32_t))(uintptr_t)0x1021e670u)(0x1f9u);
+    t45 = Acter_NoneOfIdsInTable_shared_step(0x1f9u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

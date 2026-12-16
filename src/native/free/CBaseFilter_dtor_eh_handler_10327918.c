@@ -3,12 +3,9 @@
 #include "CBaseFilter_dtor_eh_handler_10327918.h"
 #include "free_CxxFrameHandler_10316337_10316337.h"
 
-void CBaseFilter_dtor_eh_handler(unsigned char *self, uint32_t in_edx)
+void CBaseFilter_dtor_eh_handler(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10)
 {
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
-free_CxxFrameHandler_10316337((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (12))), 0x1034bb58u, in_edx, 0x1034bb58u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (16))), &pnx_callee_df, &pnx_callee_eax); return; return;
+free_CxxFrameHandler_10316337((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, arg_0xc, 0x1034bb58u, 0u, 0u, 0u, in_edx, 0u, 0u, 0x1034bb58u, arg_0x10, &pnx_callee_df, &pnx_callee_eax); return; return;
 }

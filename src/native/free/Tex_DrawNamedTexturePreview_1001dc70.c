@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001dc70.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Tex_DrawNamedTexturePreview_1001dc70.h"
+#include "Font_QueueText_100384b0.h"
 #include "TexMgr_FindByName_1003aea0.h"
 #include "Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP_1001dd00.h"
 #include "Util_Copy16Bytes_10039810.h"
@@ -65,7 +66,7 @@ double d12;
         xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x100384b0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), arg1, arg2, 0u);
+        (Font_QueueText((uint32_t)(uintptr_t)(pnx_sp0 + (-20)), arg1, arg2, 0u, 0u), 0u);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (64)) == 0u)
         {
             esi = xi_ld32(XI_PTR(unsigned char *, esi) + (68));

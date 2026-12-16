@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10298730.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqimImage_in_file_sqimImage_c_10298730.h"
+#include "SqimImage_do_mdlview_printf_to_output_102a64a0.h"
 #include "fclose_wrapper_102a8e50.h"
+#include "game_in_file_sqimImageSGI_b_102a8760.h"
+#include "game_in_file_sqimImageTIFF_a_102a76c0.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
+#include "sqimImageTIFFRead_102a6fa0.h"
+#include "sqimTM2LoadFile_102a64f0.h"
 
 uint32_t SqimImage_in_file_sqimImage_c(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -130,7 +135,7 @@ E_1029874e:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t5 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a8760u)(esi, ebp);
+        t5 = game_in_file_sqimImageSGI_b(XI_CAST(unsigned char *, ecx), esi, ebp, 0u, ebp, ebx, ecx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t6 = in_ecx;
         t7 = machine_edx;
         eax = t5;
@@ -180,7 +185,7 @@ E_10298788:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a64a0u)(ebp);
+    t11 = SqimImage_do_mdlview_printf_to_output(XI_CAST(unsigned char *, ecx), ebp, af, cf, 0u, ebx, ecx, edi, edx, esi, of, pf, sf, zf, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = in_ecx;
     t13 = machine_edx;
     eax = t11;
@@ -227,7 +232,7 @@ E_102987c6:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t16 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a64f0u)(esi, ebp);
+        t16 = sqimTM2LoadFile(0u, XI_CAST(unsigned char *, ecx), esi, ebp, cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, edx, esi, ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t17 = in_ecx;
         t18 = machine_edx;
         eax = t16;
@@ -240,7 +245,7 @@ E_102987d4:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x102a76c0u)(ebp);
+    t19 = game_in_file_sqimImageTIFF_a(XI_CAST(unsigned char *, ecx), ebp, af, cf, 0u, eax, ecx, edi, edx, esi, of, pf, sf, zf, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     t20 = in_ecx;
     t21 = machine_edx;
     eax = t19;
@@ -286,7 +291,7 @@ E_10298812:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t24 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102a6fa0u)(esi, ebp);
+        t24 = sqimImageTIFFRead(0u, XI_CAST(unsigned char *, ecx), esi, ebp, cf, in_df, eax, ebp, ebx, ecx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, edx, esi, ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t25 = machine_edx;
         eax = t24;
         edx = t25;

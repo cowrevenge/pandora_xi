@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x05A_motionmes_100a06e0.h"
 #include "KaMenuBuff_fn_10193890_10193890.h"
+#include "SearthPcNameIndex_100a1770.h"
 #include "XiAtelBuff_CheckReadMotion_shared_step_10095820.h"
+#include "XiAtelBuff_fn_10095790_10095790.h"
 #include "XiEvent_CreateAndAddIfListNotEmpty_100ad660.h"
 #include "battle_message_dispatch_by_kind_100964a0.h"
 #include "battle_message_find_pc_name_index_100a1a00.h"
@@ -368,7 +370,7 @@ E_100a07ff:
     *out_eax = t18;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-56)));
-    t20 = ((uint32_t (*)(uint32_t))(uintptr_t)0x100a1770u)(t19);
+    t20 = SearthPcNameIndex(XI_CAST(unsigned char *, t19), t19, t19, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t21 = in_ecx;
     t22 = machine_edx;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t20));
@@ -443,7 +445,7 @@ E_100a08a4:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-52)));
-        t32 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10095790u)(edi);
+        t32 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), edi);
         t33 = in_ecx;
         t34 = machine_edx;
         if ((uint8_t)t32 != 0u)

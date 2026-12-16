@@ -40,7 +40,7 @@ uint32_t eax;
 E_10305300:
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (392))) + (24)) != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebx = arg_0x4;
         esi = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (392));

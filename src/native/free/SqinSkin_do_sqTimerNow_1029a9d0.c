@@ -2,10 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqinSkin_do_sqTimerNow_1029a9d0.h"
 #include "SqVec_Normalize_10274910.h"
+#include "SqinSkin_ReleaseIfHasData_1029a710.h"
 #include "SqinSkin_do_sqTimerNow_inner_step_1029a130.h"
+#include "sqTimerNow_102750b0.h"
 
 void SqinSkin_do_sqTimerNow(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -77,7 +80,7 @@ E_1029a9d0:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-72)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+    t1 = (uint32_t)(uintptr_t)(sqTimerNow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     t2 = in_ecx;
     t3 = machine_edx;
     eax = t1;
@@ -116,7 +119,7 @@ E_1029a9f3:
 E_1029a9fa:
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
                 xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-                ((uint32_t (*)(uint32_t))(uintptr_t)0x1029a710u)(arg1);
+                SqinSkin_ReleaseIfHasData(arg1, cf, 0u, in_eax, 0u, ebx, in_ecx, edi, edx, esi, of, pf, sf, zf);
                 t4 = machine_edx;
                 edx = t4;
 E_1029aa00:
@@ -244,7 +247,7 @@ E_1029aa77:
 E_1029aa82:
             *out_eax = eax;
             xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-76)));
-            t15 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+            t15 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
             t16 = machine_edx;
             eax = t15;
             edx = t16;

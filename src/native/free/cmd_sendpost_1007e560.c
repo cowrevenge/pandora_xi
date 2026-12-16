@@ -6,6 +6,7 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "SendReq_Post_Delivery_Control_100f7fa0.h"
 #include "TargetMenu_GetByteAE_10160c80.h"
+#include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "gm_debug_prefix_wrapper_10097b40.h"
 #include "mog_house_visiting_owner_get_100f9600.h"
 #include "ntGameTimeGet_101039e0.h"
@@ -14,6 +15,8 @@
 uint32_t cmd_sendpost(unsigned char *self, uint32_t arg3, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -94,14 +97,14 @@ L_1007e58e: ;
     edx = t10;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbcu, 0u, edx, 0xbcu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xbcu, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0xbcu, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t11 = machine_edx;
     *out_edx = t11;
     return -arg3;
 L_1007e5b8: ;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x101cc0d0u)(0x44u, 0u);
+    t12 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, in_ecx), 0x44u, 0u, eax, 0u, in_ecx, edx, edx, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     if ((uint8_t)t12 == 0u)

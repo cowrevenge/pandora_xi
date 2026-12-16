@@ -5,6 +5,7 @@
 #include "YkFurniture_CanBePut_101cebf0.h"
 #include "YkFurniture_TargettingColorAnm_101ce900.h"
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t YkFurniture_TargettingColorAnm(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -65,7 +66,7 @@ double d7;
     d7 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t6;
     xi_fpush(pnx_st, pnx_top, d7);
-    t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t9 = machine_edx;
     t10 = xi_ld16(self + (38));
     xi_st16(self + (36), (uint16_t)((uint16_t)(xi_ld16(self + (36)) + (uint16_t)((uint16_t)t8 * t10))));

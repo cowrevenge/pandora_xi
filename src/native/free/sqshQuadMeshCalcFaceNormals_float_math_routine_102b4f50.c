@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b4f50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshQuadMeshCalcFaceNormals_float_math_routine_102b4f50.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, float arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[148];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 108;
@@ -69,7 +73,7 @@ double d1;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-56)));
-        t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t6 = in_ecx;
         t7 = machine_edx;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t5));
@@ -87,7 +91,7 @@ double d1;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t2 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t2 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t3 = in_ecx;
         t4 = machine_edx;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t2 - 1u));
@@ -106,7 +110,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t12 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t12 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t13 = in_ecx;
         t14 = machine_edx;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t12));
@@ -124,7 +128,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t9 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t9 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t10 = in_ecx;
         t11 = machine_edx;
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t9 - 1u));
@@ -143,7 +147,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t19 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t19 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t20 = in_ecx;
         t21 = machine_edx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t19));
@@ -161,7 +165,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t17 = in_ecx;
         t18 = machine_edx;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t16 - 1u));
@@ -179,7 +183,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t25 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t25 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t26 = machine_edx;
         edx = t26;
         ebx = t25;
@@ -191,7 +195,7 @@ double d1;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
         xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-56)));
-        t23 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t23 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t24 = machine_edx;
         edx = t24;
         ebx = t23 - 1u;

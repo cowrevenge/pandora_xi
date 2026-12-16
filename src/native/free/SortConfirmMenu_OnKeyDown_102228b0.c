@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102228b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SortConfirmMenu_OnKeyDown_102228b0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
 void SortConfirmMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
@@ -53,7 +54,7 @@ E_102228c7:
     *out_eax = eax;
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1013a320u)(esi, 1u);
+    t1 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
     t2 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t2;

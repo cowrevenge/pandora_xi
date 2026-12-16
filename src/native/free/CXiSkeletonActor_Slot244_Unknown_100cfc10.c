@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_Slot244_Unknown_100cfc10.h"
 #include "KzObject_GetPos_10027cf0.h"
+#include "KzObject_fn_10027d10_10027d10.h"
 #include "Mat4_TransformCoordInPlace_10028320.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
@@ -145,7 +146,7 @@ E_100cfc10:
     t12 = machine_edx;
     xi_st32(pnx_sp0 + (-224), (uint32_t)(arg3));
     *out_eax = arg3;
-    t13 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10027d10u)(arg3);
+    t13 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-88))), arg3, 0u, edi, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-224), (uint32_t)(0u));
     *out_edx = xi_ld32(self + (0));
     t14 = xi_ld32(self + (0));

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10252ce0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StTrigger_ProcessOpcodesUpToTime_10252ce0.h"
+#include "SoundVolume_CreateSoundElem_10037020.h"
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "SqsSePlay_10072290.h"
 #include "fn_10312031_10312031.h"
@@ -396,7 +397,7 @@ E_10252de6:
     *out_eax = eax;
     *out_edx = 0u;
     xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t16 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10037020u)(arg4, 0x40400000u, 0x41a00000u, 0x44000000u, 0x42800000u, 0u, 0u, 0x7fu);
+    t16 = (SoundVolume_CreateSoundElem(ecx, XI_CAST(uint32_t *, arg4), 0x40400000u, 0x41a00000u, 0x44000000u, 0x42800000u, 0u, 0u, 0x7fu, eax, ecx, edi, edx, esi), 0u);
     t17 = in_ecx;
     t18 = in_edx;
     eax = t16;

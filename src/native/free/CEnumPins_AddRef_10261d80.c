@@ -10,5 +10,5 @@ void CEnumPins_AddRef(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4)
 uint32_t t1;
     t1 = arg_0x4 + 0x14u;
     arg_0x4 = (uint32_t)(t1);
-    return;
+    ((void (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329198u))))(t1, (uint32_t)(uintptr_t)(self), in_edx); return;
 }

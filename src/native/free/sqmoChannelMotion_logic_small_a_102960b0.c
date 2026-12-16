@@ -3,7 +3,7 @@
 #include "sqmoChannelMotion_logic_small_a_102960b0.h"
 #include "SqgxVertexShaderRelease_compute_indirect_a_10284f60.h"
 
-uint32_t sqmoChannelMotion_logic_small_a(uint32_t sp0, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmoChannelMotion_logic_small_a(uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char pnx_frame[72];

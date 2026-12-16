@@ -4,7 +4,9 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndMapList_EnableEdit_101fbd90.h"
+#include "YkWndMapMain_AddMark_iiss_101f8cf0.h"
 #include "YkWndMapMain_YkWndMapMain_end_marker_edit_101f8b00.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkWndMapMain_YkWndMapMain_edit_mark_input(struct YkWndMapMain *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -101,7 +103,7 @@ double d14;
             d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u))) * d8) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
             xi_fpush(pnx_st, pnx_top, d9);
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t11 = in_ecx;
             t12 = machine_edx;
             t13 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x1e);
@@ -109,14 +111,14 @@ double d14;
             *out_edx = t12;
             d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d8) + (double)(self->field_0x28)) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
             xi_fpush(pnx_st, pnx_top, d14);
-            t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t16 = machine_edx;
             t17 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x1c);
             arg_0x4 = (uint32_t)(t17);
             d18 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d8) + (double)(self->field_0x24)) + (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
             xi_fpush(pnx_st, pnx_top, d18);
             xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-            t19 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t19 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t20 = xi_ld32(XI_PTR(unsigned char *, ebp) + (20));
             *out_ebx = ebx;
             *out_edi = t10;
@@ -124,7 +126,7 @@ double d14;
             *out_eax = t10 + t19;
             *out_edx = t20;
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            t21 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f8cf0u)(0u, t20, t10 + t19, t10 + t15);
+            t21 = (YkWndMapMain_AddMark_iiss((uint32_t)(uintptr_t)(self), 0u, t20, t10 + t19, t10 + t15, eax, edx), 0u);
             t22 = machine_edx;
             *out_edx = t22;
             t23 = (XI_GLOBAL(uint32_t, 0x1066388cu));
@@ -168,14 +170,14 @@ double d14;
     d33 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x10329a08u)));
     xi_fpush(pnx_st, pnx_top, d33);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t34 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t34 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t35 = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
     t36 = (XI_GLOBAL(uint32_t, 0x106218b8u));
     t37 = (XI_GLOBAL(uint32_t, 0x106218b4u));
     arg_0x4 = (uint32_t)(t35);
     d38 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(uint32_t, 0x1032ac88u))) * (double)(XI_GLOBAL(uint32_t, 0x10331390u)));
     xi_fpush(pnx_st, pnx_top, d38);
-    t39 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t39 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     self->field_0x1e = (uint16_t)((uint16_t)t34);
 ;
     self->field_0x1c = (uint16_t)((uint16_t)t39);

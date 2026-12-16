@@ -1,9 +1,18 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c3e9e.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "inflate_102c3e9e.h"
+#include "inflate_blocks_102c71e6.h"
+#include "inflate_blocks_reset_102c70f0.h"
 
 uint32_t inflate(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[92];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 52;
@@ -253,7 +262,7 @@ E_102c3fb4:
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c71e6u)(t4, esi, ebx, in_edi);
+    t5 = (inflate_blocks(t4, esi, ebx, in_edi, ebx, in_ecx, 0u, edx, esi, 0u, 0u, 0u, 0u, ebx, 0u, edx, esi, t4, esi, ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t6 = machine_edx;
     if (t5 != 0xfffffffdu)
     {
@@ -281,7 +290,7 @@ E_102c3fe9:
     t8 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (28))) + (20));
     t9 = arg_0x8;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c70f0u)(t8, esi, t7, in_edi, in_esi);
+    (inflate_blocks_reset(XI_CAST(unsigned char *, t7), t8, esi, t7, in_eax, 0u, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
     t10 = machine_edx;
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (28))) + (12)) == 0u)
     {

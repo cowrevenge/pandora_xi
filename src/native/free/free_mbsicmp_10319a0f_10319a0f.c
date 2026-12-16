@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_mbsicmp_10319a0f_10319a0f.h"
 #include "free_lock_1031d016_1031d016.h"
+#include "free_strcmpi_10314060_10314060.h"
 #include "free_unlock_1031d077_1031d077.h"
 
 uint32_t free_mbsicmp_10319a0f(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -192,7 +193,7 @@ E_10319a21:
         *out_eax = in_eax;
         xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
 
-        t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10314060u)(t3, t2);
+    t4 = (uint32_t)(uintptr_t)(free_strcmpi_10314060((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, t2, machine_eax, ebp, ebx, (uint32_t)(uintptr_t)(self), in_edx, esi, in_edx, &pnx_callee_edx));
         t5 = machine_edx;
         eax = t4;
         edx = t5;

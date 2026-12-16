@@ -406,6 +406,7 @@ E_102ecd21:
         *out_eax = eax;
         *out_edx = in_edx;
         xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-64)));
+
     t5 = (uint32_t)(uintptr_t)((CD3DXAssembler_UpdateDebugText(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
         t6 = in_ecx;
         t7 = machine_edx;
@@ -823,6 +824,7 @@ E_102ecf2d:
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
+
     t67 = (uint32_t)(uintptr_t)((CD3DXDwStack_Pop((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x74u), edi, &pnx_callee_eax), 0u));
         t68 = machine_edx;
         eax = t67;
@@ -873,6 +875,7 @@ E_102ed0d7:
                 *out_eax = eax;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-52)));
+
     t142 = (uint32_t)(uintptr_t)((CD3DXAssembler_Error(0u, (uint32_t)(uintptr_t)(self), 0x10346a70u, af, cf, in_df, eax, in_ebp, in_ebx, ecx, edi, edx, esi, of, pf, sf, zf, edi, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
                 t143 = machine_edx;
                 eax = t142;
@@ -1102,6 +1105,7 @@ E_102ed0b0:
                     *out_eax = eax;
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
+
     t132 = (uint32_t)(uintptr_t)(CD3DXSzStack_Push((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x84u), t131, 0u, eax, edi, edx, esi, edx));
                     t133 = in_ecx;
                     t134 = machine_edx;
@@ -1153,6 +1157,7 @@ E_102ed0f1:
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
+
     t147 = (uint32_t)(uintptr_t)(CD3DXSzStack_GenerateStringBuffer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x84u), t146, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x84u), edi, edx, esi, in_fs_base, in_ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t147;
 E_102ed0ff:
@@ -1178,6 +1183,7 @@ E_102ecf4f:
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-64)));
+
     t72 = (uint32_t)(uintptr_t)((CD3DXDwStack_Pop((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), edi, &pnx_callee_eax), 0u));
     t73 = machine_edx;
     eax = t72;

@@ -3,9 +3,13 @@
 #include "KaCompass_KaCompass_FlipTime_10220350.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "fn_10312090_10312090.h"
+#include "free_ftol_10311c6c_10311c6c.h"
+#include "map_format_grid_position_101f7600.h"
 
 uint32_t KaCompass_KaCompass_FlipTime(struct KaCompass *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -40,7 +44,7 @@ double d5;
     *out_edx = t4;
     d6 = xi_fr(pnx_fcw, (double)(float)(double)(int32_t)t1 - d5);
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t7 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t8 = in_ecx;
     t9 = machine_edx;
     self->field_0x10 = (uint8_t)((uint8_t)t7);
@@ -58,7 +62,7 @@ double d5;
 ;
     *out_ecx = (ecx & 0xffffff00u) | t10;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101f7600u)(1u);
+    t11 = map_format_grid_position(1u, eax, 0u, ecx, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     t12 = in_ecx;
     if (t11 != 0u)
     {

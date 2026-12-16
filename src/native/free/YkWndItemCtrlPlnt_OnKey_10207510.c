@@ -148,7 +148,7 @@ L_1020756f: ;
     *out_eax = eax;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t14 = (YkMyroom_StartMogAnm(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 1u, (XI_GLOBAL(uint32_t, 0x106631d4u)), edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t14 = (YkMyroom_StartMogAnm(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 1u, 0u, 0u, 0u, (XI_GLOBAL(uint32_t, 0x106631d4u)), edi, edx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t15 = machine_edx;
     eax = t14;
     edx = t15;

@@ -7,6 +7,7 @@
 #include "YkFurniture_ChangeMode_101ce1e0.h"
 #include "YkFurniture_ctor_101cd3b0.h"
 #include "YkFurniture_dtor_101cd900.h"
+#include "YkMyroom_YkMyroom_Locate_101d5e50.h"
 #include "YkMyroom_YkMyroom_place_furniture_by_item_101d4ba0.h"
 
 uint32_t YkMyroom_YkMyroom_delete_furniture_slot(uint32_t pnx_entry, struct YkMyroom *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -168,7 +169,7 @@ E_101d3b29:
             eax = t11;
 E_101d3b10:
             xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            t13 = YkFurniture_ctor(XI_CAST(unsigned char *, eax), arg1, arg2, ebx, arg4, eax, edi, machine_edx, esi, arg1, arg2, arg4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            t13 = YkFurniture_ctor(XI_CAST(unsigned char *, eax), arg1, arg2, ebx, arg4, eax, edi, machine_edx, esi, 0u, arg1, arg2, arg4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t14 = in_ecx;
             eax = t13;
             ecx = t14;
@@ -198,7 +199,7 @@ E_101d3b43:
         *out_edx = edx;
         t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t18 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101d5e50u)(t17);
+        t18 = (YkMyroom_YkMyroom_Locate(XI_PTRP(struct YkMyroom *, self), t17, edx, edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t19 = machine_edx;
         eax = t18;
         edx = t19;

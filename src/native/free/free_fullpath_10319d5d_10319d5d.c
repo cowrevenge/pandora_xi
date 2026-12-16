@@ -5,6 +5,7 @@
 #include "fn_10312fd6_10312fd6.h"
 #include "free_dosmaperr_10319c16_10319c16.h"
 #include "free_errno_10319c89_10319c89.h"
+#include "free_getcwd_10323cb9_10323cb9.h"
 
 uint32_t free_fullpath_10319d5d(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -209,7 +210,7 @@ E_10319df1:
     *out_ebx = arg2;
     *out_eax = in_eax;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t20 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10323cb9u)(arg1, t19);
+    t20 = (uint32_t)(uintptr_t)((free_getcwd_10323cb9(arg1, t19, machine_eax, 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, 0u, &pnx_callee_eax), 0u));
     t21 = machine_edx;
     eax = t20;
     edx = t21;

@@ -2,10 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMouse_OnMouseMove_10124640.h"
 #include "CTkMenuMng_GetHideMode_101606f0.h"
+#include "CTkMouse_SetDrawStatus_101252f0.h"
+#include "KO_MapLocation_fn_10009780_10009780.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkMouse_OnMouseMove(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMouse_OnMouseMove(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -65,7 +73,7 @@ L_1012466b: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t4 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10009780u)(1u);
+            t4 = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 1u, edx, edx, 1u, &pnx_callee_eax, &pnx_callee_edx), 0u);
             t5 = machine_edx;
             eax = t4;
             edx = t5;
@@ -73,7 +81,7 @@ L_1012466b: ;
         xi_st32(self + (72), (uint32_t)(0u));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t6 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101252f0u)(1u);
+    t6 = (uint32_t)(uintptr_t)((CTkMouse_SetDrawStatus(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, eax, in_ebx, (uint32_t)(uintptr_t)(self), edx, in_esi, in_ebx, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi), 0u));
         t7 = in_ecx;
         t8 = machine_edx;
         eax = t6;
@@ -86,7 +94,7 @@ L_1012468c: ;
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_fpush(pnx_st, pnx_top, (double)(int32_t)t9);
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = in_ecx;
     t12 = machine_edx;
     xi_st32(self + (4), (uint32_t)(t10 + xi_ld32(self + (4))));
@@ -94,7 +102,7 @@ L_1012468c: ;
     *out_edx = t12;
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     xi_fpush(pnx_st, pnx_top, (double)(int32_t)t13);
-    t14 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t14 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t15 = in_ecx;
     t16 = machine_edx;
     xi_st32(self + (8), (uint32_t)(t14 + xi_ld32(self + (8))));
@@ -102,13 +110,13 @@ L_1012468c: ;
     *out_edx = t16;
     t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_fpush(pnx_st, pnx_top, (double)(int32_t)t17);
-    t18 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t18 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t19 = in_ecx;
     t20 = machine_edx;
     xi_st32(self + (20), (uint32_t)(t18));
     t21 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     xi_fpush(pnx_st, pnx_top, (double)(int32_t)t21);
-    t22 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t22 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     xi_st32(self + (24), (uint32_t)(t22));
     if ((int32_t)xi_ld32(self + (4)) < 0)
     {

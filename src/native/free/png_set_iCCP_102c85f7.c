@@ -4,6 +4,7 @@
 #include "fn_10317480_10317480.h"
 #include "fn_10317500_10317500.h"
 #include "png_free_data_102c379b.h"
+#include "png_malloc_102c43fc.h"
 
 void png_set_iCCP(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -67,7 +68,7 @@ E_102c8617:
                     t3 = in_ecx;
                     t4 = machine_edx;
                     *out_eax = t2 + 1u;
-                    t5 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c43fcu)(arg1, t2 + 1u, t1);
+                    t5 = png_malloc(t3, XI_CAST(unsigned char *, arg1), t2 + 1u, t1, in_eax, 0u, 0u, t3, 0u, t4, 0u, 0u, t4, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t6 = in_ecx;
                     t7 = machine_edx;
                     t8 = arg_0xc;
@@ -79,7 +80,7 @@ E_102c8617:
                     t11 = machine_edx;
                     t12 = machine_edi;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-                    t13 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c43fcu)(arg1, arg6, t5);
+                    t13 = png_malloc(t10, XI_CAST(unsigned char *, arg1), arg6, t5, in_eax, 0u, 0u, t10, 0u, t11, 0u, 0u, t11, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
                     t14 = in_ecx;
                     t15 = machine_edx;
                     arg_0xc = (uint32_t)(t13);

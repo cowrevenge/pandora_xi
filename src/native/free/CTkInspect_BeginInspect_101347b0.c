@@ -3,14 +3,22 @@
 #include "CTkInspect_BeginInspect_101347b0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "TargetMenu_Is1FFDifferentFromActer_10133a40.h"
+#include "TextCommand_TargetActionToPacket_1007bf30.h"
 #include "XiAtelBuff_CheckId_1008b380.h"
 #include "gcEquipClearInspectTable_100e55f0.h"
 #include "gcEquipInspectedUniqNo_100e56e0.h"
 
-void CTkInspect_BeginInspect(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkInspect_BeginInspect(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -351,7 +359,7 @@ E_101348dc:
 E_101348e3:
     *out_edx = edx;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1007bf30u)(loc_4, 2u, 0u, 0u, 0u);
+    t19 = TextCommand_TargetActionToPacket(0u, XI_CAST(unsigned char *, in_ecx), loc_4, 2u, 0u, 0u, 0u, in_df, loc_4, ebp, in_ebx, in_ecx, edi, machine_edx, esi, in_fswx, loc_4, ebp, in_ebx, machine_edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t20 = machine_edx;
     eax = t19;
     edx = t20;

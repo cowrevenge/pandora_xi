@@ -4,6 +4,7 @@
 #include "png_crc_finish_102c45b9.h"
 #include "png_crc_read_102c4595.h"
 #include "png_error_102bc97e.h"
+#include "png_free_102c447c.h"
 #include "png_malloc_warn_102c44bf.h"
 #include "png_set_text_2_102c86b9.h"
 #include "png_warning_102bca0a.h"
@@ -191,7 +192,7 @@ E_102c619b:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(edi, ebx);
+    (png_free(0u, edi, ebx, in_eax, edx, edx, &pnx_callee_edx), 0u);
     loc_18 = xi_ld32(pnx_sp0 + (-24));
     goto L_102c6276;
 L_102c61a7: ;
@@ -304,7 +305,7 @@ E_102c6218:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-    ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(edi, ebx);
+    (png_free(0u, edi, ebx, in_eax, t27, t27, &pnx_callee_edx), 0u);
     goto L_102c6278;
 L_102c622f: ;
 E_102c622f:
@@ -329,14 +330,14 @@ E_102c622f:
     arg_0xc = (uint32_t)(t31);
     *out_ecx = t32;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-36)));
-    t34 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(edi, esi);
+    t34 = (png_free(0u, edi, esi, in_eax, t33, t33, &pnx_callee_edx), 0u);
     t35 = in_ecx;
     t36 = machine_edx;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
     *out_ecx = t35;
     xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-    t37 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(edi, ebx);
+    t37 = (png_free(0u, edi, ebx, in_eax, t36, t36, &pnx_callee_edx), 0u);
     t38 = in_ecx;
     t39 = machine_edx;
     if (arg_0xc == 0u) goto L_102c6278;

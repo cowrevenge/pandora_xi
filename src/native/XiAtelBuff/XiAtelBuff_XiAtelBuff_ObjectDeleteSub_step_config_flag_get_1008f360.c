@@ -5,6 +5,7 @@
 #include "KaMenuBuff_fn_10193890_10193890.h"
 #include "XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step_1008e1e0.h"
 #include "XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_1008f500.h"
+#include "XiAtelBuff_fn_1009aec0_1009aec0.h"
 
 void XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -15,6 +16,8 @@ void XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get(uint32_t pnx_ent
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[112];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 72;
@@ -113,7 +116,7 @@ E_1008f385:
                 eax = ((self->field_0x134) >> 0x15u & 0xfu) - 2u;
 E_1008f39a:
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-                ((uint32_t (*)(void))(uintptr_t)0x1009aec0u)();
+                XiAtelBuff_fn_1009aec0(XI_PTRP(struct XiAtelBuff *, self), &pnx_callee_st, &pnx_callee_top, 0u);
                 d3 = xi_fpop(pnx_st, pnx_top);
                 t4 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
                 t5 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (8));

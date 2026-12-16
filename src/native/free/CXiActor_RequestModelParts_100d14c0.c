@@ -10,9 +10,12 @@
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_GetRace_10084420.h"
+#include "XiActor_fn_10084350_10084350.h"
+#include "XiActor_fn_10084370_10084370.h"
 #include "XiSkeletonActor_FindResfList_i_100d4520.h"
 #include "XiSkeletonActor_GetDvdPosUpperBodyLayer_100d2e30.h"
 #include "XiSkeletonActor_GetDvdPosWaistLayer_100d2d70.h"
+#include "XiSkeletonActor_ReadChocoboRes_100d2800.h"
 #include "YmResource_fn_10071060_10071060.h"
 #include "YmResource_fn_100710f0_100710f0.h"
 
@@ -254,7 +257,7 @@ uint32_t eax;
                         xi_st32(pnx_sp0 + (-32), (uint32_t)(t16));
                         *out_edx = t16;
                         xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                        (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t16, t15, edx, 0u, edx, t15, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                        (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t16, t15, ebx, edi, edx, 0u, 0u, edx, t15, &pnx_callee_eax, &pnx_callee_edx), 0u);
                         t17 = machine_edx;
                         edx = t17;
                     }
@@ -378,7 +381,7 @@ uint32_t eax;
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(t37));
                     *out_edx = edx;
                     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                    (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t37, t36, edx, 0u, edx, t36, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                    (ActorModelParts_ProcessResidentListEntries((unsigned char *)(uintptr_t)(uintptr_t)(self), t37, t36, ebx, edi, edx, 0u, 0u, edx, t36, &pnx_callee_eax, &pnx_callee_edx), 0u);
                     t38 = machine_edx;
                     edx = t38;
                 }
@@ -390,7 +393,7 @@ uint32_t eax;
         t51 = machine_edx;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t50));
         *out_edx = t51;
-        t52 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084350u)(t50);
+    t52 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t50, eax, t50));
         t53 = machine_edx;
         if ((uint8_t)t52 != 0u)
         {
@@ -411,7 +414,7 @@ uint32_t eax;
         t55 = machine_edx;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t54));
         *out_edx = t55;
-        t56 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10084370u)(t54);
+    t56 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t54, eax, (uint32_t)(uintptr_t)(self), t54));
         t57 = machine_edx;
         if ((uint8_t)t56 == 0u)
         {
@@ -424,7 +427,7 @@ L_100d16b0: ;
         *out_ebx = ebx;
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t58 = ((uint32_t (*)(void))(uintptr_t)0x100d2800u)();
+    t58 = (uint32_t)(uintptr_t)((XiSkeletonActor_ReadChocoboRes((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u));
         eax = t58;
     }
 L_100d16b7: ;

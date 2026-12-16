@@ -3,12 +3,20 @@
 #include "YkWindows_MapEntryForTargetOrArea_101f79e0.h"
 #include "CheckFloorNumber_101811d0.h"
 #include "XiActorHandle_GetActor_10081550.h"
+#include "YkWndMapMain_Open_101f9a50.h"
 #include "Yk_FindEntryIndex_101f7430.h"
 
-uint32_t YkWindows_MapEntryForTargetOrArea(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWindows_MapEntryForTargetOrArea(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -39,7 +47,7 @@ uint32_t eax;
     if ((int32_t)t1 >= 0)
     {
         eax = (in_eax & 0xffffff00u) | (int32_t)t1 < 0;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         esi = t1;
         goto L_101f7a63;
@@ -94,7 +102,7 @@ L_101f7a63: ;
     *out_edi = arg2;
     *out_eax = t16;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t17 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101f9a50u)(arg2, esi, arg1, arg4, 0u, t16, 1u);
+    t17 = (YkWndMapMain_Open(0u, XI_CAST(unsigned char *, ebx), arg2, esi, arg1, arg4, 0u, t16, 1u, edx, esi, in_zf, in_edi, edx, esi, esi, arg4, 0u, t16, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return (t17 & 0xffffff00u) | 1u;

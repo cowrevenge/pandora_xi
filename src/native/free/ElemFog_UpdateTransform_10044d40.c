@@ -1,11 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10044d40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ElemFog_UpdateTransform_10044d40.h"
+#include "BeginEffectOffscreenPass_shared_step_100746a0.h"
+#include "YmElem_fn_10044cf0_10044cf0.h"
 #include "YmElem_fn_10047490_10047490.h"
 
 void ElemFog_UpdateTransform(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[100];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 60;
@@ -88,7 +91,7 @@ double d11;
 E_10044d40:
     *out_edx = in_edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = ((uint32_t (*)(void))(uintptr_t)0x10044cf0u)();
+    t1 = (uint32_t)(uintptr_t)(YmElem_fn_10044cf0(0u, (struct YmElem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (uint32_t)(uintptr_t)(self), in_eax, &pnx_callee_edx));
     t2 = machine_edx;
     xi_st8(self + (391), (uint8_t)(0u));
     if ((uint8_t)t1 == 0u)
@@ -102,7 +105,7 @@ E_10044d40:
 E_10044d57:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+        (BeginEffectOffscreenPass_shared_step(eax, (uint32_t)(uintptr_t)(self + 0x60u), edx), 0u);
         t3 = machine_edx;
         if (!(xi_ld32(self + (268)) >> 1u & 1u))
         {
@@ -199,7 +202,7 @@ E_10044e36:
 E_10044e54:
             *out_edx = edx;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            ((uint32_t (*)(void))(uintptr_t)0x100746a0u)();
+            (BeginEffectOffscreenPass_shared_step(eax, edi, edx), 0u);
             t24 = machine_edx;
             if (xi_ld32(self + (252)) == 0u)
             {

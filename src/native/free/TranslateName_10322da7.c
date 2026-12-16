@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10322da7.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TranslateName_10322da7.h"
+#include "free_strcmpi_10314060_10314060.h"
 
 void TranslateName(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -19,7 +21,7 @@ uint32_t eax;
     uint32_t t4;
     if ((int32_t)arg_0x8 < 0) goto L_10322dfa;
     eax = 1u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = 0u;
 L_10322db7: ;
     if (eax == 0u) goto L_10322dfa;
@@ -27,7 +29,7 @@ L_10322db7: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1 + (uint32_t)((int32_t)t1 >> 1u) * 8u));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t4 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10314060u)(t3, t2, in_edi, in_esi);
+    t4 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), t3, t2, in_eax, 0u, ebx, ecx, (uint32_t)((int32_t)(ebx + arg_0x8) >> 0x1fu), esi, (uint32_t)((int32_t)(ebx + arg_0x8) >> 0x1fu), &pnx_callee_edx);
     if (t4 != 0u)
     {
         eax = t4;

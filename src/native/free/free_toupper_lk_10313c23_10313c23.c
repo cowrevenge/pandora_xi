@@ -93,6 +93,7 @@ E_10313c62:
             *out_eax = in_eax;
             *out_edx = in_edx;
             xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-12)));
+
     t3 = (uint32_t)(uintptr_t)(free_isctype_10315180((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), 2u, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, ebp, ebx, edi, edx, esi, ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
             t4 = machine_edx;
             eax = t3;

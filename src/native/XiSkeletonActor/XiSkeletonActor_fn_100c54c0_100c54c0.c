@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_fn_100c54c0_100c54c0.h"
 #include "ActorHandle_ResolveObject_10081600.h"
+#include "CTkInputCtrl_GetTargetACTORwithCheck_10157cf0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_GetRace_10084420.h"
 
@@ -53,7 +54,7 @@ double d16;
         t4 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (820))))(esi, 0u);
         t5 = machine_edx;
         *out_edx = t5;
-        t6 = ((uint32_t (*)(void))(uintptr_t)0x10157cf0u)();
+        t6 = CTkInputCtrl_GetTargetACTORwithCheck(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), t4, machine_edx, machine_edx, &pnx_callee_edx);
         t7 = machine_edx;
         if (t6 != 0u)
         {

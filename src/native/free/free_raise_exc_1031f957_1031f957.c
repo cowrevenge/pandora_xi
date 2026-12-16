@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031f957.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_raise_exc_1031f957_1031f957.h"
+#include "free_clrfp_1031ff31_1031ff31.h"
+#include "free_statfp_1031ff23_1031ff23.h"
 
 void free_raise_exc_1031f957(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[104];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 64;
@@ -219,7 +223,7 @@ E_1031f9d4:
     xi_st32(XI_PTR(unsigned char *, t19) + (8), (uint32_t)(t18));
     *out_eax = t19;
     xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
-    t21 = ((uint32_t (*)(void))(uintptr_t)0x1031ff23u)();
+    t21 = free_statfp_1031ff23(t18, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     eax = t21;
     esi = t14;
 E_1031fa52:
@@ -313,7 +317,7 @@ E_1031fb04:
     xi_stf64(XI_PTR(unsigned char *, t38) + (64), (uint64_t)(d39));
     *out_edx = t31 & 0xfffe001fu;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x1031ff31u)();
+    free_clrfp_1031ff31(t36, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
     t40 = in_ecx;
     t41 = in_edx;
     ecx = t40;

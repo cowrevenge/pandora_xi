@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_std_do_std_Xran_b_step_std_Xran_102563b0.h"
 #include "operator_delete_10311bf0.h"
+#include "std_Xran_1032708c.h"
 #include "std_do_std_Xlen_10255b00.h"
 #include "std_do_std_Xran_shared_step_102559c0.h"
 #include "std_string_Grow_10255260.h"
@@ -12,6 +13,7 @@ uint32_t game_do_std_do_std_Xran_b_step_std_Xran(uint32_t pnx_entry, unsigned ch
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -128,7 +130,7 @@ E_102563ed:
     *out_esi = esi;
     *out_ebp = ebp;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(void))(uintptr_t)0x1032708cu)();
+    (std_Xran(0u, eax, ebp, ebx, ecx, edi, edx, esi, 0u, edx, esi, &pnx_callee_ebp, &pnx_callee_edx), 0u);
     XI_TRAP(0x102563edu, "no way on");
     return 0;
 L_102563f2: ;

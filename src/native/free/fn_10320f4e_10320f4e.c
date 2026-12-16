@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_10320f4e_10320f4e.h"
 
-void fn_10320f4e(uint32_t sp0, uint32_t eax, uint32_t ebp, uint32_t arg_0x4)
+void fn_10320f4e(uint32_t eax, uint32_t ebp, uint32_t arg_0x4)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);

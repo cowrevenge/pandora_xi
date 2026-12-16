@@ -3,6 +3,7 @@
 #include "sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper_1028d4b0.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
 #include "sqmdModelGetObjectByIndex_wrapper_102798f0.h"
+#include "sqmdModel_GetItemName_wrapper_b_10279b80.h"
 
 uint32_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -99,7 +100,7 @@ L_1028d52d: ;
     xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(edi));
     *out_eax = t9;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t10 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x10279b80u)(arg1, t9);
+    t10 = (sqmdModel_GetItemName_wrapper_b(arg1, t9, eax, ecx, edx, esi), 0u);
     return t10;
     return eax;
 }

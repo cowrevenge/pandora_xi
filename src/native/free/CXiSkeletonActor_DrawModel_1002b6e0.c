@@ -21,6 +21,8 @@
 #include "Model_TranslucentUnbindTexture_1001d350.h"
 #include "Post_CaptureSceneToTarget_10038a80.h"
 #include "ProjTex_CaptureToTarget_10025870.h"
+#include "Shadow_DrawByMode_10033da0.h"
+#include "XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce_1002c360.h"
 #include "XiSkeletonActor_fn_1002c2d0_1002c2d0.h"
 #include "app_get_camera_manager_10015240.h"
 #include "draw_aura_ring_10038e10.h"
@@ -1224,7 +1226,7 @@ E_1002bf5c:
         xi_st32(pnx_sp0 + (-144), (uint32_t)(t144));
         xi_st32(pnx_sp0 + (-148), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-        ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1002c360u)(arg1, t144);
+        (XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce((uint32_t)(uintptr_t)(self), arg1, t144, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), edi, edx, esi), 0u);
 E_1002bf70:
         xi_st32(pnx_sp0 + (-144), (uint32_t)(1u));
         t145 = (XI_GLOBAL(uint32_t, 0x10456904u)) + 1u;
@@ -1490,7 +1492,7 @@ E_1002c209:
         xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))));
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10033da0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-80)));
+        Shadow_DrawByMode((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x48u), (uint32_t)(uintptr_t)(pnx_sp0 + (-80)), eax, 0u, 0u, edi, machine_edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax);
         t190 = machine_edx;
         edx = t190;
 E_1002c216:

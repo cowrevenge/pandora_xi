@@ -7,6 +7,7 @@
 #include "sqMemFree_10276110.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdIOWriteLooseShapes_1028d550.h"
+#include "sqmdIOWriteShaders_1028c560.h"
 #include "sqmdIOWriteSnap_1028d050.h"
 #include "sqmdIOWriteStatistics_1028c210.h"
 #include "sqmdIOWriteTextures_1028c430.h"
@@ -204,7 +205,7 @@ E_1028c198:
     t18 = machine_edx;
     *out_ecx = t17;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
-    t19 = ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x1028c560u)(esi, ebx);
+    t19 = (sqmdIOWriteShaders(0u, XI_CAST(unsigned char *, in_ecx), esi, ebx, machine_eax, ebp, ebx, in_ecx, edi, t18, esi, edi, t18, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t20 = in_ecx;
     t21 = machine_edx;
     *out_ecx = t20;

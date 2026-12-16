@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TkHelp_AdvanceTimer_1013a030.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 uint32_t TkHelp_AdvanceTimer(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
@@ -25,7 +27,7 @@ double d4;
     t3 = machine_edx;
     d4 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d4);
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t6 = (uint32_t)(int16_t)t5 + xi_ld32(self + (20));
     xi_st32(self + (20), (uint32_t)(t6));
     if (t6 < 0x5au)

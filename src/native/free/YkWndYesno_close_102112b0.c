@@ -4,6 +4,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "HoldTimerMenu_open_1012ca90.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
+#include "menu_holdtime_fn_10211340_10211340.h"
 
 void YkWndYesno_close(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
@@ -70,7 +71,7 @@ L_10211302: ;
     return;
 L_10211324: ;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    ((uint32_t (*)(void))(uintptr_t)0x10211340u)();
+    (menu_holdtime_fn_10211340(eax, ecx, edx), 0u);
 L_1021132b: ;
     return;
 }

@@ -21,5 +21,5 @@ for arch in ('x64', 'x86'):
     r = res[arch]
     print('%s: ok %s fail %s unmeasured %s pointer-width %s'
           % (arch, r['ok'], r['fail'], r['unmeasured'], r['ptrw']), flush=True)
-    for rel, msg in r['failures'][:20]:
+    for rel, msg in r['failures'][:60]:
         print('    FAIL %s | %s' % (rel, msg[:200]), flush=True)

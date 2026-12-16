@@ -7,6 +7,7 @@
 #include "SqIOHooks_CallHook3C_102912f0.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
 #include "SqmdModel_GetItemKind3_102798b0.h"
+#include "sqTimerNow_102750b0.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdModelValidate_10277a70.h"
 
@@ -15,6 +16,8 @@ void sqmdModelUpdate(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, u
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[88];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 48;
@@ -240,7 +243,7 @@ E_102784ea:
 E_102784f7:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t8 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t9 = in_ecx;
         t10 = machine_edx;
         eax = t8;
@@ -488,7 +491,7 @@ L_1027861d: ;
 E_1027861d:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t43 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t43 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t44 = in_ecx;
         t45 = machine_edx;
         eax = t43;
@@ -500,7 +503,7 @@ E_10278623:
 ;
         *out_eax = t46;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t47 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t47 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t48 = in_ecx;
         t49 = machine_edx;
         eax = t47;
@@ -575,7 +578,7 @@ L_10278675: ;
 E_10278675:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t56 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t56 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t57 = in_ecx;
         t58 = machine_edx;
         eax = t56;
@@ -586,7 +589,7 @@ E_1027867a:
 ;
         *out_eax = eax - ebp;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t59 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t59 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t60 = in_ecx;
         t61 = machine_edx;
         eax = t59;
@@ -659,7 +662,7 @@ L_102786c9: ;
 E_102786c9:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t70 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t70 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t71 = in_ecx;
         t72 = machine_edx;
         eax = t70;
@@ -671,7 +674,7 @@ E_102786ce:
 ;
         *out_eax = t73;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t74 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t74 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t75 = in_ecx;
         t76 = machine_edx;
         eax = t74;
@@ -740,7 +743,7 @@ L_10278718: ;
 E_10278718:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t85 = ((uint32_t (*)(void))(uintptr_t)0x102750b0u)();
+        t85 = sqTimerNow(0u, XI_CAST(unsigned char *, ecx), eax, ecx, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         eax = t85;
 E_1027871d:
         t86 = eax - arg_0x4;

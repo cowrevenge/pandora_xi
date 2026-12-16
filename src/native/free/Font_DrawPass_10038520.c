@@ -1,9 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10038520.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Font_DrawPass_10038520.h"
+#include "Font_DrawString_10038720.h"
+#include "font_moji_shape_get_1011bae0.h"
 
-void Font_DrawPass(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi)
+void Font_DrawPass(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -54,7 +65,7 @@ double d18;
 E_10038520:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (0)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x1011bae0u)((uint32_t)(uintptr_t)(self));
+    font_moji_shape_get(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b90u))), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t1 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(1u));
@@ -133,7 +144,7 @@ E_10038520:
     xi_st8(XI_PTR(unsigned char *, 0x10463950u + (XI_GLOBAL(uint32_t, 0x1047b950u))), (uint8_t)(2u));
     if ((XI_GLOBAL(uint32_t, 0x10463950u)) == 2u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {
@@ -141,7 +152,7 @@ E_10038520:
 E_10038675:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
         eax = 0x10463950u;
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
 L_10038676: ;
 E_10038676:
         if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) == 1u)
@@ -172,7 +183,7 @@ E_100386a2:
         *out_ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         t21 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t22 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x10038720u)(eax + 8u, t21, t20, t19);
+        t22 = Font_DrawString(0u, XI_CAST(unsigned char *, in_ecx), eax + 8u, t21, t20, t19, in_ecx, in_edi, machine_edx, in_esi, eax + 8u, in_ebp, in_edi, machine_edx, in_esi, t21, t20, t19, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t23 = in_ecx;
         if (xi_ld8(XI_PTR(unsigned char *, t22) + (1)) != 1u)
         {

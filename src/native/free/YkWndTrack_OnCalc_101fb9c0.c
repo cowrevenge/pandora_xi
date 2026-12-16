@@ -5,6 +5,7 @@
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 #include "YkWndTrack_MakeList_101fb4b0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void YkWndTrack_OnCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -77,7 +78,7 @@ double d14;
         *out_ecx = t5;
         *out_edx = t6;
         xi_fpush(pnx_st, pnx_top, d7);
-        t8 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+        t8 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
         t9 = in_ecx;
         t10 = machine_edx;
         xi_st16(self + (96), (uint16_t)((uint16_t)(xi_ld16(self + (96)) - (uint16_t)t8)));
@@ -105,7 +106,7 @@ double d14;
     d14 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t13;
     xi_fpush(pnx_st, pnx_top, d14);
-    t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t16 = machine_edx;
     xi_st16(self + (98), (uint16_t)((uint16_t)(xi_ld16(self + (98)) - (uint16_t)t15)));
     if ((int16_t)xi_ld16(self + (98)) >= 0)
@@ -136,7 +137,7 @@ double d14;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
     *out_esi = in_esi;
     *out_edx = edx;
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t19), edx, 0u, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (5))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (6))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
+    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t19), 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (4))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (5))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (6))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_101fba49: ;
     *out_esi = in_esi;
     *out_edx = edx;

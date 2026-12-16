@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10174b10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMap_do_DrawPrimitiveUP_10174b10.h"
+#include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
 void ZoneMap_do_DrawPrimitiveUP(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[220];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 180;
@@ -193,7 +197,7 @@ E_10174c2d:
             xi_st32(pnx_sp0 + (-148), (uint32_t)(4u));
             *out_ebx = (uint32_t)(uintptr_t)(self);
             xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(4u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu);
+            KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 4u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu, ebp, 0u, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
             t21 = xi_ld32(pnx_sp0 + (-116)) + 0x40u;
             xi_st32(pnx_sp0 + (-116), (uint32_t)(t21));
             if ((int32_t)(ebp + 1u) < (int32_t)xi_ld32(self + (16)))
@@ -246,7 +250,7 @@ E_10174d0f:
             xi_st32(pnx_sp0 + (-148), (uint32_t)(4u));
             *out_ebx = (uint32_t)(uintptr_t)(self);
             xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-            ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(4u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu);
+            KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 4u, 1u, (uint32_t)(uintptr_t)(pnx_sp0 + (-112)), 0x1cu, ebp, 0u, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
             t31 = xi_ld32(pnx_sp0 + (-116)) + 0x40u;
             xi_st32(pnx_sp0 + (-116), (uint32_t)(t31));
             if ((int32_t)(ebp + 1u) < (int32_t)xi_ld32(self + (8)))
@@ -298,7 +302,7 @@ E_10174de0:
         *out_eax = arg1;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112));
         xi_st32(pnx_sp0 + (132), xi_ld32(pnx_sp0 + (-132)));
-        t40 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x1000cd00u)(5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), 0x1cu);
+        t40 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-112)), 0x1cu, ebp, 0u, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edx);
         t41 = machine_edx;
         eax = t40;
         edx = t41;

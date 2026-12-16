@@ -1,9 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c8bb6.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_set_keep_unknown_chunks_102c8bb6.h"
+#include "png_free_102c447c.h"
+#include "png_malloc_102c43fc.h"
 
 void png_set_keep_unknown_chunks(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[96];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 56;
@@ -76,7 +82,7 @@ E_102c8c05:
             arg_0x10 = (uint32_t)(t3);
             *out_eax = t3 * 5u;
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x102c43fcu)(t5, t3 * 5u, in_edi);
+    t6 = (uint32_t)(uintptr_t)(png_malloc((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, t5), t3 * 5u, in_edi, machine_eax, 0u, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, edi, in_edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
             t7 = machine_edx;
             eax = t6;
             edx = t7;
@@ -109,7 +115,7 @@ E_102c8c3c:
                 t12 = xi_ld32(XI_PTR(unsigned char *, edi) + (548));
                 *out_ecx = ecx;
                 xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-28)));
-                ((uint32_t (*)(uint32_t, uint32_t))(uintptr_t)0x102c447cu)(edi, t12);
+                (png_free(0u, edi, t12, machine_eax, edx, edx, &pnx_callee_edx), 0u);
                 t13 = in_ecx;
                 t14 = machine_edx;
                 ecx = t13;

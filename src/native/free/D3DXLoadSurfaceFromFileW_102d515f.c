@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXLoadSurfaceFromFileW_102d515f.h"
 #include "CD3DXFile_ctor_102e70c5.h"
+#include "CD3DXFile_dtor_102e72f2.h"
 #include "D3DXLoadSurfaceFromFileInMemory_102d447d.h"
 
 uint32_t D3DXLoadSurfaceFromFileW(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
@@ -103,7 +104,7 @@ E_102d517f:
 E_102d519f:
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x102e72f2u)();
+    (CD3DXFile_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), eax, edx), 0u);
     t18 = machine_edx;
     edx = t18;
     esi = eax;

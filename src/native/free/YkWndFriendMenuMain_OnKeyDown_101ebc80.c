@@ -109,7 +109,7 @@ L_101ebcce: ;
     *out_edx = edx;
     t11 = (XI_GLOBAL(uint32_t, 0x10578158u));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t11), 0x7au, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    t12 = ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, t11), 0x7au, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, edx, 0x7au, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     t13 = in_ecx;
     t14 = machine_edx;
     *out_edx = t14;

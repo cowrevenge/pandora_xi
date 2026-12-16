@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqop_do_ReturnZero_102895d0.h"
 #include "SqScriptRead_ReturnZero_1028a100.h"
+#include "fn_103122d6_103122d6.h"
 
 uint32_t sqop_do_ReturnZero(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -51,7 +52,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x103122d6u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 1u, 4u, arg2);
+    t6 = (fn_103122d6((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 1u, 4u, arg2, in_eax, 0u, in_ecx, 0u, arg2, 0u, &pnx_callee_eax), 0u);
     return ((-(t6 != 4u) & 0xffffff00u) | (-(t6 != 4u) & 1u)) + 0xffu;
     return eax;
 }

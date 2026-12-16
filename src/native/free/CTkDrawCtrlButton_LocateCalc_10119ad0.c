@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDrawCtrlButton_LocateCalc_10119ad0.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void CTkDrawCtrlButton_LocateCalc(unsigned char *self, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -67,7 +68,7 @@ double d15;
     *out_edx = t3;
     d4 = xi_fr(pnx_fcw, (double)(int32_t)t3 * (double)xi_as_f32(arg_0xc));
     xi_fpush(pnx_st, pnx_top, d4);
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t5 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st16(self + (42), (uint16_t)((uint16_t)(t5 + arg_0x4)));
@@ -76,7 +77,7 @@ double d15;
     *out_ecx = t6;
     d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)xi_ldf32(pnx_sp0 + (-8)));
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t10 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t11 = in_ecx;
     xi_st16(self + (44), (uint16_t)((uint16_t)(arg2 + t10)));
     t12 = (uint32_t)(int16_t)(xi_ld16(self + (54)) - xi_ld16(self + (50)));
@@ -86,7 +87,7 @@ double d15;
     *out_edx = t12;
     d15 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)xi_as_f32(arg_0xc));
     xi_fpush(pnx_st, pnx_top, d15);
-    t16 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t16 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t17 = machine_edx;
     xi_st16(self + (46), (uint16_t)((uint16_t)t16));
     t18 = (uint32_t)(int16_t)(xi_ld16(self + (56)) - xi_ld16(self + (52)));
@@ -96,7 +97,7 @@ double d15;
     *out_edx = t17;
     d21 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)xi_ldf32(pnx_sp0 + (-8)));
     xi_fpush(pnx_st, pnx_top, d21);
-    t22 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t22 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t23 = machine_edx;
     xi_st16(self + (48), (uint16_t)((uint16_t)t22));
     *out_edx = t23;

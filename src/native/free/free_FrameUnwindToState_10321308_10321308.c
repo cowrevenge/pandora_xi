@@ -1,9 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10321308.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_FrameUnwindToState_10321308_10321308.h"
+#include "free_CallSettingFrame_103217d0_103217d0.h"
+#include "free_inconsistency_10321895_10321895.h"
 
 void free_FrameUnwindToState_10321308(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char pnx_frame[128];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 88;
@@ -71,7 +79,7 @@ E_1032133f:
 E_10321344:
     if ((int32_t)esi < (int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (4)))
     {
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = in_edx;
         ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
         goto L_1032134e;
@@ -82,7 +90,7 @@ E_10321349:
     *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
     xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-44)));
 
-    ((uint32_t (*)(void))(uintptr_t)0x10321895u)();
+    (free_inconsistency_10321895(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, ebp, ebx, (uint32_t)(uintptr_t)(self), edi, in_edx, esi, in_fs_base, ebx, edi, in_edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edx), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     t5 = machine_ebp;
@@ -109,7 +117,7 @@ E_1032135d:
         *out_eax = eax;
         xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
 
-        t8 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x103217d0u)(eax, ebx, 0x103u);
+        t8 = free_CallSettingFrame_103217d0(0u, XI_CAST(unsigned char *, ecx), eax, ebx, 0x103u, eax, ebp, ebx, ecx, edi, edx, esi, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t9 = in_ecx;
         t10 = machine_edx;
         eax = t8;

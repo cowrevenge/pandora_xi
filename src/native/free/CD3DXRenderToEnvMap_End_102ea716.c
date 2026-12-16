@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ea716.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXRenderToEnvMap_End_102ea716.h"
+#include "CD3DXRenderToEnvMap_EndScene_102ea642.h"
 
 uint32_t CD3DXRenderToEnvMap_End(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -43,7 +46,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-16)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x102ea642u)();
+    t2 = CD3DXRenderToEnvMap_EndScene(XI_CAST(unsigned char *, t1), 0u, t1, edi, in_edx, esi, 0u, 0u, 0u, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
     t3 = machine_edx;
     if ((int32_t)t2 < 0)
     {

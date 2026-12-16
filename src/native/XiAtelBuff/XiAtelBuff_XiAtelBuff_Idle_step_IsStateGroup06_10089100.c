@@ -6,8 +6,10 @@
 #include "XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_10089850.h"
 #include "XiAtelBuff_do_HaveActiveWindow_10088b50.h"
 #include "XiAtelBuff_do_HaveActiveWindow_a_10088b20.h"
+#include "XiAtelBuff_fn_10089ff0_10089ff0.h"
 #include "XiAtelBuff_fn_100956f0_100956f0.h"
 #include "fishing_target_water_ahead_10177730.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 #include "input_action_check_wrapper_10088bb0.h"
 #include "operator_delete_10311bf0.h"
 
@@ -416,7 +418,7 @@ E_10089168:
 E_10089172:
         *out_edx = edx;
         xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x10089ff0u)(0u);
+        (XiAtelBuff_fn_10089ff0(0u, XI_PTRP(struct XiAtelBuff *, self), 0u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t6 = in_edx;
         edx = t6;
     }
@@ -499,7 +501,7 @@ E_10089204:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t144 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t144 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t145 = in_ecx;
     t146 = in_edx;
     eax = t144;
@@ -545,7 +547,7 @@ E_10089228:
 E_1008922d:
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t158 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t158 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     eax = t158;
 E_10089232:
     self->field_0x1e8 = (uint16_t)((uint16_t)((self->field_0x1e8) - (uint16_t)eax));
@@ -658,7 +660,7 @@ E_100892ec:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t92 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t92 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t93 = in_ecx;
     t94 = in_edx;
     eax = t92;
@@ -814,7 +816,7 @@ E_100893d0:
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t122 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t122 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t123 = in_edx;
     eax = t122;
     edx = t123;
@@ -926,7 +928,7 @@ E_1008947b:
     t131 = (XI_GLOBAL(uint32_t, 0x10487ee4u));
     xi_fpush(pnx_st, pnx_top, x0);
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t132 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+    t132 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
     t133 = in_ecx;
     t134 = in_edx;
     eax = t132;
@@ -992,7 +994,7 @@ L_1008953a: ;
 E_1008953a:
     *out_eax = eax;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x10089ff0u)(1u);
+    t9 = (XiAtelBuff_fn_10089ff0(0u, XI_PTRP(struct XiAtelBuff *, self), 1u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     eax = t9;
 E_10089543:
     t10 = (self->field_0xa0);
@@ -1240,7 +1242,7 @@ E_10089755:
 E_10089764:
     xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106643a8u))) + (58), (uint16_t)(0xffffu));
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10089ff0u)(1u);
+    (XiAtelBuff_fn_10089ff0(0u, XI_PTRP(struct XiAtelBuff *, self), 1u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 E_10089779:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -1296,7 +1298,7 @@ E_100897cd:
     self->field_0x13c = (uint32_t)(t168);
 ;
     xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    ((uint32_t (*)(uint32_t))(uintptr_t)0x10089ff0u)(0u);
+    (XiAtelBuff_fn_10089ff0(0u, XI_PTRP(struct XiAtelBuff *, self), 0u, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, edx, in_esi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     loc_4 = (uint32_t)(uintptr_t)(self);
 L_100897e4: ;
 E_100897e4:

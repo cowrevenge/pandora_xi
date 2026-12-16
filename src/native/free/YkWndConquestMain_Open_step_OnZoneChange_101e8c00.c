@@ -4,6 +4,7 @@
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_101e6d80.h"
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_a_101e6d30.h"
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_b_101e6ce0.h"
+#include "YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a_101e6eb0.h"
 
 void YkWndConquestMain_Open_step_OnZoneChange(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
 {
@@ -81,7 +82,7 @@ uint32_t ebx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
     t7 = (uint32_t)(uintptr_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi));
     t8 = machine_edx;
-    t9 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101e6eb0u)(edi);
+    t9 = (uint32_t)(uintptr_t)((YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a((struct YkWndConquestMain *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi), 0u));
     t10 = xi_ld16(XI_PTR(unsigned char *, t7) + (8));
     t11 = xi_ld16(XI_PTR(unsigned char *, t7) + (6));
     t12 = xi_ld16(self + (28));

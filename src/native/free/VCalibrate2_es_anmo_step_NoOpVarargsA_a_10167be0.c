@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VCalibrate2_es_anmo_step_NoOpVarargsA_a_10167be0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "free_ftol_10311c6c_10311c6c.h"
 
 void VCalibrate2_es_anmo_step_NoOpVarargsA_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[116];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 76;
@@ -214,14 +218,14 @@ E_10167d13:
             d14 = (double)xi_ldf32(self + (68));
             xi_fpush(pnx_st, pnx_top, d14);
             xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-            t15 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t15 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t16 = t11 + t15 + ((uint32_t)((int32_t)(t11 + t15 - (uint32_t)((int32_t)(t12 * t13 - (uint32_t)((int32_t)(t12 * t13) >> 0x1fu)) >> 1u)) >> 0x1fu) & 3u) - (uint32_t)((int32_t)(t12 * t13 - (uint32_t)((int32_t)(t12 * t13) >> 0x1fu)) >> 1u);
             t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
             t18 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
             t19 = xi_ld32(self + (72));
             d20 = (double)xi_ldf32(self + (64));
             xi_fpush(pnx_st, pnx_top, d20);
-            t21 = ((uint32_t (*)(void))(uintptr_t)0x10311c6cu)();
+            t21 = free_ftol_10311c6c(&pnx_callee_st, &pnx_callee_top, pnx_fcw, &pnx_callee_edx);
             t22 = (uint32_t)((int32_t)(t21 + ((uint32_t)((int32_t)t10 >> 0xeu) & 0x1ffu) * 4u + ((uint32_t)((int32_t)(t21 + ((uint32_t)((int32_t)t10 >> 0xeu) & 0x1ffu) * 4u - (uint32_t)((int32_t)(t17 * t18 - (uint32_t)((int32_t)(t17 * t18) >> 0x1fu)) >> 1u)) >> 0x1fu) & 3u) - (uint32_t)((int32_t)(t17 * t18 - (uint32_t)((int32_t)(t17 * t18) >> 0x1fu)) >> 1u)) >> 2u);
             if (xi_ld32(XI_PTR(unsigned char *, t22 * 4u + xi_ld32(self + (96)) + (uint32_t)((int32_t)t16 >> 2u) * t19 * 4u)) == 0u)
             {

@@ -7,6 +7,7 @@
 #include "YkFurniture_GetZSize_101ceb40.h"
 #include "YkFurniture_MoveChild_101cd290.h"
 #include "YkFurniture_SetPosInt_101cdd90.h"
+#include "YkFurniture_YkFurniture_Move_step_compute_101ccec0.h"
 #include "YkMyroom_YkMyroom_GetGridHeight_101d5df0.h"
 
 uint32_t YkFurniture_Move(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -69,7 +70,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
     xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-12)));
-    ((uint32_t (*)(uint32_t, uint32_t, uint32_t))(uintptr_t)0x101ccec0u)((uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)));
+    (YkFurniture_YkFurniture_Move_step_compute((struct YkFurniture *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), edx, edx, &pnx_callee_edx), 0u);
     t3 = in_edx;
     if (xi_ld32(pnx_sp0 + (-4)) != xi_ld32(self + (20)))
     {

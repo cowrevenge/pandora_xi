@@ -3,7 +3,9 @@
 #include "FsPhraseConstructor_FsPhraseConstructor_addToCompletionBuffer_101acc30.h"
 #include "FsPhraseConstructor_FsPhraseConstructor_addString_101abc50.h"
 #include "FsPhraseConstructor_FsPhraseConstructor_finalizeCompletionBuffer_101acfb0.h"
+#include "FsPhraseConstructor_fn_101acf40_101acf40.h"
 #include "FsPhraseConstructor_fn_101acf60_101acf60.h"
+#include "FsPhraseConstructor_fn_101acf70_101acf70.h"
 #include "FsTextInput_IsMarkerAt_101ad1b0.h"
 #include "TextInputFiles_GetUsed_101bc9b0.h"
 
@@ -128,7 +130,7 @@ E_101acc44:
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0u));
     *out_eax = eax;
     xi_st32(pnx_sp0 + (-104), xi_ld32(pnx_sp0 + (-84)));
-    t1 = ((uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t))(uintptr_t)0x101acf40u)(0u, 0u, 0u, 0u);
+    t1 = (FsPhraseConstructor_fn_101acf40(XI_CAST(struct FsPhraseConstructor *, edi), 0u, 0u, 0u, 0u), 0u);
     t2 = machine_edx;
     if (ebp != 1u)
     {
@@ -247,7 +249,7 @@ E_101acd55:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
         *out_eax = eax;
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-        t19 = ((uint32_t (*)(uint32_t))(uintptr_t)0x101acf70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)));
+        t19 = (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 0x74u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
         t20 = in_ecx;
         t21 = machine_edx;
         self->m_enteredStack = (uint32_t)((self->m_enteredStack) + 1u);
@@ -312,7 +314,7 @@ E_101acd7c:
 E_101acdad:
             xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
             xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-            ((uint32_t (*)(uint32_t))(uintptr_t)0x101acf70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-56)));
+            (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-52))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
             t30 = in_ecx;
             t31 = machine_edx;
             t32 = xi_ld32(pnx_sp0 + (-4)) + 1u;
@@ -360,7 +362,7 @@ E_101acdd7:
 E_101ace09:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101acf70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-56)));
+        (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 8u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
         t35 = in_ecx;
         t36 = machine_edx;
         self->m_stack = (uint32_t)((self->m_stack) + 1u);
@@ -377,7 +379,7 @@ E_101ace1a:
 E_101ace26:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56))));
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101acf70u)((uint32_t)(uintptr_t)(pnx_sp0 + (-56)));
+        (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 0x40u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-56)))), 0u);
         t37 = in_ecx;
         t38 = machine_edx;
         self->m_backupStack = (uint32_t)((self->m_backupStack) + 1u);
@@ -437,7 +439,7 @@ E_101ace9f:
 E_101aceab:
         xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
         xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-84)));
-        ((uint32_t (*)(uint32_t))(uintptr_t)0x101acf70u)((uint32_t)(uintptr_t)(pnx_sp0 + (4)));
+        (FsPhraseConstructor_fn_101acf70(XI_CAST(struct FsPhraseConstructor *, eax * 4u + (uint32_t)(uintptr_t)(self) + 8u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)))), 0u);
         t44 = machine_edx;
         self->m_stack = (uint32_t)((self->m_stack) + 1u);
 ;

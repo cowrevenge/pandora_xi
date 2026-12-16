@@ -142,7 +142,7 @@ E_101bb53f:
         *out_eax = eax;
         *out_edx = t12;
         xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t14 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, loc_c), edi, (uint32_t)0, eax, loc_c, edx, edx, edi);
+        t14 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, loc_c), edi, eax, loc_c, edx, edx, edi);
         t15 = in_ecx;
         t16 = machine_edx;
         xi_st32(XI_PTR(unsigned char *, arg1 + esi + 4u), (uint32_t)(t14));

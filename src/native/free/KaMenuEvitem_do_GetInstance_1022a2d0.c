@@ -4,6 +4,7 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "KaListBox_SetListCnt_10221a80.h"
+#include "KaListBox_free_buffers_wrapper_a_10229740.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "TargetMenu_GetCount_101549e0.h"
 #include "TargetMenu_GetEntryOrEmpty_10154550.h"
@@ -58,7 +59,7 @@ E_1022a2d0:
     *out_edx = t2;
     t3 = (TargetMenu_GetCount(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
     t4 = machine_edx;
-    t5 = ((uint32_t (*)(void))(uintptr_t)0x10229740u)();
+    t5 = (uint32_t)(uintptr_t)((KaListBox_free_buffers_wrapper_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, t4, t4, &pnx_callee_eax, &pnx_callee_edx), 0u));
     t6 = machine_edx;
     *out_edx = t6;
     t7 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900(0u, t3, 0u, 8u, (uint32_t)(uintptr_t)(self), edx), 0u));
@@ -85,7 +86,7 @@ E_1022a30f:
     t10 = (CTkSocial_fn_10153ff0(eax, ecx, edx, &pnx_callee_eax), 0u);
     t11 = machine_edx;
     *out_edx = t11;
-    t12 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t10), ebx, (uint32_t)0, eax, t10, edx, edx, ebx);
+    t12 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t10), ebx, eax, t10, edx, edx, ebx);
     t13 = in_ecx;
     t14 = machine_edx;
     if (xi_ld8(XI_PTR(unsigned char *, t12) + (0)) != 0x2du)
