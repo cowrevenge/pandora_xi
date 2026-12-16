@@ -1,0 +1,36 @@
+Pass 207 finished: the tree builds with 0 x64 and 0 x86 errors
+
+The last compile error was `free/D3DX_png_read_row_102ef619.c`: a station-REFUSED row (its own blocker is the
+frame-word / machine-register lane on a different callee) that still supplied 23 arguments to
+`D3DX_png_read_start_row`, whose header declared 24 - the 24th, `in_fswx`, arrived with the pass-202 release. It
+had no verdict in either store, so nothing was scored either way, and the goal now forbids pushing a tree with
+compile errors.
+
+`build/whole188.py` (the trusted cross-unit compile): **x64 ok 21,280 fail 1 -> 0, x86 ok 21,280 fail 1 -> 0**,
+unmeasured 0, pointer-width warnings 0. Units on disk 21,280.
+
+CHOICE, and why (never ask and wait). Two repairs were available and I took the second:
+  1. drop the refused unit - it is not gold and not judged, so this is cheap, but its only caller
+     (`102efa3a D3DX_png_read_image`) would then have to be re-rendered, and with no registry record for the
+     callee the station would send that call back to a raw address, which the goal counts as not-native;
+  2. keep every unit and FREEZE what the frozen row depends on - the mechanism pass 207 already needed for
+     `10011a00`. Chosen, because it loses no conversion and adds no raw call; the price is stated below.
+
+The closure had to be computed, not guessed. Freezing `102f7e44` fixed `102ef619` and immediately made
+`102f7e44` itself fail, because its own restored text supplies 22 arguments to
+`D3DX_png_init_read_transformations` whose header declares 23 - a frozen row's HEAD text becomes load-bearing,
+so everything it under-supplies must stay put too. `build/freeclose208.py` walks that: the text that must compile
+is the text ON DISK, the test is the one clang asks (`supplied < declared`, so a body-only difference is not a
+reason to freeze), and to freeze an entry means restoring its files AND its registry record from the newest
+commit whose published header declared the arity the caller needs - never a hand-edit. It ran to a fixed point
+in one further link and then reported no more edges.
+
+WHAT IS GIVEN UP, in the open: nine rows are pinned to older commits (`build/ent207withheld.json`: 100731b0,
+10073430, 10118260, 10125360, 10129d90, 1015ef60, 1015fa00, 102f1b36, 102f7e44) and so do not carry the
+pass-202/203/206/207 improvements on their own text. None of them has a verdict, so the judged-gold number is
+untouched. `notes/BLOCKED.csv` is 14 rows and each one names the station refusal that forces it; the reopen
+condition for this whole chain is the frame-word / machine-register lane, which is also the lane holding the
+largest raw-call and `eax` cells.
+
+Also in this commit: the release's caller list is regenerated from the closure and re-rendered (51 units) with
+the frozen set excluded by construction, so nothing silently re-widens a pinned row.
