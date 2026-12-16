@@ -1,0 +1,29 @@
+Pass 223: the stale re-ask covers every row whose bytes moved, not only the gold ones
+
+Group: the goal's third queue clause - 'then any unit whose bytes changed'. Pass 220 implemented the fingerprint and
+XPOOL=stale for GOLD rows only; this completes it.
+
+Rule: build/patch_staleall223.py in build/queue32.py. XPOOL=stale now returns every row in the store whose recorded
+fingerprint is missing or no longer matches the unit, its header, the generated shim and the stub arm, ORDERED gold
+rows first and everything else after, so the headline is re-proved before the long tail and cannot quietly drift.
+Rows already current are skipped, which is what makes the queue shrink. --revert restores pass 220's state and proves
+the fp/ts booking survives it.
+
+MEASURED BEFORE SHIPPING (build/stale223.py, calling the shipping fingerprint over the store): 2,269 rows
+(fail 1,444, gold 631, error 125, nocompile 18, noisy 33, hang 9, weak 4, silver 3, timeout 2); already current 304;
+STALE gold 328; STALE non-gold 1,637; stale queue 1,965. The instrument carries a 'SUSPECT: nothing is current' arm
+for the case where the fingerprint is never stored - it did not fire, which is the evidence that pass 220's booking
+works and the queue will actually drain. Re-asking is not only protective: passes 207 (narrow-width globals, 1,627
+units re-rendered), 219 (the stub in the compiled TU), 221 (the stub's consumed-register rule) and 222 (the seam
+stub) all changed what the judge compiles, so a fail booked on vanished bytes can come back gold.
+
+CHOICE, WRITTEN DOWN not asked: pool195.json (19,125 never-judged rows) is the biggest single gold lever, so the
+stale queue runs as a bounded window that re-proves the headline and harvests any fail-to-gold movement, then the
+drain goes back to pool195. Because fp is now recorded, XPOOL=stale is a re-runnable station and not a campaign.
+Verdicts are not deleted when the fingerprint moves - each is re-asked and overwritten with what the judge says now,
+and the board keeps 'gold rows re-proved against the bytes on disk this run' as its own line.
+
+STATE: drain running on XPOOL=stale, gold first; 370 gold rows now carry a current fingerprint, store gold 631 with
+621 control-trusted and no gold lost to the re-proof so far. Board: 98.5% native, 2.9% judged gold on the 32-bit
+judge (631 of 2,269 judged), pass rate 27.8%; x64 0 errors, x86 0 errors, pointer-width 0; WALL 4 groups;
+notes/COMPOSITION.csv 93 rows (21 by-name from pass 220, 72 tail-seam from pass 222).

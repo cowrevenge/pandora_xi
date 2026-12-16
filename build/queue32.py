@@ -79,13 +79,24 @@ def pool(have):
         # how inert rules got shipped in passes 146 and 154.
         sys.path.insert(0, os.path.join(ROOT, 'tools'))
         import judge_native as _J
-        want = [e for e, v in sorted((have or {}).items())
-                if (v or {}).get('tier') == 'gold'
-                and v.get('fp') != _J.verdict_fingerprint_220(e)]
-        gold_all = sum(1 for v in (have or {}).values() if (v or {}).get('tier') == 'gold')
-        print('  stale: %d of %d gold rows have no current fingerprint - asking them first'
-              % (len(want), gold_all), flush=True)
-        return want
+        # PASS 223: not just gold. A `fail` booked on bytes that no longer exist is not a real number either, and
+        # re-asking can also MOVE A ROW TO GOLD because the passes since those verdicts (207 narrow-width globals,
+        # 219 the stub translation unit, 221 the consumed-register rule, 222 the seam stub) changed what the judge
+        # compiles. The goal's queue order is honoured by SORTING, not by dropping rows: gold first so the headline
+        # cannot quietly drift, then everything else.
+        gold, other = [], []
+        for e, v in sorted((have or {}).items()):
+            if not v:
+                continue
+            try:
+                if v.get('fp') == _J.verdict_fingerprint_220(e):
+                    continue                     # proved against the bytes we have; nothing to ask
+            except Exception:                    # noqa: BLE001 - an unreadable row must be re-asked, not trusted
+                pass
+            (gold if v.get('tier') == 'gold' else other).append(e)
+        print('  stale: %d gold + %d non-gold rows have no current fingerprint - asking gold first'
+              % (len(gold), len(other)), flush=True)
+        return gold + other
     if mode.endswith('.json') and os.path.isfile(os.path.join(HERE, mode)):
         rows = sorted(json.load(open(os.path.join(HERE, mode), encoding='utf-8')))
         # filter by what the store already holds. The file is a PLAN, not a queue position: without this a
