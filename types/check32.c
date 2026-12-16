@@ -5304,13 +5304,14 @@ _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1a4) == 0x1a4, "YmP
 _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1a8) == 0x1a8, "YmPointLightProgElem.field_0x1a8");
 _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1ac) == 0x1ac, "YmPointLightProgElem.field_0x1ac");
 _Static_assert(offsetof(struct YmPointLightProgElem, field_0x1b0) == 0x1b0, "YmPointLightProgElem.field_0x1b0");
-/* YmResource (18 fields, size 200) */
+/* YmResource (19 fields, size 200) */
 _Static_assert(offsetof(struct YmResource, field_0x0) == 0x0, "YmResource.field_0x0");
 _Static_assert(offsetof(struct YmResource, field_0x4) == 0x4, "YmResource.field_0x4");
 _Static_assert(offsetof(struct YmResource, field_0x8) == 0x8, "YmResource.field_0x8");
 _Static_assert(offsetof(struct YmResource, field_0xc) == 0xc, "YmResource.field_0xc");
 _Static_assert(offsetof(struct YmResource, field_0x10) == 0x10, "YmResource.field_0x10");
 _Static_assert(offsetof(struct YmResource, field_0x14) == 0x14, "YmResource.field_0x14");
+_Static_assert(offsetof(struct YmResource, field_0x18) == 0x18, "YmResource.field_0x18");
 _Static_assert(offsetof(struct YmResource, field_0x1a) == 0x1a, "YmResource.field_0x1a");
 _Static_assert(offsetof(struct YmResource, field_0x1c) == 0x1c, "YmResource.field_0x1c");
 _Static_assert(offsetof(struct YmResource, field_0x20) == 0x20, "YmResource.field_0x20");

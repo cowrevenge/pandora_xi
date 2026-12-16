@@ -8034,7 +8034,7 @@ struct YmPointLightProgElem {
     uint8_t field_0x1b0;
 } PANDORA_PACKED;
 
-/* class YmResource | fields=18 | size=200 | size_source=derived(partial) | parent=- | name_sources=code | class_source=name:prefix */
+/* class YmResource | fields=19 | size=200 | size_source=derived(partial) | parent=- | name_sources=code,union | class_source=name:prefix */
 struct YmResource {
     void * field_0x0;
     void * field_0x4;
@@ -8042,8 +8042,10 @@ struct YmResource {
     uint32_t field_0xc;
     void * field_0x10;
     uint32_t field_0x14;
-    char pad_18[2];
-    uint16_t field_0x1a;
+    union {
+        uint32_t field_0x18;
+        struct { uint8_t pad_18_1a[2]; uint16_t field_0x1a; };
+    };
     void * field_0x1c;
     uint32_t field_0x20;
     uint32_t field_0x24;

@@ -1,0 +1,6003 @@
+{
+ "rows": [
+  {
+   "class": "YmResource",
+   "sites": 25,
+   "units": 19,
+   "gold": 1,
+   "offsets_used": 18,
+   "declared": 17,
+   "undeclared": 1,
+   "promotable": 1,
+   "blockers": 0,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": []
+  },
+  {
+   "class": "LockColorDriveTask",
+   "sites": 0,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 5,
+   "declared": 4,
+   "undeclared": 1,
+   "promotable": 1,
+   "blockers": 0,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": []
+  },
+  {
+   "class": "CIwHnCancel",
+   "sites": 0,
+   "units": 2,
+   "gold": 0,
+   "offsets_used": 4,
+   "declared": 3,
+   "undeclared": 1,
+   "promotable": 1,
+   "blockers": 0,
+   "promote_list": [
+    [
+     "0x5d",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": []
+  },
+  {
+   "class": "YmMusicLoadTask",
+   "sites": 0,
+   "units": 2,
+   "gold": 0,
+   "offsets_used": 13,
+   "declared": 12,
+   "undeclared": 1,
+   "promotable": 1,
+   "blockers": 0,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": []
+  },
+  {
+   "class": "FDtHist",
+   "sites": 0,
+   "units": 18,
+   "gold": 0,
+   "offsets_used": 24,
+   "declared": 24,
+   "undeclared": 0,
+   "promotable": 0,
+   "blockers": 0,
+   "promote_list": [],
+   "blocker_list": []
+  },
+  {
+   "class": "FsWordCompletion",
+   "sites": 0,
+   "units": 16,
+   "gold": 0,
+   "offsets_used": 24,
+   "declared": 24,
+   "undeclared": 0,
+   "promotable": 0,
+   "blockers": 0,
+   "promote_list": [],
+   "blocker_list": []
+  },
+  {
+   "class": "YmParentTask",
+   "sites": 0,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 4,
+   "declared": 3,
+   "undeclared": 1,
+   "promotable": 1,
+   "blockers": 0,
+   "promote_list": [
+    [
+     "0x28",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": []
+  },
+  {
+   "class": "LockConstrainDriveTask",
+   "sites": 0,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 6,
+   "declared": 5,
+   "undeclared": 1,
+   "promotable": 1,
+   "blockers": 0,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": []
+  },
+  {
+   "class": "ActorColorDriveTask",
+   "sites": 0,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 16,
+   "declared": 15,
+   "undeclared": 1,
+   "promotable": 1,
+   "blockers": 0,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": []
+  },
+  {
+   "class": "KzOSM",
+   "sites": 14,
+   "units": 10,
+   "gold": 1,
+   "offsets_used": 14,
+   "declared": 12,
+   "undeclared": 2,
+   "promotable": 1,
+   "blockers": 1,
+   "promote_list": [
+    [
+     "0x40",
+     "int",
+     2,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x3c",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "YkWndItemCtrlEquip",
+   "sites": 12,
+   "units": 8,
+   "gold": 0,
+   "offsets_used": 17,
+   "declared": 15,
+   "undeclared": 2,
+   "promotable": 1,
+   "blockers": 1,
+   "promote_list": [
+    [
+     "0x54",
+     "int",
+     4,
+     4
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x44",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkEventMsg",
+   "sites": 4,
+   "units": 6,
+   "gold": 0,
+   "offsets_used": 20,
+   "declared": 17,
+   "undeclared": 3,
+   "promotable": 2,
+   "blockers": 1,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x86",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x84",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CalcMove",
+   "sites": 4,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 6,
+   "declared": 5,
+   "undeclared": 1,
+   "promotable": 0,
+   "blockers": 1,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "YkWndBazarSellCtrl",
+   "sites": 1,
+   "units": 5,
+   "gold": 0,
+   "offsets_used": 12,
+   "declared": 10,
+   "undeclared": 2,
+   "promotable": 1,
+   "blockers": 1,
+   "promote_list": [
+    [
+     "0x20",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x14",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "KzMotionQueList",
+   "sites": 1,
+   "units": 9,
+   "gold": 0,
+   "offsets_used": 2,
+   "declared": 1,
+   "undeclared": 1,
+   "promotable": 0,
+   "blockers": 1,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     5
+    ]
+   ]
+  },
+  {
+   "class": "OnMove",
+   "sites": 0,
+   "units": 22,
+   "gold": 0,
+   "offsets_used": 29,
+   "declared": 27,
+   "undeclared": 2,
+   "promotable": 1,
+   "blockers": 1,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     17
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x1a4",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FDtHistAttrIter",
+   "sites": 0,
+   "units": 3,
+   "gold": 1,
+   "offsets_used": 9,
+   "declared": 7,
+   "undeclared": 2,
+   "promotable": 1,
+   "blockers": 1,
+   "promote_list": [
+    [
+     "0x4",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "ffmsg_msgoperation",
+   "sites": 0,
+   "units": 40,
+   "gold": 0,
+   "offsets_used": 48,
+   "declared": 47,
+   "undeclared": 1,
+   "promotable": 0,
+   "blockers": 1,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x3d",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndBank",
+   "sites": 73,
+   "units": 21,
+   "gold": 1,
+   "offsets_used": 22,
+   "declared": 19,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x64",
+     "int",
+     4,
+     5
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x14",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CMoProcessor",
+   "sites": 42,
+   "units": 28,
+   "gold": 0,
+   "offsets_used": 22,
+   "declared": 19,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x24",
+     "int",
+     4,
+     9
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x2c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xbc",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "KaMenuAbilitySel",
+   "sites": 38,
+   "units": 13,
+   "gold": 0,
+   "offsets_used": 20,
+   "declared": 16,
+   "undeclared": 4,
+   "promotable": 2,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x4",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x18",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0xc",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x28",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YmScheduler",
+   "sites": 21,
+   "units": 12,
+   "gold": 1,
+   "offsets_used": 21,
+   "declared": 19,
+   "undeclared": 2,
+   "promotable": 0,
+   "blockers": 2,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      2,
+      4
+     ],
+     2
+    ],
+    [
+     "0x6",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndConquestMain",
+   "sites": 9,
+   "units": 15,
+   "gold": 3,
+   "offsets_used": 46,
+   "declared": 44,
+   "undeclared": 2,
+   "promotable": 0,
+   "blockers": 2,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x6",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x3c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CIwConfirm",
+   "sites": 9,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 7,
+   "declared": 4,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x5d",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x84",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "menu_holdtime",
+   "sites": 7,
+   "units": 6,
+   "gold": 0,
+   "offsets_used": 16,
+   "declared": 13,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x86",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x54",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x68",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "OnDrawCalc",
+   "sites": 7,
+   "units": 2,
+   "gold": 0,
+   "offsets_used": 31,
+   "declared": 28,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x62",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x84",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x85",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "GNString",
+   "sites": 1,
+   "units": 18,
+   "gold": 2,
+   "offsets_used": 5,
+   "declared": 3,
+   "undeclared": 2,
+   "promotable": 0,
+   "blockers": 2,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x1",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     2
+    ],
+    [
+     "0x2",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      2
+     ],
+     5
+    ]
+   ]
+  },
+  {
+   "class": "ActorTechLoadPollingTask",
+   "sites": 0,
+   "units": 6,
+   "gold": 0,
+   "offsets_used": 8,
+   "declared": 5,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     5
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x20",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x24",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndClinkName",
+   "sites": 0,
+   "units": 5,
+   "gold": 0,
+   "offsets_used": 12,
+   "declared": 9,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x61",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      1,
+      4
+     ],
+     3
+    ],
+    [
+     "0x65",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FDtNode",
+   "sites": 0,
+   "units": 3,
+   "gold": 0,
+   "offsets_used": 12,
+   "declared": 10,
+   "undeclared": 2,
+   "promotable": 0,
+   "blockers": 2,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x4",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "CIwVerUpMenu",
+   "sites": 0,
+   "units": 6,
+   "gold": 0,
+   "offsets_used": 8,
+   "declared": 5,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x5d",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x54",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkEventCtrl",
+   "sites": 0,
+   "units": 6,
+   "gold": 1,
+   "offsets_used": 9,
+   "declared": 6,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x10",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      1,
+      4
+     ],
+     5
+    ],
+    [
+     "0x828",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkEventMenber",
+   "sites": 0,
+   "units": 2,
+   "gold": 0,
+   "offsets_used": 10,
+   "declared": 7,
+   "undeclared": 3,
+   "promotable": 1,
+   "blockers": 2,
+   "promote_list": [
+    [
+     "0x20",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x28",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x2c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "KaListBox",
+   "sites": 34,
+   "units": 23,
+   "gold": 0,
+   "offsets_used": 35,
+   "declared": 29,
+   "undeclared": 6,
+   "promotable": 3,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x14",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x69",
+     "int",
+     1,
+     2
+    ],
+    [
+     "0x6a",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x10",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x88",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "YkWndCombine",
+   "sites": 20,
+   "units": 23,
+   "gold": 0,
+   "offsets_used": 15,
+   "declared": 11,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x63",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x9",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsCSKButtons",
+   "sites": 10,
+   "units": 8,
+   "gold": 0,
+   "offsets_used": 9,
+   "declared": 6,
+   "undeclared": 3,
+   "promotable": 0,
+   "blockers": 3,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x62",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkDelivery",
+   "sites": 9,
+   "units": 29,
+   "gold": 2,
+   "offsets_used": 19,
+   "declared": 14,
+   "undeclared": 5,
+   "promotable": 2,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x5d",
+     "int",
+     1,
+     8
+    ],
+    [
+     "0x86",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0xc4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x170",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsCSKLogic",
+   "sites": 1,
+   "units": 6,
+   "gold": 2,
+   "offsets_used": 15,
+   "declared": 11,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0xf10c",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x34",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xf110",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "KaMenuBuff",
+   "sites": 1,
+   "units": 7,
+   "gold": 0,
+   "offsets_used": 28,
+   "declared": 24,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x69",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x88",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndItemCtrlPlnt",
+   "sites": 1,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 7,
+   "declared": 3,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x54",
+     "int",
+     4,
+     4
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x2",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x1b3",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CIwTopMenu",
+   "sites": 0,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 7,
+   "declared": 3,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x4c",
+     "int",
+     2,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x5d",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x69",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0xd0",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CIwLicenceMenu",
+   "sites": 0,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 7,
+   "declared": 3,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x5d",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x84",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x86",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkSpoolMsgBase",
+   "sites": 0,
+   "units": 4,
+   "gold": 0,
+   "offsets_used": 14,
+   "declared": 10,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x3a",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x3c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x6a",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkPost",
+   "sites": 0,
+   "units": 21,
+   "gold": 2,
+   "offsets_used": 14,
+   "declared": 10,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x5d",
+     "int",
+     1,
+     5
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x2c7cc",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x2c7d0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CIwHnName",
+   "sites": 0,
+   "units": 6,
+   "gold": 0,
+   "offsets_used": 13,
+   "declared": 9,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x5d",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x84",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x86",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "fsuserdataarchive",
+   "sites": 0,
+   "units": 6,
+   "gold": 0,
+   "offsets_used": 7,
+   "declared": 3,
+   "undeclared": 4,
+   "promotable": 1,
+   "blockers": 3,
+   "promote_list": [
+    [
+     "0x1",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      1,
+      4
+     ],
+     3
+    ],
+    [
+     "0x108",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x120",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     4
+    ]
+   ]
+  },
+  {
+   "class": "tkdrawctrlcursol",
+   "sites": 0,
+   "units": 3,
+   "gold": 0,
+   "offsets_used": 11,
+   "declared": 8,
+   "undeclared": 3,
+   "promotable": 0,
+   "blockers": 3,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x8",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x24",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsTextInput",
+   "sites": 132,
+   "units": 35,
+   "gold": 0,
+   "offsets_used": 63,
+   "declared": 48,
+   "undeclared": 15,
+   "promotable": 11,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x20",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x28",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x30",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x34",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x40",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x58",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x5c",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0x60",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x64",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x68",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x70",
+     "int",
+     4,
+     5
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x2c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x44",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x6c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x120",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "menu_lobbywin",
+   "sites": 75,
+   "units": 7,
+   "gold": 0,
+   "offsets_used": 46,
+   "declared": 41,
+   "undeclared": 5,
+   "promotable": 1,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x84",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x5d",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkInspect",
+   "sites": 31,
+   "units": 24,
+   "gold": 0,
+   "offsets_used": 25,
+   "declared": 20,
+   "undeclared": 5,
+   "promotable": 1,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x54",
+     "int",
+     4,
+     4
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x10",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x22",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2,
+      4
+     ],
+     1
+    ],
+    [
+     "0x58",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkMenuCtrlData",
+   "sites": 12,
+   "units": 46,
+   "gold": 2,
+   "offsets_used": 74,
+   "declared": 70,
+   "undeclared": 4,
+   "promotable": 0,
+   "blockers": 4,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     10
+    ],
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x22",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x24",
+     [
+      "int"
+     ],
+     [
+      1,
+      2
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "XiDoorActor",
+   "sites": 9,
+   "units": 16,
+   "gold": 1,
+   "offsets_used": 36,
+   "declared": 31,
+   "undeclared": 5,
+   "promotable": 1,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x1bc",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x130",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x148",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x1ac",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x210",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkDrawMessageWindow",
+   "sites": 8,
+   "units": 18,
+   "gold": 0,
+   "offsets_used": 35,
+   "declared": 29,
+   "undeclared": 6,
+   "promotable": 2,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x12",
+     "int",
+     1,
+     2
+    ],
+    [
+     "0x64044",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xc",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x14",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x69",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndSearchList",
+   "sites": 5,
+   "units": 5,
+   "gold": 0,
+   "offsets_used": 11,
+   "declared": 6,
+   "undeclared": 5,
+   "promotable": 1,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x74",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x17",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x70",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x84",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x3c350",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsSkb",
+   "sites": 4,
+   "units": 18,
+   "gold": 4,
+   "offsets_used": 15,
+   "declared": 9,
+   "undeclared": 6,
+   "promotable": 2,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x4c",
+     "int",
+     2,
+     2
+    ],
+    [
+     "0xf110",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0xf0ec",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0xf0f8",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xf10c",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsMacroEditMenu",
+   "sites": 2,
+   "units": 10,
+   "gold": 0,
+   "offsets_used": 16,
+   "declared": 11,
+   "undeclared": 5,
+   "promotable": 1,
+   "blockers": 4,
+   "promote_list": [
+    [
+     "0x62",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x6a8",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x6ac",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndItem",
+   "sites": 31,
+   "units": 15,
+   "gold": 0,
+   "offsets_used": 32,
+   "declared": 26,
+   "undeclared": 6,
+   "promotable": 1,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x2",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x48",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x1b3",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x14c0",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkInputCtrl",
+   "sites": 27,
+   "units": 27,
+   "gold": 0,
+   "offsets_used": 39,
+   "declared": 33,
+   "undeclared": 6,
+   "promotable": 1,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x6e",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x1c",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x78",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xa0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x170",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YmResourceFile",
+   "sites": 25,
+   "units": 5,
+   "gold": 0,
+   "offsets_used": 10,
+   "declared": 4,
+   "undeclared": 6,
+   "promotable": 1,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x14",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     4
+    ],
+    [
+     "0x8",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x10",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x20",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x34",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsPs2TextInput",
+   "sites": 20,
+   "units": 8,
+   "gold": 0,
+   "offsets_used": 28,
+   "declared": 16,
+   "undeclared": 12,
+   "promotable": 7,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x1c",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x20",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x40",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x60",
+     "int",
+     4,
+     4
+    ],
+    [
+     "0x64",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x68",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x70",
+     "int",
+     4,
+     4
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x28",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x44",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x54",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x5c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "menu_windowps",
+   "sites": 9,
+   "units": 21,
+   "gold": 0,
+   "offsets_used": 83,
+   "declared": 73,
+   "undeclared": 10,
+   "promotable": 5,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x6",
+     "int",
+     2,
+     2
+    ],
+    [
+     "0x12",
+     "int",
+     2,
+     2
+    ],
+    [
+     "0x16",
+     "int",
+     2,
+     2
+    ],
+    [
+     "0x1a",
+     "int",
+     2,
+     2
+    ],
+    [
+     "0x29",
+     "int",
+     1,
+     3
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0xa",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      2
+     ],
+     2
+    ],
+    [
+     "0x36",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x62",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x180",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x182",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkItemInfo",
+   "sites": 9,
+   "units": 21,
+   "gold": 0,
+   "offsets_used": 42,
+   "declared": 36,
+   "undeclared": 6,
+   "promotable": 1,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x44",
+     "int",
+     4,
+     3
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x38",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x48",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x14b4",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x14d4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x14e4",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsMPaletteTwoMenu",
+   "sites": 1,
+   "units": 8,
+   "gold": 0,
+   "offsets_used": 16,
+   "declared": 10,
+   "undeclared": 6,
+   "promotable": 1,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x63",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0xc",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x38",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x44",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x48",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x58",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "FsMPaletteOneMenu",
+   "sites": 1,
+   "units": 9,
+   "gold": 0,
+   "offsets_used": 17,
+   "declared": 11,
+   "undeclared": 6,
+   "promotable": 1,
+   "blockers": 5,
+   "promote_list": [
+    [
+     "0x63",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0xc",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x38",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x44",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x48",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x58",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "Cell",
+   "sites": 0,
+   "units": 8,
+   "gold": 0,
+   "offsets_used": 40,
+   "declared": 35,
+   "undeclared": 5,
+   "promotable": 0,
+   "blockers": 5,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      2,
+      4
+     ],
+     3
+    ],
+    [
+     "0xc",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x26",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x40",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     3
+    ],
+    [
+     "0x44",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     4
+    ]
+   ]
+  },
+  {
+   "class": "CTkMenuMng",
+   "sites": 138,
+   "units": 52,
+   "gold": 5,
+   "offsets_used": 58,
+   "declared": 51,
+   "undeclared": 7,
+   "promotable": 1,
+   "blockers": 6,
+   "promote_list": [
+    [
+     "0x98",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x34",
+     [
+      "int"
+     ],
+     [
+      1,
+      4
+     ],
+     4
+    ],
+    [
+     "0x6e",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     2
+    ],
+    [
+     "0x6f",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x70",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1,
+      4
+     ],
+     4
+    ],
+    [
+     "0xc4",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x170",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "XiAtelMess",
+   "sites": 354,
+   "units": 28,
+   "gold": 0,
+   "offsets_used": 45,
+   "declared": 36,
+   "undeclared": 9,
+   "promotable": 1,
+   "blockers": 8,
+   "promote_list": [
+    [
+     "0x210",
+     "int",
+     2,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x1",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x2",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x5c",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     3
+    ],
+    [
+     "0x60",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x78",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x124",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xbfe",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      2
+     ],
+     2
+    ],
+    [
+     "0xc00",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      2
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "YmGenerater",
+   "sites": 107,
+   "units": 20,
+   "gold": 0,
+   "offsets_used": 59,
+   "declared": 50,
+   "undeclared": 9,
+   "promotable": 1,
+   "blockers": 8,
+   "promote_list": [
+    [
+     "0x164",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x8",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     4
+    ],
+    [
+     "0xc",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x10",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x21",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x22",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x38",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x3c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkLoot",
+   "sites": 0,
+   "units": 6,
+   "gold": 0,
+   "offsets_used": 17,
+   "declared": 8,
+   "undeclared": 9,
+   "promotable": 1,
+   "blockers": 8,
+   "promote_list": [
+    [
+     "0x4e",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      2,
+      4
+     ],
+     1
+    ],
+    [
+     "0x34",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x36",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x40",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x44",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x48",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4c",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     "0x54",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YmSchedulerTask",
+   "sites": 45,
+   "units": 20,
+   "gold": 2,
+   "offsets_used": 33,
+   "declared": 22,
+   "undeclared": 11,
+   "promotable": 2,
+   "blockers": 9,
+   "promote_list": [
+    [
+     "0x10",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1c",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0xc",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     5
+    ],
+    [
+     "0x18",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     5
+    ],
+    [
+     "0x24",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x28",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x36",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x7c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xb2",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x124",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x12c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "XiModelActor",
+   "sites": 19,
+   "units": 12,
+   "gold": 1,
+   "offsets_used": 54,
+   "declared": 40,
+   "undeclared": 14,
+   "promotable": 5,
+   "blockers": 9,
+   "promote_list": [
+    [
+     "0x4",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x8",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1bc",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x1c0",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x1dc",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0xc",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x14",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x2c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x34",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x38",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x3c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x110",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x143",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x290",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkMyroom",
+   "sites": 113,
+   "units": 35,
+   "gold": 1,
+   "offsets_used": 55,
+   "declared": 44,
+   "undeclared": 11,
+   "promotable": 1,
+   "blockers": 10,
+   "promote_list": [
+    [
+     "0xc0",
+     "int",
+     1,
+     3
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x11",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x2f",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x6c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x70",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x78",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xa0",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xfc",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x120",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x12c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x130",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndSearchMain",
+   "sites": 26,
+   "units": 9,
+   "gold": 0,
+   "offsets_used": 28,
+   "declared": 16,
+   "undeclared": 12,
+   "promotable": 1,
+   "blockers": 11,
+   "promote_list": [
+    [
+     "0x1c",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xc",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x10",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x12",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x17",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x5c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x210",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x3c350",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x3c390",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x40da8",
+     [
+      "pointer"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkWndMapMain",
+   "sites": 14,
+   "units": 31,
+   "gold": 2,
+   "offsets_used": 112,
+   "declared": 100,
+   "undeclared": 12,
+   "promotable": 1,
+   "blockers": 11,
+   "promote_list": [
+    [
+     "0x2",
+     "int",
+     2,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      2
+     ],
+     2
+    ],
+    [
+     "0x6",
+     [
+      "int"
+     ],
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     "0xa",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0xc",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x12",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x30",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x34",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x38",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x1580",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x3c350",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "CTkTrade",
+   "sites": 0,
+   "units": 15,
+   "gold": 0,
+   "offsets_used": 32,
+   "declared": 21,
+   "undeclared": 11,
+   "promotable": 0,
+   "blockers": 11,
+   "promote_list": [],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "int"
+     ],
+     [
+      2,
+      4
+     ],
+     1
+    ],
+    [
+     "0x6",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x34",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x38",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x3c",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4c",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      2
+     ],
+     2
+    ],
+    [
+     "0x61",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0xa0",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x210",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x194c0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x194c6",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YmCameraTask",
+   "sites": 0,
+   "units": 5,
+   "gold": 0,
+   "offsets_used": 20,
+   "declared": 7,
+   "undeclared": 13,
+   "promotable": 1,
+   "blockers": 12,
+   "promote_list": [
+    [
+     "0x18",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x20",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x70",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     3
+    ],
+    [
+     "0x88",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x89",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x8a",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x8c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x90",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x94",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x98",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x9c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xa0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xa4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "XiControlActor",
+   "sites": 44,
+   "units": 32,
+   "gold": 2,
+   "offsets_used": 92,
+   "declared": 73,
+   "undeclared": 19,
+   "promotable": 4,
+   "blockers": 15,
+   "promote_list": [
+    [
+     "0x1bc",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x2c0",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x304",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x3e4",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x4",
+     [
+      "float",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0xc",
+     [
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x2c",
+     [
+      "#addr",
+      "float",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x188",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x1c0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x224",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x230",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x334",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x338",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x344",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x34c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x358",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YmElem",
+   "sites": 172,
+   "units": 24,
+   "gold": 1,
+   "offsets_used": 78,
+   "declared": 57,
+   "undeclared": 21,
+   "promotable": 3,
+   "blockers": 18,
+   "promote_list": [
+    [
+     "0x48",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x4c",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0xdc",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x8",
+     [
+      "#addr",
+      "float",
+      "int"
+     ],
+     [
+      4
+     ],
+     3
+    ],
+    [
+     "0xc",
+     [
+      "float",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x1c",
+     [
+      "float",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x20",
+     [
+      "float",
+      "int"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x24",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x34",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x3c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x50",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xc8",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xde",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0xdf",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x2e8",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "YkFurniture",
+   "sites": 8,
+   "units": 23,
+   "gold": 3,
+   "offsets_used": 55,
+   "declared": 33,
+   "undeclared": 22,
+   "promotable": 4,
+   "blockers": 18,
+   "promote_list": [
+    [
+     "0x38",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x3c",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x44",
+     "float",
+     4,
+     2
+    ],
+    [
+     "0xc0",
+     "int",
+     1,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x1",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x2",
+     [
+      "int"
+     ],
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     "0x7",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x9",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0xe",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x12",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x16",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x48",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x4c",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x12c",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x1b3",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x734",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "XiEvent",
+   "sites": 39,
+   "units": 153,
+   "gold": 1,
+   "offsets_used": 84,
+   "declared": 52,
+   "undeclared": 32,
+   "promotable": 1,
+   "blockers": 31,
+   "promote_list": [
+    [
+     "0x164",
+     "int",
+     2,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0xe",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x16",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x17",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0xe8",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xec",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xf0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xf4",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1,
+      2
+     ],
+     1
+    ],
+    [
+     "0xf5",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0xfc",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x104",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x108",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "0x10a",
+     [
+      "int"
+     ],
+     [
+      2
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "XiAtelBuff",
+   "sites": 101,
+   "units": 65,
+   "gold": 7,
+   "offsets_used": 188,
+   "declared": 151,
+   "undeclared": 37,
+   "promotable": 3,
+   "blockers": 34,
+   "promote_list": [
+    [
+     "0xec",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x608",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x7d8",
+     "int",
+     4,
+     5
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x2",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      2
+     ],
+     2
+    ],
+    [
+     "0x40",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x70",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x88",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xb2",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x100",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x260",
+     [
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x264",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x298",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x2c8",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x59c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x5c4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "KO",
+   "sites": 62,
+   "units": 7,
+   "gold": 0,
+   "offsets_used": 77,
+   "declared": 30,
+   "undeclared": 47,
+   "promotable": 9,
+   "blockers": 38,
+   "promote_list": [
+    [
+     "0x30",
+     "float",
+     4,
+     2
+    ],
+    [
+     "0x34",
+     "float",
+     4,
+     2
+    ],
+    [
+     "0x70",
+     "float",
+     4,
+     2
+    ],
+    [
+     "0x98",
+     "float",
+     4,
+     2
+    ],
+    [
+     "0xa4",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0xa8",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0xac",
+     "int",
+     1,
+     2
+    ],
+    [
+     "0xb0",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0xb8",
+     "float",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x0",
+     [
+      "#addr",
+      "float",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     3
+    ],
+    [
+     "0x8",
+     [
+      "#addr",
+      "float",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     3
+    ],
+    [
+     "0xc",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      2
+     ],
+     3
+    ],
+    [
+     "0x10",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x14",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x18",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x20",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x24",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x28",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x58",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x64",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ],
+    [
+     "0x68",
+     [
+      "#addr",
+      "float"
+     ],
+     [
+      4
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "class": "XiActor",
+   "sites": 54,
+   "units": 80,
+   "gold": 10,
+   "offsets_used": 87,
+   "declared": 35,
+   "undeclared": 52,
+   "promotable": 7,
+   "blockers": 45,
+   "promote_list": [
+    [
+     "0x8c",
+     "float",
+     4,
+     2
+    ],
+    [
+     "0xc4",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1bc",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1c0",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1e0",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1ec",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x3b4",
+     "int",
+     4,
+     2
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x18",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x1a",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x2c",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     7
+    ],
+    [
+     "0x30",
+     [
+      "#addr",
+      "int",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     5
+    ],
+    [
+     "0x36",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x44",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x48",
+     [
+      "float",
+      "int"
+     ],
+     [
+      4
+     ],
+     4
+    ],
+    [
+     "0x4c",
+     [
+      "float"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x54",
+     [
+      "#addr",
+      "pointer"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xa4",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xac",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0xb0",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "class": "XiSkeletonActor",
+   "sites": 313,
+   "units": 133,
+   "gold": 8,
+   "offsets_used": 315,
+   "declared": 223,
+   "undeclared": 92,
+   "promotable": 42,
+   "blockers": 50,
+   "promote_list": [
+    [
+     "0xc8",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0xcc",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0xd0",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0xe4",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0xe8",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0xec",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0xf0",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0x110",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0x120",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0x12c",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x188",
+     "int",
+     4,
+     7
+    ],
+    [
+     "0x198",
+     "int",
+     4,
+     4
+    ],
+    [
+     "0x19c",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1bc",
+     "int",
+     4,
+     8
+    ],
+    [
+     "0x1c0",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0x1c4",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x1c8",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1dc",
+     "int",
+     4,
+     4
+    ],
+    [
+     "0x1e0",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x1e4",
+     "int",
+     4,
+     4
+    ],
+    [
+     "0x1ec",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x204",
+     "int",
+     4,
+     7
+    ],
+    [
+     "0x210",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0x218",
+     "int",
+     4,
+     8
+    ],
+    [
+     "0x220",
+     "int",
+     4,
+     8
+    ],
+    [
+     "0x260",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x298",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x304",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x31c",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x330",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x34c",
+     "int",
+     4,
+     8
+    ],
+    [
+     "0x358",
+     "int",
+     4,
+     8
+    ],
+    [
+     "0x360",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x36c",
+     "int",
+     4,
+     7
+    ],
+    [
+     "0x378",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x384",
+     "int",
+     4,
+     3
+    ],
+    [
+     "0x394",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x3a4",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x3c8",
+     "int",
+     4,
+     2
+    ],
+    [
+     "0x3d8",
+     "int",
+     4,
+     6
+    ],
+    [
+     "0x400",
+     "int",
+     4,
+     5
+    ],
+    [
+     "0x5e0",
+     "int",
+     1,
+     4
+    ]
+   ],
+   "blocker_list": [
+    [
+     "0x1c",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      4
+     ],
+     4
+    ],
+    [
+     "0x2c",
+     [
+      "int"
+     ],
+     [
+      4
+     ],
+     1
+    ],
+    [
+     "0x31",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x32",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x33",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x35",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x39",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x3a",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x3b",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x3d",
+     [
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x3e",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ],
+    [
+     "0x3f",
+     [
+      "#addr",
+      "int"
+     ],
+     [
+      1
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "typable": [
+  "YmResource",
+  "LockColorDriveTask",
+  "CIwHnCancel",
+  "YmMusicLoadTask",
+  "YmParentTask",
+  "LockConstrainDriveTask",
+  "ActorColorDriveTask"
+ ]
+}

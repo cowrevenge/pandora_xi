@@ -24492,6 +24492,11 @@
    "kind": "int",
    "name": "field_0x14"
   },
+  "0x18": {
+   "c_type": "uint32_t",
+   "kind": "int",
+   "name": "field_0x18"
+  },
   "0x1a": {
    "c_type": "uint16_t",
    "kind": "int",

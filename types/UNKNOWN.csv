@@ -1025,11 +1025,12 @@ YmMcb,0xd58,void *,named/typed with a gap,pointer with unknown target,1
 YmMenuShape,0x4,,rejected,kind unknown (used as address and as a value),3
 YmMmdElem,0xa0,,rejected,kind unknown (used as address and as a value),1
 YmMusicLoadTask,0x0,void *,named/typed with a gap,pointer with unknown target,2
-YmResource,0x0,void *,named/typed with a gap,pointer with unknown target,8
+YmResource,0x0,void *,named/typed with a gap,pointer with unknown target,9
 YmResource,0x4,void *,named/typed with a gap,pointer with unknown target,1
 YmResource,0x10,void *,named/typed with a gap,pointer with unknown target,2
+YmResource,0x1a,uint16_t,recovered as an anonymous union member,folded into 0x18 (uint32_t field_0x18) so both widths the code uses are named; offsetof is asserted for each in check32,1
 YmResource,0x1c,void *,named/typed with a gap,pointer with unknown target,1
-YmResource,0x30,,rejected,kind unknown (used as address and as a value),1
+YmResource,0x30,,rejected,kind unknown (used as address and as a value),2
 YmResourceFile,0x4,void *,named/typed with a gap,pointer with unknown target,2
 YmResourceFile,0x8,,rejected,kind unknown (used as address and as a value),2
 YmResourceFile,0x40004,,rejected,kind unknown (used as address and as a value),2
