@@ -14692,12 +14692,12 @@
   "why": "fault"
  },
  "10062de0": {
+  "tier": "gold",
+  "why": "",
   "blocks": "16/16",
   "clean": 100,
   "src": "native",
-  "tier": "gold",
-  "verified": true,
-  "why": ""
+  "verified": true
  },
  "10062e20": {
   "blocks": "0/32",
@@ -86275,12 +86275,12 @@
   "why": ""
  },
  "1027e430": {
+  "tier": "gold",
+  "why": "",
   "blocks": "19/19",
   "clean": 100,
   "src": "native",
-  "tier": "gold",
-  "verified": true,
-  "why": ""
+  "verified": true
  },
  "1027e460": {
   "blocks": "7/7",
