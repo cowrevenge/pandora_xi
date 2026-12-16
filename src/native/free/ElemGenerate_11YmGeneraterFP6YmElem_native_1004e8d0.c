@@ -8929,7 +8929,7 @@ E_10050b10:
 E_10050b19:
     xi_st32(pnx_sp0 + (-284), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    YmGenerater_fn_10052980(XI_CAST(struct YmGenerater *, ebx), 1u, &pnx_callee_eax, &pnx_callee_edx);
+    YmGenerater_fn_10052980(XI_CAST(struct YmGenerater *, ebx), (uint32_t)(uint8_t)(1u), &pnx_callee_eax, &pnx_callee_edx);
     t899 = in_edx;
     edx = t899;
 E_10050b22:
@@ -12656,7 +12656,7 @@ E_10051dcb:
 E_10051dd6:
     xi_st32(pnx_sp0 + (-284), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-280)));
-    SkyDome_AddToByte1(XI_CAST(unsigned char *, esi), eax, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
+    SkyDome_AddToByte1(XI_CAST(unsigned char *, esi), (uint32_t)(uint8_t)(eax), eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t214 = in_ecx;
     t215 = in_edx;
     ecx = t214;
@@ -12716,7 +12716,7 @@ E_10051e07:
 E_10051e19:
     xi_st32(pnx_sp0 + (-284), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (280), xi_ld32(pnx_sp0 + (-280)));
-    t203 = SkyDome_AddToByte1(XI_CAST(unsigned char *, ebx + 0xf8u), esi, eax, edx, &pnx_callee_eax, &pnx_callee_edx);
+    t203 = SkyDome_AddToByte1(XI_CAST(unsigned char *, ebx + 0xf8u), (uint32_t)(uint8_t)(esi), eax, edx, &pnx_callee_eax, &pnx_callee_edx);
     t204 = in_edx;
     eax = t203;
     edx = t204;

@@ -232,7 +232,7 @@ L_10081372: ;
     if ((eax & 0x10u) == 0u) goto L_100813f0;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t19 = filteringCommand_inner_step(0u);
+    t19 = filteringCommand_inner_step((uint32_t)(uint8_t)(0u));
     t20 = in_ecx;
     t21 = machine_edx;
     if ((uint8_t)t19 != 0u)

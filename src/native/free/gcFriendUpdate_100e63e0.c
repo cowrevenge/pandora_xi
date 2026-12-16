@@ -6,6 +6,7 @@
 #include "NetCellFont_ClearBit0Slot_100e6370.h"
 #include "gcCacheGetQueryIdInfoArea_100e1ad0.h"
 #include "gcCacheSubmitQueryByIdList_100e6650.h"
+#include "gcFriendChrUpdateBussyCheck_100e67e0.h"
 #include "gcFriendChrUpdateTimingCheck_100e6790.h"
 
 uint32_t gcFriendUpdate(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_edx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -242,7 +243,7 @@ E_100e6508:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                t17 = NetCellFont_ClearBit0Slot(ebp);
+                t17 = NetCellFont_ClearBit0Slot((uint32_t)(uint16_t)(ebp));
                 t18 = in_ecx;
                 t19 = machine_edx;
                 eax = t17;
@@ -392,7 +393,7 @@ E_100e65f0:
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    t29 = NetCellFont_ClearBit0Slot(ebp);
+    t29 = NetCellFont_ClearBit0Slot((uint32_t)(uint16_t)(ebp));
     t30 = in_ecx;
     t31 = machine_edx;
     eax = t29;

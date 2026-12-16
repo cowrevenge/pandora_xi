@@ -24,9 +24,9 @@ uint32_t eax;
     uint32_t zf;
     *out_eax = arg1;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_inner_step_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1));
+    t1 = (uint32_t)(uintptr_t)(menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_inner_step_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uint16_t)(arg1)));
     t2 = machine_edx;
-    t3 = (uint32_t)(uintptr_t)(menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_inner_step_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2));
+    t3 = (uint32_t)(uintptr_t)(menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_inner_step_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uint16_t)(arg2)));
     t4 = machine_edx;
     if (t1 == 0xffffffffu)
     {

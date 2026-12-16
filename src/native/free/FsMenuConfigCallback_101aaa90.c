@@ -401,7 +401,7 @@ E_101aac29:
 E_101aac37:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t49 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), 1u, arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t49 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), (uint32_t)(uint8_t)(1u), arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t50 = in_ecx;
     t51 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xfu));
@@ -439,7 +439,7 @@ L_101aac9b: ;
 E_101aac9b:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t68 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), 0u, arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t68 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), (uint32_t)(uint8_t)(0u), arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t69 = in_ecx;
     t70 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xfu));
@@ -504,7 +504,7 @@ E_101aad2d:
 E_101aad3b:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), 1u, arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t5 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), (uint32_t)(uint8_t)(1u), arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t6 = in_ecx;
     t7 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xb7u));
@@ -544,7 +544,7 @@ L_101aada5: ;
 E_101aada5:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t26 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), 0u, arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t26 = (CTkDrawMessageWindow_SetModeVARIABLE(XI_CAST(unsigned char *, ecx), (uint32_t)(uint8_t)(0u), arg2, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t27 = in_ecx;
     t28 = machine_edx;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xb7u));

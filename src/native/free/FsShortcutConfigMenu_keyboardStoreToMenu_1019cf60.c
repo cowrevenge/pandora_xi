@@ -29,7 +29,7 @@ L_1019cf6a: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = FsShortcutConfigMenu_keyboardStoreToMenu_shared_step(t1);
+    t2 = FsShortcutConfigMenu_keyboardStoreToMenu_shared_step((uint32_t)(uint16_t)(t1));
     t3 = in_ecx;
     t4 = machine_edx;
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t2));

@@ -9,7 +9,7 @@ void Plant1Menu_OnActive(uint32_t param_1, uint32_t param_2, uint32_t in_eax, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (plant_menu_set_active_flag(in_eax), 0u);
+    (plant_menu_set_active_flag((uint32_t)(uint8_t)(in_eax)), 0u);
       return;
 /* COW_LIFTED END */
 }

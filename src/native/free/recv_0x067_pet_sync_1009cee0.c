@@ -172,7 +172,7 @@ L_1009cfcc: ;
                     *out_eax = t14;
                     *out_edx = t13;
                     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-                    t15 = (recv_0x067_pet_sync_inner_step_c(XI_CAST(uint32_t *, arg1), t14), 0u);
+                    t15 = (recv_0x067_pet_sync_inner_step_c(XI_CAST(uint32_t *, arg1), (uint32_t)(uint8_t)(t14)), 0u);
                     t16 = in_ecx;
                     t17 = machine_edx;
                     t18 = (t16 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (37));

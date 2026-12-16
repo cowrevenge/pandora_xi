@@ -5,6 +5,6 @@
 
 uint32_t forward_to_swap_bytes_u16_stub(uint32_t param)
 {
-return swap_bytes_u16(param);
+return swap_bytes_u16((uint32_t)(int32_t)(int16_t)(param));
     return 0u;
 }

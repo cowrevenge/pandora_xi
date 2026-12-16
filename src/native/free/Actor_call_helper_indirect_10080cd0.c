@@ -12,7 +12,7 @@ void Actor_call_helper_indirect(uint32_t param_1, uint32_t in_eax, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uVar1 = (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(0u, &pnx_callee_eax), 0u);
-      (cmdf_COM_STATUSOFF(uVar1 | 0x40), 0u);
+      (cmdf_COM_STATUSOFF((uint32_t)(uint16_t)(uVar1 | 0x40)), 0u);
       return;
 /* COW_LIFTED END */
 }

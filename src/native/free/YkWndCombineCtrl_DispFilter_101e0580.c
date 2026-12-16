@@ -57,7 +57,7 @@ L_101e05c4: ;
     return 0x80404040u;
 L_101e05d8: ;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = menu_tskill2_fn_101e0df0(XI_CAST(struct menu_tskill2 *, (XI_GLOBAL(uint32_t, 0x106634acu))), eax);
+    t6 = menu_tskill2_fn_101e0df0(XI_CAST(struct menu_tskill2 *, (XI_GLOBAL(uint32_t, 0x106634acu))), (uint32_t)(uint8_t)(eax));
     t7 = machine_edx;
     *out_edx = t7;
     return (-((uint8_t)t6 != 0u) & 0xffffbfa0u) - 0x7f7f7f80u;

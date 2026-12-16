@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c33d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelMess_idle_100c33d0.h"
+#include "XiAtelMess_MesDecode_100c1650.h"
 #include "XiAtelMess_XiAtelMess_get_member_for_idle_100c2fb0.h"
 #include "XiAtelMess_XiAtelMess_get_member_for_idle_a_100c30e0.h"
 #include "XiAtelMess_XiAtelMess_get_member_ptr_for_idle_100c2fd0.h"
@@ -9,13 +10,20 @@
 #include "XiAtelMess_idle_get_member_helper_100c1610.h"
 #include "XiAtelMess_idle_inner_step_100c1190.h"
 #include "XiAtelMess_list_remove_100c3290.h"
+#include "XiEvent_GetSingleton_100bd760.h"
+#include "XiEvent_StepTimedMessage_100c3480.h"
 
-void XiAtelMess_idle(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiAtelMess_idle(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
@@ -81,7 +89,7 @@ L_100c33df: ;
             edx = t5;
             edi = t1;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t6 = ((uint32_t (*)(void))(uintptr_t)0x100bd760u)();
+            t6 = (XiEvent_GetSingleton(eax, ecx, edx, &pnx_callee_eax), 0u);
             t7 = machine_edx;
             *out_edx = t7;
             t8 = (XiAtelMess_idle_get_member_helper(XI_CAST(uint32_t *, t6), &pnx_callee_eax), 0u);
@@ -97,7 +105,7 @@ L_100c33df: ;
                 ecx = t9;
                 edx = t10;
                 xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                t11 = ((uint32_t (*)(void))(uintptr_t)0x100bd760u)();
+                t11 = (XiEvent_GetSingleton(eax, ecx, edx, &pnx_callee_eax), 0u);
                 t12 = machine_edx;
                 xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
                 t13 = XiAtelMess_idle_inner_step(XI_CAST(unsigned char *, t11), edi, t11, t12, &pnx_callee_ecx, &pnx_callee_edx);
@@ -123,10 +131,10 @@ L_100c33df: ;
             ecx = t17;
             edx = t18;
             xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t19 = ((uint32_t (*)(void))(uintptr_t)0x100bd760u)();
+            t19 = (XiEvent_GetSingleton(eax, ecx, edx, &pnx_callee_eax), 0u);
             t20 = machine_edx;
             *out_edx = t20;
-            t21 = ((uint32_t (*)(void))(uintptr_t)0x100c1650u)();
+            t21 = XiAtelMess_MesDecode(0u, XI_CAST(unsigned char *, t19), in_af, in_cf, in_df, eax, in_ebp, in_ebx, t19, edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             t22 = machine_edx;
             if (t21 == 0u)
             {
@@ -146,7 +154,7 @@ L_100c33df: ;
                 t26 = machine_edx;
                 t27 = (t25 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, t25) + (0));
                 *out_edx = t26;
-                (XiAtelMess_XiAtelMess_set_color_if_nonzero(XI_CAST(struct XiAtelMess *, esi), t27), 0u);
+                (XiAtelMess_XiAtelMess_set_color_if_nonzero(XI_CAST(struct XiAtelMess *, esi), (uint32_t)(uint8_t)(t27)), 0u);
                 t28 = machine_edx;
                 edx = t28;
             }
@@ -154,7 +162,7 @@ L_100c33df: ;
         *out_edx = edx;
         t29 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
         xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t30 = ((uint32_t (*)(void))(uintptr_t)0x100c3480u)();
+        t30 = XiEvent_StepTimedMessage(0u, XI_CAST(unsigned char *, esi), in_af, in_cf, in_df, eax, in_ebp, in_ebx, esi, edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         t31 = machine_edx;
         if (t30 != 1u)
         {

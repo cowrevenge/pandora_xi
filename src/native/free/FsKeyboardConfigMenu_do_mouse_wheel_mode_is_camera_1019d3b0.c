@@ -85,7 +85,7 @@ uint32_t eax;
     t15 = in_ecx;
     t16 = machine_edx;
     *out_edx = t16;
-    t17 = (FsShortcutConfigMenuSubA_setup_cursor_and_help_set_global_helper(0u), 0u);
+    t17 = (FsShortcutConfigMenuSubA_setup_cursor_and_help_set_global_helper((uint32_t)(uint8_t)(0u)), 0u);
     t18 = machine_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
     *out_edi = in_edi;

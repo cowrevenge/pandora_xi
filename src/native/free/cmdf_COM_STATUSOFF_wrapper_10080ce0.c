@@ -18,7 +18,7 @@ uint32_t cmdf_COM_STATUSOFF_wrapper(uint32_t eax, uint32_t ecx, uint32_t in_eax)
     /* 10080cea: push eax
        10080ceb: call 0x10080d10
        The pushed value is the single stack argument. */
-    (cmdf_COM_STATUSOFF(in_eax), 0u);
+    (cmdf_COM_STATUSOFF((uint32_t)(uint16_t)(in_eax)), 0u);
 
     /* 10080cf0: pop ecx
        ecx is not required by the comparison, but the pop restores esp.

@@ -619,7 +619,7 @@ E_1002b938:
         *out_eax = t42;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-140)));
-        t43 = (ModelTranslucent_SetColorForce((XI_GLOBAL(uint32_t, 0x104574acu)), t42), 0u);
+        t43 = (ModelTranslucent_SetColorForce((XI_GLOBAL(uint32_t, 0x104574acu)), (uint32_t)(uint8_t)(t42)), 0u);
         t44 = machine_edx;
         eax = t43;
         edx = t44;

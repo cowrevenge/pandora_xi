@@ -172,7 +172,7 @@ L_100fba13: ;
     t20 = in_ecx;
     t21 = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t22 = (gcZone_set_pending_zone_id(1u), 0u);
+    t22 = (gcZone_set_pending_zone_id((uint32_t)(uint16_t)(1u)), 0u);
     return (t22 & 0xffffff00u) | 1u;
     return eax;
 }

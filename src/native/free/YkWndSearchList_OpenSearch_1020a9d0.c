@@ -323,7 +323,7 @@ E_1020ab25:
     *out_ecx = t34;
     *out_edx = t35;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    gcCacheSubmitQueryByAuctionItem2(arg2, t33, 3u, 0x1020ac30u, (uint32_t)(uintptr_t)(self), 5u, eax, ecx, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    gcCacheSubmitQueryByAuctionItem2(arg2, t33, 3u, 0x1020ac30u, (uint32_t)(uintptr_t)(self), 5u, 0u, eax, 0u, 0u, ecx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t36 = in_ecx;
     t37 = machine_edx;
     ecx = t36;
@@ -348,7 +348,7 @@ E_1020ab63:
     *out_ecx = t27;
     *out_edx = t28;
     xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    gcCacheSubmitQueryForAuctionHist2(arg2, t26, 3u, 0x1020ac30u, (uint32_t)(uintptr_t)(self), 5u, ecx, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    gcCacheSubmitQueryForAuctionHist2(arg2, t26, 3u, 0x1020ac30u, (uint32_t)(uintptr_t)(self), 5u, 0u, 0u, 0u, ecx, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
     t29 = in_ecx;
     t30 = machine_edx;
     ecx = t29;

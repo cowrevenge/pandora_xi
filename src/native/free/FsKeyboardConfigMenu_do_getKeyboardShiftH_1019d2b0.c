@@ -32,7 +32,7 @@ L_1019d2c3: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = getKeyboardShiftH(eax);
+        t1 = getKeyboardShiftH((uint32_t)(uint8_t)(eax));
         t2 = in_ecx;
         t3 = machine_edx;
         xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)((uint8_t)t1));
@@ -65,7 +65,7 @@ L_1019d2eb: ;
             *out_eax = eax;
             *out_edx = edx;
             xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-            t4 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(eax, 0u), 0u);
+            t4 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step((uint32_t)(uint8_t)(eax), (uint32_t)(uint8_t)(0u)), 0u);
             t5 = in_ecx;
             t6 = machine_edx;
             if ((int32_t)(esi + 1u) < 4)

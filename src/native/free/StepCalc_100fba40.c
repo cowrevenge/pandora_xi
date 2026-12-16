@@ -165,7 +165,7 @@ L_100fbb17: ;
     t19 = in_ecx;
     t20 = in_edx;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t21 = (gcZone_set_pending_zone_id(2u), 0u);
+    t21 = (gcZone_set_pending_zone_id((uint32_t)(uint16_t)(2u)), 0u);
     return (t21 & 0xffffff00u) | 1u;
     return eax;
 }

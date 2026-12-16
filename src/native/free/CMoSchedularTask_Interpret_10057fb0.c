@@ -16722,7 +16722,7 @@ E_1005c1ad:
     t713 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (136))) + (8));
     xi_st32(pnx_sp0 + (-616), (uint32_t)(t713));
     xi_st32(pnx_sp0 + (612), xi_ld32(pnx_sp0 + (-612)));
-    (CMoSchedularTask_Interpret_inner_step_a(XI_CAST(unsigned char *, eax), t713), 0u);
+    (CMoSchedularTask_Interpret_inner_step_a(XI_CAST(unsigned char *, eax), (uint32_t)(uint8_t)(t713)), 0u);
 E_1005c1be:
     *out_ebx = xi_ld32(pnx_sp0 + (-600));
     *out_esi = xi_ld32(pnx_sp0 + (-608));

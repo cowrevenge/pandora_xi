@@ -173,7 +173,7 @@ L_100bae5f: ;
     loc_10 = 1u;
 L_100bae65: ;
     xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    (event_set_entity_render_flag(loc_10), 0u);
+    (event_set_entity_render_flag((uint32_t)(uint8_t)(loc_10)), 0u);
 L_100bae6d: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));
     return;

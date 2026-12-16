@@ -129,7 +129,7 @@ uint32_t eax;
 L_100873f7: ;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t18 = content_flag_test(4u);
+    t18 = content_flag_test((uint32_t)(uint8_t)(4u));
     t19 = in_ecx;
     t20 = machine_edx;
     if ((uint8_t)t18 == 0u) goto L_1008746b;
@@ -175,7 +175,7 @@ L_100873f7: ;
     t33 = (AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, edx, &pnx_callee_edx), 0u);
     t34 = in_ecx;
     t35 = machine_edx;
-    (content_flag_clear(4u), 0u);
+    (content_flag_clear((uint32_t)(uint8_t)(4u)), 0u);
     return;
 L_100873e7: ;
     if ((uint8_t)ebx == 1u)
@@ -200,7 +200,7 @@ L_10087453: ;
     t37 = (AtelIdle_wraps_ResetHelpAndTitle_thunk(t36, 0u, t36, edx), 0u);
     t38 = in_ecx;
     t39 = machine_edx;
-    (content_flag_clear(4u), 0u);
+    (content_flag_clear((uint32_t)(uint8_t)(4u)), 0u);
 L_1008746b: ;
     return;
 }

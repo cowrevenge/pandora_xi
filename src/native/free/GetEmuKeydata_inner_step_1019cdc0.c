@@ -30,7 +30,7 @@ L_1019cdd7: ;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = FsShortcutConfigMenu_keyboardStoreToMenu_shared_step(t1);
+    t2 = FsShortcutConfigMenu_keyboardStoreToMenu_shared_step((uint32_t)(uint16_t)(t1));
     t3 = in_ecx;
     t4 = machine_edx;
     if ((uint8_t)t2 == (uint8_t)arg1)

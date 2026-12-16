@@ -46,7 +46,7 @@ L_1019d36e: ;
         *out_eax = eax;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        t2 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step(eax, t1), 0u);
+        t2 = (FsKeyboardConfigMenu_keyboardStoreToAssin_shared_step((uint32_t)(uint8_t)(eax), (uint32_t)(uint8_t)(t1)), 0u);
         t3 = in_ecx;
         t4 = machine_edx;
         if ((int32_t)(esi + 1u) < 4)

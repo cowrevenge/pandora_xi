@@ -2571,7 +2571,7 @@ E_100a6a62:
                 xi_st32(pnx_sp0 + (-248), (uint32_t)(0u));
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (232), xi_ld32(pnx_sp0 + (-244)));
-                t192 = YmCameraManager_fn_1001e2d0(0u);
+                t192 = YmCameraManager_fn_1001e2d0((uint32_t)(uint8_t)(0u));
                 t193 = machine_edx;
                 eax = t192;
                 edx = t193;

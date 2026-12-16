@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "AbilitySortMenuSubI_OnInitialUpdatePrimitive_1012de20.h"
 #include "AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper_10080d00.h"
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
+#include "CTkMenuCtrlData_UpdateMenuFrameSize_forUS_1011ad50.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
 #include "cmdf_COM_STATUSOFF_10080d10.h"
 #include "gcConfGmLevelGet_101cc350.h"
@@ -11,6 +13,10 @@
 void AbilitySortMenuSubI_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char pnx_frame[76];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 36;
@@ -82,7 +88,7 @@ E_1012de40:
     *out_edx = edx;
     t1 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = ((uint32_t (*)(void))(uintptr_t)0x1011ad50u)();
+    t2 = (CTkMenuCtrlData_UpdateMenuFrameSize_forUS(t1, eax, edx), 0u);
     t3 = in_ecx;
     t4 = machine_edx;
     eax = t2;
@@ -131,7 +137,7 @@ E_1012de97:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u);
     t19 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t20 = (uint32_t)(uintptr_t)(((uint32_t (*)(uint32_t))(uintptr_t)0x10118f70u)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u)));
+    t20 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t19), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, machine_edx, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t21 = in_ecx;
     t22 = machine_edx;
     xi_st8(self + (36), (uint8_t)(0u));
@@ -147,7 +153,7 @@ E_10080ca0:
     t25 = machine_edx;
     t26 = (t23 & 0xffffff00u) | (uint8_t)(t23 | 0x20u);
     *out_edx = t25;
-    t27 = (cmdf_COM_STATUSOFF(t26), 0u);
+    t27 = (cmdf_COM_STATUSOFF((uint32_t)(uint16_t)(t26)), 0u);
     t28 = machine_edx;
     *out_esi = in_esi;
     *out_edx = t28;

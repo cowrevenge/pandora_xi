@@ -140,13 +140,13 @@ L_101500eb: ;
     *out_ebx = 0u;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc0u);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t19 = (uint32_t)(uintptr_t)((CTkInputCtrl_fn_10159880(XI_CAST(struct CTkInputCtrl *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc2u), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t19 = (uint32_t)(uintptr_t)((CTkInputCtrl_fn_10159880(XI_CAST(struct CTkInputCtrl *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc0u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc2u), (uint32_t)(uint8_t)(0u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t20 = machine_edx;
     xi_st16(self + (194), (uint16_t)((uint16_t)(xi_ld16(self + (194)) + 0xfff6u)));
     xi_st8(self + (184), (uint8_t)(1u));
     *out_ebx = 0u;
     *out_edx = t20;
-    t21 = (uint32_t)(uintptr_t)((CTkInputCtrl_fn_10159880(XI_CAST(struct CTkInputCtrl *, (XI_GLOBAL(uint32_t, 0x1057876cu))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbeu), 1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t21 = (uint32_t)(uintptr_t)((CTkInputCtrl_fn_10159880(XI_CAST(struct CTkInputCtrl *, (XI_GLOBAL(uint32_t, 0x1057876cu))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbeu), (uint32_t)(uint8_t)(1u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t22 = machine_edx;
     if ((uint8_t)t21 != 0u)
     {
@@ -164,7 +164,7 @@ L_10150181: ;
     *out_ebx = 0u;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu);
     xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t23 = (uint32_t)(uintptr_t)((CTkInputCtrl_fn_10159880(XI_CAST(struct CTkInputCtrl *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbeu), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t23 = (uint32_t)(uintptr_t)((CTkInputCtrl_fn_10159880(XI_CAST(struct CTkInputCtrl *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbeu), (uint32_t)(uint8_t)(0u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
     t24 = machine_edx;
     xi_st8(self + (184), (uint8_t)(0u));
     eax = t23;

@@ -537,7 +537,7 @@ E_101b75d9:
     *out_eax = eax;
     *out_edx = t50;
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t51 = FsTextInput_getTextColor(t50);
+    t51 = FsTextInput_getTextColor((uint32_t)(uint8_t)(t50));
     t52 = machine_edx;
     eax = t51;
     edx = t52;
@@ -604,7 +604,7 @@ E_101b7658:
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = edx;
             xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-            t56 = FsTextInput_getTextColor(t55);
+            t56 = FsTextInput_getTextColor((uint32_t)(uint8_t)(t55));
             t57 = in_ecx;
             t58 = machine_edx;
             eax = t56;
@@ -677,7 +677,7 @@ E_101b76e0:
     *out_eax = t63;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t64 = FsTextInput_getTextColor(t63);
+    t64 = FsTextInput_getTextColor((uint32_t)(uint8_t)(t63));
     t65 = in_ecx;
     eax = t64;
     ecx = t65;
@@ -751,7 +751,7 @@ E_101b776d:
                 *out_eax = t70;
                 *out_edx = edx;
                 xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                t71 = FsTextInput_getTextColor(t70);
+                t71 = FsTextInput_getTextColor((uint32_t)(uint8_t)(t70));
                 t72 = machine_edx;
                 eax = t71;
                 edx = t72;

@@ -201,7 +201,7 @@ E_10110d3b:
         ecx = xi_ld32(self + (76));
 E_10110d42:
         xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        t15 = FDtQuestionNode_dtor_inner_step(XI_CAST(unsigned char *, ecx), 1u);
+        t15 = FDtQuestionNode_dtor_inner_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uint8_t)(1u));
         t16 = machine_edx;
         eax = t15;
         edx = t16;

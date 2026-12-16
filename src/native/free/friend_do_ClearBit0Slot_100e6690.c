@@ -47,7 +47,7 @@ L_100e66ac: ;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        NetCellFont_ClearBit0Slot(t1);
+        NetCellFont_ClearBit0Slot((uint32_t)(uint16_t)(t1));
         t2 = in_ecx;
         t3 = machine_edx;
         eax = (XI_GLOBAL(uint32_t, 0x104df770u));

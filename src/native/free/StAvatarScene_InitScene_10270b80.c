@@ -357,7 +357,7 @@ E_10270de4:
     *out_eax = eax;
     *out_ecx = ecx;
     xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-20)));
-    t40 = (StAvatarScene_InitScene_shared_step(0x1099b13cu, eax, loc_18), 0u);
+    t40 = (StAvatarScene_InitScene_shared_step(0x1099b13cu, eax, (uint32_t)(uint8_t)(loc_18)), 0u);
     t41 = in_ecx;
     t42 = machine_edx;
     t43 = 0x1099c578u + esi * 0x180u;
