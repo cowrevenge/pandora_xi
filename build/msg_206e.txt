@@ -1,0 +1,29 @@
+Pass 206 board + stores + docs: fault group walled, drain at 1,715 judged / 497 gold
+
+Board (tools/status.py full build, every number from files on disk): 98.5% native, 2.3% judged gold on the
+32-bit judge (497 gold of 1,715 judged there), pass rate 29.0%, 484 of that gold survived the sabotage control.
+x64 ok 21,279 fail 1, x86 ok 21,279 fail 1, pointer-width warnings 0, DLL LINKED (27,531 objects), units on disk
+21,280 == registry 21,280. The one failure is the recorded free/D3DX_png_read_row_102ef619.c.
+
+Stores committed: notes/judged.json (the x64 backlog store) and notes/judged_x86.json (the counted 32-bit store).
+
+notes/WALL.md gains the `fault` first-mismatch group (393 lines now). The honest summary of why it is walled:
+three fixes in a row on it (pass 201 seam, pass 204 retry, pass 205/206 raw-call rule) each added fewer than 20
+gold. Pass 206 shipped the raw-call rule and it works - 109 rows lost their raw call and build/mechanism206.py
+shows ZERO of the converted rows still carries the side-B fault-at-zero signature - but re-judging all 223 rows
+the release changed (build/pool206.json, XREFRESH=1, baseline recorded first) moved the gold in that pool from 1
+to 1. What is left under the label is two different problems: 644 of the 1,109 fail rows have clean=0 (side B
+faults on every state - a fidelity gap, not a call shape) and the rest have high clean but partial blocks
+(clean=1989 blocks=16/52, clean=1381 blocks=25/68 - gated on COVERAGE, so a row that agrees everywhere it goes
+still fails because it does not go everywhere). Three named reopen conditions are written there, and the group is
+split so the next pass aims at one population instead of the label.
+
+docs/WORKLOG.md pass-206 section landed (13,767 lines): the release fixed point, the raw-call rule and its
+measured 180 -> 71, the five build failures, the sticky-naming rule that fixed three of them, the two choices
+recorded under 'never ask and wait' (restore the callee from git rather than hand-edit a caller or ship an alias
+header; keep the faithful 24-param callee for the row already recorded since pass 202), and the note that
+restoring the callees unblocked three rows that had been refusing against the release's own new registry record.
+
+Next group (Phase 3 step 1, from build/cell206.py): outside the walled fault family the largest is `eax` as the
+first mismatch - makes_calls x eax 51, pnx_frame x eax 28, x87 x eax 23 = 102 units - then out-of-region write
+(23), call count (22), memory (56 across kinds). The standing drain restarts on pool195 with this commit.

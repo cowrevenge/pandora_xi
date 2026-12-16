@@ -13604,6 +13604,151 @@ single known error without a manual `callers202` round. The rule and control are
 
 <!-- PANDORA-PASS-205:END -->
 
+<!-- PANDORA-PASS-206:BEGIN -->
+# Pass 206 - the release reaches a fixed point, and the raw-call rule lands
+
+**Group taken (Phase 3):** `pnx_frame` / `makes_calls` x `fault` - continued from passes 201/204/205.
+**Rule changed:** two - (a) `build/reship_184.py` now iterates the release to a fixed point on header changes,
+(b) the pass-205 raw-call rule (bare `cdecl`/`stdcall` admitted to pass 91's under-supply delegation) was
+re-applied and released.
+
+## Why this pass exists
+
+Pass 205 wrote the raw-call rule, passed all seven arms, and then **reverted it** because the release left the
+tree unbuildable: after 260 re-renders the whole-tree build came back with `'CEnv_ctor_1000d380.h' file not
+found`, `'CEnv_UpdateStereoMode_1000d630.h' file not found` and two `too few arguments` rows. The named reopen
+condition was: *the closure must reach a fixed point for header changes*. That is what pass 206 built, and then
+it shipped the rule.
+
+## (a) The release fixed point - pass 206's own rule
+
+`build/reship_184.py` had a caller closure that asked one question: *who CALLS a unit whose header changed*.
+It never asked the other direction: *does every `#include` on disk still resolve*. A rename or a widened
+signature deletes the old header, and only the compiler noticed - so a release could print `reshipped N` and
+leave the tree broken. Three narrow hunks:
+
+- `header_names_present()` - every header the compile can actually resolve (the three dirs
+  `BD.compile_unit` searches: `src/native`, `src/native/include`, `types`).
+- `dangling_entries()` - installed rows that still `#include` a header that is gone.
+- the rounds' queue is now `sorted(set(nxt) | set(_dang206))`, and the round cap went 5 -> **20**, so the
+  release iterates until neither callers nor dangling rows remain.
+
+**Control `build/dangtest206.py`, all arms PASS** (it executes only the helper prelude, 182 of 303 lines, so
+the module's main loop never runs - importing the file would have re-released the thunk list):
+
+| arm | what it asks | result |
+|---|---|---|
+| 1 | clean tree says clean | `dangling_entries() == []` over 21,280 installed units / 21,284 resolvable headers |
+| 2a | the detection loop can fire | synthetic row with a bogus `#include` -> found |
+| 2b | the disk walk can fire | a REAL temp unit on disk with a bogus `#include` -> found, then removed |
+| 2c | no residue | after removal -> `[]` |
+| 3 | no false positive | a row including an existing header (`1000d060` -> `CAcc_CAcc_deleting_dtor_1000d060.h`) is not queued |
+
+One bug of mine, caught by the control and worth keeping as practice: I restored the monkeypatch by assigning
+the saved **list** back over the function, so the next call died with `'list' object is not callable'. Save the
+original function, not its result.
+
+## (b) The raw-call rule, re-applied and released
+
+`build/patch_undercall205.py`, one hunk at the pass-91 delegation guard in `transpile()`. The under-supply
+delegation - the machinery that can name the missing stack positions from the callee's own header - ran only
+for `OVERSUPPLY_HELPERS` or `cow_tailcall`. A site whose convention is spelled the **bare** word `cdecl` or
+`stdcall` never reached it, fell back to a raw host call
+`((uint32_t (*)(...))(uintptr_t)0xX)(...)`, and under the 32-bit judge a guest VA is not a host code pointer:
+the harness raises `[recomp] FATAL at 00000000: indirect call/jump to an address with no translation` and books
+`fault 0/-1073741819 @00000000` with side A clean.
+
+Bounded by `len(_hdr) <= OVERSUPPLY_MAX` (8): the two rows that broke the compile arm call callees declaring 19
+and 17 inputs while the site hands 3 and 2, and `fill_reg_tail` cannot name that many positions. Those keep
+declining, as they did before. `PNX_UNDERCALL205=0` restores the old set word for word.
+
+Seven arms PASS (`build/control_undercall205.py`, gated IN PROCESS): population 8/90 converted, attributable 0
+unexplained, shape 0 rows stopped being native, predicate the diagnosed row converts and switch-off equals HEAD
+while 36 rows still keep a raw call (the filler can say NO), can-fail 0/150, no-drift 0 gold in the population
+and 0 of 140 gold moved, compile 40/40 at x64 and x86.
+
+**Measured outcome of the release** (`build/rawcall205.py`, the fault cells' failed rows, asked of the units now
+on disk): rows that still contain a raw-address call went **180 of 838 (21%) -> 71 (8%)** - 109 rows converted
+off a raw call. The remaining 71 are not this rule's residue: 26 wait on `0x1002c8b0` and 6 on `0x10152ef0`
+and 5 on `0x10028710`, targets with **no vendor lift at all** (the external-call wrapper subsystem, already
+judged not-grindable), and the rest are declines from other lanes.
+
+Release: 260 units re-rendered (180 asked + 80 from the caller closure), `KEEP OLD 0`, 10 refused - and the
+refusals are other lanes naming their own blockers, not this rule failing:
+`callee 0x1000d380 reads/writes machine registers (n_in 1, n_outs 1)` (x2 rows), `bridge target 0x1000d630
+reads/writes machine registers` (x2), `guest plumbing left after rewrite: vendor helper call (not modelled)`
+(1). Chunk 1 needed **4 rounds**, i.e. the fixed point did real work.
+
+## (c) What the release actually broke, and the rule that fixes it
+
+The whole-tree build came back with **five** failures, not one, and the raw-call rule was not the cause of any of
+them. `build/blocked206.py` (which asks only the files: the failing row's own `#include` lines, the registry, and
+what HEAD published) named three of them as a **rename**, not a signature change:
+
+| failing row | missing header | callee | HEAD name -> name after the release |
+|---|---|---|---|
+| `1000d600` | `CEnv_UpdateStereoMode_1000d630.h` | `1000d630` | `CEnv_UpdateStereoMode` -> `CEnv_CEnv_UpdateStereoMode` |
+| `10001240` | `CEnv_ctor_1000d380.h` | `1000d380` | `CEnv_ctor` -> `CEnv_CEnv_ctor` |
+| `10011a00` | `CEnv_UpdateStereoMode_1000d630.h` | `1000d630` | same as above |
+
+All three callers are station-REFUSED, so the caller closure could not re-render them - a fixed point over
+*renderable* rows cannot repair a row that will not render. The fourth is an arity widening whose caller is also
+refused (`100fa180` calls `100182e0 XiErrDispose`, whose correct Phase-2 form takes 8 declared inputs where the
+refused row supplies 4), and the fifth is the row already recorded since pass 202 (`102ef619`).
+
+`build/whichcallee206b.py` is the instrument for the arity case: it matches by ENTRY through the row's own
+includes and prints `declared params: HEAD=4 now=8  this row supplies: [4]` plus which of that callee's files
+changed. (My first version, `whichcallee206.py`, matched by NAME and silently found nothing - and it also had a
+typo, `dec_now` vs `decl_now`, that only the run on the known row `102ef619` would have exposed. Control on a
+known answer, every time.)
+
+The fix is a generator rule, not a hand-edit: **a re-render must not rename an installed unit**. See commit
+`f953a292` and `build/patch_namestable206.py` - the name the entry already publishes is reused whenever its
+registry record is self-consistent, with `PNX_NAMESTABLE206=0` restoring the old derivation. Control
+`build/control_namestable206.py` PASS on five arms, including the two that make it a real test: OFF must
+reproduce the doubled name (so the rule is what fixes it) and a row with no record must fall through (so the
+rule can say NO).
+
+Then `build/restore206.py` put the three callees back to HEAD (delete what the release wrote, `git checkout HEAD`
+the HEAD files, copy the HEAD registry record verbatim) and `build/mkpool206.py` built the 223-row re-judge pool
+from the release's own lists. Two things worth writing down because they were not predicted:
+
+- the sticky rule kept the **conversion** as well as the name: `CEnv_ctor_1000d380.c` and
+  `CEnv_UpdateStereoMode_1000d630.c` now have no `(uintptr_t)0x...` in them at all.
+- restoring the callees **unblocked three rows** (`10001240`, `1000d600` rendered and shipped) that had been
+  refusing with 'callee 0x1000d380 reads/writes machine registers' - they were reading the release's *new*
+  registry record for those callees. A callee's registry record is part of its callers' refusals, so a release
+  that changes it changes which rows the station can render.
+
+## Choice recorded (never ask and wait)
+
+The four `machine registers` refusals are the pass-203 collision rows' callers: `1000d380` / `1000d630` are the
+CEnv units that were renamed `_native`, and the rows that call them are still station-refused, so they cannot
+be re-rendered to pick up the new spelling. I let the release finish and left those rows' installed text
+untouched rather than hand-editing a unit (the rule: never hand-edit a unit) - the whole-tree build is the
+authority on whether that was safe, and it is what pass 206 was measuring. If they come back as dangling
+includes the fix is the same one pass 203 used: withhold the rename for those two rows, not patch the caller.
+## Choices recorded (never ask and wait)
+
+1. **Restore the callee, do not patch the caller.** Three callers were broken by a callee's header moving. The
+   options were: hand-edit the callers (forbidden by the rules), publish an alias header under the old name
+   (plumbing that hides drift, and by the goal's own words 'renaming plumbing is not progress'), or put the
+   callee back to the version its callers were compiled against. I chose the third, done mechanically out of git
+   so no unit is hand-edited, and recorded it in `notes/BLOCKED.csv` with the exact station refusal that holds
+   it. `100182e0` is the one real loss: it keeps its raw call (so the board still counts it as a raw-call row)
+   until the guest-plumbing lane makes its caller `100fa180` renderable.
+2. **Keep the faithful callee for the already-recorded row.** `102ef619`'s callee legitimately gained a 24th
+   parameter; the unit on disk still supplies 23 and the row stays the single build error, as recorded since
+   pass 202, rather than being reverted to hide it.
+3. **Judge the released rows before claiming anything about gold.** The pool is `build/pool206.json` (223 rows),
+   re-asked with `XREFRESH=1`. Baseline before this run: of the 197 pool rows that had a verdict, **1** was gold.
+   The first 12 rows re-judged came back `fail` with no new gold, so the honest reading is that removing a raw
+   call is necessary and not sufficient for these cells - they now have to be grouped by their *new* first
+   mismatch (build/reason204.py reads the unmasked proof line) before another fix is aimed at them. That
+   measurement, not optimism about the conversion, decides the next pass.
+
+<!-- PANDORA-PASS-206:END -->
+
 
 
 
