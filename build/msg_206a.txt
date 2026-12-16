@@ -1,0 +1,27 @@
+Pass 206: the release now iterates to a fixed point for HEADER changes (pass 205's named reopen condition)
+
+build/reship_184.py had a caller closure that asked only 'who CALLS a unit whose header changed'. It never
+asked the other direction - 'does every #include on disk still resolve' - so a release could print success and
+leave the tree unbuildable. Measured in pass 205: after 260 re-renders the whole-tree build came back with
+'CEnv_ctor_1000d380.h' file not found, 'CEnv_UpdateStereoMode_1000d630.h' file not found and two 'too few
+arguments' rows, which is why the raw-call rule was reverted rather than shipped on a broken tree.
+
+Three narrow hunks: header_names_present() collects every header the compile can actually resolve (the three
+dirs BD.compile_unit searches), dangling_entries() reports installed rows that still name a header that is gone,
+and the rounds' queue is now the union of new callers AND dangling rows, with the round cap raised to 20. A row
+whose header is missing is re-rendered from its own vendor lift, which regenerates the header it needs.
+
+CONTROL build/dangtest206.py, all arms PASS (executes only the helper prelude so the main loop never runs):
+  1 clean tree -> [] (21,284 resolvable headers, 21,280 installed units; no false positives or every release
+    would queue the whole tree)
+  2a synthetic row with a bogus #include -> found
+  2b a REAL temp unit on disk with a bogus #include -> found (exercises the disk walk, not just the loop),
+     temp file removed
+  2c after removal -> [] again (no residue)
+  3 a row including an existing header (1000d060 -> CAcc_CAcc_deleting_dtor_1000d060.h) is not queued
+One bug of mine caught by the control: restoring the monkeypatch by assigning the LIST back made the next call
+fail with "'list' object is not callable" - save the original function, not its result.
+
+Also stores committed with this push: the counted 32-bit judge is at 1,689 rows / 497 gold (482 trusted); the
+x64 backlog store is at 12,446 rows / 4,882 gold. Two stale CEnv_CEnv_* files left by the reverted pass-205
+release were removed (the registry names CEnv_ctor / CEnv_UpdateStereoMode are the tracked ones).

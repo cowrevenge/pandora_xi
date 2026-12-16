@@ -96,6 +96,38 @@ def installed_files():
     return out
 
 
+def header_names_present():
+    """every header the compile can actually resolve (the dirs BD.compile_unit searches)."""
+    have = set()
+    for root in (os.path.join(ROOT, 'src', 'native'),
+                 os.path.join(ROOT, 'src', 'native', 'include'),
+                 os.path.join(ROOT, 'types')):
+        for dp, _d, fs in os.walk(root):
+            for f in fs:
+                if f.endswith('.h'):
+                    have.add(f)
+    return have
+
+
+def dangling_entries():
+    """installed rows that still #include a header which no longer exists on disk.
+
+    PASS 206: a rename or a changed signature removes the old header, and only the compiler notices. The
+    caller closure asked about CALLERS of changed units; it never asked this question, so a release could
+    finish 'successfully' and leave the tree unbuildable (measured in pass 205: two
+    'file not found' rows plus two 'too few arguments' rows after 260 re-renders)."""
+    have = header_names_present()
+    out = []
+    for e, _p, text in installed_files():
+        if not e:
+            continue
+        for m in re.finditer(r'#include\s+"([^"]+\.h)"', text):
+            if os.path.basename(m.group(1)) not in have:
+                out.append(e)
+                break
+    return sorted(set(out))
+
+
 def callers_of(entries, processed):
     """installed rows that CALL one of `entries` by a name that entry owns (registry name, or the on-disk stem:
     a renamed unit can leave the old spelling in a caller). One walk, one compiled alternation.
@@ -161,7 +193,7 @@ QUEUE = list(ENTRIES)
 ROUNDS = 0
 FILES = installed_files()
 
-while QUEUE and ROUNDS < 10:
+while QUEUE and ROUNDS < 20:
     if ROUNDS:
         print('\n--- caller round %d: %d installed caller rows must follow the new signatures ---'
               % (ROUNDS, len(QUEUE)), flush=True)
@@ -238,7 +270,13 @@ while QUEUE and ROUNDS < 10:
         if nxt:
             print('  %d changed signature(s) -> %d caller row(s) queued' % (len(CHANGED), len(nxt)), flush=True)
         CHANGED = set()
-        QUEUE = nxt
+        # PASS 206: the rounds must also fix rows whose #include no longer resolves - the exact
+        # error the compiler raises, and the reason pass 205's release was reverted.
+        _dang206 = [x for x in dangling_entries() if RENDER_COUNT.get(x, 0) < RENDER_MAX]
+        if _dang206:
+            print('  dangling includes: %d row(s) reference a header that no longer exists; queued'
+                  % len(_dang206), flush=True)
+        QUEUE = sorted(set(nxt) | set(_dang206))
     else:
         break
 
