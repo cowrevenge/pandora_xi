@@ -14471,6 +14471,73 @@ drain running.
 
 <!-- PANDORA-PASS-214:END -->
 
+<!-- PANDORA-PASS-215:BEGIN -->
+## Pass 215 - Phase 1 measured on its own terms: reference stubs cost nothing and, today, buy nothing
+
+**Group taken:** Phase 1 (judge every unit on its own body). **Rule changed:** none shipped — `PNX_REF_STUBS`
+stays **off** by default, with the measurement below recorded so the next person does not re-run this blind.
+**+0 judged gold**, drain aside.
+
+### What was measured (all of it against the shipping code, not a re-implementation)
+`build/stubgate215.py` (12 rows judged twice, OFF = `PNX_REF_STUBS=0`, ON = 1, both through
+`tools/judge_native.judge_x86`, nothing booked):
+
+- **The acceptance gate is GREEN.** The units exposed to a stub are the rows that are gold somewhere **and** call at
+  least one installed callee that `tools/judge_stubs.stub_for()` will actually build. That set is **4 rows**
+  (`10132180`, `1015def0`, `10225680`, `10316dab`), and all four kept `tier=gold` with **identical blocks**
+  (26/26, 10/10, 21/21, 3/3). Gold did not move anywhere: `gold lost []`.
+- **The named blocker is closed.** `101cc4c0` — the row that took 10 gold down to 9 when stubs were first tried
+  (pass 185) — no longer gets a stub at all: pass 187's `original_needs()` guard refuses its callee `0x1009ab20`
+  because the vendor lift reads `g->ecx` while the signature supplies only `eax`, so the real body is linked. That
+  is exactly the fail-closed behaviour the guard was written for, and it is why the gate is now clean.
+- **No gain.** Not one row moved `fail -> gold`.
+
+`build/stubconvert215.py` then asked the only question that could justify turning it on: does a stub turn a
+**machinery** failure into a verdict? Population: rows with an answer on the counted judge whose callees are **all**
+stubbable — 1,862 such rows exist, 370 of them not gold with an answer. Sampled 12 (plus the 4 gate rows) with
+stubs ON and compared to the stored verdict: **0 conversions, 0 new gold**, and **every one of the 16 rows came back
+`link_error`**.
+
+### Why that last number is a measurement of my harness, not of the game
+The link failure is `unresolved external symbol _fn_10312031` referenced from the caller's own object. `build/linkwhy215.py`
+shows the shape: the caller calls `fn_10312031` by its registry name, `stub_for()` builds a stub for it, the shim in
+**the tree copy** carries the pasted stub (`tree copy has stub block: True`), and the callee body is withheld from the
+compile list (`if REF_STUBS and ... in LAST_STUBBED: continue`, three sites in `link_closure`) — but the object
+that should define the name is not the one the prover compiles, so the name is left undefined. In `stubgate215` the
+same rows linked, because the OFF arm had already populated the tree for that chunk; the ON arm inherited it. **A
+chunk that runs stubs-only does not rebuild what the stub path withholds.**
+
+So the honest statement is: stubs are **free** (no gold lost, gate rows byte-stable) and **unproven** (the sample
+that should have gained never got a verdict). Under the standing rule — never ship a rule that gains 0 unless it
+removes a **proven** infidelity with clean arms — the switch stays off, and the mechanism (kept, with its
+`original_needs` refusal) stays in the tree for the day it earns its keep.
+
+### Reopen condition (named, so this is not re-litigated)
+Make the **stubbed-callee link** work per row: the object that carries the pasted stub must be the object the prover
+compiles for that row (or the stub must be emitted as its own compiled source next to the withheld body), and the
+fix must be proved by a **stubs-ON-only** chunk in which the sampled rows produce verdicts — not by a chunk that
+inherits a tree built by an OFF run. Until then, any 'stubs gained N gold' number is untrustworthy.
+
+### Ops notes from this pass
+- The drain was stopped for the probes (both arms share `build/lift_pnx32_x86`; a leftover exe means LNK1104) and
+  **restarted at the end of the pass** on `pool212.json` with `XCHUNK=2`, per the standing instruction that the
+  32-bit drain runs continuously.
+- `run160.py` has **no `--stop`** — `--stop` is parsed as a flag and the poll branch runs, so the queue keeps going
+  and prints its progress line. Stop it by PID from `build/run160_queue32.pid` and then verify with `Get-Process`
+  that no `lift_pnx*` / `cowdiff*` child survived.
+- Judging one row per chunk matters twice over here: a 16-row stubbed chunk pulls a ~430-file link closure, and the
+  `COW_LIFT_EXTRA_SRCS` env cap trims it silently.
+
+### Next
+(1) The reopen condition above, or drop Phase 1 and go straight to the named lanes. (2) Phase 2: the reopen
+condition on the release caller closure (iterate to a **fixed point** for header changes), which unblocks the
+already-written and already-controlled pass-205 raw-call rule and the ~129 rows whose only defect is a raw call to
+an installed target — the `raw call` lens is 5,216 units at 0.0%, the largest unexploited pass-rate hole on the
+board. (3) Phase 4 keeps going between the drains: 278 listed object-variable unknowns are now visible; name them
+from PS2 DWARF / Ashita / vana-client where class, offset, width and kind all agree, then type them.
+
+<!-- PANDORA-PASS-215:END -->
+
 
 ## Pass 208 follow-up (measured, not yet fixed): a by-name call passes 32 bits where the callee reads 16
 
