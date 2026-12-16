@@ -1,0 +1,163 @@
+{
+ "100170a0": {
+  "reads": [
+   "eax",
+   "ecx",
+   "esp"
+  ],
+  "writes": [
+   "eax",
+   "edx",
+   "esp"
+  ],
+  "adapter_arg_channels": [
+   "ecx"
+  ],
+  "adapter_assigns": {
+   "ecx": "param_1"
+  },
+  "params": [
+   "param_1",
+   "param_2",
+   "param_3",
+   "param_4"
+  ],
+  "self": false,
+  "ret": "void",
+  "unexplained_reads": [
+   "eax"
+  ]
+ },
+ "10003700": {
+  "reads": [
+   "eax",
+   "ecx",
+   "esp"
+  ],
+  "writes": [
+   "eax",
+   "esp"
+  ],
+  "adapter_arg_channels": [
+   "ecx"
+  ],
+  "adapter_assigns": {
+   "ecx": "param_1"
+  },
+  "params": [
+   "param_1"
+  ],
+  "self": false,
+  "ret": "void",
+  "unexplained_reads": [
+   "eax"
+  ]
+ },
+ "1000d620": {
+  "reads": [
+   "eax",
+   "esp"
+  ],
+  "writes": [
+   "esp"
+  ],
+  "adapter_arg_channels": [
+   "-"
+  ],
+  "adapter_assigns": {},
+  "params": [],
+  "self": false,
+  "ret": "void",
+  "unexplained_reads": [
+   "eax"
+  ]
+ },
+ "10027990": {
+  "reads": [
+   "eax",
+   "ecx",
+   "esp"
+  ],
+  "writes": [
+   "eax",
+   "esp"
+  ],
+  "adapter_arg_channels": [
+   "ecx"
+  ],
+  "adapter_assigns": {
+   "ecx": "param_1"
+  },
+  "params": [
+   "param_1",
+   "out_eax"
+  ],
+  "self": false,
+  "ret": "void",
+  "unexplained_reads": [
+   "eax"
+  ]
+ },
+ "100279a0": {
+  "reads": [
+   "eax",
+   "esp"
+  ],
+  "writes": [
+   "esp"
+  ],
+  "adapter_arg_channels": [
+   "-"
+  ],
+  "adapter_assigns": {},
+  "params": [],
+  "self": false,
+  "ret": "void",
+  "unexplained_reads": [
+   "eax"
+  ]
+ },
+ "10019270": {
+  "reads": [
+   "eax",
+   "ecx",
+   "esp"
+  ],
+  "writes": [
+   "esp"
+  ],
+  "adapter_arg_channels": [
+   "ecx"
+  ],
+  "adapter_assigns": {
+   "ecx": "param_1"
+  },
+  "params": [
+   "param_1"
+  ],
+  "self": false,
+  "ret": "void",
+  "unexplained_reads": [
+   "eax"
+  ]
+ },
+ "10032a70": {
+  "reads": [
+   "eax",
+   "esp"
+  ],
+  "writes": [
+   "esp"
+  ],
+  "adapter_arg_channels": [
+   "-"
+  ],
+  "adapter_assigns": {},
+  "params": [],
+  "self": false,
+  "ret": "void",
+  "unexplained_reads": [
+   "eax"
+  ]
+ }
+}

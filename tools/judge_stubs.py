@@ -215,6 +215,66 @@ LIFTED_DIRS = [os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly', 'src', 'lift
                             'src', 'lifted')]
 _NEEDS_CACHE = {}
 REG_READ = re.compile(r'g->(eax|ecx|edx|ebx|esi|edi|ebp|esp)\b')
+REG_MENTION = re.compile(r'g->(eax|ecx|edx|ebx|esi|edi|ebp|esp)\b')
+RT_RETURN = re.compile(r'\brt_return\s*\([^;]*\)\s*;')
+ASSIGN_TARGET = re.compile(r'^\s*=(?!=)')
+_COMPOUND_BEFORE = ('+', '-', '*', '/', '%', '&', '|', '^', '<', '>', '!')
+# PASS 221 switches. Both default ON; each restores today's behaviour word for word when set to 0.
+STUB_READWRITE = (os.environ.get('PNX_STUB_READWRITE') or '1').strip().lower() not in ('0', 'off', 'no', '')
+STUB_ADAPTER_ARGS221 = (os.environ.get('PNX_STUB_ADAPTER_ARGS221') or '1').strip().lower() not in ('0', 'off', 'no', '')
+ADAPTER_ARG_CHANNEL = re.compile(
+    r'Arguments:\s*(\d+)\s*register argument\(s\)\s*\[([^\]]*)\]')
+ADAPTER_ARG_ASSIGN = re.compile(
+    r'(?:CowU32|uint32_t)\s+(\w+)\s*=\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\b[^;]*;')
+
+
+def reg_inputs(body):
+    """The GPRs the original CONSUMES at its entry - not the ones it produces.
+
+    A mention is NOT an input when it is the target of a plain assignment (`g->eax = expr`: the value is made
+    here; the registers inside expr are separate mentions and still count) or when it sits inside the adapter's
+    own `rt_return(g, <value>, cleanup)`, which is the entry handing the harness its produced return value. A
+    compound assignment (`g->eax |= 4u`) and an address-of (`&g->eax`, a helper may write through it) stay inputs.
+    Anything the classifier is unsure about stays an input: a wrong extra demand only costs a stub, a wrong
+    exemption produces a verdict that looks real and is not.
+    """
+    if not STUB_READWRITE:
+        return set(REG_READ.findall(body))
+    spans = [(m.start(), m.end()) for m in RT_RETURN.finditer(body)]
+    reads = set()
+    for m in REG_MENTION.finditer(body):
+        if any(a <= m.start() < b for (a, b) in spans):
+            continue                                          # the adapter returning what the entry produced
+        before = body[:m.start()].rstrip()
+        if before.endswith('&') or (before and before[-1] in _COMPOUND_BEFORE):
+            reads.add(m.group(1))
+            continue
+        if ASSIGN_TARGET.match(body[m.end():]):
+            continue                                          # produced here, not consumed
+        reads.add(m.group(1))
+    return reads
+
+
+def adapter_argument_channels(txt):
+    """{register: parameter_name} for registers the vendor's ADAPTER says carry arguments, read off its own text.
+
+    The adapter writes the mapping twice: in its header ('Arguments: 1 register argument(s) [ecx], 0 stack
+    word(s).') and in its body (`CowU32 param_1 = g->ecx;`). BOTH must agree and the parameter must be one our
+    signature declares, or the register is not considered supplied. Fail closed on any doubt.
+    """
+    if not STUB_ADAPTER_ARGS221:
+        return {}
+    m = ADAPTER_ARG_CHANNEL.search(txt)
+    if not m:
+        return {}
+    listed = [x.strip().lower() for x in m.group(2).split(',') if x.strip() and x.strip() != '-']
+    if len(listed) != int(m.group(1)):
+        return {}                                             # header contradicts itself: trust nothing
+    out = {}
+    for pname, reg in ADAPTER_ARG_ASSIGN.findall(txt):
+        if reg in listed:
+            out.setdefault(reg, pname)
+    return out
 STACK_READ = re.compile(r'r?d(8|16|32|rdf32|rdf64)\s*\(\s*g->esp\s*(?:[+-]\s*(0x[0-9a-fA-F]+|\d+))?\s*\)')
 X87_MARKS = re.compile(r'\b(?:x87|fist|fstp|fld|fadd|fmul|fstsw|fr_cw|g->st\b|g->top\b|g->fcw\b)')
 
@@ -246,7 +306,7 @@ def original_needs(entry):
         out = (None, 'no vendor lift to ask what the original consumes')
     else:
         body = re.sub(r'/\*.*?\*/', '', txt, flags=re.S)
-        regs = set(REG_READ.findall(body))
+        regs = reg_inputs(body)
         offs = set()
         for m in STACK_READ.finditer(body):
             if m.group(2) is None:
@@ -298,6 +358,16 @@ def stub_for(entry, want_name=None):
     supplied = set(r for (r, _n) in reg_in)
     if self_name:
         supplied.add('ecx')                       # cow_thiscall passes `this` in ecx
+    # PASS 221: a register the vendor's adapter itself declares as an argument channel is supplied by the
+    # positional parameter the adapter assigns it to, and the stub WRITES that register before the call below.
+    extra_reg_in = []
+    if STUB_ADAPTER_ARGS221 and need_regs:
+        _lt = lifted_text(entry) or ''
+        for _rg, _pn in sorted(adapter_argument_channels(_lt).items()):
+            if _rg in need_regs and _rg not in supplied and _rg != 'esp' \
+                    and any(_n == _pn for (_c, _n) in params):
+                extra_reg_in.append((_rg, _pn))
+                supplied.add(_rg)
     missing = sorted(need_regs - supplied - {'esp'})   # the bridge owns esp for the callee's frame
     if missing:
         return None, 'original reads g->%s which the signature does not supply' % ','.join(missing)
@@ -327,7 +397,7 @@ def stub_for(entry, want_name=None):
     retctype = 'uint32_t' if ret != 'void' else 'void'
     lines.append('%s %s(%s) {' % (retctype, name, prot))
     lines.append('    Guest *g = pnx_ref_guest;   /* the guest the unit under test is running */')
-    for (regname, pname) in reg_in:
+    for (regname, pname) in (list(reg_in) + list(extra_reg_in)):
         lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
     args = ', '.join('(uint32_t)%s' % n for (_o, n) in words)
     if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):

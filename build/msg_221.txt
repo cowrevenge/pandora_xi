@@ -1,0 +1,46 @@
+Pass 221: Phase 1 delivered - the reference stub supplies what the original CONSUMES, not every register it names
+
+Group: Phase 1, taken as the named next step from pass 220. All 21 composition refusals were ONE sentence produced
+by one regex that cannot tell an input from an output:
+
+    REG_READ = re.compile(r'g->(eax|ecx|edx|ebx|esi|edi|ebp|esp)\b')
+    regs = set(REG_READ.findall(body))
+
+Read off the vendor's own lift, the callee at the top of that list (0x10027990) is
+    adapter: CowU32 param_1 = g->ecx;  g->eax = g->ecx;   lift: g->eax = (CowU32)(param_1);
+    'Arguments: 1 register argument(s) [ecx]'      our signature: (uint32_t param_1, uint32_t *out_eax)
+so g->eax is what the entry PRODUCES (our signature already models it as out_eax), and the g->eax inside
+rt_return(g, g->eax, Nu) is the adapter handing that produced value to the harness. We were refusing a stub because
+of a register the callee writes, and calling it a read.
+
+RULE (tools/judge_stubs.py only - the judge build; the x64 DLL never sees a stub), build/patch_stubwrite221.py,
+switches PNX_STUB_READWRITE and PNX_STUB_ADAPTER_ARGS221 restore the old behaviour word for word:
+ 1. a mention that is the target of a plain assignment is an output, not an input;
+ 2. a mention inside the adapter's own rt_return(...) is the entry returning what it produced;
+ 3. a register the adapter DECLARES as an argument channel may be supplied by the positional parameter the adapter
+    assigns it to - and the stub then WRITES that register before the call, so it cannot excuse a channel and leave
+    it stale (pass 187's measured bug). Compound assignment, address-of and right-hand sides stay inputs.
+
+ARMS (build/control_stubwrite221.py, OFF = git show HEAD:tools/judge_stubs.py as a second module, asking the
+shipping stub_for over the 200 most-called installed callees): population 72 newly BUILT / 65 built before / 63
+still refused; attributable 0 of 72 also built by HEAD; shape 0 stubs with an excused channel never written;
+predicate 6/6 known answers and HEAD still counts g->eax = 1u as a read; can-fail 65 both-ways callees with 0 stub
+TEXT moves; no-drift no product file moved; judged gate 12 rows, 0 gold lost under a stub. VERDICT PASS.
+build/stubno221.py shows what still refuses (x87 pnx_st, return kind strict/f64, in_af/in_fswx/in_df/in_fcw outside
+the vocabulary, and one genuine register read), so the rule is not mistaken for a blanket.
+
+THE ROW THAT KILLED STUBS IS NOW GOLD UNDER ONE. 101cc4c0 (pass 185: gold with the real body, faulted at state 17
+against a stale-g->ecx stub) is gold BOTH ways, blocks 14/14 (build/stubgate221.py), and its stub body now writes
+g->eax/g->edx before the vendor call.
+
+NOT CLAIMED, AND NAMED. build/stubdrift221.py re-judged the 72 gold rows that include another unit's header; the two
+that fell (101c49a0, 101c49b0) are NOT this rule - build/linkwhy221.py runs them in BOTH arms and both die on
+libucrt.lib(wctomb.obj) LNK2005 _wctomb already defined in wctomb_10323bf7.obj, because we installed a unit
+literally named wctomb. That is the pass-203 class reached through the CRT; both rows are in notes/BLOCKED.csv with
+the reproducing command and the fix. The composition sample still shows stub arm did not fire because those rows are
+TAIL-SEAM units whose callee call lives in the shim, not the unit text (build/why221.py) - the next rule, feeding
+registry tail_seam_targets into the stub decision, which gates frame x fault (453 rows, the biggest Phase 3 group).
+
+Board: 98.5% native, 2.9% judged gold on the 32-bit judge (631 of 2,269 judged), pass rate 27.8%, 621
+control-trusted, 253 gold rows re-proved against the bytes on disk; x64 0 errors, x86 0 errors, pointer-width 0;
+groups in notes/WALL.md 4. Gold movement is the drain, not this rule.

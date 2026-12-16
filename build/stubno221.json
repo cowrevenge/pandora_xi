@@ -1,0 +1,327 @@
+{
+ "newly": [
+  [
+   "10126330",
+   "stubbed CTkObject_dtor via cow_cdecl (0 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "1025e8c0",
+   "stubbed CCritSec_Unlock via cow_thiscall_cdecl (0 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "1003b7b0",
+   "stubbed CMoAttachments_SetCaster via cow_thiscall (1 word(s), cleanup 4, ret void)"
+  ],
+  [
+   "1003b830",
+   "stubbed CMoAttachments_SetTarget via cow_thiscall (1 word(s), cleanup 4, ret void)"
+  ],
+  [
+   "101c8c30",
+   "stubbed get_font_by_index via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "100780a0",
+   "stubbed send_0x01A_action_wrapper via cow_cdecl (5 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "10081550",
+   "stubbed XiActorHandle_GetActor via cow_thiscall_cdecl (0 word(s), cleanup 0, ret u32)"
+  ],
+  [
+   "10126500",
+   "stubbed CTkObList_GetHeadPosition via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "10126320",
+   "stubbed NetCellFont_ClearWords via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "101597f0",
+   "stubbed CKaTarget_GetTargetCharID via cow_thiscall_cdecl (0 word(s), cleanup 0, ret u32)"
+  ],
+  [
+   "102f5225",
+   "stubbed CD3DXDwStack_dtor via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "1006adc0",
+   "stubbed CMoDistModelElem_forward_indirect_forward_helper_shared_step via cow_thiscall_cdecl (0 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "100fc510",
+   "stubbed gcZoneCharID via cow_cdecl (0 word(s), cleanup 0, ret u32)"
+  ],
+  [
+   "100747c0",
+   "stubbed CMoTask_Destructor via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "103128b2",
+   "stubbed fn_103128b2 via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "102d31ed",
+   "stubbed vector_ctor_iterator via cow_stdcall (4 word(s), cleanup 16, ret u32)"
+  ],
+  [
+   "101598b0",
+   "stubbed CTkInputCtrl_fn_101598b0 via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "10265a50",
+   "stubbed CUnknown_NonDelegatingQueryInterface via cow_stdcall (3 word(s), cleanup 12, ret void)"
+  ],
+  [
+   "102e1799",
+   "stubbed CD3DXCodec_dtor via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "101adb80",
+   "stubbed FsPreParser_popDefaultHeader via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "1000cd00",
+   "stubbed KO_MapLocation_fn_1000cd00 via cow_thiscall (4 word(s), cleanup 16, ret u32)"
+  ],
+  [
+   "10096250",
+   "stubbed Acter_OffsetTableLastIndex via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "100e46a0",
+   "stubbed gcConfSet2 via cow_cdecl (2 word(s), cleanup 0, ret u32)"
+  ],
+  [
+   "1006ad90",
+   "stubbed MoDX_SetInvalid via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "10159740",
+   "stubbed CKaTarget_ClearTarget via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "10265bb0",
+   "stubbed CAMEvent_dtor via cow_thiscall_cdecl (0 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "10269bb0",
+   "stubbed CBaseList_GetI via cow_stdcall (1 word(s), cleanup 4, ret void)"
+  ],
+  [
+   "1026a140",
+   "stubbed CMediaType_dtor via cow_cdecl (1 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "10131680",
+   "stubbed equip_slot_index_from_id via cow_stdcall (1 word(s), cleanup 4, ret u32)"
+  ],
+  [
+   "1025e070",
+   "stubbed mouse_wheel_mode_is_camera via cow_cdecl (0 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "1002c8f0",
+   "stubbed CYyObject_IsKindOf via cow_thiscall (1 word(s), cleanup 4, ret u32)"
+  ],
+  [
+   "102614c0",
+   "stubbed CBaseObject_dtor_from_outer_ptr via cow_thiscall_cdecl (0 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "1025e8b0",
+   "stubbed call_DeleteCriticalSection via cow_thiscall_cdecl (0 word(s), cleanup 0, ret void)"
+  ],
+  [
+   "100eb490",
+   "stubbed CTkInspect_fn_100eb490 via cow_cdecl (2 word(s), cleanup 0, ret u32)"
+  ],
+  [
+   "100279a0",
+   "stubbed MathVector_Nop via cow_cdecl (0 word(s), cleanup 0, ret void)"
+  ]
+ ],
+ "still": [
+  [
+   "10311bf0",
+   "return kind strict"
+  ],
+  [
+   "10316337",
+   "parameter in_fs_base is outside the vocabulary"
+  ],
+  [
+   "10311bfb",
+   "return kind strict"
+  ],
+  [
+   "103134c6",
+   "return kind strict"
+  ],
+  [
+   "10311c6c",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "102e17b2",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "10037b90",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "102e2005",
+   "parameter in_fcw is outside the vocabulary"
+  ],
+  [
+   "102e23f6",
+   "parameter in_fswx is outside the vocabulary"
+  ],
+  [
+   "10129e30",
+   "parameter in_af is outside the vocabulary"
+  ],
+  [
+   "10129de0",
+   "parameter in_af is outside the vocabulary"
+  ],
+  [
+   "1015e350",
+   "parameter in_cf is outside the vocabulary"
+  ],
+  [
+   "101cc4f0",
+   "return kind strict"
+  ],
+  [
+   "10037c50",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "10037b30",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "101598a0",
+   "return kind strict"
+  ],
+  [
+   "10127c00",
+   "parameter in_af is outside the vocabulary"
+  ],
+  [
+   "101602f0",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "10118f70",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "10014cf0",
+   "return kind f64"
+  ],
+  [
+   "101c9b50",
+   "parameter in_af is outside the vocabulary"
+  ],
+  [
+   "10079170",
+   "original reads g->edi,esi which the signature does not supply"
+  ],
+  [
+   "10118db0",
+   "parameter in_af is outside the vocabulary"
+  ],
+  [
+   "10037bf0",
+   "x87/frame parameter pnx_st"
+  ],
+  [
+   "1011a5a0",
+   "callee pops 28 but only 6 word(s) are available"
+  ],
+  [
+   "102659d0",
+   "original reads g->esi which the signature does not supply"
+  ],
+  [
+   "1018fb30",
+   "parameter in_df is outside the vocabulary"
+  ],
+  [
+   "1011fc80",
+   "parameter in_fswx is outside the vocabulary"
+  ],
+  [
+   "1013a320",
+   "no rt_return cleanup in the shim"
+  ],
+  [
+   "1011fb60",
+   "parameter in_fswx is outside the vocabulary"
+  ],
+  [
+   "10118220",
+   "parameter eax is outside the vocabulary"
+  ],
+  [
+   "1007a1c0",
+   "parameter in_af is outside the vocabulary"
+  ],
+  [
+   "10078350",
+   "parameter in_df is outside the vocabulary"
+  ],
+  [
+   "10026eb0",
+   "return kind strict"
+  ],
+  [
+   "100e3400",
+   "parameter in_df is outside the vocabulary"
+  ],
+  [
+   "10269ac0",
+   "parameter in_fs_base is outside the vocabulary"
+  ],
+  [
+   "10312eed",
+   "parameter in_fs_base is outside the vocabulary"
+  ],
+  [
+   "10160290",
+   "return kind f64"
+  ],
+  [
+   "1011a710",
+   "parameter dest is outside the vocabulary"
+  ],
+  [
+   "1015edb0",
+   "return kind strict"
+  ],
+  [
+   "1001e780",
+   "parameter in_fswx is outside the vocabulary"
+  ]
+ ],
+ "reasons": {
+  "return kind strict": 7,
+  "parameter in_fs_base is outside the vocabulary": 3,
+  "x87/frame parameter pnx_st": 8,
+  "parameter in_fcw is outside the vocabulary": 1,
+  "parameter in_fswx is outside the vocabulary": 4,
+  "parameter in_af is outside the vocabulary": 6,
+  "parameter in_cf is outside the vocabulary": 1,
+  "return kind f64": 2,
+  "original reads g->edi,esi which the signature does not supply": 1,
+  "callee pops 28 but only 6 word(s) are available": 1,
+  "original reads g->esi which the signature does not supply": 1,
+  "parameter in_df is outside the vocabulary": 3,
+  "no rt_return cleanup in the shim": 1,
+  "parameter eax is outside the vocabulary": 1,
+  "parameter dest is outside the vocabulary": 1
+ }
+}
